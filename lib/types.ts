@@ -16,6 +16,12 @@ export interface Category {
   color: string;
 }
 
+export interface SkillReference {
+  name: string;
+  description: string;
+  content: string;
+}
+
 export interface Skill {
   id: string;
   name: string;
@@ -26,7 +32,10 @@ export interface Skill {
   repo: string;
   featured?: boolean;
   official?: boolean;
+  license?: string;
   useCase: string;
   howToUse: string;
-  skillMd: string;
+  skillMd: string;           // 简短摘要 (用于卡片预览)
+  fullSkillMd?: string;      // 完整 SKILL.md 内容
+  references?: SkillReference[]; // 额外参考文档 (forms.md, reference.md 等)
 }

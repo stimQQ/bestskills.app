@@ -15,20 +15,20 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "BestSkills - Curated Agent Skills for Claude, Cursor & Codex",
-  description: "Hand-picked collection of high-quality agent skills for AI agents and assistants. Find the best SKILL.md files for Claude Desktop, Claude Code, Cursor, and more.",
-  keywords: "agent skills, claude skills, claude desktop, codex skills, cursor skills, SKILL.md, AI agent, AI assistant",
+  title: "BestSkills - Curated Agent Skills with Tutorials for Claude, Cursor & Codex",
+  description: "Quality over quantity. Hand-picked agent skills with detailed usage guides. Skip the noise - find battle-tested SKILL.md files for Claude, Cursor, Codex and AI agents.",
+  keywords: "best agent skills, curated skills, claude skills tutorial, cursor skills guide, codex skills, SKILL.md, AI agent skills",
   openGraph: {
-    title: "BestSkills - Curated Agent Skills for Claude, Cursor & Codex",
-    description: "Hand-picked collection of high-quality agent skills for AI agents and assistants.",
+    title: "BestSkills - Curated Agent Skills with Tutorials",
+    description: "Quality over quantity. Hand-picked agent skills with detailed usage guides for Claude, Cursor & Codex.",
     url: "https://bestskills.app",
     siteName: "BestSkills",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "BestSkills - Curated Agent Skills",
-    description: "Hand-picked collection of high-quality agent skills for AI agents and assistants.",
+    title: "BestSkills - Curated Agent Skills with Tutorials",
+    description: "Quality over quantity. Hand-picked agent skills with detailed usage guides for Claude, Cursor & Codex.",
   },
 };
 

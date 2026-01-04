@@ -44,7 +44,7 @@ export default async function CategoryPage({ params }: PageProps) {
   const otherCategories = allCategories.filter((c) => c.id !== category.id);
 
   return (
-    <div className="min-h-screen">
+    <div className="min-h-screen tech-bg">
       {/* Header */}
       <section className="py-12 px-4 sm:px-6 lg:px-8 border-b border-[#27272a]">
         <div className="mx-auto max-w-6xl">

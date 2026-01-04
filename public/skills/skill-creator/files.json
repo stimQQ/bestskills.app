@@ -1,5 +1,9 @@
 [
   {
+    "name": "LICENSE.txt",
+    "path": "LICENSE.txt"
+  },
+  {
     "name": "SKILL.md",
     "path": "SKILL.md"
   },
@@ -14,10 +18,6 @@
   {
     "name": "init_skill.py",
     "path": "scripts/init_skill.py"
-  },
-  {
-    "name": "LICENSE.txt",
-    "path": "LICENSE.txt"
   },
   {
     "name": "package_skill.py",

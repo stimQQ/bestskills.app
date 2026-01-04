@@ -1,5 +1,9 @@
 [
   {
+    "name": "LICENSE.txt",
+    "path": "LICENSE.txt"
+  },
+  {
     "name": "SKILL.md",
     "path": "SKILL.md"
   },
@@ -10,10 +14,6 @@
   {
     "name": "element_discovery.py",
     "path": "examples/element_discovery.py"
-  },
-  {
-    "name": "LICENSE.txt",
-    "path": "LICENSE.txt"
   },
   {
     "name": "static_html_automation.py",

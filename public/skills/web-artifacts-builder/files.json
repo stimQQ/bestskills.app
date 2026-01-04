@@ -1,5 +1,9 @@
 [
   {
+    "name": "LICENSE.txt",
+    "path": "LICENSE.txt"
+  },
+  {
     "name": "SKILL.md",
     "path": "SKILL.md"
   },
@@ -10,13 +14,5 @@
   {
     "name": "init-artifact.sh",
     "path": "scripts/init-artifact.sh"
-  },
-  {
-    "name": "LICENSE.txt",
-    "path": "LICENSE.txt"
-  },
-  {
-    "name": "shadcn-components.tar.gz",
-    "path": "scripts/shadcn-components.tar.gz"
   }
 ]

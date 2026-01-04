@@ -1,5 +1,9 @@
 [
   {
+    "name": "LICENSE.txt",
+    "path": "LICENSE.txt"
+  },
+  {
     "name": "SKILL.md",
     "path": "SKILL.md"
   },
@@ -16,15 +20,11 @@
     "path": "core/gif_builder.py"
   },
   {
-    "name": "LICENSE.txt",
-    "path": "LICENSE.txt"
+    "name": "validators.py",
+    "path": "core/validators.py"
   },
   {
     "name": "requirements.txt",
     "path": "requirements.txt"
-  },
-  {
-    "name": "validators.py",
-    "path": "core/validators.py"
   }
 ]

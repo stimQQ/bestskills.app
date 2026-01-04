@@ -1,0 +1,22 @@
+[
+  {
+    "name": "README.md",
+    "path": "README.md"
+  },
+  {
+    "name": "SKILL.md",
+    "path": "SKILL.md"
+  },
+  {
+    "name": "connections.example.json",
+    "path": "connections.example.json"
+  },
+  {
+    "name": "requirements.txt",
+    "path": "requirements.txt"
+  },
+  {
+    "name": "query.py",
+    "path": "scripts/query.py"
+  }
+]

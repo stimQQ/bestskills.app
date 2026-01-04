@@ -1,19 +1,7 @@
 {
-  "updatedAt": "2026-01-04T11:16:27.113Z",
-  "totalSkills": 30,
+  "updatedAt": "2026-01-04T12:02:49.555Z",
+  "totalSkills": 59,
   "skills": [
-    {
-      "id": "algorithmic-art",
-      "name": "Algorithmic Art",
-      "description": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields, or particle systems. Create original algorithmic art rather than copying existing artists",
-      "source": "anthropics/skills",
-      "license": "Complete terms in LICENSE.txt",
-      "category": "design",
-      "tags": [
-        "art"
-      ],
-      "fileCount": 4
-    },
     {
       "id": "brand-guidelines",
       "name": "Brand Guidelines",
@@ -24,7 +12,7 @@
       "tags": [
         "skill"
       ],
-      "fileCount": 2
+      "fileCount": 1
     },
     {
       "id": "canvas-design",
@@ -36,8 +24,7 @@
       "tags": [
         "pdf",
         "document",
-        "design",
-        "art"
+        "design"
       ],
       "fileCount": 29
     },
@@ -73,8 +60,7 @@
       "category": "design",
       "tags": [
         "design",
-        "frontend",
-        "art"
+        "frontend"
       ],
       "fileCount": 2
     },
@@ -126,7 +112,7 @@
       "tags": [
         "presentation"
       ],
-      "fileCount": 53
+      "fileCount": 43
     },
     {
       "id": "skill-creator",
@@ -148,7 +134,7 @@
       "license": "Complete terms in LICENSE.txt",
       "category": "communication",
       "tags": [
-        "slack"
+        "skill"
       ],
       "fileCount": 7
     },
@@ -160,7 +146,7 @@
       "license": "Complete terms in LICENSE.txt",
       "category": "presentations",
       "tags": [
-        "art"
+        "skill"
       ],
       "fileCount": 12
     },
@@ -172,10 +158,9 @@
       "license": "Complete terms in LICENSE.txt",
       "category": "design",
       "tags": [
-        "frontend",
-        "art"
+        "frontend"
       ],
-      "fileCount": 5
+      "fileCount": 4
     },
     {
       "id": "webapp-testing",
@@ -210,10 +195,9 @@
       "license": "Complete terms in LICENSE.txt",
       "category": "design",
       "tags": [
-        "frontend",
-        "art"
+        "frontend"
       ],
-      "fileCount": 5
+      "fileCount": 4
     },
     {
       "id": "changelog-generator",
@@ -244,7 +228,7 @@
       "source": "ComposioHQ/awesome-claude-skills",
       "category": "design",
       "tags": [
-        "art"
+        "skill"
       ],
       "fileCount": 1
     },
@@ -255,7 +239,7 @@
       "source": "ComposioHQ/awesome-claude-skills",
       "category": "coding",
       "tags": [
-        "slack"
+        "skill"
       ],
       "fileCount": 1
     },
@@ -359,6 +343,341 @@
         "skill"
       ],
       "fileCount": 2
+    },
+    {
+      "id": "brainstorming",
+      "name": "Brainstorming",
+      "description": "You MUST use this before any creative work - creating features, building components, adding functionality, or modifying behavior. Explores user intent, requirements and design before implementation.",
+      "source": "obra/superpowers",
+      "category": "design",
+      "tags": [
+        "design"
+      ],
+      "fileCount": 1
+    },
+    {
+      "id": "dispatching-parallel-agents",
+      "name": "Dispatching Parallel Agents",
+      "description": "Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies",
+      "source": "obra/superpowers",
+      "category": "coding",
+      "tags": [
+        "skill"
+      ],
+      "fileCount": 1
+    },
+    {
+      "id": "executing-plans",
+      "name": "Executing Plans",
+      "description": "Use when you have a written implementation plan to execute in a separate session with review checkpoints",
+      "source": "obra/superpowers",
+      "category": "coding",
+      "tags": [
+        "skill"
+      ],
+      "fileCount": 1
+    },
+    {
+      "id": "finishing-a-development-branch",
+      "name": "Finishing A Development Branch",
+      "description": "Use when implementation is complete, all tests pass, and you need to decide how to integrate the work - guides completion of development work by presenting structured options for merge, PR, or cleanup",
+      "source": "obra/superpowers",
+      "category": "design",
+      "tags": [
+        "testing"
+      ],
+      "fileCount": 1
+    },
+    {
+      "id": "receiving-code-review",
+      "name": "Receiving Code Review",
+      "description": "Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verification, not performative agreement or blind implementation",
+      "source": "obra/superpowers",
+      "category": "design",
+      "tags": [
+        "skill"
+      ],
+      "fileCount": 1
+    },
+    {
+      "id": "requesting-code-review",
+      "name": "Requesting Code Review",
+      "description": "Use when completing tasks, implementing major features, or before merging to verify work meets requirements",
+      "source": "obra/superpowers",
+      "category": "design",
+      "tags": [
+        "skill"
+      ],
+      "fileCount": 2
+    },
+    {
+      "id": "subagent-driven-development",
+      "name": "Subagent Driven Development",
+      "description": "Use when executing implementation plans with independent tasks in the current session",
+      "source": "obra/superpowers",
+      "category": "coding",
+      "tags": [
+        "skill"
+      ],
+      "fileCount": 4
+    },
+    {
+      "id": "systematic-debugging",
+      "name": "Systematic Debugging",
+      "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes",
+      "source": "obra/superpowers",
+      "category": "coding",
+      "tags": [
+        "testing"
+      ],
+      "fileCount": 11
+    },
+    {
+      "id": "test-driven-development",
+      "name": "Test Driven Development",
+      "description": "Use when implementing any feature or bugfix, before writing implementation code",
+      "source": "obra/superpowers",
+      "category": "coding",
+      "tags": [
+        "testing"
+      ],
+      "fileCount": 2
+    },
+    {
+      "id": "using-git-worktrees",
+      "name": "Using Git Worktrees",
+      "description": "Use when starting feature work that needs isolation from current workspace or before executing implementation plans - creates isolated git worktrees with smart directory selection and safety verification",
+      "source": "obra/superpowers",
+      "category": "design",
+      "tags": [
+        "git"
+      ],
+      "fileCount": 1
+    },
+    {
+      "id": "using-superpowers",
+      "name": "Using Superpowers",
+      "description": "Use when starting any conversation - establishes how to find and use skills, requiring Skill tool invocation before ANY response including clarifying questions",
+      "source": "obra/superpowers",
+      "category": "design",
+      "tags": [
+        "skill"
+      ],
+      "fileCount": 1
+    },
+    {
+      "id": "verification-before-completion",
+      "name": "Verification Before Completion",
+      "description": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always",
+      "source": "obra/superpowers",
+      "category": "design",
+      "tags": [
+        "skill"
+      ],
+      "fileCount": 1
+    },
+    {
+      "id": "writing-plans",
+      "name": "Writing Plans",
+      "description": "Use when you have a spec or requirements for a multi-step task, before touching code",
+      "source": "obra/superpowers",
+      "category": "design",
+      "tags": [
+        "skill"
+      ],
+      "fileCount": 1
+    },
+    {
+      "id": "writing-skills",
+      "name": "Writing Skills",
+      "description": "Use when creating new skills, editing existing skills, or verifying skills work before deployment",
+      "source": "obra/superpowers",
+      "category": "coding",
+      "tags": [
+        "skill"
+      ],
+      "fileCount": 7
+    },
+    {
+      "id": "aws-agentic-ai",
+      "name": "Aws Agentic Ai",
+      "description": "AWS Bedrock AgentCore comprehensive expert for deploying and managing all AgentCore services. Use when working with Gateway, Runtime, Memory, Identity, or any AgentCore component. Covers MCP target deployment, credential management, schema optimization, runtime configuration, memory management, and identity services.",
+      "source": "zxkane/aws-skills",
+      "category": "coding",
+      "tags": [
+        "mcp",
+        "aws"
+      ],
+      "fileCount": 13
+    },
+    {
+      "id": "aws-cdk-development",
+      "name": "Aws Cdk Development",
+      "description": "AWS Cloud Development Kit (CDK) expert for building cloud infrastructure with TypeScript/Python. Use when creating CDK stacks, defining CDK constructs, implementing infrastructure as code, or when the user mentions CDK, CloudFormation, IaC, cdk synth, cdk deploy, or wants to define AWS infrastructure programmatically. Covers CDK app structure, construct patterns, stack composition, and deployment workflows.",
+      "source": "zxkane/aws-skills",
+      "category": "design",
+      "tags": [
+        "aws"
+      ],
+      "fileCount": 3
+    },
+    {
+      "id": "aws-cost-operations",
+      "name": "Aws Cost Operations",
+      "description": "This skill provides AWS cost optimization, monitoring, and operational best practices with integrated MCP servers for billing analysis, cost estimation, observability, and security assessment.",
+      "source": "zxkane/aws-skills",
+      "category": "coding",
+      "tags": [
+        "mcp",
+        "aws"
+      ],
+      "fileCount": 3
+    },
+    {
+      "id": "aws-serverless-eda",
+      "name": "Aws Serverless Eda",
+      "description": "AWS serverless and event-driven architecture expert based on Well-Architected Framework. Use when building serverless APIs, Lambda functions, REST APIs, microservices, or async workflows. Covers Lambda with TypeScript/Python, API Gateway (REST/HTTP), DynamoDB, Step Functions, EventBridge, SQS, SNS, and serverless patterns. Essential when user mentions serverless, Lambda, API Gateway, event-driven, async processing, queues, pub/sub, or wants to build scalable serverless applications with AWS best practices.",
+      "source": "zxkane/aws-skills",
+      "category": "design",
+      "tags": [
+        "aws"
+      ],
+      "fileCount": 7
+    },
+    {
+      "id": "creating-skills",
+      "name": "Creating Skills",
+      "description": "Guide for creating Claude Code skills following Anthropic",
+      "source": "fvadicamo/dev-agent-skills",
+      "category": "design",
+      "tags": [
+        "skill"
+      ],
+      "fileCount": 3
+    },
+    {
+      "id": "git-commit",
+      "name": "Git Commit",
+      "description": "Creates git commits following Conventional Commits format with type/scope/subject. Use when user wants to commit changes, create commit, save work, or stage and commit. Handles regular branch commits (development) and merge commits (PR closure). Enforces project-specific conventions from CLAUDE.md.",
+      "source": "fvadicamo/dev-agent-skills",
+      "category": "coding",
+      "tags": [
+        "git"
+      ],
+      "fileCount": 2
+    },
+    {
+      "id": "github-pr-creation",
+      "name": "Github Pr Creation",
+      "description": "Creates GitHub Pull Requests with automated validation and task tracking. Use when user wants to create PR, open pull request, submit for review, or check if ready for PR. Analyzes commits, validates task completion, generates Conventional Commits title and description, suggests labels. NOTE - for merging existing PRs, use github-pr-merge instead.",
+      "source": "fvadicamo/dev-agent-skills",
+      "category": "coding",
+      "tags": [
+        "git"
+      ],
+      "fileCount": 3
+    },
+    {
+      "id": "github-pr-merge",
+      "name": "Github Pr Merge",
+      "description": "Merges GitHub Pull Requests after validating pre-merge checklist. Use when user wants to merge PR, close PR, finalize PR, complete merge, approve and merge, or execute merge. Runs pre-merge validation (tests, lint, CI, comments), confirms with user, merges with proper format, handles post-merge cleanup.",
+      "source": "fvadicamo/dev-agent-skills",
+      "category": "coding",
+      "tags": [
+        "git",
+        "testing"
+      ],
+      "fileCount": 1
+    },
+    {
+      "id": "github-pr-review",
+      "name": "Github Pr Review",
+      "description": "Handles PR review comments and feedback resolution. Use when user wants to resolve PR comments, handle review feedback, fix review comments, address PR review, check review status, respond to reviewer, or verify PR readiness. Fetches comments via GitHub CLI, classifies by severity, applies fixes with user confirmation, commits with proper format, replies to threads.",
+      "source": "fvadicamo/dev-agent-skills",
+      "category": "coding",
+      "tags": [
+        "git"
+      ],
+      "fileCount": 2
+    },
+    {
+      "id": "imagen",
+      "name": "Imagen",
+      "description": "|",
+      "source": "sanjay3290/ai-skills",
+      "category": "design",
+      "tags": [
+        "skill"
+      ],
+      "fileCount": 5
+    },
+    {
+      "id": "postgres",
+      "name": "Postgres",
+      "description": "Execute read-only SQL queries against multiple PostgreSQL databases. Use when: (1) querying PostgreSQL databases, (2) exploring database schemas/tables, (3) running SELECT queries for data analysis, (4) checking database contents. Supports multiple database connections with descriptions for intelligent auto-selection. Blocks all write operations (INSERT, UPDATE, DELETE, DROP, etc.) for safety.",
+      "source": "sanjay3290/ai-skills",
+      "category": "coding",
+      "tags": [
+        "skill"
+      ],
+      "fileCount": 5
+    },
+    {
+      "id": "playwright",
+      "name": "Playwright Skill",
+      "description": "Complete browser automation with Playwright. Auto-detects dev servers, writes clean test scripts to /tmp. Test pages, fill forms, take screenshots, check responsive design, validate UX, test login flows, check links, automate any browser task. Use when user wants to test websites, automate browser interactions, validate web functionality, or perform any browser-based testing.",
+      "source": "lackeyjb/playwright-skill",
+      "category": "design",
+      "tags": [
+        "design",
+        "testing"
+      ],
+      "fileCount": 8
+    },
+    {
+      "id": "ios-simulator",
+      "name": "Ios Simulator Skill",
+      "description": "21 production-ready scripts for iOS app testing, building, and automation. Provides semantic UI navigation, build automation, accessibility testing, and simulator lifecycle management. Optimized for AI agents with minimal token output.",
+      "source": "conorluddy/ios-simulator-skill",
+      "category": "design",
+      "tags": [
+        "testing"
+      ],
+      "fileCount": 45
+    },
+    {
+      "id": "ffuf",
+      "name": "Ffuf Web Fuzzing",
+      "description": "Expert guidance for ffuf web fuzzing during penetration testing, including authenticated fuzzing with raw requests, auto-calibration, and result analysis",
+      "source": "jthack/ffuf_claude_skill",
+      "category": "design",
+      "tags": [
+        "testing"
+      ],
+      "fileCount": 5
+    },
+    {
+      "id": "linear",
+      "name": "Linear",
+      "description": "Managing Linear issues, projects, and teams. Use when working with Linear tasks, creating issues, updating status, querying projects, or managing team workflows.",
+      "source": "wrsmith108/linear-claude-skill",
+      "category": "coding",
+      "tags": [
+        "skill"
+      ],
+      "fileCount": 10
+    },
+    {
+      "id": "pypict",
+      "name": "Pict Test Designer",
+      "description": "Design comprehensive test cases using PICT (Pairwise Independent Combinatorial Testing) for any piece of requirements or code. Analyzes inputs, generates PICT models with parameters, values, and constraints for valid scenarios using pairwise testing. Outputs the PICT model, markdown table of test cases, and expected results.",
+      "source": "omkamal/pypict-claude-skill",
+      "category": "design",
+      "tags": [
+        "design",
+        "testing"
+      ],
+      "fileCount": 18
     }
   ]
 }

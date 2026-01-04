@@ -1,5 +1,9 @@
 [
   {
+    "name": "LICENSE.txt",
+    "path": "LICENSE.txt"
+  },
+  {
     "name": "SKILL.md",
     "path": "SKILL.md"
   },
@@ -30,10 +34,6 @@
   {
     "name": "example_evaluation.xml",
     "path": "scripts/example_evaluation.xml"
-  },
-  {
-    "name": "LICENSE.txt",
-    "path": "LICENSE.txt"
   },
   {
     "name": "requirements.txt",

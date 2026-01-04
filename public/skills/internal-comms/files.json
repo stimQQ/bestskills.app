@@ -1,5 +1,9 @@
 [
   {
+    "name": "LICENSE.txt",
+    "path": "LICENSE.txt"
+  },
+  {
     "name": "SKILL.md",
     "path": "SKILL.md"
   },
@@ -18,9 +22,5 @@
   {
     "name": "general-comms.md",
     "path": "examples/general-comms.md"
-  },
-  {
-    "name": "LICENSE.txt",
-    "path": "LICENSE.txt"
   }
 ]

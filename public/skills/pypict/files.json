@@ -1,0 +1,74 @@
+[
+  {
+    "name": "CHANGELOG.md",
+    "path": "CHANGELOG.md"
+  },
+  {
+    "name": "CONTRIBUTING.md",
+    "path": "CONTRIBUTING.md"
+  },
+  {
+    "name": "LICENSE",
+    "path": "LICENSE"
+  },
+  {
+    "name": "PUBLISHING.md",
+    "path": "PUBLISHING.md"
+  },
+  {
+    "name": "QUICKSTART.md",
+    "path": "QUICKSTART.md"
+  },
+  {
+    "name": "README.md",
+    "path": "README.md"
+  },
+  {
+    "name": "SKILL.md",
+    "path": "SKILL.md"
+  },
+  {
+    "name": "STRUCTURE.md",
+    "path": "STRUCTURE.md"
+  },
+  {
+    "name": "README.md",
+    "path": "examples/README.md"
+  },
+  {
+    "name": "atm-specification.md",
+    "path": "examples/atm-specification.md"
+  },
+  {
+    "name": "atm-test-plan.md",
+    "path": "examples/atm-test-plan.md"
+  },
+  {
+    "name": "gearbox-specification.md",
+    "path": "examples/gearbox-specification.md"
+  },
+  {
+    "name": "gearbox-test-plan.md",
+    "path": "examples/gearbox-test-plan.md"
+  },
+  {
+    "name": "examples.md",
+    "path": "references/examples.md"
+  },
+  {
+    "name": "pict_syntax.md",
+    "path": "references/pict_syntax.md"
+  },
+  {
+    "name": "README.md",
+    "path": "releases/README.md"
+  },
+  {
+    "name": "README.md",
+    "path": "scripts/README.md"
+  },
+  {
+    "name": "pict_helper.py",
+    "path": "scripts/pict_helper.py"
+  }
+]

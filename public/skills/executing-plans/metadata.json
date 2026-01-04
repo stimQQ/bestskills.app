@@ -1,0 +1,11 @@
+{
+  "id": "executing-plans",
+  "name": "Executing Plans",
+  "description": "Use when you have a written implementation plan to execute in a separate session with review checkpoints",
+  "source": "obra/superpowers",
+  "category": "coding",
+  "tags": [
+    "skill"
+  ],
+  "fileCount": 1
+}

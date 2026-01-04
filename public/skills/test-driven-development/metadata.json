@@ -1,0 +1,11 @@
+{
+  "id": "test-driven-development",
+  "name": "Test Driven Development",
+  "description": "Use when implementing any feature or bugfix, before writing implementation code",
+  "source": "obra/superpowers",
+  "category": "coding",
+  "tags": [
+    "testing"
+  ],
+  "fileCount": 2
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "name": "README.md",
+    "path": "README.md"
+  },
+  {
+    "name": "SKILL.md",
+    "path": "ffuf-skill/SKILL.md"
+  },
+  {
+    "name": "ffuf_helper.py",
+    "path": "ffuf-skill/ffuf_helper.py"
+  },
+  {
+    "name": "REQUEST_TEMPLATES.md",
+    "path": "ffuf-skill/resources/REQUEST_TEMPLATES.md"
+  },
+  {
+    "name": "WORDLISTS.md",
+    "path": "ffuf-skill/resources/WORDLISTS.md"
+  }
+]

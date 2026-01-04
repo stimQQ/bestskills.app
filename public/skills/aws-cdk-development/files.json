@@ -1,0 +1,14 @@
+[
+  {
+    "name": "SKILL.md",
+    "path": "SKILL.md"
+  },
+  {
+    "name": "cdk-patterns.md",
+    "path": "references/cdk-patterns.md"
+  },
+  {
+    "name": "validate-stack.sh",
+    "path": "scripts/validate-stack.sh"
+  }
+]

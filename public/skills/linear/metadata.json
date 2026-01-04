@@ -1,0 +1,11 @@
+{
+  "id": "linear",
+  "name": "Linear",
+  "description": "Managing Linear issues, projects, and teams. Use when working with Linear tasks, creating issues, updating status, querying projects, or managing team workflows.",
+  "source": "wrsmith108/linear-claude-skill",
+  "category": "coding",
+  "tags": [
+    "skill"
+  ],
+  "fileCount": 10
+}

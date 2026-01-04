@@ -1,0 +1,11 @@
+{
+  "id": "subagent-driven-development",
+  "name": "Subagent Driven Development",
+  "description": "Use when executing implementation plans with independent tasks in the current session",
+  "source": "obra/superpowers",
+  "category": "coding",
+  "tags": [
+    "skill"
+  ],
+  "fileCount": 4
+}

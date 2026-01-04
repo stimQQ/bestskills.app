@@ -1,5 +1,9 @@
 [
   {
+    "name": "LICENSE.txt",
+    "path": "LICENSE.txt"
+  },
+  {
     "name": "SKILL.md",
     "path": "SKILL.md"
   },
@@ -62,10 +66,6 @@
   {
     "name": "LibreBaskerville-OFL.txt",
     "path": "canvas-fonts/LibreBaskerville-OFL.txt"
-  },
-  {
-    "name": "LICENSE.txt",
-    "path": "LICENSE.txt"
   },
   {
     "name": "Lora-OFL.txt",

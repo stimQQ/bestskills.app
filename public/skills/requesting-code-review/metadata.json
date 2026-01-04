@@ -1,0 +1,11 @@
+{
+  "id": "requesting-code-review",
+  "name": "Requesting Code Review",
+  "description": "Use when completing tasks, implementing major features, or before merging to verify work meets requirements",
+  "source": "obra/superpowers",
+  "category": "design",
+  "tags": [
+    "skill"
+  ],
+  "fileCount": 2
+}

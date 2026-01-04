@@ -1,0 +1,12 @@
+{
+  "id": "github-pr-merge",
+  "name": "Github Pr Merge",
+  "description": "Merges GitHub Pull Requests after validating pre-merge checklist. Use when user wants to merge PR, close PR, finalize PR, complete merge, approve and merge, or execute merge. Runs pre-merge validation (tests, lint, CI, comments), confirms with user, merges with proper format, handles post-merge cleanup.",
+  "source": "fvadicamo/dev-agent-skills",
+  "category": "coding",
+  "tags": [
+    "git",
+    "testing"
+  ],
+  "fileCount": 1
+}

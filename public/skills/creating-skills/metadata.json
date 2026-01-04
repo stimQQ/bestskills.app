@@ -1,0 +1,11 @@
+{
+  "id": "creating-skills",
+  "name": "Creating Skills",
+  "description": "Guide for creating Claude Code skills following Anthropic",
+  "source": "fvadicamo/dev-agent-skills",
+  "category": "design",
+  "tags": [
+    "skill"
+  ],
+  "fileCount": 3
+}

@@ -1,5 +1,9 @@
 [
   {
+    "name": "LICENSE.txt",
+    "path": "LICENSE.txt"
+  },
+  {
     "name": "SKILL.md",
     "path": "SKILL.md"
   },
@@ -42,9 +46,5 @@
   {
     "name": "tech-innovation.md",
     "path": "themes/tech-innovation.md"
-  },
-  {
-    "name": "LICENSE.txt",
-    "path": "LICENSE.txt"
   }
 ]

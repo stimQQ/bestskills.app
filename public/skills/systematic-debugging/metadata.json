@@ -1,0 +1,11 @@
+{
+  "id": "systematic-debugging",
+  "name": "Systematic Debugging",
+  "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes",
+  "source": "obra/superpowers",
+  "category": "coding",
+  "tags": [
+    "testing"
+  ],
+  "fileCount": 11
+}

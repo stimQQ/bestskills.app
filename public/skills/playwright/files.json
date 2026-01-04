@@ -1,0 +1,34 @@
+[
+  {
+    "name": "CONTRIBUTING.md",
+    "path": "CONTRIBUTING.md"
+  },
+  {
+    "name": "LICENSE",
+    "path": "LICENSE"
+  },
+  {
+    "name": "README.md",
+    "path": "README.md"
+  },
+  {
+    "name": "API_REFERENCE.md",
+    "path": "skills/playwright-skill/API_REFERENCE.md"
+  },
+  {
+    "name": "SKILL.md",
+    "path": "skills/playwright-skill/SKILL.md"
+  },
+  {
+    "name": "helpers.js",
+    "path": "skills/playwright-skill/lib/helpers.js"
+  },
+  {
+    "name": "package.json",
+    "path": "skills/playwright-skill/package.json"
+  },
+  {
+    "name": "run.js",
+    "path": "skills/playwright-skill/run.js"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "id": "ios-simulator",
+  "name": "Ios Simulator Skill",
+  "description": "21 production-ready scripts for iOS app testing, building, and automation. Provides semantic UI navigation, build automation, accessibility testing, and simulator lifecycle management. Optimized for AI agents with minimal token output.",
+  "source": "conorluddy/ios-simulator-skill",
+  "category": "design",
+  "tags": [
+    "testing"
+  ],
+  "fileCount": 45
+}

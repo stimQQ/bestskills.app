@@ -1,0 +1,11 @@
+{
+  "id": "dispatching-parallel-agents",
+  "name": "Dispatching Parallel Agents",
+  "description": "Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies",
+  "source": "obra/superpowers",
+  "category": "coding",
+  "tags": [
+    "skill"
+  ],
+  "fileCount": 1
+}

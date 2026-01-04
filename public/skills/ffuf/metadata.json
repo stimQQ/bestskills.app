@@ -1,0 +1,11 @@
+{
+  "id": "ffuf",
+  "name": "Ffuf Web Fuzzing",
+  "description": "Expert guidance for ffuf web fuzzing during penetration testing, including authenticated fuzzing with raw requests, auto-calibration, and result analysis",
+  "source": "jthack/ffuf_claude_skill",
+  "category": "design",
+  "tags": [
+    "testing"
+  ],
+  "fileCount": 5
+}

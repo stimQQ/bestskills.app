@@ -1,5 +1,9 @@
 [
   {
+    "name": "LICENSE.txt",
+    "path": "LICENSE.txt"
+  },
+  {
     "name": "SKILL.md",
     "path": "SKILL.md"
   },
@@ -12,12 +16,12 @@
     "path": "reference.md"
   },
   {
-    "name": "check_bounding_boxes_test.py",
-    "path": "scripts/check_bounding_boxes_test.py"
-  },
-  {
     "name": "check_bounding_boxes.py",
     "path": "scripts/check_bounding_boxes.py"
+  },
+  {
+    "name": "check_bounding_boxes_test.py",
+    "path": "scripts/check_bounding_boxes_test.py"
   },
   {
     "name": "check_fillable_fields.py",
@@ -42,9 +46,5 @@
   {
     "name": "fill_pdf_form_with_annotations.py",
     "path": "scripts/fill_pdf_form_with_annotations.py"
-  },
-  {
-    "name": "LICENSE.txt",
-    "path": "LICENSE.txt"
   }
 ]

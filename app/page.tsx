@@ -24,16 +24,16 @@ export default async function HomePage() {
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight">
             <span className="gradient-text">Curated Agent Skills</span>
             <br />
-            <span className="text-white">for AI Coding Assistants</span>
+            <span className="text-white">for AI Agents & Assistants</span>
           </h1>
           <p className="mt-6 text-lg sm:text-xl text-gray-400 max-w-2xl mx-auto">
             Hand-picked collection of {skillCount}+ high-quality SKILL.md files.
-            Find the best skills for Claude Code, Codex, Cursor, and VS Code.
+            Supercharge Claude, Cursor, Codex, and other AI agents with powerful skills.
           </p>
 
           {/* Supported Platforms */}
           <div className="mt-8 flex flex-wrap justify-center gap-3">
-            {['Claude Code', 'OpenAI Codex', 'Cursor', 'VS Code', 'GitHub Copilot'].map((platform) => (
+            {['Claude Desktop', 'Claude Code', 'Cursor', 'OpenAI Codex', 'VS Code'].map((platform) => (
               <span
                 key={platform}
                 className="inline-flex items-center px-4 py-2 rounded-full text-sm bg-[#1a1a1a] border border-[#262626] text-gray-300"

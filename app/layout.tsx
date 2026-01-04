@@ -15,12 +15,12 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "BestSkills - Curated Agent Skills for Claude, Codex & Cursor",
-  description: "Hand-picked collection of high-quality agent skills for AI coding assistants. Find the best SKILL.md files for Claude Code, OpenAI Codex, Cursor, and VS Code.",
-  keywords: "agent skills, claude skills, codex skills, cursor skills, SKILL.md, AI coding assistant",
+  title: "BestSkills - Curated Agent Skills for Claude, Cursor & Codex",
+  description: "Hand-picked collection of high-quality agent skills for AI agents and assistants. Find the best SKILL.md files for Claude Desktop, Claude Code, Cursor, and more.",
+  keywords: "agent skills, claude skills, claude desktop, codex skills, cursor skills, SKILL.md, AI agent, AI assistant",
   openGraph: {
-    title: "BestSkills - Curated Agent Skills for Claude, Codex & Cursor",
-    description: "Hand-picked collection of high-quality agent skills for AI coding assistants.",
+    title: "BestSkills - Curated Agent Skills for Claude, Cursor & Codex",
+    description: "Hand-picked collection of high-quality agent skills for AI agents and assistants.",
     url: "https://bestskills.app",
     siteName: "BestSkills",
     type: "website",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "BestSkills - Curated Agent Skills",
-    description: "Hand-picked collection of high-quality agent skills for AI coding assistants.",
+    description: "Hand-picked collection of high-quality agent skills for AI agents and assistants.",
   },
 };
 

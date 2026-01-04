@@ -3,8 +3,8 @@ import Link from 'next/link';
 import { getSkillById, getRelatedSkills, getCategoryById } from '@/lib/skills';
 import { skills } from '@/data/skills';
 import { CopyButton } from '@/components/CopyButton';
-import { DownloadButton } from '@/components/DownloadButton';
 import { FileTabs } from '@/components/FileTabs';
+import { InstallationGuide } from '@/components/InstallationGuide';
 import { SkillCard } from '@/components/SkillCard';
 import { Tag } from '@/components/Tag';
 import { Metadata } from 'next';
@@ -121,7 +121,6 @@ export default async function SkillPage({ params }: PageProps) {
                 <h2 className="text-lg font-medium text-white">SKILL.md</h2>
                 <div className="flex items-center gap-2">
                   <CopyButton text={skill.skillMd} />
-                  <DownloadButton content={skill.skillMd} filename={`${skill.id}-SKILL.md`} />
                 </div>
               </div>
               <div className="rounded-xl bg-[#0a0a0a] border border-[#27272a] overflow-hidden">
@@ -136,6 +135,18 @@ export default async function SkillPage({ params }: PageProps) {
               </div>
             </>
           )}
+        </div>
+      </section>
+
+      {/* Installation Guide */}
+      <section className="py-10 px-4 sm:px-6 lg:px-8 border-t border-[#27272a]">
+        <div className="mx-auto max-w-6xl">
+          <InstallationGuide
+            skillId={skill.id}
+            files={files}
+            singleFile={!hasMultipleFiles}
+            singleFileContent={!hasMultipleFiles ? skill.skillMd : undefined}
+          />
         </div>
       </section>
 

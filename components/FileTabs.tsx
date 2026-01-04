@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import { CopyButton } from './CopyButton';
-import { DownloadButton } from './DownloadButton';
+import { ZipDownloadButton } from './ZipDownloadButton';
 
 interface FileTab {
   name: string;
@@ -18,23 +18,14 @@ export function FileTabs({ files, skillId }: FileTabsProps) {
   const [activeIndex, setActiveIndex] = useState(0);
   const activeFile = files[activeIndex];
 
-  // Combine all files into a single download
-  const allFilesContent = files
-    .map((file) => `${'='.repeat(60)}\n# FILE: ${file.name}\n${'='.repeat(60)}\n\n${file.content}`)
-    .join('\n\n');
-
   return (
     <div>
       {/* Actions */}
       <div className="flex items-center justify-between mb-4">
         <h2 className="text-lg font-medium text-white">Files</h2>
         <div className="flex items-center gap-2">
-          <CopyButton text={activeFile.content} label="Copy" />
-          <CopyButton text={allFilesContent} label="Copy All" />
-          <DownloadButton
-            content={allFilesContent}
-            filename={`${skillId}.md`}
-          />
+          <CopyButton text={activeFile.content} />
+          <ZipDownloadButton files={files} skillId={skillId} />
         </div>
       </div>
 

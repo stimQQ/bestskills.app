@@ -4,6 +4,7 @@ import { getSkillById, getRelatedSkills, getCategoryById } from '@/lib/skills';
 import { skills } from '@/data/skills';
 import { CopyButton } from '@/components/CopyButton';
 import { DownloadButton } from '@/components/DownloadButton';
+import { FileTabs } from '@/components/FileTabs';
 import { SkillCard } from '@/components/SkillCard';
 import { Tag } from '@/components/Tag';
 import { Metadata } from 'next';
@@ -45,8 +46,11 @@ export default async function SkillPage({ params }: PageProps) {
   const category = await getCategoryById(skill.category);
   const relatedSkills = await getRelatedSkills(skill);
 
-  // 使用完整内容或摘要
-  const skillContent = skill.fullSkillMd || skill.skillMd;
+  // 构建文件列表
+  const hasMultipleFiles = skill.files && skill.files.length > 0;
+  const files = hasMultipleFiles
+    ? skill.files!
+    : [{ name: 'SKILL.md', content: skill.skillMd }];
 
   return (
     <div className="min-h-screen tech-bg">
@@ -105,29 +109,33 @@ export default async function SkillPage({ params }: PageProps) {
         </div>
       </section>
 
-      {/* SKILL.md Content */}
+      {/* Files Content */}
       <section className="py-10 px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-4xl">
-          {/* Actions */}
-          <div className="flex items-center justify-between mb-4">
-            <h2 className="text-lg font-medium text-white">SKILL.md</h2>
-            <div className="flex items-center gap-2">
-              <CopyButton text={skillContent} />
-              <DownloadButton content={skillContent} filename={`${skill.id}-SKILL.md`} />
-            </div>
-          </div>
-
-          {/* Content */}
-          <div className="relative rounded-xl bg-[#0a0a0a] border border-[#27272a] overflow-hidden">
-            <div className="absolute top-0 left-0 right-0 h-10 bg-[#18181b] border-b border-[#27272a] flex items-center px-4">
-              <span className="text-sm text-[#71717a]">SKILL.md</span>
-            </div>
-            <div className="pt-10 max-h-[600px] overflow-y-auto">
-              <pre className="p-4 text-sm text-[#e4e4e7] font-mono whitespace-pre-wrap leading-relaxed">
-                {skillContent}
-              </pre>
-            </div>
-          </div>
+          {hasMultipleFiles ? (
+            <FileTabs files={files} skillId={skill.id} />
+          ) : (
+            <>
+              {/* Single File View */}
+              <div className="flex items-center justify-between mb-4">
+                <h2 className="text-lg font-medium text-white">SKILL.md</h2>
+                <div className="flex items-center gap-2">
+                  <CopyButton text={skill.skillMd} />
+                  <DownloadButton content={skill.skillMd} filename={`${skill.id}-SKILL.md`} />
+                </div>
+              </div>
+              <div className="rounded-xl bg-[#0a0a0a] border border-[#27272a] overflow-hidden">
+                <div className="bg-[#18181b] border-b border-[#27272a] px-4 py-2.5">
+                  <span className="text-sm text-[#71717a]">SKILL.md</span>
+                </div>
+                <div className="max-h-[600px] overflow-y-auto">
+                  <pre className="p-4 text-sm text-[#e4e4e7] font-mono whitespace-pre-wrap leading-relaxed">
+                    {skill.skillMd}
+                  </pre>
+                </div>
+              </div>
+            </>
+          )}
         </div>
       </section>
 

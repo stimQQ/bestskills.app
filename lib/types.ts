@@ -16,10 +16,9 @@ export interface Category {
   color: string;
 }
 
-export interface SkillReference {
-  name: string;
-  description: string;
-  content: string;
+export interface SkillFile {
+  name: string;        // 文件名: "SKILL.md", "forms.md", "reference.md"
+  content: string;     // 文件内容
 }
 
 export interface Skill {
@@ -36,6 +35,5 @@ export interface Skill {
   useCase: string;
   howToUse: string;
   skillMd: string;           // 简短摘要 (用于卡片预览)
-  fullSkillMd?: string;      // 完整 SKILL.md 内容
-  references?: SkillReference[]; // 额外参考文档 (forms.md, reference.md 等)
+  files?: SkillFile[];       // 多文件支持: SKILL.md, forms.md, reference.md 等
 }

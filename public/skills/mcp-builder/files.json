@@ -1,0 +1,42 @@
+[
+  {
+    "name": "SKILL.md",
+    "path": "SKILL.md"
+  },
+  {
+    "name": "evaluation.md",
+    "path": "reference/evaluation.md"
+  },
+  {
+    "name": "mcp_best_practices.md",
+    "path": "reference/mcp_best_practices.md"
+  },
+  {
+    "name": "node_mcp_server.md",
+    "path": "reference/node_mcp_server.md"
+  },
+  {
+    "name": "python_mcp_server.md",
+    "path": "reference/python_mcp_server.md"
+  },
+  {
+    "name": "connections.py",
+    "path": "scripts/connections.py"
+  },
+  {
+    "name": "evaluation.py",
+    "path": "scripts/evaluation.py"
+  },
+  {
+    "name": "example_evaluation.xml",
+    "path": "scripts/example_evaluation.xml"
+  },
+  {
+    "name": "LICENSE.txt",
+    "path": "LICENSE.txt"
+  },
+  {
+    "name": "requirements.txt",
+    "path": "scripts/requirements.txt"
+  }
+]

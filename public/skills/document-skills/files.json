@@ -1,0 +1,498 @@
+[
+  {
+    "name": "SKILL.md",
+    "path": "xlsx/SKILL.md"
+  },
+  {
+    "name": "SKILL.md",
+    "path": "pptx/SKILL.md"
+  },
+  {
+    "name": "SKILL.md",
+    "path": "pdf/SKILL.md"
+  },
+  {
+    "name": "SKILL.md",
+    "path": "docx/SKILL.md"
+  },
+  {
+    "name": "docx-js.md",
+    "path": "docx/docx-js.md"
+  },
+  {
+    "name": "forms.md",
+    "path": "pdf/forms.md"
+  },
+  {
+    "name": "html2pptx.md",
+    "path": "pptx/html2pptx.md"
+  },
+  {
+    "name": "ooxml.md",
+    "path": "docx/ooxml.md"
+  },
+  {
+    "name": "ooxml.md",
+    "path": "pptx/ooxml.md"
+  },
+  {
+    "name": "reference.md",
+    "path": "pdf/reference.md"
+  },
+  {
+    "name": "__init__.py",
+    "path": "docx/ooxml/scripts/validation/__init__.py"
+  },
+  {
+    "name": "__init__.py",
+    "path": "docx/scripts/__init__.py"
+  },
+  {
+    "name": "__init__.py",
+    "path": "pptx/ooxml/scripts/validation/__init__.py"
+  },
+  {
+    "name": "base.py",
+    "path": "docx/ooxml/scripts/validation/base.py"
+  },
+  {
+    "name": "base.py",
+    "path": "pptx/ooxml/scripts/validation/base.py"
+  },
+  {
+    "name": "check_bounding_boxes_test.py",
+    "path": "pdf/scripts/check_bounding_boxes_test.py"
+  },
+  {
+    "name": "check_bounding_boxes.py",
+    "path": "pdf/scripts/check_bounding_boxes.py"
+  },
+  {
+    "name": "check_fillable_fields.py",
+    "path": "pdf/scripts/check_fillable_fields.py"
+  },
+  {
+    "name": "comments.xml",
+    "path": "docx/scripts/templates/comments.xml"
+  },
+  {
+    "name": "commentsExtended.xml",
+    "path": "docx/scripts/templates/commentsExtended.xml"
+  },
+  {
+    "name": "commentsExtensible.xml",
+    "path": "docx/scripts/templates/commentsExtensible.xml"
+  },
+  {
+    "name": "commentsIds.xml",
+    "path": "docx/scripts/templates/commentsIds.xml"
+  },
+  {
+    "name": "convert_pdf_to_images.py",
+    "path": "pdf/scripts/convert_pdf_to_images.py"
+  },
+  {
+    "name": "create_validation_image.py",
+    "path": "pdf/scripts/create_validation_image.py"
+  },
+  {
+    "name": "dml-chart.xsd",
+    "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/dml-chart.xsd"
+  },
+  {
+    "name": "dml-chart.xsd",
+    "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/dml-chart.xsd"
+  },
+  {
+    "name": "dml-chartDrawing.xsd",
+    "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd"
+  },
+  {
+    "name": "dml-chartDrawing.xsd",
+    "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd"
+  },
+  {
+    "name": "dml-diagram.xsd",
+    "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd"
+  },
+  {
+    "name": "dml-diagram.xsd",
+    "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd"
+  },
+  {
+    "name": "dml-lockedCanvas.xsd",
+    "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd"
+  },
+  {
+    "name": "dml-lockedCanvas.xsd",
+    "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd"
+  },
+  {
+    "name": "dml-picture.xsd",
+    "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/dml-picture.xsd"
+  },
+  {
+    "name": "dml-picture.xsd",
+    "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/dml-picture.xsd"
+  },
+  {
+    "name": "dml-spreadsheetDrawing.xsd",
+    "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd"
+  },
+  {
+    "name": "dml-spreadsheetDrawing.xsd",
+    "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd"
+  },
+  {
+    "name": "dml-wordprocessingDrawing.xsd",
+    "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd"
+  },
+  {
+    "name": "dml-wordprocessingDrawing.xsd",
+    "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd"
+  },
+  {
+    "name": "document.py",
+    "path": "docx/scripts/document.py"
+  },
+  {
+    "name": "docx.py",
+    "path": "docx/ooxml/scripts/validation/docx.py"
+  },
+  {
+    "name": "docx.py",
+    "path": "pptx/ooxml/scripts/validation/docx.py"
+  },
+  {
+    "name": "extract_form_field_info.py",
+    "path": "pdf/scripts/extract_form_field_info.py"
+  },
+  {
+    "name": "fill_fillable_fields.py",
+    "path": "pdf/scripts/fill_fillable_fields.py"
+  },
+  {
+    "name": "fill_pdf_form_with_annotations.py",
+    "path": "pdf/scripts/fill_pdf_form_with_annotations.py"
+  },
+  {
+    "name": "html2pptx.js",
+    "path": "pptx/scripts/html2pptx.js"
+  },
+  {
+    "name": "inventory.py",
+    "path": "pptx/scripts/inventory.py"
+  },
+  {
+    "name": "LICENSE.txt",
+    "path": "docx/LICENSE.txt"
+  },
+  {
+    "name": "LICENSE.txt",
+    "path": "pdf/LICENSE.txt"
+  },
+  {
+    "name": "LICENSE.txt",
+    "path": "pptx/LICENSE.txt"
+  },
+  {
+    "name": "LICENSE.txt",
+    "path": "xlsx/LICENSE.txt"
+  },
+  {
+    "name": "mc.xsd",
+    "path": "docx/ooxml/schemas/mce/mc.xsd"
+  },
+  {
+    "name": "mc.xsd",
+    "path": "pptx/ooxml/schemas/mce/mc.xsd"
+  },
+  {
+    "name": "opc-contentTypes.xsd",
+    "path": "docx/ooxml/schemas/ecma/fouth-edition/opc-contentTypes.xsd"
+  },
+  {
+    "name": "opc-contentTypes.xsd",
+    "path": "pptx/ooxml/schemas/ecma/fouth-edition/opc-contentTypes.xsd"
+  },
+  {
+    "name": "opc-coreProperties.xsd",
+    "path": "docx/ooxml/schemas/ecma/fouth-edition/opc-coreProperties.xsd"
+  },
+  {
+    "name": "opc-coreProperties.xsd",
+    "path": "pptx/ooxml/schemas/ecma/fouth-edition/opc-coreProperties.xsd"
+  },
+  {
+    "name": "opc-digSig.xsd",
+    "path": "docx/ooxml/schemas/ecma/fouth-edition/opc-digSig.xsd"
+  },
+  {
+    "name": "opc-digSig.xsd",
+    "path": "pptx/ooxml/schemas/ecma/fouth-edition/opc-digSig.xsd"
+  },
+  {
+    "name": "opc-relationships.xsd",
+    "path": "docx/ooxml/schemas/ecma/fouth-edition/opc-relationships.xsd"
+  },
+  {
+    "name": "opc-relationships.xsd",
+    "path": "pptx/ooxml/schemas/ecma/fouth-edition/opc-relationships.xsd"
+  },
+  {
+    "name": "pack.py",
+    "path": "docx/ooxml/scripts/pack.py"
+  },
+  {
+    "name": "pack.py",
+    "path": "pptx/ooxml/scripts/pack.py"
+  },
+  {
+    "name": "people.xml",
+    "path": "docx/scripts/templates/people.xml"
+  },
+  {
+    "name": "pml.xsd",
+    "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/pml.xsd"
+  },
+  {
+    "name": "pml.xsd",
+    "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/pml.xsd"
+  },
+  {
+    "name": "pptx.py",
+    "path": "docx/ooxml/scripts/validation/pptx.py"
+  },
+  {
+    "name": "pptx.py",
+    "path": "pptx/ooxml/scripts/validation/pptx.py"
+  },
+  {
+    "name": "rearrange.py",
+    "path": "pptx/scripts/rearrange.py"
+  },
+  {
+    "name": "recalc.py",
+    "path": "xlsx/recalc.py"
+  },
+  {
+    "name": "redlining.py",
+    "path": "docx/ooxml/scripts/validation/redlining.py"
+  },
+  {
+    "name": "redlining.py",
+    "path": "pptx/ooxml/scripts/validation/redlining.py"
+  },
+  {
+    "name": "replace.py",
+    "path": "pptx/scripts/replace.py"
+  },
+  {
+    "name": "shared-additionalCharacteristics.xsd",
+    "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd"
+  },
+  {
+    "name": "shared-additionalCharacteristics.xsd",
+    "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd"
+  },
+  {
+    "name": "shared-bibliography.xsd",
+    "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd"
+  },
+  {
+    "name": "shared-bibliography.xsd",
+    "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd"
+  },
+  {
+    "name": "shared-commonSimpleTypes.xsd",
+    "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd"
+  },
+  {
+    "name": "shared-commonSimpleTypes.xsd",
+    "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd"
+  },
+  {
+    "name": "shared-customXmlDataProperties.xsd",
+    "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd"
+  },
+  {
+    "name": "shared-customXmlDataProperties.xsd",
+    "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd"
+  },
+  {
+    "name": "shared-customXmlSchemaProperties.xsd",
+    "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd"
+  },
+  {
+    "name": "shared-customXmlSchemaProperties.xsd",
+    "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd"
+  },
+  {
+    "name": "shared-documentPropertiesCustom.xsd",
+    "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd"
+  },
+  {
+    "name": "shared-documentPropertiesCustom.xsd",
+    "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd"
+  },
+  {
+    "name": "shared-documentPropertiesExtended.xsd",
+    "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd"
+  },
+  {
+    "name": "shared-documentPropertiesExtended.xsd",
+    "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd"
+  },
+  {
+    "name": "shared-documentPropertiesVariantTypes.xsd",
+    "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd"
+  },
+  {
+    "name": "shared-documentPropertiesVariantTypes.xsd",
+    "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd"
+  },
+  {
+    "name": "shared-math.xsd",
+    "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/shared-math.xsd"
+  },
+  {
+    "name": "shared-math.xsd",
+    "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/shared-math.xsd"
+  },
+  {
+    "name": "shared-relationshipReference.xsd",
+    "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd"
+  },
+  {
+    "name": "shared-relationshipReference.xsd",
+    "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd"
+  },
+  {
+    "name": "thumbnail.py",
+    "path": "pptx/scripts/thumbnail.py"
+  },
+  {
+    "name": "unpack.py",
+    "path": "docx/ooxml/scripts/unpack.py"
+  },
+  {
+    "name": "unpack.py",
+    "path": "pptx/ooxml/scripts/unpack.py"
+  },
+  {
+    "name": "utilities.py",
+    "path": "docx/scripts/utilities.py"
+  },
+  {
+    "name": "validate.py",
+    "path": "docx/ooxml/scripts/validate.py"
+  },
+  {
+    "name": "validate.py",
+    "path": "pptx/ooxml/scripts/validate.py"
+  },
+  {
+    "name": "vml-main.xsd",
+    "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/vml-main.xsd"
+  },
+  {
+    "name": "vml-main.xsd",
+    "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/vml-main.xsd"
+  },
+  {
+    "name": "vml-officeDrawing.xsd",
+    "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd"
+  },
+  {
+    "name": "vml-officeDrawing.xsd",
+    "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd"
+  },
+  {
+    "name": "vml-presentationDrawing.xsd",
+    "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd"
+  },
+  {
+    "name": "vml-presentationDrawing.xsd",
+    "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd"
+  },
+  {
+    "name": "vml-spreadsheetDrawing.xsd",
+    "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd"
+  },
+  {
+    "name": "vml-spreadsheetDrawing.xsd",
+    "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd"
+  },
+  {
+    "name": "vml-wordprocessingDrawing.xsd",
+    "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd"
+  },
+  {
+    "name": "vml-wordprocessingDrawing.xsd",
+    "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd"
+  },
+  {
+    "name": "wml-2010.xsd",
+    "path": "docx/ooxml/schemas/microsoft/wml-2010.xsd"
+  },
+  {
+    "name": "wml-2010.xsd",
+    "path": "pptx/ooxml/schemas/microsoft/wml-2010.xsd"
+  },
+  {
+    "name": "wml-2012.xsd",
+    "path": "docx/ooxml/schemas/microsoft/wml-2012.xsd"
+  },
+  {
+    "name": "wml-2012.xsd",
+    "path": "pptx/ooxml/schemas/microsoft/wml-2012.xsd"
+  },
+  {
+    "name": "wml-2018.xsd",
+    "path": "docx/ooxml/schemas/microsoft/wml-2018.xsd"
+  },
+  {
+    "name": "wml-2018.xsd",
+    "path": "pptx/ooxml/schemas/microsoft/wml-2018.xsd"
+  },
+  {
+    "name": "wml-cex-2018.xsd",
+    "path": "docx/ooxml/schemas/microsoft/wml-cex-2018.xsd"
+  },
+  {
+    "name": "wml-cex-2018.xsd",
+    "path": "pptx/ooxml/schemas/microsoft/wml-cex-2018.xsd"
+  },
+  {
+    "name": "wml-cid-2016.xsd",
+    "path": "docx/ooxml/schemas/microsoft/wml-cid-2016.xsd"
+  },
+  {
+    "name": "wml-cid-2016.xsd",
+    "path": "pptx/ooxml/schemas/microsoft/wml-cid-2016.xsd"
+  },
+  {
+    "name": "wml-sdtdatahash-2020.xsd",
+    "path": "docx/ooxml/schemas/microsoft/wml-sdtdatahash-2020.xsd"
+  },
+  {
+    "name": "wml-sdtdatahash-2020.xsd",
+    "path": "pptx/ooxml/schemas/microsoft/wml-sdtdatahash-2020.xsd"
+  },
+  {
+    "name": "wml-symex-2015.xsd",
+    "path": "docx/ooxml/schemas/microsoft/wml-symex-2015.xsd"
+  },
+  {
+    "name": "wml-symex-2015.xsd",
+    "path": "pptx/ooxml/schemas/microsoft/wml-symex-2015.xsd"
+  },
+  {
+    "name": "xml.xsd",
+    "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/xml.xsd"
+  },
+  {
+    "name": "xml.xsd",
+    "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/xml.xsd"
+  }
+]

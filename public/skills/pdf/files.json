@@ -1,0 +1,50 @@
+[
+  {
+    "name": "SKILL.md",
+    "path": "SKILL.md"
+  },
+  {
+    "name": "forms.md",
+    "path": "forms.md"
+  },
+  {
+    "name": "reference.md",
+    "path": "reference.md"
+  },
+  {
+    "name": "check_bounding_boxes_test.py",
+    "path": "scripts/check_bounding_boxes_test.py"
+  },
+  {
+    "name": "check_bounding_boxes.py",
+    "path": "scripts/check_bounding_boxes.py"
+  },
+  {
+    "name": "check_fillable_fields.py",
+    "path": "scripts/check_fillable_fields.py"
+  },
+  {
+    "name": "convert_pdf_to_images.py",
+    "path": "scripts/convert_pdf_to_images.py"
+  },
+  {
+    "name": "create_validation_image.py",
+    "path": "scripts/create_validation_image.py"
+  },
+  {
+    "name": "extract_form_field_info.py",
+    "path": "scripts/extract_form_field_info.py"
+  },
+  {
+    "name": "fill_fillable_fields.py",
+    "path": "scripts/fill_fillable_fields.py"
+  },
+  {
+    "name": "fill_pdf_form_with_annotations.py",
+    "path": "scripts/fill_pdf_form_with_annotations.py"
+  },
+  {
+    "name": "LICENSE.txt",
+    "path": "LICENSE.txt"
+  }
+]

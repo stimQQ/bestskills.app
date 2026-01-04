@@ -1,0 +1,26 @@
+[
+  {
+    "name": "SKILL.md",
+    "path": "SKILL.md"
+  },
+  {
+    "name": "console_logging.py",
+    "path": "examples/console_logging.py"
+  },
+  {
+    "name": "element_discovery.py",
+    "path": "examples/element_discovery.py"
+  },
+  {
+    "name": "LICENSE.txt",
+    "path": "LICENSE.txt"
+  },
+  {
+    "name": "static_html_automation.py",
+    "path": "examples/static_html_automation.py"
+  },
+  {
+    "name": "with_server.py",
+    "path": "scripts/with_server.py"
+  }
+]

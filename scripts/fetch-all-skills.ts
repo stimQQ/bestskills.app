@@ -34,10 +34,13 @@ interface RepoConfig {
   skillsPath: string;       // path to skills folder
   branch: string;
   excludeFolders?: string[];
+  singleSkill?: boolean;    // true if repo contains a single skill at root/skillsPath
+  skillId?: string;         // custom skill ID for single-skill repos
 }
 
 // All source repos to fetch from
 const SKILL_REPOS: RepoConfig[] = [
+  // Official Anthropic skills
   {
     owner: 'anthropics',
     repo: 'skills',
@@ -45,12 +48,109 @@ const SKILL_REPOS: RepoConfig[] = [
     branch: 'main',
     excludeFolders: [],
   },
+  // ComposioHQ community skills
   {
     owner: 'ComposioHQ',
     repo: 'awesome-claude-skills',
-    skillsPath: '',  // skills are at root level
-    branch: 'master', // uses master branch
+    skillsPath: '',
+    branch: 'master',
     excludeFolders: ['.claude-plugin', '.github', 'template-skill', 'skill-share'],
+  },
+  // obra/superpowers - many development skills
+  {
+    owner: 'obra',
+    repo: 'superpowers',
+    skillsPath: 'skills',
+    branch: 'main',
+    excludeFolders: [],
+  },
+  // zxkane AWS skills
+  {
+    owner: 'zxkane',
+    repo: 'aws-skills',
+    skillsPath: 'skills',
+    branch: 'main',
+    excludeFolders: [],
+  },
+  // fvadicamo dev-agent-skills (Git/GitHub workflow)
+  {
+    owner: 'fvadicamo',
+    repo: 'dev-agent-skills',
+    skillsPath: 'skills',
+    branch: 'main',
+    excludeFolders: [],
+  },
+  // sanjay3290 AI skills (PostgreSQL)
+  {
+    owner: 'sanjay3290',
+    repo: 'ai-skills',
+    skillsPath: 'skills',
+    branch: 'main',
+    excludeFolders: [],
+  },
+  // Single-skill repos (skill at root level)
+  {
+    owner: 'lackeyjb',
+    repo: 'playwright-skill',
+    skillsPath: '',
+    branch: 'main',
+    excludeFolders: ['.github'],
+    singleSkill: true,
+    skillId: 'playwright',
+  },
+  {
+    owner: 'PleasePrompto',
+    repo: 'notebooklm-skill',
+    skillsPath: '',
+    branch: 'main',
+    excludeFolders: ['.github'],
+    singleSkill: true,
+    skillId: 'notebooklm',
+  },
+  {
+    owner: 'conorluddy',
+    repo: 'ios-simulator-skill',
+    skillsPath: '',
+    branch: 'main',
+    excludeFolders: ['.github'],
+    singleSkill: true,
+    skillId: 'ios-simulator',
+  },
+  {
+    owner: 'jthack',
+    repo: 'ffuf_claude_skill',
+    skillsPath: '',
+    branch: 'main',
+    excludeFolders: ['.github'],
+    singleSkill: true,
+    skillId: 'ffuf',
+  },
+  {
+    owner: 'scarletkc',
+    repo: 'vexor',
+    skillsPath: 'skill',
+    branch: 'main',
+    excludeFolders: [],
+    singleSkill: true,
+    skillId: 'vexor',
+  },
+  {
+    owner: 'wrsmith108',
+    repo: 'linear-claude-skill',
+    skillsPath: '',
+    branch: 'main',
+    excludeFolders: ['.github', 'src', 'scripts'],
+    singleSkill: true,
+    skillId: 'linear',
+  },
+  {
+    owner: 'omkamal',
+    repo: 'pypict-claude-skill',
+    skillsPath: '',
+    branch: 'main',
+    excludeFolders: ['.github'],
+    singleSkill: true,
+    skillId: 'pypict',
   },
 ];
 
@@ -276,6 +376,59 @@ async function getSkillsList(config: RepoConfig): Promise<string[]> {
   return skills;
 }
 
+async function fetchSingleSkillRepo(config: RepoConfig): Promise<FetchedSkill | null> {
+  const skillId = config.skillId || config.repo.replace(/-skill$/, '');
+  const skillPath = config.skillsPath || '';
+
+  console.log(`  Fetching single skill: ${skillId}`);
+
+  try {
+    const files = await fetchDirectoryContents(
+      config.owner,
+      config.repo,
+      config.branch,
+      skillPath
+    );
+
+    // Filter out excluded folders and non-skill files
+    const filteredFiles = files.filter(f => {
+      const pathParts = f.path.split('/');
+      return !pathParts.some(part => config.excludeFolders?.includes(part));
+    });
+
+    if (filteredFiles.length === 0) {
+      console.log(`    No files found`);
+      return null;
+    }
+
+    // Extract metadata from SKILL.md
+    const skillMd = filteredFiles.find(f => f.name === 'SKILL.md');
+    const metadata = skillMd ? parseFrontmatter(skillMd.content) : {};
+
+    // Sort files
+    filteredFiles.sort((a, b) => {
+      if (a.name === 'SKILL.md') return -1;
+      if (b.name === 'SKILL.md') return 1;
+      if (a.type === 'md' && b.type !== 'md') return -1;
+      if (a.type !== 'md' && b.type === 'md') return 1;
+      return a.name.localeCompare(b.name);
+    });
+
+    const mdFiles = filteredFiles.filter(f => f.type === 'md');
+    console.log(`    Found ${filteredFiles.length} files (${mdFiles.length} .md)`);
+
+    return {
+      id: skillId,
+      source: `${config.owner}/${config.repo}`,
+      files: filteredFiles,
+      ...metadata,
+    };
+  } catch (error) {
+    console.warn(`    Error: ${(error as Error).message}`);
+    return null;
+  }
+}
+
 async function fetchAllSkills(): Promise<FetchedSkill[]> {
   const allSkills: FetchedSkill[] = [];
   const seenIds = new Set<string>();
@@ -285,6 +438,24 @@ async function fetchAllSkills(): Promise<FetchedSkill[]> {
   for (const config of SKILL_REPOS) {
     console.log(`\n=== ${config.owner}/${config.repo} ===`);
 
+    // Handle single-skill repos differently
+    if (config.singleSkill) {
+      const skillId = config.skillId || config.repo;
+      if (seenIds.has(skillId)) {
+        console.log(`  Skipping ${skillId} (duplicate)`);
+        continue;
+      }
+
+      const skill = await fetchSingleSkillRepo(config);
+      if (skill && skill.files.length > 0) {
+        allSkills.push(skill);
+        seenIds.add(skill.id);
+      }
+      await sleep(500);
+      continue;
+    }
+
+    // Multi-skill repos
     const skillIds = await getSkillsList(config);
     console.log(`Found ${skillIds.length} potential skills\n`);
 

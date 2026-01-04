@@ -1,0 +1,11 @@
+{
+  "id": "competitive-ads-extractor",
+  "name": "Competitive Ads Extractor",
+  "description": "Extracts and analyzes competitors",
+  "source": "ComposioHQ/awesome-claude-skills",
+  "category": "research",
+  "tags": [
+    "skill"
+  ],
+  "fileCount": 1
+}

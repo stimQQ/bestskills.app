@@ -1,0 +1,22 @@
+[
+  {
+    "name": "SKILL.md",
+    "path": "SKILL.md"
+  },
+  {
+    "name": "bundle-artifact.sh",
+    "path": "scripts/bundle-artifact.sh"
+  },
+  {
+    "name": "init-artifact.sh",
+    "path": "scripts/init-artifact.sh"
+  },
+  {
+    "name": "LICENSE.txt",
+    "path": "LICENSE.txt"
+  },
+  {
+    "name": "shadcn-components.tar.gz",
+    "path": "scripts/shadcn-components.tar.gz"
+  }
+]

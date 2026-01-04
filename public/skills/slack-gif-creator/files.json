@@ -1,0 +1,30 @@
+[
+  {
+    "name": "SKILL.md",
+    "path": "SKILL.md"
+  },
+  {
+    "name": "easing.py",
+    "path": "core/easing.py"
+  },
+  {
+    "name": "frame_composer.py",
+    "path": "core/frame_composer.py"
+  },
+  {
+    "name": "gif_builder.py",
+    "path": "core/gif_builder.py"
+  },
+  {
+    "name": "LICENSE.txt",
+    "path": "LICENSE.txt"
+  },
+  {
+    "name": "requirements.txt",
+    "path": "requirements.txt"
+  },
+  {
+    "name": "validators.py",
+    "path": "core/validators.py"
+  }
+]

@@ -9,6 +9,7 @@
     "lint": "eslint",
     "fetch-skills": "npx tsx scripts/fetch-skills.ts",
     "fetch-all-skills": "npx tsx scripts/fetch-all-skills.ts",
+    "fetch-to-public": "npx tsx scripts/fetch-to-public.ts",
     "update-skills": "npm run fetch-skills && npx tsx scripts/merge-skills.ts"
   },
   "dependencies": {

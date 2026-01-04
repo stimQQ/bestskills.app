@@ -1,0 +1,30 @@
+[
+  {
+    "name": "SKILL.md",
+    "path": "SKILL.md"
+  },
+  {
+    "name": "output-patterns.md",
+    "path": "references/output-patterns.md"
+  },
+  {
+    "name": "workflows.md",
+    "path": "references/workflows.md"
+  },
+  {
+    "name": "init_skill.py",
+    "path": "scripts/init_skill.py"
+  },
+  {
+    "name": "LICENSE.txt",
+    "path": "LICENSE.txt"
+  },
+  {
+    "name": "package_skill.py",
+    "path": "scripts/package_skill.py"
+  },
+  {
+    "name": "quick_validate.py",
+    "path": "scripts/quick_validate.py"
+  }
+]

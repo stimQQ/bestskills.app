@@ -1,158 +1,150 @@
 import { categories } from '@/data/categories';
 import { Skill, Category, CategoryId, SkillFile } from '@/lib/types';
-import { aggregatedSkills, skillIds } from '@/data/aggregated-skills';
+import * as fs from 'fs';
+import * as path from 'path';
 
-// Auto-categorization based on skill ID and description
-function categorizeSkill(id: string, description?: string): CategoryId {
-  const text = `${id} ${description || ''}`.toLowerCase();
-
-  // Document related
-  if (text.includes('pdf') || text.includes('docx') || text.includes('document') || text.includes('doc-')) {
-    return 'documents';
-  }
-
-  // Presentations
-  if (text.includes('pptx') || text.includes('presentation') || text.includes('slide')) {
-    return 'presentations';
-  }
-
-  // Data
-  if (text.includes('xlsx') || text.includes('excel') || text.includes('spreadsheet') ||
-      text.includes('csv') || text.includes('data') || text.includes('analysis')) {
-    return 'data';
-  }
-
-  // Design
-  if (text.includes('design') || text.includes('frontend') || text.includes('canvas') ||
-      text.includes('art') || text.includes('theme') || text.includes('brand') ||
-      text.includes('ui') || text.includes('ux') || text.includes('artifact') ||
-      text.includes('web-artifact') || text.includes('image')) {
-    return 'design';
-  }
-
-  // Coding
-  if (text.includes('mcp') || text.includes('code') || text.includes('skill-creator') ||
-      text.includes('webapp') || text.includes('testing') || text.includes('developer') ||
-      text.includes('changelog')) {
-    return 'coding';
-  }
-
-  // Communication
-  if (text.includes('slack') || text.includes('email') || text.includes('comms') ||
-      text.includes('communication') || text.includes('meeting') || text.includes('internal-comms')) {
-    return 'communication';
-  }
-
-  // Automation
-  if (text.includes('automation') || text.includes('file-organizer') || text.includes('invoice') ||
-      text.includes('organizer') || text.includes('raffle') || text.includes('video-downloader')) {
-    return 'automation';
-  }
-
-  // Research
-  if (text.includes('research') || text.includes('competitive') || text.includes('lead') ||
-      text.includes('content') || text.includes('domain') || text.includes('brainstorm')) {
-    return 'research';
-  }
-
-  // Default to coding
-  return 'coding';
+// Skills index type from public/skills/index.json
+interface SkillIndex {
+  updatedAt: string;
+  totalSkills: number;
+  skills: SkillMetadata[];
 }
 
-// Extract tags from skill ID and description
-function extractTags(id: string, description?: string): string[] {
-  const tags: string[] = [];
-  const text = `${id} ${description || ''}`.toLowerCase();
-
-  if (text.includes('pdf')) tags.push('pdf');
-  if (text.includes('docx') || text.includes('document')) tags.push('document');
-  if (text.includes('pptx') || text.includes('presentation')) tags.push('presentation');
-  if (text.includes('xlsx') || text.includes('excel')) tags.push('excel');
-  if (text.includes('design')) tags.push('design');
-  if (text.includes('frontend')) tags.push('frontend');
-  if (text.includes('mcp')) tags.push('mcp');
-  if (text.includes('automation')) tags.push('automation');
-  if (text.includes('slack')) tags.push('slack');
-  if (text.includes('gif')) tags.push('gif');
-  if (text.includes('art')) tags.push('art');
-  if (text.includes('generative')) tags.push('generative');
-  if (text.includes('testing')) tags.push('testing');
-  if (text.includes('video')) tags.push('video');
-  if (text.includes('image')) tags.push('image');
-  if (text.includes('research')) tags.push('research');
-  if (text.includes('analysis')) tags.push('analysis');
-
-  return tags.length > 0 ? tags : ['skill'];
+interface SkillMetadata {
+  id: string;
+  name: string;
+  description: string;
+  source: string;
+  license?: string;
+  category: string;
+  tags: string[];
+  fileCount: number;
 }
 
-// Format ID to display name
-function formatName(name?: string, id?: string): string {
-  const source = name || id || '';
-  return source
-    .split('-')
-    .map(word => word.charAt(0).toUpperCase() + word.slice(1))
-    .join(' ');
+// Cache for loaded skills
+let skillsCache: Skill[] | null = null;
+let skillsByIdCache: Map<string, Skill> | null = null;
+
+// Load skills index from public directory
+function loadSkillsIndex(): SkillMetadata[] {
+  try {
+    const indexPath = path.join(process.cwd(), 'public', 'skills', 'index.json');
+    if (fs.existsSync(indexPath)) {
+      const indexData = JSON.parse(fs.readFileSync(indexPath, 'utf-8')) as SkillIndex;
+      return indexData.skills;
+    }
+  } catch (error) {
+    console.warn('Failed to load skills index:', error);
+  }
+  return [];
 }
 
-// Convert aggregated skill to Skill type
-function convertToSkill(id: string, data: typeof aggregatedSkills[string]): Skill {
-  const category = categorizeSkill(id, data.description);
-  const tags = extractTags(id, data.description);
-
-  // Get author from source
-  const [owner] = data.source.split('/');
+// Convert metadata to Skill type (without files - loaded on demand)
+function metadataToSkill(metadata: SkillMetadata): Skill {
+  const [owner] = metadata.source.split('/');
   const isOfficial = owner === 'anthropics';
 
-  // Get SKILL.md content for preview
-  const skillMdFile = data.files.find(f => f.name === 'SKILL.md');
-  const skillMdContent = skillMdFile?.content || '';
-
-  // Extract first paragraph for summary (after frontmatter)
-  const contentWithoutFrontmatter = skillMdContent.replace(/^---[\s\S]*?---\n*/, '');
-  const firstParagraph = contentWithoutFrontmatter.split('\n\n')[0]?.trim() || '';
-  const summary = firstParagraph.slice(0, 200) + (firstParagraph.length > 200 ? '...' : '');
-
-  // Convert files to SkillFile format
-  const files: SkillFile[] = data.files.map(f => ({
-    name: f.name,
-    content: f.content,
-  }));
-
   return {
-    id,
-    name: formatName(data.name, id),
-    description: data.description || `${formatName(data.name, id)} skill for Claude`,
-    category,
-    tags,
+    id: metadata.id,
+    name: metadata.name,
+    description: metadata.description,
+    category: metadata.category as CategoryId,
+    tags: metadata.tags,
     author: isOfficial ? 'Anthropic' : owner,
-    repo: `https://github.com/${data.source}`,
+    repo: `https://github.com/${metadata.source}`,
     featured: isOfficial,
     official: isOfficial,
-    license: data.license,
-    useCase: data.description || `Use ${formatName(data.name, id)} to enhance your workflow`,
-    howToUse: `Invoke with /${id} or mention "${formatName(data.name, id)}" in your prompt`,
-    skillMd: summary,
-    files,
+    license: metadata.license,
+    useCase: metadata.description,
+    howToUse: `Invoke with /${metadata.id} or mention "${metadata.name}" in your prompt`,
+    skillMd: '', // Will be loaded on demand
+    files: [], // Will be loaded on demand
     platforms: ['claude-code', 'claude-ai', 'api'],
   };
 }
 
-// Build skills array from aggregated data
-const skills: Skill[] = skillIds.map(id => convertToSkill(id, aggregatedSkills[id]));
+// Load all skills (metadata only, files loaded on demand)
+function loadAllSkills(): Skill[] {
+  if (skillsCache) return skillsCache;
+
+  const metadataList = loadSkillsIndex();
+  skillsCache = metadataList.map(metadataToSkill);
+  return skillsCache;
+}
+
+// Load skill files from public directory
+function loadSkillFiles(skillId: string): SkillFile[] {
+  const files: SkillFile[] = [];
+
+  try {
+    const skillDir = path.join(process.cwd(), 'public', 'skills', skillId);
+    const filesListPath = path.join(skillDir, 'files.json');
+
+    if (fs.existsSync(filesListPath)) {
+      const filesList = JSON.parse(fs.readFileSync(filesListPath, 'utf-8')) as Array<{ name: string; path: string }>;
+
+      for (const fileInfo of filesList) {
+        const filePath = path.join(skillDir, 'files', fileInfo.path);
+        if (fs.existsSync(filePath)) {
+          const content = fs.readFileSync(filePath, 'utf-8');
+          files.push({
+            name: fileInfo.name,
+            content,
+          });
+        }
+      }
+    }
+  } catch (error) {
+    console.warn(`Failed to load files for skill ${skillId}:`, error);
+  }
+
+  return files;
+}
+
+// Get skill with files loaded
+function getSkillWithFiles(skill: Skill): Skill {
+  if (skill.files && skill.files.length > 0) {
+    return skill;
+  }
+
+  const files = loadSkillFiles(skill.id);
+
+  // Extract summary from SKILL.md
+  const skillMdFile = files.find(f => f.name === 'SKILL.md');
+  let skillMd = '';
+  if (skillMdFile) {
+    const contentWithoutFrontmatter = skillMdFile.content.replace(/^---[\s\S]*?---\n*/, '');
+    const firstParagraph = contentWithoutFrontmatter.split('\n\n')[0]?.trim() || '';
+    skillMd = firstParagraph.slice(0, 200) + (firstParagraph.length > 200 ? '...' : '');
+  }
+
+  return {
+    ...skill,
+    files,
+    skillMd,
+  };
+}
 
 export async function getAllSkills(): Promise<Skill[]> {
-  return skills;
+  return loadAllSkills();
 }
 
 export async function getSkillById(id: string): Promise<Skill | null> {
-  return skills.find((skill) => skill.id === id) || null;
+  const skills = loadAllSkills();
+  const skill = skills.find((s) => s.id === id);
+  if (!skill) return null;
+
+  // Load files for detail page
+  return getSkillWithFiles(skill);
 }
 
 export async function getSkillsByCategory(categoryId: CategoryId): Promise<Skill[]> {
+  const skills = loadAllSkills();
   return skills.filter((skill) => skill.category === categoryId);
 }
 
 export async function getFeaturedSkills(): Promise<Skill[]> {
+  const skills = loadAllSkills();
   return skills.filter((skill) => skill.featured);
 }
 
@@ -165,12 +157,14 @@ export async function getCategoryById(id: string): Promise<Category | null> {
 }
 
 export async function getRelatedSkills(skill: Skill, limit = 3): Promise<Skill[]> {
+  const skills = loadAllSkills();
   return skills
     .filter((s) => s.id !== skill.id && s.category === skill.category)
     .slice(0, limit);
 }
 
 export async function getSkillCount(): Promise<number> {
+  const skills = loadAllSkills();
   return skills.length;
 }
 
@@ -179,5 +173,12 @@ export async function getCategoryCount(): Promise<number> {
 }
 
 export function getSkillCountByCategory(categoryId: CategoryId): number {
+  const skills = loadAllSkills();
   return skills.filter((skill) => skill.category === categoryId).length;
+}
+
+// Get all skill IDs for static generation
+export function getAllSkillIds(): string[] {
+  const skills = loadAllSkills();
+  return skills.map(s => s.id);
 }

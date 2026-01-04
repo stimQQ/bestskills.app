@@ -984,29 +984,556 @@ def extract_text_with_ocr(pdf_path):
     repo: 'https://github.com/anthropics/skills/tree/main/skills/docx',
     featured: true,
     official: true,
+    license: 'Proprietary',
     useCase: 'Use when creating Word documents, editing existing .docx files, implementing tracked changes (redlining), or accessing document metadata and comments.',
     howToUse: '1. Convert to markdown via pandoc for reading\n2. Use docx-js (TypeScript) for creating new documents\n3. Use Python Document library for editing\n4. Unpack/pack OOXML for advanced manipulation',
-    skillMd: `# DOCX Skill
+    skillMd: `# DOCX Creation, Editing, and Analysis
 
-Create, edit, and analyze Word documents through multiple workflows.
+Comprehensive document creation, editing, and analysis with support for tracked changes, comments, formatting preservation, and text extraction.
 
-## Core Capabilities
+## Core Workflows
 - **Reading**: Convert to markdown via pandoc, or access raw XML
 - **Creating**: Use docx-js with Document, Paragraph, TextRun components
 - **Editing**: Python Document library for OOXML manipulation
 - **Redlining**: Tracked changes with systematic batch editing
 
-## Key Commands
-\`\`\`bash
-# Unpack for editing
-python ooxml/scripts/unpack.py <file.docx> <directory>
+## Additional Files
+- **docx-js.md**: JavaScript/TypeScript document creation guide
+- **ooxml.md**: Office Open XML technical reference`,
+    files: [
+      {
+        name: 'SKILL.md',
+        content: `---
+name: docx
+description: "Comprehensive document creation, editing, and analysis with support for tracked changes, comments, formatting preservation, and text extraction. When Claude needs to work with professional documents (.docx files) for: (1) Creating new documents, (2) Modifying or editing content, (3) Working with tracked changes, (4) Adding comments, or any other document tasks"
+license: Proprietary. LICENSE.txt has complete terms
+---
 
-# Repack after changes
-python ooxml/scripts/pack.py <directory> <output.docx>
+# DOCX creation, editing, and analysis
+
+## Overview
+
+A user may ask you to create, edit, or analyze the contents of a .docx file. A .docx file is essentially a ZIP archive containing XML files and other resources that you can read or edit. You have different tools and workflows available for different tasks.
+
+## Workflow Decision Tree
+
+### Reading/Analyzing Content
+Use "Text extraction" or "Raw XML access" sections below
+
+### Creating New Document
+Use "Creating a new Word document" workflow
+
+### Editing Existing Document
+- **Your own document + simple changes**
+  Use "Basic OOXML editing" workflow
+
+- **Someone else's document**
+  Use **"Redlining workflow"** (recommended default)
+
+- **Legal, academic, business, or government docs**
+  Use **"Redlining workflow"** (required)
+
+## Reading and analyzing content
+
+### Text extraction
+If you just need to read the text contents of a document, you should convert the document to markdown using pandoc. Pandoc provides excellent support for preserving document structure and can show tracked changes:
+
+\`\`\`bash
+# Convert document to markdown with tracked changes
+pandoc --track-changes=all path-to-file.docx -o output.md
+# Options: --track-changes=accept/reject/all
 \`\`\`
 
-## Important
-Read reference docs (ooxml.md ~600 lines) before major operations.`,
+### Raw XML access
+You need raw XML access for: comments, complex formatting, document structure, embedded media, and metadata. For any of these features, you'll need to unpack a document and read its raw XML contents.
+
+#### Unpacking a file
+\`python ooxml/scripts/unpack.py <office_file> <output_directory>\`
+
+#### Key file structures
+* \`word/document.xml\` - Main document contents
+* \`word/comments.xml\` - Comments referenced in document.xml
+* \`word/media/\` - Embedded images and media files
+* Tracked changes use \`<w:ins>\` (insertions) and \`<w:del>\` (deletions) tags
+
+## Creating a new Word document
+
+When creating a new Word document from scratch, use **docx-js**, which allows you to create Word documents using JavaScript/TypeScript.
+
+### Workflow
+1. **MANDATORY - READ ENTIRE FILE**: Read [\`docx-js.md\`](docx-js.md) (~500 lines) completely from start to finish.
+2. Create a JavaScript/TypeScript file using Document, Paragraph, TextRun components
+3. Export as .docx using Packer.toBuffer()
+
+## Editing an existing Word document
+
+When editing an existing Word document, use the **Document library** (a Python library for OOXML manipulation).
+
+### Workflow
+1. **MANDATORY - READ ENTIRE FILE**: Read [\`ooxml.md\`](ooxml.md) (~600 lines) completely from start to finish.
+2. Unpack the document: \`python ooxml/scripts/unpack.py <office_file> <output_directory>\`
+3. Create and run a Python script using the Document library
+4. Pack the final document: \`python ooxml/scripts/pack.py <input_directory> <office_file>\`
+
+## Redlining workflow for document review
+
+This workflow allows you to plan comprehensive tracked changes using markdown before implementing them in OOXML.
+
+**Batching Strategy**: Group related changes into batches of 3-10 changes. This makes debugging manageable while maintaining efficiency.
+
+**Principle: Minimal, Precise Edits**
+When implementing tracked changes, only mark text that actually changes. Repeating unchanged text makes edits harder to review and appears unprofessional.
+
+### Tracked changes workflow
+
+1. **Get markdown representation**: Convert document to markdown with tracked changes preserved:
+   \`\`\`bash
+   pandoc --track-changes=all path-to-file.docx -o current.md
+   \`\`\`
+
+2. **Identify and group changes**: Review the document and identify ALL changes needed, organizing them into logical batches.
+
+3. **Read documentation and unpack**:
+   - **MANDATORY - READ ENTIRE FILE**: Read [\`ooxml.md\`](ooxml.md) completely.
+   - **Unpack the document**: \`python ooxml/scripts/unpack.py <file.docx> <dir>\`
+
+4. **Implement changes in batches**: Group changes logically and implement them together in a single script.
+
+5. **Pack the document**: After all batches are complete, convert back to .docx:
+   \`\`\`bash
+   python ooxml/scripts/pack.py unpacked reviewed-document.docx
+   \`\`\`
+
+6. **Final verification**: Do a comprehensive check of the complete document.
+
+## Converting Documents to Images
+
+\`\`\`bash
+# Convert DOCX to PDF
+soffice --headless --convert-to pdf document.docx
+
+# Convert PDF pages to JPEG images
+pdftoppm -jpeg -r 150 document.pdf page
+\`\`\`
+
+## Dependencies
+
+- **pandoc**: \`sudo apt-get install pandoc\` (for text extraction)
+- **docx**: \`npm install -g docx\` (for creating new documents)
+- **LibreOffice**: \`sudo apt-get install libreoffice\` (for PDF conversion)
+- **Poppler**: \`sudo apt-get install poppler-utils\` (for pdftoppm)
+- **defusedxml**: \`pip install defusedxml\` (for secure XML parsing)`,
+      },
+      {
+        name: 'docx-js.md',
+        content: `# DOCX Library Tutorial
+
+Generate .docx files with JavaScript/TypeScript.
+
+**Important: Read this entire document before starting.** Critical formatting rules and common pitfalls are covered throughout.
+
+## Setup
+\`\`\`javascript
+const { Document, Packer, Paragraph, TextRun, Table, TableRow, TableCell, ImageRun,
+        Header, Footer, AlignmentType, PageOrientation, LevelFormat, ExternalHyperlink,
+        InternalHyperlink, TableOfContents, HeadingLevel, BorderStyle, WidthType,
+        TabStopType, TabStopPosition, UnderlineType, ShadingType, VerticalAlign,
+        SymbolRun, PageNumber, FootnoteReferenceRun, Footnote, PageBreak } = require('docx');
+
+// Create & Save
+const doc = new Document({ sections: [{ children: [/* content */] }] });
+Packer.toBuffer(doc).then(buffer => fs.writeFileSync("doc.docx", buffer)); // Node.js
+Packer.toBlob(doc).then(blob => { /* download logic */ }); // Browser
+\`\`\`
+
+## Text & Formatting
+\`\`\`javascript
+// IMPORTANT: Never use \\n for line breaks - always use separate Paragraph elements
+new Paragraph({
+  alignment: AlignmentType.CENTER,
+  spacing: { before: 200, after: 200 },
+  indent: { left: 720, right: 720 },
+  children: [
+    new TextRun({ text: "Bold", bold: true }),
+    new TextRun({ text: "Italic", italics: true }),
+    new TextRun({ text: "Underlined", underline: { type: UnderlineType.DOUBLE, color: "FF0000" } }),
+    new TextRun({ text: "Colored", color: "FF0000", size: 28, font: "Arial" }),
+    new TextRun({ text: "Highlighted", highlight: "yellow" }),
+    new TextRun({ text: "x2", superScript: true }),
+    new TextRun({ text: "H2O", subScript: true }),
+  ]
+})
+\`\`\`
+
+## Styles & Professional Formatting
+
+\`\`\`javascript
+const doc = new Document({
+  styles: {
+    default: { document: { run: { font: "Arial", size: 24 } } }, // 12pt default
+    paragraphStyles: [
+      { id: "Title", name: "Title", basedOn: "Normal",
+        run: { size: 56, bold: true, color: "000000", font: "Arial" },
+        paragraph: { spacing: { before: 240, after: 120 }, alignment: AlignmentType.CENTER } },
+      { id: "Heading1", name: "Heading 1", basedOn: "Normal", next: "Normal", quickFormat: true,
+        run: { size: 32, bold: true, color: "000000", font: "Arial" },
+        paragraph: { spacing: { before: 240, after: 240 }, outlineLevel: 0 } },
+      { id: "Heading2", name: "Heading 2", basedOn: "Normal", next: "Normal", quickFormat: true,
+        run: { size: 28, bold: true, color: "000000", font: "Arial" },
+        paragraph: { spacing: { before: 180, after: 180 }, outlineLevel: 1 } },
+    ],
+  },
+  sections: [{
+    properties: { page: { margin: { top: 1440, right: 1440, bottom: 1440, left: 1440 } } },
+    children: [
+      new Paragraph({ heading: HeadingLevel.TITLE, children: [new TextRun("Document Title")] }),
+      new Paragraph({ heading: HeadingLevel.HEADING_1, children: [new TextRun("Heading 1")] }),
+    ]
+  }]
+});
+\`\`\`
+
+## Lists
+\`\`\`javascript
+// CRITICAL: Use LevelFormat.BULLET constant, NOT the string "bullet"
+const doc = new Document({
+  numbering: {
+    config: [
+      { reference: "bullet-list",
+        levels: [{ level: 0, format: LevelFormat.BULLET, text: "•", alignment: AlignmentType.LEFT,
+          style: { paragraph: { indent: { left: 720, hanging: 360 } } } }] },
+      { reference: "numbered-list",
+        levels: [{ level: 0, format: LevelFormat.DECIMAL, text: "%1.", alignment: AlignmentType.LEFT,
+          style: { paragraph: { indent: { left: 720, hanging: 360 } } } }] },
+    ]
+  },
+  sections: [{
+    children: [
+      new Paragraph({ numbering: { reference: "bullet-list", level: 0 },
+        children: [new TextRun("First bullet point")] }),
+      new Paragraph({ numbering: { reference: "numbered-list", level: 0 },
+        children: [new TextRun("First numbered item")] }),
+    ]
+  }]
+});
+\`\`\`
+
+## Tables
+\`\`\`javascript
+const tableBorder = { style: BorderStyle.SINGLE, size: 1, color: "CCCCCC" };
+const cellBorders = { top: tableBorder, bottom: tableBorder, left: tableBorder, right: tableBorder };
+
+new Table({
+  columnWidths: [4680, 4680], // Values in DXA (twentieths of a point)
+  margins: { top: 100, bottom: 100, left: 180, right: 180 },
+  rows: [
+    new TableRow({
+      tableHeader: true,
+      children: [
+        new TableCell({
+          borders: cellBorders,
+          width: { size: 4680, type: WidthType.DXA },
+          shading: { fill: "D5E8F0", type: ShadingType.CLEAR },
+          verticalAlign: VerticalAlign.CENTER,
+          children: [new Paragraph({
+            alignment: AlignmentType.CENTER,
+            children: [new TextRun({ text: "Header", bold: true, size: 22 })]
+          })]
+        }),
+      ]
+    }),
+  ]
+})
+\`\`\`
+
+## Links & Navigation
+\`\`\`javascript
+// TOC (requires headings)
+new TableOfContents("Table of Contents", { hyperlink: true, headingStyleRange: "1-3" }),
+
+// External link
+new Paragraph({
+  children: [new ExternalHyperlink({
+    children: [new TextRun({ text: "Google", style: "Hyperlink" })],
+    link: "https://www.google.com"
+  })]
+}),
+
+// Internal link & bookmark
+new Paragraph({
+  children: [new InternalHyperlink({
+    children: [new TextRun({ text: "Go to Section", style: "Hyperlink" })],
+    anchor: "section1"
+  })]
+}),
+\`\`\`
+
+## Images & Media
+\`\`\`javascript
+// CRITICAL: Always specify 'type' parameter - it's REQUIRED for ImageRun
+new Paragraph({
+  alignment: AlignmentType.CENTER,
+  children: [new ImageRun({
+    type: "png", // REQUIRED: png, jpg, jpeg, gif, bmp, svg
+    data: fs.readFileSync("image.png"),
+    transformation: { width: 200, height: 150, rotation: 0 },
+    altText: { title: "Logo", description: "Company logo", name: "Name" }
+  })]
+})
+\`\`\`
+
+## Page Breaks
+\`\`\`javascript
+// CRITICAL: PageBreak must ALWAYS be inside a Paragraph
+new Paragraph({ children: [new PageBreak()] }),
+
+// Page break before paragraph
+new Paragraph({
+  pageBreakBefore: true,
+  children: [new TextRun("This starts on a new page")]
+})
+\`\`\`
+
+## Headers/Footers & Page Setup
+\`\`\`javascript
+const doc = new Document({
+  sections: [{
+    properties: {
+      page: {
+        margin: { top: 1440, right: 1440, bottom: 1440, left: 1440 }, // 1440 = 1 inch
+        size: { orientation: PageOrientation.LANDSCAPE },
+      }
+    },
+    headers: {
+      default: new Header({ children: [new Paragraph({
+        alignment: AlignmentType.RIGHT,
+        children: [new TextRun("Header Text")]
+      })] })
+    },
+    footers: {
+      default: new Footer({ children: [new Paragraph({
+        alignment: AlignmentType.CENTER,
+        children: [new TextRun("Page "), new TextRun({ children: [PageNumber.CURRENT] }),
+                   new TextRun(" of "), new TextRun({ children: [PageNumber.TOTAL_PAGES] })]
+      })] })
+    },
+    children: [/* content */]
+  }]
+});
+\`\`\`
+
+## Critical Issues & Common Mistakes
+- **CRITICAL: PageBreak must ALWAYS be inside a Paragraph**
+- **ALWAYS use ShadingType.CLEAR for table cell shading** - Never use ShadingType.SOLID
+- Measurements in DXA (1440 = 1 inch)
+- Each table cell needs at least 1 Paragraph
+- TOC requires HeadingLevel styles only
+- **NEVER use unicode symbols for bullets** - always use proper numbering configuration
+- **NEVER use \\n for line breaks** - always use separate Paragraph elements
+- **CRITICAL for images**: ImageRun REQUIRES \`type\` parameter
+- **Tables**: Set \`columnWidths\` array + individual cell widths`,
+      },
+      {
+        name: 'ooxml.md',
+        content: `# Office Open XML Technical Reference
+
+**Important: Read this entire document before starting.** This document covers:
+- Technical Guidelines - Schema compliance rules
+- Document Content Patterns - XML patterns for headings, lists, tables
+- Document Library (Python) - Recommended approach for OOXML manipulation
+- Tracked Changes (Redlining) - XML patterns for implementing tracked changes
+
+## Technical Guidelines
+
+### Schema Compliance
+- **Element ordering in \`<w:pPr>\`**: \`<w:pStyle>\`, \`<w:numPr>\`, \`<w:spacing>\`, \`<w:ind>\`, \`<w:jc>\`
+- **Whitespace**: Add \`xml:space='preserve'\` to \`<w:t>\` elements with leading/trailing spaces
+- **Unicode**: Escape characters: \`"\` becomes \`&#8220;\`, apostrophe \`'\` becomes \`&#8217;\`
+- **Tracked changes**: Use \`<w:del>\` and \`<w:ins>\` tags with \`w:author="Claude"\`
+- **RSIDs must be 8-digit hex**: Use values like \`00AB1234\`
+
+## Document Content Patterns
+
+### Basic Structure
+\`\`\`xml
+<w:p>
+  <w:r><w:t>Text content</w:t></w:r>
+</w:p>
+\`\`\`
+
+### Headings and Styles
+\`\`\`xml
+<w:p>
+  <w:pPr>
+    <w:pStyle w:val="Title"/>
+    <w:jc w:val="center"/>
+  </w:pPr>
+  <w:r><w:t>Document Title</w:t></w:r>
+</w:p>
+
+<w:p>
+  <w:pPr><w:pStyle w:val="Heading2"/></w:pPr>
+  <w:r><w:t>Section Heading</w:t></w:r>
+</w:p>
+\`\`\`
+
+### Text Formatting
+\`\`\`xml
+<!-- Bold -->
+<w:r><w:rPr><w:b/><w:bCs/></w:rPr><w:t>Bold</w:t></w:r>
+<!-- Italic -->
+<w:r><w:rPr><w:i/><w:iCs/></w:rPr><w:t>Italic</w:t></w:r>
+<!-- Underline -->
+<w:r><w:rPr><w:u w:val="single"/></w:rPr><w:t>Underlined</w:t></w:r>
+\`\`\`
+
+### Tables
+\`\`\`xml
+<w:tbl>
+  <w:tblPr>
+    <w:tblStyle w:val="TableGrid"/>
+    <w:tblW w:w="0" w:type="auto"/>
+  </w:tblPr>
+  <w:tblGrid>
+    <w:gridCol w:w="4675"/><w:gridCol w:w="4675"/>
+  </w:tblGrid>
+  <w:tr>
+    <w:tc>
+      <w:tcPr><w:tcW w:w="4675" w:type="dxa"/></w:tcPr>
+      <w:p><w:r><w:t>Cell 1</w:t></w:r></w:p>
+    </w:tc>
+  </w:tr>
+</w:tbl>
+\`\`\`
+
+## Document Library (Python)
+
+Use the Document class from \`scripts/document.py\` for all tracked changes and comments.
+
+### Initialization
+\`\`\`python
+from scripts.document import Document, DocxXMLEditor
+
+# Basic initialization
+doc = Document('unpacked')
+
+# Customize author and initials
+doc = Document('unpacked', author="John Doe", initials="JD")
+
+# Enable track revisions mode
+doc = Document('unpacked', track_revisions=True)
+\`\`\`
+
+### Creating Tracked Changes
+
+**CRITICAL**: Only mark text that actually changes. Keep ALL unchanged text outside \`<w:del>\`/\`<w:ins>\` tags.
+
+\`\`\`python
+# Minimal edit - change one word
+node = doc["word/document.xml"].get_node(tag="w:r", contains="The report is monthly")
+rpr = tags[0].toxml() if (tags := node.getElementsByTagName("w:rPr")) else ""
+replacement = f'<w:r w:rsidR="00AB12CD">{rpr}<w:t>The report is </w:t></w:r><w:del><w:r>{rpr}<w:delText>monthly</w:delText></w:r></w:del><w:ins><w:r>{rpr}<w:t>quarterly</w:t></w:r></w:ins>'
+doc["word/document.xml"].replace_node(node, replacement)
+
+# Delete entire run
+node = doc["word/document.xml"].get_node(tag="w:r", contains="text to delete")
+doc["word/document.xml"].suggest_deletion(node)
+
+# Delete entire paragraph
+para = doc["word/document.xml"].get_node(tag="w:p", contains="paragraph to delete")
+doc["word/document.xml"].suggest_deletion(para)
+\`\`\`
+
+### Adding Comments
+
+\`\`\`python
+# Add comment on a paragraph
+para = doc["word/document.xml"].get_node(tag="w:p", contains="paragraph text")
+doc.add_comment(start=para, end=para, text="Comment on this paragraph")
+
+# Reply to existing comment
+doc.reply_to_comment(parent_comment_id=0, text="I agree with this change")
+\`\`\`
+
+### Getting Nodes
+
+\`\`\`python
+# By text content
+node = doc["word/document.xml"].get_node(tag="w:p", contains="specific text")
+
+# By line range
+para = doc["word/document.xml"].get_node(tag="w:p", line_number=range(100, 150))
+
+# By attributes
+node = doc["word/document.xml"].get_node(tag="w:del", attrs={"w:id": "1"})
+
+# Combine filters
+node = doc["word/document.xml"].get_node(tag="w:r", line_number=range(40, 60), contains="text")
+\`\`\`
+
+### Saving
+
+\`\`\`python
+# Save with automatic validation
+doc.save()
+
+# Save to different location
+doc.save('modified-unpacked')
+\`\`\`
+
+## Tracked Changes (Redlining)
+
+### Tracked Change Patterns
+
+**Text Insertion:**
+\`\`\`xml
+<w:ins w:id="1" w:author="Claude" w:date="2025-07-30T23:05:00Z">
+  <w:r w:rsidR="00792858">
+    <w:t>inserted text</w:t>
+  </w:r>
+</w:ins>
+\`\`\`
+
+**Text Deletion:**
+\`\`\`xml
+<w:del w:id="2" w:author="Claude" w:date="2025-07-30T23:05:00Z">
+  <w:r w:rsidDel="00792858">
+    <w:delText>deleted text</w:delText>
+  </w:r>
+</w:del>
+\`\`\`
+
+**Deleting Another Author's Insertion:**
+\`\`\`xml
+<!-- Nest deletion inside the original insertion -->
+<w:ins w:author="Jane Smith" w:id="16">
+  <w:del w:author="Claude" w:id="40">
+    <w:r><w:delText>monthly</w:delText></w:r>
+  </w:del>
+</w:ins>
+<w:ins w:author="Claude" w:id="41">
+  <w:r><w:t>weekly</w:t></w:r>
+</w:ins>
+\`\`\`
+
+**Restoring Another Author's Deletion:**
+\`\`\`xml
+<!-- Leave their deletion unchanged, add new insertion after it -->
+<w:del w:author="Jane Smith" w:id="50">
+  <w:r><w:delText>within 30 days</w:delText></w:r>
+</w:del>
+<w:ins w:author="Claude" w:id="51">
+  <w:r><w:t>within 30 days</w:t></w:r>
+</w:ins>
+\`\`\`
+
+### Validation Rules
+- **NEVER modify text inside another author's \`<w:ins>\` or \`<w:del>\` tags**
+- **ALWAYS use nested deletions** to remove another author's insertions
+- **Every edit must be properly tracked** with \`<w:ins>\` or \`<w:del>\` tags
+- Always place \`<w:del>\` and \`<w:ins>\` at paragraph level containing complete \`<w:r>\` elements`,
+      },
+    ],
   },
   {
     id: 'doc-coauthoring',

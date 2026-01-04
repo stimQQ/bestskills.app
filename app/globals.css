@@ -2,26 +2,28 @@
 
 :root {
   --background: #0a0a0a;
-  --foreground: #ededed;
-  --card-bg: #1a1a1a;
-  --card-bg-dark: #0f0f0f;
-  --border: #262626;
-  --border-hover: #404040;
-  --purple: #a855f7;
-  --indigo: #6366f1;
-  --blue: #3b82f6;
+  --foreground: #fafafa;
+  --muted: #a1a1aa;
+  --muted-foreground: #71717a;
+  --card: #18181b;
+  --card-hover: #27272a;
+  --border: #27272a;
+  --border-hover: #3f3f46;
+  --accent: #f5f5f4;
+  --accent-muted: rgba(245, 245, 243, 0.1);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --color-card: var(--card-bg);
-  --color-card-dark: var(--card-bg-dark);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-card: var(--card);
+  --color-card-hover: var(--card-hover);
   --color-border: var(--border);
   --color-border-hover: var(--border-hover);
-  --color-purple: var(--purple);
-  --color-indigo: var(--indigo);
-  --color-blue: var(--blue);
+  --color-accent: var(--accent);
+  --color-accent-muted: var(--accent-muted);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
@@ -29,62 +31,94 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-family: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
-.gradient-text {
-  background: linear-gradient(135deg, #a855f7, #6366f1, #3b82f6);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+/* Simple accent text - no gradient */
+.accent-text {
+  color: var(--foreground);
 }
 
-.gradient-border {
-  position: relative;
-}
-
-.gradient-border::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  padding: 1px;
-  border-radius: inherit;
-  background: linear-gradient(135deg, #a855f7, #6366f1, #3b82f6);
-  -webkit-mask:
-    linear-gradient(#fff 0 0) content-box,
-    linear-gradient(#fff 0 0);
-  mask:
-    linear-gradient(#fff 0 0) content-box,
-    linear-gradient(#fff 0 0);
-  -webkit-mask-composite: xor;
-  mask-composite: exclude;
-  opacity: 0;
-  transition: opacity 0.3s;
-}
-
-.gradient-border:hover::before {
-  opacity: 1;
-}
-
+/* Card styles - clean, minimal */
 .skill-card {
-  background: linear-gradient(135deg, #1a1a1a, #0f0f0f);
-  border: 1px solid #262626;
-  transition: all 0.3s ease;
+  background: var(--card);
+  border: 1px solid var(--border);
+  transition: all 0.2s ease;
 }
 
 .skill-card:hover {
-  border-color: #404040;
-  transform: translateY(-2px);
-  box-shadow: 0 10px 40px -10px rgba(168, 85, 247, 0.2);
+  background: var(--card-hover);
+  border-color: var(--border-hover);
 }
 
 .category-card {
-  background: linear-gradient(135deg, #1a1a1a, #0f0f0f);
-  border: 1px solid #262626;
-  transition: all 0.3s ease;
+  background: var(--card);
+  border: 1px solid var(--border);
+  transition: all 0.2s ease;
 }
 
 .category-card:hover {
-  border-color: #404040;
-  box-shadow: 0 10px 40px -10px rgba(168, 85, 247, 0.15);
+  background: var(--card-hover);
+  border-color: var(--border-hover);
+}
+
+/* Tag styles */
+.tag {
+  background: var(--accent-muted);
+  color: var(--muted);
+  font-size: 0.75rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.25rem;
+}
+
+.tag-official {
+  background: rgba(34, 197, 94, 0.15);
+  color: #4ade80;
+}
+
+/* Button styles */
+.btn-primary {
+  background: var(--foreground);
+  color: var(--background);
+  transition: opacity 0.2s ease;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+.btn-secondary {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--foreground);
+  transition: all 0.2s ease;
+}
+
+.btn-secondary:hover {
+  background: var(--card);
+  border-color: var(--border-hover);
+}
+
+/* Section backgrounds */
+.section-alt {
+  background: #0f0f0f;
+}
+
+/* Code block */
+pre {
+  background: #0f0f0f;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Selection */
+::selection {
+  background: rgba(255, 255, 255, 0.2);
 }

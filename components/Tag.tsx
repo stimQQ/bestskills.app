@@ -5,13 +5,13 @@ interface TagProps {
 
 export function Tag({ children, variant = 'default' }: TagProps) {
   const variants = {
-    default: 'bg-[#262626] text-gray-300',
-    official: 'bg-blue-500/20 text-blue-400',
-    category: 'bg-purple-500/20 text-purple-400',
+    default: 'bg-[#27272a] text-[#a1a1aa]',
+    official: 'bg-[#052e16] text-[#4ade80]',
+    category: 'bg-[#27272a] text-[#a1a1aa]',
   };
 
   return (
-    <span className={`inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium ${variants[variant]}`}>
+    <span className={`inline-flex items-center px-2 py-0.5 rounded text-xs ${variants[variant]}`}>
       {children}
     </span>
   );

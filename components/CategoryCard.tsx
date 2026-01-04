@@ -11,13 +11,10 @@ export function CategoryCard({ category }: CategoryCardProps) {
 
   return (
     <Link href={`/category/${category.id}`} className="block">
-      <div className="category-card rounded-xl p-6 h-full">
-        <div className="text-4xl mb-4">{category.icon}</div>
-        <h3 className="text-lg font-semibold text-white">{category.name}</h3>
-        <p className="mt-2 text-sm text-gray-400">{category.description}</p>
-        <div className="mt-4 text-xs text-gray-500">
-          {skillCount} skill{skillCount !== 1 ? 's' : ''}
-        </div>
+      <div className="category-card rounded-lg p-3 h-full text-center">
+        <div className="text-2xl mb-1">{category.icon}</div>
+        <h3 className="text-xs font-medium text-white">{category.name}</h3>
+        <div className="mt-0.5 text-xs text-[#71717a]">{skillCount}</div>
       </div>
     </Link>
   );

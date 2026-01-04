@@ -56,7 +56,7 @@ export default async function SkillPage({ params }: PageProps) {
     <div className="min-h-screen tech-bg">
       {/* Header */}
       <section className="py-10 px-4 sm:px-6 lg:px-8 border-b border-[#27272a]">
-        <div className="mx-auto max-w-4xl">
+        <div className="mx-auto max-w-6xl">
           {/* Breadcrumb */}
           <nav className="mb-4">
             <ol className="flex items-center gap-2 text-sm text-[#71717a]">
@@ -111,7 +111,7 @@ export default async function SkillPage({ params }: PageProps) {
 
       {/* Files Content */}
       <section className="py-10 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-4xl">
+        <div className="mx-auto max-w-6xl">
           {hasMultipleFiles ? (
             <FileTabs files={files} skillId={skill.id} />
           ) : (
@@ -142,7 +142,7 @@ export default async function SkillPage({ params }: PageProps) {
       {/* Related Skills */}
       {relatedSkills.length > 0 && (
         <section className="py-10 px-4 sm:px-6 lg:px-8 border-t border-[#27272a]">
-          <div className="mx-auto max-w-4xl">
+          <div className="mx-auto max-w-6xl">
             <h2 className="text-lg font-medium text-white mb-4">Related Skills</h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {relatedSkills.map((relatedSkill) => (

@@ -1580,35 +1580,372 @@ Structured collaborative document creation in three stages.
     repo: 'https://github.com/anthropics/skills/tree/main/skills/pptx',
     featured: true,
     official: true,
+    license: 'Proprietary',
     useCase: 'Use when creating slide decks, editing existing presentations, extracting content, or working with PowerPoint templates.',
     howToUse: '1. Extract text with markitdown\n2. Use html2pptx for new presentations\n3. Unpack PPTX to edit XML directly\n4. Use scripts for thumbnail grids and slide rearrangement',
-    skillMd: `# PPTX Skill
+    skillMd: `# PPTX Creation, Editing, and Analysis
 
-Create and edit PowerPoint presentations.
+Presentation creation, editing, and analysis with support for templates, themes, and OOXML manipulation.
 
-## Reading & Analysis
+## Core Workflows
+- **Reading**: Extract text with markitdown or access raw XML
+- **Creating**: Use html2pptx workflow with color palettes
+- **Template-Based**: Duplicate, rearrange, and replace content
+- **Editing**: Direct OOXML manipulation
+
+## Additional Files
+- **html2pptx.md**: HTML to PowerPoint conversion guide
+- **ooxml.md**: Office Open XML technical reference`,
+    files: [
+      {
+        name: 'SKILL.md',
+        content: `---
+name: pptx
+description: "Presentation creation, editing, and analysis. When Claude needs to work with presentations (.pptx files) for: (1) Creating new presentations, (2) Modifying or editing content, (3) Working with layouts, (4) Adding comments or speaker notes, or any other presentation tasks"
+license: Proprietary. LICENSE.txt has complete terms
+---
+
+# PPTX creation, editing, and analysis
+
+## Overview
+
+A user may ask you to create, edit, or analyze the contents of a .pptx file. A .pptx file is essentially a ZIP archive containing XML files and other resources that you can read or edit.
+
+## Reading and analyzing content
+
+### Text extraction
 \`\`\`bash
-python -m markitdown file.pptx  # Extract text
-python ooxml/scripts/unpack.py  # Access XML
+# Convert document to markdown
+python -m markitdown path-to-file.pptx
 \`\`\`
 
-## Creating New Presentations
-- Use html2pptx workflow
-- 17 example color palettes available
-- Web-safe fonts: Arial, Helvetica, Georgia
-- 16:9 aspect ratio (720pt × 405pt)
+### Raw XML access
+\`python ooxml/scripts/unpack.py <office_file> <output_dir>\`
 
-## Template-Based Creation
+#### Key file structures
+* \`ppt/presentation.xml\` - Main presentation metadata
+* \`ppt/slides/slide{N}.xml\` - Individual slide contents
+* \`ppt/notesSlides/notesSlide{N}.xml\` - Speaker notes
+* \`ppt/slideLayouts/\` - Layout templates
+* \`ppt/theme/\` - Theme and styling information
+* \`ppt/media/\` - Images and media files
+
+## Creating a new presentation (without template)
+
+Use the **html2pptx** workflow to convert HTML slides to PowerPoint.
+
+### Design Principles
+1. **Consider the subject matter**: Choose colors that reflect the content
+2. **Use web-safe fonts only**: Arial, Helvetica, Times New Roman, Georgia, Courier New, Verdana
+3. **Create clear visual hierarchy**: Through size, weight, and color
+
+### Color Palette Examples
+1. **Classic Blue**: Deep navy (#1C2833), slate gray (#2E4053), silver (#AAB7B8)
+2. **Teal & Coral**: Teal (#5EA8A7), coral (#FE4447), white (#FFFFFF)
+3. **Bold Red**: Red (#C0392B), orange (#F39C12), yellow (#F1C40F)
+4. **Warm Blush**: Mauve (#A49393), blush (#EED6D3), rose (#E8B4B8)
+5. **Black & Gold**: Gold (#BF9A4A), black (#000000), cream (#F4F6F6)
+
+### Workflow
+1. **Read html2pptx.md** completely for detailed syntax
+2. Create HTML files with proper dimensions (720pt × 405pt for 16:9)
+3. Use \`html2pptx()\` function to convert to PowerPoint
+4. **Visual validation**: Generate thumbnails and inspect
+
+## Editing an existing presentation
+
+### Workflow
+1. **Read ooxml.md** completely for OOXML structure
+2. Unpack: \`python ooxml/scripts/unpack.py <file> <output_dir>\`
+3. Edit XML files
+4. **CRITICAL**: Validate after each edit: \`python ooxml/scripts/validate.py <dir>\`
+5. Pack: \`python ooxml/scripts/pack.py <input_dir> <output_file>\`
+
+## Creating with a template
+
+### Workflow
+1. **Extract and analyze template**:
+   \`\`\`bash
+   python -m markitdown template.pptx > template-content.md
+   python scripts/thumbnail.py template.pptx
+   \`\`\`
+
+2. **Create template inventory** with slide descriptions
+
+3. **Rearrange slides**:
+   \`\`\`bash
+   python scripts/rearrange.py template.pptx working.pptx 0,34,34,50
+   \`\`\`
+
+4. **Extract text inventory**:
+   \`\`\`bash
+   python scripts/inventory.py working.pptx text-inventory.json
+   \`\`\`
+
+5. **Apply replacements**:
+   \`\`\`bash
+   python scripts/replace.py working.pptx replacement-text.json output.pptx
+   \`\`\`
+
+## Creating Thumbnail Grids
+
 \`\`\`bash
-python scripts/thumbnail.py presentation.pptx
-python scripts/rearrange.py input.pptx output.pptx 0,34,50
-python scripts/replace.py working.pptx replacements.json output.pptx
+python scripts/thumbnail.py template.pptx [output_prefix]
+# Options: --cols 4 (range: 3-6)
 \`\`\`
 
-## Important
-- 0-based slide indexing
-- Validate after each XML edit
-- Two-column layouts preferred for charts/tables`,
+## Dependencies
+
+- **markitdown**: \`pip install "markitdown[pptx]"\`
+- **pptxgenjs**: \`npm install -g pptxgenjs\`
+- **playwright**: \`npm install -g playwright\`
+- **sharp**: \`npm install -g sharp\`
+- **LibreOffice**: For PDF conversion
+- **Poppler**: For pdftoppm`,
+      },
+      {
+        name: 'html2pptx.md',
+        content: `# HTML to PowerPoint Guide
+
+Convert HTML slides to PowerPoint presentations with accurate positioning.
+
+## Creating HTML Slides
+
+### Layout Dimensions
+- **16:9** (default): \`width: 720pt; height: 405pt\`
+- **4:3**: \`width: 720pt; height: 540pt\`
+- **16:10**: \`width: 720pt; height: 450pt\`
+
+### Supported Elements
+- \`<p>\`, \`<h1>\`-\`<h6>\` - Text with styling
+- \`<ul>\`, \`<ol>\` - Lists (never use manual bullets)
+- \`<b>\`, \`<i>\`, \`<u>\` - Inline formatting
+- \`<span>\` - Inline formatting with CSS
+- \`<div>\` with bg/border - Becomes shape
+- \`<img>\` - Images
+- \`class="placeholder"\` - Reserved space for charts
+
+### Critical Text Rules
+- **ALL text MUST be inside \`<p>\`, \`<h1>\`-\`<h6>\`, \`<ul>\`, or \`<ol>\` tags**
+- Text in \`<div>\` without text tags will be silently ignored
+- **NEVER use manual bullet symbols** - Use \`<ul>\` or \`<ol>\` instead
+- **Only web-safe fonts**: Arial, Helvetica, Times New Roman, Georgia, Courier New, Verdana
+
+### Shape Styling (DIV elements only)
+- **Backgrounds**: CSS \`background\` on \`<div>\` elements
+- **Borders**: CSS \`border\` converts to PowerPoint shape borders
+- **Border radius**: CSS \`border-radius\` for rounded corners
+- **Box shadows**: CSS \`box-shadow\` converts to PowerPoint shadows
+
+### Icons & Gradients
+**CRITICAL**: Never use CSS gradients - they don't convert to PowerPoint.
+Always rasterize to PNG first using Sharp:
+
+\`\`\`javascript
+const sharp = require('sharp');
+
+// Rasterize icon
+const svgString = ReactDOMServer.renderToStaticMarkup(
+  React.createElement(FaHome, { color: "#4472c4", size: "256" })
+);
+await sharp(Buffer.from(svgString)).png().toFile("icon.png");
+\`\`\`
+
+## Using the html2pptx Library
+
+\`\`\`javascript
+const pptxgen = require('pptxgenjs');
+const html2pptx = require('./html2pptx');
+
+const pptx = new pptxgen();
+pptx.layout = 'LAYOUT_16x9';
+
+const { slide, placeholders } = await html2pptx('slide1.html', pptx);
+
+// Add chart to placeholder
+if (placeholders.length > 0) {
+    slide.addChart(pptx.charts.BAR, chartData, placeholders[0]);
+}
+
+await pptx.writeFile('output.pptx');
+\`\`\`
+
+## Using PptxGenJS
+
+### Critical Rules
+- **NEVER use # prefix** with hex colors - causes file corruption
+- ✅ Correct: \`color: "FF0000"\`
+- ❌ Wrong: \`color: "#FF0000"\`
+
+### Adding Charts
+
+\`\`\`javascript
+slide.addChart(pptx.charts.BAR, [{
+    name: "Sales",
+    labels: ["Q1", "Q2", "Q3", "Q4"],
+    values: [4500, 5500, 6200, 7100]
+}], {
+    ...placeholders[0],
+    showTitle: true,
+    title: 'Quarterly Sales',
+    showCatAxisTitle: true,
+    catAxisTitle: 'Quarter',
+    showValAxisTitle: true,
+    valAxisTitle: 'Sales ($000s)',
+    chartColors: ["4472C4"]
+});
+\`\`\`
+
+### Adding Tables
+
+\`\`\`javascript
+slide.addTable([
+    ["Header 1", "Header 2"],
+    ["Row 1, Col 1", "Row 1, Col 2"],
+], {
+    x: 0.5, y: 1, w: 9, h: 3,
+    border: { pt: 1, color: "999999" },
+    fill: { color: "F1F1F1" }
+});
+\`\`\`
+
+### Adding Images
+
+\`\`\`javascript
+const imgWidth = 1860, imgHeight = 1519;
+const aspectRatio = imgWidth / imgHeight;
+const h = 3;
+const w = h * aspectRatio;
+
+slide.addImage({ path: "image.png", x: 1, y: 1.5, w, h });
+\`\`\``,
+      },
+      {
+        name: 'ooxml.md',
+        content: `# Office Open XML Technical Reference for PowerPoint
+
+**Important: Read this entire document before starting.** Incorrect implementation can create invalid PPTX files.
+
+## Technical Guidelines
+
+### Schema Compliance
+- **Element ordering in \`<p:txBody>\`**: \`<a:bodyPr>\`, \`<a:lstStyle>\`, \`<a:p>\`
+- **Whitespace**: Add \`xml:space='preserve'\` to \`<a:t>\` elements
+- **Unicode**: Escape characters: \`"\` becomes \`&#8220;\`
+- **Dirty attribute**: Add \`dirty="0"\` to \`<a:rPr>\` elements
+
+## Presentation Structure
+
+### Basic Slide Structure
+\`\`\`xml
+<p:sld>
+  <p:cSld>
+    <p:spTree>
+      <p:nvGrpSpPr>...</p:nvGrpSpPr>
+      <p:grpSpPr>...</p:grpSpPr>
+      <!-- Shapes go here -->
+    </p:spTree>
+  </p:cSld>
+</p:sld>
+\`\`\`
+
+### Text Formatting
+\`\`\`xml
+<!-- Bold -->
+<a:r><a:rPr b="1"/><a:t>Bold Text</a:t></a:r>
+
+<!-- Italic -->
+<a:r><a:rPr i="1"/><a:t>Italic Text</a:t></a:r>
+
+<!-- Font and Size -->
+<a:r>
+  <a:rPr sz="2400" typeface="Arial">
+    <a:solidFill><a:srgbClr val="FF0000"/></a:solidFill>
+  </a:rPr>
+  <a:t>Colored Arial 24pt</a:t>
+</a:r>
+\`\`\`
+
+### Lists
+\`\`\`xml
+<!-- Bullet list -->
+<a:p>
+  <a:pPr lvl="0"><a:buChar char="•"/></a:pPr>
+  <a:r><a:t>First bullet point</a:t></a:r>
+</a:p>
+
+<!-- Numbered list -->
+<a:p>
+  <a:pPr lvl="0"><a:buAutoNum type="arabicPeriod"/></a:pPr>
+  <a:r><a:t>First numbered item</a:t></a:r>
+</a:p>
+\`\`\`
+
+### Shapes
+\`\`\`xml
+<p:sp>
+  <p:nvSpPr>
+    <p:cNvPr id="3" name="Rectangle"/>
+    <p:cNvSpPr/><p:nvPr/>
+  </p:nvSpPr>
+  <p:spPr>
+    <a:xfrm>
+      <a:off x="1000000" y="1000000"/>
+      <a:ext cx="3000000" cy="2000000"/>
+    </a:xfrm>
+    <a:prstGeom prst="rect"><a:avLst/></a:prstGeom>
+    <a:solidFill><a:srgbClr val="FF0000"/></a:solidFill>
+  </p:spPr>
+</p:sp>
+\`\`\`
+
+## Slide Operations
+
+### Adding a New Slide
+1. Create the slide file (\`ppt/slides/slideN.xml\`)
+2. Update \`[Content_Types].xml\`
+3. Update \`ppt/_rels/presentation.xml.rels\`
+4. Update \`ppt/presentation.xml\` slide list
+5. Create slide relationships if needed
+
+### Reordering Slides
+Update \`<p:sldId>\` order in \`ppt/presentation.xml\`:
+\`\`\`xml
+<p:sldIdLst>
+  <p:sldId id="256" r:id="rId2"/>
+  <p:sldId id="258" r:id="rId4"/>  <!-- Moved -->
+  <p:sldId id="257" r:id="rId3"/>
+</p:sldIdLst>
+\`\`\`
+
+### Deleting a Slide
+1. Remove from \`ppt/presentation.xml\`
+2. Remove from \`ppt/_rels/presentation.xml.rels\`
+3. Remove from \`[Content_Types].xml\`
+4. Delete slide files
+5. Clean up unused media
+
+## File Updates
+
+**\`ppt/slides/_rels/slide1.xml.rels\`:**
+\`\`\`xml
+<Relationship Id="rId1" Type="...slideLayout" Target="../slideLayouts/slideLayout1.xml"/>
+<Relationship Id="rId2" Type="...image" Target="../media/image1.png"/>
+\`\`\`
+
+**\`[Content_Types].xml\`:**
+\`\`\`xml
+<Default Extension="png" ContentType="image/png"/>
+<Override PartName="/ppt/slides/slide1.xml" ContentType="...slide+xml"/>
+\`\`\`
+
+## Common Errors to Avoid
+- **Encodings**: Escape unicode characters
+- **Images**: Add to \`ppt/media/\` and update relationships
+- **IDs**: Use valid hexadecimal values
+- **Themes**: Check all themes for colors`,
+      },
+    ],
   },
   {
     id: 'theme-factory',

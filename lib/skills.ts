@@ -1,6 +1,23 @@
-import { skills } from '@/data/skills';
+import { skills as baseSkills } from '@/data/skills';
 import { categories } from '@/data/categories';
 import { Skill, Category, CategoryId } from '@/lib/types';
+import { generatedSkillContent } from '@/data/generated-skill-content';
+
+// Merge base skills with generated content from GitHub
+const skills: Skill[] = baseSkills.map(skill => {
+  const generated = generatedSkillContent[skill.id];
+  if (generated && generated.files && generated.files.length > 0) {
+    // Use generated files if available and skill doesn't already have files
+    if (!skill.files || skill.files.length === 0) {
+      return {
+        ...skill,
+        files: generated.files,
+        license: generated.license || skill.license,
+      };
+    }
+  }
+  return skill;
+});
 
 export async function getAllSkills(): Promise<Skill[]> {
   return skills;

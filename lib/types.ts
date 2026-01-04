@@ -8,6 +8,23 @@ export type CategoryId =
   | 'communication'
   | 'research';
 
+export type Platform = 'claude-code' | 'claude-ai' | 'api';
+
+export const PLATFORM_INFO: Record<Platform, { name: string; description: string }> = {
+  'claude-code': {
+    name: 'Claude Code',
+    description: 'CLI tool for coding assistance',
+  },
+  'claude-ai': {
+    name: 'claude.ai',
+    description: 'Web-based Claude interface',
+  },
+  'api': {
+    name: 'API',
+    description: 'Anthropic API integration',
+  },
+};
+
 export interface Category {
   id: CategoryId;
   name: string;
@@ -36,4 +53,5 @@ export interface Skill {
   howToUse: string;
   skillMd: string;           // 简短摘要 (用于卡片预览)
   files?: SkillFile[];       // 多文件支持: SKILL.md, forms.md, reference.md 等
+  platforms?: Platform[];    // 支持的平台: claude-code, claude-ai, api
 }

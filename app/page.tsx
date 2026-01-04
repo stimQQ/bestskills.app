@@ -63,6 +63,62 @@ export default async function HomePage() {
         </div>
       </section>
 
+      {/* How it Works Section */}
+      <section className="py-16 px-4 sm:px-6 lg:px-8 border-b border-[#27272a]">
+        <div className="mx-auto max-w-6xl">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl font-semibold text-white mb-4">How it Works</h2>
+            <p className="text-[#a1a1aa]">Get started with Agent Skills in 4 simple steps</p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div className="text-center">
+              <div className="w-12 h-12 mx-auto mb-4 rounded-full bg-gradient-to-br from-blue-500/20 to-purple-500/20 border border-blue-500/30 flex items-center justify-center">
+                <span className="text-xl font-bold text-white">1</span>
+              </div>
+              <h3 className="text-lg font-medium text-white mb-2">Browse</h3>
+              <p className="text-sm text-[#a1a1aa]">Explore our curated collection of Skills for your workflow</p>
+            </div>
+
+            <div className="text-center">
+              <div className="w-12 h-12 mx-auto mb-4 rounded-full bg-gradient-to-br from-blue-500/20 to-purple-500/20 border border-blue-500/30 flex items-center justify-center">
+                <span className="text-xl font-bold text-white">2</span>
+              </div>
+              <h3 className="text-lg font-medium text-white mb-2">Download</h3>
+              <p className="text-sm text-[#a1a1aa]">Download the ZIP file containing all skill files</p>
+            </div>
+
+            <div className="text-center">
+              <div className="w-12 h-12 mx-auto mb-4 rounded-full bg-gradient-to-br from-blue-500/20 to-purple-500/20 border border-blue-500/30 flex items-center justify-center">
+                <span className="text-xl font-bold text-white">3</span>
+              </div>
+              <h3 className="text-lg font-medium text-white mb-2">Install</h3>
+              <p className="text-sm text-[#a1a1aa]">Add to Claude Code, claude.ai, or your API integration</p>
+            </div>
+
+            <div className="text-center">
+              <div className="w-12 h-12 mx-auto mb-4 rounded-full bg-gradient-to-br from-blue-500/20 to-purple-500/20 border border-blue-500/30 flex items-center justify-center">
+                <span className="text-xl font-bold text-white">4</span>
+              </div>
+              <h3 className="text-lg font-medium text-white mb-2">Use</h3>
+              <p className="text-sm text-[#a1a1aa]">Invoke with /{'{skill}'} or mention it in your prompts</p>
+            </div>
+          </div>
+
+          <div className="mt-10 text-center">
+            <Link
+              href="/getting-started"
+              className="inline-flex items-center gap-2 text-blue-400 hover:text-blue-300 transition-colors"
+            >
+              Read the full guide
+              <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+              </svg>
+            </Link>
+          </div>
+        </div>
+      </section>
+
       {/* Categories Section */}
       <section id="categories" className="relative py-16 px-4 sm:px-6 lg:px-8">
         <div className="relative z-10 mx-auto max-w-6xl">

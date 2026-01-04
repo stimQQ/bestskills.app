@@ -30,29 +30,19 @@ export function Header() {
             >
               Skills
             </Link>
+            <Link
+              href="/getting-started"
+              className="text-sm text-[#a1a1aa] hover:text-white transition-colors"
+            >
+              Getting Started
+            </Link>
             <a
-              href="https://agentskills.io/what-are-skills"
+              href="https://docs.anthropic.com/en/agents-and-tools/agent-skills/overview"
               target="_blank"
               rel="noopener noreferrer"
               className="text-sm text-[#a1a1aa] hover:text-white transition-colors"
             >
-              What are Skills?
-            </a>
-            <a
-              href="https://agentskills.io/specification"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-sm text-[#a1a1aa] hover:text-white transition-colors"
-            >
-              Specification
-            </a>
-            <a
-              href="https://agentskills.io/integrate-skills"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-sm text-[#a1a1aa] hover:text-white transition-colors"
-            >
-              Integration
+              Docs
             </a>
             <a
               href="https://github.com/anthropics/skills"
@@ -100,29 +90,20 @@ export function Header() {
               >
                 Skills
               </Link>
+              <Link
+                href="/getting-started"
+                className="text-sm text-[#a1a1aa] hover:text-white transition-colors"
+                onClick={() => setMobileMenuOpen(false)}
+              >
+                Getting Started
+              </Link>
               <a
-                href="https://agentskills.io/what-are-skills"
+                href="https://docs.anthropic.com/en/agents-and-tools/agent-skills/overview"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-sm text-[#a1a1aa] hover:text-white transition-colors"
               >
-                What are Skills?
-              </a>
-              <a
-                href="https://agentskills.io/specification"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-sm text-[#a1a1aa] hover:text-white transition-colors"
-              >
-                Specification
-              </a>
-              <a
-                href="https://agentskills.io/integrate-skills"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-sm text-[#a1a1aa] hover:text-white transition-colors"
-              >
-                Integration
+                Docs
               </a>
               <a
                 href="https://github.com/anthropics/skills"

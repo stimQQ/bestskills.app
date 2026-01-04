@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import Image from 'next/image';
 import { useState } from 'react';
 
 export function Header() {
@@ -11,6 +12,7 @@ export function Header() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="flex h-14 items-center justify-between">
           <Link href="/" className="flex items-center gap-2">
+            <Image src="/logo.png" alt="BestSkills" width={28} height={28} className="invert" />
             <span className="text-base font-semibold text-white">BestSkills</span>
           </Link>
 

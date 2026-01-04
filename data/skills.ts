@@ -220,6 +220,113 @@ Create Excel spreadsheets with professional standards.
 - **recalc.py**: Validate formulas before delivery`,
   },
 
+  // ==================== More Data ====================
+  {
+    id: 'csv-analyzer',
+    name: 'CSV Analyzer',
+    description: 'Analyze CSV files: summarize columns, detect patterns, clean data, and generate insights.',
+    category: 'data',
+    tags: ['csv', 'analysis', 'pandas'],
+    author: 'Community',
+    repo: 'https://github.com/heilcheng/awesome-agent-skills',
+    official: false,
+    useCase: 'Use when analyzing CSV data, generating summary statistics, cleaning datasets, or identifying data quality issues.',
+    howToUse: '1. Load CSV with pandas\n2. Generate column statistics\n3. Identify missing/duplicate values\n4. Create visualizations',
+    skillMd: `# CSV Analysis
+
+Comprehensive CSV data analysis.
+
+## Quick Analysis
+\`\`\`python
+import pandas as pd
+df = pd.read_csv('data.csv')
+print(df.describe())
+print(df.info())
+\`\`\`
+
+## Data Quality Checks
+- Missing values per column
+- Duplicate rows
+- Data type mismatches
+- Outlier detection
+
+## Output
+- Summary statistics
+- Distribution plots
+- Correlation matrix
+- Data quality report`,
+  },
+  {
+    id: 'hf-dataset-creator',
+    name: 'HF Dataset Creator',
+    description: 'Create structured training datasets for Hugging Face with proper formatting and validation.',
+    category: 'data',
+    tags: ['huggingface', 'datasets', 'ml', 'training'],
+    author: 'Hugging Face',
+    repo: 'https://github.com/huggingface/skills',
+    official: false,
+    useCase: 'Use when creating datasets for ML training, formatting data for Hugging Face Hub, or preparing fine-tuning data.',
+    howToUse: '1. Define dataset schema\n2. Format data to required structure\n3. Validate with datasets library\n4. Push to Hugging Face Hub',
+    skillMd: `# HF Dataset Creation
+
+Create training datasets for Hugging Face.
+
+## Dataset Formats
+- JSON Lines (.jsonl)
+- Parquet for large datasets
+- CSV for simple structures
+
+## Schema Definition
+\`\`\`python
+from datasets import Dataset, Features, Value
+
+features = Features({
+    'text': Value('string'),
+    'label': Value('int32')
+})
+\`\`\`
+
+## Validation
+- Check for missing values
+- Verify data types
+- Validate against schema
+- Test loading with datasets`,
+  },
+  {
+    id: 'd3-visualization',
+    name: 'D3.js Visualization',
+    description: 'Create interactive data visualizations with D3.js: charts, graphs, maps, and custom diagrams.',
+    category: 'data',
+    tags: ['d3', 'visualization', 'charts', 'interactive'],
+    author: 'Community',
+    repo: 'https://github.com/heilcheng/awesome-agent-skills',
+    official: false,
+    useCase: 'Use when creating custom data visualizations, interactive charts, or complex diagrams that go beyond standard charting libraries.',
+    howToUse: '1. Select data and visualization type\n2. Set up SVG canvas with margins\n3. Create scales and axes\n4. Binddata and render elements',
+    skillMd: `# D3.js Visualization
+
+Create custom interactive visualizations.
+
+## Setup
+\`\`\`javascript
+const svg = d3.select('#chart')
+  .append('svg')
+  .attr('width', width + margin.left + margin.right)
+  .attr('height', height + margin.top + margin.bottom);
+\`\`\`
+
+## Common Patterns
+- Scales: scaleLinear, scaleTime, scaleBand
+- Axes: axisBottom, axisLeft
+- Shapes: line, area, arc
+
+## Interactions
+- Tooltips on hover
+- Zoom and pan
+- Brush selection
+- Transitions`,
+  },
+
   // ==================== Coding ====================
   {
     id: 'mcp-builder',
@@ -377,6 +484,244 @@ license: Complete terms in LICENSE.txt
 - Test with real scenarios`,
   },
 
+  // ==================== More Coding ====================
+  {
+    id: 'code-review',
+    name: 'Code Review',
+    description: 'Automated PR review with security checks, performance analysis, and best practice validation.',
+    category: 'coding',
+    tags: ['review', 'security', 'best-practices'],
+    author: 'Community',
+    repo: 'https://github.com/skillcreatorai/Ai-Agent-Skills',
+    official: false,
+    useCase: 'Use when reviewing pull requests, checking code quality, identifying security issues, or enforcing coding standards.',
+    howToUse: '1. Analyze PR diff\n2. Check for security vulnerabilities\n3. Validate coding standards\n4. Provide actionable feedback',
+    skillMd: `# Code Review Automation
+
+Comprehensive PR review and analysis.
+
+## Review Checklist
+- Security vulnerabilities (OWASP Top 10)
+- Performance bottlenecks
+- Code style consistency
+- Test coverage
+- Documentation completeness
+
+## Security Checks
+- SQL injection patterns
+- XSS vulnerabilities
+- Hardcoded secrets
+- Insecure dependencies
+
+## Output
+- Line-by-line comments
+- Summary of issues by severity
+- Suggested improvements`,
+  },
+  {
+    id: 'python-dev',
+    name: 'Python Development',
+    description: 'Modern Python 3.12+ patterns: type hints, async/await, dataclasses, and package management.',
+    category: 'coding',
+    tags: ['python', 'typing', 'async'],
+    author: 'Community',
+    repo: 'https://github.com/skillcreatorai/Ai-Agent-Skills',
+    official: false,
+    useCase: 'Use when writing Python code, setting up projects with uv/poetry, or implementing modern Python patterns.',
+    howToUse: '1. Use type hints everywhere\n2. Prefer dataclasses over dicts\n3. Use async for I/O operations\n4. Manage deps with uv or poetry',
+    skillMd: `# Modern Python Development
+
+Python 3.12+ best practices and patterns.
+
+## Type Hints
+\`\`\`python
+def process(items: list[str]) -> dict[str, int]:
+    return {item: len(item) for item in items}
+\`\`\`
+
+## Dataclasses
+\`\`\`python
+@dataclass
+class User:
+    name: str
+    email: str
+    active: bool = True
+\`\`\`
+
+## Package Management
+- uv for fast dependency resolution
+- pyproject.toml for configuration
+- Virtual environments via uv venv`,
+  },
+  {
+    id: 'typescript-dev',
+    name: 'TypeScript Development',
+    description: 'TypeScript best practices: strict mode, generics, utility types, and Node.js patterns.',
+    category: 'coding',
+    tags: ['typescript', 'nodejs', 'types'],
+    author: 'Community',
+    repo: 'https://github.com/skillcreatorai/Ai-Agent-Skills',
+    official: false,
+    useCase: 'Use when writing TypeScript, configuring tsconfig, or building Node.js applications with strong typing.',
+    howToUse: '1. Enable strict mode\n2. Use utility types (Partial, Pick, Omit)\n3. Prefer interfaces for objects\n4. Use generics for reusability',
+    skillMd: `# TypeScript Best Practices
+
+Strict TypeScript for robust applications.
+
+## Configuration
+\`\`\`json
+{
+  "compilerOptions": {
+    "strict": true,
+    "noUncheckedIndexedAccess": true
+  }
+}
+\`\`\`
+
+## Utility Types
+- Partial<T> - All properties optional
+- Required<T> - All properties required
+- Pick<T, K> - Select properties
+- Omit<T, K> - Exclude properties
+
+## Patterns
+- Discriminated unions for state
+- Branded types for IDs
+- const assertions for literals`,
+  },
+  {
+    id: 'database-design',
+    name: 'Database Design',
+    description: 'Schema design, indexing strategies, query optimization for SQL and NoSQL databases.',
+    category: 'coding',
+    tags: ['database', 'sql', 'schema'],
+    author: 'Community',
+    repo: 'https://github.com/skillcreatorai/Ai-Agent-Skills',
+    official: false,
+    useCase: 'Use when designing database schemas, optimizing queries, or choosing between SQL and NoSQL solutions.',
+    howToUse: '1. Normalize to 3NF for OLTP\n2. Denormalize for read-heavy workloads\n3. Index foreign keys and WHERE columns\n4. Use EXPLAIN to analyze queries',
+    skillMd: `# Database Design
+
+Schema design and optimization patterns.
+
+## Normalization
+- 1NF: Atomic values, no repeating groups
+- 2NF: No partial dependencies
+- 3NF: No transitive dependencies
+
+## Indexing Strategy
+- Primary keys (clustered)
+- Foreign keys
+- Frequently filtered columns
+- Composite indexes for multi-column queries
+
+## Query Optimization
+- Use EXPLAIN ANALYZE
+- Avoid SELECT *
+- Limit result sets
+- Use appropriate JOIN types`,
+  },
+  {
+    id: 'llm-app-dev',
+    name: 'LLM Application Dev',
+    description: 'Build LLM-powered applications: prompt engineering, RAG, fine-tuning, and production deployment.',
+    category: 'coding',
+    tags: ['llm', 'ai', 'rag', 'prompts'],
+    author: 'Community',
+    repo: 'https://github.com/skillcreatorai/Ai-Agent-Skills',
+    featured: true,
+    official: false,
+    useCase: 'Use when building AI applications, implementing RAG pipelines, or deploying LLM-based features.',
+    howToUse: '1. Design effective prompts\n2. Implement RAG for knowledge\n3. Add guardrails and validation\n4. Monitor and evaluate outputs',
+    skillMd: `# LLM Application Development
+
+Build production-grade AI applications.
+
+## Architecture
+- Prompt templates with variables
+- RAG: Embed → Retrieve → Generate
+- Tool calling for actions
+- Streaming for UX
+
+## Best Practices
+- Validate inputs and outputs
+- Implement rate limiting
+- Cache common queries
+- Log for debugging
+
+## Evaluation
+- Human evaluation samples
+- Automated metrics (BLEU, ROUGE)
+- A/B testing in production`,
+  },
+  {
+    id: 'playwright-testing',
+    name: 'Playwright Testing',
+    description: 'End-to-end browser testing with Playwright: selectors, assertions, visual testing, and CI integration.',
+    category: 'coding',
+    tags: ['testing', 'e2e', 'playwright', 'automation'],
+    author: 'Community',
+    repo: 'https://github.com/heilcheng/awesome-agent-skills',
+    official: false,
+    useCase: 'Use when writing E2E tests, automating browser interactions, or setting up visual regression testing.',
+    howToUse: '1. Use role-based selectors\n2. Wait for network idle\n3. Use page object pattern\n4. Run in CI with traces',
+    skillMd: `# Playwright Testing
+
+Modern end-to-end browser testing.
+
+## Selectors (Priority Order)
+1. getByRole() - Accessibility
+2. getByText() - User-visible
+3. getByTestId() - Stable IDs
+4. CSS/XPath - Last resort
+
+## Best Practices
+\`\`\`typescript
+await page.goto(url);
+await page.waitForLoadState('networkidle');
+await expect(page.getByRole('button')).toBeVisible();
+\`\`\`
+
+## CI Integration
+- Parallel execution
+- Trace on failure
+- Screenshot comparison`,
+  },
+  {
+    id: 'changelog-gen',
+    name: 'Changelog Generator',
+    description: 'Generate changelogs from git commits following Keep a Changelog and Semantic Versioning.',
+    category: 'coding',
+    tags: ['changelog', 'git', 'documentation'],
+    author: 'Community',
+    repo: 'https://github.com/skillcreatorai/Ai-Agent-Skills',
+    official: false,
+    useCase: 'Use when generating release notes, maintaining CHANGELOG.md, or automating version documentation.',
+    howToUse: '1. Parse git log since last tag\n2. Categorize by commit type\n3. Generate markdown sections\n4. Follow Keep a Changelog format',
+    skillMd: `# Changelog Generation
+
+Automate release documentation.
+
+## Format (Keep a Changelog)
+### [1.2.0] - 2025-01-04
+#### Added
+- New feature X
+
+#### Changed
+- Updated behavior Y
+
+#### Fixed
+- Bug fix Z
+
+## Categories
+- Added: New features
+- Changed: Changes in existing functionality
+- Deprecated: Soon-to-be removed
+- Removed: Removed features
+- Fixed: Bug fixes
+- Security: Vulnerability fixes`,
+  },
+
   // ==================== Design ====================
   {
     id: 'frontend-design',
@@ -517,6 +862,161 @@ Apply official Anthropic brand identity.
 Works without font installation; pre-installing optimizes results.`,
   },
 
+  // ==================== Automation ====================
+  {
+    id: 'aws-skills',
+    name: 'AWS CDK',
+    description: 'Build AWS infrastructure with CDK patterns, Lambda functions, API Gateway, and cloud best practices.',
+    category: 'automation',
+    tags: ['aws', 'cdk', 'infrastructure', 'cloud'],
+    author: 'Community',
+    repo: 'https://github.com/heilcheng/awesome-agent-skills',
+    official: false,
+    useCase: 'Use when deploying AWS infrastructure, creating Lambda functions, setting up API Gateway, or managing cloud resources with CDK.',
+    howToUse: '1. Define infrastructure as code with CDK\n2. Use TypeScript or Python CDK constructs\n3. Deploy with cdk deploy\n4. Follow AWS Well-Architected patterns',
+    skillMd: `# AWS CDK Development
+
+Build cloud infrastructure with AWS CDK.
+
+## Core Patterns
+- Lambda function deployment
+- API Gateway REST/HTTP APIs
+- DynamoDB tables and indexes
+- S3 buckets with lifecycle policies
+- IAM roles and policies
+
+## Best Practices
+- Use L2/L3 constructs over L1
+- Implement least-privilege IAM
+- Enable CloudWatch logging
+- Use environment-specific stacks`,
+  },
+  {
+    id: 'git-workflow',
+    name: 'Git Workflow',
+    description: 'Automated git operations: branching strategies, commit conventions, PR workflows, and repository analysis.',
+    category: 'automation',
+    tags: ['git', 'version-control', 'workflow'],
+    author: 'Community',
+    repo: 'https://github.com/skillcreatorai/Ai-Agent-Skills',
+    official: false,
+    useCase: 'Use when managing git repositories, creating branches, writing commits, or analyzing repository history.',
+    howToUse: '1. Follow conventional commit format\n2. Use feature branch workflow\n3. Create descriptive PR titles\n4. Squash commits before merge',
+    skillMd: `# Git Workflow Automation
+
+Streamlined git operations and best practices.
+
+## Commit Convention
+- feat: New feature
+- fix: Bug fix
+- docs: Documentation
+- refactor: Code restructuring
+- test: Adding tests
+
+## Branch Strategy
+- main: Production-ready
+- develop: Integration branch
+- feature/*: New features
+- hotfix/*: Emergency fixes
+
+## PR Best Practices
+- Clear title and description
+- Link related issues
+- Request appropriate reviewers`,
+  },
+  {
+    id: 'file-organizer',
+    name: 'File Organizer',
+    description: 'Organize files by type, date, or content. Find duplicates, rename in bulk, and clean up directories.',
+    category: 'automation',
+    tags: ['files', 'organization', 'cleanup'],
+    author: 'Community',
+    repo: 'https://github.com/skillcreatorai/Ai-Agent-Skills',
+    official: false,
+    useCase: 'Use when organizing messy directories, finding duplicate files, batch renaming, or archiving old files.',
+    howToUse: '1. Scan directory structure\n2. Categorize files by type/date\n3. Identify duplicates via hash\n4. Execute reorganization plan',
+    skillMd: `# File Organization
+
+Intelligent file organization and cleanup.
+
+## Capabilities
+- Sort files by extension, date, size
+- Find duplicate files via MD5/SHA hash
+- Batch rename with patterns
+- Archive old files automatically
+
+## Organization Patterns
+- By date: YYYY/MM/DD structure
+- By type: Documents, Images, Code, etc.
+- By project: Group related files
+
+## Safety
+- Preview changes before execution
+- Create backup before major reorganization`,
+  },
+  {
+    id: 'sheets-cli',
+    name: 'Google Sheets CLI',
+    description: 'Read, write, and manipulate Google Sheets programmatically via command line and scripts.',
+    category: 'automation',
+    tags: ['google-sheets', 'spreadsheet', 'api'],
+    author: 'Community',
+    repo: 'https://github.com/heilcheng/awesome-agent-skills',
+    official: false,
+    useCase: 'Use when automating Google Sheets operations, syncing data, or building spreadsheet-based workflows.',
+    howToUse: '1. Authenticate with Google API\n2. Use sheets-cli commands\n3. Read/write ranges\n4. Apply formulas programmatically',
+    skillMd: `# Google Sheets CLI
+
+Programmatic Google Sheets manipulation.
+
+## Commands
+- sheets read <spreadsheet_id> <range>
+- sheets write <spreadsheet_id> <range> <data>
+- sheets append <spreadsheet_id> <data>
+- sheets format <spreadsheet_id> <range> <format>
+
+## Authentication
+- Service account JSON key
+- OAuth2 user credentials
+
+## Use Cases
+- Data pipeline integration
+- Report generation
+- Form response processing`,
+  },
+  {
+    id: 'invoice-organizer',
+    name: 'Invoice Organizer',
+    description: 'Extract data from invoices, organize by vendor/date, and prepare tax documentation.',
+    category: 'automation',
+    tags: ['invoices', 'tax', 'ocr', 'organization'],
+    author: 'Community',
+    repo: 'https://github.com/skillcreatorai/Ai-Agent-Skills',
+    official: false,
+    useCase: 'Use when organizing invoices for accounting, preparing tax documentation, or extracting invoice data.',
+    howToUse: '1. Scan invoice PDFs/images\n2. Extract vendor, amount, date via OCR\n3. Categorize by expense type\n4. Generate summary reports',
+    skillMd: `# Invoice Organization
+
+Automate invoice processing and tax prep.
+
+## Extraction
+- Vendor name and address
+- Invoice number and date
+- Line items and totals
+- Tax amounts
+
+## Organization
+- By vendor
+- By date/quarter
+- By expense category
+- By tax deductibility
+
+## Output
+- CSV export for accounting software
+- Summary reports by category
+- Tax preparation worksheets`,
+  },
+
   // ==================== Communication ====================
   {
     id: 'internal-comms',
@@ -589,5 +1089,218 @@ Create optimized animated GIFs for Slack.
 
 ## Philosophy
 Use PIL primitives creatively, not rigid templates.`,
+  },
+
+  // ==================== Research ====================
+  {
+    id: 'competitive-analysis',
+    name: 'Competitive Analysis',
+    description: 'Analyze competitors: product features, pricing, market positioning, and strategic insights.',
+    category: 'research',
+    tags: ['competitive', 'market', 'analysis'],
+    author: 'Community',
+    repo: 'https://github.com/skillcreatorai/Ai-Agent-Skills',
+    official: false,
+    useCase: 'Use when researching competitors, analyzing market positioning, or preparing competitive intelligence reports.',
+    howToUse: '1. Identify key competitors\n2. Analyze product features\n3. Compare pricing models\n4. Synthesize strategic insights',
+    skillMd: `# Competitive Analysis
+
+Research and analyze market competitors.
+
+## Research Areas
+- Product features comparison
+- Pricing and packaging
+- Target audience
+- Market positioning
+- Strengths and weaknesses
+
+## Data Sources
+- Company websites
+- Review sites (G2, Capterra)
+- Social media
+- Press releases
+- Job postings (for strategy hints)
+
+## Output
+- Feature comparison matrix
+- SWOT analysis
+- Positioning map
+- Strategic recommendations`,
+  },
+  {
+    id: 'lead-research',
+    name: 'Lead Research',
+    description: 'Research and qualify leads: company info, decision makers, pain points, and engagement opportunities.',
+    category: 'research',
+    tags: ['leads', 'sales', 'research'],
+    author: 'Community',
+    repo: 'https://github.com/skillcreatorai/Ai-Agent-Skills',
+    official: false,
+    useCase: 'Use when researching potential customers, qualifying leads, or preparing for sales outreach.',
+    howToUse: '1. Research company background\n2. Identify decision makers\n3. Find pain points and triggers\n4. Suggest engagement approach',
+    skillMd: `# Lead Research
+
+Research and qualify sales leads.
+
+## Company Research
+- Industry and size
+- Recent news and funding
+- Technology stack
+- Growth indicators
+
+## Contact Research
+- Decision makers
+- Organizational structure
+- LinkedIn profiles
+- Email patterns
+
+## Qualification
+- Budget indicators
+- Authority level
+- Need signals
+- Timeline hints`,
+  },
+  {
+    id: 'hf-model-eval',
+    name: 'HF Model Evaluation',
+    description: 'Evaluate ML models on Hugging Face: benchmarks, metrics, and comparison reports.',
+    category: 'research',
+    tags: ['huggingface', 'evaluation', 'ml', 'benchmarks'],
+    author: 'Hugging Face',
+    repo: 'https://github.com/huggingface/skills',
+    official: false,
+    useCase: 'Use when evaluating ML models, running benchmarks, or comparing model performance.',
+    howToUse: '1. Select evaluation metrics\n2. Prepare test datasets\n3. Run evaluation pipeline\n4. Generate comparison reports',
+    skillMd: `# HF Model Evaluation
+
+Evaluate and benchmark ML models.
+
+## Metrics
+- Accuracy, Precision, Recall, F1
+- BLEU, ROUGE for text
+- Perplexity for language models
+- Custom metrics
+
+## Evaluation Pipeline
+\`\`\`python
+from evaluate import load
+metric = load("accuracy")
+results = metric.compute(
+    predictions=preds,
+    references=labels
+)
+\`\`\`
+
+## Comparison
+- Model A vs Model B
+- Before/after fine-tuning
+- Cross-dataset evaluation`,
+  },
+  {
+    id: 'context-engineering',
+    name: 'Context Engineering',
+    description: 'Master context management for AI agents: compression, memory systems, and multi-agent patterns.',
+    category: 'research',
+    tags: ['context', 'agents', 'memory', 'architecture'],
+    author: 'Murat Can Koylan',
+    repo: 'https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering',
+    featured: true,
+    official: false,
+    useCase: 'Use when building AI agents, designing memory systems, or optimizing context usage in LLM applications.',
+    howToUse: '1. Understand context fundamentals\n2. Apply compression strategies\n3. Design memory architecture\n4. Implement multi-agent patterns',
+    skillMd: `# Context Engineering
+
+Master context management for AI agents.
+
+## Core Concepts
+- Context window limits
+- Progressive disclosure
+- Context degradation patterns
+
+## Compression Strategies
+- Summarization
+- Selective retrieval
+- Hierarchical memory
+
+## Multi-Agent Patterns
+- Orchestrator pattern
+- Peer-to-peer
+- Hierarchical delegation
+
+## Memory Systems
+- Short-term (conversation)
+- Long-term (persistent)
+- Graph-based (relationships)`,
+  },
+  {
+    id: 'content-researcher',
+    name: 'Content Researcher',
+    description: 'Research topics thoroughly and write content with proper citations and source verification.',
+    category: 'research',
+    tags: ['content', 'writing', 'citations', 'research'],
+    author: 'Community',
+    repo: 'https://github.com/skillcreatorai/Ai-Agent-Skills',
+    official: false,
+    useCase: 'Use when writing research-backed content, blog posts with citations, or technical articles requiring source verification.',
+    howToUse: '1. Define research scope\n2. Gather and verify sources\n3. Synthesize information\n4. Write with proper citations',
+    skillMd: `# Content Research & Writing
+
+Research-backed content creation.
+
+## Research Process
+1. Define topic and scope
+2. Identify authoritative sources
+3. Verify claims across sources
+4. Note conflicting information
+
+## Source Types
+- Academic papers
+- Official documentation
+- Reputable news outlets
+- Industry reports
+
+## Citation Format
+- Inline links for web content
+- Footnotes for formal documents
+- Bibliography for papers
+
+## Quality Checks
+- Fact verification
+- Source credibility
+- Recency of information`,
+  },
+  {
+    id: 'meeting-analyzer',
+    name: 'Meeting Analyzer',
+    description: 'Analyze meeting transcripts: extract action items, decisions, key points, and follow-ups.',
+    category: 'research',
+    tags: ['meetings', 'transcripts', 'analysis', 'productivity'],
+    author: 'Community',
+    repo: 'https://github.com/skillcreatorai/Ai-Agent-Skills',
+    official: false,
+    useCase: 'Use when processing meeting recordings, extracting action items, or creating meeting summaries.',
+    howToUse: '1. Load meeting transcript\n2. Identify speakers\n3. Extract key information\n4. Generate structured summary',
+    skillMd: `# Meeting Analysis
+
+Extract insights from meeting transcripts.
+
+## Extraction
+- Action items with owners
+- Decisions made
+- Questions raised
+- Follow-up topics
+
+## Summary Structure
+1. Meeting overview
+2. Key decisions
+3. Action items (who, what, when)
+4. Open questions
+5. Next steps
+
+## Output Formats
+- Executive summary
+- Detailed notes
+- Action item list
+- Follow-up email draft`,
   },
 ];

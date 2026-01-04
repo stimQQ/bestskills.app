@@ -8,6 +8,7 @@
     "start": "next start",
     "lint": "eslint",
     "fetch-skills": "npx tsx scripts/fetch-skills.ts",
+    "fetch-all-skills": "npx tsx scripts/fetch-all-skills.ts",
     "update-skills": "npm run fetch-skills && npx tsx scripts/merge-skills.ts"
   },
   "dependencies": {

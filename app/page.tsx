@@ -1,65 +1,138 @@
-import Image from "next/image";
+import { CategoryCard } from '@/components/CategoryCard';
+import { SkillCard } from '@/components/SkillCard';
+import { getAllCategories, getFeaturedSkills, getAllSkills, getSkillCount } from '@/lib/skills';
+import { categories } from '@/data/categories';
+import Link from 'next/link';
 
-export default function Home() {
+export default async function HomePage() {
+  const allCategories = await getAllCategories();
+  const featuredSkills = await getFeaturedSkills();
+  const allSkills = await getAllSkills();
+  const skillCount = await getSkillCount();
+
+  // Group skills by category
+  const skillsByCategory = categories.map((cat) => ({
+    category: cat,
+    skills: allSkills.filter((s) => s.category === cat.id),
+  }));
+
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
+    <div className="min-h-screen">
+      {/* Hero Section */}
+      <section className="py-20 px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-4xl text-center">
+          <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight">
+            <span className="gradient-text">Curated Agent Skills</span>
+            <br />
+            <span className="text-white">for AI Coding Assistants</span>
           </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+          <p className="mt-6 text-lg sm:text-xl text-gray-400 max-w-2xl mx-auto">
+            Hand-picked collection of {skillCount}+ high-quality SKILL.md files.
+            Find the best skills for Claude Code, Codex, Cursor, and VS Code.
           </p>
+
+          {/* Supported Platforms */}
+          <div className="mt-8 flex flex-wrap justify-center gap-3">
+            {['Claude Code', 'OpenAI Codex', 'Cursor', 'VS Code', 'GitHub Copilot'].map((platform) => (
+              <span
+                key={platform}
+                className="inline-flex items-center px-4 py-2 rounded-full text-sm bg-[#1a1a1a] border border-[#262626] text-gray-300"
+              >
+                {platform}
+              </span>
+            ))}
+          </div>
+
+          {/* CTA */}
+          <div className="mt-10 flex flex-wrap justify-center gap-4">
+            <a
+              href="#categories"
+              className="inline-flex items-center px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-blue-500 text-white font-medium hover:opacity-90 transition-opacity"
+            >
+              Browse Categories
+            </a>
+            <a
+              href="https://github.com/anthropics/skills"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-lg border border-[#262626] text-gray-300 hover:border-[#404040] transition-colors"
+            >
+              <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+              </svg>
+              View on GitHub
+            </a>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </section>
+
+      {/* Categories Section */}
+      <section id="categories" className="py-16 px-4 sm:px-6 lg:px-8 bg-[#0f0f0f]">
+        <div className="mx-auto max-w-7xl">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl font-bold text-white">Browse by Category</h2>
+            <p className="mt-2 text-gray-400">Find skills organized by use case</p>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            {allCategories.map((category) => (
+              <CategoryCard key={category.id} category={category} />
+            ))}
+          </div>
         </div>
-      </main>
+      </section>
+
+      {/* Featured Skills Section */}
+      <section className="py-16 px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-7xl">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl font-bold text-white">Featured Skills</h2>
+            <p className="mt-2 text-gray-400">Top picks from our curated collection</p>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {featuredSkills.slice(0, 6).map((skill) => (
+              <SkillCard key={skill.id} skill={skill} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* All Skills Section */}
+      <section id="skills" className="py-16 px-4 sm:px-6 lg:px-8 bg-[#0f0f0f]">
+        <div className="mx-auto max-w-7xl">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl font-bold text-white">All Skills</h2>
+            <p className="mt-2 text-gray-400">Complete collection organized by category</p>
+          </div>
+
+          {skillsByCategory.map(({ category, skills }) => (
+            skills.length > 0 && (
+              <div key={category.id} className="mb-12">
+                <div className="flex items-center justify-between mb-6">
+                  <div className="flex items-center gap-3">
+                    <span className="text-2xl">{category.icon}</span>
+                    <h3 className="text-xl font-semibold text-white">{category.name}</h3>
+                    <span className="text-sm text-gray-500">({skills.length})</span>
+                  </div>
+                  <Link
+                    href={`/category/${category.id}`}
+                    className="text-sm text-purple-400 hover:text-purple-300 transition-colors"
+                  >
+                    View all →
+                  </Link>
+                </div>
+
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                  {skills.slice(0, 3).map((skill) => (
+                    <SkillCard key={skill.id} skill={skill} />
+                  ))}
+                </div>
+              </div>
+            )
+          ))}
+        </div>
+      </section>
     </div>
   );
 }

@@ -64,8 +64,8 @@ export default async function CategoryPage({ params }: PageProps) {
           <div className="flex items-center gap-3">
             <span className="text-3xl">{category.icon}</span>
             <div>
-              <h1 className="text-2xl font-semibold text-white">{category.name}</h1>
-              <p className="mt-1 text-sm text-[#a1a1aa]">{category.description}</p>
+              <h1 className="text-3xl font-semibold text-white">{category.name}</h1>
+              <p className="mt-1 text-base text-[#a1a1aa]">{category.description}</p>
             </div>
           </div>
         </div>
@@ -74,7 +74,7 @@ export default async function CategoryPage({ params }: PageProps) {
       {/* Skills Grid */}
       <section className="py-12 px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-6xl">
-          <p className="mb-6 text-sm text-[#71717a]">
+          <p className="mb-6 text-base text-[#71717a]">
             {skills.length} skill{skills.length !== 1 ? 's' : ''}
           </p>
 
@@ -95,7 +95,7 @@ export default async function CategoryPage({ params }: PageProps) {
       {/* Other Categories */}
       <section className="py-12 px-4 sm:px-6 lg:px-8 border-t border-[#27272a]">
         <div className="mx-auto max-w-6xl">
-          <h2 className="text-base font-medium text-white mb-4">Other Categories</h2>
+          <h2 className="text-xl font-medium text-white mb-4">Other Categories</h2>
           <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-3">
             {otherCategories.map((cat) => (
               <Link
@@ -104,7 +104,7 @@ export default async function CategoryPage({ params }: PageProps) {
                 className="flex items-center gap-2 p-3 rounded-lg bg-[#18181b] border border-[#27272a] hover:border-[#3f3f46] transition-colors"
               >
                 <span className="text-lg">{cat.icon}</span>
-                <span className="text-xs text-[#a1a1aa]">{cat.name}</span>
+                <span className="text-sm text-[#a1a1aa]">{cat.name}</span>
               </Link>
             ))}
           </div>

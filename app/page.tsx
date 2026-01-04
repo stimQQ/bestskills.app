@@ -21,10 +21,10 @@ export default async function HomePage() {
       {/* Hero Section */}
       <section className="hero-bg relative py-24 px-4 sm:px-6 lg:px-8 border-b border-[#27272a] overflow-hidden">
         <div className="relative z-10 mx-auto max-w-3xl text-center">
-          <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white">
+          <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-white">
             Curated Agent Skills
           </h1>
-          <p className="mt-6 text-lg text-[#a1a1aa]">
+          <p className="mt-6 text-xl text-[#a1a1aa]">
             Hand-picked collection of {skillCount} high-quality SKILL.md files for Claude, Cursor, Codex, and other AI agents.
           </p>
 
@@ -67,7 +67,7 @@ export default async function HomePage() {
       <section id="categories" className="relative py-16 px-4 sm:px-6 lg:px-8">
         <div className="relative z-10 mx-auto max-w-6xl">
           <div className="mb-10">
-            <h2 className="text-2xl font-semibold text-white">Categories</h2>
+            <h2 className="text-3xl font-semibold text-white">Categories</h2>
           </div>
 
           <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-4">
@@ -82,8 +82,8 @@ export default async function HomePage() {
       <section id="skills" className="relative py-16 px-4 sm:px-6 lg:px-8 border-t border-[#27272a]">
         <div className="relative z-10 mx-auto max-w-6xl">
           <div className="mb-10">
-            <h2 className="text-2xl font-semibold text-white">All Skills</h2>
-            <p className="mt-2 text-[#71717a]">{skillCount} curated skills with tutorials</p>
+            <h2 className="text-3xl font-semibold text-white">All Skills</h2>
+            <p className="mt-2 text-base text-[#71717a]">{skillCount} curated skills with tutorials</p>
           </div>
 
           {skillsByCategory.map(({ category, skills }) => (
@@ -92,12 +92,12 @@ export default async function HomePage() {
                 <div className="flex items-center justify-between mb-6">
                   <div className="flex items-center gap-3">
                     <span className="text-2xl">{category.icon}</span>
-                    <h3 className="text-lg font-medium text-white">{category.name}</h3>
-                    <span className="text-sm text-[#71717a]">({skills.length})</span>
+                    <h3 className="text-xl font-medium text-white">{category.name}</h3>
+                    <span className="text-base text-[#71717a]">({skills.length})</span>
                   </div>
                   <Link
                     href={`/category/${category.id}`}
-                    className="text-sm text-[#a1a1aa] hover:text-white transition-colors"
+                    className="text-base text-[#a1a1aa] hover:text-white transition-colors"
                   >
                     View all →
                   </Link>

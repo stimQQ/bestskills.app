@@ -12,8 +12,8 @@ export function SkillCard({ skill }: SkillCardProps) {
       <div className="skill-card rounded-lg p-4 h-full">
         <div className="flex items-start justify-between gap-3">
           <div className="flex-1 min-w-0">
-            <h3 className="text-sm font-medium text-white">{skill.name}</h3>
-            <p className="mt-1.5 text-xs text-[#71717a] line-clamp-2">{skill.description}</p>
+            <h3 className="text-base font-medium text-white">{skill.name}</h3>
+            <p className="mt-1.5 text-sm text-[#71717a] line-clamp-2">{skill.description}</p>
           </div>
         </div>
 
@@ -24,7 +24,7 @@ export function SkillCard({ skill }: SkillCardProps) {
           ))}
         </div>
 
-        <div className="mt-3 text-xs text-[#71717a]">
+        <div className="mt-3 text-sm text-[#71717a]">
           {skill.author}
         </div>
       </div>

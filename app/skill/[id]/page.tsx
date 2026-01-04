@@ -70,8 +70,8 @@ export default async function SkillPage({ params }: PageProps) {
 
           {/* Skill Header */}
           <div>
-            <h1 className="text-2xl font-semibold text-white">{skill.name}</h1>
-            <p className="mt-2 text-sm text-[#a1a1aa]">{skill.description}</p>
+            <h1 className="text-3xl font-semibold text-white">{skill.name}</h1>
+            <p className="mt-2 text-base text-[#a1a1aa]">{skill.description}</p>
 
             {/* Tags */}
             <div className="mt-4 flex flex-wrap gap-1.5">
@@ -108,28 +108,28 @@ export default async function SkillPage({ params }: PageProps) {
         <div className="mx-auto max-w-4xl">
           {/* When to Use */}
           <div className="mb-10">
-            <h2 className="text-base font-medium text-white mb-3">When to Use</h2>
+            <h2 className="text-xl font-medium text-white mb-3">When to Use</h2>
             <div className="p-4 rounded-lg bg-[#18181b] border border-[#27272a]">
-              <p className="text-sm text-[#a1a1aa] leading-relaxed">{skill.useCase}</p>
+              <p className="text-base text-[#a1a1aa] leading-relaxed">{skill.useCase}</p>
             </div>
           </div>
 
           {/* How to Use */}
           <div className="mb-10">
-            <h2 className="text-base font-medium text-white mb-3">How to Use</h2>
+            <h2 className="text-xl font-medium text-white mb-3">How to Use</h2>
             <div className="p-4 rounded-lg bg-[#18181b] border border-[#27272a]">
-              <div className="text-sm text-[#a1a1aa] leading-relaxed whitespace-pre-line">{skill.howToUse}</div>
+              <div className="text-base text-[#a1a1aa] leading-relaxed whitespace-pre-line">{skill.howToUse}</div>
             </div>
           </div>
 
           {/* SKILL.md Content */}
           <div className="mb-10">
             <div className="flex items-center justify-between mb-3">
-              <h2 className="text-base font-medium text-white">SKILL.md</h2>
+              <h2 className="text-xl font-medium text-white">SKILL.md</h2>
               <CopyButton text={skill.skillMd} />
             </div>
             <div className="p-4 rounded-lg bg-[#0f0f0f] border border-[#27272a] overflow-x-auto">
-              <pre className="text-sm text-[#a1a1aa] font-mono whitespace-pre-wrap">{skill.skillMd}</pre>
+              <pre className="text-base text-[#a1a1aa] font-mono whitespace-pre-wrap">{skill.skillMd}</pre>
             </div>
           </div>
         </div>
@@ -139,7 +139,7 @@ export default async function SkillPage({ params }: PageProps) {
       {relatedSkills.length > 0 && (
         <section className="py-12 px-4 sm:px-6 lg:px-8 border-t border-[#27272a]">
           <div className="mx-auto max-w-6xl">
-            <h2 className="text-base font-medium text-white mb-4">Related Skills</h2>
+            <h2 className="text-xl font-medium text-white mb-4">Related Skills</h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {relatedSkills.map((relatedSkill) => (
                 <SkillCard key={relatedSkill.id} skill={relatedSkill} />

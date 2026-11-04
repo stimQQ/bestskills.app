@@ -1,0 +1,115 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/skill/:id(doc-coauthoring|document-skills|docx|file-organizer|internal-comms|invoice-organizer|meeting-insights-analyzer|pdf|pptx|xlsx)/",
+      "destination": "/category/office/",
+      "permanent": true
+    },
+    {
+      "source": "/skill/:id(doc-coauthoring|document-skills|docx|file-organizer|internal-comms|invoice-organizer|meeting-insights-analyzer|pdf|pptx|xlsx)",
+      "destination": "/category/office/",
+      "permanent": true
+    },
+    {
+      "source": "/skill/:id(brand-guidelines|canvas-design|frontend-design|theme-factory)/",
+      "destination": "/category/design/",
+      "permanent": true
+    },
+    {
+      "source": "/skill/:id(brand-guidelines|canvas-design|frontend-design|theme-factory)",
+      "destination": "/category/design/",
+      "permanent": true
+    },
+    {
+      "source": "/skill/:id(image-enhancer|imagen|slack-gif-creator)/",
+      "destination": "/category/image/",
+      "permanent": true
+    },
+    {
+      "source": "/skill/:id(image-enhancer|imagen|slack-gif-creator)",
+      "destination": "/category/image/",
+      "permanent": true
+    },
+    {
+      "source": "/skill/:id(video-downloader)/",
+      "destination": "/category/video/",
+      "permanent": true
+    },
+    {
+      "source": "/skill/:id(video-downloader)",
+      "destination": "/category/video/",
+      "permanent": true
+    },
+    {
+      "source": "/skill/:id(content-research-writer)/",
+      "destination": "/category/writing/",
+      "permanent": true
+    },
+    {
+      "source": "/skill/:id(content-research-writer)",
+      "destination": "/category/writing/",
+      "permanent": true
+    },
+    {
+      "source": "/skill/:id(competitive-ads-extractor|domain-name-brainstormer|lead-research-assistant)/",
+      "destination": "/category/social/",
+      "permanent": true
+    },
+    {
+      "source": "/skill/:id(competitive-ads-extractor|domain-name-brainstormer|lead-research-assistant)",
+      "destination": "/category/social/",
+      "permanent": true
+    },
+    {
+      "source": "/skill/:id(artifacts-builder|aws-agentic-ai|aws-cdk-development|aws-cost-operations|aws-serverless-eda|brainstorming|changelog-generator|creating-skills|developer-growth-analysis|dispatching-parallel-agents|executing-plans|ffuf|finishing-a-development-branch|git-commit|github-pr-creation|github-pr-merge|github-pr-review|ios-simulator|linear|mcp-builder|playwright|postgres|pypict|raffle-winner-picker|receiving-code-review|requesting-code-review|skill-creator|subagent-driven-development|systematic-debugging|test-driven-development|using-git-worktrees|using-superpowers|verification-before-completion|web-artifacts-builder|webapp-testing|writing-plans|writing-skills)/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/skill/:id(artifacts-builder|aws-agentic-ai|aws-cdk-development|aws-cost-operations|aws-serverless-eda|brainstorming|changelog-generator|creating-skills|developer-growth-analysis|dispatching-parallel-agents|executing-plans|ffuf|finishing-a-development-branch|git-commit|github-pr-creation|github-pr-merge|github-pr-review|ios-simulator|linear|mcp-builder|playwright|postgres|pypict|raffle-winner-picker|receiving-code-review|requesting-code-review|skill-creator|subagent-driven-development|systematic-debugging|test-driven-development|using-git-worktrees|using-superpowers|verification-before-completion|web-artifacts-builder|webapp-testing|writing-plans|writing-skills)",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/category/:id(documents|presentations|data)/",
+      "destination": "/category/office/",
+      "permanent": true
+    },
+    {
+      "source": "/category/:id(documents|presentations|data)",
+      "destination": "/category/office/",
+      "permanent": true
+    },
+    {
+      "source": "/category/:id(communication)/",
+      "destination": "/category/writing/",
+      "permanent": true
+    },
+    {
+      "source": "/category/:id(communication)",
+      "destination": "/category/writing/",
+      "permanent": true
+    },
+    {
+      "source": "/category/:id(research)/",
+      "destination": "/category/learning/",
+      "permanent": true
+    },
+    {
+      "source": "/category/:id(research)",
+      "destination": "/category/learning/",
+      "permanent": true
+    },
+    {
+      "source": "/category/:id(coding|automation)/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/category/:id(coding|automation)",
+      "destination": "/",
+      "permanent": true
+    }
+  ]
+}

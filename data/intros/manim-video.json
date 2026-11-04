@@ -1,0 +1,44 @@
+{
+  "tagline": "Plans, codes and renders 3Blue1Brown-style animated explainers for math, algorithms, data and technical ideas using Manim, a Python animation library.",
+  "overview": [
+    "Manim is the Python animation library behind the well-known 3Blue1Brown math videos; this skill uses its community edition. It turns your AI agent into a small Manim production team: describe a concept, an equation, an algorithm, a data set or a research paper, and it plans the story, writes the animation code, renders the scenes and stitches them into a video. It is for teachers, students, science communicators and technical creators who want clear animated explanations without learning Manim themselves.",
+    "The skill brings a teaching mindset as well as code. The agent writes a plan first (the misconception to correct, the moment of insight, the scene list, the color palette and an optional voiceover script) and follows design rules: show the shape before the formula, dim background elements so attention lands in the right place, pause after each reveal, and keep colors and fonts consistent across scenes. Reference guides cover equations, graphs, 3D scenes, camera moves, narration sync, paper explainers and common errors.",
+    "You get a plan, a Python script with one class per scene, and a stitched final.mp4, drafted at 480p for speed and finished at 1080p and 60 frames per second. Narration can be added through a text-to-speech service. Setup is the main hurdle, since Manim needs Python, ffmpeg and a LaTeX installation on your computer, and changes mean editing code rather than dragging things on screen."
+  ],
+  "capabilities": [
+    "Explains a concept or research paper as an animated story built around one key insight.",
+    "Animates equation derivations step by step, transforming one line of math into the next.",
+    "Shows algorithms running on data structures and turns data into animated charts and counters.",
+    "Builds system architecture diagrams piece by piece, plus rotating 3D surfaces and curves.",
+    "Adds subtitles to every animation and optional voiceover timed to the visuals.",
+    "Exports landscape, vertical 9:16 or square video, preview stills and GIFs.",
+    "Offers creative reframing techniques when you ask for an unconventional take on a familiar topic."
+  ],
+  "useCases": [
+    "You teach high school math and want a two-minute animation that shows why the Pythagorean theorem works before revealing the formula.",
+    "You are writing about a sorting algorithm and want a clip that shows it rearranging an array step by step.",
+    "You read a machine learning paper and want a short animated summary of its main idea for a presentation.",
+    "You want a vertical explainer on compound interest with animated charts for social media."
+  ],
+  "howItWorks": [
+    "The agent checks your setup with the bundled script, which looks for Python, Manim, LaTeX and ffmpeg.",
+    "It writes plan.md with the narrative arc, scene list, visual elements, color palette and, if wanted, a voiceover script.",
+    "It writes script.py with one independently renderable scene per class, using the skill's palettes, timing table and type sizes.",
+    "It renders quick low-resolution drafts and still previews, compares them with the plan and fixes layout or timing.",
+    "It renders the final scenes in high quality and joins them into final.mp4 with ffmpeg, adding narration or music if requested."
+  ],
+  "requirements": [
+    "Python 3.10 or later",
+    "Manim Community Edition v0.20 or later (installed with pip install manim)",
+    "A LaTeX distribution for rendering equations: MacTeX on macOS, texlive-full on Linux or MiKTeX on Windows",
+    "ffmpeg",
+    "Optional: an ElevenLabs API key or another text-to-speech service such as Google TTS or Azure, for narration"
+  ],
+  "examplePrompts": [
+    "Make a 3Blue1Brown-style animation explaining why the derivative of sin(x) is cos(x).",
+    "Animate how binary search works on a sorted array of 16 numbers.",
+    "Create a short animated explainer of the main idea in this paper, with voiceover.",
+    "Turn this sales growth data into an animated bar chart video in 9:16 format."
+  ],
+  "tags": ["animation", "math", "explainer-video", "manim", "education"]
+}

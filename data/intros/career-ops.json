@@ -1,0 +1,43 @@
+{
+  "tagline": "Scores job postings against your CV, tailors an ATS-friendly resume and cover letter for each, and tracks applications on your own computer.",
+  "overview": [
+    "Career Ops is an open-source job search assistant for people applying to many roles who want to spend their effort on the right ones. You paste a job link or description; it checks that the posting is still live, scores the fit from 1 to 5 against your actual CV and advises against applying below 4.0. It runs inside an AI command-line tool such as Claude Code, Codex or OpenCode and keeps your files on your own machine.",
+    "This skill is the command router for the full career-ops project, which holds the actual workflows (called modes), scripts and templates. With the project installed, a pasted job produces an evaluation report covering CV match, gaps, level strategy, pay research, interview stories and a check for stale or reposted listings, then a tailored CV as a PDF and a tracker entry. Other modes scan job boards, compare offers, research companies, draft cover letters, emails and LinkedIn notes, and run interview practice.",
+    "It never submits applications or sends messages: everything is a draft you review and send yourself. Early runs are rough until it learns your CV and preferences, which it asks about in chat. A few modes keep their original Spanish names, such as oferta and contacto, though output can be set to your language. Without the project installed, the skill only offers to set it up."
+  ],
+  "capabilities": [
+    "Evaluates a job posting against your CV and recommends whether to apply, warning you off weak fits.",
+    "Generates an ATS-readable CV tailored to each job as a PDF, with Markdown and LaTeX versions available.",
+    "Drafts cover letters, application emails and short LinkedIn messages to hiring managers or recruiters, without sending them.",
+    "Scans job boards on Ashby, Greenhouse, Lever and Wellfound, with over 100 companies preconfigured.",
+    "Keeps an application tracker with follow-up reminders and analyses rejection patterns over time.",
+    "Prepares company-specific interview guides, practice questions with feedback and post-interview debriefs.",
+    "Fills in online application forms alongside you in a browser and stops before the Submit button."
+  ],
+  "useCases": [
+    "You have 30 open tabs of job postings and want to know which five are worth a tailored application.",
+    "You keep rewriting your resume for every role and want a tailored, ATS-friendly PDF built from one master CV.",
+    "You have an interview at a specific company next week and want a prep plan and practice questions.",
+    "You have had a run of rejections and want to see what they have in common and which skills you are missing."
+  ],
+  "howItWorks": [
+    "On first use the agent looks for a career-ops folder and, with your permission, installs one using a single npx command.",
+    "A first-run chat collects your CV, target roles and deal-breakers, which are stored as files on your computer.",
+    "When you paste a job link or description, it confirms the posting is live and writes an evaluation report scoring the fit.",
+    "It produces a tailored CV PDF using Playwright (a browser automation tool) and adds a row to your application tracker.",
+    "Other requests go to named modes such as scan, cover, interview-prep or tracker, each with its own instructions file."
+  ],
+  "requirements": [
+    "Node.js, used to install career-ops and run its scripts",
+    "The career-ops project, installed with npx @santifer/career-ops init or as a Claude Code plugin",
+    "An AI command-line tool such as Claude Code, Codex or OpenCode, with access to the AI model it uses",
+    "Playwright's Chromium browser, for PDF generation and the form-filling assistant"
+  ],
+  "examplePrompts": [
+    "Evaluate this job for me: https://jobs.example.com/senior-product-designer",
+    "/career-ops scan",
+    "Make a tailored CV PDF and cover letter for the last role you evaluated.",
+    "Help me prepare for my interview at Acme next Tuesday."
+  ],
+  "tags": ["job search", "resume", "cover letters", "interviews", "career"]
+}

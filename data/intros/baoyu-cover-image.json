@@ -1,0 +1,47 @@
+{
+  "tagline": "Designs a cover image for your article from its content, letting you pick the cover type, colors, drawing style, title text and mood.",
+  "overview": [
+    "Baoyu Cover Image makes header images for blog posts, newsletters and other articles. You hand it an article file or pasted text, and it reads the topic, tone and keywords before proposing a cover. It is aimed at writers and creators who want a consistent, designed-looking cover for every piece without opening a design tool. It comes from Baoyu's (JimLiu) collection of content-workflow skills, and it can render the title in English, Chinese, Japanese and other languages.",
+    "Instead of relying on a one-line prompt, it describes each cover along separate dimensions: six cover types (such as hero, conceptual, metaphor or typography), 11 color palettes, 7 rendering styles (flat vector, hand-drawn, painterly, pixel, chalk and more), how much text appears, mood intensity and font feel. More than 20 named presets, like blueprint or watercolor, bundle common combinations. It recommends settings from your content, asks you to confirm them before generating, saves the full prompt to a file, and uses your exact article title rather than inventing one.",
+    "You end up with a cover.png in shapes such as 16:9, cinematic 2.35:1 or square 1:1, plus the saved prompt so you can regenerate or change one dimension later. The skill does not draw images itself: it needs an image generator, either built into your agent or a separate image tool with its own API key. People are drawn as simple silhouettes rather than realistic humans, and a misspelled title is fixed by regenerating the image, not by patching it."
+  ],
+  "capabilities": [
+    "Analyzes an article's topic, tone and keywords to recommend a cover type, palette and rendering style.",
+    "Offers 11 color palettes and 7 rendering styles, plus more than 20 one-word presets such as blueprint or watercolor.",
+    "Controls on-image text from no title to title and subtitle, with clean, handwritten, serif or display fonts.",
+    "Outputs covers at 16:9, 2.35:1, 4:3, 3:2, 1:1 or 3:4.",
+    "Follows your reference images for style, palette or composition, including people who should appear on the cover.",
+    "Remembers your defaults, such as watermark text, preferred palette and output folder, in a preferences file.",
+    "Quick mode skips the confirmation step and generates with automatic choices."
+  ],
+  "useCases": [
+    "You publish a weekly newsletter and want every issue to have a cover in the same visual style without hiring a designer.",
+    "You wrote a technical blog post and need a conceptual 16:9 header that shows the idea instead of a stock photo.",
+    "You run a Chinese-language account and need a cover with your exact Chinese title rendered on it.",
+    "Someone sent you a cover you like and you want one in a similar style for your own post."
+  ],
+  "howItWorks": [
+    "On first use it asks a few setup questions (watermark, preferred type, palette, rendering style, aspect ratio) and saves your answers as defaults.",
+    "It reads your article, saves any reference images, and works out the topic, tone, visual metaphors and title language.",
+    "It recommends a value for each dimension and asks you to confirm or change them, unless you asked it to skip confirmation.",
+    "It writes the complete image prompt to a file in the output folder, using your article's real title.",
+    "It sends the prompt to the available image generator, saves cover.png, and retries once if generation fails.",
+    "It reports the chosen settings and file locations; for changes it updates the prompt and regenerates, keeping a backup of the old cover."
+  ],
+  "requirements": [
+    "An image generation backend: either your agent's built-in image tool (for example in Codex or Cursor) or the author's separate baoyu-image-gen skill.",
+    "If you use baoyu-image-gen: Node.js with Bun (run through npx) and an API key for a provider such as OpenAI, Google Gemini, OpenRouter, DashScope or Replicate."
+  ],
+  "examplePrompts": [
+    "Make a cover image for my article at posts/remote-work.md",
+    "Create a 2.35:1 cinematic cover for this blog post with the title only and a bold mood",
+    "Generate a cover for this newsletter in a warm hand-drawn style with no title text",
+    "Make a square cover for this article using the blueprint style"
+  ],
+  "tags": [
+    "cover image",
+    "blogging",
+    "newsletters",
+    "ai images"
+  ]
+}

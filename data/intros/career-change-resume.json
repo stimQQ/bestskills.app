@@ -1,0 +1,37 @@
+{
+  "tagline": "Writes an honest resume for a move into a new field, translating your past work into the target job's language without inventing experience.",
+  "overview": [
+    "Career Change Resume helps people moving into a new profession or industry: a teacher heading into corporate training, a veteran entering civilian work, or a parent returning after a career break. It is part of the free Reactive Resume collection and works only from facts you give it, such as your old resume, notes or a job ad. It produces copy-ready resume text rather than a designed file.",
+    "Before writing, the agent builds a bridge table that links each requirement of the target job to something you actually did, names the transferable skill it shows, and states where that evidence stops. It keeps your real titles, employers and dates in reverse-chronological order, adds a headline such as 'Teacher transitioning to learning and development', and labels courses, side projects and volunteering for what they are. For military moves it keeps the official rank, adds a plain-language explanation, and leaves out deployment or classified details.",
+    "You get the bridge table, a resume draft and a short list of the gaps that matter most. The skill will not inflate claims: if asked to fabricate a title or a number, it declines that part and offers the strongest truthful wording. It does not promise interviews or an ATS score (the automated screening software many employers use), and ideas for future courses stay outside the resume as next steps."
+  ],
+  "capabilities": [
+    "Maps each target-job requirement to your real experience, the transferable skill it shows and where that evidence stops",
+    "Writes a transition headline and short bridge summary instead of relabeling past job titles",
+    "Translates military ranks, school jargon or industry terms into plain language while keeping the original setting",
+    "Adds a relevant-projects section ahead of work history without hiding dates or chronology",
+    "Handles a career break with a brief label you choose, without asking for the private reason",
+    "Lists the few missing qualifications that matter most, kept outside the resume"
+  ],
+  "useCases": [
+    "You have taught for years and want your first corporate training or instructional design job.",
+    "You are leaving the military and need civilian employers to understand what your role actually involved.",
+    "You are returning to work after several years caring for family and want a resume that handles the gap calmly.",
+    "You finished a bootcamp or certificate in a new field and need to present it without overstating it."
+  ],
+  "howItWorks": [
+    "Asks for the target job and level, your past roles, any training already completed, and country or licensing constraints.",
+    "Builds a bridge table connecting each target requirement to a past action, the capability it demonstrates and its limit.",
+    "Drafts the resume with a transition headline, bridge summary, optional projects section and dated work history, borrowing the job ad's wording only where it describes the same activity.",
+    "Checks every claim against what you supplied, keeps estimates approximate and moves suggestions for future study outside the resume.",
+    "If you have connected a Reactive Resume account, it shows proposed edits and saves only after you approve; otherwise it simply returns the text."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "I'm a high school teacher moving into corporate learning and development. Can you rewrite my resume for that?",
+    "Help me turn my Army logistics experience into a civilian supply chain resume.",
+    "I've been out of work for four years raising kids and want to get back into marketing. Draft a resume that handles the gap.",
+    "Here's my nursing resume and a UX research job ad. What transfers and what's missing?"
+  ],
+  "tags": ["resume", "career change", "job search", "veterans", "career break"]
+}

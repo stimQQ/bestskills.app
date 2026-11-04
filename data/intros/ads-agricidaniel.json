@@ -1,0 +1,51 @@
+{
+  "tagline": "Audits paid ad accounts on 12 platforms, from Google and Meta to TikTok and Amazon, with evidence-backed findings and draft-only changes.",
+  "overview": [
+    "Claude Ads is a full paid-advertising toolkit for Claude Code, built for agencies, consultants and in-house marketing teams. It covers twelve platforms: Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat and X. You describe your business and goals, bring account exports, screenshots or API data, and it tells you what is working, what is broken and what to fix first. One /ads command family routes to specialist workflows for audits, planning, budgets, creative, tracking, experiments, monitoring and reporting.",
+    "What sets it apart is how cautious it is. Every check ends as pass, fail, unknown or not applicable, and missing data is reported as unknown rather than guessed. Platform claims and benchmarks must carry a dated source, and stale ones are flagged. It refuses to add up conversions measured with different windows, to invent negative keywords without a search terms report, or to store API tokens in its files. Connections are read-only by default: account changes are written as drafts and applied only after an owner approves an exact plan with limits and a rollback, and permanent deletion is refused.",
+    "Each run is saved as versioned JSON, with Markdown, HTML and PDF reports rendered from it, plus owners, next actions and measurement windows. Be aware that the project calls itself a development candidate: its account health scores are currently switched off, so audits report findings and evidence coverage instead of a single score. Only Claude Code is verified; other agents are experimental. It is a professional tool and assumes you know your way around ad accounts."
+  ],
+  "capabilities": [
+    "Runs full or single-platform audits across 12 ad platforms, marking each check pass, fail, unknown or not applicable with evidence.",
+    "Builds channel, campaign, budget and measurement plans, and calculates CPA, ROAS, MER, LTV:CAC and break-even figures.",
+    "Reviews conversion tracking, attribution windows, GA4 setups and server-side conversion APIs.",
+    "Audits landing pages and ad creative, and researches competitor ads from public transparency sources.",
+    "Writes campaign concepts, ad copy and creative briefs, and can generate ad images through a configured provider.",
+    "Monitors pacing, delivery, fatigue and policy, and designs or reads out controlled experiments.",
+    "Drafts optimizations and launches as change plans that apply only after explicit owner approval."
+  ],
+  "useCases": [
+    "You manage Google and Meta ads for a client and need an evidence-backed audit to present before the contract renewal.",
+    "Your in-house team spends across five platforms and wants a budget and measurement plan that holds together.",
+    "Meta and Google report different conversion totals and you need to understand why before reporting to leadership.",
+    "You want to test a new offer and need a proper experiment design with duration and success measures."
+  ],
+  "howItWorks": [
+    "You run /ads setup and answer questions about your business, goal, main conversion, spend, platforms and who approves changes.",
+    "You supply evidence such as CSV or JSON exports, screenshots or a summary with dates, currency and timezone.",
+    "The main skill routes your request to the matching workflow and loads only the references for your active platforms.",
+    "Specialist sub-agents analyze each platform or area separately and return structured findings, which a scoring engine combines.",
+    "It saves the run in a project folder and renders Markdown, HTML or PDF reports that flag missing data and partial results.",
+    "For account changes it produces a draft with a before-and-after comparison; nothing is applied without approval."
+  ],
+  "requirements": [
+    "Claude Code, the only verified host (Codex, Gemini CLI, Cursor and others are experimental).",
+    "Python 3.11 or 3.12 for the managed dependencies the installer sets up.",
+    "Your ad account data: exports, screenshots or API access for the platforms you want reviewed, with any tokens kept in environment variables or a keychain.",
+    "Optional: a Playwright browser for page capture, and the WeasyPrint and Pango system libraries for PDF reports.",
+    "Optional: an API key for an image provider (Google Gemini, OpenAI, Stability AI or Replicate) to generate ad images."
+  ],
+  "examplePrompts": [
+    "Audit my Google Ads account using this CSV export from last month",
+    "Build a paid media plan for a $20k monthly budget across Meta and TikTok",
+    "Why do Meta and Google show different conversion totals for the same week?",
+    "Draft budget optimizations for my Microsoft Ads campaigns"
+  ],
+  "tags": [
+    "advertising",
+    "ppc",
+    "paid social",
+    "marketing",
+    "audits"
+  ]
+}

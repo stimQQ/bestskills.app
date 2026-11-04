@@ -1,0 +1,43 @@
+{
+  "tagline": "Sets up a new Obsidian vault, or adopts your existing one, as an AI-maintained wiki of linked, sourced notes, previewing every change first.",
+  "overview": [
+    "Wiki is the setup tool and front door of claude-obsidian, an open-source system that lets an AI agent maintain a personal knowledge base in Obsidian, the free Markdown note-taking app. It suits students, researchers, writers and anyone who reads a lot and wants every note linked back to its source. Use it to create a new vault, adopt a vault you already have without moving your notes, add a starter structure for a particular kind of vault, and hand later requests to the matching tool in the same package.",
+    "What sets it apart is caution. Your vault is treated as data that is never edited directly. A bundled Python command-line tool plans every change, shows you the exact paths it will create or alter, and applies them only after you approve that specific plan, as one transaction that can be rolled back if it is interrupted. Setup runs on your machine without going online, adds no Git remote and installs no plugins. Notes keep a record of which sources support their claims, and unsupported claims stay marked as unsupported.",
+    "The result is a vault with a predictable layout: untouched copies of your sources, generated notes in a wiki folder, an index, an activity log and a short summary of recent context. Starter structures exist for research, book or course study, business projects, websites, software and personal life. It is a Claude Code plugin rather than an Obsidian community plugin, and it is not a sync service or a backup, so keep your own backups."
+  ],
+  "capabilities": [
+    "Creates a new, separate Obsidian vault with a standard folder layout plus index, log and recent-context pages.",
+    "Adopts an existing Obsidian vault in place without moving or rewriting your notes.",
+    "Adds a starter structure for research, book or course, business, website, software or personal vaults.",
+    "Shows a dry-run preview of every path it will change and applies only the plan you approved.",
+    "Rolls back an interrupted write from its journal and makes an optional local Git checkpoint on request.",
+    "Routes later requests, such as adding sources, asking questions or checking vault health, to the matching tool."
+  ],
+  "useCases": [
+    "You read a lot of articles and papers for your thesis and want a vault where every note links back to the source it came from.",
+    "You already have a messy Obsidian vault and want an AI to help maintain it without moving or overwriting what you wrote.",
+    "You are starting a course and want ready-made folders for chapters, concepts, people, exercises and reflections.",
+    "You lead a small project and want decisions, stakeholders, deliverables and meeting notes in one linked knowledge base."
+  ],
+  "howItWorks": [
+    "It locates the bundled claude-obsidian command-line tool from where the plugin is installed and selects the vault you name, refusing to guess if the choice is unclear.",
+    "It runs the init command for a new vault, or adopt for an existing one, in preview mode and shows you the folder and every file it would change.",
+    "After you approve, it runs the command again with the plan's fingerprint (a SHA-256 hash), so only that exact plan is applied.",
+    "For a domain-specific structure, it drafts the extra folders and page types as one transaction, previews it and applies it once.",
+    "It reports the operation ID and changed paths, and suggests a next step without carrying it out automatically."
+  ],
+  "requirements": [
+    "Python 3.11 or newer.",
+    "The full claude-obsidian plugin or repository installed, since this tool calls its bundled command-line script.",
+    "Obsidian (free) to browse the vault visually; any Markdown editor also works.",
+    "On Windows, WSL for anything that writes to the vault.",
+    "Optional: Git, if you want local checkpoints."
+  ],
+  "examplePrompts": [
+    "Set up a new Obsidian wiki vault at ~/Documents/research-vault.",
+    "Adopt my existing Obsidian vault at ~/Notes without moving anything.",
+    "Scaffold a book companion vault for the novels I'm studying this term.",
+    "/wiki"
+  ],
+  "tags": ["obsidian", "second brain", "knowledge base", "note-taking", "pkm"]
+}

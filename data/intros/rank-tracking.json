@@ -1,0 +1,45 @@
+{
+  "tagline": "Shows which of your Google rankings rose, fell, appeared or vanished between any two periods, using your real Search Console data.",
+  "overview": [
+    "This skill stands in for a paid rank-tracking subscription when you want to know how your site's positions in Google have changed. It reads your own Google Search Console data through the free Ryze connector (an MCP connector that lets the AI read outside services) and compares two time periods. It is for site owners, bloggers and marketers who want a quick answer to 'how are my rankings?' or 'did that Google update hit me?' without logging into another dashboard.",
+    "Most rank trackers estimate positions by scraping search results every day. This skill uses the position Google itself recorded for your pages. By default it compares the last 28 days with the 28 before, leaving out the most recent days because Search Console data lags about two days, or it splits around a date you name, such as an algorithm update. It sorts searches into winners and losers (moves of two places or more), plus new and lost ones. Losers are ordered by clicks lost, so a drop from 4th to 7th on a valuable search comes before a fall from 40th to 80th on one nobody clicks.",
+    "You get a verdict first, whether you are up or down overall and the single biggest move, then four tables showing each search, its position before and after, and the change in clicks. If you asked about a specific update, it answers that question directly with the before-and-after evidence. Because the figures come from Google's own records, they reflect positions people were actually shown, not a tracker's daily sample."
+  ],
+  "capabilities": [
+    "Compares any two periods, by default the last 28 days against the previous 28.",
+    "Splits the comparison around a date you name, such as a Google algorithm update.",
+    "Classifies searches as winners, losers, new or lost, with position and click changes.",
+    "Orders losing searches by clicks lost rather than by places dropped.",
+    "Tracks movement for individual pages as well as for search queries.",
+    "Checks the live results for the biggest losers to see who took the spot, when DataForSEO tools are available."
+  ],
+  "useCases": [
+    "You publish every week and want a Monday summary of which searches moved up or down.",
+    "Google announced a core update and you want to know whether your site was affected.",
+    "Your traffic dipped and you want to see exactly which searches lost clicks.",
+    "Your site is small and a rank tracker subscription feels like overkill, but you still want regular position reports."
+  ],
+  "howItWorks": [
+    "The agent finds your site's Search Console property through the Ryze connector.",
+    "It picks two date windows, the default 28-day pair or periods either side of a date you mention, leaving out today's incomplete data.",
+    "It pulls search data by query and by page for both periods, matches them up and calculates position, click and impression changes.",
+    "It sorts results into winners, losers, new and lost, and can look at the live search results for the most important losers.",
+    "It reports a verdict and four tables, and can suggest scheduling the check to run every week."
+  ],
+  "requirements": [
+    "The Ryze MCP connector (connector.get-ryze.ai/mcp), free to add in Claude Code, claude.ai, Claude Desktop or Cursor",
+    "A Google Search Console property for your site, connected through your Ryze workspace"
+  ],
+  "examplePrompts": [
+    "How are my rankings this month?",
+    "What moved this week on mysite.com?",
+    "Did the March core update hit me?",
+    "Track my keywords and show me the biggest losers"
+  ],
+  "tags": [
+    "seo",
+    "rank tracking",
+    "search console",
+    "google rankings"
+  ]
+}

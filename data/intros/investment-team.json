@@ -1,0 +1,40 @@
+{
+  "tagline": "Sends four AI analysts to research one listed company in parallel, then merges their work into a Chinese report with a clear buy, wait or avoid call.",
+  "overview": [
+    "Part of AI Berkshire, a Chinese-language value investing toolkit. You name one listed company and your agent becomes a small research team: a business analyst using Duan Yongping's lens, a financial analyst using Warren Buffett's, an industry researcher using Charlie Munger's, and a risk assessor using Li Lu's. Each runs as a separate background agent, searches the web on its own and reports back to a team lead. It suits investors who read Chinese and want a broad, structured first look at a company listed in mainland China, Hong Kong, Taiwan or the US.",
+    "Before the team starts, it grades how much public information exists on the company (A, B or C) and adjusts the research approach, warning that more data does not mean more certainty. It checks that web search is allowed, so background agents cannot quietly fall back on outdated training knowledge, and any agent that could not go online must say so at the top of its report. Key financial figures must come from two independent sources, and market value, valuation ratios and a three-scenario price estimate are calculated with the project's Python scripts rather than mental arithmetic.",
+    "The team lead combines the four reports into a final report with a one-paragraph verdict, star ratings for each dimension, bull and bear arguments, a ten-point Buffett checklist, and suggested actions with price ranges for aggressive, steady and conservative investors. A random sample of its numbers is re-checked before the report is cleared. It uses a lot of tokens, writes in Chinese, and is research input for your own judgment, not financial advice."
+  ],
+  "capabilities": [
+    "Splits research across four parallel agents: business model and moat, financials and valuation, industry competition, and risks and management.",
+    "Grades information richness A, B or C and switches to first-principles questions when a company has little coverage.",
+    "Cross-checks financial data from two named sources per market, such as macrotrends and stockanalysis for US stocks.",
+    "Verifies market value, valuation ratios and a three-scenario price estimate with exact-arithmetic Python scripts.",
+    "Produces bull and bear cases, a ten-item Buffett checklist and tiered recommendations with price ranges.",
+    "Spot-checks about 15 percent of the report's data points against fresh sources and sends it back for fixes if any fail."
+  ],
+  "useCases": [
+    "You are thinking about buying Meituan and want a four-angle research report before deciding, not a one-sided summary.",
+    "A friend tips a recently listed Hong Kong stock with little analyst coverage, and you want to know what can and cannot be known about it.",
+    "You keep a watchlist and want comparable first reports on each company scored with the same framework."
+  ],
+  "howItWorks": [
+    "Shows you the team structure, grades the company's information richness, and checks that web search is permitted for background agents.",
+    "Creates four research tasks and launches four background agents at the same time, one per role and investing lens.",
+    "Each agent searches recent filings, industry data and news, cross-checks figures, runs the verification scripts and messages its report to the lead.",
+    "Shows a live progress table and the three to five key findings from each report as it arrives.",
+    "Merges the four reports into the final report, saves it as a Markdown file in your home folder, and runs the data spot-check with report_audit.py."
+  ],
+  "requirements": [
+    "A local copy of the AI Berkshire GitHub repository, because the skill runs Python scripts from its tools folder",
+    "Python 3 (the helper scripts use only Python's standard library)",
+    "An agent that can run several background sub-agents with web search, such as Claude Code or Codex; web search must be pre-approved so background agents are not blocked",
+    "The ability to read Chinese, since the workflow and the final report are in Chinese"
+  ],
+  "examplePrompts": [
+    "Use investment-team to research Meituan.",
+    "Run a four-analyst research team on Tencent and tell me whether it's worth buying.",
+    "Have the investment team do a full analysis of Pop Mart."
+  ],
+  "tags": ["investing", "stock research", "value investing", "multi-agent", "chinese"]
+}

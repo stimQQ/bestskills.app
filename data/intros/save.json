@@ -1,0 +1,42 @@
+{
+  "tagline": "Saves a specific answer, decision or insight from your AI chat as a linked, indexed note in your Obsidian vault, after you review it.",
+  "overview": [
+    "Save is part of claude-obsidian, an open-source system that keeps a personal knowledge base in Obsidian, the Markdown note-taking app. It solves a common problem: a useful answer, decision or analysis turns up in a conversation with your AI agent and then disappears into the chat history. When you explicitly ask, it turns just that piece into a proper note in your vault, linked to related notes and listed in the index, so you can find it and build on it later.",
+    "It is deliberately narrow. It never runs on its own, never archives a whole transcript by default, and asks one question if the scope or destination is unclear. Before writing, it reads your index and a few related pages, looks for an existing note to update instead of making a duplicate, and picks a note type such as question, concept or session. Statements from the chat are not treated as proof: they stay provisional unless real sources back them, and it will refuse rather than invent a quote or source.",
+    "Each save goes through as one reviewed change: the note, an index update, a new log entry and a refreshed short summary of recent context. You see the title, destination and changed files before anything is written, and an interrupted save can be rolled back. It works offline and needs a vault that has already been set up or adopted with claude-obsidian."
+  ],
+  "capabilities": [
+    "Turns a chosen chat answer, decision, analysis or session summary into an Obsidian note with wikilinks and properties.",
+    "Searches the vault first and, with your approval, updates an existing note instead of creating a duplicate.",
+    "Picks a fitting note type, such as question, concept, source or session.",
+    "Adds the note to your index, writes a log entry and refreshes a short recent-context page in the same step.",
+    "Keeps claims from the conversation marked as provisional unless they are backed by recorded sources.",
+    "Previews the title, destination and changed files before applying, and can roll back an interrupted save."
+  ],
+  "useCases": [
+    "After a long back-and-forth, your agent gave a clear explanation of a concept you keep forgetting, and you want it as a permanent note.",
+    "You and the agent just settled a decision for your project and you want the reasoning recorded in your project vault.",
+    "At the end of a study session you want the conclusions saved as a short note, not the whole transcript.",
+    "A comparison table the agent built is worth keeping, linked to the notes it relates to."
+  ],
+  "howItWorks": [
+    "It confirms exactly what you want saved, asking one focused question if the scope, destination or handling of sensitive content is unclear.",
+    "It finds your vault and reads the index, the recent-context page and up to five related notes.",
+    "It checks for an existing note on the same topic and drafts either a small update or a new note of the right type.",
+    "It bundles the note, index update, log entry and refreshed recent-context page into one transaction for the bundled claude-obsidian Python tool.",
+    "The tool inspects the bundle and shows you the changes; only after you approve does it apply them and report the changed paths."
+  ],
+  "requirements": [
+    "Python 3.11 or newer.",
+    "The claude-obsidian plugin or repository installed, with a vault already set up or adopted by it.",
+    "Obsidian (free) to browse the notes visually; any Markdown editor also works.",
+    "On Windows, WSL to write to the vault."
+  ],
+  "examplePrompts": [
+    "Save that answer to my vault.",
+    "Save this analysis of the three pricing options as a note.",
+    "File a short summary of this session in my wiki, just the conclusions.",
+    "/save"
+  ],
+  "tags": ["obsidian", "note-taking", "knowledge base", "pkm", "chat notes"]
+}

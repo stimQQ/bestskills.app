@@ -1,0 +1,37 @@
+{
+  "tagline": "Improves what you actually sell, not just how you describe it: value, bonuses, guarantees, honest urgency, naming and payment terms.",
+  "overview": [
+    "A guide to designing the offer itself: the package of core deliverable, bonuses, guarantee, deadline, name and price that a buyer says yes or no to. It is aimed at people selling services, courses, coaching, info products, agency retainers and high-ticket business deals. If you sell self-serve software with subscription tiers, it suggests sorting out pricing and packaging first and using this mainly for its value framing. It comes from Corey Haines's Marketing Skills collection.",
+    "Its starting point is that better copy on a weak offer helps slowly, while a stronger offer converts even with average copy. It scores your offer on the value equation popularized by Alex Hormozi's book $100M Offers: raise the dream outcome and the buyer's belief it will work, cut the time to results and the effort required. It then audits the six parts of a complete offer, picks the single weakest lever to fix this round, and draws on guides covering eight guarantee types, bonus stacking, real versus fake scarcity, and playbooks for each business type.",
+    "You end up with one rewritten part of your offer, such as a new guarantee, bonus or payment plan, plus a sober estimate of the lift to expect: it plans on roughly 10 to 40 percent relative improvement per change and treats promises of five-fold results as a warning sign. It steers you away from fake countdown timers, inflated bonus values and discounts aimed at new customers. It does not write the sales page itself."
+  ],
+  "capabilities": [
+    "Scores your offer on four levers: dream outcome, perceived likelihood of success, time to results, and effort or sacrifice.",
+    "Audits the six parts of an offer: core deliverable, bonuses, guarantee, scarcity or urgency, name, and price structure.",
+    "Recommends a guarantee type that suits your business model, with wording tips and common mistakes to avoid.",
+    "Designs bonuses that raise perceived value without cheapening the core product.",
+    "Builds real deadlines and limits, and warns against fake timers and invented 'only 3 spots left' claims.",
+    "Estimates the likely conversion lift honestly and suggests confirming combined changes with an A/B test."
+  ],
+  "useCases": [
+    "Your coaching program gets plenty of interest but few sign-ups, and you suspect the package rather than the sales page.",
+    "You want to turn open-ended freelance design work into a fixed-scope, fixed-price productized service.",
+    "You are launching a course and need a guarantee and enrollment deadline that are real rather than gimmicks.",
+    "Your agency retainer keeps losing to cheaper rivals and you want to raise its value instead of cutting the price."
+  ],
+  "howItWorks": [
+    "Reads your product marketing notes if you keep them, then identifies your business type, since each type has its own playbook.",
+    "Writes your current offer down in plain language: name, price, what buyers get, guarantee and deadline.",
+    "Scores each lever of the value equation from 1 to 10 and checks which of the six offer parts is missing or weak.",
+    "Picks the lowest-scoring lever to fix in this round and drafts the changed component, such as a guarantee or bonus.",
+    "Projects the lift conservatively, multiplying rather than adding gains, and recommends testing before rolling out every change."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "My online course isn't converting. Can you help me improve the offer?",
+    "Help me productize my bookkeeping service into a package with a guarantee.",
+    "What kind of guarantee should I offer on a $3,000 coaching program?",
+    "Build a bonus stack and a real deadline for my cohort launch."
+  ],
+  "tags": ["offers", "guarantees", "pricing", "sales", "marketing"]
+}

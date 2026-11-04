@@ -16,20 +16,20 @@ const robotoMono = Roboto_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "BestSkills - Curated Agent Skills with Tutorials for Claude, Cursor & Codex",
-  description: "Quality over quantity. Hand-picked agent skills with detailed usage guides. Skip the noise - find battle-tested SKILL.md files for Claude, Cursor, Codex and AI agents.",
-  keywords: "best agent skills, curated skills, claude skills tutorial, cursor skills guide, codex skills, SKILL.md, AI agent skills",
+  title: "BestSkills - AI Agent Skills for Writers, Designers & Creators",
+  description: "Hand-reviewed AI agent skills for writing, design, covers, short video, social media and office work, picked from popular GitHub repos. Plain-language guides and one-line install commands for Claude, Codex and Cursor.",
+  keywords: "ai skills for creators, claude skills, agent skills, writing skills, design skills, short video ai, xiaohongshu ai, ppt ai skill, SKILL.md",
   openGraph: {
-    title: "BestSkills - Curated Agent Skills with Tutorials",
-    description: "Quality over quantity. Hand-picked agent skills with detailed usage guides for Claude, Cursor & Codex.",
+    title: "BestSkills - AI Agent Skills for Creators",
+    description: "Hand-reviewed AI agent skills for writing, design, video, social media and office work, explained in plain language.",
     url: "https://bestskills.app",
     siteName: "BestSkills",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "BestSkills - Curated Agent Skills with Tutorials",
-    description: "Quality over quantity. Hand-picked agent skills with detailed usage guides for Claude, Cursor & Codex.",
+    title: "BestSkills - AI Agent Skills for Creators",
+    description: "Hand-reviewed AI agent skills for writing, design, video, social media and office work, explained in plain language.",
   },
 };
 

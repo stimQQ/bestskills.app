@@ -1,0 +1,43 @@
+{
+  "tagline": "Turns a translated SRT subtitle file into a voice-over track and, if you supply the video, a dubbed version in the new language via KrillinAI.",
+  "overview": [
+    "This skill covers the dubbing stage of KrillinAI, the open-source video translation toolkit that is now part of OpenCreator. Once you have subtitles in your target language, the agent runs the KrillinAI command-line tool to read them aloud with a text-to-speech voice, timed to the subtitle timestamps, and can place that voice over the original video. It suits creators who want to publish a video in another language with a spoken track instead of, or as well as, subtitles.",
+    "The skill gives the agent the exact command and options: which subtitle lines to voice (target language only, or the target line of a bilingual file, on top or bottom), and how to choose a voice or a voice-clone sample where the provider supports it. KrillinAI handles the timing itself: its dubbing settings merge very short lines, adjust speaking speed within set limits, and can let the language model rewrite a line that is too long to fit. Afterwards the agent checks the audio is not empty and inspects the dubbed video with ffprobe.",
+    "You get a WAV voice-over (tts_final_audio.wav) and, when a video was supplied, video_with_tts.mp4. Voice quality depends on the speech service you configure, from Edge TTS, which needs no API key, to OpenAI, Aliyun, MiniMax or Volcengine voices. This stage expects finished subtitles; it does not transcribe or translate anything itself."
+  ],
+  "capabilities": [
+    "Generates a full voice-over audio track from an SRT subtitle file, following its timestamps.",
+    "Creates a dubbed video by placing the new voice track on the original video.",
+    "Voices only target-language lines, or reads the target line from a bilingual subtitle file.",
+    "Lets you choose a provider-specific voice, or a voice-clone sample where the service supports it.",
+    "Works with OpenAI, Aliyun, MiniMax, Volcengine and Edge TTS speech services.",
+    "Checks that the audio has content and that the dubbed video has the expected length and sound track."
+  ],
+  "useCases": [
+    "You translated an English tutorial into Chinese subtitles and now want a Chinese voice-over so viewers do not have to read along.",
+    "You run a channel in two languages and want a dubbed copy of each new video without recording it twice.",
+    "You want to hear how a translated script sounds as narration before deciding whether to hire a voice actor.",
+    "You have a product demo with Japanese subtitles and want a dubbed version using a cloned voice, with a provider that supports cloning."
+  ],
+  "howItWorks": [
+    "The agent confirms the KrillinAI CLI is available and that a speech provider is set up in KrillinAI's config.toml file.",
+    "It points the tts command at your target-language SRT file, usually the one made in the subtitle stage, and at the original video if you want a dubbed copy.",
+    "KrillinAI synthesizes each line with the chosen voice, merging short lines and adjusting speed so the speech fits its time slot.",
+    "It writes the WAV audio and the dubbed video and records their locations in the job's krillinai_manifest.json file.",
+    "The agent checks that the tool reported success, the audio file is not empty, and the video's length and audio stream look right."
+  ],
+  "requirements": [
+    "The KrillinAI CLI: a prebuilt archive for macOS, Windows or Linux from the OpenCreator GitHub releases, or built from the OpenCreator source code with Node.js, pnpm and Go",
+    "ffmpeg and ffprobe installed on your computer",
+    "A speech service set in KrillinAI's config.toml: Edge TTS needs no key, while OpenAI, Aliyun Bailian, MiniMax and Volcengine need their own API credentials",
+    "Optionally, an OpenAI-compatible language model key in the same file, which the dubbing settings can use to rewrite lines too long to speak in time",
+    "A target-language SRT file, plus the original video if you want a dubbed video"
+  ],
+  "examplePrompts": [
+    "Dub this video into Chinese using the target-language subtitles from the subtitle step.",
+    "Create a voice-over WAV from translated.srt with an OpenAI voice.",
+    "Use KrillinAI and Edge TTS to make a dubbed version of origin_video.mp4.",
+    "Generate dubbing from my bilingual SRT, reading the target-language line on top."
+  ],
+  "tags": ["dubbing", "text-to-speech", "voice-over", "video-translation"]
+}

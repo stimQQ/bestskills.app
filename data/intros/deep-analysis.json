@@ -1,0 +1,45 @@
+{
+  "tagline": "Researches one A-share, Hong Kong or US stock in depth and builds a Chinese, Bloomberg-style HTML report with valuation models and a bull-bear debate.",
+  "overview": [
+    "Deep Analysis is the full research workflow of UZI-Skill, a Chinese stock-analysis toolkit, for investors who want an institution-style report on one company rather than a quick opinion. Ask it to analyze a stock, check whether it is worth buying, or write an investment committee memo, and it covers mainland A-shares, Hong Kong and US listings. The instructions are written in Chinese and the finished report is in Chinese, with first-class coverage of Chinese market data.",
+    "It splits the work between scripts and the agent. Scripts collect 22 dimensions of data from free sources, from financials and price charts to policy, peers and fund holdings, then run valuation models such as discounted cash flow (DCF), peer comparison and a leveraged-buyout test. The agent then checks every dimension for irrelevant or missing data, sends helper agents to research macro, industry and cost factors on the web, and role-plays a panel of famous investors. A built-in review with 13 checks refuses to build the report while serious problems remain.",
+    "You get a self-contained HTML report with scores, conflicting valuation results spelled out, a bull-versus-bear debate, the main risks and four suggested buying ranges for value, growth, technical and hot-money styles, plus share images and a one-line summary. A standard run takes about 5 to 8 minutes and the deepest level 15 to 20. It is a research aid: the investor views are simulations and nothing in it is investment advice."
+  ],
+  "capabilities": [
+    "Collects 22 dimensions of data per stock, including financials, price trends, valuation, peers, policy, industry, fund holdings and capital flows.",
+    "Builds DCF, peer comparison, three-statement and leveraged-buyout models, and the agent adjusts default assumptions that do not fit the company.",
+    "Has a panel of simulated investors, from Buffett to Chinese day traders, score the stock, each citing the specific rule it applied.",
+    "Writes a bull-versus-bear debate, ranked catalysts and risks, and buying ranges for four investing styles.",
+    "Produces institutional extras on request, such as initiating coverage, an investment committee memo, a catalyst calendar or a due-diligence checklist.",
+    "Spots a mistyped Chinese company name or an ETF code and asks you which stock or ETF holding you actually meant.",
+    "Runs at three depths: a 1 to 2 minute quick read, a standard report, or an institutional deep dive."
+  ],
+  "useCases": [
+    "You are thinking about buying BYD and want one report that brings together its financials, valuation, risks and how different investing styles would see it.",
+    "You hold a Hong Kong stock and want to know whether a DCF and a peer comparison agree on its value, and why if they do not.",
+    "You are preparing an investment committee discussion tomorrow and need a memo with scenarios and a clear bull and bear case.",
+    "You typed an ETF code by mistake and want to pick one of its top holdings to analyze instead.",
+    "You want a shareable report link and a summary image to send to friends after researching a stock."
+  ],
+  "howItWorks": [
+    "It identifies the stock from a code or Chinese name, asking you to choose when the name is ambiguous, and shows an update notice first if a newer version is available.",
+    "Stage one runs Python scripts that fetch the 22 data dimensions in parallel, compute the valuation models and give a first rule-based score from the investor panel.",
+    "The agent reviews each dimension, refills missing or irrelevant data with web searches or a browser, and sends three helper agents to research macro, industry and cost factors.",
+    "Helper agents role-play the investor groups, and the agent writes its own commentary, debate, conclusions, risks and buying ranges into an analysis file.",
+    "Stage two merges this into the final verdict, runs the automatic quality review, and builds the HTML report, share card, landscape summary image and one-line summary."
+  ],
+  "requirements": [
+    "Part of the UZI-Skill package: it relies on that repository's scripts, data files and requirements, so install the whole stock-deep-analyzer plugin or clone the repository.",
+    "Python 3 (the project recommends 3.10 or later) with the listed packages, including akshare, yfinance, baostock, pandas, ddgs and Playwright, plus Playwright's Chromium browser.",
+    "Internet access to free market data sources such as East Money, Xueqiu, CNInfo and Yahoo Finance; no paid data or API keys are required.",
+    "An agent that can run helper agents and search the web, such as Claude Code, for the full-depth workflow.",
+    "Optional: a free East Money Miaoxiang API key (MX_APIKEY) for more reliable A-share quotes, a Xueqiu login for extra portfolio data, and cloudflared for a public report link."
+  ],
+  "examplePrompts": [
+    "Do a deep analysis of 600519 and tell me if it's worth buying.",
+    "Give me a full report on 00700.HK with DCF and peer comparison.",
+    "Write an investment committee memo for BABA.",
+    "Deep dive on CATL at the institutional depth level."
+  ],
+  "tags": ["stocks", "equity research", "valuation", "a-shares", "chinese"]
+}

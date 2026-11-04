@@ -1,0 +1,43 @@
+{
+  "tagline": "Lets your AI agent watch a YouTube link or local video and answer questions about it, using frames and transcripts or Google's Gemini video model.",
+  "overview": [
+    "AI assistants cannot normally watch a video. This skill gives your agent a way to do it: hand it a YouTube or other video link, or a file on your computer, ask a question, and it gathers evidence from the video and answers with timestamps. It is useful for students reviewing lectures, researchers checking what was actually said or shown, creators studying other videos, and anyone who wants the gist of a long clip without sitting through it.",
+    "You pick one of two engines on first run. With a free Google AI Studio key, Gemini watches the whole video, sound included, and the agent relays its timestamped answer; your video is sent to Google and deleted afterwards. With the local engine, bundled Python scripts download the video with yt-dlp, pick frames with ffmpeg and take the transcript from captions, falling back to speech recognition on your own computer (WhisperX) or through Groq or OpenAI. The agent then looks at the frames and reads the transcript itself.",
+    "You get answers tied to specific moments, or a structured summary when you have no particular question. Accuracy is best on videos under about ten minutes; for longer ones you can focus on a time range. It runs in Claude Code, Codex and similar agents on your computer, but not in Claude's chat app or Cowork, and a transcript alone cannot confirm what appeared on screen."
+  ],
+  "capabilities": [
+    "Answers questions about a video from a URL or local file, citing timestamps.",
+    "Summarizes structure, key moments, visuals and speech when you have no specific question.",
+    "Offers four detail levels, from transcript only to every scene change, to balance accuracy against cost.",
+    "Focuses on a time range or grabs frames at moments where the speaker says to look at something.",
+    "Uses existing captions first, with local WhisperX, Groq or OpenAI transcription as a fallback.",
+    "Keeps private videos on your machine with the local engine, and can use your browser cookies for sign-in-only videos if you allow it."
+  ],
+  "useCases": [
+    "You have a 45-minute lecture recording and want to know when the professor explains the exam format.",
+    "A tutorial says to look at a setting on screen and you want the agent to read what the screen actually shows.",
+    "You are researching competitors and want a summary of what a product demo video shows and claims.",
+    "You need to check whether a quote attributed to someone was really said in a YouTube interview."
+  ],
+  "howItWorks": [
+    "On first use, the agent runs a setup check and asks you to choose Gemini or local, plus a detail level and a transcription fallback for local mode.",
+    "With Gemini, it sends the video and your question to Google's video model and relays the timestamped answer, never switching engines without asking.",
+    "With the local engine, it downloads the video with yt-dlp, extracts timestamped frames with ffmpeg and collects captions or a speech transcript.",
+    "The agent views every extracted frame alongside the transcript and answers your question, citing times.",
+    "For follow-ups, it reuses evidence it already has or reruns on a narrower time range or specific timestamps."
+  ],
+  "requirements": [
+    "Python 3.10 or later",
+    "ffmpeg, ffprobe and the latest yt-dlp, plus a JavaScript runtime such as Deno for YouTube downloads (YouTube links on the Gemini engine need none of these)",
+    "Optional: a free Google AI Studio API key for the Gemini engine",
+    "Optional: a Groq or OpenAI API key for cloud transcription, or about 3 GB of free disk and 8 GB of RAM for local WhisperX transcription",
+    "Claude Code, Codex or another agent running on your own computer; it does not work in Claude Chat or Cowork"
+  ],
+  "examplePrompts": [
+    "Watch this video and tell me the three main tips: https://youtu.be/...",
+    "Use watch on lecture.mp4 and find where the professor talks about the final exam.",
+    "What does the presenter show on screen at 4:32 in this tutorial?",
+    "Summarize this product demo with timestamps, and keep the video on my computer."
+  ],
+  "tags": ["video", "summaries", "transcripts", "youtube", "research"]
+}

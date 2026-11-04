@@ -1,0 +1,40 @@
+{
+  "tagline": "Reads one company's latest earnings through four investor lenses, then turns the findings into a WeChat article checked by a simulated reader.",
+  "overview": [
+    "Part of AI Berkshire, a Chinese-language value investing toolkit, this workflow is built around a single earnings release. You give it a company and a period, such as 'Tencent 2025Q4' or 'PDD 2025 annual report', and it produces both a research write-up for yourself and a publish-ready article for a WeChat Official Account. It suits Chinese-speaking investors and finance writers who cover company results and want both depth and a piece people will actually finish reading.",
+    "It starts from primary sources: the filing from the company's investor relations page, SEC EDGAR, the Hong Kong exchange or CNINFO, the earnings call transcript, and the previous period's materials so management's promises can be tracked. Four background agents then read the results in parallel. The Duan Yongping lens asks whether the business got better, the Buffett lens whether profits are real cash, the Munger lens how competition is shifting, and the Li Lu lens what management may be playing down. The lead then looks for where they agree and, more usefully, where they clash.",
+    "An editor agent rewrites the research as a Chinese article of 1,000 to 3,000 characters with short paragraphs and plain analogies, while a reader-reviewer agent scores it on readability, information value, credibility and usefulness. The lead fixes every must-fix item and saves seven files: the final article, the research draft, four lens reports and the review. Numbers are spot-checked before publishing. Everything it writes is in Chinese."
+  ],
+  "capabilities": [
+    "Collects the original filing, call transcript and prior-period materials, and grades how complete the primary sources are.",
+    "Runs four parallel reviews: business quality, cash and profit quality, competitive change, and risk signals in management's tone.",
+    "Compares last period's management promises with what was actually delivered this period.",
+    "Tests profit quality with checks like operating cash flow versus net profit and receivables growing faster than revenue.",
+    "Rewrites the research into a WeChat article with an informative, non-clickbait headline and separate advice for holders and watchers.",
+    "Has a simulated ordinary investor review the draft, listing must-fix problems and questions the article leaves unanswered."
+  ],
+  "useCases": [
+    "Tencent just reported quarterly results and you want to publish a thoughtful breakdown on your WeChat account the next day.",
+    "You own PDD and want to know whether the latest annual report strengthens, weakens or breaks your reason for holding it.",
+    "You want to check whether a company's management actually delivered what it promised on the last earnings call."
+  ],
+  "howItWorks": [
+    "Fetches the earnings filing and call transcript from official sources and grades source availability A, B or C.",
+    "Launches four background agents at once, each reading the results through one investor's lens and verifying figures with the project's Python scripts.",
+    "Merges the four views into a research report built around consensus, contradictions and overlooked points.",
+    "Runs an editor agent and a reader-reviewer agent in parallel to produce the article and a scored critique.",
+    "Revises the article from the critique, saves all files in a reports folder, and spot-checks the final article's numbers with report_audit.py."
+  ],
+  "requirements": [
+    "A local copy of the AI Berkshire GitHub repository, because the skill runs Python scripts from its tools folder",
+    "Python 3 (the helper scripts use only Python's standard library)",
+    "An agent that can run several background sub-agents with web search, such as Claude Code or Codex",
+    "A WeChat Official Account if you want to publish the article; the skill writes it but does not post it"
+  ],
+  "examplePrompts": [
+    "Use earnings-team on Tencent 2025Q4.",
+    "Break down PDD's latest annual report and write it up as a WeChat article.",
+    "Review Meituan's latest earnings and check whether management kept last quarter's promises."
+  ],
+  "tags": ["earnings", "investing", "wechat", "financial analysis", "chinese"]
+}

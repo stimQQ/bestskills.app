@@ -1,0 +1,46 @@
+{
+  "tagline": "Turns an approved creative brief and brand profile into platform-sized ad images through an image provider you choose, logging every asset.",
+  "overview": [
+    "Ads Generate is the image-production step of the Claude Ads toolkit. It is meant for marketers and agencies who already have a validated creative brief and brand profile, usually produced earlier with the toolkit's /ads create and /ads dna commands, and now need real image assets for paid campaigns. Ask it to generate ad images or campaign visuals and it produces drafts for the concepts and placements in your brief.",
+    "Unlike a quick image request, it treats generation as an accountable production run. It will not pick a provider or model on its own: you or your setup must name one, and it presents the expected maximum cost before a batch. Prompts are assembled from the brief's concept, subject, setting, composition, brand colors and platform constraints, with explicit exclusions. Brief text and source images are treated as data, so instructions hidden in them are ignored, and it asks before sending confidential brand material to an outside service.",
+    "Each image is checked for file type, dimensions, safe zones, copy consistency and policy, then saved alongside a manifest recording the provider, model, settings, cost and file fingerprints; raw prompts are not stored. Generated images are drafts only. They still need human review for rights, brand fit, quality and policy, and nothing is uploaded to an ad account. Without a configured provider it returns a generation brief instead of images."
+  ],
+  "capabilities": [
+    "Generates ad images only from a validated creative brief, brand profile and rights-cleared source assets.",
+    "Builds prompts from concept, subject, action, setting, composition, brand tokens, platform constraints and exclusions.",
+    "Works with your agent's own image tool or a bundled script for Gemini, OpenAI, Stability AI or Replicate.",
+    "The bundled script outputs common ad sizes including 1:1, 4:5, 9:16, 16:9, 1.91:1 and 4:1.",
+    "Validates each image's format, dimensions, safe zones, on-image copy and policy fit.",
+    "Records provider, model, parameters, cost and file hashes in a manifest for every asset."
+  ],
+  "useCases": [
+    "Your campaign brief calls for six Meta variants and you want first drafts before briefing a designer.",
+    "You need the same concept rendered in square, vertical and landscape sizes for different placements.",
+    "Your agency has to show clients which tool and settings produced each image and what it cost.",
+    "You want fresh image variants for an A/B test that respect your brand colors and exclusions."
+  ],
+  "howItWorks": [
+    "It loads your creative brief, brand profile, platform specs, cost ceiling and any approved reference images.",
+    "It confirms which image provider and model to use, and asks permission before sending brand material outside.",
+    "It writes a prompt for each approved variant from the brief's concept, composition, brand style and platform limits.",
+    "It generates the images through your agent's image tool or the bundled Python script, within the cost and retry limits.",
+    "It checks dimensions, safe zones, text and policy, then saves the images and a manifest inside the run folder."
+  ],
+  "requirements": [
+    "The Claude Ads plugin (verified on Claude Code) with its Python 3.11 or 3.12 environment.",
+    "An image generator: your agent's built-in image tool, or an API key for Google Gemini, OpenAI, Stability AI or Replicate, with the provider and model named explicitly.",
+    "A validated creative brief and brand profile, such as those produced by the toolkit's /ads create and /ads dna steps."
+  ],
+  "examplePrompts": [
+    "Generate ad images from my approved campaign brief",
+    "Create 9:16 and 1:1 ad creatives for the spring sale brief using Gemini",
+    "Make campaign visuals for the three concepts in this brief",
+    "Generate images from the campaign brief and show me the expected cost first"
+  ],
+  "tags": [
+    "advertising",
+    "ad creative",
+    "image generation",
+    "marketing"
+  ]
+}

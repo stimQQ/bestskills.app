@@ -1,0 +1,38 @@
+{
+  "tagline": "Turns a real project into a portfolio case study that shows your decisions, your share of the work and the evidence, with nothing made up.",
+  "overview": [
+    "Portfolio Case Study is for designers, product managers, engineers, data analysts, marketers and writers who need to explain a project in a portfolio, job application or work-sample request. You supply the raw material, such as notes, a resume bullet, a project brief or results, and the agent shapes it into a readable story. It comes from the free Reactive Resume collection and needs no account or publishing tool.",
+    "The skill follows a fixed structure: overview, problem, decisions, your work, results and reflection. It first asks what you personally did, who you worked with, whether the project shipped, and which names, screenshots and numbers you are allowed to show. It separates a hypothesis from a confirmed finding, an experiment from a before-and-after observation, and team work from your own. Emphasis shifts by field: design leans on reasoning and usability evidence, data on method and evaluation, marketing on audience and attribution.",
+    "You get a short opening summary, the full case study, an optional resume bullet built from the same facts, and a list of missing evidence or images to collect. It will not invent client quotes, dashboards, research sessions or a tidy failure-and-growth arc. Unshipped prototypes and failed experiments are presented as they were, which can still show good judgment."
+  ],
+  "capabilities": [
+    "Structures a project into overview, problem, decisions, contribution, results and reflection",
+    "Separates your own contribution from the team's without claiming sole authorship",
+    "Reports results with baseline, unit and time period, and avoids turning correlation into cause",
+    "Adjusts emphasis for design, product, engineering, data, marketing or writing portfolios",
+    "Flags confidential details and drafts a general version when permission to name a client is unclear",
+    "Suggests useful visuals with captions and lists missing screenshots as asset requests",
+    "Writes a short work-sample caption instead of a full case study when that is all you need"
+  ],
+  "useCases": [
+    "You redesigned a checkout flow at work and want a portfolio page that explains why you made the choices you did.",
+    "A job application asks for a work sample and you only have scattered notes and a few metrics.",
+    "Your best project was a prototype that never launched and you want to present it honestly.",
+    "You worked under an NDA and need a case study that tells the story without naming the client."
+  ],
+  "howItWorks": [
+    "Gathers the audience, your role, collaborators, timeframe, problem, constraints, key decisions, what was delivered and what happened afterward.",
+    "Classifies the work honestly, for example as a shipped product, internal project, prototype, coursework or personal project.",
+    "Confirms which names, screenshots, code and figures can be made public before using them.",
+    "Writes the narrative section by section and asks for your own reflection rather than inventing a lesson.",
+    "Checks that every outcome, quote and number has a source you supplied, and keeps editor notes separate from the publishable text."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Turn my notes on the onboarding redesign into a portfolio case study.",
+    "Write a case study for my sales dashboard project. I led the analysis but the engineers built it.",
+    "I need a short work-sample summary of a campaign I ran last year for a marketing job application.",
+    "Help me write up an app prototype that never launched for my UX portfolio, without overselling it."
+  ],
+  "tags": ["portfolio", "case study", "job search", "design", "career"]
+}

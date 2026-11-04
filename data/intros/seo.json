@@ -1,0 +1,50 @@
+{
+  "tagline": "One /seo command menu that sends your request to the right SEO check, from full site audits to schema, local SEO and AI search.",
+  "overview": [
+    "This is the entry point of Claude SEO, a free, open-source SEO toolkit for Claude Code by Agrici Daniel. You type /seo followed by a command and a web address, and it hands the job to one of 25 specialist sub-skills: full audits, single-page checks, technical SEO, content quality, Schema.org markup, sitemaps, images, local and maps SEO, backlinks, international sites, e-commerce and AI search visibility. It suits site owners, marketers, freelancers and agencies who want a structured review of a website rather than a loose chat about SEO.",
+    "Compared with asking the AI for SEO tips, the hub brings fixed rules and tools. It first works out what kind of business the site is (SaaS, local service, e-commerce, publisher or agency) and adjusts its checks. Findings feed a 0-100 SEO Health Score with stated weights and are sorted into Critical, High, Medium and Low priorities, each with the reasoning behind it and a way to tell whether the fix worked. It follows current Google guidance, such as measuring responsiveness with INP, and checks a bundled log of confirmed Google updates before linking one to a traffic drop.",
+    "You get Markdown reports you keep, with an offer to turn them into a PDF. The checks run as Python scripts in the plugin's own environment with a headless browser, so this is a Claude Code tool, not a chat prompt you can paste anywhere. Without Google API keys, page-speed figures are lab estimates and indexing is inferred from the page. Larger reports end with a short footer promoting the author's online community."
+  ],
+  "capabilities": [
+    "Offers about 30 commands, such as /seo audit, /seo page, /seo schema, /seo geo and /seo local, from one menu.",
+    "Detects the business type from homepage signals and suggests the deeper checks that fit it.",
+    "Rates sites on a 0-100 SEO Health Score weighted across technical, content, on-page, schema, speed, AI search and images.",
+    "Sorts every finding into Critical, High, Medium or Low, with a way to check that each fix worked.",
+    "Answers questions about Google core and spam updates from a bundled log that cites Google's own pages.",
+    "Uses optional data sources such as Google Search Console, GA4, Moz, Bing and DataForSEO when you connect them.",
+    "Offers a PDF report with charts after an analysis finishes."
+  ],
+  "useCases": [
+    "You run a small business website and want one place to start an SEO review without knowing which kind of check you need.",
+    "A client asks why their pages never appear in Google's AI Overviews or ChatGPT answers, and you want a structured answer.",
+    "You need valid Schema.org markup for a product page and want to see what is already there.",
+    "Traffic dropped last month and you want to know whether a confirmed Google update lines up with the date.",
+    "You look after a local service business and want its Google Business Profile, reviews and citations checked."
+  ],
+  "howItWorks": [
+    "You type /seo with a command and a URL, or describe the SEO task in plain words; an unknown command gets a list of the closest matches.",
+    "The agent reads the homepage to detect the business type, then loads the matching sub-skill and only the reference guides it needs.",
+    "Python scripts bundled with the plugin fetch and render pages in a headless Chromium browser, parse the HTML and run the checks.",
+    "For a full audit, specialist agents work in parallel and their results are merged into one score and one priority list.",
+    "Reports are saved as Markdown files, and a bundled script can turn them into a PDF with charts and an action plan."
+  ],
+  "requirements": [
+    "Claude Code 1.0.33 or newer with the full Claude SEO plugin installed, since the commands rely on its scripts and agents",
+    "Python 3.11 to 3.14; running /seo setup creates the plugin's own Python environment and installs a headless Chromium browser",
+    "Optional: free Google API access (PageSpeed Insights, Chrome UX Report, Search Console, GA4), set up with /seo google setup, for real-user data",
+    "Optional: Moz or Bing Webmaster API keys for backlink data, and your own paid accounts for extensions such as DataForSEO or Firecrawl"
+  ],
+  "examplePrompts": [
+    "/seo audit https://mybakery.com",
+    "/seo schema https://example.com/products/blue-mug",
+    "Check whether my site is ready to be cited in Google AI Overviews and ChatGPT",
+    "Did Google roll out a core update in March? My traffic fell that week."
+  ],
+  "tags": [
+    "seo",
+    "website audit",
+    "schema",
+    "ai search",
+    "local seo"
+  ]
+}

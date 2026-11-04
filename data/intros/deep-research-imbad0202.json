@@ -1,0 +1,44 @@
+{
+  "tagline": "Turns a research topic into a cited, source-checked APA 7 report, with guided question-shaping, fact-checks and full systematic reviews.",
+  "overview": [
+    "Deep Research is an academic research assistant for students, researchers and policy analysts who need to know what the literature actually says about a question, not just get a quick answer. It works on any subject. Depending on what you need, it can produce a full research report, a short brief, a literature review, a structured critique of a paper you provide, a fact-check of specific claims, a quick comparison of several papers, or a PRISMA 2020 systematic review with optional meta-analysis.",
+    "The work is organised as a team of thirteen roles. A research-question agent sharpens your topic, an architect designs the method, a bibliography agent searches and screens sources, and a verification agent grades the evidence, flags predatory journals and checks that each reference really exists in scholarly indexes such as Semantic Scholar, OpenAlex and Crossref. A devil's advocate challenges the work at three checkpoints, looking for cherry-picking and confirmation bias, and an editor and an ethics reviewer read the draft before the final revision.",
+    "If you are unsure what to study, its Socratic mode acts as a mentor that only asks questions, helping you reach your own research question instead of handing you one. Output is Markdown in your language, with academic terms kept in English. Every claim needs a citation, and a reference it cannot confirm is left out rather than marked uncertain. Reports run from about 500 words for a brief to 15,000 for a systematic review, and you still need to read and judge the key sources yourself."
+  ],
+  "capabilities": [
+    "Turns a vague interest into a focused research question with scope boundaries and two or three sub-questions.",
+    "Searches the literature, screens sources and writes an annotated bibliography in APA 7.0.",
+    "Grades sources on an evidence hierarchy, flags predatory journals and conflicts of interest, and drops references it cannot verify.",
+    "Compares a shortlist of papers by WHY, HOW and WHAT: the problem, the method, and the findings or gaps.",
+    "Fact-checks specific claims and gives a verdict for each one.",
+    "Runs PRISMA 2020 systematic reviews with risk-of-bias assessment, meta-analysis and GRADE certainty ratings.",
+    "Leads a question-only Socratic dialogue that helps you work out your own research direction."
+  ],
+  "useCases": [
+    "You are a master's student with a vague interest in AI and university quality assurance and need help turning it into a researchable question.",
+    "Your manager wants a short evidence review on four-day work weeks, with every claim backed by a real source.",
+    "A news article makes three statistical claims and you want to know which ones hold up before you quote them.",
+    "You need to compare eight recent papers on the same problem before deciding which ones to read in full.",
+    "Your thesis requires a systematic review with a PRISMA flow diagram and a meta-analysis of effect sizes."
+  ],
+  "howItWorks": [
+    "It picks a mode from your request (full report, brief, literature review, paper scan, critique, fact-check, Socratic or systematic review), or asks when it is unclear.",
+    "In full mode it drafts a research question brief and a method plan, has the devil's advocate test them, and waits for your confirmation.",
+    "It searches for literature, checks each reference against scholarly indexes such as Semantic Scholar, OpenAlex and Crossref, and grades the evidence.",
+    "It synthesises findings across sources, maps contradictions and gaps, and runs a second devil's advocate check for cherry-picking and bias.",
+    "It writes an APA 7.0 report, runs editorial, ethics and final devil's advocate reviews, then revises up to twice, listing unresolved issues as limitations."
+  ],
+  "requirements": [
+    "Works best in Claude Code; it can also be installed as a plugin in claude.ai or Claude Desktop on paid plans, where some automation does not run.",
+    "Web access for the literature search and reference checks; the scholarly indexes it queries work without API keys.",
+    "Optional: a Semantic Scholar API key (S2_API_KEY) to make reference checks faster.",
+    "Optional: an OpenAI or Google Gemini API key, to have a second AI model cross-check citations and challenge conclusions."
+  ],
+  "examplePrompts": [
+    "Research the impact of AI on higher education quality assurance.",
+    "Guide my research: I'm interested in declining birth rates and private universities but don't know what to study.",
+    "Fact-check these three claims about remote work productivity.",
+    "Do a systematic review with meta-analysis on mindfulness interventions for exam anxiety."
+  ],
+  "tags": ["research", "literature review", "fact-check", "systematic review", "academic"]
+}

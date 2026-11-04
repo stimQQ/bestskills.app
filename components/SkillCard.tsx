@@ -1,31 +1,39 @@
 import Link from 'next/link';
-import { Skill } from '@/lib/types';
 import { Tag } from './Tag';
+import { StarCount } from './StarCount';
+
+export interface SkillCardData {
+  id: string;
+  name: string;
+  description: string;
+  author: string;
+  stars: number;
+  official?: boolean;
+  tags: string[];
+}
 
 interface SkillCardProps {
-  skill: Skill;
+  skill: SkillCardData;
 }
 
 export function SkillCard({ skill }: SkillCardProps) {
   return (
     <Link href={`/skill/${skill.id}`} className="block">
-      <div className="skill-card rounded-lg p-4 h-full">
+      <div className="skill-card rounded-lg p-4 h-full flex flex-col">
         <div className="flex items-start justify-between gap-3">
-          <div className="flex-1 min-w-0">
-            <h3 className="text-base font-medium text-white">{skill.name}</h3>
-            <p className="mt-1.5 text-sm text-[#71717a] line-clamp-2">{skill.description}</p>
+          <h3 className="text-base font-medium text-white min-w-0 break-words">{skill.name}</h3>
+          <StarCount stars={skill.stars} className="shrink-0" />
+        </div>
+        <p className="mt-1.5 text-sm text-[#71717a] line-clamp-2">{skill.description}</p>
+
+        <div className="mt-auto pt-3 flex items-center justify-between gap-3">
+          <span className="text-sm text-[#71717a] truncate">{skill.author}</span>
+          <div className="flex flex-wrap justify-end gap-1.5">
+            {skill.official && <Tag variant="official">Official</Tag>}
+            {skill.tags.slice(0, 2).map((tag) => (
+              <Tag key={tag}>{tag}</Tag>
+            ))}
           </div>
-        </div>
-
-        <div className="mt-3 flex flex-wrap gap-1.5">
-          {skill.official && <Tag variant="official">Official</Tag>}
-          {skill.tags.slice(0, 2).map((tag) => (
-            tag !== 'official' && <Tag key={tag}>{tag}</Tag>
-          ))}
-        </div>
-
-        <div className="mt-3 text-sm text-[#71717a]">
-          {skill.author}
         </div>
       </div>
     </Link>

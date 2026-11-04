@@ -1,0 +1,38 @@
+{
+  "tagline": "Writes long-form Chinese WeChat articles in the chatty, opinionated voice of AI blogger Khazix, with strict rules against AI-sounding phrases.",
+  "overview": [
+    "A writing style guide that teaches your agent to draft long Chinese articles for WeChat Official Accounts (公众号) the way Khazix, the author behind the popular AI account 数字生命卡兹克, writes them. It is for Chinese-language creators who like that voice: conversational, curious, personal and willing to take a stand. You can hand it a PDF, a brief, a news link, a voice transcript or scattered notes. It writes as you, the user, and does not pretend to be Khazix or borrow his life stories.",
+    "Instead of generic good writing, it brings a specific rulebook. It first tests whether the topic is fun, informative and emotionally resonant, and asks for more material when needed. It picks one of five article types, such as hands-on experiment or product walkthrough, and applies techniques like short punchy paragraphs, background knowledge dropped in casually, callbacks between opening and ending, and examples that escalate in surprise. It bans stock phrases like \"firstly, secondly\", buzzwords such as 赋能 and 闭环, textbook openings, colons, em dashes and double quotes, and it avoids subheadings.",
+    "The result is an article draft, usually 4,000 to 8,000 Chinese characters unless you set a length, checked against a quality list covering structure, rhythm, content and wording. It is opinionated, so if you want neutral or corporate prose it is the wrong fit. It will not invent first-person experiences, which means the best articles come when you supply your own observations and feelings."
+  ],
+  "capabilities": [
+    "Rates a topic on fun, knowledge and resonance, and suggests a new angle when it falls short.",
+    "Matches your material to one of five article types, each with its own structure and emphasis.",
+    "Writes in a conversational rhythm with short paragraphs, natural transitions and occasional one-line beats.",
+    "Avoids a long list of stock phrases, buzzwords and punctuation habits that make Chinese text sound machine-written.",
+    "Opens from a concrete moment and closes with a quote, a reflection or a callback to an earlier detail.",
+    "Checks facts, style and rhythm against a reference checklist before handing over the draft.",
+    "Marks where images should go and skips subheadings unless the piece is a numbered list of tips."
+  ],
+  "useCases": [
+    "You tested a new AI video model all weekend and want to turn your notes and screenshots into a long WeChat post.",
+    "You recorded a rambling voice memo about an industry trend and need it shaped into a readable 5,000-character article.",
+    "You wrote the opening and a few bullet points of an article and want the rest drafted in the same voice.",
+    "Your drafts keep sounding like AI, full of tidy summaries and \"it is worth noting\", and you want a more human, personal tone."
+  ],
+  "howItWorks": [
+    "Reads your material and rates the topic for interest, information and emotional pull, asking for your angle or personal experiences if the material is thin.",
+    "Decides which of five article types fits, then plans an opening from a concrete moment, the main sections and the ending.",
+    "Writes the draft using the style rules, keeping you as the narrator and leaving gaps rather than inventing experiences.",
+    "Checks the draft against its quality checklist and style examples for facts, voice and rhythm, and fixes problems before delivering.",
+    "Hands over only the article text by default, explaining changes only if you ask."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Write a WeChat article from this PDF in Khazix's style.",
+    "Turn these notes about my week testing Claude Code into a long-form article.",
+    "Continue this draft in the same voice. Here is the opening and my key points.",
+    "Rewrite this post so it reads like a real person talking, not an AI."
+  ],
+  "tags": ["wechat", "chinese writing", "long-form", "articles", "writing style"]
+}

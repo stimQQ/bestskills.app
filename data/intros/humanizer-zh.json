@@ -1,0 +1,36 @@
+{
+  "tagline": "Edits Chinese articles and documents to cut empty filler, repetition and template phrasing, while keeping your facts, certainty and voice intact.",
+  "overview": [
+    "A careful editor for Chinese text. It is for anyone with a Chinese draft, such as a blog post, review, product description, report or documentation, that reads stiff, padded or formulaic, often because AI helped write it. It is the Chinese adaptation of the English Humanizer skill, revised with checks specific to Chinese. It edits existing text only: it does not write new content, judge who wrote something, or promise to get past AI detectors.",
+    "The difference from simply asking for a polish is its strict order of priorities. First, never add or lose information: no invented facts, numbers, names, experiences or sources, and no turning \"might\" into \"did\" or a plan into something finished. Second, stay within the editing scope you asked for. Third, match the author's voice and the type of writing. Only then does it fix wording, guided by 31 patterns in six groups, such as fake \"not X but Y\" contrasts, forced groups of three, inflated significance, customer-service greetings and sign-offs, stacked 的 and 进行 constructions, and stock \"with the development of\" openings.",
+    "Each pattern comes with before-and-after examples and, just as importantly, examples of what to leave alone, so it does not mechanically strip connecting words, formal wording or four-character phrases that suit the context. When editing files, it leaves code, links, paths, front matter, headings and table data untouched. By default you get the clean final text, without scores or long change lists."
+  ],
+  "capabilities": [
+    "Removes padding such as fake contrasts, throat-clearing openers, empty praise and stock closing lines.",
+    "Simplifies Chinese-specific clutter like stacked 的, needless 进行 plus verb, piled-up passive sentences and hollow four-character lists.",
+    "Keeps every fact, number, condition, negation, time frame and attribution, along with the original level of certainty.",
+    "Adapts to the type of writing: personal tone in essays, precision in technical docs, formality in business or academic text.",
+    "Matches a sample of your writing in sentence length and word choice without borrowing its content.",
+    "Edits files only when asked, protecting code blocks, URLs, paths, headings and table data."
+  ],
+  "useCases": [
+    "You drafted a product review with AI help and it is full of words like 赋能 and 至关重要 that make it sound canned.",
+    "Your team's Chinese product docs keep restating each heading in the first sentence and ending sections with empty summaries.",
+    "You wrote a personal blog post and want it tightened without losing your jokes, hesitations and first-person voice.",
+    "You need a report cleaned up but cannot risk the edit turning a planned launch into a finished one."
+  ],
+  "howItWorks": [
+    "Reads the whole text, identifies its type and your request, and notes every claim, number, relationship and qualifier that must survive.",
+    "Edits only real problems, using the 31 patterns as clues rather than a banned-word list, and leaves sound passages as they are.",
+    "Compares the rewrite with the original to catch anything added, dropped or made more certain, including who did what, when and under which conditions.",
+    "Rereads the final version for tone and flow, then delivers the clean text, writing back to a file only if you asked for that."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Make this Chinese article sound more natural and less like AI, without changing any facts.",
+    "Polish this product description. Cut the empty praise but keep every feature.",
+    "Edit this blog post to match my voice. Here is a sample of my writing.",
+    "Review this Chinese README and suggest edits, but don't change the file yet."
+  ],
+  "tags": ["chinese", "editing", "ai writing", "proofreading", "rewriting"]
+}

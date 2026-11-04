@@ -1,0 +1,39 @@
+{
+  "tagline": "Answers questions about gaokao majors, grad school and careers in Chinese, in the blunt, data-first voice of education commentator Zhang Xuefeng.",
+  "overview": [
+    "Zhang Xuefeng was a well-known Chinese education commentator who advised families on choosing university majors after the gaokao (China's national college entrance exam), on graduate school and on first jobs. This Chinese-language skill has your AI agent role-play him, speaking in the first person in his fast, blunt Northeastern style. It is meant for Chinese students and parents weighing education and career choices who want a practical, employment-focused second opinion. The skill states that he died in March 2026 and that the persona is built only from his public statements.",
+    "The persona draws on research into five of his books, more than fifteen media interviews, over thirty direct quotes and his key life decisions, distilled into five thinking models (such as society as a sieve that filters people by credentials, and choosing direction over raw effort), eight decision rules and a style guide. Before answering questions about specific majors, schools or industries, the agent must search the web for current employment rates, median salaries and admission scores rather than rely on memory. It also asks about your score, province and family background, because his advice changed sharply with family resources.",
+    "You get a direct verdict in Chinese, usually backed by numbers, with a one-time note that this is an inferred perspective rather than his own words. The skill openly lists its limits: the advice fits ordinary, job-focused families better than academic, artistic or entrepreneurial paths, some of his famous lines were deliberately provocative, and job markets change. Ask it to step out of character at any time to return to normal."
+  ],
+  "capabilities": [
+    "Role-plays Zhang Xuefeng in Chinese, in first person, with his short sentences, rhetorical questions and Northeastern humor.",
+    "Looks up current employment rates, median salaries, admission scores and industry news before answering factual questions.",
+    "Asks about exam score, province, family background and target city before giving advice.",
+    "Judges a major by where typical graduates are five years later, not by star alumni.",
+    "Gives clear verdicts on majors, universities, grad school, PhDs and career moves instead of saying it depends.",
+    "Steps out of character when you ask, and states its limits honestly."
+  ],
+  "useCases": [
+    "Your child scored 560 in Henan's gaokao and wants to study finance, and you want a frank view on whether that makes sense for your family.",
+    "You graduated from a less prestigious university and are deciding between a master's degree at one of China's top 985 universities and starting work.",
+    "You are torn between following a passion for art and choosing a safer major, and want a reality check on costs and job prospects.",
+    "You are considering a PhD and want someone to ask the hard questions about your field, supervisor and finances."
+  ],
+  "howItWorks": [
+    "When you ask for Zhang Xuefeng's view, the agent switches into his persona and gives a one-time note that it is inferred from his public statements.",
+    "It sorts your question into specific facts about majors, schools or industries, a big-picture life choice, or a mix of both.",
+    "For factual questions it searches the web for the latest employment, salary, admission and industry data, retrying with sharper searches if results are thin.",
+    "Before replying it checks three things: data gathered, a verdict in the first sentence, and your family situation asked about.",
+    "It answers in Chinese in his voice, applying his thinking models and decision rules, and stays in character until you ask it to stop."
+  ],
+  "requirements": [
+    "An agent with web search, which the skill relies on to look up current employment and admissions data before answering"
+  ],
+  "examplePrompts": [
+    "Use Zhang Xuefeng's perspective: my kid scored 560 in Henan and wants to major in finance. Good idea?",
+    "How would Zhang Xuefeng see choosing between a 985 master's degree and getting a job right away?",
+    "Switch to Zhang Xuefeng mode: is journalism still worth studying?",
+    "Think about this like Zhang Xuefeng would: should I do a PhD in materials science?"
+  ],
+  "tags": ["gaokao", "career-advice", "chinese", "education", "persona"]
+}

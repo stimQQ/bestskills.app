@@ -1,0 +1,46 @@
+{
+  "tagline": "Turns a seed topic into a clustered keyword plan with real Google search volumes, cost per click and intent, ranked by what you can win.",
+  "overview": [
+    "This skill handles keyword research: deciding which searches your site should try to rank for. Give it a seed topic or your website address and it returns keyword groups with monthly search volume, competition and cost per click (CPC, what advertisers pay for each click, a hint at how valuable the traffic is). It runs through the free Ryze connector, an MCP connector that lets the AI use your Google data, and suits bloggers, small business owners and content marketers planning what to write next.",
+    "The difference from asking the AI directly is that the numbers are real. Keyword ideas and monthly volumes come from Google Ads Keyword Planner data, with a 12-month trend for each term. When your workspace offers DataForSEO tools, it adds search intent and keyword difficulty for the top 50 or so terms. It also checks Search Console to mark keywords you already rank for, so those become pages to improve rather than new pages to write. It never makes up a volume; if a lookup fails, the keyword appears without numbers and the reason is given.",
+    "The output is one table per cluster, each built around a main pillar page with supporting pages, followed by a ranked plan of which clusters to tackle first. The ranking weighs search volume against how winnable each cluster is, favoring topics where you already sit close to page one. Each table lists the keyword, its volume, CPC, intent and your current position, if you have one."
+  ],
+  "capabilities": [
+    "Expands a seed keyword or your URL into up to about 200 keyword ideas from Google Ads data.",
+    "Pulls monthly search volume, competition, CPC range and a 12-month trend for each keyword.",
+    "Adds search intent, keyword difficulty and search-result features from DataForSEO when your workspace provides them.",
+    "Marks keywords your site already ranks for, using your Search Console data.",
+    "Groups keywords into pillar and supporting-page clusters by topic and intent.",
+    "Ranks clusters by volume and winnability, favoring topics already near page one."
+  ],
+  "useCases": [
+    "You are starting a cooking blog and want to know which recipe topics people actually search for.",
+    "Your client sells standing desks and you need a keyword plan for next quarter's content.",
+    "You have 30 blog posts and want to know which to improve and which new topics to write.",
+    "You run Google Ads and want to see which keywords are expensive, as ideas for organic content or negative keywords."
+  ],
+  "howItWorks": [
+    "The agent sends your seed keyword or URL to Google Ads keyword ideas through the Ryze connector and collects up to about 200 ideas.",
+    "It fetches historical metrics for the candidates: volume, competition, CPC and the 12-month trend.",
+    "If DataForSEO tools are available in your workspace, it adds intent and difficulty for the top terms; otherwise it skips this step.",
+    "It checks Search Console for searches you already rank for on the topic.",
+    "It clusters the keywords, writes one table per cluster and ranks the clusters into a plan."
+  ],
+  "requirements": [
+    "The Ryze MCP connector (connector.get-ryze.ai/mcp), free to add in Claude Code, claude.ai, Claude Desktop or Cursor",
+    "A Google Ads account connected in your Ryze workspace, since keyword ideas and volumes come from Google Ads Keyword Planner data",
+    "Optional: Google Search Console connected in Ryze, to mark keywords you already rank for"
+  ],
+  "examplePrompts": [
+    "Find keywords for a blog about home espresso",
+    "Keyword research for running shoes for flat feet",
+    "What should mysite.com rank for?",
+    "Build a keyword plan for my yoga studio's website"
+  ],
+  "tags": [
+    "seo",
+    "keyword research",
+    "content planning",
+    "google ads"
+  ]
+}

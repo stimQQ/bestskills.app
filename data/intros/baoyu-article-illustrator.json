@@ -1,0 +1,47 @@
+{
+  "tagline": "Reads your article, finds the spots that need a picture, and generates matching illustrations such as infographics, flowcharts and scenes.",
+  "overview": [
+    "Baoyu Article Illustrator adds pictures inside an article rather than on top of it. Give it a Markdown file or pasted text and it works out where a reader would benefit from a visual: a process worth drawing as a flowchart, numbers that belong in an infographic, a comparison, a timeline or an emotional moment. It suits bloggers, newsletter writers and educators who want explanatory images throughout a long post. It comes from Baoyu's (JimLiu) collection of content skills and works with Chinese as well as English articles.",
+    "The method rests on three separate choices: the type of illustration (infographic, scene, flowchart, comparison, framework or timeline), the drawing style (from hand-drawn sketch notes, the default, to blueprint, watercolor, editorial or scientific diagrams), and an optional palette. Presets such as hand-drawn-edu or tech-explainer set all three at once. It asks how many images you want, from one or two up to one per section or more, then writes an outline and a separate prompt for each image, filling labels with the article's actual numbers and terms.",
+    "When the images are ready, it inserts them into your Markdown after the paragraphs they belong to, saving them by default in an imgs folder next to the article. You still need an image generator, either built into your agent or a separate image tool with its own API key. Text inside generated images can come out imperfect; the skill regenerates rather than patching, so label-heavy diagrams may need a second round."
+  ],
+  "capabilities": [
+    "Identifies the passages in an article where a diagram or picture would help the reader most.",
+    "Draws six kinds of illustration: infographic, scene, flowchart, comparison, framework and timeline.",
+    "Offers over 20 drawing styles, from hand-drawn notes and Notion-like line art to blueprint, watercolor and scientific diagrams.",
+    "Applies one-flag presets such as hand-drawn-edu, tech-explainer or data-report that bundle type, style and palette.",
+    "Fills labels with the article's real data, terms and quotes instead of generic placeholders.",
+    "Generates several images in parallel, four at a time by default, when the image tool allows it.",
+    "Inserts finished images into your Markdown file right after the matching paragraphs."
+  ],
+  "useCases": [
+    "You wrote a 3,000-word tutorial and want a flowchart for each major step without drawing them yourself.",
+    "Your explainer article cites several statistics and you want them turned into clean infographics.",
+    "You publish a personal essay and want a few warm, atmospheric scene illustrations between sections.",
+    "You are preparing a teaching article and want one consistent hand-drawn educational look across every image."
+  ],
+  "howItWorks": [
+    "On first use it asks a few setup questions and saves your answers as defaults for later runs.",
+    "It analyzes the article's content type, core arguments and the places where a visual adds value.",
+    "It asks you once to confirm a preset or type, image density, style and palette, unless you told it to skip confirmation.",
+    "It writes an outline listing each illustration's position, purpose and content, then a detailed prompt file for every image.",
+    "It generates the images through your agent's image tool or a separate image skill, in parallel batches where possible, retrying failures once.",
+    "It inserts the images into the article and prints a summary of what was created."
+  ],
+  "requirements": [
+    "An image generation backend: either your agent's built-in image tool (for example in Codex or Cursor) or the author's separate baoyu-image-gen skill.",
+    "If you use baoyu-image-gen: Node.js with Bun (run through npx) and an API key for a provider such as OpenAI, Google Gemini, OpenRouter, DashScope or Replicate."
+  ],
+  "examplePrompts": [
+    "Illustrate my article at drafts/ai-agents-explained.md",
+    "Add images to this blog post, one per section, in a hand-drawn style",
+    "Generate a flowchart and an infographic for this tutorial using the blueprint style",
+    "Add three to five illustrations to this essay with a warm palette"
+  ],
+  "tags": [
+    "illustrations",
+    "infographics",
+    "blogging",
+    "ai images"
+  ]
+}

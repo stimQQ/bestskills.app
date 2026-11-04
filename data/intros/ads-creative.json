@@ -1,0 +1,46 @@
+{
+  "tagline": "Reviews your ad copy, images and videos for clarity, platform fit, format coverage, fatigue and policy, then ranks what to refresh or test next.",
+  "overview": [
+    "Ads Creative is the creative-review workflow inside the Claude Ads toolkit. It is for marketers, agencies and in-house teams who run paid ads and want an honest read on their creative: the copy, images, videos and hooks running on platforms such as Meta, Google, YouTube, TikTok, LinkedIn or Microsoft Ads. You start it with /ads creative or simply by asking for a creative audit, an ad copy review or a check for creative fatigue.",
+    "Rather than offering opinions on whether an ad looks good, it follows a fixed procedure. It first lists your assets by concept, hook, offer, format, placement, audience and date, treating simple resizes as the same concept. It then checks them against current platform specifications and policy: attention, clarity, offer and brand evidence, native fit, accessibility, safe zones, disclosures and whether the ad matches its landing page. Fatigue is judged only from performance over time, never from an ad's age alone, and creative quality, format compliance and measured results are kept as separate judgments.",
+    "You get a prioritized list of refresh or experiment briefs, each with a hypothesis, audience, format, owner, success measure and the evidence behind it. It deliberately avoids universal rules such as a fixed refresh schedule or a magic number of ads, and it leaves emotional and cultural judgment to a human reviewer. It relies on the main Claude Ads package for platform specifications and on the creative and performance data you provide."
+  ],
+  "capabilities": [
+    "Lists ad assets by concept, hook, offer, format, placement, audience and date, separating real concepts from resizes.",
+    "Checks creative against current platform specs, safe zones, accessibility and policy for each active platform.",
+    "Assesses attention, clarity, brand and offer evidence, and how well the ad matches its landing page.",
+    "Diagnoses creative fatigue from delivery and response trends over time, not from ad age.",
+    "Reports gaps in format coverage and concept diversity across placements.",
+    "Produces prioritized refresh or test briefs with a hypothesis, owner and success measure."
+  ],
+  "useCases": [
+    "Your Meta cost per result has crept up for three weeks and you want to know whether creative fatigue is the cause.",
+    "A client has 40 ads live and you suspect they are really four ideas resized many times.",
+    "You are about to launch on TikTok and want your videos checked against the platform's format and safe-zone rules.",
+    "You need a ranked list of which creatives to replace first, with clear hypotheses to test."
+  ],
+  "howItWorks": [
+    "You ask for a creative audit and supply your ads plus performance exports or screenshots with date ranges.",
+    "It groups the assets by concept, hook, offer, format, placement and audience, noting the performance window for each.",
+    "It loads only the specification and policy references for the platforms you are active on.",
+    "It evaluates each concept for clarity, platform fit, accessibility, format compliance, disclosure and landing-page match.",
+    "It reads time-series delivery data for signs of fatigue, keeping quality, compliance and performance findings apart.",
+    "It returns prioritized refresh or experiment briefs with the evidence behind each recommendation."
+  ],
+  "requirements": [
+    "The Claude Ads plugin (verified on Claude Code), which supplies the platform specification and policy references this review uses.",
+    "Your ad creatives and their delivery and performance data over time, as exports, screenshots or API access."
+  ],
+  "examplePrompts": [
+    "Run a creative audit on my Meta ads using this export",
+    "Are my TikTok ads showing creative fatigue?",
+    "Review the copy and images for these Google and LinkedIn ads",
+    "Which ad creatives should we refresh first this month?"
+  ],
+  "tags": [
+    "advertising",
+    "ad creative",
+    "creative audit",
+    "marketing"
+  ]
+}

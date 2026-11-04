@@ -1,0 +1,42 @@
+{
+  "tagline": "Searches arXiv by topic or paper ID, lists the results in a table, saves the PDFs you pick and writes a short summary of each paper.",
+  "overview": [
+    "Arxiv is a small research helper for students, researchers and anyone who reads preprints on arXiv, the free paper server used heavily in computer science, physics and mathematics. Give it a topic or an arXiv ID and the agent lists matching papers, downloads the PDFs you ask for into a local folder and summarizes each one. It belongs to ARIS, an open-source set of skills for automating machine learning research, but it also works on its own.",
+    "Instead of a general web search, it queries the official arXiv API, so every result carries the exact ID, full author list, subject categories and date. It uses the ARIS download helper when that is installed and otherwise falls back to a short Python script that needs nothing beyond Python itself. Downloads follow fixed rules: a one-second pause between files, one retry after a rate-limit error, no overwriting of existing PDFs, and any file under 10 KB treated as an error page and deleted.",
+    "You end up with a results table, PDFs named by their arXiv ID in a papers folder or one you choose, and a summary for each paper with its abstract and a few key contributions. If your project has a research-wiki folder, each paper is also added to it through the ARIS wiki helper, which handles duplicates and the index; without that helper the wiki step is skipped with a warning. Summaries are drawn from the abstract, not from a full reading of the paper."
+  ],
+  "capabilities": [
+    "Searches arXiv by keyword and returns 10 results by default, or as many as you ask for.",
+    "Jumps straight to a single paper when given an ID in the new (2301.07041) or old (cs/0601001) format.",
+    "Shows full details for a paper: title, all authors, categories, abstract, publication date and links to the PDF and abstract page.",
+    "Downloads the first result or all results into papers/ or a folder you name, creating the folder if needed.",
+    "Checks each download, skips files that already exist and paces requests to stay within arXiv's rate limits.",
+    "Writes a summary per paper with its abstract and key contributions, then reports what was found, saved and skipped.",
+    "Adds every paper to your project's research wiki when one exists and the ARIS helper is available."
+  ],
+  "useCases": [
+    "You are starting a literature review on diffusion models and want the most relevant papers in one table with their IDs.",
+    "A colleague mentions arXiv paper 2301.07041 and you want its abstract, authors and PDF saved in your project.",
+    "You want every result for a search on graph neural networks in chemistry downloaded into a literature folder to read offline.",
+    "Your project keeps a research wiki, and you want papers added to it as soon as you find them."
+  ],
+  "howItWorks": [
+    "Reads your request for a search topic or arXiv ID, plus options for result count, download folder and whether to download one paper or all.",
+    "Queries the arXiv API with the ARIS fetch helper if it finds one in your project or ARIS install, or with a built-in Python fallback otherwise.",
+    "Shows the results as a table with ID, title, authors, date and category, and pulls full details for any single paper.",
+    "Downloads the requested PDFs one at a time, checking file size, skipping existing files and pausing between requests.",
+    "Summarizes each paper, adds it to the research wiki if your project has one, and lists what was done along with any warnings."
+  ],
+  "requirements": [
+    "Python 3 (the fallback script uses only built-in libraries)",
+    "An agent that can run commands on your computer, with internet access to arxiv.org",
+    "Optional: the ARIS toolkit from the same repository installed for your project, needed for its download helper and for adding papers to a research wiki"
+  ],
+  "examplePrompts": [
+    "Search arXiv for papers on retrieval-augmented generation and show me the top 20.",
+    "Download arXiv paper 2301.07041 and summarize it.",
+    "Find arXiv papers on protein structure prediction and download all of them to literature/.",
+    "Get the abstract, authors and PDF link for cs/0601001."
+  ],
+  "tags": ["arxiv", "research", "papers", "pdf", "literature review"]
+}

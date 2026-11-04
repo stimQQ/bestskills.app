@@ -1,0 +1,49 @@
+{
+  "tagline": "Turns articles, notes and screenshots into polished Xiaohongshu carousels, WeChat cover pairs and Live Photo cards in editorial or Swiss style.",
+  "overview": [
+    "Guizang Social Card Skill, by op7418 (Guizang), produces image posts for Chinese social platforms. From an article, script, product notes, subtitles, screenshots, photos or your own video clips, it makes Xiaohongshu (RedNote) 3:4 carousels, matched WeChat Official Account cover pairs (a wide 21:9 header plus a 1:1 square) and short Live Photo motion cards. It is aimed at creators, product people and writers who post in Chinese and want a magazine-quality look without opening a design tool.",
+    "It works from two strict visual systems rather than free-form design: an Editorial magazine look with serif titles, paper texture and six palettes, or a Swiss International look with grids, hairlines and one of four accent colors. It plans the story first, one idea per page and usually five to nine pages, then picks from 28 layout recipes, fills an HTML template and renders each card to PNG with Playwright. A validation script checks for overflowing text, tiny fonts, empty space and collisions, and brand colors are adjusted to stay readable rather than pasted in raw.",
+    "If you have no images, it asks once whether you will supply photos, want it to find free stock from Pexels, Unsplash, Flickr or Wallhaven (recording sources and asking about credits), or prefer AI generation. It is upfront about limits: full-body outfit shots, food photography showcases and decorative styles such as dreamcore or Y2K are outside its scope. Live Photo cards come as a package you AirDrop to an iPhone and publish from the phone app, at 5 seconds for Xiaohongshu and 3 for WeChat."
+  ],
+  "capabilities": [
+    "Creates Xiaohongshu 3:4 carousels at 1080×1440 with a cover hook and one idea per page.",
+    "Makes WeChat cover pairs: a 21:9 main cover plus a matching 1:1 square with a shortened title.",
+    "Turns your video clips into Live Photo cards, including two-, three- and four-grid motion layouts.",
+    "Offers two visual systems, Editorial magazine and Swiss International, with ten color themes and 28 layouts.",
+    "Converts a brand color into a readable theme that fits the chosen style.",
+    "Frames app and web screenshots cleanly and places text on photos away from faces and key subjects.",
+    "Checks rendered cards for overflow, small text, empty space and footer collisions."
+  ],
+  "useCases": [
+    "You wrote a product review and want a six-page Swiss-style Xiaohongshu carousel built around your screenshots.",
+    "Every WeChat article you publish needs a 21:9 header and a square share cover that look like a set.",
+    "You have three camping photos and want a calm, magazine-style Xiaohongshu post built from them.",
+    "You shot a short coffee-making clip and want it turned into a 5-second Live Photo card with a short title."
+  ],
+  "howItWorks": [
+    "It asks for the platform, source text, images or videos and preferred style, and flags requests that fall outside its scope.",
+    "It turns the source into a page plan: a cover hook followed by one idea per page.",
+    "It chooses the Editorial or Swiss system, a theme and layout recipes, then fills its HTML seed template.",
+    "A Node.js script renders each card to PNG with Playwright, embedding only the fonts actually used.",
+    "It shows you the images and offers to run the validation script before final delivery.",
+    "For Live Photos it previews the first frame, cuts the video with ffmpeg and packages it for iPhone."
+  ],
+  "requirements": [
+    "Node.js, with npm install run once in the skill folder to add Playwright and font tools.",
+    "For Live Photo cards: ffmpeg, Python with the uv tool (to run makelive), and an iPhone to publish from, with the package sent over AirDrop.",
+    "Optional: an image generator in your agent if you want AI-made pictures."
+  ],
+  "examplePrompts": [
+    "Make a 5-page Swiss-style Xiaohongshu carousel from this article in IKB blue",
+    "Turn this article into a WeChat cover pair: a 21:9 header and a 1:1 share card",
+    "I have three camping photos, make a magazine-style Rednote post with them",
+    "Turn this coffee video into a 5-second Live Photo card for Xiaohongshu"
+  ],
+  "tags": [
+    "xiaohongshu",
+    "wechat",
+    "social cards",
+    "live photo",
+    "carousel"
+  ]
+}

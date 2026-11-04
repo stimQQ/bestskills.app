@@ -1,0 +1,4756 @@
+{
+ "2025Emma/vibe-coding-cn:i18n/zh/skills/claude-code-guide": {
+  "audience": "developer"
+ },
+ "2025Emma/vibe-coding-cn:i18n/zh/skills/claude-cookbooks": {
+  "audience": "developer"
+ },
+ "2025Emma/vibe-coding-cn:i18n/zh/skills/postgresql": {
+  "audience": "developer"
+ },
+ "2025Emma/vibe-coding-cn:i18n/zh/skills/proxychains": {
+  "audience": "developer"
+ },
+ "2025Emma/vibe-coding-cn:i18n/zh/skills/snapdom": {
+  "audience": "developer"
+ },
+ "2FastLabs/agent-squad:swift": {
+  "audience": "developer"
+ },
+ "AIPentest/CyberStrikeAI:skills/active-directory-attack": {
+  "audience": "developer"
+ },
+ "AIPentest/CyberStrikeAI:skills/attack-surface-recon": {
+  "audience": "developer"
+ },
+ "AIPentest/CyberStrikeAI:skills/blockchain-contract-attack": {
+  "audience": "developer"
+ },
+ "AIPentest/CyberStrikeAI:skills/capability-primitive-search": {
+  "audience": "developer"
+ },
+ "AIPentest/CyberStrikeAI:skills/cyberstrike-eino-demo": {
+  "audience": "skip",
+  "note": "demo/sample package"
+ },
+ "AIPentest/CyberStrikeAI:skills/pentest-blackboard": {
+  "audience": "developer"
+ },
+ "AIPentest/CyberStrikeAI:skills/pentest-verification": {
+  "audience": "developer"
+ },
+ "AIPentest/CyberStrikeAI:skills/post-exploitation": {
+  "audience": "developer"
+ },
+ "AIPentest/CyberStrikeAI:skills/unlimited-attack-scope": {
+  "audience": "developer"
+ },
+ "AIPentest/CyberStrikeAI:skills/wireless-hardware-attack": {
+  "audience": "developer"
+ },
+ "Agents365-ai/drawio-skill:skills/drawio-skill": {
+  "audience": "developer"
+ },
+ "AgriciDaniel/claude-ads:ads": {
+  "audience": "general",
+  "category": "social"
+ },
+ "AgriciDaniel/claude-ads:skills/ads-competitor": {
+  "audience": "general",
+  "category": "social"
+ },
+ "AgriciDaniel/claude-ads:skills/ads-creative": {
+  "audience": "general",
+  "category": "social"
+ },
+ "AgriciDaniel/claude-ads:skills/ads-generate": {
+  "audience": "general",
+  "category": "image"
+ },
+ "AgriciDaniel/claude-ads:skills/ads-linkedin": {
+  "audience": "general",
+  "category": "social"
+ },
+ "AgriciDaniel/claude-ads:skills/ads-microsoft": {
+  "audience": "general",
+  "category": "social"
+ },
+ "AgriciDaniel/claude-ads:skills/ads-optimize": {
+  "audience": "general",
+  "category": "social"
+ },
+ "AgriciDaniel/claude-ads:skills/ads-photoshoot": {
+  "audience": "general",
+  "category": "image"
+ },
+ "AgriciDaniel/claude-ads:skills/ads-pinterest": {
+  "audience": "general",
+  "category": "social"
+ },
+ "AgriciDaniel/claude-ads:skills/ads-server-side-tracking": {
+  "audience": "developer"
+ },
+ "AgriciDaniel/claude-obsidian:skills/autoresearch": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "AgriciDaniel/claude-obsidian:skills/canvas": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "AgriciDaniel/claude-obsidian:skills/defuddle": {
+  "audience": "developer"
+ },
+ "AgriciDaniel/claude-obsidian:skills/save": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "AgriciDaniel/claude-obsidian:skills/think": {
+  "audience": "developer",
+  "note": "reasoning loop aimed at tech reviews"
+ },
+ "AgriciDaniel/claude-obsidian:skills/wiki": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "AgriciDaniel/claude-obsidian:skills/wiki-ingest": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "AgriciDaniel/claude-obsidian:skills/wiki-lint": {
+  "audience": "developer"
+ },
+ "AgriciDaniel/claude-obsidian:skills/wiki-mode": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "AgriciDaniel/claude-obsidian:skills/wiki-query": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "AgriciDaniel/claude-seo:skills/seo": {
+  "audience": "general",
+  "category": "social"
+ },
+ "AgriciDaniel/claude-seo:skills/seo-agentic": {
+  "audience": "developer"
+ },
+ "AgriciDaniel/claude-seo:skills/seo-audit": {
+  "audience": "general",
+  "category": "social"
+ },
+ "AgriciDaniel/claude-seo:skills/seo-content": {
+  "audience": "general",
+  "category": "social"
+ },
+ "AgriciDaniel/claude-seo:skills/seo-geo": {
+  "audience": "general",
+  "category": "social"
+ },
+ "AgriciDaniel/claude-seo:skills/seo-local": {
+  "audience": "general",
+  "category": "social"
+ },
+ "AgriciDaniel/claude-seo:skills/seo-maps": {
+  "audience": "developer",
+  "note": "API-tier rank tracking tooling"
+ },
+ "AgriciDaniel/claude-seo:skills/seo-schema": {
+  "audience": "developer"
+ },
+ "AgriciDaniel/claude-seo:skills/seo-sitemap": {
+  "audience": "developer"
+ },
+ "AgriciDaniel/claude-seo:skills/seo-technical": {
+  "audience": "developer"
+ },
+ "AloneMonkey/MonkeyDev:": {
+  "audience": "developer"
+ },
+ "BigBodyCobain/Shadowbroker:openclaw-skills/shadowbroker": {
+  "audience": "developer"
+ },
+ "ChenLiu-1996/figures4papers:scientific-figure-making": {
+  "audience": "developer"
+ },
+ "CherryHQ/cherry-studio:.agents/skills/docs-governance": {
+  "audience": "developer"
+ },
+ "CherryHQ/cherry-studio:.agents/skills/find-simplifications": {
+  "audience": "developer"
+ },
+ "CherryHQ/cherry-studio:.agents/skills/prepare-release": {
+  "audience": "developer"
+ },
+ "CherryHQ/cherry-studio:.agents/skills/vercel-react-best-practices": {
+  "audience": "developer"
+ },
+ "CherryHQ/cherry-studio:resources/builtin-agents/cherry-assistant/.claude/skills/cherry-skill-marketplace": {
+  "audience": "developer"
+ },
+ "CherryHQ/cherry-studio:resources/builtin-agents/cherry-assistant/.claude/skills/faq-collector": {
+  "audience": "developer"
+ },
+ "CherryHQ/cherry-studio:resources/builtin-agents/cherry-assistant/.claude/skills/skills-manager": {
+  "audience": "developer"
+ },
+ "CherryHQ/cherry-studio:resources/skills/cherry-computer": {
+  "audience": "developer"
+ },
+ "CherryHQ/cherry-studio:resources/skills/office-transform": {
+  "audience": "general",
+  "category": "office"
+ },
+ "CherryHQ/cherry-studio:resources/skills/skill-creator": {
+  "audience": "developer"
+ },
+ "ChromeDevTools/chrome-devtools-mcp:skills/chrome-devtools-cli": {
+  "audience": "developer"
+ },
+ "ChromeDevTools/chrome-devtools-mcp:skills/cookie-debugging": {
+  "audience": "developer"
+ },
+ "ChromeDevTools/chrome-devtools-mcp:skills/debug-optimize-lcp": {
+  "audience": "developer"
+ },
+ "ConardLi/garden-skills:skills/beautiful-article": {
+  "audience": "general",
+  "category": "design"
+ },
+ "ConardLi/garden-skills:skills/gpt-image-2": {
+  "audience": "general",
+  "category": "image"
+ },
+ "ConardLi/garden-skills:skills/kb-retriever": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "ConardLi/garden-skills:skills/motion-showreel": {
+  "audience": "general",
+  "category": "video"
+ },
+ "ConardLi/garden-skills:skills/web-design-engineer": {
+  "audience": "developer"
+ },
+ "ConardLi/garden-skills:skills/web-video-presentation": {
+  "audience": "general",
+  "category": "video"
+ },
+ "Devin-AXIS/iPolloWork:.codex/skills/ipollowork-template-generation": {
+  "audience": "developer"
+ },
+ "Devin-AXIS/iPolloWork:.codex/skills/ipollowork-video-component-authoring": {
+  "audience": "developer"
+ },
+ "Devin-AXIS/iPolloWork:.opencode/skills/daytona-recording-artifacts": {
+  "audience": "developer"
+ },
+ "Devin-AXIS/iPolloWork:.opencode/skills/release": {
+  "audience": "developer"
+ },
+ "Devin-AXIS/iPolloWork:vendor/hyperframes/registry/blocks/canopy-part-title": {
+  "audience": "developer",
+  "note": "HyperFrames code block"
+ },
+ "Devin-AXIS/iPolloWork:vendor/hyperframes/registry/blocks/cuboid-carousel": {
+  "audience": "developer",
+  "note": "HyperFrames code block"
+ },
+ "Devin-AXIS/iPolloWork:vendor/hyperframes/registry/blocks/frost-sequence-camera-orbit": {
+  "audience": "developer",
+  "note": "HyperFrames code block"
+ },
+ "Devin-AXIS/iPolloWork:vendor/hyperframes/registry/blocks/glass-shard-title": {
+  "audience": "developer",
+  "note": "HyperFrames code block"
+ },
+ "Devin-AXIS/iPolloWork:vendor/hyperframes/registry/blocks/orbit-card": {
+  "audience": "developer",
+  "note": "HyperFrames code block"
+ },
+ "Devin-AXIS/iPolloWork:vendor/hyperframes/registry/blocks/wireframe-portal-title": {
+  "audience": "developer",
+  "note": "HyperFrames code block"
+ },
+ "DietrichGebert/ponytail:.openclaw/skills/ponytail-debt": {
+  "audience": "developer"
+ },
+ "DietrichGebert/ponytail:.openclaw/skills/ponytail-help": {
+  "audience": "developer"
+ },
+ "DietrichGebert/ponytail:skills/ponytail-debt": {
+  "audience": "developer"
+ },
+ "DietrichGebert/ponytail:skills/ponytail-help": {
+  "audience": "developer"
+ },
+ "Donchitos/Claude-Code-Game-Studios:.claude/skills/brainstorm": {
+  "audience": "developer"
+ },
+ "Donchitos/Claude-Code-Game-Studios:.claude/skills/create-epics": {
+  "audience": "developer"
+ },
+ "Donchitos/Claude-Code-Game-Studios:.claude/skills/create-stories": {
+  "audience": "developer"
+ },
+ "Donchitos/Claude-Code-Game-Studios:.claude/skills/design-system": {
+  "audience": "developer"
+ },
+ "Donchitos/Claude-Code-Game-Studios:.claude/skills/dev-story": {
+  "audience": "developer"
+ },
+ "Donchitos/Claude-Code-Game-Studios:.claude/skills/onboard": {
+  "audience": "developer"
+ },
+ "Donchitos/Claude-Code-Game-Studios:.claude/skills/prototype": {
+  "audience": "developer"
+ },
+ "Donchitos/Claude-Code-Game-Studios:.claude/skills/start": {
+  "audience": "developer"
+ },
+ "Donchitos/Claude-Code-Game-Studios:.claude/skills/story-done": {
+  "audience": "developer"
+ },
+ "Donchitos/Claude-Code-Game-Studios:.claude/skills/ux-design": {
+  "audience": "developer"
+ },
+ "Done-0/fuck-u-code:skills/fuck-u-code-analysis": {
+  "audience": "developer"
+ },
+ "Egonex-AI/Understand-Anything:understand-anything-plugin/skills/understand-figma": {
+  "audience": "developer"
+ },
+ "Egonex-AI/Understand-Anything:understand-anything-plugin/skills/understand-knowledge": {
+  "audience": "developer"
+ },
+ "Egonex-AI/Understand-Anything:understand-anything-plugin/skills/understand-onboard": {
+  "audience": "developer"
+ },
+ "Emily2040/seedance-2.0:": {
+  "audience": "general",
+  "category": "video"
+ },
+ "Emily2040/seedance-2.0:skills/seedance-continuation": {
+  "audience": "general",
+  "category": "video"
+ },
+ "Emily2040/seedance-2.0:skills/seedance-copyright": {
+  "audience": "general",
+  "category": "video"
+ },
+ "Emily2040/seedance-2.0:skills/seedance-examples-ja": {
+  "audience": "general",
+  "category": "video"
+ },
+ "Emily2040/seedance-2.0:skills/seedance-interview": {
+  "audience": "general",
+  "category": "video"
+ },
+ "Emily2040/seedance-2.0:skills/seedance-interview-short": {
+  "audience": "general",
+  "category": "video"
+ },
+ "Emily2040/seedance-2.0:skills/seedance-prompt": {
+  "audience": "general",
+  "category": "video"
+ },
+ "Emily2040/seedance-2.0:skills/seedance-prompt-short": {
+  "audience": "general",
+  "category": "video"
+ },
+ "Emily2040/seedance-2.0:skills/seedance-sequence": {
+  "audience": "general",
+  "category": "video"
+ },
+ "Emily2040/seedance-2.0:skills/seedance-troubleshoot": {
+  "audience": "general",
+  "category": "video"
+ },
+ "EverMind-AI/EverOS:.claude/skills/add-memory-kind": {
+  "audience": "developer"
+ },
+ "EverMind-AI/EverOS:.claude/skills/release": {
+  "audience": "developer"
+ },
+ "EveryInc/compound-engineering-plugin:skills/ce-brainstorm": {
+  "audience": "developer"
+ },
+ "EveryInc/compound-engineering-plugin:skills/ce-compound": {
+  "audience": "developer"
+ },
+ "EveryInc/compound-engineering-plugin:skills/ce-doc-review": {
+  "audience": "developer"
+ },
+ "EveryInc/compound-engineering-plugin:skills/ce-explain": {
+  "audience": "developer"
+ },
+ "EveryInc/compound-engineering-plugin:skills/ce-help": {
+  "audience": "developer"
+ },
+ "EveryInc/compound-engineering-plugin:skills/ce-ideate": {
+  "audience": "developer"
+ },
+ "EveryInc/compound-engineering-plugin:skills/ce-polish": {
+  "audience": "developer"
+ },
+ "EveryInc/compound-engineering-plugin:skills/ce-pov": {
+  "audience": "developer"
+ },
+ "EveryInc/compound-engineering-plugin:skills/ce-setup": {
+  "audience": "developer"
+ },
+ "EveryInc/compound-engineering-plugin:skills/ce-strategy": {
+  "audience": "developer"
+ },
+ "EvoMap/evolver:": {
+  "audience": "developer"
+ },
+ "Gentleman-Programming/gentle-ai:internal/assets/skills/cognitive-doc-design": {
+  "audience": "developer"
+ },
+ "Gentleman-Programming/gentle-ai:internal/assets/skills/comment-writer": {
+  "audience": "developer"
+ },
+ "Gentleman-Programming/gentle-ai:internal/assets/skills/gentle-ai-bench": {
+  "audience": "developer"
+ },
+ "Gentleman-Programming/gentle-ai:internal/assets/skills/judgment-day": {
+  "audience": "developer"
+ },
+ "Gentleman-Programming/gentle-ai:internal/assets/skills/rdd-defect-workflow": {
+  "audience": "developer"
+ },
+ "Gentleman-Programming/gentle-ai:internal/assets/skills/skill-creator": {
+  "audience": "developer"
+ },
+ "Gentleman-Programming/gentle-ai:internal/assets/skills/skill-registry": {
+  "audience": "developer"
+ },
+ "Gentleman-Programming/gentle-ai:internal/assets/skills/systemic-issue-triage": {
+  "audience": "developer"
+ },
+ "Gentleman-Programming/gentle-ai:skills/cognitive-doc-design": {
+  "audience": "developer"
+ },
+ "Gentleman-Programming/gentle-ai:skills/comment-writer": {
+  "audience": "developer"
+ },
+ "Gentleman-Programming/gentle-ai:skills/gentle-ai-bench": {
+  "audience": "developer"
+ },
+ "Gentleman-Programming/gentle-ai:skills/issue-root-resolution": {
+  "audience": "developer"
+ },
+ "Gentleman-Programming/gentle-ai:skills/rdd-defect-workflow": {
+  "audience": "developer"
+ },
+ "Gentleman-Programming/gentle-ai:skills/systemic-issue-triage": {
+  "audience": "developer"
+ },
+ "HKUDS/AI-Trader:skills/ai4trade": {
+  "audience": "developer"
+ },
+ "HKUDS/AI-Trader:skills/copytrade": {
+  "audience": "developer"
+ },
+ "HKUDS/AI-Trader:skills/heartbeat": {
+  "audience": "developer"
+ },
+ "HKUDS/AI-Trader:skills/tradesync": {
+  "audience": "developer"
+ },
+ "HKUDS/CLI-Anything:audacity/agent-harness/cli_anything/audacity/skills": {
+  "audience": "general",
+  "category": "video"
+ },
+ "HKUDS/CLI-Anything:eth2-quickstart/agent-harness/cli_anything/eth2_quickstart/skills": {
+  "audience": "developer"
+ },
+ "HKUDS/CLI-Anything:firefly-iii/agent-harness/cli_anything/firefly_iii/skills": {
+  "audience": "developer",
+  "note": "self-hosted Firefly III CLI"
+ },
+ "HKUDS/CLI-Anything:mailchimp/agent-harness/cli_anything/mailchimp/skills": {
+  "audience": "developer"
+ },
+ "HKUDS/CLI-Anything:musescore/agent-harness/cli_anything/musescore/skills": {
+  "audience": "general",
+  "category": "video"
+ },
+ "HKUDS/CLI-Anything:nsight-graphics/agent-harness/cli_anything/nsight_graphics/skills": {
+  "audience": "developer"
+ },
+ "HKUDS/CLI-Anything:openscreen/agent-harness/cli_anything/openscreen/skills": {
+  "audience": "general",
+  "category": "video"
+ },
+ "HKUDS/CLI-Anything:quietshrink/agent-harness/cli_anything/quietshrink/skills": {
+  "audience": "general",
+  "category": "video"
+ },
+ "HKUDS/CLI-Anything:skills/cli-anything-audacity": {
+  "audience": "general",
+  "category": "video"
+ },
+ "HKUDS/CLI-Anything:skills/cli-anything-eth2-quickstart": {
+  "audience": "developer"
+ },
+ "HKUDS/CLI-Anything:skills/cli-anything-firefly-iii": {
+  "audience": "developer",
+  "note": "self-hosted Firefly III CLI"
+ },
+ "HKUDS/CLI-Anything:skills/cli-anything-mailchimp": {
+  "audience": "developer"
+ },
+ "HKUDS/CLI-Anything:skills/cli-anything-nsight-graphics": {
+  "audience": "developer"
+ },
+ "HKUDS/CLI-Anything:skills/cli-anything-openscreen": {
+  "audience": "general",
+  "category": "video"
+ },
+ "HKUDS/CLI-Anything:skills/cli-anything-unrealinsights": {
+  "audience": "developer"
+ },
+ "HKUDS/CLI-Anything:skills/cli-anything-videocaptioner": {
+  "audience": "general",
+  "category": "video"
+ },
+ "HKUDS/CLI-Anything:unrealinsights/agent-harness/cli_anything/unrealinsights/skills": {
+  "audience": "developer"
+ },
+ "HKUDS/CLI-Anything:videocaptioner/agent-harness/cli_anything/videocaptioner/skills": {
+  "audience": "general",
+  "category": "video"
+ },
+ "HKUDS/ClawWork:clawmode_integration/skill": {
+  "audience": "developer"
+ },
+ "HKUDS/DeepTutor:deeptutor/skills/builtin/docx": {
+  "audience": "general",
+  "category": "office"
+ },
+ "HKUDS/DeepTutor:deeptutor/skills/builtin/pdf": {
+  "audience": "general",
+  "category": "office"
+ },
+ "HKUDS/DeepTutor:deeptutor/skills/builtin/pptx": {
+  "audience": "general",
+  "category": "office"
+ },
+ "HKUDS/DeepTutor:deeptutor/skills/builtin/skill-creator": {
+  "audience": "developer"
+ },
+ "HKUDS/DeepTutor:deeptutor/skills/builtin/xlsx": {
+  "audience": "general",
+  "category": "office"
+ },
+ "HKUDS/Vibe-Trading:agent": {
+  "audience": "developer"
+ },
+ "HKUDS/Vibe-Trading:agent/src/skills/akshare": {
+  "audience": "developer"
+ },
+ "HKUDS/Vibe-Trading:agent/src/skills/alpha-zoo": {
+  "audience": "developer"
+ },
+ "HKUDS/Vibe-Trading:agent/src/skills/ccxt": {
+  "audience": "developer"
+ },
+ "HKUDS/Vibe-Trading:agent/src/skills/eastmoney": {
+  "audience": "developer"
+ },
+ "HKUDS/Vibe-Trading:agent/src/skills/qveris": {
+  "audience": "developer"
+ },
+ "HKUDS/Vibe-Trading:agent/src/skills/research-goal": {
+  "audience": "developer"
+ },
+ "HKUDS/Vibe-Trading:agent/src/skills/shadow-account": {
+  "audience": "developer"
+ },
+ "HKUDS/Vibe-Trading:agent/src/skills/trade-journal": {
+  "audience": "developer",
+  "note": "trading tooling"
+ },
+ "HKUDS/Vibe-Trading:agent/src/skills/volatility": {
+  "audience": "developer"
+ },
+ "Imbad0202/academic-research-skills-codex:plugins/ars-codex/skills/academic-research-suite": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "Imbad0202/academic-research-skills-codex:skills/academic-research-suite": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "Imbad0202/academic-research-skills:academic-paper": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "Imbad0202/academic-research-skills:academic-paper-reviewer": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "Imbad0202/academic-research-skills:deep-research": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "Imbad0202/academic-research-skills:sr-screener": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "Jakeschincariol/replica-skill:replica-architect": {
+  "audience": "developer"
+ },
+ "Jakeschincariol/replica-skill:replica-backend": {
+  "audience": "developer"
+ },
+ "Jakeschincariol/replica-skill:replica-brand": {
+  "audience": "developer"
+ },
+ "Jakeschincariol/replica-skill:replica-build": {
+  "audience": "developer"
+ },
+ "Jakeschincariol/replica-skill:replica-deploy": {
+  "audience": "developer"
+ },
+ "Jakeschincariol/replica-skill:replica-design": {
+  "audience": "developer"
+ },
+ "Jakeschincariol/replica-skill:replica-entrepreneur": {
+  "audience": "developer"
+ },
+ "Jakeschincariol/replica-skill:replica-launch": {
+  "audience": "developer"
+ },
+ "Jakeschincariol/replica-skill:replica-recon": {
+  "audience": "developer"
+ },
+ "Jakeschincariol/replica-skill:replica-test": {
+  "audience": "developer"
+ },
+ "Jeffallan/claude-skills:skills/architecture-designer": {
+  "audience": "developer"
+ },
+ "Jeffallan/claude-skills:skills/database-optimizer": {
+  "audience": "developer"
+ },
+ "Jeffallan/claude-skills:skills/fine-tuning-expert": {
+  "audience": "developer"
+ },
+ "Jeffallan/claude-skills:skills/fullstack-guardian": {
+  "audience": "developer"
+ },
+ "Jeffallan/claude-skills:skills/kubernetes-specialist": {
+  "audience": "developer"
+ },
+ "Jeffallan/claude-skills:skills/laravel-specialist": {
+  "audience": "developer"
+ },
+ "Jeffallan/claude-skills:skills/microservices-architect": {
+  "audience": "developer"
+ },
+ "Jeffallan/claude-skills:skills/salesforce-developer": {
+  "audience": "developer"
+ },
+ "Jeffallan/claude-skills:skills/spring-boot-engineer": {
+  "audience": "developer"
+ },
+ "Jeffallan/claude-skills:skills/websocket-engineer": {
+  "audience": "developer"
+ },
+ "JetBrains/thinkrail:packages/pi-thinkrail-workflow/skills/asking-user-questions": {
+  "audience": "developer"
+ },
+ "JetBrains/thinkrail:packages/pi-thinkrail-workflow/skills/brainstorming": {
+  "audience": "developer"
+ },
+ "JetBrains/thinkrail:packages/pi-thinkrail-workflow/skills/setting-up-a-project": {
+  "audience": "developer"
+ },
+ "JetBrains/thinkrail:packages/pi-thinkrail-workflow/skills/writing-specs": {
+  "audience": "developer"
+ },
+ "JetBrains/thinkrail:packages/pi-thinkrail-workflow/skills/writing-workflow-skills": {
+  "audience": "developer"
+ },
+ "JetBrains/thinkrail:packages/spec-graph/skills/spec-graph": {
+  "audience": "developer"
+ },
+ "JimLiu/baoyu-skills:skills/baoyu-article-illustrator": {
+  "audience": "general",
+  "category": "image"
+ },
+ "JimLiu/baoyu-skills:skills/baoyu-cover-image": {
+  "audience": "general",
+  "category": "design"
+ },
+ "JimLiu/baoyu-skills:skills/baoyu-diagram": {
+  "audience": "general",
+  "category": "design"
+ },
+ "JimLiu/baoyu-skills:skills/baoyu-format-markdown": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "JimLiu/baoyu-skills:skills/baoyu-image-gen": {
+  "audience": "general",
+  "category": "image"
+ },
+ "JimLiu/baoyu-skills:skills/baoyu-infographic": {
+  "audience": "general",
+  "category": "design"
+ },
+ "JimLiu/baoyu-skills:skills/baoyu-markdown-to-html": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "JimLiu/baoyu-skills:skills/baoyu-post-to-wechat": {
+  "audience": "general",
+  "category": "social"
+ },
+ "JimLiu/baoyu-skills:skills/baoyu-slide-deck": {
+  "audience": "general",
+  "category": "office"
+ },
+ "JimLiu/baoyu-skills:skills/baoyu-xhs-images": {
+  "audience": "general",
+  "category": "design"
+ },
+ "K-Dense-AI/scientific-agent-skills:skills/alphagenome": {
+  "audience": "developer"
+ },
+ "K-Dense-AI/scientific-agent-skills:skills/bids": {
+  "audience": "developer"
+ },
+ "K-Dense-AI/scientific-agent-skills:skills/biopython": {
+  "audience": "developer"
+ },
+ "K-Dense-AI/scientific-agent-skills:skills/depmap": {
+  "audience": "developer"
+ },
+ "K-Dense-AI/scientific-agent-skills:skills/modal": {
+  "audience": "developer"
+ },
+ "K-Dense-AI/scientific-agent-skills:skills/onekgpd": {
+  "audience": "developer"
+ },
+ "K-Dense-AI/scientific-agent-skills:skills/phylogenetics": {
+  "audience": "developer"
+ },
+ "K-Dense-AI/scientific-agent-skills:skills/primekg": {
+  "audience": "developer"
+ },
+ "K-Dense-AI/scientific-agent-skills:skills/rdkit": {
+  "audience": "developer"
+ },
+ "K-Dense-AI/scientific-agent-skills:skills/scanpy": {
+  "audience": "developer"
+ },
+ "KKKKhazix/khazix-skills:hv-analysis": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "KKKKhazix/khazix-skills:khazix-writer": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "KKKKhazix/khazix-skills:leader": {
+  "audience": "developer"
+ },
+ "KKKKhazix/khazix-skills:storage-analyzer": {
+  "audience": "general",
+  "category": "life",
+  "note": "disk cleanup utility"
+ },
+ "Lakr233/vphone-cli:Skills/authoring-patch-sets": {
+  "audience": "developer"
+ },
+ "Lakr233/vphone-cli:Skills/kernel-analysis-vphone600": {
+  "audience": "developer"
+ },
+ "LaoFeng-mouse/flyingmouse-format:agent-skill/flyingmouse-format": {
+  "audience": "general",
+  "category": "office"
+ },
+ "Leonxlnx/taste-skill:skills/taste-skill": {
+  "audience": "developer"
+ },
+ "LiamGvchi/gc-minimal-zine-poster:": {
+  "audience": "general",
+  "category": "design"
+ },
+ "LibreChat-AI/LibreChat:.claude/skills/codebase-design": {
+  "audience": "developer"
+ },
+ "Master-cai/Research-Paper-Writing-Skills:research-paper-writing": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "MemTensor/MemOS:apps/memos-local-openclaw/site/public": {
+  "audience": "developer"
+ },
+ "MemTensor/MemOS:apps/memos-local-openclaw/skill/browserwing-admin": {
+  "audience": "developer"
+ },
+ "MemTensor/MemOS:apps/memos-local-openclaw/skill/memos-memory-guide": {
+  "audience": "developer"
+ },
+ "MemTensor/MemOS:apps/openwork-memos-integration/apps/desktop/skills/dev-browser": {
+  "audience": "developer"
+ },
+ "MemTensor/MemOS:apps/openwork-memos-integration/apps/desktop/skills/safe-file-deletion": {
+  "audience": "developer"
+ },
+ "MengTo/Skills:agent-skills/3d/3d-falling-leaves": {
+  "audience": "developer"
+ },
+ "MengTo/Skills:agent-skills/3d/3d-sky-background": {
+  "audience": "developer"
+ },
+ "MengTo/Skills:agent-skills/3d/3d-sky-rays": {
+  "audience": "developer"
+ },
+ "MengTo/Skills:agent-skills/3d/3d-ultra-realistic-water": {
+  "audience": "developer"
+ },
+ "MengTo/Skills:agent-skills/3d/3d-underwater-god-rays": {
+  "audience": "developer"
+ },
+ "MengTo/Skills:agent-skills/3d/3d-virtual-tour": {
+  "audience": "developer"
+ },
+ "MengTo/Skills:agent-skills/codex/daily-ui-inspiration-capture": {
+  "audience": "developer"
+ },
+ "MengTo/Skills:agent-skills/codex/html-to-interaction-prompts": {
+  "audience": "developer"
+ },
+ "MengTo/Skills:agent-skills/codex/stitched-full-page-capture": {
+  "audience": "developer"
+ },
+ "MengTo/Skills:agent-skills/codex/video-to-superprompt": {
+  "audience": "developer"
+ },
+ "MiniMax-AI/MiniMax-H3:skills/3d-animation-short-generator": {
+  "audience": "general",
+  "category": "video"
+ },
+ "MiniMax-AI/MiniMax-H3:skills/brand-promo-video-generator": {
+  "audience": "general",
+  "category": "video"
+ },
+ "MiniMax-AI/MiniMax-H3:skills/co-op-game-intro-generator": {
+  "audience": "general",
+  "category": "video"
+ },
+ "MiniMax-AI/MiniMax-H3:skills/h3-prompt-writing": {
+  "audience": "general",
+  "category": "video"
+ },
+ "MiniMax-AI/MiniMax-H3:skills/handdrawn-live-video-generator": {
+  "audience": "general",
+  "category": "video"
+ },
+ "MiniMax-AI/MiniMax-H3:skills/minimalist-product-ad-generator": {
+  "audience": "general",
+  "category": "video"
+ },
+ "MiniMax-AI/MiniMax-H3:skills/music-video-subtitle-generator": {
+  "audience": "general",
+  "category": "video"
+ },
+ "MiniMax-AI/MiniMax-H3:skills/paper-collage-explainer-generator": {
+  "audience": "general",
+  "category": "video"
+ },
+ "MiniMax-AI/MiniMax-H3:skills/papercraft-stop-motion-explainer": {
+  "audience": "general",
+  "category": "video"
+ },
+ "MiniMax-AI/skills:skills/android-native-dev": {
+  "audience": "developer"
+ },
+ "MiniMax-AI/skills:skills/flutter-dev": {
+  "audience": "developer"
+ },
+ "MiniMax-AI/skills:skills/frontend-dev": {
+  "audience": "developer"
+ },
+ "MiniMax-AI/skills:skills/gif-sticker-maker": {
+  "audience": "general",
+  "category": "image"
+ },
+ "MiniMax-AI/skills:skills/ios-application-dev": {
+  "audience": "developer"
+ },
+ "MiniMax-AI/skills:skills/minimax-pdf": {
+  "audience": "general",
+  "category": "office"
+ },
+ "MiniMax-AI/skills:skills/minimax-xlsx": {
+  "audience": "general",
+  "category": "office"
+ },
+ "MiniMax-AI/skills:skills/pptx-generator": {
+  "audience": "general",
+  "category": "office"
+ },
+ "MiniMax-AI/skills:skills/react-native-dev": {
+  "audience": "developer"
+ },
+ "MiniMax-AI/skills:skills/shader-dev": {
+  "audience": "developer"
+ },
+ "NVIDIA/SkillSpector:skills/skill-inspector": {
+  "audience": "developer"
+ },
+ "NanmiCoder/cc-haha:.agents/skills/release-announcement": {
+  "audience": "developer"
+ },
+ "NanmiCoder/cc-haha:native/agent-desktop/skills/jev-desktop": {
+  "audience": "developer"
+ },
+ "NanmiCoder/cc-haha:src/skills/bundled/imagegen": {
+  "audience": "general",
+  "category": "image",
+  "note": "relies on host app's image provider"
+ },
+ "Narcooo/inkos:packages/core/skills/inkos-continuation-writing": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "Narcooo/inkos:packages/core/skills/inkos-imitation-writing": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "Narcooo/inkos:packages/core/skills/inkos-interactive-film": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "Narcooo/inkos:packages/core/skills/inkos-long-market-research": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "Narcooo/inkos:packages/core/skills/inkos-long-story-analysis": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "Narcooo/inkos:packages/core/skills/inkos-play-illustration": {
+  "audience": "general",
+  "category": "image"
+ },
+ "Narcooo/inkos:packages/core/skills/inkos-short-market-research": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "Narcooo/inkos:packages/core/skills/inkos-short-story-analysis": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "Narcooo/inkos:packages/core/skills/inkos-story-deslop": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "Narcooo/inkos:skills": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "NevaMind-AI/memU:": {
+  "audience": "developer"
+ },
+ "Nutlope/hallmark:skills/hallmark": {
+  "audience": "developer"
+ },
+ "Orchestra-Research/AI-Research-SKILLs:0-autoresearch-skill": {
+  "audience": "developer"
+ },
+ "Orchestra-Research/AI-Research-SKILLs:03-fine-tuning/axolotl": {
+  "audience": "developer"
+ },
+ "Orchestra-Research/AI-Research-SKILLs:03-fine-tuning/peft": {
+  "audience": "developer"
+ },
+ "Orchestra-Research/AI-Research-SKILLs:03-fine-tuning/unsloth": {
+  "audience": "developer"
+ },
+ "Orchestra-Research/AI-Research-SKILLs:06-post-training/miles": {
+  "audience": "developer"
+ },
+ "Orchestra-Research/AI-Research-SKILLs:06-post-training/simpo": {
+  "audience": "developer"
+ },
+ "Orchestra-Research/AI-Research-SKILLs:06-post-training/torchforge": {
+  "audience": "developer"
+ },
+ "Orchestra-Research/AI-Research-SKILLs:06-post-training/verl": {
+  "audience": "developer"
+ },
+ "Orchestra-Research/AI-Research-SKILLs:09-infrastructure/modal": {
+  "audience": "developer"
+ },
+ "Orchestra-Research/AI-Research-SKILLs:16-prompt-engineering/guidance": {
+  "audience": "developer"
+ },
+ "OrchestratorInc/agent-orchestrator:.agents/skills/bug-triage": {
+  "audience": "developer"
+ },
+ "OrchestratorInc/agent-orchestrator:.agents/skills/pr-description": {
+  "audience": "developer"
+ },
+ "OrchestratorInc/agent-orchestrator:integrations/grok-bot/skills/ao-actions": {
+  "audience": "developer"
+ },
+ "OrchestratorInc/agent-orchestrator:integrations/grok-bot/skills/ao-answer": {
+  "audience": "developer"
+ },
+ "OrchestratorInc/agent-orchestrator:integrations/grok-bot/skills/ao-setup": {
+  "audience": "developer"
+ },
+ "OthmanAdi/planning-with-files:.continue/skills/planning-with-files": {
+  "audience": "developer"
+ },
+ "OthmanAdi/planning-with-files:.gemini/skills/planning-with-files": {
+  "audience": "developer"
+ },
+ "OthmanAdi/planning-with-files:.kiro/skills/planning-with-files": {
+  "audience": "developer"
+ },
+ "OthmanAdi/planning-with-files:.mastracode/skills/planning-with-files": {
+  "audience": "developer"
+ },
+ "OthmanAdi/planning-with-files:skills/i18n/planning-with-files-ar": {
+  "audience": "developer"
+ },
+ "OthmanAdi/planning-with-files:skills/i18n/planning-with-files-es": {
+  "audience": "developer"
+ },
+ "OthmanAdi/planning-with-files:skills/i18n/planning-with-files-zh": {
+  "audience": "developer"
+ },
+ "OthmanAdi/planning-with-files:skills/i18n/planning-with-files-zht": {
+  "audience": "developer"
+ },
+ "OthmanAdi/planning-with-files:skills/planning-with-files": {
+  "audience": "developer"
+ },
+ "ParthJadhav/app-store-screenshots:skills/app-store-screenshots": {
+  "audience": "developer"
+ },
+ "QwenLM/qwen-code:integrations/generated-ui/skills/generated-ui": {
+  "audience": "developer"
+ },
+ "QwenLM/qwen-code:integrations/test-failure-explorer/skills/test-failure-explorer": {
+  "audience": "developer"
+ },
+ "QwenLM/qwen-code:packages/core/src/skills/bundled/agent-delegation": {
+  "audience": "developer"
+ },
+ "QwenLM/qwen-code:packages/core/src/skills/bundled/autofix-pr": {
+  "audience": "developer"
+ },
+ "QwenLM/qwen-code:packages/core/src/skills/bundled/batch": {
+  "audience": "developer"
+ },
+ "QwenLM/qwen-code:packages/core/src/skills/bundled/coordinate": {
+  "audience": "developer"
+ },
+ "QwenLM/qwen-code:packages/core/src/skills/bundled/goal-draft": {
+  "audience": "developer"
+ },
+ "QwenLM/qwen-code:packages/core/src/skills/bundled/loop": {
+  "audience": "developer"
+ },
+ "QwenLM/qwen-code:packages/core/src/skills/bundled/review": {
+  "audience": "developer"
+ },
+ "QwenLM/qwen-code:packages/core/src/skills/bundled/workflow-authoring": {
+  "audience": "developer"
+ },
+ "RightNow-AI/openfang:crates/openfang-hands/bundled/browser": {
+  "audience": "developer"
+ },
+ "RightNow-AI/openfang:crates/openfang-hands/bundled/clip": {
+  "audience": "general",
+  "category": "video"
+ },
+ "RightNow-AI/openfang:crates/openfang-hands/bundled/collector": {
+  "audience": "developer"
+ },
+ "RightNow-AI/openfang:crates/openfang-hands/bundled/lead": {
+  "audience": "developer",
+  "note": "sales lead-gen pipeline"
+ },
+ "RightNow-AI/openfang:crates/openfang-hands/bundled/predictor": {
+  "audience": "developer"
+ },
+ "RightNow-AI/openfang:crates/openfang-hands/bundled/researcher": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "RightNow-AI/openfang:crates/openfang-hands/bundled/twitter": {
+  "audience": "general",
+  "category": "social"
+ },
+ "RightNow-AI/openfang:crates/openfang-skills/bundled/linux-networking": {
+  "audience": "developer"
+ },
+ "RightNow-AI/openfang:crates/openfang-skills/bundled/project-manager": {
+  "audience": "general",
+  "category": "office"
+ },
+ "RightNow-AI/openfang:crates/openfang-skills/bundled/technical-writer": {
+  "audience": "developer"
+ },
+ "Ryze-AI-Adgent/open-seo-mcp-skills:skills/ai-visibility": {
+  "audience": "general",
+  "category": "social"
+ },
+ "Ryze-AI-Adgent/open-seo-mcp-skills:skills/backlink-check": {
+  "audience": "general",
+  "category": "social"
+ },
+ "Ryze-AI-Adgent/open-seo-mcp-skills:skills/competitor-gap": {
+  "audience": "general",
+  "category": "social"
+ },
+ "Ryze-AI-Adgent/open-seo-mcp-skills:skills/content-brief": {
+  "audience": "general",
+  "category": "social"
+ },
+ "Ryze-AI-Adgent/open-seo-mcp-skills:skills/keyword-research": {
+  "audience": "general",
+  "category": "social"
+ },
+ "Ryze-AI-Adgent/open-seo-mcp-skills:skills/rank-tracking": {
+  "audience": "general",
+  "category": "social"
+ },
+ "Ryze-AI-Adgent/open-seo-mcp-skills:skills/seo-audit": {
+  "audience": "general",
+  "category": "social"
+ },
+ "Ryze-AI-Adgent/open-seo-mcp-skills:skills/seo-vs-ads": {
+  "audience": "general",
+  "category": "social"
+ },
+ "SnailSploit/Claude-Red:Skills/active-directory/offensive-active-directory": {
+  "audience": "developer"
+ },
+ "SnailSploit/Claude-Red:Skills/auth/offensive-jwt": {
+  "audience": "developer"
+ },
+ "SnailSploit/Claude-Red:Skills/web/offensive-business-logic": {
+  "audience": "developer"
+ },
+ "SnailSploit/Claude-Red:Skills/web/offensive-deserialization": {
+  "audience": "developer"
+ },
+ "SnailSploit/Claude-Red:Skills/web/offensive-graphql": {
+  "audience": "developer"
+ },
+ "SnailSploit/Claude-Red:Skills/web/offensive-sqli": {
+  "audience": "developer"
+ },
+ "SnailSploit/Claude-Red:Skills/wireless/offensive-wifi": {
+  "audience": "developer"
+ },
+ "SnailSploit/Claude-Red:Skills/wireless/offensive-wifi-recon": {
+  "audience": "developer"
+ },
+ "SnailSploit/Claude-Red:Skills/wireless/offensive-wpa2-psk": {
+  "audience": "developer"
+ },
+ "SnailSploit/Claude-Red:Skills/wireless/offensive-wpa3-sae": {
+  "audience": "developer"
+ },
+ "THU-MAIC/OpenMAIC:skills/agent-runtime/build-personal-skill": {
+  "audience": "developer"
+ },
+ "THU-MAIC/OpenMAIC:skills/agent-runtime/k12-core-literacy-planning": {
+  "audience": "developer",
+  "note": "OpenMAIC runtime-specific"
+ },
+ "THU-MAIC/OpenMAIC:skills/agent-runtime/learning-to-learn": {
+  "audience": "developer",
+  "note": "OpenMAIC runtime-specific"
+ },
+ "THU-MAIC/OpenMAIC:skills/agent-runtime/social-emotional-learning": {
+  "audience": "developer",
+  "note": "OpenMAIC runtime-specific"
+ },
+ "THU-MAIC/OpenMAIC:skills/agent-runtime/spiral-curriculum": {
+  "audience": "developer",
+  "note": "OpenMAIC runtime-specific"
+ },
+ "THU-MAIC/OpenMAIC:skills/agent-runtime/teacher-style-clone": {
+  "audience": "developer",
+  "note": "OpenMAIC runtime-specific"
+ },
+ "THU-MAIC/OpenMAIC:skills/agent-runtime/understanding-by-design": {
+  "audience": "developer",
+  "note": "OpenMAIC runtime-specific"
+ },
+ "THU-MAIC/OpenMAIC:skills/agent-runtime/vocational": {
+  "audience": "developer",
+  "note": "OpenMAIC runtime-specific"
+ },
+ "THU-MAIC/OpenMAIC:skills/agent-runtime/zone-of-proximal-development": {
+  "audience": "developer",
+  "note": "OpenMAIC runtime-specific"
+ },
+ "THU-MAIC/OpenMAIC:skills/openmaic": {
+  "audience": "developer"
+ },
+ "TokenRhythm/opensquilla:src/opensquilla/skills/bundled/deep-research": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "TokenRhythm/opensquilla:src/opensquilla/skills/bundled/docx": {
+  "audience": "general",
+  "category": "office"
+ },
+ "TokenRhythm/opensquilla:src/opensquilla/skills/bundled/html-coder": {
+  "audience": "developer"
+ },
+ "TokenRhythm/opensquilla:src/opensquilla/skills/bundled/pdf-toolkit": {
+  "audience": "general",
+  "category": "office"
+ },
+ "TokenRhythm/opensquilla:src/opensquilla/skills/bundled/pptx": {
+  "audience": "general",
+  "category": "office"
+ },
+ "TokenRhythm/opensquilla:src/opensquilla/skills/bundled/skill-creator": {
+  "audience": "developer"
+ },
+ "TokenRhythm/opensquilla:src/opensquilla/skills/bundled/visualize": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "TokenRhythm/opensquilla:src/opensquilla/skills/bundled/xlsx": {
+  "audience": "general",
+  "category": "office"
+ },
+ "Vincentwei1021/video-shotcraft:": {
+  "audience": "developer",
+  "note": "Remotion promo from code projects"
+ },
+ "WEIFENG2333/VideoCaptioner:skills": {
+  "audience": "general",
+  "category": "video"
+ },
+ "XBuilderLAB/cheat-on-content:": {
+  "audience": "general",
+  "category": "social"
+ },
+ "XBuilderLAB/cheat-on-content:skills/cheat-learn-from": {
+  "audience": "general",
+  "category": "social"
+ },
+ "XBuilderLAB/cheat-on-content:skills/cheat-persona": {
+  "audience": "general",
+  "category": "social"
+ },
+ "XBuilderLAB/cheat-on-content:skills/cheat-predict": {
+  "audience": "general",
+  "category": "social"
+ },
+ "XBuilderLAB/cheat-on-content:skills/cheat-publish": {
+  "audience": "general",
+  "category": "social"
+ },
+ "XBuilderLAB/cheat-on-content:skills/cheat-recommend": {
+  "audience": "general",
+  "category": "social"
+ },
+ "XBuilderLAB/cheat-on-content:skills/cheat-retro": {
+  "audience": "general",
+  "category": "social"
+ },
+ "XBuilderLAB/cheat-on-content:skills/cheat-score-blind": {
+  "audience": "skip",
+  "note": "internal sub-agent, not user-facing"
+ },
+ "XBuilderLAB/cheat-on-content:skills/cheat-status": {
+  "audience": "general",
+  "category": "social"
+ },
+ "XBuilderLAB/cheat-on-content:skills/cheat-trends": {
+  "audience": "general",
+  "category": "social"
+ },
+ "YaoApp/yao:tools/skills/yao-audio": {
+  "audience": "developer"
+ },
+ "YaoApp/yao:tools/skills/yao-board": {
+  "audience": "developer"
+ },
+ "YaoApp/yao:tools/skills/yao-decision": {
+  "audience": "developer"
+ },
+ "YaoApp/yao:tools/skills/yao-image": {
+  "audience": "developer"
+ },
+ "YaoApp/yao:tools/skills/yao-job": {
+  "audience": "developer"
+ },
+ "YaoApp/yao:tools/skills/yao-ocr": {
+  "audience": "developer"
+ },
+ "YaoApp/yao:tools/skills/yao-process": {
+  "audience": "developer"
+ },
+ "YaoApp/yao:tools/skills/yao-web": {
+  "audience": "developer"
+ },
+ "YaoApp/yao:tools/skills/yao-workspace": {
+  "audience": "developer"
+ },
+ "Yeachan-Heo/oh-my-claudecode:skills/autoresearch": {
+  "audience": "developer"
+ },
+ "Yeachan-Heo/oh-my-claudecode:skills/cancel": {
+  "audience": "developer"
+ },
+ "Yeachan-Heo/oh-my-claudecode:skills/deep-interview": {
+  "audience": "developer"
+ },
+ "Yeachan-Heo/oh-my-claudecode:skills/hud": {
+  "audience": "developer"
+ },
+ "Yeachan-Heo/oh-my-claudecode:skills/launch": {
+  "audience": "developer"
+ },
+ "Yeachan-Heo/oh-my-claudecode:skills/plan": {
+  "audience": "developer"
+ },
+ "Yeachan-Heo/oh-my-claudecode:skills/ralph": {
+  "audience": "developer"
+ },
+ "Yeachan-Heo/oh-my-claudecode:skills/ralplan": {
+  "audience": "developer"
+ },
+ "Yeachan-Heo/oh-my-claudecode:skills/review": {
+  "audience": "developer"
+ },
+ "Yeachan-Heo/oh-my-claudecode:skills/skill": {
+  "audience": "developer"
+ },
+ "Yuan1z0825/nature-skills:skills/nature-figure": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "Yuan1z0825/nature-skills:skills/nature-paper-to-patent": {
+  "audience": "general",
+  "category": "office"
+ },
+ "Yuan1z0825/nature-skills:skills/nature-paper2ppt": {
+  "audience": "general",
+  "category": "office"
+ },
+ "Yuan1z0825/nature-skills:skills/nature-polishing": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "Yuan1z0825/nature-skills:skills/nature-proposal-writer": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "Yuan1z0825/nature-skills:skills/nature-reader": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "Yuan1z0825/nature-skills:skills/nature-response": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "Yuan1z0825/nature-skills:skills/nature-reviewer": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "Yuan1z0825/nature-skills:skills/nature-shared": {
+  "audience": "skip",
+  "note": "internal support package, not standalone"
+ },
+ "Yuan1z0825/nature-skills:skills/nature-writing": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "addyosmani/agent-skills:skills/api-and-interface-design": {
+  "audience": "developer"
+ },
+ "addyosmani/agent-skills:skills/constraint-driven-development": {
+  "audience": "developer"
+ },
+ "addyosmani/agent-skills:skills/context-engineering": {
+  "audience": "developer"
+ },
+ "addyosmani/agent-skills:skills/frontend-ui-engineering": {
+  "audience": "developer"
+ },
+ "addyosmani/agent-skills:skills/git-workflow-and-versioning": {
+  "audience": "developer"
+ },
+ "addyosmani/agent-skills:skills/idea-refine": {
+  "audience": "developer",
+  "note": "engineering-agent ideation"
+ },
+ "addyosmani/agent-skills:skills/incremental-implementation": {
+  "audience": "developer"
+ },
+ "addyosmani/agent-skills:skills/interview-me": {
+  "audience": "developer"
+ },
+ "addyosmani/agent-skills:skills/planning-and-task-breakdown": {
+  "audience": "developer"
+ },
+ "addyosmani/agent-skills:skills/using-agent-skills": {
+  "audience": "developer"
+ },
+ "aden-hive/hive:core/framework/skills/_default_skills/browser-automation": {
+  "audience": "developer"
+ },
+ "aden-hive/hive:core/framework/skills/_default_skills/colony-progress-tracker": {
+  "audience": "developer"
+ },
+ "aden-hive/hive:core/framework/skills/_default_skills/context-preservation": {
+  "audience": "developer"
+ },
+ "aden-hive/hive:core/framework/skills/_default_skills/pdf": {
+  "audience": "general",
+  "category": "office"
+ },
+ "aden-hive/hive:core/framework/skills/_default_skills/telegram-notifications-setup": {
+  "audience": "developer"
+ },
+ "aden-hive/hive:core/framework/skills/_default_skills/writing-hive-skills": {
+  "audience": "developer"
+ },
+ "aden-hive/hive:core/framework/skills/_preset_skills/chart-creation-foundations": {
+  "audience": "developer"
+ },
+ "aden-hive/hive:core/framework/skills/_preset_skills/terminal-tools-foundations": {
+  "audience": "developer"
+ },
+ "aden-hive/hive:core/framework/skills/_preset_skills/terminal-tools-job-control": {
+  "audience": "developer"
+ },
+ "aden-hive/hive:core/framework/skills/_preset_skills/terminal-tools-troubleshooting": {
+  "audience": "developer"
+ },
+ "agentscope-ai/QwenPaw:plugins/apps/qwenpaw-creator/backend/skills/edu-math-tutorial": {
+  "audience": "developer",
+  "note": "QwenPaw Creator internal"
+ },
+ "agentscope-ai/QwenPaw:plugins/apps/qwenpaw-creator/backend/skills/informal-launch-captions": {
+  "audience": "developer",
+  "note": "QwenPaw Creator template-specific"
+ },
+ "agentscope-ai/QwenPaw:plugins/apps/qwenpaw-creator/backend/skills/professional-media-prompts": {
+  "audience": "general",
+  "category": "image",
+  "note": "AI image/video prompt craft"
+ },
+ "agentscope-ai/QwenPaw:plugins/apps/qwenpaw-creator/backend/skills/visual-asset-design": {
+  "audience": "developer",
+  "note": "QwenPaw Creator internal"
+ },
+ "agentscope-ai/QwenPaw:src/qwenpaw/agents/skills/cron-en": {
+  "audience": "developer"
+ },
+ "agentscope-ai/QwenPaw:src/qwenpaw/agents/skills/cron-zh": {
+  "audience": "developer"
+ },
+ "agentscope-ai/QwenPaw:src/qwenpaw/agents/skills/multi_agent_collaboration-en": {
+  "audience": "developer"
+ },
+ "agentscope-ai/QwenPaw:src/qwenpaw/agents/skills/pdf-zh": {
+  "audience": "general",
+  "category": "office"
+ },
+ "agentscope-ai/QwenPaw:src/qwenpaw/agents/tools/deprecated_browser/skills/browser_cdp-zh": {
+  "audience": "developer"
+ },
+ "agentscope-ai/QwenPaw:src/qwenpaw/agents/tools/deprecated_browser/skills/browser_visible-zh": {
+  "audience": "developer"
+ },
+ "agno-agi/agno:libs/agno/agno/company/skills/intake": {
+  "audience": "developer"
+ },
+ "agno-agi/agno:libs/agno/agno/company/skills/refresh": {
+  "audience": "developer"
+ },
+ "agno-agi/agno:libs/agno/agno/company/skills/summary": {
+  "audience": "developer"
+ },
+ "aiming-lab/AutoResearchClaw:external/agents/stat_research_agent/skills/stat-research-orchestrator": {
+  "audience": "developer"
+ },
+ "aiming-lab/AutoResearchClaw:external/agents/stat_research_agent/skills/stat-result-validator": {
+  "audience": "developer"
+ },
+ "aiming-lab/AutoResearchClaw:external/agents/stat_research_agent/skills/statistical-experimental-evaluation": {
+  "audience": "developer"
+ },
+ "aiming-lab/AutoResearchClaw:external/agents/stat_research_agent/skills/statistical-method-design": {
+  "audience": "developer"
+ },
+ "aiming-lab/AutoResearchClaw:external/agents/stat_research_agent/skills/statistical-problem-formulation": {
+  "audience": "developer"
+ },
+ "aiming-lab/AutoResearchClaw:external/agents/stat_research_agent/skills/statistical-theory-analysis": {
+  "audience": "developer"
+ },
+ "aiming-lab/AutoResearchClaw:researchclaw/skills/builtin/domain/chemistry-rdkit": {
+  "audience": "developer"
+ },
+ "aiming-lab/AutoResearchClaw:researchclaw/skills/builtin/experiment/literature-search": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "aiming-lab/AutoResearchClaw:researchclaw/skills/builtin/experiment/scientific-visualization": {
+  "audience": "developer"
+ },
+ "aiming-lab/AutoResearchClaw:researchclaw/skills/builtin/experiment/scientific-writing": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "alchaincyf/darwin-skill:": {
+  "audience": "developer"
+ },
+ "alchaincyf/huashu-design:": {
+  "audience": "general",
+  "category": "design"
+ },
+ "alchaincyf/nuwa-skill:": {
+  "audience": "developer",
+  "note": "generates skills"
+ },
+ "alchaincyf/zhangxuefeng-skill:": {
+  "audience": "general",
+  "category": "life"
+ },
+ "alibaba/nacos:skills/nacos-skill-registry": {
+  "audience": "developer"
+ },
+ "anbeime/skill:skills/article-illustrator/article-illustrator": {
+  "audience": "general",
+  "category": "image"
+ },
+ "anbeime/skill:skills/content-creation-publisher": {
+  "audience": "general",
+  "category": "social"
+ },
+ "anbeime/skill:skills/content-creation-publisher/article-illustrator": {
+  "audience": "general",
+  "category": "image"
+ },
+ "anbeime/skill:skills/content-creation-publisher/baoyu-format-markdown": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "anbeime/skill:skills/content-creation-publisher/baoyu-post-to-wechat": {
+  "audience": "general",
+  "category": "social"
+ },
+ "anbeime/skill:skills/content-creation-publisher/baoyu-post-to-x": {
+  "audience": "general",
+  "category": "social",
+  "note": "posts own content via browser automation"
+ },
+ "anbeime/skill:skills/content-creation-publisher/baoyu-url-to-markdown": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "anbeime/skill:skills/intelligent-content-system": {
+  "audience": "general",
+  "category": "social"
+ },
+ "anbeime/skill:skills/video-creation-collaborator/video-creation-collaborator": {
+  "audience": "general",
+  "category": "video"
+ },
+ "anbeime/skill:skills/video-creation-suite/video-creation-suite": {
+  "audience": "general",
+  "category": "video"
+ },
+ "anbeime/skill:skills/wechat-hotspot-publisher/wechat-hotspot-publisher": {
+  "audience": "general",
+  "category": "social"
+ },
+ "andrewyng/context-hub:cli/skills/get-api-docs": {
+  "audience": "developer"
+ },
+ "andrewyng/context-hub:content/flutter/skills/state-management/bloc-cubit": {
+  "audience": "developer"
+ },
+ "andrewyng/context-hub:content/flutter/skills/state-management/riverpod": {
+  "audience": "developer"
+ },
+ "andrewyng/context-hub:content/landingai/skills/ade/document-extraction": {
+  "audience": "developer"
+ },
+ "andrewyng/context-hub:content/landingai/skills/ade/document-workflows": {
+  "audience": "developer"
+ },
+ "andrewyng/context-hub:content/playwright-community/skills/login-flows": {
+  "audience": "developer"
+ },
+ "andrewyng/context-hub:content/tavily/skills/tavily-best-practices": {
+  "audience": "developer"
+ },
+ "android/skills:cars/android-for-cars-parked-apps": {
+  "audience": "developer"
+ },
+ "android/skills:device-ai/litert/litert-runtime": {
+  "audience": "developer"
+ },
+ "android/skills:jetpack-compose/ink/ink-app-builder": {
+  "audience": "developer"
+ },
+ "android/skills:jetpack-compose/ink/ink-custom-brush-builder": {
+  "audience": "developer"
+ },
+ "android/skills:system/edge-to-edge": {
+  "audience": "developer"
+ },
+ "android/skills:system/glance-appwidget-updates-and-memory": {
+  "audience": "developer"
+ },
+ "android/skills:system/glance-canonical-layouts": {
+  "audience": "developer"
+ },
+ "android/skills:tv/leanback-to-compose-tv-migration": {
+  "audience": "developer"
+ },
+ "android/skills:wear/wear-compose-m3": {
+  "audience": "developer"
+ },
+ "android/skills:xr/display-glasses-with-jetpack-compose-glimmer": {
+  "audience": "developer"
+ },
+ "anthropics/claude-for-legal:commercial-legal/skills/amendment-history": {
+  "audience": "general",
+  "category": "office"
+ },
+ "anthropics/claude-for-legal:commercial-legal/skills/escalation-flagger": {
+  "audience": "developer",
+  "note": "legal team internal process"
+ },
+ "anthropics/claude-for-legal:commercial-legal/skills/review": {
+  "audience": "general",
+  "category": "office"
+ },
+ "anthropics/claude-for-legal:corporate-legal/skills/diligence-issue-extraction": {
+  "audience": "developer",
+  "note": "corporate legal team tooling"
+ },
+ "anthropics/claude-for-legal:corporate-legal/skills/material-contract-schedule": {
+  "audience": "developer",
+  "note": "corporate legal team tooling"
+ },
+ "anthropics/claude-for-legal:corporate-legal/skills/tabular-review": {
+  "audience": "general",
+  "category": "office"
+ },
+ "anthropics/claude-for-legal:corporate-legal/skills/written-consent": {
+  "audience": "developer",
+  "note": "corporate legal team tooling"
+ },
+ "anthropics/claude-for-legal:legal-clinic/skills/deadlines": {
+  "audience": "developer",
+  "note": "legal team internal process"
+ },
+ "anthropics/claude-for-legal:legal-clinic/skills/draft": {
+  "audience": "general",
+  "category": "office"
+ },
+ "anthropics/claude-for-legal:legal-clinic/skills/memo": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "anthropics/claude-plugins-official:external_plugins/discord/skills/configure": {
+  "audience": "developer"
+ },
+ "anthropics/claude-plugins-official:external_plugins/imessage/skills/configure": {
+  "audience": "developer"
+ },
+ "anthropics/claude-plugins-official:external_plugins/telegram/skills/configure": {
+  "audience": "developer"
+ },
+ "anthropics/claude-plugins-official:plugins/cwc-makers/skills/cardputer-buddy": {
+  "audience": "developer"
+ },
+ "anthropics/claude-plugins-official:plugins/example-plugin/skills/example-command": {
+  "audience": "skip",
+  "note": "example placeholder"
+ },
+ "anthropics/claude-plugins-official:plugins/math-olympiad/skills/math-olympiad": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "anthropics/claude-plugins-official:plugins/mcp-server-dev/skills/build-mcp-server": {
+  "audience": "developer"
+ },
+ "anthropics/claude-plugins-official:plugins/plugin-dev/skills/agent-development": {
+  "audience": "developer"
+ },
+ "anthropics/claude-plugins-official:plugins/plugin-dev/skills/command-development": {
+  "audience": "developer"
+ },
+ "anthropics/claude-plugins-official:plugins/plugin-dev/skills/skill-development": {
+  "audience": "developer"
+ },
+ "anthropics/defending-code-reference-harness:.claude/skills/dnr-hunt": {
+  "audience": "developer"
+ },
+ "anthropics/defending-code-reference-harness:.claude/skills/dnr-respond": {
+  "audience": "developer"
+ },
+ "anthropics/defending-code-reference-harness:.claude/skills/threat-model": {
+  "audience": "developer"
+ },
+ "anthropics/defending-code-reference-harness:.claude/skills/triage": {
+  "audience": "developer"
+ },
+ "anthropics/skills:skills/academy-guide": {
+  "audience": "developer",
+  "note": "promotes Anthropic's Claude Academy"
+ },
+ "anthropics/skills:skills/brand-guidelines": {
+  "audience": "developer",
+  "note": "Anthropic's own brand"
+ },
+ "anthropics/skills:skills/canvas-design": {
+  "audience": "general",
+  "category": "design"
+ },
+ "anthropics/skills:skills/discernment-nudge": {
+  "audience": "developer",
+  "note": "agent behavior meta-skill, no user-facing output"
+ },
+ "anthropics/skills:skills/doc-coauthoring": {
+  "audience": "general",
+  "category": "office"
+ },
+ "anthropics/skills:skills/internal-comms": {
+  "audience": "general",
+  "category": "office"
+ },
+ "anthropics/skills:skills/pdf": {
+  "audience": "general",
+  "category": "office"
+ },
+ "anthropics/skills:skills/skill-creator": {
+  "audience": "developer"
+ },
+ "anthropics/skills:skills/slack-gif-creator": {
+  "audience": "general",
+  "category": "image"
+ },
+ "anthropics/skills:skills/xlsx": {
+  "audience": "general",
+  "category": "office"
+ },
+ "antvis/Infographic:skills/infographic-creator": {
+  "audience": "general",
+  "category": "design"
+ },
+ "antvis/Infographic:skills/infographic-item-creator": {
+  "audience": "developer"
+ },
+ "antvis/Infographic:skills/infographic-structure-creator": {
+  "audience": "developer"
+ },
+ "antvis/Infographic:skills/infographic-syntax-creator": {
+  "audience": "developer"
+ },
+ "antvis/Infographic:skills/infographic-template-updater": {
+  "audience": "developer"
+ },
+ "architecture-decision-record/architecture-decision-record:skills/architecture-decision-record-maintainer-skill": {
+  "audience": "developer"
+ },
+ "architecture-decision-record/architecture-decision-record:skills/architecture-decision-record-skill": {
+  "audience": "developer"
+ },
+ "assafelovic/gpt-researcher:skills/gpt-researcher": {
+  "audience": "developer",
+  "note": "requires MCP server setup for Codex"
+ },
+ "automazeio/ccpm:skill/ccpm": {
+  "audience": "developer"
+ },
+ "ayghri/i-have-adhd:.cursor/skills/i-have-adhd": {
+  "audience": "developer",
+  "note": "coding-agent output style"
+ },
+ "ayghri/i-have-adhd:skills/i-have-adhd": {
+  "audience": "developer",
+  "note": "coding-agent output style"
+ },
+ "backnotprop/plannotator:.agents/skills/release": {
+  "audience": "developer"
+ },
+ "backnotprop/plannotator:.agents/skills/update-deps": {
+  "audience": "developer"
+ },
+ "backnotprop/plannotator:apps/kiro-cli/skills/plannotator-annotate": {
+  "audience": "developer"
+ },
+ "backnotprop/plannotator:apps/qwen-code/skills/plannotator-annotate": {
+  "audience": "developer"
+ },
+ "backnotprop/plannotator:apps/qwen-code/skills/plannotator-last": {
+  "audience": "developer"
+ },
+ "backnotprop/plannotator:apps/skills/claude/plannotator-annotate": {
+  "audience": "developer"
+ },
+ "backnotprop/plannotator:apps/skills/claude/plannotator-inbox": {
+  "audience": "developer"
+ },
+ "backnotprop/plannotator:apps/skills/core/plannotator-annotate": {
+  "audience": "developer"
+ },
+ "backnotprop/plannotator:apps/skills/core/plannotator-inbox": {
+  "audience": "developer"
+ },
+ "backnotprop/plannotator:apps/skills/core/plannotator-last": {
+  "audience": "developer"
+ },
+ "backnotprop/plannotator:apps/skills/extra/plannotator-setup-goal": {
+  "audience": "developer"
+ },
+ "backnotprop/plannotator:apps/skills/extra/plannotator-visual-explainer": {
+  "audience": "developer"
+ },
+ "backnotprop/plannotator:apps/vibe/skills/plannotator-annotate": {
+  "audience": "developer"
+ },
+ "binarywang/WxJava:skills/wxjava-integration-guide": {
+  "audience": "developer"
+ },
+ "binarywang/WxJava:skills/wxjava-module-selector": {
+  "audience": "developer"
+ },
+ "binarywang/WxJava:skills/wxjava-troubleshooter": {
+  "audience": "developer"
+ },
+ "blader/humanizer:": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "bradautomates/claude-video:skills/watch": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "browser-use/browser-harness:": {
+  "audience": "developer"
+ },
+ "browser-use/video-use:": {
+  "audience": "general",
+  "category": "video"
+ },
+ "browser-use/video-use:skills/manim-video": {
+  "audience": "general",
+  "category": "video",
+  "note": "code-driven animation for educators"
+ },
+ "bytedance/deer-flow:skills/public/bootstrap": {
+  "audience": "developer"
+ },
+ "bytedance/deer-flow:skills/public/chart-visualization": {
+  "audience": "general",
+  "category": "office"
+ },
+ "bytedance/deer-flow:skills/public/data-analysis": {
+  "audience": "general",
+  "category": "office"
+ },
+ "bytedance/deer-flow:skills/public/deep-research": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "bytedance/deer-flow:skills/public/github-deep-research": {
+  "audience": "developer"
+ },
+ "bytedance/deer-flow:skills/public/image-generation": {
+  "audience": "general",
+  "category": "image"
+ },
+ "bytedance/deer-flow:skills/public/music-generation": {
+  "audience": "general",
+  "category": "video"
+ },
+ "bytedance/deer-flow:skills/public/podcast-generation": {
+  "audience": "general",
+  "category": "video"
+ },
+ "bytedance/deer-flow:skills/public/ppt-generation": {
+  "audience": "general",
+  "category": "office"
+ },
+ "bytedance/deer-flow:skills/public/video-generation": {
+  "audience": "general",
+  "category": "video"
+ },
+ "calesthio/OpenMontage:.agents/skills/agents": {
+  "audience": "developer"
+ },
+ "calesthio/OpenMontage:.agents/skills/comfyui": {
+  "audience": "developer"
+ },
+ "calesthio/OpenMontage:.agents/skills/elevenlabs": {
+  "audience": "developer",
+  "note": "OpenMontage provider routing"
+ },
+ "calesthio/OpenMontage:.agents/skills/ffmpeg": {
+  "audience": "general",
+  "category": "video"
+ },
+ "calesthio/OpenMontage:.agents/skills/ltx2": {
+  "audience": "developer",
+  "note": "needs Modal GPU endpoint"
+ },
+ "calesthio/OpenMontage:.agents/skills/motion-graphics": {
+  "audience": "general",
+  "category": "video"
+ },
+ "calesthio/OpenMontage:.agents/skills/music": {
+  "audience": "general",
+  "category": "video",
+  "note": "ElevenLabs API"
+ },
+ "calesthio/OpenMontage:.agents/skills/text-to-speech": {
+  "audience": "developer",
+  "note": "API/streaming internals"
+ },
+ "calesthio/OpenMontage:.agents/skills/website-to-video": {
+  "audience": "general",
+  "category": "video"
+ },
+ "calesthio/OpenMontage:.claude/skills/text-to-speech": {
+  "audience": "general",
+  "category": "video",
+  "note": "HeyGen API"
+ },
+ "career-ops-hq/career-ops:.agents/skills/career-ops": {
+  "audience": "general",
+  "category": "life"
+ },
+ "career-ops-hq/career-ops:antigravity-directory/skills/career-ops": {
+  "audience": "general",
+  "category": "life"
+ },
+ "career-ops-hq/career-ops:claude-directory/skills/career-ops": {
+  "audience": "general",
+  "category": "life"
+ },
+ "charmbracelet/crush:internal/skills/builtin/crush-config": {
+  "audience": "developer"
+ },
+ "charmbracelet/crush:internal/skills/builtin/crush-hooks": {
+  "audience": "developer"
+ },
+ "charmbracelet/crush:internal/skills/builtin/jq": {
+  "audience": "developer"
+ },
+ "chatfire-AI/huobao-drama:backend/workspace/skills/prompt-generator/character-prompt": {
+  "audience": "general",
+  "category": "image",
+  "note": "prompt spec from huobao-drama pipeline"
+ },
+ "chatfire-AI/huobao-drama:backend/workspace/skills/prompt-generator/prop-prompt": {
+  "audience": "general",
+  "category": "image",
+  "note": "prompt spec from huobao-drama pipeline"
+ },
+ "chatfire-AI/huobao-drama:backend/workspace/skills/prompt-generator/scene-prompt": {
+  "audience": "general",
+  "category": "image",
+  "note": "prompt spec from huobao-drama pipeline"
+ },
+ "chatfire-AI/huobao-drama:backend/workspace/skills/prompt-generator/video-prompt": {
+  "audience": "general",
+  "category": "video",
+  "note": "prompt spec from huobao-drama pipeline"
+ },
+ "chatfire-AI/huobao-drama:backend/workspace/skills/storyboard-breaker": {
+  "audience": "general",
+  "category": "video",
+  "note": "from huobao-drama pipeline"
+ },
+ "chuspeeism/dashi-ppt-skill:skills/dashi-ppt": {
+  "audience": "developer"
+ },
+ "cloudflare/moltworker:skills/cloudflare-browser": {
+  "audience": "developer"
+ },
+ "cloudflare/security-audit-skill:skills/security-audit": {
+  "audience": "developer"
+ },
+ "code-yeongyu/oh-my-openagent:packages/omo-codex/plugin/components/lcx/skills/lcx-doctor": {
+  "audience": "developer"
+ },
+ "code-yeongyu/oh-my-openagent:packages/omo-codex/plugin/components/teammode/skills/teammode": {
+  "audience": "developer"
+ },
+ "code-yeongyu/oh-my-openagent:packages/omo-codex/plugin/components/ultrawork/skills/ulw-plan": {
+  "audience": "developer"
+ },
+ "code-yeongyu/oh-my-openagent:packages/omo-codex/plugin/components/ulw-loop/skills/ulw-loop": {
+  "audience": "developer"
+ },
+ "code-yeongyu/oh-my-openagent:packages/omo-senpi/skills/ultrawork": {
+  "audience": "developer"
+ },
+ "code-yeongyu/oh-my-openagent:packages/omo-senpi/skills/ulw-loop": {
+  "audience": "developer"
+ },
+ "code-yeongyu/oh-my-openagent:packages/omo-senpi/src/components/x-search/skill": {
+  "audience": "developer"
+ },
+ "code-yeongyu/oh-my-openagent:packages/shared-skills/skills/browser": {
+  "audience": "developer"
+ },
+ "code-yeongyu/oh-my-openagent:packages/shared-skills/skills/data-scientist": {
+  "audience": "developer"
+ },
+ "code-yeongyu/oh-my-openagent:packages/shared-skills/skills/frontend": {
+  "audience": "developer"
+ },
+ "code-yeongyu/oh-my-openagent:packages/shared-skills/skills/ultimate-browsing": {
+  "audience": "developer",
+  "note": "bot-detection bypass scraping"
+ },
+ "code-yeongyu/oh-my-openagent:packages/skills-loader-core/src/features/builtin-skills/frontend": {
+  "audience": "developer"
+ },
+ "coreyhaines31/marketingskills:skills/ads": {
+  "audience": "general",
+  "category": "social"
+ },
+ "coreyhaines31/marketingskills:skills/analytics": {
+  "audience": "developer",
+  "note": "tracking implementation"
+ },
+ "coreyhaines31/marketingskills:skills/attribution": {
+  "audience": "general",
+  "category": "social",
+  "note": "marketing analytics"
+ },
+ "coreyhaines31/marketingskills:skills/competitors": {
+  "audience": "general",
+  "category": "social"
+ },
+ "coreyhaines31/marketingskills:skills/copywriting": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "coreyhaines31/marketingskills:skills/cro": {
+  "audience": "general",
+  "category": "social"
+ },
+ "coreyhaines31/marketingskills:skills/offers": {
+  "audience": "general",
+  "category": "social"
+ },
+ "coreyhaines31/marketingskills:skills/product-marketing": {
+  "audience": "general",
+  "category": "social"
+ },
+ "coreyhaines31/marketingskills:skills/seo-audit": {
+  "audience": "general",
+  "category": "social"
+ },
+ "coreyhaines31/marketingskills:skills/social": {
+  "audience": "general",
+  "category": "social"
+ },
+ "crazyguitar/pysheeet:skills/py": {
+  "audience": "developer"
+ },
+ "crazyguitar/pysheeet:skills/readable-py": {
+  "audience": "developer"
+ },
+ "cursor/plugins:advisor/skills/advisor": {
+  "audience": "developer"
+ },
+ "cursor/plugins:continual-learning/skills/continual-learning": {
+  "audience": "developer"
+ },
+ "cursor/plugins:cursor-sdk/skills/cursor-sdk": {
+  "audience": "developer"
+ },
+ "cursor/plugins:cursor-team-kit/skills/pr-review-canvas": {
+  "audience": "developer"
+ },
+ "cursor/plugins:docs-canvas/skills/docs-canvas": {
+  "audience": "developer"
+ },
+ "cursor/plugins:harness/pstack/claude-code/skills/correct": {
+  "audience": "developer"
+ },
+ "cursor/plugins:harness/pstack/claude-code/skills/teach": {
+  "audience": "developer"
+ },
+ "cursor/plugins:pstack/skills/correct": {
+  "audience": "developer"
+ },
+ "cursor/plugins:pstack/skills/teach": {
+  "audience": "developer"
+ },
+ "cursor/plugins:ralph-loop/skills/ralph-loop": {
+  "audience": "developer"
+ },
+ "cursor/plugins:third_party/google-docs/skills/google-docs": {
+  "audience": "general",
+  "category": "office"
+ },
+ "cursor/plugins:third_party/google-drive/skills/google-drive": {
+  "audience": "general",
+  "category": "office"
+ },
+ "czlonkowski/n8n-mcp:data/skills/n8n-binary-and-data": {
+  "audience": "developer"
+ },
+ "czlonkowski/n8n-mcp:data/skills/n8n-code-javascript": {
+  "audience": "developer"
+ },
+ "czlonkowski/n8n-mcp:data/skills/n8n-error-handling": {
+  "audience": "developer"
+ },
+ "czlonkowski/n8n-mcp:data/skills/n8n-expression-syntax": {
+  "audience": "developer"
+ },
+ "czlonkowski/n8n-mcp:data/skills/n8n-multi-instance": {
+  "audience": "developer"
+ },
+ "czlonkowski/n8n-mcp:data/skills/n8n-node-configuration": {
+  "audience": "developer"
+ },
+ "czlonkowski/n8n-mcp:data/skills/n8n-subworkflows": {
+  "audience": "developer"
+ },
+ "czlonkowski/n8n-mcp:data/skills/n8n-validation-expert": {
+  "audience": "developer"
+ },
+ "czlonkowski/n8n-mcp:data/skills/n8n-workflow-patterns": {
+  "audience": "developer"
+ },
+ "czlonkowski/n8n-mcp:data/skills/using-n8n-mcp-skills": {
+  "audience": "developer"
+ },
+ "czlonkowski/n8n-skills:skills/n8n-code-javascript": {
+  "audience": "developer"
+ },
+ "czlonkowski/n8n-skills:skills/n8n-code-python": {
+  "audience": "developer"
+ },
+ "czlonkowski/n8n-skills:skills/n8n-multi-instance": {
+  "audience": "developer"
+ },
+ "czlonkowski/n8n-skills:skills/n8n-node-configuration": {
+  "audience": "developer"
+ },
+ "danielmiessler/LifeOS:LifeOS": {
+  "audience": "developer"
+ },
+ "danielmiessler/LifeOS:LifeOS/install/skills/Art": {
+  "audience": "general",
+  "category": "image"
+ },
+ "danielmiessler/LifeOS:LifeOS/install/skills/Cortex": {
+  "audience": "developer"
+ },
+ "danielmiessler/LifeOS:LifeOS/install/skills/Explain": {
+  "audience": "developer"
+ },
+ "danielmiessler/LifeOS:LifeOS/install/skills/Fabric": {
+  "audience": "developer"
+ },
+ "danielmiessler/LifeOS:LifeOS/install/skills/Hermes": {
+  "audience": "developer"
+ },
+ "danielmiessler/LifeOS:LifeOS/install/skills/ISA": {
+  "audience": "developer"
+ },
+ "danielmiessler/LifeOS:LifeOS/install/skills/LifeOS": {
+  "audience": "developer"
+ },
+ "danielmiessler/LifeOS:LifeOS/install/skills/Research": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "danielmiessler/LifeOS:LifeOS/install/skills/Telos": {
+  "audience": "general",
+  "category": "life",
+  "note": "LifeOS personal goals"
+ },
+ "danielmiessler/LifeOS:LifeOS/install/skills/Writing": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "deanpeters/Product-Manager-Skills:skills/discovery-interview-prep": {
+  "audience": "developer"
+ },
+ "deanpeters/Product-Manager-Skills:skills/discovery-process": {
+  "audience": "developer"
+ },
+ "deanpeters/Product-Manager-Skills:skills/epic-breakdown-advisor": {
+  "audience": "developer"
+ },
+ "deanpeters/Product-Manager-Skills:skills/opportunity-solution-tree": {
+  "audience": "developer"
+ },
+ "deanpeters/Product-Manager-Skills:skills/positioning-statement": {
+  "audience": "developer",
+  "note": "software product management"
+ },
+ "deanpeters/Product-Manager-Skills:skills/problem-framing-canvas": {
+  "audience": "developer",
+  "note": "software product management"
+ },
+ "deanpeters/Product-Manager-Skills:skills/product-strategy-session": {
+  "audience": "developer"
+ },
+ "deanpeters/Product-Manager-Skills:skills/stakeholder-engagement-advisor": {
+  "audience": "developer"
+ },
+ "deanpeters/Product-Manager-Skills:skills/stakeholder-identification": {
+  "audience": "developer"
+ },
+ "deanpeters/Product-Manager-Skills:skills/stakeholder-mapping": {
+  "audience": "developer"
+ },
+ "diet103/claude-code-infrastructure-showcase:.agents/skills/backend-dev-guidelines": {
+  "audience": "developer"
+ },
+ "diet103/claude-code-infrastructure-showcase:.agents/skills/error-tracking": {
+  "audience": "developer"
+ },
+ "diet103/claude-code-infrastructure-showcase:.agents/skills/skill-developer": {
+  "audience": "developer"
+ },
+ "diet103/claude-code-infrastructure-showcase:.agents/skills/source-command-verify-setup": {
+  "audience": "developer"
+ },
+ "dreammis/social-auto-upload:skills/alipay-upload": {
+  "audience": "general",
+  "category": "social"
+ },
+ "dreammis/social-auto-upload:skills/baijiahao-upload": {
+  "audience": "general",
+  "category": "social"
+ },
+ "dreammis/social-auto-upload:skills/bilibili-upload": {
+  "audience": "general",
+  "category": "social"
+ },
+ "dreammis/social-auto-upload:skills/dayu-upload": {
+  "audience": "general",
+  "category": "social"
+ },
+ "dreammis/social-auto-upload:skills/douyin-upload": {
+  "audience": "general",
+  "category": "social"
+ },
+ "dreammis/social-auto-upload:skills/kuaishou-upload": {
+  "audience": "general",
+  "category": "social"
+ },
+ "dreammis/social-auto-upload:skills/social-auto-upload": {
+  "audience": "general",
+  "category": "social"
+ },
+ "dreammis/social-auto-upload:skills/tencent-upload": {
+  "audience": "general",
+  "category": "social"
+ },
+ "dreammis/social-auto-upload:skills/xiaohongshu-upload": {
+  "audience": "general",
+  "category": "social"
+ },
+ "dreammis/social-auto-upload:skills/zhihu-upload": {
+  "audience": "general",
+  "category": "social"
+ },
+ "eigent-ai/eigent:resources/example-skills/docx": {
+  "audience": "general",
+  "category": "office"
+ },
+ "eigent-ai/eigent:resources/example-skills/pptx": {
+  "audience": "general",
+  "category": "office"
+ },
+ "eigent-ai/eigent:resources/example-skills/skill-creator": {
+  "audience": "developer"
+ },
+ "eigent-ai/eigent:resources/example-skills/xlsx": {
+  "audience": "general",
+  "category": "office"
+ },
+ "elayadesign/ai-design-skills:skills/figma-designer": {
+  "audience": "general",
+  "category": "design",
+  "note": "Figma design work"
+ },
+ "elayadesign/ai-design-skills:skills/landing-page-design": {
+  "audience": "developer"
+ },
+ "eze-is/web-access:": {
+  "audience": "developer",
+  "note": "agent web-access infrastructure"
+ },
+ "feder-cr/Jobs_Applier_AI_Agent_AIHawk:invisible_engine_dots/skills/invisible-playwright": {
+  "audience": "developer"
+ },
+ "freestylefly/awesome-gpt-image-2:agents/skills/gpt-image-2-style-library": {
+  "audience": "general",
+  "category": "image"
+ },
+ "gamedev-skills/awesome-gamedev-agent-skills:router": {
+  "audience": "developer"
+ },
+ "gamedev-skills/awesome-gamedev-agent-skills:skills/disciplines/input-systems": {
+  "audience": "developer"
+ },
+ "gamedev-skills/awesome-gamedev-agent-skills:skills/disciplines/save-systems": {
+  "audience": "developer"
+ },
+ "gamedev-skills/awesome-gamedev-agent-skills:skills/ebitengine/ebitengine-game": {
+  "audience": "developer"
+ },
+ "gamedev-skills/awesome-gamedev-agent-skills:skills/genres/platformer": {
+  "audience": "developer"
+ },
+ "gamedev-skills/awesome-gamedev-agent-skills:skills/genres/puzzle": {
+  "audience": "developer"
+ },
+ "gamedev-skills/awesome-gamedev-agent-skills:skills/genres/roguelike": {
+  "audience": "developer"
+ },
+ "gamedev-skills/awesome-gamedev-agent-skills:skills/genres/rpg": {
+  "audience": "developer"
+ },
+ "gamedev-skills/awesome-gamedev-agent-skills:skills/godot/godot-tilemap": {
+  "audience": "developer"
+ },
+ "gamedev-skills/awesome-gamedev-agent-skills:skills/unity/unity-scriptableobjects": {
+  "audience": "developer"
+ },
+ "garrytan/gstack:": {
+  "audience": "developer"
+ },
+ "garrytan/gstack:autoplan": {
+  "audience": "developer"
+ },
+ "garrytan/gstack:browse": {
+  "audience": "developer"
+ },
+ "garrytan/gstack:diagram": {
+  "audience": "developer",
+  "note": "requires gstack dev suite"
+ },
+ "garrytan/gstack:gstack-upgrade": {
+  "audience": "developer"
+ },
+ "garrytan/gstack:learn": {
+  "audience": "developer"
+ },
+ "garrytan/gstack:make-pdf": {
+  "audience": "developer",
+  "note": "requires gstack dev suite"
+ },
+ "garrytan/gstack:office-hours": {
+  "audience": "developer"
+ },
+ "garrytan/gstack:plan-ceo-review": {
+  "audience": "developer"
+ },
+ "garrytan/gstack:spec": {
+  "audience": "developer"
+ },
+ "genspark-ai/genoffice:skills/genoffice": {
+  "audience": "general",
+  "category": "office"
+ },
+ "genspark-ai/genoffice:skills/recommended/business-report": {
+  "audience": "general",
+  "category": "office"
+ },
+ "genspark-ai/genoffice:skills/recommended/campaign-planner": {
+  "audience": "general",
+  "category": "social"
+ },
+ "genspark-ai/genoffice:skills/recommended/contract-drafter": {
+  "audience": "general",
+  "category": "office"
+ },
+ "genspark-ai/genoffice:skills/recommended/financial-statement-analysis": {
+  "audience": "general",
+  "category": "office"
+ },
+ "genspark-ai/genoffice:skills/recommended/invoice-tax-checklist": {
+  "audience": "general",
+  "category": "office"
+ },
+ "genspark-ai/genoffice:skills/recommended/performance-review": {
+  "audience": "general",
+  "category": "office"
+ },
+ "genspark-ai/genoffice:skills/recommended/personal-finance": {
+  "audience": "general",
+  "category": "life"
+ },
+ "genspark-ai/genoffice:skills/recommended/policy-compliance": {
+  "audience": "general",
+  "category": "office"
+ },
+ "genspark-ai/genoffice:skills/recommended/terms-of-service": {
+  "audience": "general",
+  "category": "office"
+ },
+ "gepa-ai/gepa:.claude/skills/gepa-optimize-anything": {
+  "audience": "developer"
+ },
+ "google-labs-code/stitch-skills:plugins/stitch-build/skills/react-components": {
+  "audience": "developer"
+ },
+ "google-labs-code/stitch-skills:plugins/stitch-build/skills/react-native": {
+  "audience": "developer"
+ },
+ "google-labs-code/stitch-skills:plugins/stitch-build/skills/remotion": {
+  "audience": "developer"
+ },
+ "google-labs-code/stitch-skills:plugins/stitch-design/skills/code-to-design": {
+  "audience": "developer"
+ },
+ "google-labs-code/stitch-skills:plugins/stitch-design/skills/extract-design-md": {
+  "audience": "developer"
+ },
+ "google-labs-code/stitch-skills:plugins/stitch-design/skills/extract-static-html": {
+  "audience": "developer"
+ },
+ "google-labs-code/stitch-skills:plugins/stitch-design/skills/generate-design": {
+  "audience": "developer"
+ },
+ "google-labs-code/stitch-skills:plugins/stitch-design/skills/manage-design-system": {
+  "audience": "developer"
+ },
+ "google-labs-code/stitch-skills:plugins/stitch-design/skills/upload-to-stitch": {
+  "audience": "developer"
+ },
+ "google-labs-code/stitch-skills:plugins/stitch-utilities/skills/design-md": {
+  "audience": "developer"
+ },
+ "google-research/timesfm:timesfm-forecasting": {
+  "audience": "developer"
+ },
+ "google/adk-recipes:contrib/python/agent-skills-tutorial/app/skills/blog-writer": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "google/adk-recipes:contrib/python/agent-skills-tutorial/app/skills/content-research-writer": {
+  "audience": "general",
+  "category": "social"
+ },
+ "google/adk-recipes:core/python/adk-voice-agent/sandbox/skills/connected-apps-mcp": {
+  "audience": "developer"
+ },
+ "google/adk-recipes:core/python/adk-voice-agent/sandbox/skills/deliverables": {
+  "audience": "developer",
+  "note": "voice-agent internal guidance"
+ },
+ "google/adk-recipes:core/python/adk-voice-agent/sandbox/skills/recommendations": {
+  "audience": "general",
+  "category": "life"
+ },
+ "google/adk-recipes:core/python/ambient-quality-agent/src/ambient_quality_agent/skills/custom-investigation": {
+  "audience": "developer"
+ },
+ "google/adk-recipes:core/python/long-horizon-harness/horizon/builtin_skills/find-skills": {
+  "audience": "developer"
+ },
+ "google/adk-recipes:core/python/long-horizon-harness/horizon/builtin_skills/google-workspace": {
+  "audience": "general",
+  "category": "office"
+ },
+ "google/adk-recipes:core/python/long-horizon-harness/horizon/builtin_skills/policy": {
+  "audience": "developer"
+ },
+ "google/adk-recipes:plugins/retail/skills/virtual-tryon": {
+  "audience": "developer"
+ },
+ "google/elephant-goldfish-model:distributions/claude/skills/egm-brainstorm": {
+  "audience": "developer"
+ },
+ "google/elephant-goldfish-model:distributions/claude/skills/egm-draft": {
+  "audience": "developer"
+ },
+ "google/elephant-goldfish-model:distributions/claude/skills/egm-drift-report": {
+  "audience": "developer"
+ },
+ "google/elephant-goldfish-model:distributions/claude/skills/egm-resolve": {
+  "audience": "developer"
+ },
+ "google/elephant-goldfish-model:distributions/claude/skills/egm-review": {
+  "audience": "developer"
+ },
+ "google/elephant-goldfish-model:distributions/claude/skills/egm-review-loop": {
+  "audience": "developer"
+ },
+ "google/elephant-goldfish-model:skills/egm-brainstorm": {
+  "audience": "developer"
+ },
+ "google/elephant-goldfish-model:skills/egm-draft": {
+  "audience": "developer"
+ },
+ "google/elephant-goldfish-model:skills/egm-drift-report": {
+  "audience": "developer"
+ },
+ "google/elephant-goldfish-model:skills/egm-resolve": {
+  "audience": "developer"
+ },
+ "google/elephant-goldfish-model:skills/egm-review": {
+  "audience": "developer"
+ },
+ "google/elephant-goldfish-model:skills/egm-review-loop": {
+  "audience": "developer"
+ },
+ "google/skills:plugins/cloud/google-cloud-developer/skills/google-cloud-recipe-auth": {
+  "audience": "developer"
+ },
+ "google/skills:plugins/cloud/google-cloud-developer/skills/google-cloud-recipe-onboarding": {
+  "audience": "developer"
+ },
+ "google/skills:skills/cloud/google-cloud-recipe-auth": {
+  "audience": "developer"
+ },
+ "google/skills:skills/cloud/google-cloud-recipe-foundation-builder": {
+  "audience": "developer"
+ },
+ "google/skills:skills/cloud/google-cloud-recipe-onboarding": {
+  "audience": "developer"
+ },
+ "google/skills:skills/cloud/google-cloud-solution-agentic-ai-borderless-data-lakehouse": {
+  "audience": "developer"
+ },
+ "google/skills:skills/cloud/google-cloud-solution-agentic-ai-data-science-workflow": {
+  "audience": "developer"
+ },
+ "google/skills:skills/cloud/google-cloud-solution-agentic-analytics-spark-knowledge-catalog": {
+  "audience": "developer"
+ },
+ "google/skills:skills/cloud/google-cloud-solution-architecture": {
+  "audience": "developer"
+ },
+ "google/skills:skills/cloud/google-cloud-solution-build-deploy-agents": {
+  "audience": "developer"
+ },
+ "google/skills:skills/cloud/google-cloud-solution-hybrid-search-alloydb": {
+  "audience": "developer"
+ },
+ "google/skills:skills/cloud/google-cloud-solution-multi-agent-security": {
+  "audience": "developer"
+ },
+ "googleworkspace/cli:skills/gws-drive": {
+  "audience": "general",
+  "category": "office",
+  "note": "Google Workspace CLI, office tasks"
+ },
+ "googleworkspace/cli:skills/gws-gmail": {
+  "audience": "general",
+  "category": "office",
+  "note": "Google Workspace CLI, office tasks"
+ },
+ "googleworkspace/cli:skills/gws-modelarmor-sanitize-response": {
+  "audience": "developer"
+ },
+ "googleworkspace/cli:skills/recipe-copy-sheet-for-new-month": {
+  "audience": "general",
+  "category": "office"
+ },
+ "googleworkspace/cli:skills/recipe-create-doc-from-template": {
+  "audience": "general",
+  "category": "office"
+ },
+ "googleworkspace/cli:skills/recipe-create-events-from-sheet": {
+  "audience": "general",
+  "category": "office"
+ },
+ "googleworkspace/cli:skills/recipe-create-vacation-responder": {
+  "audience": "general",
+  "category": "office"
+ },
+ "googleworkspace/cli:skills/recipe-generate-report-from-sheet": {
+  "audience": "general",
+  "category": "office"
+ },
+ "googleworkspace/cli:skills/recipe-label-and-archive-emails": {
+  "audience": "general",
+  "category": "office"
+ },
+ "googleworkspace/cli:skills/recipe-review-meet-participants": {
+  "audience": "general",
+  "category": "office"
+ },
+ "gosom/google-maps-scraper:skills/google-maps-scraper": {
+  "audience": "developer"
+ },
+ "greensock/gsap-skills:skills/gsap-performance": {
+  "audience": "developer"
+ },
+ "greensock/gsap-skills:skills/gsap-plugins": {
+  "audience": "developer"
+ },
+ "greensock/gsap-skills:skills/gsap-scrolltrigger": {
+  "audience": "developer"
+ },
+ "greensock/gsap-skills:skills/gsap-timeline": {
+  "audience": "developer"
+ },
+ "greensock/gsap-skills:skills/gsap-utils": {
+  "audience": "developer"
+ },
+ "guillaumemeyer/watermarks-remover:skills/clean-user-facing-text": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "guillaumemeyer/watermarks-remover:skills/remove-ai-marks": {
+  "audience": "skip",
+  "note": "strips AI provenance watermarks/C2PA"
+ },
+ "hardikpandya/stop-slop:": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "helloianneo/ian-xiaohei-illustrations:ian-xiaohei-illustrations": {
+  "audience": "general",
+  "category": "image"
+ },
+ "heydamir/unslop:skills/unslop": {
+  "audience": "developer"
+ },
+ "heygen-com/hyperframes:.agents/skills/captions-overlay": {
+  "audience": "developer"
+ },
+ "heygen-com/hyperframes:skills/figma": {
+  "audience": "developer"
+ },
+ "heygen-com/hyperframes:skills/hyperframes": {
+  "audience": "general",
+  "category": "video",
+  "note": "HTML-to-video, agent writes the code"
+ },
+ "heygen-com/hyperframes:skills/hyperframes-cli": {
+  "audience": "developer"
+ },
+ "heygen-com/hyperframes:skills/hyperframes-registry": {
+  "audience": "developer"
+ },
+ "heygen-com/hyperframes:skills/media-use": {
+  "audience": "developer",
+  "note": "HyperFrames CLI internals"
+ },
+ "heygen-com/hyperframes:skills/remotion-to-hyperframes": {
+  "audience": "developer"
+ },
+ "heygen-com/hyperframes:skills/reverse-any-video": {
+  "audience": "developer"
+ },
+ "heygen-com/hyperframes:skills/slideshow": {
+  "audience": "developer",
+  "note": "HyperFrames composition authoring"
+ },
+ "heygen-com/hyperframes:skills/style-sampling": {
+  "audience": "general",
+  "category": "video"
+ },
+ "htdt/godogen:asset-gen": {
+  "audience": "developer"
+ },
+ "htmlstreamofficial/preline:skills/theme-generator": {
+  "audience": "developer"
+ },
+ "huggingface/skills:skills/hf-cli": {
+  "audience": "developer"
+ },
+ "huggingface/skills:skills/hf-cloud-python-env-setup": {
+  "audience": "developer"
+ },
+ "huggingface/skills:skills/hf-cloud-sagemaker-deployment-planner": {
+  "audience": "developer"
+ },
+ "huggingface/skills:skills/hf-cloud-sagemaker-iam-preflight": {
+  "audience": "developer"
+ },
+ "huggingface/skills:skills/hf-cloud-sagemaker-production-defaults": {
+  "audience": "developer"
+ },
+ "huggingface/skills:skills/hf-cloud-serving-image-selection": {
+  "audience": "developer"
+ },
+ "huggingface/skills:skills/huggingface-best": {
+  "audience": "developer"
+ },
+ "huggingface/skills:skills/huggingface-community-evals": {
+  "audience": "developer"
+ },
+ "huggingface/skills:skills/huggingface-llm-trainer": {
+  "audience": "developer"
+ },
+ "huggingface/skills:skills/huggingface-local-models": {
+  "audience": "developer"
+ },
+ "hugohe3/ppt-master:skills/ppt-master": {
+  "audience": "general",
+  "category": "office"
+ },
+ "iOfficeAI/AionUi:.claude/skills/i18n": {
+  "audience": "developer"
+ },
+ "iOfficeAI/AionUi:.claude/skills/testing": {
+  "audience": "developer"
+ },
+ "iOfficeAI/OfficeCLI:skills/morph-ppt": {
+  "audience": "general",
+  "category": "office"
+ },
+ "iOfficeAI/OfficeCLI:skills/morph-ppt-3d": {
+  "audience": "general",
+  "category": "office"
+ },
+ "iOfficeAI/OfficeCLI:skills/officecli-academic-paper": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "iOfficeAI/OfficeCLI:skills/officecli-data-dashboard": {
+  "audience": "general",
+  "category": "office"
+ },
+ "iOfficeAI/OfficeCLI:skills/officecli-docx": {
+  "audience": "general",
+  "category": "office"
+ },
+ "iOfficeAI/OfficeCLI:skills/officecli-financial-model": {
+  "audience": "general",
+  "category": "office"
+ },
+ "iOfficeAI/OfficeCLI:skills/officecli-pitch-deck": {
+  "audience": "general",
+  "category": "office"
+ },
+ "iOfficeAI/OfficeCLI:skills/officecli-pptx": {
+  "audience": "general",
+  "category": "office"
+ },
+ "iOfficeAI/OfficeCLI:skills/officecli-word-form": {
+  "audience": "general",
+  "category": "office"
+ },
+ "iOfficeAI/OfficeCLI:skills/officecli-xlsx": {
+  "audience": "general",
+  "category": "office"
+ },
+ "internet-court/internet-court-skill:": {
+  "audience": "developer"
+ },
+ "internet-court/internet-court-skill:integrations/genlayer-erc7710-connector": {
+  "audience": "developer"
+ },
+ "internet-court/internet-court-skill:vendored/bnb-chain/bnbchain-mcp": {
+  "audience": "developer"
+ },
+ "internet-court/internet-court-skill:vendored/chaingpt/agent-wallet": {
+  "audience": "developer"
+ },
+ "internet-court/internet-court-skill:vendored/chaingpt/chaingpt": {
+  "audience": "developer"
+ },
+ "internet-court/internet-court-skill:vendored/chaingpt/trustless-agents": {
+  "audience": "developer"
+ },
+ "internet-court/internet-court-skill:vendored/okx/okx-agent-payments-protocol": {
+  "audience": "developer"
+ },
+ "internet-court/internet-court-skill:vendored/openserv/openserv-multi-agent-workflows": {
+  "audience": "developer"
+ },
+ "internet-court/internet-court-skill:vendored/starknet/starknet-identity": {
+  "audience": "developer"
+ },
+ "internet-court/internet-court-skill:vendored/yellow/yellow-settlement-room": {
+  "audience": "developer"
+ },
+ "irinabuht12-oss/marketing-skills:skills/ab-test-setup-and-analysis": {
+  "audience": "general",
+  "category": "social"
+ },
+ "irinabuht12-oss/marketing-skills:skills/attribution-model-comparison": {
+  "audience": "general",
+  "category": "social"
+ },
+ "irinabuht12-oss/marketing-skills:skills/bid-strategy-recommendations": {
+  "audience": "general",
+  "category": "social"
+ },
+ "irinabuht12-oss/marketing-skills:skills/campaign-naming-convention-builder": {
+  "audience": "general",
+  "category": "social"
+ },
+ "irinabuht12-oss/marketing-skills:skills/citation-source-gap-finder": {
+  "audience": "general",
+  "category": "social"
+ },
+ "irinabuht12-oss/marketing-skills:skills/creative-fatigue-detection": {
+  "audience": "general",
+  "category": "social"
+ },
+ "irinabuht12-oss/marketing-skills:skills/day-hour-performance-breakdown": {
+  "audience": "general",
+  "category": "social"
+ },
+ "irinabuht12-oss/marketing-skills:skills/frequency-cap-recommendations": {
+  "audience": "general",
+  "category": "social"
+ },
+ "irinabuht12-oss/marketing-skills:skills/keyword-cannibalization-check": {
+  "audience": "general",
+  "category": "social"
+ },
+ "irinabuht12-oss/marketing-skills:skills/retargeting-window-analysis": {
+  "audience": "general",
+  "category": "social"
+ },
+ "jackwener/OpenCLI:skills/smart-search": {
+  "audience": "developer"
+ },
+ "jacob-bd/gemini-notebook-mcp-cli:src/notebooklm_tools/data": {
+  "audience": "developer"
+ },
+ "jakubkrehel/skills:skills/better-accessibility": {
+  "audience": "developer"
+ },
+ "jakubkrehel/skills:skills/better-colors": {
+  "audience": "developer"
+ },
+ "jakubkrehel/skills:skills/better-interface": {
+  "audience": "developer"
+ },
+ "jakubkrehel/skills:skills/better-layout": {
+  "audience": "developer"
+ },
+ "jakubkrehel/skills:skills/better-typography": {
+  "audience": "developer"
+ },
+ "jakubkrehel/skills:skills/better-ui": {
+  "audience": "developer"
+ },
+ "jakubkrehel/skills:skills/better-writing": {
+  "audience": "developer"
+ },
+ "jakubkrehel/skills:skills/break": {
+  "audience": "developer"
+ },
+ "jakubkrehel/skills:skills/explain-interface": {
+  "audience": "developer"
+ },
+ "jakubkrehel/skills:skills/interface-review": {
+  "audience": "developer"
+ },
+ "javaht/claude-desktop-zh-cn:skills/claude-desktop-zh-localize": {
+  "audience": "developer"
+ },
+ "jnMetaCode/superpowers-zh:skills/brainstorming": {
+  "audience": "developer"
+ },
+ "jnMetaCode/superpowers-zh:skills/diagnosing-superpowers": {
+  "audience": "developer"
+ },
+ "jnMetaCode/superpowers-zh:skills/dispatching-parallel-agents": {
+  "audience": "developer"
+ },
+ "jnMetaCode/superpowers-zh:skills/executing-plans": {
+  "audience": "developer"
+ },
+ "jnMetaCode/superpowers-zh:skills/finishing-a-development-branch": {
+  "audience": "developer"
+ },
+ "jnMetaCode/superpowers-zh:skills/mcp-builder": {
+  "audience": "developer"
+ },
+ "jnMetaCode/superpowers-zh:skills/test-driven-development": {
+  "audience": "developer"
+ },
+ "jnMetaCode/superpowers-zh:skills/using-superpowers": {
+  "audience": "developer"
+ },
+ "jnMetaCode/superpowers-zh:skills/writing-plans": {
+  "audience": "developer"
+ },
+ "jnMetaCode/superpowers-zh:skills/writing-skills": {
+  "audience": "developer"
+ },
+ "joeseesun/qiaomu-anything-to-notebooklm:": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "jxxghp/MoviePilot:skills/anysearch": {
+  "audience": "developer"
+ },
+ "jxxghp/MoviePilot:skills/create-moviepilot-plugin": {
+  "audience": "developer"
+ },
+ "jxxghp/MoviePilot:skills/create-moviepilot-skill": {
+  "audience": "developer"
+ },
+ "jxxghp/MoviePilot:skills/downloader-operation": {
+  "audience": "developer"
+ },
+ "jxxghp/MoviePilot:skills/mediaserver-operation": {
+  "audience": "developer"
+ },
+ "jxxghp/MoviePilot:skills/organize-files": {
+  "audience": "developer"
+ },
+ "jxxghp/MoviePilot:skills/publish-moviepilot-plugin": {
+  "audience": "developer"
+ },
+ "jxxghp/MoviePilot:skills/transfer-failed-retry": {
+  "audience": "developer"
+ },
+ "kangarooking/cangjie-skill:": {
+  "audience": "developer",
+  "note": "output is agent skills"
+ },
+ "kangarooking/cangjie-skill:benchmarks/naval/prototypes/compact-pack/decision-heuristics": {
+  "audience": "general",
+  "category": "life"
+ },
+ "kangarooking/cangjie-skill:benchmarks/naval/prototypes/compact-pack/hourly-rate-time": {
+  "audience": "general",
+  "category": "life"
+ },
+ "kangarooking/cangjie-skill:benchmarks/naval/prototypes/compact-pack/naval-almanack": {
+  "audience": "general",
+  "category": "life"
+ },
+ "kangarooking/cangjie-skill:benchmarks/naval/prototypes/compact-pack/productize-yourself": {
+  "audience": "general",
+  "category": "life"
+ },
+ "kangarooking/cangjie-skill:benchmarks/naval/prototypes/compact-pack/reading-metaskill": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "kangarooking/cangjie-skill:benchmarks/naval/prototypes/compact-pack/screen-detox": {
+  "audience": "general",
+  "category": "life"
+ },
+ "kangarooking/cangjie-skill:benchmarks/naval/prototypes/compact-pack/wealth-structure": {
+  "audience": "general",
+  "category": "life"
+ },
+ "kangarooking/cangjie-skill:benchmarks/naval/prototypes/single/naval-almanack": {
+  "audience": "general",
+  "category": "life"
+ },
+ "kangarooking/cangjie-skill:books/naval-almanack-skill/decision-heuristics": {
+  "audience": "general",
+  "category": "life"
+ },
+ "kangarooking/cangjie-skill:books/naval-almanack-skill/hourly-rate-time": {
+  "audience": "general",
+  "category": "life"
+ },
+ "kangarooking/cangjie-skill:books/naval-almanack-skill/monkey-mind-meditation": {
+  "audience": "general",
+  "category": "life"
+ },
+ "kangarooking/cangjie-skill:books/naval-almanack-skill/productize-yourself": {
+  "audience": "general",
+  "category": "life"
+ },
+ "kangarooking/cangjie-skill:books/naval-almanack-skill/reading-metaskill": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "kangarooking/cangjie-skill:books/naval-almanack-skill/screen-detox": {
+  "audience": "general",
+  "category": "life"
+ },
+ "kangarooking/cangjie-skill:books/naval-almanack-skill/wealth-structure": {
+  "audience": "general",
+  "category": "life"
+ },
+ "kepano/obsidian-skills:skills/json-canvas": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "kepano/obsidian-skills:skills/knap": {
+  "audience": "developer"
+ },
+ "kepano/obsidian-skills:skills/obsidian-bases": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "kepano/obsidian-skills:skills/obsidian-cli": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "kepano/obsidian-skills:skills/obsidian-markdown": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "krillinai/OpenCreator:apps/daemon/runtime/opencreator-runtime": {
+  "audience": "developer",
+  "note": "app-internal runtime rules"
+ },
+ "krillinai/OpenCreator:skills/krillinai-cli": {
+  "audience": "developer"
+ },
+ "krillinai/OpenCreator:skills/krillinai-cover": {
+  "audience": "general",
+  "category": "design"
+ },
+ "krillinai/OpenCreator:skills/krillinai-render-horizontal": {
+  "audience": "general",
+  "category": "video"
+ },
+ "krillinai/OpenCreator:skills/krillinai-render-vertical": {
+  "audience": "general",
+  "category": "video"
+ },
+ "krillinai/OpenCreator:skills/krillinai-subtitle": {
+  "audience": "general",
+  "category": "video"
+ },
+ "krillinai/OpenCreator:skills/krillinai-tts": {
+  "audience": "general",
+  "category": "video"
+ },
+ "kubesphere/kubesphere:skills/frontend-forge-fe-operations": {
+  "audience": "developer"
+ },
+ "kubesphere/kubesphere:skills/kubesphere-cluster-management": {
+  "audience": "developer"
+ },
+ "kubesphere/kubesphere:skills/kubesphere-extension-management": {
+  "audience": "developer"
+ },
+ "kubesphere/kubesphere:skills/kubesphere-gateway": {
+  "audience": "developer"
+ },
+ "kubesphere/kubesphere:skills/kubesphere-gateway-api": {
+  "audience": "developer"
+ },
+ "kubesphere/kubesphere:skills/kubesphere-multi-tenant-management": {
+  "audience": "developer"
+ },
+ "kubesphere/kubesphere:skills/kubesphere-servicemesh": {
+  "audience": "developer"
+ },
+ "kubesphere/kubesphere:skills/kubesphere-volcano": {
+  "audience": "developer"
+ },
+ "kubesphere/kubesphere:skills/whizard-notification": {
+  "audience": "developer"
+ },
+ "kubesphere/kubesphere:skills/whizard-telemetry-ruler": {
+  "audience": "developer"
+ },
+ "kucherenko/jscpd:skills/codebase-refactoring": {
+  "audience": "developer"
+ },
+ "kucherenko/jscpd:skills/dry-refactoring": {
+  "audience": "developer"
+ },
+ "kucherenko/jscpd:skills/jscpd": {
+  "audience": "developer"
+ },
+ "kvcache-ai/Mooncake:.claude/skills/mooncake-api": {
+  "audience": "developer"
+ },
+ "kyegomez/swarms:": {
+  "audience": "developer"
+ },
+ "langgenius/dify:.agents/skills/e2e-cucumber-playwright": {
+  "audience": "developer"
+ },
+ "langgenius/dify:.agents/skills/how-to-write-component": {
+  "audience": "developer"
+ },
+ "larashero3-dotcom/lieflat-charts:": {
+  "audience": "general",
+  "category": "office"
+ },
+ "larksuite/cli:skills/lark-base": {
+  "audience": "general",
+  "category": "office"
+ },
+ "larksuite/cli:skills/lark-calendar": {
+  "audience": "general",
+  "category": "office"
+ },
+ "larksuite/cli:skills/lark-doc": {
+  "audience": "general",
+  "category": "office"
+ },
+ "larksuite/cli:skills/lark-drive": {
+  "audience": "general",
+  "category": "office"
+ },
+ "larksuite/cli:skills/lark-im": {
+  "audience": "general",
+  "category": "office"
+ },
+ "larksuite/cli:skills/lark-mail": {
+  "audience": "general",
+  "category": "office"
+ },
+ "larksuite/cli:skills/lark-markdown": {
+  "audience": "general",
+  "category": "office"
+ },
+ "larksuite/cli:skills/lark-sheets": {
+  "audience": "general",
+  "category": "office"
+ },
+ "larksuite/cli:skills/lark-slides": {
+  "audience": "general",
+  "category": "office"
+ },
+ "larksuite/cli:skills/lark-task": {
+  "audience": "general",
+  "category": "office"
+ },
+ "latent-spaces/brag:skills/brag": {
+  "audience": "developer"
+ },
+ "latent-spaces/brag:skills/brag-slim": {
+  "audience": "developer"
+ },
+ "lemomo-ai/lemo-opuscar:plugin/skills/lemo-opuscar": {
+  "audience": "general",
+  "category": "video"
+ },
+ "lemomo-ai/lemo-opuscar:tools/directory": {
+  "audience": "general",
+  "category": "video"
+ },
+ "leon-ai/leon:skills/agent/document-authoring": {
+  "audience": "general",
+  "category": "office"
+ },
+ "leon-ai/leon:skills/agent/live-tutorial": {
+  "audience": "general",
+  "category": "video"
+ },
+ "leon-ai/leon:skills/agent/media-production": {
+  "audience": "general",
+  "category": "image"
+ },
+ "lewislulu/html-ppt-skill:": {
+  "audience": "general",
+  "category": "office"
+ },
+ "lightningpixel/modly:tools/modly-cli": {
+  "audience": "developer"
+ },
+ "lijigang/ljg-skills:skills/ljg-analogy": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "lijigang/ljg-skills:skills/ljg-blind": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "lijigang/ljg-skills:skills/ljg-book": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "lijigang/ljg-skills:skills/ljg-business-model": {
+  "audience": "general",
+  "category": "office"
+ },
+ "lijigang/ljg-skills:skills/ljg-card": {
+  "audience": "general",
+  "category": "design"
+ },
+ "lijigang/ljg-skills:skills/ljg-classic": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "lijigang/ljg-skills:skills/ljg-explain": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "lijigang/ljg-skills:skills/ljg-learn": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "lijigang/ljg-skills:skills/ljg-paper": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "lijigang/ljg-skills:skills/ljg-qa": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "lobehub/lobehub:.agents/skills/add-model-provider": {
+  "audience": "developer"
+ },
+ "lobehub/lobehub:.agents/skills/agent-runtime-hooks": {
+  "audience": "developer"
+ },
+ "lobehub/lobehub:.agents/skills/agent-testing-bot": {
+  "audience": "developer"
+ },
+ "lobehub/lobehub:.agents/skills/design-prototype": {
+  "audience": "developer"
+ },
+ "lobehub/lobehub:.agents/skills/full-text-search": {
+  "audience": "developer"
+ },
+ "lobehub/lobehub:.agents/skills/model-bank-metadata": {
+  "audience": "developer"
+ },
+ "lobehub/lobehub:.agents/skills/run-eval-harbor": {
+  "audience": "developer"
+ },
+ "lobehub/lobehub:.agents/skills/store-data-structures": {
+  "audience": "developer"
+ },
+ "lobehub/lobehub:.agents/skills/upstash-workflow": {
+  "audience": "developer"
+ },
+ "lobehub/lobehub:.agents/skills/write-landing-docs": {
+  "audience": "developer"
+ },
+ "luongnv89/claude-howto:03-skills/brand-voice": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "luongnv89/claude-howto:03-skills/refactor": {
+  "audience": "developer"
+ },
+ "luongnv89/claude-howto:ko/03-skills/blog-draft": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "luongnv89/claude-howto:ko/03-skills/brand-voice": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "luongnv89/claude-howto:uk/03-skills/blog-draft": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "luongnv89/claude-howto:uk/03-skills/brand-voice": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "luongnv89/claude-howto:vi/03-skills/blog-draft": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "luongnv89/claude-howto:vi/03-skills/brand-voice": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "luongnv89/claude-howto:zh/03-skills/blog-draft": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "luongnv89/claude-howto:zh/03-skills/brand-voice": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "mcp-use/mcp-use:skills/openapi-to-mcp": {
+  "audience": "developer"
+ },
+ "melonjs/melonJS:packages/melonjs/skills/melonjs": {
+  "audience": "developer"
+ },
+ "melonjs/melonJS:packages/melonjs/skills/melonjs-camera-and-drawing": {
+  "audience": "developer"
+ },
+ "melonjs/melonJS:packages/melonjs/skills/melonjs-display-and-scaling": {
+  "audience": "developer"
+ },
+ "melonjs/melonJS:packages/melonjs/skills/melonjs-effects-and-shaders": {
+  "audience": "developer"
+ },
+ "melonjs/melonJS:packages/melonjs/skills/melonjs-particles-and-trails": {
+  "audience": "developer"
+ },
+ "melonjs/melonJS:packages/melonjs/skills/melonjs-sprites-and-animation": {
+  "audience": "developer"
+ },
+ "microsoft/SkillOpt:plugins/claude-code/skills/skillopt-sleep": {
+  "audience": "developer"
+ },
+ "microsoft/SkillOpt:plugins/codex/skills/skillopt-sleep": {
+  "audience": "developer"
+ },
+ "microsoft/SkillOpt:plugins/cursor/skills/skillopt-sleep": {
+  "audience": "developer"
+ },
+ "microsoft/SkillOpt:plugins/dsh/skills/skillopt-sleep": {
+  "audience": "developer"
+ },
+ "microsoft/SkillOpt:plugins/openclaw": {
+  "audience": "developer"
+ },
+ "miqdadbadjuber/anti-slop:skills/antislop-copywriting": {
+  "audience": "developer",
+  "note": "needs antislop core (coding-agent ruleset)"
+ },
+ "miqdadbadjuber/anti-slop:skills/antislop-human": {
+  "audience": "developer"
+ },
+ "miqdadbadjuber/anti-slop:skills/antislop-layoutmobile": {
+  "audience": "developer"
+ },
+ "miqdadbadjuber/anti-slop:skills/antislop-ui": {
+  "audience": "developer"
+ },
+ "mksglu/context-mode:.claude/skills/context-mode-ops": {
+  "audience": "developer"
+ },
+ "mksglu/context-mode:configs/copilot-cli/skills/context-mode": {
+  "audience": "developer"
+ },
+ "mksglu/context-mode:skills/context-mode": {
+  "audience": "developer"
+ },
+ "mksglu/context-mode:skills/ctx-index": {
+  "audience": "developer"
+ },
+ "mksglu/context-mode:skills/ctx-insight": {
+  "audience": "developer"
+ },
+ "mksglu/context-mode:skills/ctx-purge": {
+  "audience": "developer"
+ },
+ "mksglu/context-mode:skills/ctx-search": {
+  "audience": "developer"
+ },
+ "mksglu/context-mode:skills/ctx-stats": {
+  "audience": "developer"
+ },
+ "modelcontextprotocol/inspector:skills/mcpdo": {
+  "audience": "developer"
+ },
+ "moesnow/March7thAssistant:assets/agent/skills/march7th-assistant": {
+  "audience": "skip",
+  "note": "game automation bot"
+ },
+ "muratcankoylan/Agent-Skills-for-Context-Engineering:skills/context-compression": {
+  "audience": "developer"
+ },
+ "muratcankoylan/Agent-Skills-for-Context-Engineering:skills/context-degradation": {
+  "audience": "developer"
+ },
+ "muratcankoylan/Agent-Skills-for-Context-Engineering:skills/context-optimization": {
+  "audience": "developer"
+ },
+ "muratcankoylan/Agent-Skills-for-Context-Engineering:skills/evaluation": {
+  "audience": "developer"
+ },
+ "muratcankoylan/Agent-Skills-for-Context-Engineering:skills/filesystem-context": {
+  "audience": "developer"
+ },
+ "muratcankoylan/Agent-Skills-for-Context-Engineering:skills/long-horizon-prompting": {
+  "audience": "developer"
+ },
+ "muratcankoylan/Agent-Skills-for-Context-Engineering:skills/memory-systems": {
+  "audience": "developer"
+ },
+ "muratcankoylan/Agent-Skills-for-Context-Engineering:skills/multi-agent-patterns": {
+  "audience": "developer"
+ },
+ "muratcankoylan/Agent-Skills-for-Context-Engineering:skills/self-managed-context": {
+  "audience": "developer"
+ },
+ "muratcankoylan/Agent-Skills-for-Context-Engineering:skills/tool-design": {
+  "audience": "developer"
+ },
+ "mvanhorn/last30days-skill:skills/last30days": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "mvschwarz/openrig:packages/daemon/assets/plugins/openrig-core/skills/applying-a-permission-policy": {
+  "audience": "developer"
+ },
+ "mvschwarz/openrig:packages/daemon/assets/plugins/openrig-core/skills/forming-an-openrig-mental-model": {
+  "audience": "developer"
+ },
+ "mvschwarz/openrig:packages/daemon/assets/plugins/openrig-core/skills/loading-addressable-markdown": {
+  "audience": "developer"
+ },
+ "mvschwarz/openrig:packages/daemon/assets/plugins/openrig-core/skills/orienting-to-an-inherited-seat": {
+  "audience": "developer"
+ },
+ "mvschwarz/openrig:packages/daemon/assets/plugins/openrig-core/skills/refocusing": {
+  "audience": "developer"
+ },
+ "mvschwarz/openrig:packages/daemon/assets/plugins/openrig-core/skills/retiring-and-inheriting-a-seat": {
+  "audience": "developer"
+ },
+ "mvschwarz/openrig:packages/daemon/assets/plugins/openrig-core/skills/session-compaction-and-restore": {
+  "audience": "developer"
+ },
+ "mvschwarz/openrig:packages/daemon/specs/agents/shared/skills/core/agent-startup-and-context-ingestion": {
+  "audience": "developer"
+ },
+ "mvschwarz/openrig:packages/daemon/specs/agents/shared/skills/core/rig-bundles-and-shareable-artifacts": {
+  "audience": "developer"
+ },
+ "mvschwarz/openrig:packages/daemon/specs/agents/shared/skills/core/topology-mutation-and-seat-management": {
+  "audience": "developer"
+ },
+ "mvschwarz/openrig:skills/_canonical/core/agent-startup-and-context-ingestion": {
+  "audience": "developer"
+ },
+ "mvschwarz/openrig:skills/_canonical/core/rig-bundles-and-shareable-artifacts": {
+  "audience": "developer"
+ },
+ "mvschwarz/openrig:skills/_canonical/core/topology-mutation-and-seat-management": {
+  "audience": "developer"
+ },
+ "nanocoai/nanoclaw:.claude/skills/add-anydoc/container-skills/convert-documents-to-markdown": {
+  "audience": "developer"
+ },
+ "nanocoai/nanoclaw:.claude/skills/add-codex": {
+  "audience": "developer"
+ },
+ "nanocoai/nanoclaw:.claude/skills/add-cursor": {
+  "audience": "developer"
+ },
+ "nanocoai/nanoclaw:.claude/skills/add-dial-tool/container-skills/dial-cli": {
+  "audience": "developer"
+ },
+ "nanocoai/nanoclaw:.claude/skills/add-onecli/payload/container/skills/onecli-gateway": {
+  "audience": "developer"
+ },
+ "nanocoai/nanoclaw:.claude/skills/customize": {
+  "audience": "developer"
+ },
+ "nanocoai/nanoclaw:.claude/skills/debug": {
+  "audience": "developer"
+ },
+ "nanocoai/nanoclaw:.claude/skills/manage-channels": {
+  "audience": "developer"
+ },
+ "nanocoai/nanoclaw:.claude/skills/setup": {
+  "audience": "developer"
+ },
+ "nanocoai/nanoclaw:.claude/skills/slack-agent-flow/container/skills/slack-construct-agents": {
+  "audience": "developer"
+ },
+ "neilsonnn/image-blaster:.claude/skills/image-blast-3d": {
+  "audience": "developer"
+ },
+ "neilsonnn/image-blaster:.claude/skills/image-blast-image-edit": {
+  "audience": "general",
+  "category": "image"
+ },
+ "neilsonnn/image-blaster:.claude/skills/image-blast-plate": {
+  "audience": "developer"
+ },
+ "neilsonnn/image-blaster:.claude/skills/image-blast-project": {
+  "audience": "developer"
+ },
+ "neilsonnn/image-blaster:.claude/skills/image-blast-sfx": {
+  "audience": "general",
+  "category": "video",
+  "note": "sound effects"
+ },
+ "neilsonnn/image-blaster:.claude/skills/image-blast-uncover": {
+  "audience": "developer"
+ },
+ "neilsonnn/image-blaster:.claude/skills/image-blast-wildcard": {
+  "audience": "developer"
+ },
+ "neilsonnn/image-blaster:.claude/skills/image-blast-world": {
+  "audience": "developer"
+ },
+ "nexmoe/VidBee:skills/article-rewrite": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "nexmoe/VidBee:skills/bullet-points": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "nexmoe/VidBee:skills/create-mindmap": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "nexmoe/VidBee:skills/diagnose-task": {
+  "audience": "developer"
+ },
+ "nexmoe/VidBee:skills/extract-statistics": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "nexmoe/VidBee:skills/faq": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "nexmoe/VidBee:skills/improve-grammar": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "nexmoe/VidBee:skills/paraphrase-content": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "nexmoe/VidBee:skills/translate": {
+  "audience": "general",
+  "category": "video"
+ },
+ "nexmoe/VidBee:skills/video-localization": {
+  "audience": "general",
+  "category": "video"
+ },
+ "nicobailon/visual-explainer:plugins/visual-explainer": {
+  "audience": "developer"
+ },
+ "nidhinjs/prompt-master:": {
+  "audience": "general",
+  "category": "writing",
+  "note": "prompt writing for any AI tool"
+ },
+ "ningzimu/codex-ppt-skill:skills/codex-ppt": {
+  "audience": "general",
+  "category": "office"
+ },
+ "nocobase/nocobase:packages/plugins/app-plugin-authorization/skills/nocobase-app-plugin-authorization": {
+  "audience": "developer"
+ },
+ "nocobase/nocobase:packages/plugins/app-plugin-authz-default-access/skills/nocobase-app-plugin-authz-default-access": {
+  "audience": "developer"
+ },
+ "nocobase/nocobase:packages/plugins/app-plugin-authz-restriction-rules/skills/nocobase-app-plugin-authz-restriction-rules": {
+  "audience": "developer"
+ },
+ "nocobase/nocobase:packages/plugins/app-plugin-authz-sharing-rules/skills/nocobase-app-plugin-authz-sharing-rules": {
+  "audience": "developer"
+ },
+ "nocobase/nocobase:packages/plugins/app-plugin-concurrency/skills/nocobase-app-plugin-concurrency": {
+  "audience": "developer"
+ },
+ "nocobase/nocobase:packages/plugins/app-plugin-foundation/skills/nocobase-app-plugin-foundation": {
+  "audience": "developer"
+ },
+ "nocobase/nocobase:packages/plugins/app-plugin-notification-in-app/skills/nocobase-app-plugin-notification-in-app": {
+  "audience": "developer"
+ },
+ "nocobase/nocobase:packages/plugins/app-plugin-notification-web-push/skills/nocobase-app-plugin-notification-web-push": {
+  "audience": "developer"
+ },
+ "nocobase/nocobase:packages/plugins/app-plugin-notification/skills/nocobase-app-plugin-notification": {
+  "audience": "developer"
+ },
+ "nocobase/nocobase:packages/plugins/app-plugin-template-print/skills/nocobase-app-plugin-template-print": {
+  "audience": "developer"
+ },
+ "obra/superpowers:skills/using-superpowers": {
+  "audience": "developer"
+ },
+ "obra/superpowers:skills/writing-skills": {
+  "audience": "developer"
+ },
+ "op7418/Humanizer-zh:": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "op7418/guizang-ppt-skill:": {
+  "audience": "general",
+  "category": "office"
+ },
+ "op7418/guizang-social-card-skill:": {
+  "audience": "general",
+  "category": "design"
+ },
+ "openclaw/clawhub:.agents/skills/building-dashboards": {
+  "audience": "developer"
+ },
+ "openclaw/clawhub:.agents/skills/clawhub-content-rights-correspondence": {
+  "audience": "developer"
+ },
+ "openclaw/clawhub:.agents/skills/convex": {
+  "audience": "developer"
+ },
+ "openclaw/clawhub:.agents/skills/convex-acquire-domain": {
+  "audience": "developer"
+ },
+ "openclaw/clawhub:.agents/skills/convex-check-updates": {
+  "audience": "developer"
+ },
+ "openclaw/clawhub:.agents/skills/convex-performance-audit": {
+  "audience": "developer"
+ },
+ "openclaw/clawhub:.agents/skills/create-and-cleanup-migration": {
+  "audience": "developer"
+ },
+ "openclaw/clawhub:.agents/skills/openclaw-design-audit": {
+  "audience": "developer"
+ },
+ "openclaw/clawhub:.agents/skills/openclaw-design-system": {
+  "audience": "developer"
+ },
+ "openclaw/clawhub:.agents/skills/openclaw-marketing-pages": {
+  "audience": "developer"
+ },
+ "opendatalab/MinerU:skills/mineru": {
+  "audience": "general",
+  "category": "office",
+  "note": "document OCR/reading"
+ },
+ "oso95/scroll-world:skills/scroll-world": {
+  "audience": "developer"
+ },
+ "pacifio/atlas:src-tauri/resources/skills/atlas-self-configure": {
+  "audience": "developer"
+ },
+ "pacifio/atlas:src-tauri/resources/skills/remember": {
+  "audience": "developer"
+ },
+ "paperclipai/paperclip:packages/skills-catalog/catalog/bundled/paperclip-operations/reflection-coach": {
+  "audience": "developer"
+ },
+ "paperclipai/paperclip:packages/skills-catalog/catalog/bundled/paperclip-operations/status-card-query": {
+  "audience": "developer"
+ },
+ "paperclipai/paperclip:packages/skills-catalog/catalog/bundled/paperclip-operations/summarize-status": {
+  "audience": "developer"
+ },
+ "paperclipai/paperclip:packages/skills-catalog/catalog/bundled/paperclip-operations/task-planning": {
+  "audience": "developer"
+ },
+ "paperclipai/paperclip:packages/skills-catalog/catalog/bundled/software-development/github-pr-workflow": {
+  "audience": "developer"
+ },
+ "paperclipai/paperclip:packages/skills-catalog/catalog/optional/finance/ramp": {
+  "audience": "developer"
+ },
+ "paperclipai/paperclip:packages/skills-catalog/catalog/optional/software-development/prepare-mcp-integration": {
+  "audience": "developer"
+ },
+ "paperclipai/paperclip:packages/teams-catalog/catalog/optional/content/content-machine/skills/content-calendar": {
+  "audience": "general",
+  "category": "social",
+  "note": "editorial calendar"
+ },
+ "paperclipai/paperclip:skills/agentmail": {
+  "audience": "developer"
+ },
+ "paperclipai/paperclip:skills/slack": {
+  "audience": "developer"
+ },
+ "pascalorg/editor:skills/furniture-fit": {
+  "audience": "developer",
+  "note": "requires Pascal 3D editor room"
+ },
+ "pbakaus/impeccable:.pi/skills/impeccable": {
+  "audience": "developer"
+ },
+ "pbakaus/impeccable:cursor-plugin/skills/impeccable": {
+  "audience": "developer"
+ },
+ "pbakaus/impeccable:plugin/skills/impeccable": {
+  "audience": "developer"
+ },
+ "petergyang/no-ai-slop:skills/no-ai-slop": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "phuryn/pm-skills:pm-execution/skills/prioritization-frameworks": {
+  "audience": "developer",
+  "note": "software product management"
+ },
+ "phuryn/pm-skills:pm-product-discovery/skills/brainstorm-experiments-existing": {
+  "audience": "developer",
+  "note": "software product management"
+ },
+ "phuryn/pm-skills:pm-product-discovery/skills/brainstorm-experiments-new": {
+  "audience": "developer",
+  "note": "software product management"
+ },
+ "phuryn/pm-skills:pm-product-discovery/skills/brainstorm-ideas-existing": {
+  "audience": "developer",
+  "note": "software product management"
+ },
+ "phuryn/pm-skills:pm-product-discovery/skills/brainstorm-ideas-new": {
+  "audience": "developer",
+  "note": "software product management"
+ },
+ "phuryn/pm-skills:pm-product-discovery/skills/identify-assumptions-new": {
+  "audience": "developer",
+  "note": "software product management"
+ },
+ "phuryn/pm-skills:pm-product-discovery/skills/opportunity-solution-tree": {
+  "audience": "developer",
+  "note": "software product management"
+ },
+ "phuryn/pm-skills:pm-product-discovery/skills/prioritize-assumptions": {
+  "audience": "developer",
+  "note": "software product management"
+ },
+ "phuryn/pm-skills:pm-product-discovery/skills/prioritize-features": {
+  "audience": "developer",
+  "note": "software product management"
+ },
+ "phuryn/pm-skills:pm-product-strategy/skills/product-strategy": {
+  "audience": "developer",
+  "note": "software product management"
+ },
+ "pinchtab/pinchtab:plugins/grok/skills/pinchtab": {
+  "audience": "developer"
+ },
+ "pinchtab/pinchtab:plugins/grok/skills/pinchtab-mcp": {
+  "audience": "developer"
+ },
+ "pinchtab/pinchtab:skills/pinchtab": {
+  "audience": "developer"
+ },
+ "pinchtab/pinchtab:skills/pinchtab-mcp": {
+  "audience": "developer"
+ },
+ "pranshuparmar/witr:plugins/witr/skills/witr": {
+  "audience": "developer"
+ },
+ "prisma/orm:skills-contrib/adr-review": {
+  "audience": "developer"
+ },
+ "prisma/orm:skills-contrib/draft-release-notes": {
+  "audience": "developer"
+ },
+ "prisma/orm:skills-contrib/no-bare-casts": {
+  "audience": "developer"
+ },
+ "prisma/orm:skills-contrib/publish-npm-version": {
+  "audience": "developer"
+ },
+ "prisma/orm:skills-contrib/record-gotcha": {
+  "audience": "developer"
+ },
+ "prisma/orm:skills-contrib/record-upgrade-instructions": {
+  "audience": "developer"
+ },
+ "prisma/orm:skills-contrib/review-fetch-phase": {
+  "audience": "developer"
+ },
+ "prisma/orm:skills-contrib/write-architecture-docs": {
+  "audience": "developer"
+ },
+ "prisma/orm:skills/prisma-8": {
+  "audience": "developer"
+ },
+ "prowler-cloud/prowler:skills/playwright": {
+  "audience": "developer"
+ },
+ "prowler-cloud/prowler:skills/prowler-docs": {
+  "audience": "developer"
+ },
+ "prowler-cloud/prowler:skills/prowler-mcp": {
+  "audience": "developer"
+ },
+ "prowler-cloud/prowler:skills/prowler-test-api": {
+  "audience": "developer"
+ },
+ "prowler-cloud/prowler:skills/prowler-test-sdk": {
+  "audience": "developer"
+ },
+ "prowler-cloud/prowler:skills/prowler-test-ui": {
+  "audience": "developer"
+ },
+ "prowler-cloud/prowler:skills/pytest": {
+  "audience": "developer"
+ },
+ "prowler-cloud/prowler:skills/react-19": {
+  "audience": "developer"
+ },
+ "prowler-cloud/prowler:skills/tailwind-4": {
+  "audience": "developer"
+ },
+ "prowler-cloud/prowler:skills/zustand-5": {
+  "audience": "developer"
+ },
+ "qazbnm456/awesome-web-security:skills/awesome-web-security": {
+  "audience": "developer"
+ },
+ "reactive-resume/reactive-resume:plugins/reactive-resume/skills/accomplishment-inventory": {
+  "audience": "general",
+  "category": "life"
+ },
+ "reactive-resume/reactive-resume:plugins/reactive-resume/skills/career-change-resume": {
+  "audience": "general",
+  "category": "life"
+ },
+ "reactive-resume/reactive-resume:plugins/reactive-resume/skills/customer-success-resume": {
+  "audience": "general",
+  "category": "life"
+ },
+ "reactive-resume/reactive-resume:plugins/reactive-resume/skills/job-application-manager": {
+  "audience": "general",
+  "category": "life"
+ },
+ "reactive-resume/reactive-resume:plugins/reactive-resume/skills/linkedin-profile-writer": {
+  "audience": "general",
+  "category": "life"
+ },
+ "reactive-resume/reactive-resume:plugins/reactive-resume/skills/portfolio-case-study": {
+  "audience": "general",
+  "category": "life"
+ },
+ "reactive-resume/reactive-resume:plugins/reactive-resume/skills/product-manager-resume": {
+  "audience": "general",
+  "category": "life"
+ },
+ "reactive-resume/reactive-resume:plugins/reactive-resume/skills/project-manager-resume": {
+  "audience": "general",
+  "category": "life"
+ },
+ "reactive-resume/reactive-resume:plugins/reactive-resume/skills/software-engineer-resume": {
+  "audience": "general",
+  "category": "life"
+ },
+ "reactive-resume/reactive-resume:plugins/reactive-resume/skills/technical-writer-resume": {
+  "audience": "general",
+  "category": "life"
+ },
+ "rehan-remade/universal-modder:.agents/skills/asset-pipeline": {
+  "audience": "developer"
+ },
+ "rehan-remade/universal-modder:.agents/skills/fal-assets": {
+  "audience": "developer"
+ },
+ "rehan-remade/universal-modder:.agents/skills/game-automation": {
+  "audience": "developer"
+ },
+ "rehan-remade/universal-modder:.agents/skills/game-recon": {
+  "audience": "developer"
+ },
+ "rehan-remade/universal-modder:.agents/skills/game-research-websearch": {
+  "audience": "developer"
+ },
+ "rehan-remade/universal-modder:.agents/skills/mashup-mods": {
+  "audience": "developer"
+ },
+ "rehan-remade/universal-modder:.agents/skills/mod-any-game": {
+  "audience": "developer"
+ },
+ "rehan-remade/universal-modder:.agents/skills/port-a-mod": {
+  "audience": "developer"
+ },
+ "rehan-remade/universal-modder:.agents/skills/publish-mod": {
+  "audience": "developer"
+ },
+ "rehan-remade/universal-modder:.agents/skills/showcase-video": {
+  "audience": "developer",
+  "note": "part of game-modding toolkit"
+ },
+ "rehan-remade/universal-modder:skills/asset-pipeline": {
+  "audience": "developer"
+ },
+ "rehan-remade/universal-modder:skills/fal-assets": {
+  "audience": "developer"
+ },
+ "rehan-remade/universal-modder:skills/game-automation": {
+  "audience": "developer"
+ },
+ "rehan-remade/universal-modder:skills/game-recon": {
+  "audience": "developer"
+ },
+ "rehan-remade/universal-modder:skills/game-research-websearch": {
+  "audience": "developer"
+ },
+ "rehan-remade/universal-modder:skills/mashup-mods": {
+  "audience": "developer"
+ },
+ "rehan-remade/universal-modder:skills/mod-any-game": {
+  "audience": "developer"
+ },
+ "rehan-remade/universal-modder:skills/port-a-mod": {
+  "audience": "developer"
+ },
+ "rehan-remade/universal-modder:skills/publish-mod": {
+  "audience": "developer"
+ },
+ "rehan-remade/universal-modder:skills/showcase-video": {
+  "audience": "developer",
+  "note": "part of game-modding toolkit"
+ },
+ "revfactory/harness:skills/evolve": {
+  "audience": "developer"
+ },
+ "revfactory/harness:skills/harness": {
+  "audience": "developer"
+ },
+ "ringhyacinth/Star-Office-UI:": {
+  "audience": "developer"
+ },
+ "rohitg00/agentmemory:plugin/skills/agentmemory-architecture": {
+  "audience": "developer"
+ },
+ "rohitg00/agentmemory:plugin/skills/forget": {
+  "audience": "developer"
+ },
+ "rohitg00/agentmemory:plugin/skills/handoff": {
+  "audience": "developer"
+ },
+ "rohitg00/agentmemory:plugin/skills/lesson": {
+  "audience": "developer"
+ },
+ "rohitg00/agentmemory:plugin/skills/memory-discipline": {
+  "audience": "developer"
+ },
+ "rohitg00/agentmemory:plugin/skills/recall": {
+  "audience": "developer"
+ },
+ "rohitg00/agentmemory:plugin/skills/recap": {
+  "audience": "developer"
+ },
+ "rohitg00/agentmemory:plugin/skills/remember": {
+  "audience": "developer"
+ },
+ "rohitg00/agentmemory:plugin/skills/session-history": {
+  "audience": "developer"
+ },
+ "rohitg00/agentmemory:plugin/skills/write-agentmemory-skill": {
+  "audience": "developer"
+ },
+ "rohitg00/ai-engineering-from-scratch:skills/check-understanding": {
+  "audience": "developer"
+ },
+ "rohitg00/ai-engineering-from-scratch:skills/claude-certification": {
+  "audience": "developer"
+ },
+ "rohitg00/ai-engineering-from-scratch:skills/course-guide": {
+  "audience": "developer"
+ },
+ "rohitg00/ai-engineering-from-scratch:skills/find-your-level": {
+  "audience": "developer"
+ },
+ "rohitg00/ai-engineering-from-scratch:skills/learn": {
+  "audience": "developer"
+ },
+ "rohitg00/ai-engineering-from-scratch:skills/learn-agent-skills": {
+  "audience": "developer"
+ },
+ "rohitg00/ai-engineering-from-scratch:skills/learn-mcp": {
+  "audience": "developer"
+ },
+ "rohitg00/ai-engineering-from-scratch:skills/learn-reverse-engineering": {
+  "audience": "developer"
+ },
+ "rohitg00/ai-engineering-from-scratch:skills/mcpa-certification": {
+  "audience": "developer"
+ },
+ "rohitg00/ai-engineering-from-scratch:skills/start-learning": {
+  "audience": "developer"
+ },
+ "ruvnet/RuView:.claude/skills/reasoningbank-intelligence": {
+  "audience": "developer"
+ },
+ "ruvnet/RuView:.claude/skills/v3-performance-optimization": {
+  "audience": "developer"
+ },
+ "ruvnet/RuView:harness/homecore/.claude/skills/explore": {
+  "audience": "developer"
+ },
+ "ruvnet/RuView:harness/homecore/.claude/skills/secure-plugin": {
+  "audience": "developer"
+ },
+ "ruvnet/RuView:harness/homecore/.claude/skills/verify": {
+  "audience": "developer"
+ },
+ "ruvnet/RuView:harness/ruview/.claude/skills/calibrate-room": {
+  "audience": "developer"
+ },
+ "ruvnet/RuView:harness/ruview/.claude/skills/device-access": {
+  "audience": "developer"
+ },
+ "ruvnet/RuView:harness/wifi-densepose-sar/.claude/skills/evolve": {
+  "audience": "developer"
+ },
+ "ruvnet/RuView:plugins/ruview/skills/ruview-advanced-sensing": {
+  "audience": "developer"
+ },
+ "ruvnet/RuView:plugins/ruview/skills/ruview-model-training": {
+  "audience": "developer"
+ },
+ "sachinchoolur/lightGallery:skills/lightgallery": {
+  "audience": "developer"
+ },
+ "shanraisshan/claude-code-best-practice:.claude/skills/presentation/presentation-structure": {
+  "audience": "developer"
+ },
+ "shanraisshan/claude-code-best-practice:.claude/skills/presentation/presentation-styling": {
+  "audience": "developer"
+ },
+ "shanraisshan/claude-code-best-practice:.claude/skills/presentation/vibe-to-agentic-framework": {
+  "audience": "developer"
+ },
+ "shanraisshan/claude-code-best-practice:.claude/skills/time-skill": {
+  "audience": "skip",
+  "note": "demo example"
+ },
+ "shanraisshan/claude-code-best-practice:agent-teams/.claude/skills/time-fetcher": {
+  "audience": "skip",
+  "note": "demo example"
+ },
+ "shanraisshan/claude-code-best-practice:agent-teams/.claude/skills/time-svg-creator": {
+  "audience": "skip",
+  "note": "demo example"
+ },
+ "shengjidaguai-china/goutoujunshi:": {
+  "audience": "general",
+  "category": "life"
+ },
+ "simonlin1212/a-stock-data:": {
+  "audience": "developer"
+ },
+ "sipeed/picoclaw:workspace/skills/hardware": {
+  "audience": "developer"
+ },
+ "sipeed/picoclaw:workspace/skills/skill-creator": {
+  "audience": "developer"
+ },
+ "snarktank/ralph:skills/prd": {
+  "audience": "developer"
+ },
+ "snarktank/ralph:skills/ralph": {
+  "audience": "developer"
+ },
+ "spinabot/brigade:skills/canvas": {
+  "audience": "developer"
+ },
+ "spinabot/brigade:skills/docx": {
+  "audience": "general",
+  "category": "office"
+ },
+ "spinabot/brigade:skills/git-commit": {
+  "audience": "developer"
+ },
+ "spinabot/brigade:skills/hyperframes": {
+  "audience": "general",
+  "category": "video"
+ },
+ "spinabot/brigade:skills/pdf": {
+  "audience": "general",
+  "category": "office"
+ },
+ "spinabot/brigade:skills/share-skills": {
+  "audience": "developer"
+ },
+ "spinabot/brigade:skills/slack": {
+  "audience": "developer"
+ },
+ "spinabot/brigade:skills/taskflow": {
+  "audience": "developer"
+ },
+ "spinabot/brigade:skills/taskflow-inbox-triage": {
+  "audience": "developer"
+ },
+ "spinabot/brigade:skills/voice-call": {
+  "audience": "developer"
+ },
+ "stas00/ml-engineering:skills/evaluate-cluster": {
+  "audience": "developer"
+ },
+ "stas00/ml-engineering:skills/ml-engineering": {
+  "audience": "developer"
+ },
+ "steipete/agent-scripts:skills/clawsweeper-status": {
+  "audience": "developer"
+ },
+ "steipete/agent-scripts:skills/cloudflare-registrar": {
+  "audience": "developer"
+ },
+ "steipete/agent-scripts:skills/fleet-maintenance": {
+  "audience": "developer"
+ },
+ "steipete/agent-scripts:skills/mac-maintenance": {
+  "audience": "developer"
+ },
+ "steipete/agent-scripts:skills/markdown-converter": {
+  "audience": "general",
+  "category": "office"
+ },
+ "steipete/agent-scripts:skills/native-app-performance": {
+  "audience": "developer"
+ },
+ "steipete/agent-scripts:skills/openai-image-gen": {
+  "audience": "general",
+  "category": "image"
+ },
+ "steipete/agent-scripts:skills/swiftui-liquid-glass": {
+  "audience": "developer"
+ },
+ "steipete/agent-scripts:skills/swiftui-performance-audit": {
+  "audience": "developer"
+ },
+ "steipete/agent-scripts:skills/video-transcript-downloader": {
+  "audience": "general",
+  "category": "video"
+ },
+ "superdesigndev/treg:.agents/skills/add-oauth-provider": {
+  "audience": "developer"
+ },
+ "superdesigndev/treg:.agents/skills/ugc-talking-head-video": {
+  "audience": "developer",
+  "note": "requires treg connector"
+ },
+ "superdesigndev/treg:.agents/skills/write-provider-skill": {
+  "audience": "developer"
+ },
+ "superdesigndev/treg:plugin/skills/treg": {
+  "audience": "developer"
+ },
+ "superdesigndev/treg:plugins/minimax/skills/treg": {
+  "audience": "developer"
+ },
+ "superdesigndev/treg:plugins/workflows/lead-signals/skills/lead-signals": {
+  "audience": "developer",
+  "note": "requires treg connector"
+ },
+ "superdesigndev/treg:plugins/workflows/make-ugc/skills/make-ugc": {
+  "audience": "developer",
+  "note": "requires treg connector"
+ },
+ "superdesigndev/treg:plugins/workflows/rea-growth/skills/rea-growth": {
+  "audience": "developer",
+  "note": "requires treg connector"
+ },
+ "superdesigndev/treg:plugins/workflows/recruit/skills/recruit": {
+  "audience": "developer",
+  "note": "requires treg connector"
+ },
+ "superdesigndev/treg:plugins/workflows/web-access/skills/web-access": {
+  "audience": "developer"
+ },
+ "superdesigndev/treg:skills/lead-signals": {
+  "audience": "developer",
+  "note": "requires treg connector"
+ },
+ "superdesigndev/treg:skills/make-ugc": {
+  "audience": "developer",
+  "note": "requires treg connector"
+ },
+ "superdesigndev/treg:skills/rea-growth": {
+  "audience": "developer",
+  "note": "requires treg connector"
+ },
+ "superdesigndev/treg:skills/recruit": {
+  "audience": "developer",
+  "note": "requires treg connector"
+ },
+ "superdesigndev/treg:skills/treg": {
+  "audience": "developer"
+ },
+ "superdesigndev/treg:skills/web-access": {
+  "audience": "developer"
+ },
+ "tailcallhq/forgecode:crates/forge_repo/src/skills/create-skill": {
+  "audience": "developer"
+ },
+ "tailcallhq/forgecode:crates/forge_repo/src/skills/execute-plan": {
+  "audience": "developer"
+ },
+ "tanweai/pua:.trae/skills/pua": {
+  "audience": "developer"
+ },
+ "tanweai/pua:.trae/skills/pua-en": {
+  "audience": "developer"
+ },
+ "tanweai/pua:codebuddy/pua": {
+  "audience": "developer"
+ },
+ "tanweai/pua:codebuddy/pua-en": {
+  "audience": "developer"
+ },
+ "tanweai/pua:kimi/pua": {
+  "audience": "developer"
+ },
+ "tanweai/pua:pi/package/skills/pua": {
+  "audience": "developer"
+ },
+ "tanweai/pua:skills/ding": {
+  "audience": "developer"
+ },
+ "tanweai/pua:skills/mama": {
+  "audience": "developer"
+ },
+ "tanweai/pua:skills/pro": {
+  "audience": "developer"
+ },
+ "tanweai/pua:skills/pua": {
+  "audience": "developer"
+ },
+ "tanweai/pua:skills/pua-en": {
+  "audience": "developer"
+ },
+ "tanweai/pua:skills/pua-loop": {
+  "audience": "developer"
+ },
+ "tanweai/pua:skills/yes": {
+  "audience": "developer"
+ },
+ "tech-leads-club/agent-skills:packages/skills-catalog/skills/(architecture)/decomposition-planning-roadmap": {
+  "audience": "developer"
+ },
+ "tech-leads-club/agent-skills:packages/skills-catalog/skills/(architecture)/evolutionary-modular-architecture": {
+  "audience": "developer"
+ },
+ "tech-leads-club/agent-skills:packages/skills-catalog/skills/(cloud)/aws-advisor": {
+  "audience": "developer"
+ },
+ "tech-leads-club/agent-skills:packages/skills-catalog/skills/(design)/figma": {
+  "audience": "developer"
+ },
+ "tech-leads-club/agent-skills:packages/skills-catalog/skills/(development)/coding-guidelines": {
+  "audience": "developer"
+ },
+ "tech-leads-club/agent-skills:packages/skills-catalog/skills/(development)/docs-writer": {
+  "audience": "developer"
+ },
+ "tech-leads-club/agent-skills:packages/skills-catalog/skills/(development)/tlc-spec-driven": {
+  "audience": "developer"
+ },
+ "tech-leads-club/agent-skills:packages/skills-catalog/skills/(quality)/tlc-generative-engine-optimization": {
+  "audience": "developer"
+ },
+ "tech-leads-club/agent-skills:packages/skills-catalog/skills/(quality)/web-best-practices": {
+  "audience": "developer"
+ },
+ "tech-leads-club/agent-skills:packages/skills-catalog/skills/(web-automation)/playwright-skill": {
+  "audience": "developer"
+ },
+ "teng-lin/notebooklm-py:": {
+  "audience": "developer",
+  "note": "CLI/Python API wrapper"
+ },
+ "thedotmack/claude-mem:claude-mem-cursor/skills/install": {
+  "audience": "developer"
+ },
+ "thedotmack/claude-mem:claude-mem-grok-bot/skills/agent-cost-report": {
+  "audience": "developer"
+ },
+ "thedotmack/claude-mem:claude-mem-grok-bot/skills/host-observer": {
+  "audience": "developer"
+ },
+ "thedotmack/claude-mem:claude-mem-grok-bot/skills/install": {
+  "audience": "developer"
+ },
+ "thedotmack/claude-mem:claude-mem-grok-bot/skills/mem-search": {
+  "audience": "developer"
+ },
+ "thedotmack/claude-mem:cowork/skills/agent-cost-report": {
+  "audience": "developer"
+ },
+ "thedotmack/claude-mem:cowork/skills/mem-search": {
+  "audience": "developer"
+ },
+ "thedotmack/claude-mem:plugin/skills/handoff": {
+  "audience": "developer"
+ },
+ "thedotmack/claude-mem:plugin/skills/how-it-works": {
+  "audience": "developer"
+ },
+ "thedotmack/claude-mem:plugin/skills/release": {
+  "audience": "developer"
+ },
+ "thedotmack/claude-mem:plugin/skills/request-progress": {
+  "audience": "developer"
+ },
+ "therealXiaomanChu/ex-skill:": {
+  "audience": "skip",
+  "note": "persona of a real private person from their chats; privacy"
+ },
+ "tigerless-labs/autoharness:skills/learn": {
+  "audience": "developer"
+ },
+ "titanwings/distilly:": {
+  "audience": "developer"
+ },
+ "topoteretes/cognee:.agents/skills/cognee-custom-graph-models": {
+  "audience": "developer"
+ },
+ "topoteretes/cognee:.agents/skills/cognee-custom-pipelines": {
+  "audience": "developer"
+ },
+ "topoteretes/cognee:.agents/skills/cognee-docker": {
+  "audience": "developer"
+ },
+ "topoteretes/cognee:.agents/skills/cognee-improve-sessions": {
+  "audience": "developer"
+ },
+ "topoteretes/cognee:.agents/skills/cognee-migrations": {
+  "audience": "developer"
+ },
+ "topoteretes/cognee:.agents/skills/cognee-permissions": {
+  "audience": "developer"
+ },
+ "topoteretes/cognee:.agents/skills/company-brain-follow-up-agent": {
+  "audience": "developer",
+  "note": "cognee demo, needs local setup"
+ },
+ "topoteretes/cognee:.agents/skills/google-workspace-memory": {
+  "audience": "developer",
+  "note": "cognee demo, needs local setup"
+ },
+ "topoteretes/cognee:.agents/skills/personalized-email": {
+  "audience": "developer",
+  "note": "cognee demo, needs local setup"
+ },
+ "topoteretes/cognee:.agents/skills/self-hosted-companion": {
+  "audience": "developer",
+  "note": "cognee demo, needs local setup"
+ },
+ "trailofbits/skills:plugins/dwarf-expert/skills/dwarf-expert": {
+  "audience": "developer"
+ },
+ "trailofbits/skills:plugins/firebase-apk-scanner/skills/firebase-apk-scanner": {
+  "audience": "developer"
+ },
+ "trailofbits/skills:plugins/goal-prompt/skills/goal-prompt": {
+  "audience": "developer"
+ },
+ "trailofbits/skills:plugins/property-based-testing/skills/property-based-testing": {
+  "audience": "developer"
+ },
+ "trailofbits/skills:plugins/semgrep-rule-creator/skills/semgrep-rule-creator": {
+  "audience": "developer"
+ },
+ "trailofbits/skills:plugins/semgrep-rule-variant-creator/skills/semgrep-rule-variant-creator": {
+  "audience": "developer"
+ },
+ "trailofbits/skills:plugins/sharp-edges/skills/sharp-edges": {
+  "audience": "developer"
+ },
+ "trailofbits/skills:plugins/spec-to-code-compliance/skills/spec-to-code-compliance": {
+  "audience": "developer"
+ },
+ "trailofbits/skills:plugins/static-analysis/skills/codeql": {
+  "audience": "developer"
+ },
+ "trailofbits/skills:plugins/writing-lean-proofs/skills/writing-lean-proofs": {
+  "audience": "developer"
+ },
+ "tt-a1i/archify:.agents/skills/archify-tuning": {
+  "audience": "developer"
+ },
+ "tt-a1i/archify:.agents/skills/simplify-codebase": {
+  "audience": "developer"
+ },
+ "tt-a1i/archify:archify": {
+  "audience": "developer",
+  "note": "architecture/codebase diagrams"
+ },
+ "tw93/Kami:plugins/kami/skills/kami": {
+  "audience": "general",
+  "category": "office"
+ },
+ "tw93/Kami:skills/kami": {
+  "audience": "general",
+  "category": "office"
+ },
+ "tw93/Waza:plugins/waza/skills/health": {
+  "audience": "developer"
+ },
+ "tw93/Waza:plugins/waza/skills/learn": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "tw93/Waza:plugins/waza/skills/read": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "tw93/Waza:plugins/waza/skills/think": {
+  "audience": "developer"
+ },
+ "tw93/Waza:plugins/waza/skills/write": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "tw93/Waza:skills/health": {
+  "audience": "developer"
+ },
+ "tw93/Waza:skills/learn": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "tw93/Waza:skills/read": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "tw93/Waza:skills/think": {
+  "audience": "developer"
+ },
+ "tw93/Waza:skills/write": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "twostraws/SwiftUI-Agent-Skill:swiftui-pro": {
+  "audience": "developer"
+ },
+ "uditgoenka/autoresearch:.muse/skills/autoresearch": {
+  "audience": "developer"
+ },
+ "uditgoenka/autoresearch:pi-extension/skills/autoresearch": {
+  "audience": "developer"
+ },
+ "uditgoenka/autoresearch:plugins/autoresearch/skills/autoresearch": {
+  "audience": "developer"
+ },
+ "unclebob/ub-mode:": {
+  "audience": "developer"
+ },
+ "usestrix/strix:skills/ci-security-scanning-with-strix": {
+  "audience": "developer"
+ },
+ "usestrix/strix:skills/find-security-vulnerabilities-in-code": {
+  "audience": "developer"
+ },
+ "usestrix/strix:skills/owasp-top-10-testing": {
+  "audience": "developer"
+ },
+ "vercel-labs/agent-skills:skills/writing-guidelines": {
+  "audience": "developer",
+  "note": "Vercel internal writing handbook"
+ },
+ "vercel-labs/deepsec:packages/deepsec": {
+  "audience": "developer"
+ },
+ "virgiliojr94/book-to-skill:": {
+  "audience": "developer"
+ },
+ "wanshuiyin/Auto-claude-code-research-in-sleep:skills/arxiv": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "wanshuiyin/Auto-claude-code-research-in-sleep:skills/integrity-forensics": {
+  "audience": "developer"
+ },
+ "wanshuiyin/Auto-claude-code-research-in-sleep:skills/meta-apply": {
+  "audience": "developer"
+ },
+ "wanshuiyin/Auto-claude-code-research-in-sleep:skills/paper-poster-html": {
+  "audience": "general",
+  "category": "design"
+ },
+ "wanshuiyin/Auto-claude-code-research-in-sleep:skills/proof-orchestrator": {
+  "audience": "developer"
+ },
+ "wanshuiyin/Auto-claude-code-research-in-sleep:skills/research-implement-feature": {
+  "audience": "developer"
+ },
+ "wanshuiyin/Auto-claude-code-research-in-sleep:skills/skills-codex-gemini-review/paper-poster-html": {
+  "audience": "general",
+  "category": "design"
+ },
+ "wanshuiyin/Auto-claude-code-research-in-sleep:skills/skills-codex/arxiv": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "wanshuiyin/Auto-claude-code-research-in-sleep:skills/skills-codex/integrity-forensics": {
+  "audience": "developer"
+ },
+ "wanshuiyin/Auto-claude-code-research-in-sleep:skills/skills-codex/proof-orchestrator": {
+  "audience": "developer"
+ },
+ "wanshuiyin/Auto-claude-code-research-in-sleep:skills/skills-codex/research-implement-feature": {
+  "audience": "developer"
+ },
+ "wanshuiyin/Auto-claude-code-research-in-sleep:skills/skills-codex/web-debug-search": {
+  "audience": "developer"
+ },
+ "wanshuiyin/Auto-claude-code-research-in-sleep:skills/web-debug-search": {
+  "audience": "developer"
+ },
+ "wbh604/UZI-Skill:": {
+  "audience": "general",
+  "category": "life",
+  "note": "retail stock research"
+ },
+ "wbh604/UZI-Skill:skills/deep-analysis": {
+  "audience": "general",
+  "category": "life",
+  "note": "retail stock research"
+ },
+ "wbh604/UZI-Skill:skills/investor-panel": {
+  "audience": "developer",
+  "note": "internal step over pipeline JSON"
+ },
+ "wbh604/UZI-Skill:skills/lhb-analyzer": {
+  "audience": "general",
+  "category": "life",
+  "note": "retail stock research"
+ },
+ "wbh604/UZI-Skill:skills/trap-detector": {
+  "audience": "general",
+  "category": "life",
+  "note": "retail stock research"
+ },
+ "wheresryan22/anatomy:": {
+  "audience": "general",
+  "category": "design",
+  "note": "interactive SVG explainer illustrations"
+ },
+ "wshobson/agents:plugins/backend-development/skills/workflow-orchestration-patterns": {
+  "audience": "developer"
+ },
+ "wshobson/agents:plugins/documentation-generation/skills/architecture-decision-records": {
+  "audience": "developer"
+ },
+ "wshobson/agents:plugins/frontend-mobile-development/skills/tailwind-design-system": {
+  "audience": "developer"
+ },
+ "wshobson/agents:plugins/hr-legal-compliance/skills/employment-contract-templates": {
+  "audience": "general",
+  "category": "office"
+ },
+ "wshobson/agents:plugins/javascript-typescript/skills/javascript-testing-patterns": {
+  "audience": "developer"
+ },
+ "wshobson/agents:plugins/python-development/skills/python-testing-patterns": {
+  "audience": "developer"
+ },
+ "wshobson/agents:plugins/security-scanning/skills/security-requirement-extraction": {
+  "audience": "developer"
+ },
+ "wshobson/agents:plugins/startup-business-analyst/skills/startup-financial-modeling": {
+  "audience": "general",
+  "category": "office"
+ },
+ "wshobson/agents:plugins/startup-business-analyst/skills/startup-metrics-framework": {
+  "audience": "general",
+  "category": "office"
+ },
+ "wshobson/agents:plugins/startup-business-analyst/skills/team-composition-analysis": {
+  "audience": "general",
+  "category": "office"
+ },
+ "xbtlin/ai-berkshire:codex-skills/deep-company-series": {
+  "audience": "general",
+  "category": "life"
+ },
+ "xbtlin/ai-berkshire:codex-skills/earnings-review": {
+  "audience": "general",
+  "category": "life"
+ },
+ "xbtlin/ai-berkshire:codex-skills/earnings-team": {
+  "audience": "general",
+  "category": "life"
+ },
+ "xbtlin/ai-berkshire:codex-skills/industry-funnel": {
+  "audience": "general",
+  "category": "life"
+ },
+ "xbtlin/ai-berkshire:codex-skills/industry-research": {
+  "audience": "general",
+  "category": "life"
+ },
+ "xbtlin/ai-berkshire:codex-skills/investment-research": {
+  "audience": "general",
+  "category": "life"
+ },
+ "xbtlin/ai-berkshire:codex-skills/investment-team": {
+  "audience": "general",
+  "category": "life"
+ },
+ "xbtlin/ai-berkshire:codex-skills/management-deep-dive": {
+  "audience": "general",
+  "category": "life"
+ },
+ "xbtlin/ai-berkshire:codex-skills/private-company-research": {
+  "audience": "general",
+  "category": "life"
+ },
+ "xbtlin/ai-berkshire:codex-skills/quality-screen": {
+  "audience": "general",
+  "category": "life"
+ },
+ "yamadashy/repomix:.agents/skills/agent-carnet": {
+  "audience": "developer"
+ },
+ "yamadashy/repomix:.agents/skills/contextual-commit": {
+  "audience": "developer"
+ },
+ "yamadashy/repomix:skills/repomix-explorer": {
+  "audience": "developer"
+ },
+ "yamadashy/repomix:website/.claude/skills/website-maintainer": {
+  "audience": "developer"
+ },
+ "yizhiyanhua-ai/fireworks-tech-graph:": {
+  "audience": "developer"
+ },
+ "yizhiyanhua-ai/fireworks-tech-graph:skills/fireworks-tech-graph": {
+  "audience": "developer"
+ },
+ "ykdojo/claude-code-tips:skills/half-clone": {
+  "audience": "developer"
+ },
+ "ykdojo/claude-code-tips:skills/handoff": {
+  "audience": "developer"
+ },
+ "ykdojo/claude-code-tips:skills/hn-summarize": {
+  "audience": "developer"
+ },
+ "ykdojo/claude-code-tips:skills/quarter-clone": {
+  "audience": "developer"
+ },
+ "ykdojo/claude-code-tips:skills/review-claudemd": {
+  "audience": "developer"
+ },
+ "yusufkaraaslan/Skill_Seekers:distribution/claude-plugin/skills/skill-builder": {
+  "audience": "developer"
+ },
+ "yusufkaraaslan/Skill_Seekers:skills/skill-seekers": {
+  "audience": "developer"
+ },
+ "yzhao062/pyod:pyod/skills/od_expert": {
+  "audience": "developer"
+ },
+ "zarazhangrui/follow-builders:": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "zarazhangrui/frontend-slides:": {
+  "audience": "general",
+  "category": "office"
+ },
+ "zarazhangrui/frontend-slides:plugins/frontend-slides/skills/frontend-slides": {
+  "audience": "general",
+  "category": "office"
+ },
+ "zenstory-ai/oh-story-claudecode:skills/story": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "zenstory-ai/oh-story-claudecode:skills/story-cover": {
+  "audience": "general",
+  "category": "design"
+ },
+ "zenstory-ai/oh-story-claudecode:skills/story-deslop": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "zenstory-ai/oh-story-claudecode:skills/story-import": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "zenstory-ai/oh-story-claudecode:skills/story-long-analyze": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "zenstory-ai/oh-story-claudecode:skills/story-long-scan": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "zenstory-ai/oh-story-claudecode:skills/story-long-write": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "zenstory-ai/oh-story-claudecode:skills/story-setup": {
+  "audience": "developer",
+  "note": "environment setup for writing toolkit"
+ },
+ "zenstory-ai/oh-story-claudecode:skills/story-short-analyze": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "zenstory-ai/oh-story-claudecode:skills/story-short-write": {
+  "audience": "general",
+  "category": "writing"
+ },
+ "zhaoxuya520/reverse-skill:CTF-Sandbox-Orchestrator/competition-firmware-layout": {
+  "audience": "developer"
+ },
+ "zhaoxuya520/reverse-skill:CTF-Sandbox-Orchestrator/competition-queue-worker-drift": {
+  "audience": "developer"
+ },
+ "zhaoxuya520/reverse-skill:skills/case-review": {
+  "audience": "developer"
+ },
+ "zhaoxuya520/reverse-skill:skills/diagram-generator": {
+  "audience": "developer",
+  "note": "part of reverse-engineering pack tooling"
+ },
+ "zhaoxuya520/reverse-skill:skills/docs-generator": {
+  "audience": "developer"
+ },
+ "zhaoxuya520/reverse-skill:skills/edr-bypass-re": {
+  "audience": "developer"
+ },
+ "zhaoxuya520/reverse-skill:skills/ida-reverse": {
+  "audience": "developer"
+ },
+ "zhaoxuya520/reverse-skill:skills/malware-analysis": {
+  "audience": "developer"
+ },
+ "zhaoxuya520/reverse-skill:skills/reverse-engineering": {
+  "audience": "developer"
+ },
+ "zhaoxuya520/reverse-skill:skills/supply-chain-security": {
+  "audience": "developer"
+ },
+ "zhayujie/CowAgent:skills/image-generation": {
+  "audience": "general",
+  "category": "image"
+ },
+ "zhayujie/CowAgent:skills/knowledge-wiki": {
+  "audience": "general",
+  "category": "learning"
+ },
+ "zhayujie/CowAgent:skills/skill-creator": {
+  "audience": "developer"
+ },
+ "zubair-trabzada/geo-seo-claude:geo": {
+  "audience": "general",
+  "category": "social"
+ },
+ "zubair-trabzada/geo-seo-claude:skills/geo-audit": {
+  "audience": "general",
+  "category": "social"
+ },
+ "zubair-trabzada/geo-seo-claude:skills/geo-brand-mentions": {
+  "audience": "general",
+  "category": "social"
+ },
+ "zubair-trabzada/geo-seo-claude:skills/geo-citability": {
+  "audience": "general",
+  "category": "social"
+ },
+ "zubair-trabzada/geo-seo-claude:skills/geo-content": {
+  "audience": "general",
+  "category": "social"
+ },
+ "zubair-trabzada/geo-seo-claude:skills/geo-crawlers": {
+  "audience": "developer"
+ },
+ "zubair-trabzada/geo-seo-claude:skills/geo-llmstxt": {
+  "audience": "developer"
+ },
+ "zubair-trabzada/geo-seo-claude:skills/geo-platform-optimizer": {
+  "audience": "general",
+  "category": "social"
+ },
+ "zubair-trabzada/geo-seo-claude:skills/geo-report": {
+  "audience": "general",
+  "category": "social"
+ },
+ "zubair-trabzada/geo-seo-claude:skills/geo-technical": {
+  "audience": "developer"
+ }
+}

@@ -1,0 +1,42 @@
+{
+  "tagline": "Front door to a Chinese web-novel toolkit: say what you need and it picks the right tool, answers questions about your book and opens a workspace.",
+  "overview": [
+    "The entry point to Oh Story, an open-source package of skills for writing Chinese web novels (网文) aimed at platforms such as Qidian, Fanqie, Jinjiang and Zhihu Yanxuan. It is for novelists who do not want to memorise which command does what. You say \"I want to write a novel\", \"review my draft\" or \"open the workbench\", and it sends you to the right part of the package, asking whether you mean a long or short story when that is unclear. Newcomers get four simple choices instead of a command list.",
+    "Beyond routing, it handles a few jobs itself. It answers questions about your own book, such as where a character stands now, which foreshadowing threads are still open, or what happened between two chapters, by searching your project files. It can look up outside reference material like history, professions or customs. It keeps track of several books in one folder and lets you switch the active one. It can also check for a newer package version and update it once you agree.",
+    "It starts a local dashboard in your browser for browsing your book-analysis library and novel projects, with search, Markdown preview, text editing that guards against overwriting outside changes, and confirmed deletion. The dashboard listens only on your own computer, so manuscripts are not uploaded. On its own this skill does little; it is meant to be installed together with the rest of the package."
+  ],
+  "capabilities": [
+    "Understands writing requests in plain language and routes them to planning, drafting, book analysis, bestseller-chart research, editing, cover or import tools.",
+    "Offers four simple starting options to newcomers: start or continue a long novel, write a short story, de-AI a chapter, or more.",
+    "Answers questions about characters, foreshadowing, settings, timelines, relationships and progress from your project files.",
+    "Looks up outside reference material such as history, geography, professions, customs or naming ideas.",
+    "Lists every book in your project and switches which one is active.",
+    "Opens a local browser dashboard to browse, search, preview and edit project files.",
+    "Checks GitHub for a newer release and updates the package only after you agree."
+  ],
+  "useCases": [
+    "You want to start a web novel but have no idea which of the package's many commands to use first.",
+    "You are on chapter 80 and cannot remember whether a side character already learned the hero's secret.",
+    "You keep two serials in the same folder and need to switch between them without the agent mixing up their files.",
+    "You want to look through your outlines and chapters in a clean web view instead of digging through folders."
+  ],
+  "howItWorks": [
+    "Reads your request and matches it against a table of writing tasks; if it cannot tell, it asks only for the missing detail, such as long or short form.",
+    "Finds your current book through an active-book marker or the package's standard folders for settings, outlines, chapters and tracking.",
+    "For questions about your story, hands the search to a project-lookup helper agent if one is installed, or reads the files itself, then answers in plain story terms.",
+    "For the dashboard, runs a bundled Node.js server bound to your own computer and gives you the local web address.",
+    "For updates, compares your installed version with the latest GitHub release and shows what changed before asking whether to update."
+  ],
+  "requirements": [
+    "The rest of the Oh Story skill package installed alongside it, since most requests are handed to its other skills",
+    "Node.js, to run the local dashboard",
+    "An agent that can read and write files in your writing folder, such as Claude Code, Codex CLI or OpenCode"
+  ],
+  "examplePrompts": [
+    "I want to write a web novel. Where do I start?",
+    "Open the story dashboard for this folder.",
+    "What state is Shen Zhi in right now, and which foreshadowing threads are still open?",
+    "Check whether there is a new version of the story toolkit."
+  ],
+  "tags": ["web novel", "fiction", "chinese", "writing workflow", "dashboard"]
+}

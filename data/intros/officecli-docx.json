@@ -1,0 +1,43 @@
+{
+  "tagline": "Creates, reads and edits Word documents with real headings, tables, page numbers and tables of contents, then checks every page before handing over.",
+  "overview": [
+    "This skill teaches an AI agent to handle Word (.docx) files properly, whether you need a new report, letter, memo or proposal, want the text pulled out of a document, or need changes made to one you already have. It works through OfficeCLI, a free open-source command-line tool that reads and writes Office files directly, so Microsoft Word does not need to be installed for the agent to build the file.",
+    "Rather than producing a wall of plain paragraphs, the skill sets a quality bar: a real heading hierarchy, explicit heading and body sizes, one body font and one accent colour, spacing set through paragraph settings instead of blank lines, curly quotes, and live page-number fields in footers. It includes tested recipes for rich cover pages, Page X of Y footers, styled table header rows, financial tables with right-aligned numbers, and templates whose internal notes are removed before sending. It also covers tracked changes, comments, footnotes, equations, watermarks, native charts and mail-merge fields.",
+    "Before declaring the job done, the agent runs a review cycle: an issues scan, an outline check, a read-through for leftover placeholders, a file validation and, when it can view images, a contact sheet showing every page. One honest limit: OfficeCLI cannot calculate page numbers itself, so the table of contents and page fields are set to refresh when you open the file in Word."
+  ],
+  "capabilities": [
+    "Creates reports, letters, memos and proposals with a proper title and heading hierarchy, consistent fonts and controlled spacing.",
+    "Reads existing .docx files as an outline, plain text or annotated view, and extracts their content.",
+    "Edits existing documents while matching their current look, including headers, footers, tables and styles.",
+    "Adds tables of contents, live page numbers, footnotes, LaTeX equations, native charts, images with alt text and watermarks.",
+    "Handles tracked changes and comments: adds them, threads replies, marks them resolved, or accepts and rejects changes in bulk.",
+    "Builds mail-merge templates with real merge fields and strips internal template notes before delivery.",
+    "Runs a quality check for placeholders, empty paragraphs, missing alt text, heading jumps and page-by-page layout."
+  ],
+  "useCases": [
+    "You need a 12-page client report with a cover page, table of contents and page numbers by tomorrow morning.",
+    "A colleague sent a contract full of tracked changes and you want all of one reviewer's edits accepted and the open comments listed.",
+    "You have quarterly figures in rough notes and want a clean Word memo with a styled data table.",
+    "HR needs an offer-letter template with merge fields for name and salary, without internal instructions leaking into the sent version.",
+    "You want the headings and text pulled out of a long .docx so you can review its structure."
+  ],
+  "howItWorks": [
+    "Checks that OfficeCLI is installed and installs it with a one-line command if needed.",
+    "For an existing file, reads its outline first to see headings, sections, tables, tracked changes and watermarks before changing anything.",
+    "Builds the document in order: styles and numbering, page setup, headings and body text, then tables, images, fields and the table of contents, then headers and footers.",
+    "Applies the formatting rules for heading sizes, spacing, fonts and footers, reading back each structural change before adding more.",
+    "Runs the quality cycle (issue scan, outline, text review, validation and a page screenshot where possible), fixes what it finds and repeats until clean."
+  ],
+  "requirements": [
+    "OfficeCLI, a free open-source command-line tool for Office files (the agent can install it with one command on macOS, Linux or Windows)",
+    "Microsoft Word or another compatible app to open the result and refresh page numbers and the table of contents",
+    "jq, a small command-line JSON tool used by one of the final delivery checks"
+  ],
+  "examplePrompts": [
+    "Write a 5-page project proposal as a Word document with a cover page, table of contents and page numbers.",
+    "Open contract.docx, accept all tracked changes from Alice, and list the comments that are still open.",
+    "Turn these meeting notes into a formatted memo in .docx.",
+    "Extract all the headings and text from report.docx so I can review the structure."
+  ],
+  "tags": ["word", "docx", "documents", "reports", "office"]
+}

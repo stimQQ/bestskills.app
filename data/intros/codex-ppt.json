@@ -1,0 +1,47 @@
+{
+  "tagline": "Turns articles, reports, papers or notes into a PowerPoint deck where every slide is a matching AI-generated image, with speaker notes.",
+  "overview": [
+    "Codex PPT turns source material such as an article, report, paper, course notes or an outline into a visually unified PowerPoint deck. Each slide is one complete 16:9 picture made by an AI image model, and a local script assembles the pictures into a .pptx file with speaker notes. It was written mainly for Codex but also runs in Claude Code, OpenClaw and Hermes Agent. It suits students preparing a defense, teachers making courseware and office workers who care more about a striking, consistent look than about editable text boxes.",
+    "Rather than producing a whole deck in one go, the skill moves through approval steps. You confirm an outline with titles and key points, choose from two or three style directions (it ships 12 built-in styles, including clean professional, McKinsey style, hand-drawn technical explainer and scientific defense), confirm which image generator to use, then approve one sample slide. Only then are the remaining slides generated, one helper agent per slide where possible, all in the approved style. Figures, charts or screenshots you supply can be pinned to specific slides, and it can copy the style of an image, PDF or deck you like and save it for reuse.",
+    "You end up with a project folder holding the slide images, the outline, speaker notes and the final .pptx. The trade-off is that text and shapes on each slide are part of the picture and cannot be edited directly in PowerPoint. The project's main documentation and its built-in style files are written in Chinese, with an English README available."
+  ],
+  "capabilities": [
+    "Plans an outline from your source material, with slide titles, key points and a role for each slide, for your approval.",
+    "Offers style directions from 12 built-in styles, or copies the look of an image, PDF or deck you supply.",
+    "Generates one sample slide for approval before producing the rest of the deck.",
+    "Places your own figures, charts or screenshots on the slides you assign them to.",
+    "Checks every slide for cut-off text, overlaps and style drift, and regenerates or edits failures.",
+    "Writes speaker notes and assembles the images into a .pptx with notes on each slide.",
+    "Saves styles you like into a personal library that survives skill updates."
+  ],
+  "useCases": [
+    "You have a 30-page research paper and need a 12-slide deck for your thesis defense next week.",
+    "You want to turn weekly course notes into teaching slides with a consistent hand-drawn look.",
+    "Your manager wants a polished deck from a long market report, and nobody will need to edit the slides afterward.",
+    "You found a presentation style you love and want every new deck to match it."
+  ],
+  "howItWorks": [
+    "The agent reads your source, drafts outline.md with titles and key points, and waits for your approval.",
+    "It proposes two or three visual styles and recommends one, then checks which image generator is available and asks you to confirm it.",
+    "It generates one sample slide; after you approve it, it prepares a prompt for each slide and hands them to helper agents using the same image generator.",
+    "Bundled Python scripts track each slide's status, and the agent inspects every image and regenerates faulty ones.",
+    "It writes speaker notes and runs a script that assembles the slide images into the final .pptx."
+  ],
+  "requirements": [
+    "Python 3; the skill sets up its own environment with python-pptx, Pillow and the OpenAI Python library",
+    "An image generator: Codex's built-in image tool (usually no extra key needed when using Codex with a ChatGPT plan)",
+    "Outside Codex, or when the built-in tool is unavailable: an OpenAI API key or an OpenAI-compatible provider such as AtlasCloud for GPT Image models, billed by usage"
+  ],
+  "examplePrompts": [
+    "Use the codex-ppt skill to turn /path/to/article.md into a roughly 10-slide PPT",
+    "Make a 12-slide thesis defense deck from my paper and put Figure 3 on the results slide",
+    "Turn these course notes into teaching slides in the hand-drawn whiteboard style",
+    "Make a new deck in the same style as this PDF I like"
+  ],
+  "tags": [
+    "slides",
+    "powerpoint",
+    "presentations",
+    "ai images"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "tagline": "Rewrites your rough idea into one ready-to-paste prompt tuned for a specific AI tool, from ChatGPT and Claude to Midjourney and Cursor.",
+  "overview": [
+    "Prompt Master is for anyone who uses several AI tools and keeps rewriting prompts that do not quite work. You describe what you want and which tool it is for, and it returns a single prompt ready to paste, shaped to that tool's habits. It covers chat models such as Claude, ChatGPT, Gemini, Grok, DeepSeek and Qwen, coding agents like Claude Code, Cursor and Copilot, image tools like Midjourney, DALL-E 3, Stable Diffusion and ComfyUI, video tools like Sora, Runway and Kling, and voice, 3D and automation tools such as ElevenLabs, Meshy and Zapier.",
+    "It works from a set of tool-specific rules: comma-separated descriptors and parameters for Midjourney, a mandatory negative prompt for Stable Diffusion, camera direction for video models, and file scope, stop conditions and approval points for coding agents. Before writing, it quietly checks nine things, including the task, target tool, output format and success criteria, and asks at most three questions when something critical is missing. It fixes common failure patterns, avoids fragile techniques such as simulated tree-of-thought, never asks a model to reveal hidden reasoning, and strips out any API keys you paste.",
+    "The answer is deliberately short: the prompt block, a one-line note naming the target tool and what was optimised, and setup steps only when truly needed. It can also take apart an existing prompt to adapt it for another tool, or fix one you paste, treating the pasted text as material to analyse rather than instructions to follow. It only switches on when you explicitly ask for help with a prompt."
+  ],
+  "capabilities": [
+    "Writes a single, paste-ready prompt for the exact AI tool you name, formatted to that tool's conventions.",
+    "Asks no more than three clarifying questions, and only when the tool, task or output format is unclear.",
+    "Fixes weak prompts by sharpening vague tasks and adding success criteria, a fixed output format and guards against made-up facts.",
+    "Builds image prompts for generation or for editing an existing image, with separate positive and negative prompts for ComfyUI.",
+    "Adds file scope, forbidden actions and stop conditions to prompts for coding agents, with a safety notice.",
+    "Breaks down an existing prompt to adapt, simplify or split it for a different tool.",
+    "Removes API keys and other secrets from prompts and suggests environment variables instead."
+  ],
+  "useCases": [
+    "You want a Midjourney image of a cosy reading nook, but your descriptions keep producing cluttered scenes.",
+    "You need a prompt for Claude Code to refactor one folder without it touching anything else.",
+    "A ChatGPT prompt works well and you want the same task to run on Gemini or a local Llama model.",
+    "You're making a product clip in Kling and need the camera movement and action described in a way the model follows."
+  ],
+  "howItWorks": [
+    "Confirms which tool the prompt is for, and asks if that is unclear.",
+    "Silently pulls out your task, desired output, constraints, audience and success criteria, asking up to three questions if something critical is missing.",
+    "Applies that tool's rules and, when useful, a template from its reference library, such as a reference-image editing prompt or a coding-agent task brief.",
+    "Scans the draft for common failure patterns, such as vague tasks, no output format or missing stop conditions, and fixes them.",
+    "Returns one prompt block, a one-line note on the target and what was optimised, and brief setup steps only if needed."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Write a Midjourney prompt for a minimalist poster of a lighthouse at dawn.",
+    "Improve this ChatGPT prompt so it stops giving me vague summaries: [paste prompt]",
+    "Write a Claude Code prompt to add dark mode to my settings page without touching other files.",
+    "Adapt this Stable Diffusion prompt for DALL-E 3."
+  ],
+  "tags": ["prompts", "prompt-engineering", "midjourney", "chatgpt", "ai-tools"]
+}

@@ -1,0 +1,41 @@
+{
+  "tagline": "Writes the next Seedance 2.0 clip from where your accepted footage really ended, so multi-part videos keep their people, places and props consistent.",
+  "overview": [
+    "A specialist part of the Seedance 2.0 prompt toolkit with one job: continuing a video you have already generated and approved. Use it to extend a clip, make part two, connect two known frames, repair a bad ending, or pull a story back on track after faces, places or props have drifted. It is for creators making short dramas, ads or stories that run longer than a single Seedance generation.",
+    "Its core rule is that the footage you accepted outranks the plan. If the plan said a character reached the car but the clip ended two steps short, the next prompt starts two steps short. Before writing anything it needs the previous clip or its final frame, or an exact description of the ending; without one it says so rather than guessing. It sorts each request into one of five types: an unbroken extension of the same shot, a deliberate cut to the next shot, a bridge between a known start and end, a repair of a failed ending, or a re-anchor after drift.",
+    "It also counts how many generations in a row were built from previous output, and once a scene reaches two (three at most) it goes back to the original character and location references to limit drift. Its output names the continuation type, the observed end state, what must stay locked, beats already used or saved for later, and a prompt for the current clip only. It runs as part of the full Seedance 2.0 package, not on its own."
+  ],
+  "capabilities": [
+    "Classifies a request as an unbroken extension, an intentional next shot, a bridge, a tail repair or a re-anchor after drift.",
+    "Fills in what the last frame shows when your agent can open it, asking only about motion or sound a still can't show.",
+    "Locks identity, wardrobe, props, position and sound across clips, and lists exactly what is allowed to change.",
+    "Stops finished story beats from replaying and keeps future beats from appearing too early.",
+    "Returns to the original references after two chained extensions, or right away when drift becomes visible.",
+    "Updates a project state record after each accepted take so the next clip inherits the real story."
+  ],
+  "useCases": [
+    "Your first Seedance clip ended with the hero halfway through a doorway and you want part two to start from that exact moment.",
+    "The last two seconds of an otherwise good take went wrong and you want to fix the ending before continuing.",
+    "After several extensions your character's face has started to change and you need to bring it back.",
+    "You have a start frame and an end frame and need a clip that connects them."
+  ],
+  "howItWorks": [
+    "Checks that it has the project and clip IDs, the story goal, the next clip's purpose, continuity locks and the accepted previous clip or final frame.",
+    "If no footage is available, asks you to upload the clip or its last frame, or describe the ending precisely, and marks a description as unverified.",
+    "Records the observed end state, chooses the continuation type, and plans the next clip's beat and the feeling it should leave.",
+    "Writes the prompt for the current clip only, keeping reference tags exact and leaving out beats already shown or saved for later.",
+    "Returns an updated project state so the following clip starts from the right place."
+  ],
+  "requirements": [
+    "The full seedance-20 skill package installed, since this part relies on its shared reference files",
+    "Access to Seedance 2.0 through a service such as Dreamina, Jimeng, CapCut or an API provider to generate the clips",
+    "Optional: Python and ffmpeg to pull the final frame out of a clip with the included extract_last_frame.py script"
+  ],
+  "examplePrompts": [
+    "Continue this Seedance clip from where it ends. Here's the last frame.",
+    "Make part two of my video; next, the woman walks out of the shop.",
+    "The last two seconds of this take are broken. Fix the ending before we continue.",
+    "My character's face drifted after a few extensions. Help me re-anchor the next clip."
+  ],
+  "tags": ["seedance", "ai video", "continuity", "video extension", "short drama"]
+}

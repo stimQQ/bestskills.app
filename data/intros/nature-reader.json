@@ -1,0 +1,43 @@
+{
+  "tagline": "Turns a research paper into a paragraph-by-paragraph English-Chinese reader, with figures, tables and equations placed next to the text they support.",
+  "overview": [
+    "Nature Reader is for students and researchers who read English-language papers and want a faithful Chinese translation they can study side by side with the original. You give it a PDF, a scanned PDF, a DOI or arXiv link, a publisher web page or pasted text, and it builds a full reading file in Markdown. Despite the name, it is not limited to Nature journals: it handles papers, preprints and conference proceedings in any field.",
+    "The key difference from asking an AI to translate a paper is that it refuses to shrink the paper into a summary. Every paragraph appears as an original and Chinese pair with a page reference and a stable ID, so you can always see where a claim came from. Figures and tables are cropped tightly and placed near the paragraph that first discusses them, with captions in both languages. Equations are rendered as proper math, and recurring technical terms are kept consistent through a terminology table.",
+    "You end up with a folder containing the reader, a source map file that links every block to its page, translation notes listing anything uncertain or missing, and the cropped images. You can then ask questions about the paper and get answers that cite exact pages and blocks, or a plain statement that the paper does not say. Scanned pages, two-column layouts and image-only formulas may still need a human check, and for paywalled papers it only works from text you supply or can lawfully obtain."
+  ],
+  "capabilities": [
+    "Translates a whole paper paragraph by paragraph, showing the English original and the Chinese translation together.",
+    "Crops figures and tables and places them near their first real mention, with captions in English and Chinese.",
+    "Renders equations as readable math with numbered anchors, and keeps an image of the original when a formula cannot be transcribed confidently.",
+    "Builds a terminology table so genes, models, methods and metrics are translated the same way throughout.",
+    "Answers follow-up questions about the paper, citing the exact page and paragraph the answer comes from.",
+    "Translates just one section or excerpt when that is all you ask for, without processing the whole paper.",
+    "Resolves a DOI or arXiv link to the paper itself, preferring an open-access version when the published one is paywalled."
+  ],
+  "useCases": [
+    "Your supervisor assigned a dense 30-page methods paper for journal club and you want to read it in Chinese without losing the original wording.",
+    "You have a scanned PDF of an older article and need a translation that clearly flags any words the text recognition got wrong.",
+    "You only have an arXiv link and want a bilingual reading file with the figures sitting next to the paragraphs that explain them.",
+    "After reading a paper you want to check whether it really claims what a colleague said it does, with page references to prove it.",
+    "You need a careful Chinese translation of just the Methods section, with every equation and unit kept intact."
+  ],
+  "howItWorks": [
+    "It works out what kind of source you gave it (text PDF, scanned PDF, web page, DOI or arXiv link, or pasted text) and tells you in one line so you can correct it.",
+    "It maps the whole document first, giving every paragraph, caption, figure, table and equation an ID and a page number.",
+    "It translates each block conservatively, keeping citations, numbers, symbols and gene or model names unchanged, and builds a terminology table as it goes.",
+    "It crops figures and tables into an assets folder and writes the reader file with paired original and Chinese paragraphs, an index and short reading notes at the end.",
+    "Before handing over, it runs a small Python script that checks the equations, their anchors and the links between the reader and the source map."
+  ],
+  "requirements": [
+    "Part of the nature-skills collection: it must be installed together with that repository's shared support package, which provides the terminology rules it reads.",
+    "Python 3 to run the bundled equation and source-map check (no extra Python packages needed).",
+    "For PDF input, an agent that can extract PDF text, run OCR on scanned pages and crop images; it relies on a separate PDF-handling skill for this if one is installed."
+  ],
+  "examplePrompts": [
+    "Turn this PDF into a full Chinese-English side-by-side Markdown reader, with figures placed near the relevant text.",
+    "Here is an arXiv link. Build a bilingual reader with a source map.",
+    "Translate only the Methods section of this paper into Chinese, keeping the original next to it.",
+    "Based on the reader you made, where does the paper say the effect holds in human cells? Cite the page."
+  ],
+  "tags": ["paper translation", "bilingual reading", "chinese", "research papers", "academic"]
+}

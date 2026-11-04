@@ -1,0 +1,37 @@
+{
+  "tagline": "Writes product manager resumes that show the problems you chose, the trade-offs you made and the results, with every metric stated accurately.",
+  "overview": [
+    "Product Manager Resume is for people applying to product management roles, from associate PM to growth, platform, technical, enterprise and senior leadership positions. It is part of the free Reactive Resume collection. You give it your current resume, notes about past work and the level you are aiming for, and it writes a full resume or just the sections you ask for, working only from facts you provide.",
+    "The skill starts by separating product management from project management, then asks about the customer problem, discovery evidence, decisions you owned, collaborators, constraints and what shipped. It uses evidence prompts matched to the kind of product work: experiments and guardrail metrics for growth roles, developer adoption for platform roles, rollout and retention for enterprise work, and portfolio decisions for senior roles. Bullets describe what you prioritized, changed or stopped and why, rather than listing launches and meetings.",
+    "It is strict about numbers. A team launch stays a team launch, feature adoption is not presented as total users, and a rise from 40% to 46% is reported as six percentage points, not a 6% increase. Tools like SQL are not added just because a job ad mentions them, and it does not promise interviews or a pass through automated screening software."
+  ],
+  "capabilities": [
+    "Writes a complete PM resume or individual sections such as the summary and experience bullets",
+    "Tailors its questions to discovery, growth, platform, enterprise or senior product roles",
+    "Turns lists of launches into bullets about decisions, trade-offs and observed results",
+    "Keeps metric definitions, cohorts and time windows so activation or retention claims stay accurate",
+    "Distinguishes revenue influenced from revenue booked, and controlled experiments from general trends",
+    "Returns open evidence questions and positioning changes alongside the draft"
+  ],
+  "useCases": [
+    "You have been a project manager or business analyst and want your resume to show product judgment for a first PM role.",
+    "You are a growth PM with many experiments behind you and need bullets that report results without overstating cause and effect.",
+    "You are applying for a senior product role and need to show strategy and cross-team influence rather than a list of shipped features.",
+    "Your resume says 'worked with engineering' everywhere and you want it to say what you actually decided."
+  ],
+  "howItWorks": [
+    "Clarifies whether you want product or project management roles, plus the target level, product type and users.",
+    "Asks about the problems you tackled, research you did, decisions you owned, constraints, what shipped and what was measured afterward.",
+    "Drafts a short summary and decision-focused bullets, keeping titles, dates and team attribution exactly as given.",
+    "Checks each metric for its definition, cohort and time window, and lists claims the evidence does not yet support.",
+    "If a Reactive Resume account is connected, reads the current resume and saves changes only after you approve them."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Rewrite my resume for a senior product manager role at a B2B software company.",
+    "I've been a project manager for five years and want to move into product. What should my resume emphasize?",
+    "Turn these growth experiment notes into resume bullets for a growth PM job.",
+    "Review my PM resume bullets and fix any metrics that are overstated."
+  ],
+  "tags": ["resume", "product management", "job search", "career"]
+}

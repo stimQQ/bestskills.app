@@ -1,0 +1,40 @@
+{
+  "tagline": "Runs a full AI-search audit of a website and returns a 0-100 GEO Score, severity-ranked issues, quick wins and a 30-day fix plan.",
+  "overview": [
+    "GEO Audit is the whole-site check from a toolkit for generative engine optimization, the practice of making a website easy for AI assistants like ChatGPT, Claude, Perplexity and Gemini to find, understand, cite and recommend. Use it when you want one thorough health check of an entire site, for your own business or for a client, rather than advice on a single page.",
+    "The skill follows a fixed three-phase process. First it works out the business type (SaaS, local business, e-commerce, publisher, agency or hybrid) and gathers up to 50 important pages. Next it hands the analysis to five specialist helper agents running in parallel: AI visibility, platform readiness, technical infrastructure, content E-E-A-T (signals of experience, expertise, authority and trust) and schema markup. Finally it combines six category scores with fixed weights, where AI citability counts most at 25 percent.",
+    "You end up with a GEO-AUDIT-REPORT.md file containing an executive summary, a score breakdown, issues grouped as critical, high, medium or low with suggested deadlines, a deep dive per category, five quick wins, a week-by-week 30-day plan and a list of the pages analysed. It relies on the toolkit's five helper agents, so it works best with the full repository installed in Claude Code."
+  ],
+  "capabilities": [
+    "Detects the site's business type and adjusts its checks, such as LocalBusiness schema for local firms or Product schema for shops.",
+    "Crawls up to 50 priority pages from the sitemap or internal links, pausing between requests and respecting robots.txt.",
+    "Scores six categories: AI citability, brand authority, content E-E-A-T, technical GEO, structured data and platform optimization.",
+    "Calculates a weighted overall GEO Score from 0 to 100 with a plain rating from Critical to Excellent.",
+    "Ranks every issue as critical, high, medium or low, from blocked AI crawlers down to missing image alt text.",
+    "Writes quick wins and a 30-day action plan into a single Markdown report."
+  ],
+  "useCases": [
+    "You are taking on a new SEO client and want a baseline AI-search score before you start work.",
+    "Your company site gets little traffic from AI assistants and you need a ranked list of what to fix first.",
+    "You redesigned your website and want to confirm AI crawlers and structured data still work across key pages.",
+    "Your manager wants a single document summarising AI search readiness, with a plan for the coming month."
+  ],
+  "howItWorks": [
+    "The agent fetches the homepage, reads its title, navigation, footer and schema, and classifies the business type.",
+    "It pulls up to 50 pages from sitemap.xml or by following internal links two levels deep, skipping duplicates and anything robots.txt disallows.",
+    "Five helper agents analyse the collected pages in parallel, each returning a 0-100 category score and its findings.",
+    "The agent applies the weighting formula, assigns a severity to every issue and adds recommendations specific to the business type.",
+    "It writes everything to GEO-AUDIT-REPORT.md, including quick wins, a 30-day plan and an appendix of the pages checked."
+  ],
+  "requirements": [
+    "Claude Code or another agent that can fetch web pages and run subagents",
+    "The five companion helper agents from the geo-seo-claude repository, set up by its installer (which needs Python 3.10 or newer and Git)"
+  ],
+  "examplePrompts": [
+    "Run a full GEO audit on https://example.com",
+    "Audit my online store for AI search visibility and give me a 30-day plan.",
+    "What's the GEO score for https://mydentalclinic.com and what should I fix first?",
+    "/geo audit https://clientsite.com"
+  ],
+  "tags": ["geo", "seo audit", "ai search", "website", "reports"]
+}

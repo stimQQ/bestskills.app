@@ -1,0 +1,46 @@
+{
+  "tagline": "Audits your site's SEO from your own Google Search Console and GA4 data, pinpointing decaying pages, weak click-through and quick wins.",
+  "overview": [
+    "This audit works from your site's real performance data instead of crawling pages or estimating. Through the Ryze connector, a free MCP connector (a plug-in that lets the AI read outside services), it reads your Google Search Console and Google Analytics 4 accounts and reports what is actually happening in search. It is for site owners, marketers and bloggers who already have Search Console set up and want to know why organic traffic is down or where the easiest gains are.",
+    "The skill follows a fixed recipe with specific thresholds. It compares the last 90 days with the 90 before, then flags pages whose clicks fell more than 30%, searches where you rank in the top five but get under 2% click-through (usually a title or description problem), striking-distance searches in positions 8 to 20 with many impressions, and cannibalization, where several of your pages compete for the same search. It inspects the worst pages in Search Console, cross-checks organic sessions and conversions in GA4, and notes how much traffic now comes from AI assistants.",
+    "The report opens with a one-paragraph verdict naming the biggest issue, then gives tables for indexation, losing pages, quick wins and cannibalization, and ends with five prioritized actions. If Search Console is not connected, it says so rather than filling the gap with third-party estimates. It does not review page code, speed or structured data."
+  ],
+  "capabilities": [
+    "Summarizes indexed versus not-indexed pages and the reasons Google gives for each.",
+    "Finds pages whose clicks dropped more than 30% compared with the previous 90 days.",
+    "Spots top-five rankings with under 2% click-through, a sign the title or description needs work.",
+    "Lists striking-distance searches in positions 8 to 20, ranked by impressions.",
+    "Detects cannibalization, where several of your pages split clicks for the same search.",
+    "Cross-checks organic sessions, conversions and AI assistant referrals in GA4."
+  ],
+  "useCases": [
+    "Organic traffic fell 20% this quarter and you want to know which pages lost it and why.",
+    "You want a short list of quick wins, pages almost on page one, before planning next month's content.",
+    "Search Console shows many pages as crawled but not indexed and you want to know how serious that is.",
+    "You wonder whether ChatGPT and Perplexity are starting to send meaningful traffic to your site."
+  ],
+  "howItWorks": [
+    "The agent lists your Search Console properties through the Ryze connector and picks the one that matches your domain.",
+    "It pulls the indexation summary, then search data by query and by page for the last 90 days and the 90 before.",
+    "It calculates changes in clicks, impressions, click-through and position, and flags decaying pages, click-through problems, striking-distance searches and cannibalization.",
+    "It inspects the three to five worst pages in Search Console and checks GA4 for organic sessions, conversions and AI referrals.",
+    "It writes a report with a verdict, tables and specific fixes, ending in a five-item action list."
+  ],
+  "requirements": [
+    "The Ryze MCP connector (connector.get-ryze.ai/mcp), free to add in Claude Code, claude.ai, Claude Desktop or Cursor",
+    "A Google Search Console property for your site, connected through your Ryze workspace",
+    "A Google Analytics 4 property connected the same way, for the traffic, conversion and AI referral checks"
+  ],
+  "examplePrompts": [
+    "Run an SEO audit on mysite.com",
+    "Why is my organic traffic down?",
+    "Give my site an SEO health check using my Search Console data",
+    "Find quick SEO wins on my blog"
+  ],
+  "tags": [
+    "seo",
+    "search console",
+    "google analytics",
+    "site audit"
+  ]
+}

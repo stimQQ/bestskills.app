@@ -1,0 +1,48 @@
+{
+  "tagline": "Makes your AI agent design in Figma like a disciplined product designer: real variables, text styles, auto layout and components with every state.",
+  "overview": [
+    "Figma Designer is one designer's set of working rules for building inside Figma through an AI agent. When your agent creates or edits screens, landing pages, components or design systems over the Figma MCP connection, this skill makes it produce files a designer would accept: meaningfully named layers, reusable tokens and proper components instead of loose shapes. It is aimed at designers, founders and product teams who already use Figma and want agent-made work they can keep editing.",
+    "The skill brings a fixed visual system. Type sizes come only from the Tailwind scale, spacing and corner radius from fixed token sets, and colors from two layers: raw brand palettes and semantic tokens with light and dark modes. Every fill, padding and radius is bound to a variable, every text layer uses a named style, and auto layout is used everywhere. It also sets rules for contrast, icons (Phosphor, Solar or Iconamoon), nested corner radii and copy, bans placeholder text and stock marketing phrases, and builds pages one section at a time with a screenshot check after each.",
+    "You end up with a Figma file that has a Foundations frame showing every token live, button sets covering five types and five states, loading, empty and error states for data views, and 1440-wide desktop frames with optional 768 and 390 versions. The rules are opinionated (no background gradients, no italics, one accent color), so it suits people who like that clean style. It works on top of Figma's own official skills rather than replacing them."
+  ],
+  "capabilities": [
+    "Sets up spacing, radius and two-layer color variables with light and dark modes before any screen is built.",
+    "Creates a full set of named text styles (Heading, Title, Body, Button, Caption) on the Tailwind type scale.",
+    "Adds a Foundations frame whose swatches and samples update automatically when tokens change.",
+    "Builds button sets with five types times five states, and gives inputs extra error and filled states.",
+    "Lays out pages section by section with auto layout, checking a screenshot after each section.",
+    "Enforces accessibility basics: 4.5:1 text contrast, 44 by 44 mobile touch targets, and states not shown by color alone.",
+    "Runs a closing checklist and reports what was built and what was skipped."
+  ],
+  "useCases": [
+    "You want your agent to mock up a SaaS dashboard in Figma that your design team can keep working on.",
+    "You are starting a new product and need a token-based design system with light and dark modes from your brand colors.",
+    "You asked an agent for a Figma screen before and got a pile of unnamed frames with hardcoded colors.",
+    "You need a complete button component with every type and state for a component library."
+  ],
+  "howItWorks": [
+    "It loads Figma's official skill for the Figma plugin API, then reads this skill's token reference.",
+    "It inspects your file for existing variables, text styles and library components, and reuses what it finds.",
+    "If foundations are missing, it creates spacing, radius and color variables, text styles and a Foundations page.",
+    "It builds the design one section at a time with auto layout and bound tokens, screenshotting and fixing each section.",
+    "It runs a checklist covering text styles, bindings, contrast, states, icons and layer names, fixes failures, and reports back."
+  ],
+  "requirements": [
+    "A Figma account and a Figma file you can edit.",
+    "The Figma MCP server connected to your agent, including the use_figma tool that writes to the canvas.",
+    "Figma's official agent skills: figma-use, plus figma-generate-design for screens and figma-generate-library for component libraries.",
+    "For landing pages, the author's landing-page-design skill; the agent asks for it if it is missing."
+  ],
+  "examplePrompts": [
+    "Design a pricing page in Figma for my project management app",
+    "Make a button component in Figma with all states",
+    "Set up a design system with light and dark color tokens in this Figma file",
+    "Mock up this onboarding screen in my Figma file"
+  ],
+  "tags": [
+    "figma",
+    "design systems",
+    "ui design",
+    "components"
+  ]
+}

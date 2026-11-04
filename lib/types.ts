@@ -1,12 +1,13 @@
+// Keep in sync with data/categories.ts and scripts/lib/categorize.ts
 export type CategoryId =
-  | 'documents'
-  | 'presentations'
-  | 'data'
-  | 'coding'
+  | 'writing'
   | 'design'
-  | 'automation'
-  | 'communication'
-  | 'research';
+  | 'image'
+  | 'video'
+  | 'social'
+  | 'office'
+  | 'learning'
+  | 'life';
 
 export type Platform = 'claude-code' | 'claude-ai' | 'api';
 
@@ -33,25 +34,42 @@ export interface Category {
   color: string;
 }
 
-export interface SkillFile {
-  name: string;        // 文件名: "SKILL.md", "forms.md", "reference.md"
-  content: string;     // 文件内容
+/** Long-form, human-written explanation of a skill (data/intros/<id>.json). */
+export interface SkillIntro {
+  tagline: string;          // one plain-language sentence for cards and meta descriptions
+  overview: string[];       // 2-3 paragraphs: what it is, the problem it solves, what you get
+  capabilities: string[];   // what it can do
+  useCases: string[];       // concrete situations where it helps
+  howItWorks: string[];     // the steps the agent follows when the skill runs
+  requirements: string[];   // tools, accounts or API keys needed (empty if none)
+  examplePrompts: string[]; // things a user can type to trigger it
+  tags: string[];
+}
+
+/** Where the skill lives on GitHub, used to build install commands. */
+export interface SkillInstall {
+  source: string;   // owner/repo
+  branch: string;
+  path: string;     // folder inside the repo ('' = repo root)
+  dirName: string;  // folder name to install as
+  plugin?: { marketplace: string; plugin: string }; // Claude Code plugin that ships it
 }
 
 export interface Skill {
   id: string;
   name: string;
-  description: string;
+  description: string;      // the author's own one-line description (SKILL.md frontmatter)
   category: CategoryId;
   tags: string[];
   author: string;
-  repo: string;
-  featured?: boolean;
-  official?: boolean;
+  repo: string;             // repository URL
+  githubUrl: string;        // skill folder URL
+  skillMdUrl: string;       // SKILL.md URL
+  stars: number;            // GitHub stars of the source repository
   license?: string;
-  useCase: string;
-  howToUse: string;
-  skillMd: string;           // 简短摘要 (用于卡片预览)
-  files?: SkillFile[];       // 多文件支持: SKILL.md, forms.md, reference.md 等
-  platforms?: Platform[];    // 支持的平台: claude-code, claude-ai, api
+  official?: boolean;
+  repoDescription: string;
+  fileCount: number;
+  install: SkillInstall;
+  intro: SkillIntro;
 }

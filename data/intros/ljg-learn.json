@@ -1,0 +1,36 @@
+{
+  "tagline": "Dissects any concept from eight angles, from history to aesthetics, then condenses it into a formula, a one-line insight and a diagram.",
+  "overview": [
+    "Ljg Learn, from Li Jigang's ljg-skills collection, is a concept-dissection method for curious readers, students, writers and teachers who want to understand an idea deeply rather than memorise a definition. Give it a word such as entropy, freedom or trust and it examines it methodically from eight directions, then saves the result as a note. The instructions are written in Chinese and the note uses Chinese section headings, so it fits best if you are comfortable reading Chinese.",
+    "First it anchors the concept: the usual definition, common misunderstandings and its core word parts. Then it makes eight short cuts of two or three sentences each: its history, its opposite and what the clash reveals, an everyday scene, word origins and related terms, a formula and where that formula breaks, how it changes the way people live, where its beauty lies, and which metaphor we use to grasp it and what that metaphor hides. Next it speaks as the concept itself and names the deeper structure the cuts share.",
+    "Finally it compresses everything into a formula, a single plain sentence and a simple text diagram of the concept's skeleton. The result is saved as a Markdown note with a timestamped file name in the Documents/notes folder of your home directory, and the path is reported back. It needs no extra software or accounts. It works from the model's own knowledge with no source lookup step, so check facts such as word origins before relying on them."
+  ],
+  "capabilities": [
+    "Gives the common definition of a concept, typical misunderstandings and its core word parts.",
+    "Examines the concept through eight lenses: history, dialectics, phenomenology, language, formalisation, existence, aesthetics and meta-reflection.",
+    "Writes a short first-person passage from the concept's own point of view.",
+    "Condenses the analysis into a formula, a one-sentence insight and a plain-text structure diagram.",
+    "Saves a Markdown note with properties and a timestamped file name to your notes folder."
+  ],
+  "useCases": [
+    "You keep using the word entropy in essays and want to understand what it really means and where it came from.",
+    "You are preparing a class on justice and want fresh angles, metaphors and an everyday example to open with.",
+    "You are writing a newsletter issue about attention and want a compact, layered take on the idea.",
+    "You want to build a personal library of concept notes in a Markdown notes folder."
+  ],
+  "howItWorks": [
+    "You name a concept, for example by typing /ljg-learn entropy.",
+    "It anchors the concept with its usual definition, common misunderstandings and key word parts.",
+    "It writes eight short cuts from different angles, then a first-person passage and the deeper structure they share.",
+    "It compresses the result into a formula, one sentence and a text diagram drawn with basic keyboard symbols.",
+    "It reads the current time from your system, writes the Markdown note to ~/Documents/notes and reports the file path."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "/ljg-learn entropy",
+    "Dissect the concept of trust for me.",
+    "Help me deeply understand what irony really means.",
+    "Learn concept: opportunity cost"
+  ],
+  "tags": ["concepts", "learning", "philosophy", "notes", "chinese"]
+}

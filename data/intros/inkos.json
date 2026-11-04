@@ -1,0 +1,44 @@
+{
+  "tagline": "Lets your AI agent plan, write, review and revise novels, scripts, interactive stories and translations through the InkOS writing studio.",
+  "overview": [
+    "InkOS is an open-source story-creation system for writers: long novels written chapter by chapter, standalone short stories, screenplays and vertical short dramas, storyboards, interactive films, open-world interactive fiction, fan fiction and continuations, and translation of long documents. It has a browser workbench called Studio, a terminal interface and a command line, and this skill tells an AI agent how to drive it on your behalf. The project's main documentation is in Chinese; English writing is supported through a language setting.",
+    "What sets it apart is that the story's memory lives outside the chat. Characters, world rules, outlines, plot threads and chapter states are saved as files, and every piece of writing, review or revision is a recorded action with a version. The skill holds the agent to strict rules: discussion stays discussion until you ask for work, nothing counts as saved unless InkOS confirms it, your stated intentions and established story facts outrank the model's defaults, and reviews give evidence-backed observations rather than scores.",
+    "Revisions come in five modes, from exact spot fixes and polishing to full rewrites, scene restructuring and an AI-style cleanup pass, and earlier versions are kept. You end up with a project folder of Markdown manuscripts, exports such as EPUB, and for short stories a synopsis, selling points and an optional cover. InkOS is a separate program you install and connect to a language-model service with your own API key, so expect some setup and pay-as-you-go model costs."
+  ],
+  "capabilities": [
+    "Creates long novels from a brief: world, characters, volume outlines and chapter plans, then writes, reviews and revises chapter by chapter.",
+    "Produces complete short stories with outline, review notes, synopsis, selling points and a cover prompt or image.",
+    "Writes screenplays, vertical short dramas, audio dramas, editable storyboards and branching interactive-film projects.",
+    "Builds fan fiction, spinoffs, style imitations and continuations while keeping track of the source canon.",
+    "Translates long documents with consistent terminology, and can resume an interrupted job.",
+    "Revises in five modes: spot fix, polish, rewrite, structural rework and AI-style cleanup.",
+    "Exports finished books as EPUB, TXT or Markdown."
+  ],
+  "useCases": [
+    "You're writing a serialized web novel and need chapter 40 to remember a promise a character made in chapter 3.",
+    "You want a complete standalone short story with a blurb and a cover image to post on a reading platform.",
+    "You have a novel draft and want a vertical short-drama script or a storyboard adapted from it.",
+    "You need a long manual translated into English with the same terms used throughout.",
+    "You want to continue a finished story in its original style without contradicting established facts."
+  ],
+  "howItWorks": [
+    "You describe what you want in plain language, and the agent picks the matching InkOS profile, such as long-form novel, short fiction, script, storyboard or translation.",
+    "For new work it proposes a plan and may ask you to confirm before anything is created; small edits inside an existing work can run directly.",
+    "InkOS gathers the relevant story facts for each task and keeps your stated intentions intact, compressing only lower-priority context when space runs out.",
+    "Writing, review, revision and export run as InkOS actions, through its Studio, terminal interface or commands such as write next and review.",
+    "The agent reports only what InkOS actually saved, with file and version references, and treats model errors as errors rather than story events."
+  ],
+  "requirements": [
+    "Node.js 22.16 or newer",
+    "The InkOS app, installed from npm as @actalk/inkos",
+    "An API key for a language-model service set up in InkOS, such as an OpenAI- or Anthropic-compatible provider, OpenRouter, Google Gemini or Moonshot (a local model through LM Studio also works)",
+    "Optional: an image-generation service and key for covers and storyboard or interactive-film images"
+  ],
+  "examplePrompts": [
+    "Start a new fantasy novel in InkOS from this brief and plan the first volume.",
+    "Write the next three chapters of my book, then review them against the outline.",
+    "Turn this short story into a vertical short-drama script.",
+    "Translate this long document into English with InkOS and keep the terminology consistent."
+  ],
+  "tags": ["fiction", "novel-writing", "screenwriting", "translation", "storytelling"]
+}

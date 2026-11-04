@@ -1,0 +1,40 @@
+{
+  "tagline": "Creates quirky hand-drawn 16:9 illustrations for Chinese articles, starring a small black character called Xiaohei who acts out each key idea.",
+  "overview": [
+    "An illustration skill for people who write Chinese articles, newsletters, blog posts, Notion pages or method guides and want images that explain an idea rather than decorate the page. It was made by designer Ian (helloianneo) and written for OpenAI's Codex. Every image shares one look: a pure white background, thin slightly shaky black line art, plenty of empty space and a few short handwritten notes in red, orange and blue Chinese.",
+    "Each picture stars Xiaohei (小黑), a solid black figure with dot eyes, thin legs and a blank expression who earnestly does something absurd but logical, and who must carry out the main action rather than stand to one side. The agent first reads your text and picks the ideas worth drawing, such as a key judgment, a before-and-after, a fork in a process or a common trap. For each one it chooses a structure type and invents a new, slightly odd physical metaphor, instead of copying earlier examples or falling back on slide-style diagrams.",
+    "You can ask for a plan only, usually four to eight images for a full article, listing where each goes, what it means, what Xiaohei does and suggested labels. Or ask it to generate, and it creates each image separately, checks it against a quality list and saves numbered PNG files. Image models can still misspell Chinese or add stray titles, so expect some retries."
+  ],
+  "capabilities": [
+    "Reads an article and picks the four to eight moments most worth illustrating, skipping parts better left as text.",
+    "Writes a shot list with placement, theme, core meaning, structure type, Xiaohei's action and suggested Chinese labels.",
+    "Invents a fresh visual metaphor for each idea instead of reusing earlier compositions.",
+    "Generates each 16:9 image separately, with a white background, black line art and sparse coloured handwritten notes.",
+    "Checks results for clutter, slide-deck looks, a merely decorative Xiaohei, wrong text or stray titles, then regenerates or edits.",
+    "Edits an existing image, for example removing an unwanted title, while keeping the rest unchanged.",
+    "Saves final images as numbered PNG files in a folder named after the article."
+  ],
+  "useCases": [
+    "You wrote a 3,000-character WeChat post about your content workflow and want five illustrations that make the main steps memorable.",
+    "You are publishing a Notion guide on team handoffs and want visuals that feel lighter and more personal than PPT charts.",
+    "You want to know which paragraphs of your essay deserve an image before spending time generating any.",
+    "An illustration came out with a stray title in the corner and you want only that removed."
+  ],
+  "howItWorks": [
+    "Reads your article, link, Markdown file, Notion content or screenshot and pulls out the core ideas, turning points and passages that suit a picture.",
+    "Outputs a shot list: about four to eight images for a long article, one to three for a short one.",
+    "Consults its style, character, composition and prompt-template guides, then writes one prompt per image with fixed style rules and things to avoid.",
+    "Generates each image on its own with the agent's built-in image tool, never combining several ideas into one picture.",
+    "Checks each image against a quality checklist, regenerates or edits weak ones, saves the final set to an assets folder and reports what each image is for."
+  ],
+  "requirements": [
+    "An agent with a built-in image generation tool; the skill is written for OpenAI Codex and its image tool. Without one you still get the shot list and prompts"
+  ],
+  "examplePrompts": [
+    "Plan illustrations for this Chinese article. Give me a shot list of about five images, but don't generate yet.",
+    "Generate four Xiaohei illustrations for this blog post.",
+    "Make one illustration for the idea that trust is built one piece of evidence at a time.",
+    "Edit this image to remove the flowchart title in the top-left corner and keep everything else."
+  ],
+  "tags": ["illustrations", "hand-drawn", "article images", "image generation", "chinese"]
+}

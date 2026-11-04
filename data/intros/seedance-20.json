@@ -1,0 +1,40 @@
+{
+  "tagline": "Turns a rough video idea into a directed Seedance 2.0 prompt, with reference handling, multi-clip planning, filter checks and fixes for failed takes.",
+  "overview": [
+    "A large prompt-writing toolkit for ByteDance's Seedance 2.0 video model, wherever you use it: Dreamina, Jimeng, CapCut, Doubao, Volcengine Ark, BytePlus, Runway, fal or third-party API resellers. It is for creators, marketers and filmmakers who want clips that feel directed rather than random. This root skill reads your request and routes it to 28 specialist sub-skills and a reference library covering interviews, camera, motion, lighting, audio, references, multi-clip stories, troubleshooting and prompts in English, Chinese, Japanese, Korean, Spanish and Russian.",
+    "Simple one-clip requests take a fast lane that ends in a compact prompt of about 40 to 110 words with one visible action, one motivated camera move, one light source and a sound choice. Harder requests pass through checkpoints: platform facts like pricing and model IDs are checked against dated source notes, every reference image, video or audio file is given exactly one job, wording about real people, brands or weapons is screened and rewritten before delivery, and scenes with several people are planned in a shot table before any prose is written.",
+    "You get a natural-language prompt ready to paste, and for bigger jobs a shot list, continuity notes or a clip-by-clip plan. Generation happens on your own Seedance service at its cost, and the skill will not start a paid render without your explicit go-ahead. It covers Seedance 2.0 only, not Sora, Veo, Kling or the newer Seedance line, and it will not claim to have watched a clip your agent cannot actually open."
+  ],
+  "capabilities": [
+    "Writes text-to-video, image-to-video, reference-to-video and first-and-last-frame prompts matched to the platform you use.",
+    "Gives each reference file one role, such as identity, product, camera or audio, and states what must not carry over.",
+    "Splits long stories into connected clips and continues each one from the footage you actually accepted.",
+    "Screens prompts for wording that trips content filters and rewrites risky brand, character or real-person requests into safer versions.",
+    "Answers API, pricing and model-ID questions from dated source notes, and withholds numbers it cannot verify.",
+    "Diagnoses a failed take, proposes a retake that changes one thing, and keeps track of your attempt budget.",
+    "Works across six languages while keeping reference tags like @Image1 exactly as written."
+  ],
+  "useCases": [
+    "You want a short clip of your café at closing time for Reels but don't know how to describe camera moves or lighting.",
+    "You have a product photo and a voiceover and need a prompt that keeps the product exact while the camera moves around it.",
+    "Your Jimeng generation keeps getting refused and you need the scene rewritten without losing its drama.",
+    "You are planning a three-part short drama and need each clip to pick up exactly where the last one ended."
+  ],
+  "howItWorks": [
+    "Takes in your goal, platform, mode, length, aspect ratio, references and audio needs, and checks for safety or rights risks first.",
+    "Sends simple single clips down the fast lane and routes harder jobs through source, professional, sequence, mode and reference checkpoints.",
+    "Makes a short internal director's read of the scene, then chooses a camera move, light source and sound plan that serve it.",
+    "Loads the matching sub-skill, such as interview, prompt, sequence, continuation, camera or troubleshooting, to write the prompt.",
+    "Runs a quality pass and a moderation pre-screen on the final wording, then delivers the prompt and any shot table beneath it."
+  ],
+  "requirements": [
+    "Access to Seedance 2.0 through a service such as Dreamina, Jimeng, CapCut or Doubao, or an API provider like Volcengine Ark, BytePlus or fal, to turn prompts into video; generation is billed by that service"
+  ],
+  "examplePrompts": [
+    "Write a Seedance 2.0 prompt for a cat knocking a cup off a table, filmed like a heist movie.",
+    "I have a product photo of my perfume. Turn it into a reference-to-video prompt for Dreamina.",
+    "My Seedance clip keeps getting blocked by the filter. Can you rewrite the prompt?",
+    "Plan a 45-second short drama as three connected Seedance clips."
+  ],
+  "tags": ["seedance", "ai video", "video prompts", "dreamina", "filmmaking"]
+}

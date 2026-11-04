@@ -1,0 +1,42 @@
+{
+  "tagline": "Turns a YouTube, Bilibili or local video into original, translated and bilingual SRT subtitle files using the KrillinAI command-line tool.",
+  "overview": [
+    "KrillinAI, now part of the open-source OpenCreator project, is a video translation and dubbing toolkit. This skill covers its first stage: subtitles. Give the agent a YouTube link, a Bilibili or other supported link, or a video on your computer, plus the source and target languages, and it runs the KrillinAI command-line tool to produce subtitle files. It is aimed at creators who localize or repost videos, for example turning an English talk into a Chinese-subtitled version, and who are comfortable with some technical setup.",
+    "Instead of having the AI guess at timings, the skill drives a dedicated tool. KrillinAI uses the platform's own captions when they exist, falls back to Whisper speech recognition when they do not, and uses a language model to split and translate the lines. The skill tells the agent which options to use, to keep every job in its own folder, to test the command with a dry run first, and to read results from the tool's manifest file instead of guessing filenames, then spot-check the bilingual output.",
+    "You get four SRT files (original language, translation, a bilingual file with your choice of language on top, and a short-line version for vertical videos), plus the downloaded video and audio for later dubbing or rendering. Quality depends on the captions, transcription service and language model you configure, and Bilibili links often need transcription because captions may not be available."
+  ],
+  "capabilities": [
+    "Downloads media from YouTube, Bilibili and other sites yt-dlp supports, or works from a video file on your computer.",
+    "Uses the platform's existing captions first and falls back to Whisper transcription, or forces transcription if you prefer.",
+    "Translates subtitles between languages such as English, Chinese and Japanese using the language model you configure.",
+    "Produces original, translated and bilingual SRT files, with your choice of which language sits on top.",
+    "Creates a short-line subtitle file suited to vertical, short-form videos.",
+    "Keeps the original video and audio ready for dubbing and rendering, and accepts a custom subtitle style file."
+  ],
+  "useCases": [
+    "You found an English YouTube interview and want accurate Chinese subtitles before sharing it with your audience.",
+    "You recorded a lecture in Japanese and need bilingual Japanese and Chinese subtitles for your students.",
+    "You want short subtitle lines for a vertical clip you plan to cut from a long video.",
+    "You are preparing a video for dubbing and need clean target-language subtitles to serve as the script."
+  ],
+  "howItWorks": [
+    "The agent checks that the KrillinAI CLI is available and creates a dedicated working folder for the job.",
+    "It can run the command as a dry run first, which checks the input, languages and options without downloading anything or calling AI services.",
+    "It runs the subtitle command: KrillinAI downloads the video, takes the platform captions or transcribes the audio with Whisper, then splits and translates the lines with your language model.",
+    "It reads the tool's JSON result and the krillinai_manifest.json file to find every subtitle, video and audio file it produced.",
+    "It confirms the run succeeded and spot-checks the bilingual and short-line files for correct order and readability."
+  ],
+  "requirements": [
+    "The KrillinAI CLI: a prebuilt archive for macOS, Windows or Linux from the OpenCreator GitHub releases, or built from the OpenCreator source code with Node.js, pnpm and Go",
+    "ffmpeg, ffprobe and yt-dlp installed on your computer",
+    "A KrillinAI config.toml file with an API key for an OpenAI-compatible language model (such as OpenAI, DeepSeek or Qwen) for segmenting and translating",
+    "A speech-to-text option for videos without captions: an OpenAI Whisper API key, Aliyun or Volcengine credentials, or a local model (faster-whisper on Windows or Linux, WhisperKit on Apple Silicon Macs, or whisper.cpp)"
+  ],
+  "examplePrompts": [
+    "Generate Chinese subtitles for this YouTube video with KrillinAI: https://www.youtube.com/watch?v=...",
+    "Make bilingual English and Chinese subtitles for ~/Videos/talk.mp4, with Chinese on top.",
+    "Transcribe this Bilibili video with Whisper and translate the subtitles into English.",
+    "Create short subtitle lines for this video so I can use them on a vertical clip."
+  ],
+  "tags": ["subtitles", "translation", "srt", "bilingual", "video"]
+}

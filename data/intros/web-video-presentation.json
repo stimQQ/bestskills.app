@@ -1,0 +1,43 @@
+{
+  "tagline": "Turns an article or narration script into a click-through 16:9 web presentation that looks like a video when screen-recorded, with optional voiceover.",
+  "overview": [
+    "Web Video Presentation is for creators, teachers and presenters who want an explainer video that feels more cinematic than a slide deck. You give it an article or a narration script, and the agent builds a full-screen 16:9 web page where each click reveals the next beat of the narration. You then screen-record it for YouTube, Bilibili, WeChat Channels or Douyin, or present it live. The skill's instructions are written in Chinese; the script keeps the language of your source.",
+    "The agent first writes two files in one pass: a spoken script adapted from your article, and an outline that splits it into chapters and steps with the facts each screen should show. Animation is left out of the outline on purpose and designed chapter by chapter from a set of principles, including rules against generic AI looks like purple gradients and fake illustrations. At one checkpoint you approve the script, outline, visual theme (23 built-in, or a custom one), images and build mode. Chapter 1 is built in full and reviewed before the rest.",
+    "The result is a Vite, React and TypeScript web project that runs on your computer. Optionally, the agent creates one narration clip per step through MiniMax or OpenAI text-to-speech, or another service such as ElevenLabs or the free edge-tts. With audio, an auto mode plays the whole piece hands-free, so a single screen recording gives you a synced video. It will not invent content from a topic alone; it asks for source material."
+  ],
+  "capabilities": [
+    "Rewrites an article into a spoken narration script and a chapter-by-chapter production outline",
+    "Builds a fixed 1920x1080 stage where every click advances one narration beat on its own full screen",
+    "Offers 23 built-in visual themes and can design a new theme for your topic",
+    "Designs each step's animation from the content and self-checks against an anti-AI-look checklist",
+    "Generates per-step voiceover with MiniMax or OpenAI, with ready snippets for ElevenLabs, edge-tts, Azure, Google and macOS say",
+    "Provides an auto-play mode so one screen recording captures picture and voice in sync",
+    "Builds chapters one at a time with your review, in sequence, or in parallel with sub-agents"
+  ],
+  "useCases": [
+    "You wrote a long blog post and want to turn it into a 10-minute YouTube or Bilibili explainer without a video editor.",
+    "You are giving a talk and want visuals that feel like a short film rather than slides.",
+    "You teach an online course and need lesson videos with clean animated diagrams and steady narration.",
+    "You have a product demo script and want a polished, screen-recorded walkthrough."
+  ],
+  "howItWorks": [
+    "Reads your article or script and writes a narration script plus an outline listing chapters, steps and a pool of facts for each screen.",
+    "Reviews both files against checklists, then stops so you can approve the script, outline, theme, images and build mode.",
+    "Sets up a Vite, React and TypeScript project in your chosen theme and builds chapter 1 completely for your review.",
+    "Builds the remaining chapters one by one, in sequence or in parallel, checking each against its craft checklist.",
+    "Asks whether to synthesize audio, then creates one MP3 per step with the text-to-speech service you choose.",
+    "Explains how to record: open the page in auto mode, press Space and capture it with QuickTime, OBS or another screen recorder."
+  ],
+  "requirements": [
+    "Node.js with npm, to build and run the presentation locally",
+    "A screen recorder such as QuickTime, the macOS screen recording toolbar or OBS Studio",
+    "Optional, for voiceover: a MiniMax API key with its mmx-cli tool, or an OpenAI API key; free options such as edge-tts or macOS say can be added instead"
+  ],
+  "examplePrompts": [
+    "Turn this article into a web video presentation I can screen-record for YouTube.",
+    "Here's my narration script for a 5-minute explainer on how vaccines work. Make it a click-through 16:9 video page.",
+    "Make a cinematic web presentation from my product launch notes, then synthesize the voiceover with OpenAI.",
+    "I want a dynamic slide-style video for Bilibili from this blog post, but it shouldn't look like PowerPoint."
+  ],
+  "tags": ["video", "presentation", "screen recording", "explainer", "voiceover"]
+}

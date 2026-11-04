@@ -1,0 +1,50 @@
+{
+  "tagline": "Directs and renders a short film about your topic in one of 66 styles, from watercolor and ukiyo-e to satellite briefings, all drawn in code.",
+  "overview": [
+    "Lemo Opuscar turns your AI agent into a small film studio. You pick a style from the Lemo-Opuscar library of 66, such as Impasto Oil Painting, Watercolor Brush, Ukiyo-e, Chinese Ink Wash, 16-bit Pixel RPG or Satellite Briefing, and give it your own topic. It then writes, animates, scores and mixes a short film. It suits creators, marketers, teachers and anyone who wants a promo, explainer or story film. It works in English or Chinese and can help you choose a style, adapt one into your own, or design one from scratch.",
+    "Nothing comes from a video generation model or stock footage. Every frame is drawn by code in a web page and recorded frame by frame, the music is composed from free sample libraries and synthesis, and narration uses text-to-speech that is checked by transcribing it back. Each style has fixed rules for look, color, motion and sound, while the story is written fresh for your topic. Some styles build explainers from real material such as satellite images, laser scans or CAD files, or cut new films from archive footage.",
+    "You get an MP4 (1920x1080 at 24 fps by default), a poster image, subtitles when there is narration, the written treatment, a credits file listing every third-party asset and its licence, and the source with a one-command rebuild. A film takes the agent roughly 30 to 60 minutes and a fair amount of usage. The styles are tuned for Claude Opus 5.5, and it is not meant for trimming or converting videos you already have."
+  ],
+  "capabilities": [
+    "Makes a narrated, scored short film about your topic in any of 66 styles across 11 families, from painting to 3D.",
+    "Suggests two or three fitting styles and shows the full list when you have not chosen one.",
+    "Builds evidence-style explainers from real material such as satellite imagery, laser scans, CAD files or archive scans.",
+    "Cuts new documentary or newsreel-style films from real archive footage and documents.",
+    "Adapts a library style into your own version, or designs a new style from a description, and saves it for later films.",
+    "Uses your own voice recording, music, photos, logos or fonts when you supply them.",
+    "Checks its own work for loudness, subtitle timing, readable text and black frames before delivery."
+  ],
+  "useCases": [
+    "You want a 45-second watercolor film about your family's coffee farm with a warm narrator for your website.",
+    "You teach geography and want a short satellite-briefing explainer about a river delta for class.",
+    "Your channel needs a recognizable look, so you turn the Ukiyo-e style into a version with your brand colors and reuse it.",
+    "You have a product idea and want an exploded-teardown promo film that shows how its parts fit together."
+  ],
+  "howItWorks": [
+    "It downloads the style library to a folder in your home directory and starts installing its core rendering tools in the background.",
+    "It asks you one round of questions: facts about your topic, any material of your own, the film's language and whether you want a storyboard first.",
+    "It writes a treatment with three possible structures, picks one, and renders style frames to check the look against the style's rules.",
+    "It produces the voice-over, checks it with speech-to-text, composes the score and sound effects, animates the pages and renders every frame in a headless browser.",
+    "It mixes the sound, joins picture and audio with ffmpeg, reviews the result, fixes problems once, and tells you where the finished film is."
+  ],
+  "requirements": [
+    "Node.js 20 or newer, ffmpeg 7 or newer, and Python 3.11 or newer (or uv, which can fetch Python); the agent installs the remaining packages itself.",
+    "Git, and an internet connection to download the library and its packages.",
+    "Several hundred megabytes of disk space for the core tools, and roughly another 0.7 to 1 GB if the film needs voice-over.",
+    "macOS or Linux; on Windows it runs through WSL. A graphics card helps with 3D and shader-heavy styles.",
+    "Claude, ideally Claude Opus 5.5: the styles were tuned for it, and other models may not reproduce them well."
+  ],
+  "examplePrompts": [
+    "Make a 45-second film in the watercolor style about the coffee farm my family runs, with a warm female narrator",
+    "Which film styles are there?",
+    "I want to turn the Ukiyo-e style into my own version with my brand colors",
+    "Make a 40-second LiDAR Survey film about the old quarry behind our town"
+  ],
+  "tags": [
+    "video",
+    "animation",
+    "explainer",
+    "short film",
+    "motion graphics"
+  ]
+}

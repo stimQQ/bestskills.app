@@ -1,0 +1,47 @@
+{
+  "tagline": "Checks whether a stock someone is pushing on you shows the signs of a pump-and-dump or 'pig-butchering' scam, and rates the risk from green to red.",
+  "overview": [
+    "Trap Detector is a scam check for anyone who has been told to buy a stock by a friend, a chat group, a self-styled trading 'teacher' or a post on Xiaohongshu or Douyin. It looks for the marks of a 杀猪盘 ('pig-butchering' scheme), where a stock is hyped to lure buyers before the promoters sell. It is written in Chinese and built around the Chinese stock market and Chinese social platforms. It starts when your message mentions tips like these, or when you ask whether a stock is safe.",
+    "Instead of giving a general opinion, it runs a fixed checklist of eight warning signs: many low-quality accounts recommending the stock at once, copy-paste hype phrases, funnels into paid groups or VIP livestreams, hype that does not match weak financials, a big price run-up before the promotion began, 'stock guru' personas, the same push across several platforms, and fake research reports or rumors. It searches the web for each sign and checks financial, sentiment and price data from its package.",
+    "You get a rating (green safe, yellow caution, orange alert, red highly suspicious), a safety score from 1 to 10, every sign marked as hit, not hit or not enough data, and evidence links. Words in your own message such as 'insider tip' or 'guaranteed profit' make the rating stricter. It is a screening tool built on web searches, not investment advice."
+  ],
+  "capabilities": [
+    "Scans a stock against eight pump-and-dump warning signs and marks each as hit, not hit or not enough data.",
+    "Searches the web for hype phrases, paid group invitations, 'teacher' personas, rumors and company denials.",
+    "Compares online buzz with the company's financials and recent price chart to spot hype without substance.",
+    "Gives a green, yellow, orange or red rating with a 1 to 10 safety score.",
+    "Raises the risk level when your own message mentions tips from friends, groups, teachers or insider news.",
+    "Backs findings with source links and states a clear warning when four or more signs appear."
+  ],
+  "useCases": [
+    "A friend in a WeChat group says a small stock is 'about to double' and you want to know if the pitch looks staged.",
+    "A self-described trading teacher keeps inviting you to a VIP livestream about one particular stock.",
+    "You saw the same stock praised in many Xiaohongshu and Douyin posts this week and wonder whether it is coordinated.",
+    "Before acting on an 'insider tip', you want evidence for and against it rather than a gut feeling."
+  ],
+  "howItWorks": [
+    "It picks up the stock name or code and notes any risky phrases in your message, such as 'a teacher is guiding me'.",
+    "It runs targeted web searches for each warning sign, such as the stock name with 'WeChat group', 'teacher' or 'rumor'.",
+    "It uses the package's data scripts to pull financial figures, online sentiment, price history and money flow for comparison.",
+    "It counts the signs that hit, adjusts for the phrases in your message, and sets the risk level.",
+    "It returns a structured report with the rating, the evidence and links for each sign, and a plain recommendation."
+  ],
+  "requirements": [
+    "Works as part of the full stock-analysis plugin from the same GitHub repository; install the whole package, because the price, financial and sentiment data come from its shared scripts.",
+    "Python 3.10 or newer with the package's dependencies installed (free data libraries such as akshare and yfinance, and the ddgs web search library); no API keys are needed.",
+    "Internet access for the web searches and market data."
+  ],
+  "examplePrompts": [
+    "My friend says stock 002xxx will double next month. Is this a pig-butchering scam?",
+    "A teacher in my stock group keeps pushing this stock. Can you check the risk?",
+    "I saw this stock all over Xiaohongshu and Douyin, is it safe?",
+    "Scan 600519 for pump-and-dump warning signs"
+  ],
+  "tags": [
+    "stocks",
+    "scam detection",
+    "investing",
+    "a-shares",
+    "risk check"
+  ]
+}

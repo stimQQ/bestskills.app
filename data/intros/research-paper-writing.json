@@ -1,0 +1,38 @@
+{
+  "tagline": "Helps you draft and revise machine-learning and computer-vision papers section by section, checking that every claim is backed by your results.",
+  "overview": [
+    "This skill is for students and researchers writing academic papers in machine learning, computer vision or natural language processing, especially papers headed for peer review. It helps draft or revise the Abstract, Introduction, Related Work, Method, Experiments and Conclusion, polish figures and tables, and run a skeptical self-review before submission. The writing advice is adapted from the openly shared research notes of Prof. Peng Sida, organised into a reusable skill by the repository author.",
+    "Instead of polishing sentences one by one, it starts with the paper's story and works down. Each paragraph carries one message stated in its first sentence, terms are defined before they are reused, and each sentence links to the last by cause, contrast, consequence or refinement. After each section the agent does a reverse outline, listing the thesis, every topic sentence and its evidence, and rewrites or cuts any paragraph that does not map back. Separate guides cover each section, such as framing an introduction around a challenge or planning comparison and ablation experiments, backed by a bank of example templates.",
+    "When it rewrites a section you get a short outline, revised paragraphs labelled by role, a self-review checklist, and a claim-evidence map marking each major claim as supported or needing evidence. Claims your results cannot support are weakened or removed. It improves writing and presentation only; it cannot run experiments or produce new results for you."
+  ],
+  "capabilities": [
+    "Drafts or rewrites any paper section, loading a dedicated guide for that section only.",
+    "Tests whether a paragraph flows: one clear message, a first sentence that states it, self-contained terms and linked sentences.",
+    "Runs reverse outlining after each section to find paragraphs that don't support the main claim.",
+    "Builds a claim-evidence map and weakens or removes claims your experiments don't back up.",
+    "Plans experiments around three reviewer questions: beating strong baselines, which parts matter, and how far the method generalises.",
+    "Reviews the full draft as a skeptical reviewer across contribution, clarity, experimental strength, evaluation completeness and method soundness.",
+    "Advises on clean teaser and pipeline figures and readable, minimal tables."
+  ],
+  "useCases": [
+    "Your conference deadline is a week away and your introduction rambles; you want it restructured around a clear challenge and contribution.",
+    "Your abstract claims state-of-the-art results on three benchmarks, and you want every claim checked against your tables.",
+    "Your advisor says the method section reads like patches on a baseline, and you want each module's motivation and advantage made explicit.",
+    "Before submitting, you want a reviewer-style critique that surfaces the questions most likely to get the paper rejected."
+  ],
+  "howItWorks": [
+    "Clarifies the paper's story and main claims before touching sentences, and sketches a mini-outline.",
+    "Loads only the guide for the section being edited, such as Introduction or Experiments, plus relevant examples.",
+    "Rewrites paragraph by paragraph with one message each, then reverse-outlines the section to check every paragraph maps to the thesis.",
+    "Checks each major claim in the Abstract and Introduction against the experimental evidence.",
+    "Returns the outline, revised paragraphs with roles, a self-review checklist and a claim-evidence map, and runs a full adversarial review of the finished draft."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Use the research-paper-writing skill to improve my paper's Introduction.",
+    "Rewrite this abstract and check each claim against my results table.",
+    "Does this paragraph in my Method section flow? Run a reverse outline on it.",
+    "Review my full draft like a skeptical conference reviewer before I submit."
+  ],
+  "tags": ["academic-writing", "research-papers", "machine-learning", "students", "editing"]
+}

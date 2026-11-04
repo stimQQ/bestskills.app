@@ -1,0 +1,40 @@
+{
+  "tagline": "Works out which marketing really drives your sign-ups and revenue, and explains why Google, Meta, GA4 and your CRM never report the same numbers.",
+  "overview": [
+    "A guide for marketers, founders and growth teams trying to answer the hardest question in marketing: which of our efforts actually caused this sale? It covers choosing and reading attribution models, reconciling numbers that disagree across ad platforms, web analytics and your CRM (customer database), and deciding when to use surveys, media mix modeling or holdout experiments. A second track, for people who control their own website code, shows how to track where customers came from yourself. It comes from Corey Haines's Marketing Skills collection.",
+    "Instead of crowning one model as the truth, it treats every model as an opinion and shows where each one misleads. It insists on a single source of truth for the conversion count, never adds up what different platforms claim, and trusts trends that all sources agree on more than exact figures. It gives real weight to a 'How did you hear about us?' question, which catches word of mouth, podcasts and private sharing that tracking cannot see, and it names the usual blind spots: direct traffic, branded search, dark social and AI assistants.",
+    "The result is an attribution readout: the decision it informs, the source of truth, what each tool reports side by side, a first-touch versus last-touch comparison, confidence and gaps, and a budget recommendation. The build track is technical, covering user identification in analytics tools like PostHog and passing visitor IDs through booking tools such as SavvyCal or Calendly, so that half suits someone comfortable editing site code."
+  ],
+  "capabilities": [
+    "Explains first-touch, last-touch, linear, time-decay, position-based and data-driven models, and how each one distorts credit.",
+    "Reconciles conflicting conversion counts from ad platforms, GA4, your CRM and customer surveys into one honest allocation.",
+    "Recommends multi-touch tracking, media mix modeling or incrementality tests based on budget, sales cycle and number of channels.",
+    "Designs a 'How did you hear about us?' question and shows how to weigh its answers without over-crediting any channel.",
+    "Gives separate default approaches for long-cycle B2B software and short-cycle ecommerce brands.",
+    "Plans first-party tracking that links anonymous visits to sign-ups, bookings or purchases, including ones on third-party checkout or booking pages."
+  ],
+  "useCases": [
+    "Meta claims 40 conversions, Google 50, GA4 60 and your CRM shows 35, and you need one defensible number for the board.",
+    "Most of your sign-ups show up as 'direct' and you suspect your podcast appearances and newsletter mentions are being undercounted.",
+    "You are setting next quarter's ad budget and want to know which channel deserves a holdout test before you cut it.",
+    "Demo calls are booked on Calendly and you want each booking traced back to the campaign that brought the visitor."
+  ],
+  "howItWorks": [
+    "Reads your product marketing notes if present, then works out whether you need help interpreting existing numbers or building your own tracking.",
+    "For interpretation, picks one system as the source of truth and lines up each tool's claims next to it, removing double counting.",
+    "Compares models side by side, checks blind spots like direct and branded search, and uses survey answers or experiments as tiebreakers.",
+    "For the build track, walks through identifying users at conversion, passing anonymous IDs to third-party tools, and guardrails that stop personal data leaking.",
+    "Writes an attribution readout with a recommendation and confidence levels, and points to setup guides for tools such as PostHog, GA4, HubSpot and Segment."
+  ],
+  "requirements": [
+    "Your marketing numbers to work from: exports or screenshots from your ad platforms, web analytics and CRM, or those tools connected to your agent",
+    "For the build track only: access to your website's code and an analytics tool that can identify users, such as PostHog, Segment, Amplitude or GA4"
+  ],
+  "examplePrompts": [
+    "Google Ads and GA4 report completely different conversion numbers. Which one should I trust?",
+    "Should we use first-touch or last-touch attribution for our B2B SaaS?",
+    "Help me add a 'how did you hear about us' question and use the answers properly.",
+    "Stitch our Calendly bookings back to their marketing source in PostHog."
+  ],
+  "tags": ["attribution", "marketing analytics", "ga4", "conversion tracking", "budgeting"]
+}

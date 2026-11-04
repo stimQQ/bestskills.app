@@ -1,0 +1,44 @@
+{
+  "tagline": "Screens database search results for a systematic review with two independent AI reviewers, a tie-breaker and PRISMA-ready counts.",
+  "overview": [
+    "Sr Screener is for researchers, graduate students and review teams running a systematic, scoping or rapid review. It handles only the study-selection step: deciding which records from your database search stay in and which are excluded, and why. It turns your proposal or PROSPERO protocol into fixed eligibility rules, screens titles and abstracts, then full texts, and reports the result. It reads exports from EndNote or Zotero (RIS), PubMed (.nbib), Web of Science and CSV files, and removes duplicates first.",
+    "Instead of one AI pass over a list, it copies how careful human teams screen. Two AI reviewers, one acting as a content expert and one as a methodologist, judge every record without seeing each other's answers, and a third reviewer settles disagreements. Each exclusion gets exactly one reason code, checked in a fixed order. A failed call never turns into a silent exclude; the record stays pending. Before the full run you pilot it against labels made by your own team, and a sample of joint exclusions is rechecked by a senior reviewer.",
+    "You end up with an Excel screening log, RIS files grouped by decision to import back into EndNote or Zotero, PRISMA 2020 flow numbers with a diagram, agreement statistics (kappa and PABAK) and a draft methods paragraph that discloses the AI use. It is decision support: people are expected to check every advanced record and sign off. Large runs mean hundreds of agent calls, so it shows a cost estimate and waits for your approval."
+  ],
+  "capabilities": [
+    "Turns a proposal or PROSPERO protocol into confirmed eligibility rules and ordered exclusion codes before any record is read.",
+    "Parses RIS, PubMed .nbib, Web of Science and CSV exports, removes duplicates and splits records into batches.",
+    "Screens every record with two blinded AI reviewers and sends include-versus-exclude conflicts to a third reviewer.",
+    "Pilots against your team's own labels and checks that known eligible seed studies are found and kept.",
+    "Matches your PDFs to advanced records for full-text screening, giving one exclusion reason with its page.",
+    "Builds an Excel log, RIS groups, PRISMA 2020 counts, kappa and PABAK agreement figures and a methods draft.",
+    "Resumes interrupted runs by scheduling only missing decisions, and audits exclusions made by people or other tools."
+  ],
+  "useCases": [
+    "Your database search returned 6,000 records and your team needs a title and abstract screen you can defend in the methods section.",
+    "You already screened in Rayyan or Covidence and want an independent third opinion on the conflicts between your two human reviewers.",
+    "Your supervisor asks you to double-check the 400 studies you excluded, in case some should have gone on to full-text review.",
+    "You have a handful of abstracts pasted from PubMed and want a quick read on which ones fit your inclusion criteria.",
+    "Screening is finished and you need the PRISMA flow numbers and a methods paragraph for the manuscript."
+  ],
+  "howItWorks": [
+    "It interviews you about your proposal or protocol and writes a screening protocol and settings file, which you must confirm before anything is screened.",
+    "Python scripts parse your database exports, remove duplicates, count records for the PRISMA flow and split them into batches of about 50.",
+    "A pilot runs on a sample plus your seed studies; your team labels the same records, and the full run is blocked until the AI has missed none of the records your team kept.",
+    "After you approve the cost estimate, two reviewer subagents screen each batch independently and a third settles conflicts; if a run stops, only the missing work is scheduled again.",
+    "A senior reviewer rechecks a sample of joint exclusions and near-misses, then scripts build the Excel log, RIS files, PRISMA counts and methods draft."
+  ],
+  "requirements": [
+    "Python 3.9 or newer to run the record-processing scripts (standard library only).",
+    "Optional: the openpyxl Python package, to get an Excel screening log instead of CSV files.",
+    "An agent that can run subagents, such as Claude Code with the academic-research-skills plugin, for two-reviewer screening; in a plain chat only the small single-reviewer quick mode is available.",
+    "Your search results exported from the databases (RIS, .nbib, Web of Science or CSV) and, for full-text screening, the PDFs."
+  ],
+  "examplePrompts": [
+    "Turn my proposal.docx into a screening protocol for title and abstract screening.",
+    "Screen the RIS exports in my EndNote_Import folder against screening_protocol.md, starting with a pilot.",
+    "Is this abstract eligible for my review? [pasted abstract]",
+    "Give me the PRISMA numbers and the methods paragraph for the finished screening."
+  ],
+  "tags": ["systematic review", "screening", "prisma", "research", "academic"]
+}

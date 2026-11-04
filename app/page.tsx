@@ -1,20 +1,20 @@
 import { CategoryCard } from '@/components/CategoryCard';
 import { SkillCard } from '@/components/SkillCard';
-import { getAllCategories, getFeaturedSkills, getAllSkills, getSkillCount } from '@/lib/skills';
+import { getAllCategories, getAllSkills, getCatalogStats, toSummary } from '@/lib/skills';
 import { categories } from '@/data/categories';
 import Link from 'next/link';
 
 export default async function HomePage() {
   const allCategories = await getAllCategories();
-  const featuredSkills = await getFeaturedSkills();
   const allSkills = await getAllSkills();
-  const skillCount = await getSkillCount();
+  const { totalSkills: skillCount, totalRepos, minStars } = getCatalogStats();
 
-  // Group skills by category
-  const skillsByCategory = categories.map((cat) => ({
-    category: cat,
-    skills: allSkills.filter((s) => s.category === cat.id),
-  }));
+  // Top skills per category (allSkills is already sorted by stars)
+  const TOP_PER_CATEGORY = 6;
+  const skillsByCategory = categories.map((cat) => {
+    const inCategory = allSkills.filter((s) => s.category === cat.id);
+    return { category: cat, total: inCategory.length, skills: inCategory.slice(0, TOP_PER_CATEGORY) };
+  });
 
   return (
     <div className="min-h-screen tech-bg">
@@ -22,10 +22,10 @@ export default async function HomePage() {
       <section className="hero-bg relative py-24 px-4 sm:px-6 lg:px-8 border-b border-[#27272a] overflow-hidden">
         <div className="relative z-10 mx-auto max-w-3xl text-center">
           <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-white">
-            Curated Agent Skills
+            AI Skills for Creators
           </h1>
           <p className="mt-6 text-xl text-[#a1a1aa]">
-            Hand-picked collection of {skillCount} high-quality SKILL.md files for Claude, Cursor, Codex, and other AI agents.
+            {skillCount.toLocaleString('en-US')} hand-reviewed skills for writing, design, video, social media and everyday work, picked from {totalRepos.toLocaleString('en-US')} GitHub repositories with {minStars}+ stars. Each one is explained in plain language, with install commands for Claude, Codex, Cursor and other AI agents.
           </p>
 
           {/* Supported Platforms */}
@@ -77,15 +77,15 @@ export default async function HomePage() {
                 <span className="text-xl font-bold text-white">1</span>
               </div>
               <h3 className="text-lg font-medium text-white mb-2">Browse</h3>
-              <p className="text-sm text-[#a1a1aa]">Explore our curated collection of Skills for your workflow</p>
+              <p className="text-sm text-[#a1a1aa]">Find a skill by category, ranked by GitHub stars</p>
             </div>
 
             <div className="text-center">
               <div className="w-12 h-12 mx-auto mb-4 rounded-full bg-gradient-to-br from-blue-500/20 to-purple-500/20 border border-blue-500/30 flex items-center justify-center">
                 <span className="text-xl font-bold text-white">2</span>
               </div>
-              <h3 className="text-lg font-medium text-white mb-2">Download</h3>
-              <p className="text-sm text-[#a1a1aa]">Download the ZIP file containing all skill files</p>
+              <h3 className="text-lg font-medium text-white mb-2">Read</h3>
+              <p className="text-sm text-[#a1a1aa]">See what it does, when to use it and what you need</p>
             </div>
 
             <div className="text-center">
@@ -93,7 +93,7 @@ export default async function HomePage() {
                 <span className="text-xl font-bold text-white">3</span>
               </div>
               <h3 className="text-lg font-medium text-white mb-2">Install</h3>
-              <p className="text-sm text-[#a1a1aa]">Add to Claude Code, claude.ai, or your API integration</p>
+              <p className="text-sm text-[#a1a1aa]">Copy one command to install it from the author&apos;s GitHub</p>
             </div>
 
             <div className="text-center">
@@ -101,7 +101,7 @@ export default async function HomePage() {
                 <span className="text-xl font-bold text-white">4</span>
               </div>
               <h3 className="text-lg font-medium text-white mb-2">Use</h3>
-              <p className="text-sm text-[#a1a1aa]">Invoke with /{'{skill}'} or mention it in your prompts</p>
+              <p className="text-sm text-[#a1a1aa]">Ask your AI agent in plain language and it applies the skill</p>
             </div>
           </div>
 
@@ -138,30 +138,32 @@ export default async function HomePage() {
       <section id="skills" className="relative py-16 px-4 sm:px-6 lg:px-8 border-t border-[#27272a]">
         <div className="relative z-10 mx-auto max-w-6xl">
           <div className="mb-10">
-            <h2 className="text-3xl font-semibold text-white">All Skills</h2>
-            <p className="mt-2 text-base text-[#71717a]">{skillCount} curated skills with tutorials</p>
+            <h2 className="text-3xl font-semibold text-white">Top Skills by Category</h2>
+            <p className="mt-2 text-base text-[#71717a]">
+              The most-starred skills in each category. Open a category to search all {skillCount.toLocaleString('en-US')}.
+            </p>
           </div>
 
-          {skillsByCategory.map(({ category, skills }) => (
+          {skillsByCategory.map(({ category, skills, total }) => (
             skills.length > 0 && (
               <div key={category.id} className="mb-12">
                 <div className="flex items-center justify-between mb-6">
                   <div className="flex items-center gap-3">
                     <span className="text-2xl">{category.icon}</span>
                     <h3 className="text-xl font-medium text-white">{category.name}</h3>
-                    <span className="text-base text-[#71717a]">({skills.length})</span>
+                    <span className="text-base text-[#71717a]">({total})</span>
                   </div>
                   <Link
                     href={`/category/${category.id}`}
                     className="text-base text-[#a1a1aa] hover:text-white transition-colors"
                   >
-                    View all →
+                    View all {total} →
                   </Link>
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
                   {skills.map((skill) => (
-                    <SkillCard key={skill.id} skill={skill} />
+                    <SkillCard key={skill.id} skill={toSummary(skill)} />
                   ))}
                 </div>
               </div>

@@ -1,0 +1,43 @@
+{
+  "tagline": "Rewrites AI-sounding text so it reads like a person wrote it, keeping every fact and matching your own voice from a sample.",
+  "overview": [
+    "Humanizer is an editing skill for text that sounds machine-written: blog posts, emails, announcements, documentation or replies drafted with AI help. It rewrites the prose so it reads like a person wrote it, without changing what it says. It is built on Wikipedia's 'Signs of AI writing', the guide Wikipedia editors use to spot AI-generated text, and works in Claude Code, Codex and other agents that support skills. Writers, marketers and anyone who edits AI drafts are the main audience.",
+    "The skill gives the AI a checklist of 26 patterns in six families: staging instead of stating (such as 'It's not just X, it's Y' or 'Let that sink in'), rhythm by rule (forced groups of three, dashes everywhere), inflated claims and vague authority, decorative formatting, chatbot leftovers, and replies that re-explain what the reader already knows. Patterns are ranked by strength, so weak signs only count when several appear together. It may not add any fact, name, number or quote; if a sentence needs a missing detail, it asks you. Give it a sample of your writing and it matches your sentence length, word choice and punctuation.",
+    "For pasted text you see a first draft, a short list of remaining tells and the final rewrite. Point it at a file and it changes only the prose, leaving code, links and data alone. The authors say getting past AI detectors is not the goal, and detectors still flag most of its output."
+  ],
+  "capabilities": [
+    "Finds and fixes 26 AI writing patterns, strongest first, from 'not X but Y' contrasts to chatbot sign-offs.",
+    "Matches your voice from a writing sample, including sentence length, word choice and dash habits.",
+    "Keeps every supported claim and does not invent names, numbers, dates, quotes or citations.",
+    "Removes em dashes from the final text unless your own sample uses them.",
+    "Edits files directly, changing only prose and leaving code blocks, commands, paths and links untouched.",
+    "Keeps technical and reference text neutral, and keeps opinions and asides in personal writing.",
+    "Leaves quotations, titles and text written before late 2022 alone."
+  ],
+  "useCases": [
+    "You drafted a product launch post with AI and it is full of 'pivotal moment' language and dramatic one-line closers.",
+    "You write a newsletter and want the AI-assisted sections to sound like the rest of your writing.",
+    "Your team's help docs read like a chatbot answer and you want them plain and direct.",
+    "Your AI-drafted reply to a colleague re-explains everything they already know before getting to the point."
+  ],
+  "howItWorks": [
+    "You paste text or name a file, and can include a sample of your own writing for voice matching.",
+    "The agent reads the whole text and marks every AI pattern it finds, strongest first, in sentences and in paragraph shape.",
+    "It drafts a rewrite that keeps all supported claims, restructuring where needed.",
+    "It checks the draft for added or dropped facts and searches again for the tells that most often survive, such as contrasts, closers and dashes.",
+    "It writes the final version with varied sentence length and returns the draft, remaining issues and final text, or only the final text for a file."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "/humanizer Please humanize this text so it sounds less like ChatGPT",
+    "Here's a sample of my writing. Now rewrite this AI draft so it sounds like me.",
+    "Humanize the prose in docs/launch-post.md",
+    "Remove the AI tells from this LinkedIn post"
+  ],
+  "tags": [
+    "writing",
+    "editing",
+    "ai writing",
+    "humanize"
+  ]
+}

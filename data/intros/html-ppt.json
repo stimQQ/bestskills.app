@@ -1,0 +1,40 @@
+{
+  "tagline": "Builds keyboard-driven HTML slide decks from 36 themes, 15 ready-made deck templates and 36 layouts, with a presenter view for speaker scripts.",
+  "overview": [
+    "HTML PPT Studio is a template library your AI agent uses to build slide decks as plain web pages: pitch decks, product launches, tech talks, weekly reports, course modules and 3:4 image posts for Xiaohongshu (RedNote), the Chinese social platform. It suits anyone who presents often and wants a tasteful deck without design software. Parts of its instructions and several templates are in Chinese, and it handles both Chinese and English decks.",
+    "Rather than inventing a design each time, the agent assembles decks from existing parts: 36 colour themes, 36 single-page layouts (five of them built for real photos and screenshots), 15 complete deck templates, 27 entry animations and 20 canvas effects such as confetti or a moving knowledge graph. Before writing, it confirms your content and audience, recommends two or three fitting themes and suggests a starting template. Colours come from shared design tokens, so switching theme restyles the whole deck.",
+    "The finished deck opens in any browser and runs from the keyboard, or with swipes on a phone. Pressing S opens a presenter window showing the current slide, the next slide, your speaker script and a timer, and for talks the agent writes 150 to 300 words of conversational script per slide. You can add a logo once for every page and render slides to PNG images with headless Chrome on a Mac."
+  ],
+  "capabilities": [
+    "Offers 36 themes, from minimal white and corporate clean to cyberpunk neon and a Xiaohongshu style, switchable with the T key.",
+    "Starts decks from 15 full templates, including pitch deck, product launch, tech sharing, weekly report and course module.",
+    "Writes speaker scripts into hidden notes and shows them in a presenter window with a next-slide preview and timer.",
+    "Adds CSS entry animations and canvas effects such as particles, fireworks or a force-directed knowledge graph.",
+    "Places photos, screenshots, galleries and before-and-after comparisons in frames that keep the layout intact.",
+    "Adds your logo to every slide from a single setting, including on printed or PDF pages.",
+    "Exports slides as PNG images with a headless Chrome script."
+  ],
+  "useCases": [
+    "You are giving a technical talk to your team next week and want slides plus a word-for-word script to glance at.",
+    "You need a clean weekly report deck you can reuse with fresh numbers every Monday.",
+    "You want to turn your notes into a multi-image Xiaohongshu post with a consistent look.",
+    "You are launching a product and want a deck with some motion without learning animation software."
+  ],
+  "howItWorks": [
+    "The agent asks about your content, audience and slide count, and recommends a theme and starting template.",
+    "It scaffolds a new deck folder with a bundled script that sets every file path correctly.",
+    "It copies the closest layouts from the template library and replaces the demo content with yours.",
+    "It adds animations, images, a logo and speaker notes where they help, keeping presenter-only text off the slides.",
+    "You open the deck in a browser to present, or the agent renders the slides to PNG images with headless Chrome."
+  ],
+  "requirements": [
+    "Google Chrome on macOS, only for exporting slides as PNG images (the render script looks for Chrome in its standard Mac location)"
+  ],
+  "examplePrompts": [
+    "Make a 12-slide tech sharing deck about our move to Kubernetes, with speaker notes.",
+    "Create an investor pitch deck with a clean corporate theme.",
+    "Turn these notes into a 6-page Xiaohongshu image post.",
+    "Build slides for my weekly report and export each slide as a PNG."
+  ],
+  "tags": ["slides", "presentations", "html", "xiaohongshu", "speaker notes"]
+}

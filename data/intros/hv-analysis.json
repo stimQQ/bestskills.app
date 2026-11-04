@@ -1,0 +1,42 @@
+{
+  "tagline": "Researches a product, company, concept or person along two axes, its full history and today's rivals, and delivers a long, sourced PDF report.",
+  "overview": [
+    "A deep-research method for when you want to properly understand something: a product, a company, a technology, an idea or a public figure. It was created by the Chinese AI writer Khazix (数字生命卡兹克), and its instructions and report template are in Chinese. Give it a name, such as a startup or a new AI tool, and instead of a quick definition you get a long, readable research report. It suits analysts, students, writers gathering background material and anyone doing competitor research.",
+    "The method has two axes. The vertical axis tells the subject's story from birth to today: origins, founders, key decisions and the reasons behind them, turning points and phases. The horizontal axis compares it with current competitors, including real user opinions and its place in the market, and explains the gap when there are no direct rivals. A final section crosses the two, tracing today's strengths and weaknesses back to past decisions and sketching likely, worst-case and best-case futures. The agent must search the web, favour first-hand sources, and label single-source, disputed or missing facts instead of guessing.",
+    "By default you get a Markdown draft plus a designed A4 PDF with a cover page, coloured headings, styled tables, page headers and a source list. HTML output or saving the Markdown to an Obsidian vault is also supported. A full report is long, roughly 10,000 to 30,000 Chinese characters, but you can ask for a shorter one. The quality depends on what the agent's search tools can find."
+  ],
+  "capabilities": [
+    "Tells a subject's history as a story with causes and turning points, not a dry timeline.",
+    "Identifies competitors and compares approach, business model, audience, pricing and real user feedback.",
+    "Handles subjects with no direct competitors by explaining why and where future rivals might appear.",
+    "Links history to today's position and writes three future scenarios: most likely, most dangerous and most optimistic.",
+    "Labels facts as single-source, disputed or missing rather than inventing details.",
+    "Converts the finished report into a styled PDF or a responsive HTML page with a bundled script.",
+    "Shifts its focus depending on whether you are studying a product, a company, a concept or a person."
+  ],
+  "useCases": [
+    "You keep hearing about a new AI coding tool and want to know where it came from, who it competes with and whether it will last.",
+    "Your manager asks for a competitor analysis of three rival apps before next week's planning meeting.",
+    "You are writing a long article about a company and need well-sourced background on its founders, funding and strategy shifts.",
+    "You are new to a field and want one thorough document explaining how an idea developed and how the competing approaches compare."
+  ],
+  "howItWorks": [
+    "Confirms the subject, its type, and your preferred format and length, skipping questions if your request is already clear.",
+    "Searches the web, splitting the work among helper agents when the tool supports it: one for history, one for competitors, and one for community discussion on complex subjects.",
+    "Checks whether the story and competitor list are complete, records source links and dates, and searches again to fill gaps.",
+    "Writes the history, the competitor comparison and the cross-axis insights in a readable, opinionated style, followed by a source list.",
+    "Runs a bundled Python script to turn the Markdown into a designed PDF or HTML file, then opens the result to check titles, Chinese text and tables."
+  ],
+  "requirements": [
+    "An agent with web search and page-reading tools, because the method depends on live research",
+    "Python 3 with the markdown package, for HTML or PDF output",
+    "For PDF output, the WeasyPrint Python package and the Pango text-layout library it relies on"
+  ],
+  "examplePrompts": [
+    "Do a horizontal-vertical analysis of Cursor, the AI code editor.",
+    "Research Notion as a company for me: its history and how it compares with its competitors.",
+    "Help me really understand RAG: where the idea came from and how the competing approaches differ.",
+    "Make a competitor analysis of Perplexity and deliver it as a PDF."
+  ],
+  "tags": ["research", "competitor analysis", "reports", "pdf", "chinese"]
+}

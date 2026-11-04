@@ -1,0 +1,40 @@
+{
+  "tagline": "Renders the finished landscape video with KrillinAI: the original with bilingual subtitles on screen, or the dubbed version with translated subtitles.",
+  "overview": [
+    "This skill covers the final rendering step of KrillinAI, the open-source video translation toolkit that is now part of OpenCreator, for landscape (widescreen) videos. Once subtitles, and optionally a dubbed voice track, exist, the agent runs the KrillinAI command-line tool to combine everything into one finished MP4 with the subtitles drawn onto the picture. It is for creators who translate horizontal videos such as talks, tutorials and vlogs and want a single file they can upload.",
+    "The skill gives the agent two ready recipes. The default pairs the original video with the bilingual subtitle file, so both languages appear on screen. The dubbed variant pairs the dubbed video with target-language subtitles only. You can also swap in a different audio track or change the subtitle look with a small style file. The agent takes its inputs from the job's manifest instead of guessing filenames, then checks that the output has both picture and sound and pulls a still frame to confirm where the subtitles sit.",
+    "You get horizontal_bilingual.mp4 or horizontal_dubbed.mp4 in the job folder. This step does not create subtitles or voices; it expects them from the earlier subtitle and dubbing stages, along with the original video those stages downloaded or used. It produces landscape output only, so a portrait version for short-video apps needs a separate render."
+  ],
+  "capabilities": [
+    "Puts bilingual subtitles onto the original video to make a widescreen subtitled version.",
+    "Combines a dubbed video with target-language subtitles for a fully localized version.",
+    "Swaps in a replacement audio track when you have a separate voice or music mix.",
+    "Applies a custom subtitle style from a JSON file on top of the default style.",
+    "Finds the right input files from the job's manifest instead of guessing names.",
+    "Verifies the output has video and audio streams and extracts a preview frame to check subtitle placement."
+  ],
+  "useCases": [
+    "You have English and Chinese subtitles for a YouTube talk and want one widescreen MP4 with both languages on screen.",
+    "You finished a Chinese dub of a tutorial and want the final version with Chinese subtitles under the new voice.",
+    "Your subtitles came out too small or too low, and you want to re-render with a different style without redoing the translation."
+  ],
+  "howItWorks": [
+    "The agent locates the KrillinAI CLI and the job folder that holds the krillinai_manifest.json file from earlier stages.",
+    "It picks the variant: the original video with bilingual_srt.srt, or video_with_tts.mp4 with target_language_srt.srt and the dubbed option.",
+    "It runs the render-horizontal command, adding a replacement audio file or subtitle style file if you asked for one.",
+    "KrillinAI writes horizontal_bilingual.mp4 or horizontal_dubbed.mp4 and records it in the manifest.",
+    "The agent confirms the tool reported success, checks the file has picture and sound, and grabs a preview frame to check the subtitles."
+  ],
+  "requirements": [
+    "The KrillinAI CLI with its config.toml file in place: a prebuilt archive for macOS, Windows or Linux from the OpenCreator GitHub releases, or built from the OpenCreator source code with Node.js, pnpm and Go",
+    "ffmpeg and ffprobe installed on your computer",
+    "A source or dubbed video and an SRT subtitle file, normally produced by KrillinAI's subtitle and dubbing stages"
+  ],
+  "examplePrompts": [
+    "Render a landscape video of origin_video.mp4 with the bilingual subtitles on screen.",
+    "Make the final horizontal dubbed video from video_with_tts.mp4 and the Chinese subtitles.",
+    "Re-render the horizontal version with larger subtitles using my style file.",
+    "Use KrillinAI to export a widescreen MP4 from the task folder tasks/demo."
+  ],
+  "tags": ["video-rendering", "subtitles", "dubbing", "landscape-video"]
+}

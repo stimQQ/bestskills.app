@@ -1,0 +1,37 @@
+{
+  "tagline": "Writes or rewrites homepage, landing and pricing page copy that sounds human, keeps your voice and only makes claims you can back up.",
+  "overview": [
+    "A conversion copywriting guide for anyone who has to put words on a web page: founders, marketers, freelancers and small business owners working on a homepage, landing page, pricing page, feature page or about page. It can draft new copy from a short brief, rescue a draft that has the right idea but weak execution, or fix a single headline or paragraph. It comes from Corey Haines's Marketing Skills collection.",
+    "What sets it apart is that it diagnoses before it writes. It first decides whether you gave it a blank brief, a draft with a real voice, or a small edit, and that decision limits how much it may change, so your words and angle survive. Every line then has to pass three questions: can the reader picture it, can it be proven true or false, and could a competitor say exactly the same thing? It also bans common AI tells, such as 'it's not X, it's Y' reveals, 'no X, no Y, no Z' lists and stock openers.",
+    "You get page copy organized by section, with short notes on why each choice was made and two or three alternatives for headlines and calls to action. Where proof is missing it leaves a marked gap like [NEED: differentiator] instead of inventing a statistic or testimonial, and when you ask for a claim it cannot support, it tells you what evidence would make the claim safe. It writes the words; it does not design or publish the page."
+  ],
+  "capabilities": [
+    "Writes full page copy section by section: headline, subheadline, call to action, benefits, how it works, objections and closing.",
+    "Diagnoses your input as a blank brief, a draft with a real voice, or a point edit, and changes only what that calls for.",
+    "Matches a writing sample you provide, including sentence length, punctuation habits and the words you favor.",
+    "Removes AI-sounding patterns such as contrast reveals, negation lists, colon reveals and em dashes in short copy.",
+    "Flags missing proof with [NEED: ...] markers instead of inventing numbers, customers or testimonials.",
+    "Offers two or three headline and button options with a one-line rationale each, plus a page title and meta description when useful."
+  ],
+  "useCases": [
+    "You are launching next week with only a one-line product description and need a full landing page draft to react to.",
+    "Your homepage reads like generic AI text and you want it rewritten without losing the founder's blunt, casual tone.",
+    "Only the pricing page headline is weak, and you want that one line fixed while the rest stays untouched.",
+    "A client wants to say 'the fastest tool on the market' and you need to know what evidence would let you say it."
+  ],
+  "howItWorks": [
+    "Reads your product marketing notes file if you keep one, then asks only for what is missing: page type, main action, audience, product and traffic source.",
+    "States in one line which situation it is in (blank brief, real voice or point edit) and the evidence for that call.",
+    "Breaks the page into units, drafts two or three candidates for each, keeps the best and runs it through the three-question test.",
+    "Checks the whole draft against its list of AI tells, rereads every long sentence, and marks missing proof with [NEED: ...].",
+    "Delivers the copy by section with annotations and alternatives, or, for a point edit, only the changed lines with a reason for each."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Write landing page copy for my meal-planning app for busy parents.",
+    "This homepage sounds like AI wrote it. Make it sound human but keep my voice.",
+    "Give me better headline options for our pricing page.",
+    "Tighten this hero section and suggest a stronger call to action."
+  ],
+  "tags": ["copywriting", "landing pages", "web copy", "conversion", "marketing"]
+}

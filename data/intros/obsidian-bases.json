@@ -1,0 +1,41 @@
+{
+  "tagline": "Builds database-style table, card, list and map views of your Obsidian notes, with filters, formulas and totals written in valid Bases syntax.",
+  "overview": [
+    "Bases is an Obsidian feature that turns ordinary notes into something like a spreadsheet: a .base file describes which notes to include and how to show them, as a table, a gallery of cards, a list or a map. This skill teaches your AI agent to write those .base files for you. It is aimed at Obsidian users who track books, tasks, projects, recipes or daily notes and want an organized overview without learning the configuration language themselves.",
+    "A .base file is written in YAML, a strict text format where a missing quote or stray colon breaks the whole view. The skill gives the agent the full structure (global and per-view filters, formulas, display names, summaries, grouping), the built-in file properties such as created date, folder and backlinks, and a reference of functions for dates, text, numbers and lists. It also spells out the mistakes that commonly break Bases, like doing math directly on the gap between two dates or using a formula that was never defined.",
+    "The result is a .base file you can open in Obsidian or embed inside a note, with several views of the same notes if you want them. Views can only sort and filter by the properties and tags your notes already have, so tidy note properties make for better views. Map views also need location properties and the Maps community plugin."
+  ],
+  "capabilities": [
+    "Writes filters that pick notes by tag, folder, property value, links or file name pattern, combined with and, or and not.",
+    "Creates formula columns such as days until a due date, estimated reading time or a status label.",
+    "Sets up table, cards, list and map views, each with its own filters, column order, grouping and row limit.",
+    "Adds summary rows like sum, average, median, earliest or latest date, and count of checked items.",
+    "Gives columns friendly display names and embeds a base, or one of its views, inside a note.",
+    "Checks quoting and formula references so the file opens without YAML errors."
+  ],
+  "useCases": [
+    "You keep a note for every book you read and want a card gallery of your library plus a table of what is still on your to-read list.",
+    "You track tasks as notes with status and due-date properties and want an Active Tasks table grouped by status showing how many days are left.",
+    "You write daily notes and want an index of the last 30 days showing the weekday and roughly how much you wrote each day.",
+    "You manage client projects in Obsidian and want a dashboard table embedded in your home note."
+  ],
+  "howItWorks": [
+    "The skill activates when you mention Bases, .base files, table or card views, or filters and formulas in Obsidian.",
+    "The agent creates a .base file and sets filters that decide which notes belong, for example everything tagged book or everything in a Daily Notes folder.",
+    "It adds any formulas you need, using the bundled function reference, and handles date differences the way Bases requires.",
+    "It defines one or more views with the columns to show, grouping, limits and summary rows.",
+    "It checks the YAML for quoting mistakes and undefined formulas, then asks you to open the file in Obsidian to confirm the view renders."
+  ],
+  "requirements": [
+    "A recent version of the Obsidian app that includes the Bases feature",
+    "Notes that carry properties (such as status, author or due date) for the views to sort and filter",
+    "The Maps community plugin, only if you want map views"
+  ],
+  "examplePrompts": [
+    "Make an Obsidian base that shows all my notes tagged book as cards, with a separate table for books I haven't read yet.",
+    "Create a task tracker .base file grouped by status with a column for days until due.",
+    "Build a base of my Daily Notes folder showing the day of the week for each note, newest 30 only.",
+    "My .base file shows a YAML error. Can you find and fix the problem?"
+  ],
+  "tags": ["obsidian", "databases", "productivity", "notes"]
+}

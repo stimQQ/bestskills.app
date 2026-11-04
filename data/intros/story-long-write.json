@@ -1,0 +1,43 @@
+{
+  "tagline": "Plans and writes long Chinese web novels from premise to finished chapters, with file-based tracking that keeps plot and characters consistent.",
+  "overview": [
+    "The main long-form writing skill of the Oh Story package, built for serialised Chinese web novels on platforms such as Qidian, Fanqie and Jinjiang. It works as a writing coach and co-writer: it can simply discuss structure, open a new book step by step, produce volume and chapter outlines, write a named chapter, keep up a daily update of two or three chapters, or revise a chapter that is not working. It suits novelists who want to stay in charge of the story while the agent handles drafting and bookkeeping.",
+    "What sets it apart from asking an AI to \"write chapter 21\" is that the whole book lives in files: settings, character cards, outlines, chapters and a tracking record of each character's situation, open foreshadowing, promises for the next chapter, and separate timelines for the hidden truth and what readers know. Before each chapter it reads only what that chapter needs. Afterwards it confirms every outlined plot point made it in, and scripts test word count, punctuation, common AI-sounding patterns and repetitive text before the tracking is updated. It also carries reference cards for more than 30 genres and guides to hooks, payoff scenes, reversals, romance and suspense.",
+    "It is strict about scope: asking for an outline never quietly turns into writing chapters, and one round writes at most three chapters. Major new plot events or reveals are raised with you rather than slipped in, and reports describe what happened in story terms, not technical ones. It writes in Chinese and works best after the package's setup step has installed its helper agents and writing guards in your project."
+  ],
+  "capabilities": [
+    "Opens a new book in stages: premise and genre, settings and characters, volume outline, then the first ten chapter outlines.",
+    "Writes chapter outlines with a target emotion, the hero's key choice, plot points and opening and closing hooks.",
+    "Drafts a named chapter or a daily batch of two or three chapters, never more than three per round.",
+    "Confirms each chapter covers every outlined plot point, then scans word count, punctuation and AI-style phrasing with bundled scripts.",
+    "Updates a tracking record of character states, foreshadowing, timelines and next-chapter promises after every chapter.",
+    "Revises or rewrites chapters you are unhappy with, diagnosing problems from how readers reacted.",
+    "Remembers your writing habits and preferences when you explicitly ask it to."
+  ],
+  "useCases": [
+    "You have a premise for an urban cultivation novel and want it turned into settings, a first volume outline and ten chapter outlines before any writing.",
+    "You publish daily on Fanqie and want two new chapters each evening that pick up exactly where the last one ended.",
+    "Chapter 34 feels flat and readers say the payoff came too fast, so you want a diagnosis and a rewrite.",
+    "You only want to brainstorm the structure of volume two, without the agent starting to write chapters."
+  ],
+  "howItWorks": [
+    "Works out what you are asking for, such as structure talk, outlines, a named chapter, a daily update or a revision, and stops at that scope.",
+    "Reads the method guides required for that stage, plus your book's style file, the current outline and the tracking summary relevant to the chapter.",
+    "Runs a Python script that assembles a focused brief for the chapter, then writes it itself or hands it to a dedicated writer helper agent if one is installed.",
+    "Runs a chapter check that tidies punctuation and scans for AI-style patterns, repetition, copied outline text and word count, then fixes anything that must change.",
+    "Commits the chapter to the tracking record with a script that regenerates the context card, foreshadowing list, character snapshots and timelines.",
+    "Reports in plain language what happened in the chapter, flags anything new you should approve, and asks whether to continue."
+  ],
+  "requirements": [
+    "The full Oh Story skill package, with its setup step run in your writing folder to add helper agents and writing guards",
+    "Python 3, for the outline, brief-building and tracking scripts",
+    "Node.js 18 or newer, for the chapter quality-check scripts"
+  ],
+  "examplePrompts": [
+    "Help me start a new web novel: a rebirth story set in 1980s China.",
+    "Write the chapter outlines for chapters 11 to 20.",
+    "Write chapter 21.",
+    "Daily update: continue with the next two chapters."
+  ],
+  "tags": ["web novel", "fiction writing", "outlines", "serial fiction", "chinese"]
+}

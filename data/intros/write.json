@@ -1,0 +1,42 @@
+{
+  "tagline": "Edits Chinese or English prose so it stops sounding machine-written, keeping your meaning and voice while changing as little as possible.",
+  "overview": [
+    "Write is an editing skill for anyone who drafts in Chinese or English and wants the result to read like a person wrote it: blog posts, documentation, product pages, release notes, replies on public issues and social posts. It comes from Waza, a small collection of working habits that the developer Tw93 turned into agent skills. You paste text or point it at a file, and it edits in place. It is not meant for code comments or commit messages.",
+    "Its main rule is that over-editing is as bad as under-editing. It carries a catalog of AI tells for each language, such as filler openers, 'not X but Y' contrasts, rhetorical questions, bold-first bullets and stiff report-style Chinese, but treats them as examples to recognize rather than words to find and replace. It keeps your colloquial words, feelings and opinions, never invents personal anecdotes, and does not reorder sections unless you ask. Em and en dashes are removed, and a bundled checker tests punctuation and Chinese-English spacing before anything is returned.",
+    "Beyond plain rewrites it has separate modes for release notes, long articles that need structural work, comparing two drafts, checking that English and Chinese versions say the same thing, and reviewing product copy across several languages. When you hand it your own finished draft, it limits itself to typos, broken sentences and clear AI tells, and lists every sentence it changed so you can reject any edit. Asked to write from scratch with too little material, it asks you up to three questions or writes something shorter instead of padding."
+  ],
+  "capabilities": [
+    "Rewrites Chinese or English text to remove AI patterns while keeping meaning, facts, structure and the author's own expressions.",
+    "Lists every deleted or rewritten sentence when you supply your own finished draft, so you can veto each change.",
+    "Drafts release notes grouped by what users will notice, matching the format and tone of your project's earlier releases.",
+    "Compares two versions of a text and gives a keep, revert or blend verdict for each changed passage.",
+    "Checks bilingual pairs and multi-language product copy for drift and common mistakes in Chinese, Japanese, Korean, German, French, Spanish and Italian.",
+    "Reviews documents for tone shifts, leftover placeholder text, broken image links and private details not meant for the audience.",
+    "Runs a punctuation checker for Chinese full-width marks, spacing between Chinese and English, and dashes before returning text."
+  ],
+  "useCases": [
+    "You drafted a blog post with AI help and it is full of 'it's worth noting' and neat lists of three; you want it to sound like you again.",
+    "Your app ships a new version tomorrow and you need release notes and a short launch post based on the actual changes.",
+    "Another model polished your Chinese article and you want to know which of its edits to keep and which ones lost your meaning.",
+    "Your website has copy in English, Chinese, Japanese and German, and you want to catch awkward or inconsistent translations.",
+    "The installation steps in your README confuse new users and need clearer, unambiguous wording."
+  ],
+  "howItWorks": [
+    "Finds the text, reading files you name before asking you to paste anything, and asks who the audience is only when it cannot tell.",
+    "Detects the language of the text itself and loads its Chinese or English guide to AI patterns, plus a mode guide for tasks like release notes, long articles or localization.",
+    "Edits in place with as few changes as possible, keeping meaning, headings, links, images and the author's own wording.",
+    "Runs a small Python punctuation checker on the result and fixes what it flags, such as half-width commas inside Chinese sentences.",
+    "Returns the edited text, or a scoped set of file changes in a project, with a sentence-by-sentence change list when the draft was your own finished work."
+  ],
+  "requirements": [
+    "Python 3 and a Bash shell, used by the bundled punctuation checker that runs before edited text is returned",
+    "For release notes drafted from a code project: git, and optionally the GitHub CLI (gh) to read your last published release"
+  ],
+  "examplePrompts": [
+    "Polish this blog post and cut the AI tone, but keep my voice.",
+    "Write release notes for v2.3 from the commits since the last release.",
+    "Here are two drafts of my article. Is the new one actually better?",
+    "Review the Chinese and Japanese copy on our pricing page for awkward translations."
+  ],
+  "tags": ["writing", "editing", "ai tone", "chinese", "release notes"]
+}

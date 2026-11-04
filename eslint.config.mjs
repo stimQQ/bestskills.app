@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Fetched skill files (third-party code)
+    "public/skills/**",
   ]),
 ]);
 

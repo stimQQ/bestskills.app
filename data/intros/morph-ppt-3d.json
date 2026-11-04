@@ -1,0 +1,44 @@
+{
+  "tagline": "Puts a 3D model at the centre of a PowerPoint deck and uses Morph transitions to turn, zoom and tilt it like a film camera.",
+  "overview": [
+    "This skill makes PowerPoint presentations built around a 3D model, such as a product, a mascot, a building or a planet. The model appears on every slide, and PowerPoint's Morph transition turns, enlarges and repositions it as you advance, so the audience sees the object from new angles while you talk. It suits product launches, brand stories and lessons where showing the object matters more than bullet points. It runs on OfficeCLI, a free open-source tool that edits Office files without Office installed.",
+    "What sets it apart from an ordinary morph deck is the camera work. The model is treated as the main subject, and the agent plans a shot for each slide (establishing shot, close-up, bird's-eye, low angle, side profile) with limits on how far it turns between slides so motion never looks jittery or disorienting. The model's size must change by at least half again between neighbouring slides. Text is placed using six layout patterns, from model-on-the-right to model-as-backdrop, with ten colour palettes, eight font pairings and rules for readable text size, contrast and speaker notes.",
+    "If you have no model, the agent suggests an object that fits your topic, searches free sources such as Sketchfab, Poly Pizza and the Khronos sample models, shows two or three options with license details, and waits for your choice before downloading. Only .glb files are supported, so other formats must be converted first, for example in Blender. You end up with four files: the model, the .pptx, a build script and a planning brief."
+  ],
+  "capabilities": [
+    "Inserts a .glb 3D model on every slide and morphs its position, size and rotation between slides.",
+    "Plans a camera shot for each slide, such as close-up, bird's-eye or low angle, matched to what the slide says.",
+    "Enforces a clear size jump between neighbouring slides so the model always visibly moves.",
+    "Places text around the model using six layouts, including model as backdrop and model bleeding off the slide edge.",
+    "Finds free 3D models for your topic on Sketchfab, Poly Pizza or Khronos samples and checks licenses with you.",
+    "Applies one of ten colour palettes and eight font pairings, with minimum text sizes and dark-background contrast rules.",
+    "Verifies one model per slide, consistent naming, varied layouts and no text overlapping the model."
+  ],
+  "useCases": [
+    "You're launching headphones and want the product to rotate and zoom across slides as you walk through each feature.",
+    "Your team has a 3D mascot file and wants a brand deck where the character turns to face each new section.",
+    "You teach astronomy and want a planet model that tilts and grows as the lesson moves from overview to detail.",
+    "You have a presentation topic but no 3D model, and want help finding a free, properly licensed one that fits."
+  ],
+  "howItWorks": [
+    "Checks for a .glb file; if you have none, suggests a fitting object and either searches free model libraries or gives you search links and filter steps, letting you choose.",
+    "Reminds you to check the model's license, downloads your pick after you confirm, and checks it is a .glb under 50MB.",
+    "Writes a brief with the slide outline and a table setting the model's layout, size, position and rotation on each slide.",
+    "Builds the deck with OfficeCLI, adding the model fresh on every slide under the same name so PowerPoint can morph it, then adds text and visuals.",
+    "Checks model count, size changes, layout variety and text spacing on every slide before handing over the files."
+  ],
+  "requirements": [
+    "OfficeCLI, a free command-line tool for Office files (installable with one command on macOS, Linux or Windows)",
+    "A 3D model in .glb format, or permission for the agent to search for and download a free one",
+    "A recent version of PowerPoint (Microsoft 365) or another app that supports Morph and embedded 3D models, to see the result in motion",
+    "Blender or a similar converter if your model is in another format such as .fbx, .obj or .gltf",
+    "OfficeCLI's base Morph guide (morph-ppt, from the same repository), whose naming and checking rules this skill extends"
+  ],
+  "examplePrompts": [
+    "Make a 7-slide product deck around this headphones.glb with smooth 3D morph transitions.",
+    "I want a PowerPoint where a 3D fox model rotates and zooms as I go through the slides.",
+    "Find me a free 3D coffee cup model and build a brand presentation around it.",
+    "Create a solar system lesson deck with a 3D planet that turns between slides."
+  ],
+  "tags": ["powerpoint", "3d", "animation", "morph", "presentations"]
+}

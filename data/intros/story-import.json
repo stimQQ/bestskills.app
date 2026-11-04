@@ -1,0 +1,43 @@
+{
+  "tagline": "Rebuilds a novel you have already written into an organised project of settings, outlines and story tracking, so an AI can continue it consistently.",
+  "overview": [
+    "For Chinese web-novel writers who already have chapters written, whether a half-finished serial or a completed book, and want an AI agent to help continue, revise or review it. Part of the Oh Story package, it turns pasted text, a single .txt or .md file, or a folder of chapter files into the same project structure the package uses for new books. Later writing sessions then build on your existing manuscript instead of starting from a blank page or a vague summary.",
+    "Rather than summarising the book in one pass, it works in stages with checkpoints. It confirms the title, genre, target platform and whether the book is long or short form, and asks what to do with an unfinished last chapter. It then analyses the whole text in batches, moves the chapters into numbered files without changing your wording, writes character files, a relationship map, world-building notes, an overall outline and volume outlines, and reconstructs an outline for every chapter. For long novels it sets up tracking that keeps the hidden truth separate from what readers already know.",
+    "You get a project folder plus a plain-language report: how many characters, outlines and open plot threads were found, up to five specific points to double-check, and what to type next to keep writing. If the original has no volume breaks, it proposes some and waits for your approval, and it can save the book's own prose style for future chapters if you agree. Large books take several sessions; a progress log lets it resume when you say \"continue importing\"."
+  ],
+  "capabilities": [
+    "Detects title, chapter count, word count and chapter markers, then decides long or short form with your confirmation.",
+    "Splits the manuscript into standardised chapter files while keeping your original text unchanged.",
+    "Builds character profiles, a relationship file, world-building and faction notes, and a genre positioning summary.",
+    "Reconstructs an overall outline, volume outlines and per-chapter outlines, verified by bundled check scripts.",
+    "Sets up continuity tracking with separate timelines for the hidden truth and what readers know.",
+    "Turns short stories into three simple files: the text, the setting and a section-by-section outline.",
+    "Keeps a progress log so a long import can pause and resume in a fresh session."
+  ],
+  "useCases": [
+    "You have 120 chapters of a fantasy serial on Fanqie and want the agent to write chapter 121 without forgetting earlier foreshadowing.",
+    "You abandoned a novel halfway two years ago and want to pick it back up with a clear outline of what you already wrote.",
+    "You finished a 9,000-character short story and want it organised so you can revise it or plan a follow-up.",
+    "Your latest chapter is only half written and you want the import to record that instead of treating it as complete."
+  ],
+  "howItWorks": [
+    "Asks for the text or file path, detects the basics, and confirms title, genre, platform, length type, the last chapter's state and any outside reference book with you.",
+    "Checks whether the package's writing environment and helper agents are set up; if not, you choose to set them up first or continue more slowly in the main conversation.",
+    "Runs the package's book-analysis pipeline over the whole manuscript, using chapter-extraction helper agents in parallel batches when they are available.",
+    "Moves the analysis into a writing project: chapter files, characters, relationships, world notes and outlines, then rebuilds per-chapter outlines batch by batch.",
+    "For long novels, initialises story tracking with a bundled Python script and runs checks so continuation starts from the right place.",
+    "Reports back in plain story terms with items to verify, marks the book as active, and tells you the exact command for the next chapter."
+  ],
+  "requirements": [
+    "The full Oh Story skill package, because the import reuses the package's own long- and short-novel analysis steps",
+    "Python 3 and Node.js, which run the bundled outline and tracking check scripts",
+    "Recommended: run the package's setup step in your writing folder and start a new session first, so helper agents can share the work"
+  ],
+  "examplePrompts": [
+    "Import my novel so we can keep writing it. The manuscript is in my-book.txt.",
+    "Here are the first 40 chapters of my web novel. Turn them into a project you can continue.",
+    "Continue importing.",
+    "Import this short story and set it up so I can revise it."
+  ],
+  "tags": ["web novel", "manuscript import", "outlines", "continuity", "chinese"]
+}

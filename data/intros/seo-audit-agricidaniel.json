@@ -1,0 +1,47 @@
+{
+  "tagline": "Crawls your whole website, runs specialist SEO checks in parallel and returns a 0-100 score with a prioritized, phased fix plan.",
+  "overview": [
+    "This is the full-site audit command from Claude SEO, a free, open-source SEO plugin for Claude Code. Give it one web address and it crawls up to 500 pages, then checks technical health, content quality, on-page tags, structured data, page speed, images and readiness for AI search. It is meant for reviewing a whole site at once: a business owner preparing a relaunch, a marketer taking over a website, or a consultant who wants a scored report before writing a proposal.",
+    "Instead of one long AI answer, the audit splits the work. After rendering the homepage and detecting the business type, it hands categories to specialist agents that run at the same time: technical, content, schema, sitemap, performance, visual, AI search, agent readiness and search experience. Local, e-commerce, backlink or analytics specialists join when the site or your connected accounts call for them. The crawl respects robots.txt and waits a second between requests. Results are combined with fixed weights into an SEO Health Score and a four-phase action plan, from week-one critical fixes to ongoing monitoring.",
+    "Everything is saved in a folder named after the domain: a full report, an action plan, per-category findings, desktop and mobile screenshots and a data file that a bundled script turns into an A4 PDF report with charts. The project says a full audit takes 10 to 15 minutes and uses more of your Claude plan than a single-page check. Without Google API keys, speed scores are lab estimates rather than real-user data."
+  ],
+  "capabilities": [
+    "Crawls up to 500 internal pages, following robots.txt, with a one-second pause between requests.",
+    "Runs parallel checks for technical SEO, content, schema, sitemaps, speed, visuals, AI search and search experience.",
+    "Adds local SEO, e-commerce, backlink and change-tracking checks when the site type or saved data calls for them.",
+    "Calculates a weighted 0-100 SEO Health Score and lists the top five critical issues and quick wins.",
+    "Writes a four-phase action plan, from week-one critical fixes to ongoing monitoring.",
+    "Captures desktop and mobile screenshots and saves all findings as Markdown and JSON files.",
+    "Produces an A4 PDF report with charts, metric cards and an implementation roadmap."
+  ],
+  "useCases": [
+    "You are about to relaunch your company website and want a complete list of SEO problems before the new version goes live.",
+    "A prospective client sends you their domain and you want a scored audit to open the first call with.",
+    "Organic traffic has been flat for months and you want every part of the site checked in one pass, not page by page.",
+    "Your manager wants a PDF of the site's SEO health with a clear, prioritized plan."
+  ],
+  "howItWorks": [
+    "The agent renders the homepage in a headless browser and detects whether the site is SaaS, local, e-commerce, a publisher or an agency.",
+    "It follows internal links up to 500 pages, respecting robots.txt and slowing down if the server pushes back.",
+    "Specialist agents analyze their categories in parallel, adding Google, Matomo, Moz or Bing data only when those credentials are set up.",
+    "Findings are scored with fixed category weights and sorted into Critical, High, Medium and Low priorities.",
+    "The report, action plan, findings, screenshots and a data file are saved in a domain-named folder, and a bundled script can build the PDF."
+  ],
+  "requirements": [
+    "Claude Code 1.0.33 or newer with the full Claude SEO plugin installed, since the audit calls the plugin's scripts and specialist agents",
+    "Python 3.11 to 3.14; /seo setup installs the plugin's own Python environment and a headless Chromium browser",
+    "Optional: free Google API credentials (Search Console, GA4, PageSpeed Insights, Chrome UX Report) for real-user speed and indexing data",
+    "Optional: Moz or Bing Webmaster API keys for backlink data, a Matomo account, or a paid DataForSEO account for live search data"
+  ],
+  "examplePrompts": [
+    "/seo audit https://mystore.com",
+    "Run a full SEO audit of example.com and give me a prioritized action plan",
+    "Audit my whole website for SEO problems and make a PDF report I can send to my boss"
+  ],
+  "tags": [
+    "seo",
+    "site audit",
+    "technical seo",
+    "pdf report"
+  ]
+}

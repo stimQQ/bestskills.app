@@ -1,0 +1,40 @@
+{
+  "tagline": "Turns a rough image idea into a structured, ready-to-paste GPT Image 2 prompt, built from a library of tested templates, style tags and example cases.",
+  "overview": [
+    "A prompt-writing helper for anyone who makes pictures with OpenAI's GPT Image 2 model: designers mocking up posters, sellers making product shots, teachers who need infographics, or creators who want a consistent look. It comes from awesome-gpt-image-2, a large open collection of GPT Image 2 prompts and real cases, and packs that collection's template index into a reference file the agent consults instead of relying on memory.",
+    "The bundled reference covers 22 templates across 13 categories, including UI screenshots, infographics, posters, product and e-commerce visuals, brand identity, architecture, realistic photography, illustration, character sheets, 3D collectible toys, storytelling scenes, classical Chinese themes and documents. Each template notes when to use it, layout guidance, common pitfalls and example case numbers. The agent matches your request by category first, then by visual style and scene, and when several templates fit it offers two or three options with reasons before writing.",
+    "The result is a copyable prompt organised into clear blocks: subject and task, composition and layout, style and materials, exact text and labels, aspect ratio and format, and things to avoid. It replies in your language and writes Chinese prompts for Chinese requests. Keep in mind that it writes the prompt; producing the actual picture still needs GPT Image 2 through a tool or service you have access to."
+  ],
+  "capabilities": [
+    "Matches your request to one of 22 templates, such as infographic engine, poster layout system or product commerce visual.",
+    "Narrows choices with style tags like realistic, 3D, illustration or classical, and scene tags like commerce, education or food.",
+    "Offers two or three template directions with short reasons when your request is vague.",
+    "Writes a structured prompt covering subject, layout, style, exact on-image text, aspect ratio and negative details.",
+    "Warns about each template's known pitfalls, such as long paragraphs inside infographics or vague platform names in UI mockups.",
+    "Points to example case numbers from the source gallery for visual reference.",
+    "Keeps one template and varies subject, palette and composition when you need a series of images."
+  ],
+  "useCases": [
+    "You need an infographic explaining your app's onboarding steps and want the text labels to come out readable.",
+    "You run a small tea shop and want product photos for an online listing in a consistent commercial style.",
+    "You are designing an event poster and keep getting messy collages instead of one clean finished layout.",
+    "You want five social media visuals in the same style, each with a different subject."
+  ],
+  "howItWorks": [
+    "Detects your language and works out the kind of output you want, such as a poster, UI screen, infographic, product image or character.",
+    "Reads the bundled style library reference and matches your request by template category, then style tag, then scene tag and the nearest example cases.",
+    "Uses the strongest template directly, or presents two or three options and asks you to choose.",
+    "Builds the final prompt in fixed blocks, with concrete rules for text, aspect ratio, layout hierarchy and flaws to avoid.",
+    "Gives you the copyable prompt first, together with the template name and useful example case numbers."
+  ],
+  "requirements": [
+    "Access to OpenAI's GPT Image 2 model through an app, agent or API of your choice, if you want to turn the prompt into an image"
+  ],
+  "examplePrompts": [
+    "Use the GPT Image 2 style library to write a prompt for a city life system infographic.",
+    "I need a poster for a jazz night at a café. Give me a GPT Image 2 prompt.",
+    "Write a GPT Image 2 prompt for an e-commerce hero image of a ceramic teapot.",
+    "Suggest a few template directions for a character design sheet of a fox detective."
+  ],
+  "tags": ["image prompts", "gpt image 2", "templates", "posters", "infographics"]
+}

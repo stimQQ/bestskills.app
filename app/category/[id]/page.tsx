@@ -1,7 +1,7 @@
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
-import { SkillCard } from '@/components/SkillCard';
-import { getCategoryById, getSkillsByCategory, getAllCategories } from '@/lib/skills';
+import { SkillList } from '@/components/SkillList';
+import { getCategoryById, getSkillsByCategory, getAllCategories, getCatalogStats, toSummary } from '@/lib/skills';
 import { categories } from '@/data/categories';
 import { Metadata } from 'next';
 
@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
   return {
     title: `${category.name} Skills - BestSkills`,
-    description: `Browse ${category.description.toLowerCase()}. Curated agent skills for AI agents.`,
+    description: `Browse ${category.description.toLowerCase()}. Agent skills from GitHub repositories with 100+ stars, ranked by stars.`,
   };
 }
 
@@ -40,6 +40,7 @@ export default async function CategoryPage({ params }: PageProps) {
   }
 
   const skills = await getSkillsByCategory(category.id);
+  const { minStars } = getCatalogStats();
   const allCategories = await getAllCategories();
   const otherCategories = allCategories.filter((c) => c.id !== category.id);
 
@@ -66,6 +67,9 @@ export default async function CategoryPage({ params }: PageProps) {
             <div>
               <h1 className="text-3xl font-semibold text-white">{category.name}</h1>
               <p className="mt-1 text-base text-[#a1a1aa]">{category.description}</p>
+              <p className="mt-1 text-sm text-[#71717a]">
+                {skills.length} skills from GitHub repos with {minStars}+ stars, ranked by stars
+              </p>
             </div>
           </div>
         </div>
@@ -74,16 +78,8 @@ export default async function CategoryPage({ params }: PageProps) {
       {/* Skills Grid */}
       <section className="py-12 px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-6xl">
-          <p className="mb-6 text-base text-[#71717a]">
-            {skills.length} skill{skills.length !== 1 ? 's' : ''}
-          </p>
-
           {skills.length > 0 ? (
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-              {skills.map((skill) => (
-                <SkillCard key={skill.id} skill={skill} />
-              ))}
-            </div>
+            <SkillList skills={skills.map(toSummary)} />
           ) : (
             <div className="text-center py-12">
               <p className="text-[#71717a]">No skills in this category yet.</p>

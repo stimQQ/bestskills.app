@@ -1,0 +1,45 @@
+{
+  "tagline": "One entry point to a free stock-research toolkit for A-share, Hong Kong and US stocks: full reports, quick scans, investor votes and scam checks.",
+  "overview": [
+    "Uzi is the front door to UZI-Skill, a Chinese-built stock research toolkit for individual investors who follow mainland China A-shares, Hong Kong stocks or US stocks. Instead of one fixed task, it reads your request and sends the agent to the narrowest workflow that fits: a full research report, a quick sanity check, a single valuation model, a vote by a panel of simulated famous investors, an analysis of short-term trading groups, or a check for stock-promotion scams.",
+    "The toolkit runs Python scripts that pull data from free sources such as akshare, Yahoo Finance, East Money, Xueqiu and the official exchange disclosure sites, so no paid data feed is needed. The rules are strict: scripts only supply data and scores, the agent writes the judgement, and no number may be invented. For hot-money questions it matches brokerage seats on the Dragon and Tiger list, the exchanges' daily disclosure of the biggest traders in a stock. For scam checks it scans eight warning signals every time.",
+    "Depending on the route you get a Bloomberg-style HTML report, a short scan, a valuation table, investor votes or a traffic-light risk rating, and it can publish a temporary public link so you can read the report on your phone. Much of the workflow and output is in Chinese, a full report takes several minutes, and the simulated investor views are rule-based role-play, not the real people's opinions and not investment advice."
+  ],
+  "capabilities": [
+    "Routes each request to the right workflow: full deep research, quick scan, investor panel, hot-money analysis, scam check or a single model.",
+    "Runs single-purpose commands for DCF valuation, peer comparison, leveraged buyout tests, earnings reviews, catalyst calendars and due-diligence checklists.",
+    "Has a panel of simulated famous investors, from Buffett and Peter Lynch to Chinese day traders, vote on a stock using their own rules.",
+    "Identifies well-known short-term trading groups on the Dragon and Tiger list and judges whether institutions or hot money are driving a stock.",
+    "Scans eight warning signs of a promoted pump-and-dump stock and gives a green, yellow, orange or red risk rating.",
+    "Checks dates of scheduled economic releases and central-bank events against official calendars for daily market briefs.",
+    "Can lock the analysis to a single investing school, such as A-share hot-money traders, or publish the report through a temporary public link."
+  ],
+  "useCases": [
+    "Someone in a WeChat group keeps pushing a small-cap stock as a sure thing, and you want to know if it shows signs of a pump-and-dump scheme.",
+    "You want a quick verdict on Tencent before a meeting, without waiting for a full report.",
+    "A stock you hold hit the daily limit and appeared on the Dragon and Tiger list, and you want to know which trading groups were buying.",
+    "You are curious how value investors and growth investors would each judge Kweichow Moutai at today's price.",
+    "You need a DCF valuation with a sensitivity table for a US stock to compare with your own spreadsheet."
+  ],
+  "howItWorks": [
+    "It reads your request and picks the matching workflow or command, such as a full analysis, quick scan, investor panel, trading-group analysis or scam check.",
+    "For stock analysis it runs the toolkit's Python entry script with the ticker, which fetches data from free market sources and computes scores and models.",
+    "For hot-money questions it matches trader seats on the Dragon and Tiger list and checks whether each group usually trades stocks of that size.",
+    "For scam checks it searches the web for all eight promotion signals and weighs phrases you mention, such as 'a teacher recommended it'.",
+    "It writes its own conclusions from the script output and, where requested, produces an HTML report it can open in your browser or share through a public link."
+  ],
+  "requirements": [
+    "Only works as the entry point of the full UZI-Skill package, installed as the stock-deep-analyzer plugin or as a complete clone of the repository.",
+    "Python 3 (the project recommends 3.10 or later) with the packages in its requirements file, including akshare, yfinance, pandas, ddgs and Playwright.",
+    "The Chromium browser for Playwright, used to render share images and fill data gaps.",
+    "Internet access to Chinese and international market data sites; no paid data or API keys are needed.",
+    "Optional: a free East Money Miaoxiang API key (MX_APIKEY) for better Chinese name matching and A-share quotes, and cloudflared for public report links."
+  ],
+  "examplePrompts": [
+    "Analyze 00700.HK for me.",
+    "A friend's stock group says this one will double next week. Is 600519 showing signs of a pump-and-dump?",
+    "Who was buying this stock on the Dragon and Tiger list recently?",
+    "Run a quick scan on BABA and give me the public link so I can read it on my phone."
+  ],
+  "tags": ["stocks", "a-shares", "investing", "valuation", "chinese"]
+}

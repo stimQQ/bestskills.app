@@ -1,0 +1,42 @@
+{
+  "tagline": "Builds animated, single-file web presentations after showing you three visual style previews to choose from, and converts PowerPoint files.",
+  "overview": [
+    "Frontend Slides helps people who are not designers make presentations that look custom-made, delivered as web pages that open in any browser, without touching any code themselves. It suits pitch decks, conference talks, teaching sessions and internal updates, and it can also convert an existing PowerPoint file or improve an HTML deck you already have.",
+    "Its central idea is show, don't tell. Instead of asking you to describe a style in words, the agent asks four quick questions (purpose, length, how much content you have, and whether the deck is for speaking or reading), then builds three real preview slides: one from 12 curated presets, one from a pack of 34 bolder templates and one wildcard. You pick one, and the agent carries that look across the whole deck while steering clear of generic AI styling such as purple gradients and default fonts.",
+    "The finished deck is one self-contained HTML file on a fixed 16:9 canvas that scales to any screen, with keyboard, swipe and mouse navigation and an edit mode for fixing text right in the browser. Afterwards it can publish the deck to a shareable Vercel link or export a static PDF. Animations do not survive in the PDF, and visuals are drawn with CSS rather than generated images unless you supply your own."
+  ],
+  "capabilities": [
+    "Generates three distinct first-slide previews so you choose a style by looking rather than describing.",
+    "Builds the complete deck as one HTML file with inline CSS and JavaScript, so nothing needs installing to view it.",
+    "Adapts to a low-density speaker deck or a high-density reading deck, splitting slides instead of cramming.",
+    "Converts .pptx files while keeping the text, images, slide order and speaker notes.",
+    "Includes in-browser text editing: press E, click any text and save.",
+    "Deploys the deck to a free Vercel link or exports a PDF, with a compact option for smaller files.",
+    "Designs slides around your own images and logo after checking which ones are usable."
+  ],
+  "useCases": [
+    "You are pitching investors next week and want a deck that does not look like every other template.",
+    "You have a dull corporate PowerPoint and want it turned into a polished web presentation.",
+    "You are giving a conference talk and want big, minimal speaker slides you can share as a link afterwards.",
+    "You need a detailed report deck colleagues can read on their own and then pass around as a PDF."
+  ],
+  "howItWorks": [
+    "The agent asks about purpose, length, how ready your content is and whether the deck is speaker-led or reading-first.",
+    "It creates three single-slide style previews and opens them in your browser to compare.",
+    "Once you choose, it reads that style's design notes and generates the full deck on a fixed 1920 by 1080 stage.",
+    "For PowerPoint files it first extracts the content with a Python script, confirms it with you, then restyles it.",
+    "It opens the finished file and offers to deploy it to Vercel or export a PDF using Playwright, a headless browser tool."
+  ],
+  "requirements": [
+    "Python with the python-pptx package, only for converting PowerPoint files",
+    "Node.js, only for PDF export (the script installs Playwright itself) and for Vercel deployment",
+    "A free Vercel account, only if you want a shareable live link"
+  ],
+  "examplePrompts": [
+    "Make a 10-slide pitch deck for my coffee subscription startup.",
+    "Convert quarterly-review.pptx into a web presentation with a modern look.",
+    "I'm giving a 20-minute talk on remote team habits. Help me build the slides.",
+    "Export my presentation to PDF and give me a shareable link."
+  ],
+  "tags": ["slides", "presentations", "html", "pitch deck", "powerpoint"]
+}

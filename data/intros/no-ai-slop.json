@@ -1,0 +1,42 @@
+{
+  "tagline": "Edits drafts to remove AI-sounding patterns while keeping your own voice, or flags each pattern with a quoted line and no rewrite.",
+  "overview": [
+    "No AI Slop is an editing skill for people who write with AI help, or who worry their writing sounds like it. It acts as a sharp human editor, making a draft clearer and more direct while keeping your vocabulary, rhythm, humor and bluntness. It suits newsletter writers, bloggers, founders posting on social media and anyone who wants their drafts to still sound like them. It has two jobs: Edit, the default, fixes the draft, and Detect lists the problems without changing a word.",
+    "Its main rule is the minimum effective edit: fix AI patterns, errors, repetition and tangled passages, and leave strong human sentences alone. It carries a list of banned words (such as delve, leverage and tapestry), often-empty adverbs and filler phrases, plus about 20 named patterns, including 'It's not X. It's Y.' contrasts, setups like 'what nobody tells you', colon reveals, vague 'experts agree' claims, synonym cycling and fake-profound closing lines. A portability test treats any sentence that could move unchanged into someone else's article as filler. It never invents claims, examples or statistics, and asks when something is unclear.",
+    "In edit mode you get the full edited draft plus a short What changed section, after the agent has checked its work against a built-in pass-or-fail checklist. In detect mode you get each pattern named, the offending line quoted and a fix in a few words. It does not score the draft or guess whether AI wrote it."
+  ],
+  "capabilities": [
+    "Edits drafts with the smallest changes needed, keeping your vocabulary, cadence, humor and level of polish.",
+    "Detects AI-slop patterns and quotes each offending line with a short fix, without rewriting anything.",
+    "Cuts banned words, empty adverbs and filler phrases unless they are part of your natural voice.",
+    "Removes binary contrasts, colon reveals, faux-insight setups, recap endings and fake-profound closing lines.",
+    "Applies a portability test to replace generic sentences with specifics already in your draft.",
+    "Checks the edit against a checklist before returning it with a What changed section."
+  ],
+  "useCases": [
+    "You wrote a LinkedIn post with AI help and it opens with 'Here's the thing' and ends with a mic-drop line.",
+    "A colleague asks whether your newsletter draft reads as AI-written, and you want specific evidence instead of a guess.",
+    "Your essay has a strong personal voice, but some paragraphs drifted into generic polish after AI edits.",
+    "You need a product announcement tightened without losing the founder's blunt tone."
+  ],
+  "howItWorks": [
+    "If you have not shared a draft, the agent asks for it, and asks who it is for when the audience is unclear.",
+    "It reads the full draft, identifies the core point and notes the voice traits to keep.",
+    "For a detect request, it lists each pattern with a quoted line and a short fix, then stops.",
+    "For an edit, it makes the minimum changes, checks the result against the skill's checklist and fixes anything that fails.",
+    "It returns the full edited draft and a short What changed section."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "/no-ai-slop make this draft sound less like AI",
+    "Is this slop? Don't rewrite it, just flag the problems.",
+    "Edit my newsletter intro to be more direct but keep my voice",
+    "Does this LinkedIn post read as AI-written?"
+  ],
+  "tags": [
+    "writing",
+    "editing",
+    "ai writing",
+    "voice"
+  ]
+}

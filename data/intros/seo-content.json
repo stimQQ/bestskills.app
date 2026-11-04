@@ -1,0 +1,48 @@
+{
+  "tagline": "Scores a page's content for E-E-A-T, readability and AI citation readiness, and cleans hidden characters and stock AI phrases from drafts.",
+  "overview": [
+    "This content-quality command comes from Claude SEO, a free, open-source SEO plugin for Claude Code. Point it at a page and it judges only the words: whether the page shows experience, expertise, authority and trust (E-E-A-T, the qualities Google's quality raters look for), whether it is too thin for its page type, how readable it is, and how easy it would be for ChatGPT, Perplexity or Google's AI Overviews to quote. It suits bloggers, content marketers and editors who want feedback on the writing rather than the code.",
+    "The skill applies fixed yardsticks instead of general advice. It starts with Google's own Who, How and Why test, then scores E-E-A-T out of 100 with trust weighted highest, since Google says trust matters most. It compares word count with coverage floors per page type (1,500 words for a blog post, 300 or more for a product page) and checks headings, internal links, freshness dates and signs of low-quality AI text. It is candid about limits: word counts and readability scores are not ranking factors, and its scores are heuristics, not Google's internal signals.",
+    "There is also a draft clean-up mode. A bundled script removes invisible Unicode characters such as zero-width spaces and hidden tag characters, and swaps a short list of stock AI phrases for plainer words, logging every change. It does not paraphrase, cannot detect statistical watermarks hidden in word choice, and is meant for your own drafts only."
+  ],
+  "capabilities": [
+    "Scores Experience, Expertise, Authoritativeness and Trust separately, adding up to a content score out of 100.",
+    "Rates AI citation readiness: quotable facts, answer-first sections, heading structure and clear sources.",
+    "Checks word count against minimums for homepages, service, blog, product and location pages.",
+    "Reviews readability, keyword placement, heading order, internal links, images and publication dates.",
+    "Flags markers of low-quality AI content, such as generic phrasing and repeated structure across pages.",
+    "Strips zero-width and other invisible characters from drafts while keeping emoji intact.",
+    "Swaps common AI phrases one for one, such as 'delve into' for 'explore', and logs each change."
+  ],
+  "useCases": [
+    "Your blog post sits on page three of Google and you want to know whether the content itself is the weak point.",
+    "You are an editor checking a freelancer's article for thin coverage, missing author details or generic AI phrasing.",
+    "You want your how-to guide to be quoted in AI search answers and need to know what to restructure.",
+    "A draft copied out of an AI tool may contain hidden zero-width characters, and you want them gone before publishing."
+  ],
+  "howItWorks": [
+    "The agent fetches the page, or works from text you provide, and says so if the content is paywalled or too thin to judge.",
+    "It applies Google's Who, How and Why test, then scores each E-E-A-T factor using the plugin's reference guides.",
+    "It measures word count, readability, structure, links and freshness against the skill's page-type benchmarks.",
+    "For draft clean-up, a bundled Python script removes invisible characters and swaps stock phrases, returning a log of what changed.",
+    "You get a content score, an E-E-A-T table, an AI citation readiness score, a list of issues and recommendations."
+  ],
+  "requirements": [
+    "Claude Code with the full Claude SEO plugin installed, since the skill uses the plugin's reference guides and Python scripts",
+    "Python 3.11 to 3.14; /seo setup creates the plugin's own Python environment",
+    "Optional: a paid DataForSEO account for real keyword volume, difficulty and intent data"
+  ],
+  "examplePrompts": [
+    "/seo content https://myblog.com/how-to-make-cold-brew",
+    "Check the E-E-A-T and readability of this article before I publish it",
+    "Clean up this draft: remove invisible characters and AI-sounding phrases",
+    "Is the content on my product page too thin?"
+  ],
+  "tags": [
+    "seo",
+    "content quality",
+    "e-e-a-t",
+    "ai search",
+    "editing"
+  ]
+}

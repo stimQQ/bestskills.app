@@ -1,0 +1,50 @@
+{
+  "tagline": "Finds out what people are really saying about any topic in the past 30 days across Reddit, X, YouTube, TikTok and more, with citations.",
+  "overview": [
+    "Last30days is a research skill for when search engines and AI memory are out of date. Type a person, company, product, trend or an 'X vs Y' comparison and it searches the last month of social and community discussion: Reddit threads and comments, X posts, YouTube transcripts, TikTok, Instagram, Hacker News, Polymarket odds, GitHub and the web. It suits creators researching content, people preparing for meetings or sales calls, anyone comparing tools, and anyone who wants the current community view rather than last year's articles.",
+    "Its value is a bundled Python research engine rather than a handful of web searches. The agent first works out who and what matters for your topic, such as the relevant X handles, subreddits, GitHub repositories and YouTube channels, then the engine searches the sources in parallel and ranks results by engagement, relevance and freshness. The same story appearing on several platforms is merged into one cluster, and the final brief quotes real comments with links. It can also scan a field for what is trending, compare several products side by side, or read company job postings for strategy signals.",
+    "You get a written summary with key patterns, inline citations and a source-count footer, saved as a Markdown file in a Last30Days folder in your Documents, with optional HTML export and a searchable library of past research. Reddit, Hacker News, Polymarket and GitHub work with no setup; X, TikTok, Instagram and some other sources need your own keys or a logged-in browser. A built-in doctor check shows which sources are working. It only reads public data and never posts anything."
+  ],
+  "capabilities": [
+    "Researches any topic across Reddit, X, YouTube, TikTok, Instagram, Hacker News, Polymarket, GitHub, the web and other sources.",
+    "Ranks findings by real engagement such as upvotes, likes, views and prediction-market odds.",
+    "Writes a cited brief that weaves in direct quotes from community comments.",
+    "Compares two or three products, people or ideas side by side in one report.",
+    "Discovers which topics in a field are gaining momentum and suggests content angles.",
+    "Saves every brief locally, builds a searchable research library, and exports shareable HTML.",
+    "Runs a doctor check that diagnoses missing or broken sources."
+  ],
+  "useCases": [
+    "You have a call with a founder tomorrow and want to know what they posted, shipped and were criticized for this month.",
+    "You are scripting a video about a new AI tool and want the real complaints and praise from Reddit and YouTube.",
+    "You are choosing between two apps and want a side-by-side of what actual users said recently.",
+    "You need weekly content ideas and want to see which topics in your niche are picking up speed."
+  ],
+  "howItWorks": [
+    "On first run a setup wizard checks for Python 3.12 or newer and offers to enable extra sources with keys or browser login, only with your consent.",
+    "The agent turns your topic into concrete targets such as X handles, subreddits, repositories, hashtags and channels, and writes a search plan.",
+    "The bundled Python engine searches all available sources in parallel, using yt-dlp for YouTube search and transcripts.",
+    "Results are scored by engagement, relevance and recency, and the same story found on different platforms is merged.",
+    "The agent writes the brief with inline links and quoted comments, saves it locally, and invites follow-up questions."
+  ],
+  "requirements": [
+    "Python 3.12 or newer, and Node.js.",
+    "yt-dlp installed, for YouTube search and transcripts.",
+    "Optional: a ScrapeCreators API key for TikTok, Instagram, Threads, Pinterest and LinkedIn (10,000 free calls, then pay as you go).",
+    "Optional: for X, a logged-in x.com browser session (read only with your consent), an X API bearer token or an xAI API key.",
+    "Optional: keys for extra web search, such as Brave Search or Perplexity."
+  ],
+  "examplePrompts": [
+    "last30days AI video tools",
+    "What have people been saying about the Pixel 10 over the last 30 days?",
+    "Compare Notion vs Obsidian based on the last month of discussion",
+    "What's trending in AI agents right now?"
+  ],
+  "tags": [
+    "research",
+    "social listening",
+    "reddit",
+    "trends",
+    "citations"
+  ]
+}

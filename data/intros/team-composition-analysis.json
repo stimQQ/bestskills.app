@@ -1,0 +1,38 @@
+{
+  "tagline": "Plans who an early-stage startup should hire next, with US salary and equity ranges, an org chart and a fully loaded headcount budget.",
+  "overview": [
+    "Team Composition Analysis is for founders and early operators deciding how to grow a startup team from pre-seed through Series A. It helps with the practical questions that arrive with a funding round: which roles to hire next, what to pay them, how much equity to offer, how the org chart should look and what the whole plan will cost.",
+    "The skill supplies stage-by-stage team shapes (2 to 5 people at pre-seed, 5 to 15 at seed, 15 to 50 at Series A with a suggested split across departments), role-by-role hiring lists, 2024 US base salary bands for engineering, sales, product, marketing and customer success, and equity ranges for founders, early employees and later hires. It adds rules for fully loaded cost (roughly 1.3 to 1.4 times base salary), city-based pay adjustments, option pool sizing, manager spans of control, hiring timelines and when a contractor makes more sense than a full-time hire.",
+    "The result is a hiring plan with a timeline, an org chart, pay and equity ranges per role, and a budget built from a simple formula. The salary figures are US benchmarks from 2024 and the equity ranges are rules of thumb, so check them against current local data and get legal and tax advice before making offers or granting options."
+  ],
+  "capabilities": [
+    "Recommends team size, key hires and department mix for pre-seed, seed and Series A.",
+    "Suggests base salary bands by role and level, adjusted for US city tiers and remote work.",
+    "Proposes equity ranges for founders, first employees and later hires, plus option pool size per round.",
+    "Calculates fully loaded cost per hire and a total compensation budget that accounts for mid-year start dates.",
+    "Sketches reporting structures and checks how many direct reports each manager carries.",
+    "Builds a hiring timeline from typical recruiting and ramp-up times by seniority, with a planning buffer.",
+    "Advises when a role suits a contractor rather than a full-time employee."
+  ],
+  "useCases": [
+    "You just closed a seed round and need to decide the order of your next eight hires.",
+    "A candidate for your first engineering role is asking about equity and you have no idea what range is normal.",
+    "You need to show investors a headcount plan and budget that fits within 18 months of runway.",
+    "Your team is passing 15 people and you want a sensible reporting structure before managers get overloaded."
+  ],
+  "howItWorks": [
+    "The agent establishes your stage, revenue, funding and current team.",
+    "It compares the roles you need against the skill's stage templates and puts hires on the critical path first.",
+    "It attaches salary bands, location adjustments and equity ranges to each role from the skill's benchmark tables.",
+    "It schedules recruiting start dates and ramp-up time, then totals fully loaded costs into a headcount budget.",
+    "It lays out an org chart and an equity allocation that leaves room in the option pool."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "We're a seed-stage B2B SaaS with $800K ARR and 6 people. Who should we hire next and what will it cost?",
+    "What equity should I offer a first senior engineer at a pre-seed startup?",
+    "Build a 12-month hiring plan and budget for our Series A, including an org chart.",
+    "Should we hire a full-time designer or keep using contractors?"
+  ],
+  "tags": ["startups", "hiring", "compensation", "equity", "org design"]
+}

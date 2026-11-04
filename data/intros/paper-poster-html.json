@@ -1,0 +1,54 @@
+{
+  "tagline": "Builds a print-ready conference poster from your paper as one HTML file, with its real figures, measured layout checks and a second-model fact check.",
+  "overview": [
+    "Paper Poster HTML is for researchers preparing a poster for a conference such as ICML, NeurIPS, ICLR or CVPR. Starting from your paper's LaTeX source or PDF, the agent builds the poster as a single HTML and CSS file sized to the venue's official print dimensions, which it looks up online each time, and exports a one-page PDF through a headless Chromium browser. It is the default poster workflow in ARIS, an open-source collection of research automation skills, and its layout checks are adapted from the posterly project.",
+    "The skill replaces eyeballing with measurement. Automated gates check structure, color use, figures and layout, for example that column bottoms line up within 5 pixels and the page is 95 to 101 percent filled, and they must pass before anyone judges the look. Color is held to one accent plus a gold highlight. At least two real figures from your paper are required, each logged with its page, crop box and file hash. Fixes are limited to a closed set, such as changing a design token or swapping a whole component, so the design cannot drift through endless patching.",
+    "A second AI model, OpenAI's Codex by default, matches every claim on the poster to a line in the paper and later reviews the finished poster and PDF, while the agent itself scores the design for at most three rounds of fixes. It stops for your approval of the venue size, the content plan and any figure crops. You get poster.html, a verified PDF under 20 MB, a preview image and reports. Setup is substantial, and without a working browser it stops at a draft marked as not print verified."
+  ],
+  "capabilities": [
+    "Looks up the venue's official poster size, orientation and rules online and records the source page.",
+    "Pulls real figures from your paper's source folder or PDF and logs the page, crop box, resolution and hash of each.",
+    "Offers three layouts: four-column landscape, landscape with one large hero figure, and two-column portrait.",
+    "Runs five automated gates for structure, color discipline, figure area, column alignment and final polish after every layout change.",
+    "Has a second model match each poster claim to the paper and flag wrong numbers, overclaims or missing conditions.",
+    "Generates QR codes offline and renders equations with a locally stored copy of MathJax.",
+    "Exports a single-page PDF checked for size, dimensions, leftover placeholders and remote files."
+  ],
+  "useCases": [
+    "Your paper was accepted at NeurIPS and you need a print-ready poster at the venue's exact size within a week.",
+    "Your last poster used a dozen colors and no real figures, and you want a disciplined redesign.",
+    "You want an independent model to catch any number on the poster that does not match the paper.",
+    "You only have the camera-ready PDF, not the LaTeX source, and need figures cropped cleanly from it."
+  ],
+  "howItWorks": [
+    "Checks for Playwright and Chromium, finds the venue's poster rules online, and asks you to confirm the size and layout template.",
+    "Asks up to four design questions (layout, colors, logos, QR code target), then reads your paper and drafts a content plan with word budgets.",
+    "Sends the plan and paper to a fresh reviewer model for a claim-by-claim audit, and fixes or flags every mismatch before you approve.",
+    "Extracts and crops figures (you approve crops taken from a PDF), fills the HTML template, and reruns the Python measurement gates after every change.",
+    "Renders previews and scores the design out of 10 over at most three rounds of limited fixes; at 9 or above, the reviewer checks the final poster and PDF.",
+    "Verifies the PDF and reports its path, the gate results, any waivers and the reviewer's verdict; progress is saved so an interrupted run can resume."
+  ],
+  "requirements": [
+    "Claude Code as the main agent, since the instructions are written around its tools",
+    "The full ARIS skill pack from the same repository installed in your project, because reviewer selection, review logs and design-scoring guidance come from its shared files and helper tools",
+    "A second model connected as reviewer through an MCP server: by default OpenAI's Codex CLI signed in with your ChatGPT account and registered via ARIS's codex bridge; Gemini through Antigravity, Grok, or a separate Claude Code session can be chosen instead",
+    "Python 3 with Playwright and its Chromium browser (an installed Google Chrome works as a fallback), Pillow and PyMuPDF",
+    "Poppler's pdftoppm for review images (PyMuPDF can stand in)",
+    "Internet access to look up venue rules and download MathJax for equations",
+    "Your paper's LaTeX source (preferred) or PDF",
+    "Optional: qrencode or the Python qrcode package for QR codes, and Inkscape or pdf2svg to keep vector figures sharp"
+  ],
+  "examplePrompts": [
+    "Make a conference poster for my ICLR paper from the LaTeX source in paper/.",
+    "Redo my NeurIPS poster. It has too many colors and none of the paper's real figures.",
+    "Build a portrait workshop poster from paper.pdf.",
+    "Create an ICML poster with a QR code linking to our code repository."
+  ],
+  "tags": [
+    "academic poster",
+    "conference",
+    "research",
+    "pdf",
+    "html"
+  ]
+}

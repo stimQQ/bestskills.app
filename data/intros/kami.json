@@ -1,0 +1,44 @@
+{
+  "tagline": "Typesets resumes, one-pagers, reports, letters, slide decks and social cards into polished PDFs, images or PowerPoint with a calm editorial look.",
+  "overview": [
+    "A document design kit by the developer Tw93 that gives your agent ready-made templates and layout rules instead of letting it improvise the styling. It covers ten formats: one-pager, long report or white paper, formal letter, portfolio, resume, slide deck, equity research report, changelog, product landing page, and sets of social media image cards for Xiaohongshu, Instagram or X. Chinese and English are fully supported, Korean has its own templates, and Japanese is best effort. It suits job seekers, founders, analysts and anyone who needs a document that looks professionally typeset.",
+    "The look is deliberate: a warm parchment background, a single ink-blue accent and serif type, with a white variant for home printing. Before filling a template it locks the language, format, page target and checks, then writes your content into a structured file and validates it, so names, dates and numbers come through word for word. It will not invent facts or metrics and marks anything missing as [DATA NEEDED]. Charts are generated from your real numbers by a script, and diagrams come from eighteen built-in types.",
+    "One build command produces the PDF and checks it for leftover placeholders, missing fonts, overflow and page count, then exports page images that the agent inspects, fixing the most visible problems for up to three rounds. You get HTML plus PDF by default, PNG for sharing, editable PowerPoint on request, and a Word copy for long reports. It is not meant for dark, multi-colored, cartoon or app-style designs."
+  ],
+  "capabilities": [
+    "Picks the right template from your request and lays out the document in Chinese, English, Korean or Japanese.",
+    "Outputs PDF by default, PNG images for posting, editable PPTX decks, Markdown-based Marp slides, or a Word copy of long reports.",
+    "Lays out sets of 1242 by 1660 pixel social cards, one point per card, fixing awkward line breaks with layout rather than rewording.",
+    "Generates charts from your data and adds diagrams from eighteen built-in SVG (vector image) types.",
+    "Runs a recruiter-style review on resumes and requires each slide title to state a clear point.",
+    "Applies a saved brand profile with your name, colors and preferences, or drafts one from your company website.",
+    "Lists every missing fact as a gap instead of guessing, and says plainly when the visuals could not be checked."
+  ],
+  "useCases": [
+    "You need a two-page resume for a senior product role that looks designed, not like a default Word template.",
+    "Your startup needs a one-page summary for investors by tomorrow morning.",
+    "You want to turn a talk outline into a clean slide deck as a PDF, or as editable PowerPoint for your team.",
+    "You have written a post and want it turned into a set of Xiaohongshu image cards.",
+    "You need a simple landing page for your app in two languages."
+  ],
+  "howItWorks": [
+    "Runs a quiet once-a-day update check, loads your brand profile if you have one, and states the template, length and formats it will use.",
+    "Distills your material into a structured content file, validates it, and lists any missing facts or images in one table.",
+    "Copies the matching template into your folder and fills it in without changing its styling.",
+    "Runs build.py, which renders the PDF with WeasyPrint, checks fonts, overflow and page count, and exports an image of each page.",
+    "Looks at every page image, fixes the most visible issues for up to three rounds, and reports file paths, gaps and assumptions."
+  ],
+  "requirements": [
+    "Python 3 with the WeasyPrint, pypdf and PyMuPDF packages for PDF rendering",
+    "A Mac or Linux computer, or WSL on Windows, because the helper scripts use Bash",
+    "An internet connection the first time, to download the Chinese or Korean fonts",
+    "Optional extras: python-pptx for editable PowerPoint, Node.js 20 or 22+ for math formulas, pandoc and librsvg for Word files, Marp CLI for Markdown decks"
+  ],
+  "examplePrompts": [
+    "Make me a two-page resume from this LinkedIn profile.",
+    "Turn these notes into a one-pager for investors as a PDF.",
+    "Design a slide deck for my 20-minute talk on remote work.",
+    "Make a set of Xiaohongshu image cards from this post."
+  ],
+  "tags": ["pdf", "resume", "slides", "typesetting", "social cards"]
+}

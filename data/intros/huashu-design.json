@@ -1,0 +1,50 @@
+{
+  "tagline": "Turns a one-line request into finished designs built in HTML: clickable prototypes, slide decks with editable PPTX, MP4 animations and infographics.",
+  "overview": [
+    "Huashu Design is a Chinese-language design skill by Huashu (花叔) that makes your agent work like a small design studio using HTML as its medium. From a single sentence it can produce web and landing page mockups, clickable iPhone app prototypes, presentation decks, timeline animations, infographics, Xiaohongshu (RedNote) image sets and expert design critiques. It is meant for creators, marketers, founders and presenters who want work that does not look AI-made. It is not for production web apps, SEO websites or anything that needs a backend.",
+    "Its central rule is to show options before committing. For every new design it sketches six candidate directions from three angles (how a top designer would approach the subject, a real reference work it screenshots and studies, and a random pick from a library of more than 80 styles with sample images), then builds three of them as real drafts for you to choose from. It checks facts about real products before designing, collects official logos and product images, strips out template decoration, enforces readable font sizes and contrast, and keeps a local log of past looks and your stated tastes so later projects do not repeat themselves.",
+    "Deliverables include single-file HTML prototypes, browser-presented decks with editable PowerPoint export, MP4 and GIF animations with background music, PDF or PNG infographics, and a five-dimension critique scored out of 10 with a radar chart and a fix list. The core design and export pipeline runs locally without API keys. Expect the agent to stop and wait for your choice after the first drafts. The skill itself is written in Chinese."
+  ],
+  "capabilities": [
+    "Builds clickable app and web prototypes in HTML, with an accurate iPhone frame and real images.",
+    "Creates slide decks that present in the browser and export to PowerPoint with editable text boxes.",
+    "Animates timelines and exports them to MP4 or GIF, with optional background music.",
+    "Lays out infographics and data visuals for export as PDF, PNG or SVG.",
+    "Makes 3:4 Xiaohongshu (RedNote) image sets from eight ready-made layout patterns.",
+    "Shows three real design directions to choose from before building the final version.",
+    "Critiques an existing design on five dimensions with 0 to 10 scores, a radar chart and a fix list."
+  ],
+  "useCases": [
+    "Your product launches next week and you want a 60-second promo animation exported as MP4.",
+    "You are pitching an app idea and need a clickable iPhone prototype of four core screens.",
+    "You need a lecture deck that looks professionally designed, and colleagues must be able to edit it in PowerPoint afterwards.",
+    "You built a landing page and want a blunt, scored critique with concrete fixes."
+  ],
+  "howItWorks": [
+    "It runs its bundled Python scripts to check your saved preferences, recently used looks and which tools are installed.",
+    "It verifies facts about any named product or event with web search and gathers official logos and product images.",
+    "It sketches six candidate directions, builds three as real drafts with screenshots, and waits for you to pick one.",
+    "It builds the chosen direction in HTML, using its starter components for device frames, slides and animation.",
+    "It exports to the format you need (PPTX, PDF, MP4, GIF or PNG) with Node.js, Playwright and ffmpeg scripts, then runs a design lint check.",
+    "It records the preferences you voiced, only on your own computer, so future designs follow your taste."
+  ],
+  "requirements": [
+    "Python 3 for the helper scripts (preference log, design lint, capability check).",
+    "Node.js with Playwright and a Chromium browser for screenshots, verification and PPTX or PDF export.",
+    "ffmpeg for exporting animations to MP4 or GIF and adding music.",
+    "Optional: an image-generation tool in your agent, and your own API key for cloud extras such as Doubao text-to-speech voiceovers."
+  ],
+  "examplePrompts": [
+    "Make a presentation deck on AI psychology and show me three style directions",
+    "Build a clickable iOS prototype for a pomodoro timer app with four core screens",
+    "Turn this explanation into a 60-second animation and export it as MP4 and GIF",
+    "Give this landing page design a five-dimension critique"
+  ],
+  "tags": [
+    "prototyping",
+    "slides",
+    "animation",
+    "infographics",
+    "design"
+  ]
+}

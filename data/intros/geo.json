@@ -1,0 +1,43 @@
+{
+  "tagline": "Checks how visible a website is to AI search tools like ChatGPT and Perplexity, then produces fixes, an llms.txt file and client-ready reports.",
+  "overview": [
+    "GEO, short for generative engine optimization, means getting a website found, quoted and recommended by AI assistants such as ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews, not only ranked in classic search results. This skill is the main entry point of a larger GEO and SEO toolkit built for Claude Code, aimed at site owners, marketers, content teams and agencies that audit websites for clients.",
+    "Rather than a one-off opinion, it gives the agent a set of /geo commands, each running a defined check: a full audit using five parallel helper agents, a 60-second snapshot, passage-level citability scoring, AI crawler access in robots.txt, brand mentions on sites like Reddit, YouTube and Wikipedia, platform-specific advice, schema markup (structured data that describes a page to machines), technical SEO and content quality. Results roll up into a weighted 0-100 GEO Score, adjusted for whether the site is SaaS, local, e-commerce, publisher or agency.",
+    "Each command saves a Markdown report, and the toolkit can generate a ready-to-upload llms.txt file, JSON-LD schema code and a styled PDF report. Agencies also get a simple prospect pipeline, auto-written proposals and monthly before-and-after reports. It depends on the full toolkit being installed, is built around Claude Code, and crawls at most 50 pages per audit."
+  ],
+  "capabilities": [
+    "Runs a full GEO and SEO audit and returns a weighted 0-100 GEO Score with a prioritized action plan.",
+    "Checks robots.txt to see whether AI crawlers such as GPTBot, ClaudeBot and PerplexityBot can read your site.",
+    "Scores pages on how easily AI tools can quote them and suggests rewrites.",
+    "Generates an llms.txt file, a proposed standard that summarises a site for AI systems, plus JSON-LD schema markup.",
+    "Scans for brand mentions on platforms AI tools often cite, such as Reddit, YouTube, Wikipedia and LinkedIn.",
+    "Turns audit results into a client report in Markdown or a styled PDF with color-coded score tables.",
+    "Tracks agency prospects, drafts proposals from audit data and writes monthly progress comparisons."
+  ],
+  "useCases": [
+    "Your search traffic is flattening and you want to know whether ChatGPT and Perplexity can even see your site.",
+    "You run a small marketing agency and want to sell AI search audits with a polished PDF deliverable.",
+    "You suspect your robots.txt or JavaScript-heavy pages are hiding your content from AI crawlers.",
+    "A client asked for an llms.txt file and proper schema markup and you are not sure where to start."
+  ],
+  "howItWorks": [
+    "You type a command such as /geo audit followed by a URL, or paste a URL and ask for an analysis.",
+    "The agent fetches the homepage, detects the business type and gathers up to 50 key pages from the sitemap or internal links, respecting robots.txt.",
+    "For a full audit it launches five helper agents in parallel covering AI visibility, platform readiness, technical SEO, content quality and schema.",
+    "It merges their findings into the weighted GEO Score and a prioritized list of fixes.",
+    "It saves results as Markdown files and, on request, turns the audit into a PDF using pandoc and headless Google Chrome."
+  ],
+  "requirements": [
+    "Claude Code, since the toolkit is built around its slash commands and subagents",
+    "The full geo-seo-claude toolkit installed with its install script, which adds the sub-skills and helper agents",
+    "Python 3.10 or newer and Git, used by the installer and the toolkit's helper scripts",
+    "pandoc and Google Chrome, only for PDF report export"
+  ],
+  "examplePrompts": [
+    "/geo audit https://example.com",
+    "Can ChatGPT and Perplexity crawl my site? Check https://mybakery.com",
+    "Generate an llms.txt file for https://example.com",
+    "Turn the GEO audit into a PDF report I can send to my client."
+  ],
+  "tags": ["geo", "seo", "ai search", "website audit", "marketing"]
+}

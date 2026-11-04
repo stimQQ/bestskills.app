@@ -1,0 +1,44 @@
+{
+  "tagline": "Fetches web pages and PDFs and returns a sourced summary, an exact quote or clean Markdown, with privacy-first fetching and optional DeepSeek search.",
+  "overview": [
+    "A reading tool for when you paste a link or a PDF and want its useful content without the clutter. It is part of Waza, a set of agent skills by developer tw93. A plain \"read this\" gets a short summary grounded in the page, with the source link. You can also ask for a specific quote, a full conversion to clean Markdown, or a saved copy. It has dedicated routes for WeChat Official Account articles and Feishu or Lark documents, which general fetchers often handle poorly.",
+    "Its main difference is a careful, privacy-first approach. By default it downloads the page straight from the source and extracts the text on your own computer, so the link is not sent to outside reading services. It only tries third-party readers such as r.jina.ai or defuddle.md for public pages, and only if you agree. When the agent's own web search is thin or misses Chinese sources, it can search through DeepSeek's paid API. It treats fetched text as data rather than instructions, and warns you when it hits a login wall or paywall instead of handing back the login page.",
+    "Nothing is saved unless you ask. Saved Markdown goes to a folder you name or a temporary folder, never overwrites an existing file, and images are downloaded only on request. Ordinary web pages need only basic tools, while PDFs, WeChat, Feishu and DeepSeek search each need their own optional setup, some of it fairly technical."
+  ],
+  "capabilities": [
+    "Summarises a web page or PDF in a few grounded points, with the source title and URL.",
+    "Converts a page or PDF into clean Markdown, or extracts a specific quote or detail you ask for.",
+    "Reads WeChat Official Account articles, falling back to a local headless browser if normal fetching fails.",
+    "Pulls Feishu or Lark docx and wiki pages as Markdown through the Feishu API.",
+    "Searches the web through DeepSeek when built-in search is thin or lacks Chinese sources.",
+    "Saves Markdown with title, author and URL to a chosen folder, and downloads images only when asked.",
+    "Warns you about paywalls, login pages and failed fetches instead of returning junk."
+  ],
+  "useCases": [
+    "A colleague sends a long industry blog post and you want the key points before a meeting starts.",
+    "You need the exact paragraph from a public report PDF to quote, along with its source link.",
+    "You want a WeChat article saved as Markdown in your notes folder, images included.",
+    "Your agent's search keeps returning English results on a Chinese topic and you want better local sources."
+  ],
+  "howItWorks": [
+    "Looks at the link and picks a method: Feishu API, WeChat, PDF extraction, raw GitHub content or the standard page fetcher; a question with no link can go to DeepSeek search.",
+    "Runs a bundled shell script that downloads the page from its source and extracts readable text locally with Python, noting which step succeeded or failed.",
+    "If local extraction fails on a public page and you agree, retries through third-party readers; private or internal links are never sent out.",
+    "Checks the result for login pages, paywalls or empty content, and stops with an explanation if the real article was not reached.",
+    "Returns a summary, quote or full Markdown as requested, and saves a file only if you asked for one."
+  ],
+  "requirements": [
+    "Python 3, bash and curl for the standard page fetcher (built into macOS and Linux); the readability-lxml and html2text Python packages give cleaner results",
+    "For PDFs: pdftotext from Poppler, the marker-pdf tool or the pypdf Python package",
+    "For DeepSeek search: a DeepSeek API key, with each successful request billed to your account",
+    "For Feishu or Lark documents: a Feishu app ID and secret with document read permissions plus the requests package, or the lark-cli tool signed in with your account",
+    "For WeChat articles that fail to load normally: Playwright with its Chromium browser (about 300 MB), beautifulsoup4 and lxml"
+  ],
+  "examplePrompts": [
+    "Read this link and summarize it for me: https://example.com/article",
+    "Convert this PDF to Markdown and save it to my notes folder.",
+    "Fetch this WeChat article as Markdown and download the images too.",
+    "Built-in search found nothing useful. Search with DeepSeek for Chinese coverage of this topic."
+  ],
+  "tags": ["web reading", "pdf", "markdown", "summaries", "wechat"]
+}

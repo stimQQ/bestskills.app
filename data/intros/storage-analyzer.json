@@ -1,0 +1,43 @@
+{
+  "tagline": "Scans your Mac or Windows disk, sorts what is eating space into safe, check-first and leave-alone groups, and lets you clean up from a web report.",
+  "overview": [
+    "A read-only disk cleanup assistant for macOS and Windows, made for anyone whose computer keeps warning that the disk is full and who wants to know what is actually taking up the room. You ask in plain words, such as \"my C drive is full\" or \"check my storage\", and the agent scans the whole machine and explains the biggest space users in everyday language. It comes from the Chinese creator Khazix's skill collection, so its built-in instructions and the report's labels and buttons are in Chinese.",
+    "Unlike a cleaner app with fixed rules, the agent looks inside each large folder and works out what it really is, for example tracing an oddly named container to a video app's offline downloads. Every cleanup decision lands in one of three groups: green for caches and leftovers that rebuild themselves, yellow for things that hold your data and need your judgment, and red for things you may want gone but should not delete by hand, such as apps that need a proper uninstall. Each item gets a size estimate, an explanation of what removing it means, and a suggested way to handle it.",
+    "You end up with an interactive HTML report: a disk overview, the top five space users, a priority list, collapsible green, yellow and red cards with copyable commands, and long-term tips. When opened through its small local server, green items get Trash and delete buttons, yellow items can only be opened in Finder or File Explorer or moved to the Trash, and red items never get a delete button. Every click asks for confirmation. macOS is fully tested; Windows support works but has had less real-world testing."
+  ],
+  "capabilities": [
+    "Measures home, Library, caches, app data, downloads, applications and developer caches on macOS, and the equivalent folders on Windows.",
+    "Identifies mystery folders, such as a UUID-named container, and tells you which app owns it and what it holds.",
+    "Sorts every cleanup decision into green (safe to clear), yellow (needs your judgment) or red (uninstall properly instead).",
+    "Gives estimated savings, apps to close first, and copy-ready cleanup commands for each safe item.",
+    "Builds a collapsible HTML report with a colour-coded disk bar showing how much each group could free.",
+    "Runs a local-only web page with Trash and delete buttons, each guarded by a confirmation prompt.",
+    "Lists folders it could not read, so you know what the scan may have missed."
+  ],
+  "useCases": [
+    "Your MacBook says the startup disk is almost full and you cannot tell whether the culprit is photos, apps or something hidden.",
+    "Your Windows C drive shows red in File Explorer and you want to know which caches are safe to clear before deleting anything.",
+    "You do some coding and suspect old package caches and Xcode build files are piling up, but you do not want to break any projects.",
+    "A relative asks you to tidy up their computer and you want a clear report to go through together before removing anything."
+  ],
+  "howItWorks": [
+    "Runs a bundled Python script that detects your operating system and measures folder sizes across the main storage locations, without changing anything.",
+    "Reads a guide for macOS or Windows that explains where apps keep caches, user data and installers, and looks one level deeper into unclear large folders.",
+    "Picks the top five space users and sorts each cleanup decision into green, yellow or red, with a plain explanation, estimated size and suggested action.",
+    "Builds the HTML report and opens it through a small server on your own computer, protected by a random port and a one-time access token.",
+    "You review the report and click to move items to the Trash or delete them; every action needs confirmation, and the server stops itself after 30 idle minutes.",
+    "Ends with a short chat summary: how much space you can likely free, what to clear first, and which item carries the most risk."
+  ],
+  "requirements": [
+    "A Mac or a Windows PC (macOS is fully tested; Windows support is newer and less tested)",
+    "Python 3, with no extra packages needed; most Macs can run python3, while Windows users usually need to install Python first",
+    "An agent that can run commands on your own computer, such as Claude Code or Codex, since the scan happens locally"
+  ],
+  "examplePrompts": [
+    "My Mac's disk is almost full. Can you check what is taking up space?",
+    "My C drive is full. Analyze my storage and tell me what is safe to clean.",
+    "Run a storage analysis and give me a report I can clean up from.",
+    "Which caches on this computer can I safely delete?"
+  ],
+  "tags": ["disk cleanup", "storage", "macos", "windows", "file management"]
+}

@@ -1,0 +1,46 @@
+{
+  "tagline": "Turns documents, topics or slide images into natively editable PowerPoint decks, and can restyle, refill or narrate decks you already have.",
+  "overview": [
+    "PPT Master is a presentation workflow for people who want an AI-made deck they can keep editing in PowerPoint, not a picture of slides. Give it a PDF, Word file, web page, pasted text or just a topic, and it produces a .pptx built from native PowerPoint shapes, text, images, charts and tables. It also works on existing decks: redesigning them, filling them with new content while keeping the design, turning them into reusable templates, and adding animation or voice narration.",
+    "Each request is routed into one of three paths: generate a new deck, create a reusable Brand, Style, Layout or Deck template, or edit an existing .pptx while leaving untouched pages exactly as they were. In the default generate path the agent first confirms purpose, audience, format, page count and visual direction with you, then writes a design spec, draws each page as an SVG vector image and converts it into editable PowerPoint objects. A quick mode skips the confirmations. It can generate or search for images, apply native transitions and animations, and turn speaker notes into narration.",
+    "The finished deck lands in an exports folder, with page previews in the default flow and, on request, a version with data-backed PowerPoint charts and tables. The author is upfront about trade-offs: it uses a lot of AI model tokens, quality depends heavily on the model you run it with, the first draft usually needs some polishing by hand, and automatic MP4 video export only works with PowerPoint 2016 or later on Windows."
+  ],
+  "capabilities": [
+    "Creates editable .pptx decks from PDFs, Word files, web pages, pasted text or a topic it researches.",
+    "Rebuilds slide screenshots or page images into layered, editable PowerPoint pages, using a vision-capable AI model.",
+    "Redesigns an existing deck while keeping its wording, page count and slide order.",
+    "Fills an existing .pptx with new content, keeping its design and leaving unchanged pages untouched.",
+    "Builds reusable Brand, Style, Layout or Deck templates from your reference decks, images or documents.",
+    "Adds page transitions, object animations and per-slide voice narration from speaker notes, including cloned voices.",
+    "Sources images by AI generation or free web search, adding a credit line when a license requires attribution."
+  ],
+  "useCases": [
+    "You have a 30-page PDF report and need a 10-slide deck for Monday that colleagues can still edit.",
+    "Your company has a branded PowerPoint template and you want this quarter's numbers put into it without breaking the design.",
+    "You only have screenshots of an old presentation and want them back as editable slides.",
+    "You want a narrated, self-running version of a training deck to share as a video.",
+    "Your existing deck looks dated and you want it redesigned without changing the wording or slide order."
+  ],
+  "howItWorks": [
+    "Runs a short integrity check script, then decides which path your request belongs to: generate, create template, or edit an existing deck.",
+    "Converts your source files, researches any factual gaps, and confirms purpose, audience, page count and visual style with you (skipped in quick mode).",
+    "Writes a design spec, gathers images through AI generation or web search, and authors each page as an SVG drawing.",
+    "Runs quality checks, including chart verification, then uses its Python scripts to export a native .pptx into the exports folder.",
+    "Optionally adds animations, generates narration audio with edge-tts or a cloud voice service, embeds it, and on Windows can have PowerPoint export an MP4."
+  ],
+  "requirements": [
+    "Python 3.10 to 3.14, plus the project's Python packages installed with pip install -r requirements.txt",
+    "The PPT Master project files on your computer (by git clone, ZIP download or a skill installer), since it runs its own scripts",
+    "A capable AI model with a large context window; the author recommends Kimi K3 or Claude and warns that token usage is high",
+    "Optional: an image-generation API key (for example OpenAI or Google) or free Pexels and Pixabay keys for better image search; the agent's own image tool also works",
+    "Optional: Pandoc, only for older formats such as .doc, .odt, .rtf or .tex",
+    "Optional: Windows with PowerPoint 2016 or later for automatic MP4 export; the default edge-tts narration needs an internet connection"
+  ],
+  "examplePrompts": [
+    "Please create a PPT from projects/q3-report/sources/report.pdf.",
+    "Quickly generate a 5-page deck from this article, no need to confirm with me.",
+    "Fill our company template deck with this quarter's results and keep the design.",
+    "Generate narration for this deck from the speaker notes and re-export it with audio embedded."
+  ],
+  "tags": ["powerpoint", "slides", "presentations", "templates", "narration"]
+}

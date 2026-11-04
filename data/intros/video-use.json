@@ -1,0 +1,45 @@
+{
+  "tagline": "Edits raw footage into a finished video through conversation: cuts filler and retakes, grades color, adds subtitles and animated overlays.",
+  "overview": [
+    "Video Use is an open-source, conversation-driven video editor from the browser-use team. You put your raw clips in a folder, start your agent there and describe what you want, for example asking it to edit the takes into a launch video. The agent studies the footage, proposes an editing plan in plain English, waits for your approval, then renders a finished final.mp4. It works for talking-head videos, tutorials, interviews, montages and travel footage, and suits creators who would rather describe an edit than drag clips along a timeline.",
+    "The agent does not watch every frame. It transcribes each clip with ElevenLabs Scribe, which gives word-level timestamps, speaker labels and sounds such as laughter, packs that into a compact transcript it reads like a script, and only looks at filmstrip and waveform images at decision points. Cuts snap to word boundaries with tiny audio fades so nothing pops. The skill sets twelve hard rules for subtitles, overlays and timing, and requires the agent to inspect its own render at every cut before showing you anything.",
+    "You get a preview, then a final video and a project.md notes file, so the next session picks up where you left off. Setup is technical (cloning the project, Python, ffmpeg), and transcription uses ElevenLabs credits. The agent cannot actually listen, so it reports loudness measurements rather than judging how the mix sounds, and music choices are left to you."
+  ],
+  "capabilities": [
+    "Removes filler words, false starts and dead space, and picks the best take of each moment across many clips.",
+    "Applies color grades per segment, from warm cinematic or neutral presets to custom ffmpeg looks.",
+    "Burns in subtitles in a style that fits the content, such as short uppercase chunks for social video.",
+    "Builds animated overlays like title cards, counters and diagrams with HyperFrames, Remotion, Manim or Python images, several at once.",
+    "Adds music and sound effects, lowers music under speech and normalizes loudness for publishing.",
+    "Pulls source clips from URLs and outputs landscape, vertical or square formats.",
+    "Checks the render at every cut and keeps session notes for later edits."
+  ],
+  "useCases": [
+    "You recorded six takes of a product pitch and want one tight 60-second launch video using the best delivery of each line.",
+    "You filmed a tutorial full of ums and long pauses and want it trimmed, subtitled and color corrected.",
+    "You have a pile of travel clips and want a short montage with a consistent look and captions.",
+    "You need a vertical cut of an interview for social media with bold subtitles and a few animated callouts."
+  ],
+  "howItWorks": [
+    "The agent inventories your clips with ffprobe, transcribes them with ElevenLabs Scribe (cached so nothing is transcribed twice) and builds a phrase-by-phrase transcript.",
+    "It describes what it sees, asks questions shaped by your footage (length, format, style, must-keep moments) and proposes a strategy, then waits for your go-ahead.",
+    "It writes an edit decision list, a file recording every cut, using word timestamps and silence gaps, and builds any animations in parallel sub-agents.",
+    "Python helper scripts grade each segment, join them with audio fades, add overlays and burn subtitles last, producing a quick 720p preview.",
+    "Before showing you the preview, it checks every cut for jumps, pops or hidden subtitles and measures loudness, fixing problems for up to three passes.",
+    "You give feedback in plain words, it re-renders, and the final export and session notes land in an edit folder next to your footage."
+  ],
+  "requirements": [
+    "The video-use project cloned from GitHub and linked into your agent's skills folder (Claude Code, Codex or another agent with shell access)",
+    "Python 3.10 or later with the project's packages installed via uv or pip",
+    "ffmpeg and ffprobe",
+    "An ElevenLabs API key for Scribe transcription, which uses your ElevenLabs credits",
+    "Optional: yt-dlp for downloading clips from URLs, Node.js 22 or later for HyperFrames or Remotion animations, and Manim for math-style animations"
+  ],
+  "examplePrompts": [
+    "Edit these takes into a 60-second launch video.",
+    "Inventory the clips in this folder and propose an editing strategy.",
+    "Cut the ums and long pauses from this tutorial, add subtitles and give it a warm cinematic grade.",
+    "Make a vertical version of this interview with bold captions and an animated title card."
+  ],
+  "tags": ["video-editing", "subtitles", "color-grading", "talking-head", "ffmpeg"]
+}

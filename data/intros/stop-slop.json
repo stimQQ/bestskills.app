@@ -1,0 +1,37 @@
+{
+  "tagline": "Edits drafts to strip out the phrases, structures and rhythms that make writing sound AI-generated, then scores the result out of 50.",
+  "overview": [
+    "Stop Slop is a writing clean-up skill for anyone who drafts or edits prose with AI help: bloggers, marketers, newsletter writers, students and professionals. It teaches the agent to spot the patterns readers now associate with machine writing and remove them, either while drafting or when reviewing text you paste in. It is a short set of rules with three reference lists, and needs no scripts or setup.",
+    "The skill gives the agent concrete targets rather than a vague instruction to sound human. It removes throat-clearing openers like 'Here's the thing', emphasis crutches like 'Let that sink in', business jargon such as 'deep dive' and 'circle back', and adverbs. It breaks up formulaic structures: 'it's not X, it's Y' contrasts, lists of what something is not, dramatic one-word fragments and quotable punchlines. It also asks for active voice with a real person as the subject, varied sentence lengths, specific claims instead of vague ones, and no em dashes.",
+    "Before handing text back, the agent rates it from 1 to 10 on directness, rhythm, trust, authenticity and density, and revises anything that totals below 35 out of 50. The rules are deliberately strict, such as cutting every adverb, so expect a lean, plain style that may not suit every voice. The phrase lists and examples are written for English prose."
+  ],
+  "capabilities": [
+    "Removes throat-clearing openers, emphasis crutches, filler and adverbs from drafts",
+    "Rewrites formulaic structures such as 'not X, it's Y' contrasts and negative listings",
+    "Replaces business jargon with plain words using a substitution table",
+    "Turns passive or abstract sentences into active ones with a named actor",
+    "Varies sentence length and paragraph endings, and removes em dashes",
+    "Scores text on five dimensions and revises anything under 35 out of 50"
+  ],
+  "useCases": [
+    "You drafted a LinkedIn post with AI and it reads like every other AI post in your feed.",
+    "You edit a newsletter and want contributor drafts cleaned of obvious AI tells before publishing.",
+    "You are writing a personal essay and want the agent's suggestions to sound like a person wrote them.",
+    "Your company blog posts keep opening with 'In today's fast-paced world' and you want a firmer style."
+  ],
+  "howItWorks": [
+    "Comes into play when you draft, edit or review prose, or ask to remove AI-sounding patterns.",
+    "Checks the text against its reference lists of banned phrases, jargon and structural clichés.",
+    "Rewrites the offending sentences: states the point directly, names who is acting, swaps vague claims for specifics and varies the rhythm.",
+    "Runs a quick checklist covering adverbs, passive voice, em dashes, matching sentence lengths and punchy one-line paragraph endings.",
+    "Scores the result on five dimensions and revises again if it falls below 35 out of 50."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Run stop-slop on this blog post draft.",
+    "Rewrite this LinkedIn post so it doesn't sound AI-written.",
+    "Edit my newsletter intro and remove any AI tells.",
+    "Score this essay for AI writing patterns and fix the weak spots."
+  ],
+  "tags": ["writing", "editing", "ai writing", "prose", "style"]
+}

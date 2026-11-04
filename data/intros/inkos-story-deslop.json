@@ -1,0 +1,38 @@
+{
+  "tagline": "Finds and fixes the generic, over-explained, AI-sounding parts of your fiction while keeping your plot, voice and best lines intact.",
+  "overview": [
+    "This skill is a focused editing method for fiction that reads as flat, mechanical, repetitive or machine-written. It comes from InkOS, an open-source story-writing system, where it powers the AI-style cleanup revision mode, but the method itself is plain guidance an agent can apply to any passage you share. Its description is written in both Chinese and English, and the agent answers in whatever language you use.",
+    "Many de-AI tricks simply delete a list of banned words. This method refuses to work that way. It asks what each passage is supposed to do in the story and whether that shows through action, image, evidence, choice or consequence. It looks for conclusions the scene has not earned, emotions named instead of shown, stock transitions, neatly balanced canned phrasing, decorative detail, summary standing in for a scene, and dialogue that only delivers information. It also separates real flaws from deliberate style: repetition can be rhythm, and short sentences can be pressure.",
+    "Repairs restore concrete causes and character-specific behaviour, while plot facts, point of view, character voice, pacing and strong original lines stay put. Inside an InkOS book it audits first and routes rewrites through InkOS's reviser, rather than pasting a replacement chapter into chat and claiming it was saved. It is a short editorial method, not a detector: it runs no detection software and does not score your text."
+  ],
+  "capabilities": [
+    "Diagnoses why a passage feels generic by asking what story job it should do and whether that job is visible.",
+    "Spots unearned conclusions, labelled emotions, stock transitions, canned symmetrical phrasing and summary that replaces scenes.",
+    "Flags dialogue that exists only to pass information to the reader.",
+    "Tells genuine flaws apart from intentional style choices such as rhythmic repetition or deliberate abstraction.",
+    "Rewrites with concrete causes and character-specific behaviour instead of deleting flagged words.",
+    "Preserves plot facts, viewpoint, character voice, pacing and your strongest original lines."
+  ],
+  "useCases": [
+    "Your AI-assisted chapter keeps telling the reader that characters felt a wave of emotion, and you want those moments shown instead.",
+    "Beta readers say your prose sounds generic, and you want to know which paragraphs are the problem and why before rewriting.",
+    "You drafted a short story with an AI model and want it to sound like you before submitting it.",
+    "A dialogue scene reads like an information dump and you want the exposition worked into action."
+  ],
+  "howItWorks": [
+    "Activates when you say prose feels generic, mechanical, over-explained, repetitive or AI-written.",
+    "Reads each suspect passage for function and effect using a seven-question checklist covering story purpose, shown versus explained emotion, detail, dialogue motivation and sentence rhythm.",
+    "Produces a diagnosis or revision brief that points to specific passages and notes which oddities are deliberate voice and should stay.",
+    "Revises by restoring concrete cause and character behaviour; inside an InkOS book it audits first and leaves the saved rewrite to InkOS's revision tool."
+  ],
+  "requirements": [
+    "Optional: the InkOS writing app (Node.js 22.16 or newer plus a language-model API key), if you want revisions saved into an InkOS book with version history"
+  ],
+  "examplePrompts": [
+    "This chapter sounds AI-generated. Find what makes it feel generic and fix it without changing the plot.",
+    "Clean up the AI tells in this scene but keep my narrator's voice.",
+    "Why does this paragraph feel flat? Diagnose it before rewriting anything.",
+    "Revise this dialogue so it isn't just exposition."
+  ],
+  "tags": ["fiction", "editing", "ai-writing", "prose", "revision"]
+}

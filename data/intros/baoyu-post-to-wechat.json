@@ -1,0 +1,50 @@
+{
+  "tagline": "Sends your Markdown or HTML article to a WeChat Official Account as a formatted draft, with theme, cover and image uploads handled for you.",
+  "overview": [
+    "Baoyu Post To Wechat takes an article you have written and gets it into your WeChat Official Account (微信公众号), the main publishing channel for newsletters and brand accounts in China. It is for writers and small teams who draft in Markdown, HTML or plain text and are tired of pasting into the WeChat editor and re-uploading every image. It also creates image-text posts (贴图), WeChat's format for up to nine images with a short caption. The skill replies in your language, but the platform it works with is Chinese.",
+    "It offers three ways to publish. The recommended API method uses your account's AppID and AppSecret to upload images and the cover and save a draft directly. The browser method opens Chrome, lets you log in by scanning a QR code, and pastes the formatted article into the editor, swapping in images one by one. A remote API option routes the API calls through your own server when WeChat's IP allowlist excludes your computer. Markdown is styled with one of four themes and a color preset, and ordinary links become citations at the end of the article.",
+    "The result is a draft in your account's draft box (or a filled-in editor with the browser method); you still review and press publish yourself. Title, summary and author come from your file or are generated from the content, and a cover image is required for API drafts. API setup needs access to your account's developer settings, and the browser method needs Chrome plus system permissions for clipboard and keystrokes."
+  ],
+  "capabilities": [
+    "Converts Markdown into WeChat-ready formatted articles using the default, grace, simple or modern theme and color presets.",
+    "Saves articles as drafts through the official WeChat API, uploading inline images and the cover automatically.",
+    "Posts through a logged-in Chrome window instead, if you prefer not to set up API credentials.",
+    "Creates image-text (贴图) posts with up to nine images, shortening the title and caption to WeChat's limits.",
+    "Fills in title, summary, author, cover and the 'read original' link from your file, or generates them.",
+    "Turns external links into end-of-article citations and sets comment options such as fans-only comments.",
+    "Manages several Official Accounts, each with its own credentials and defaults."
+  ],
+  "useCases": [
+    "You write in Markdown and want each finished post to land in your WeChat draft box already formatted, with images uploaded.",
+    "You run a personal and a company Official Account and want to publish to either without mixing up settings.",
+    "You have six travel photos and a short caption and want them posted as a WeChat image-text post.",
+    "Your account's IP allowlist only includes a server, so you need to publish from your laptop through that server."
+  ],
+  "howItWorks": [
+    "On first use it asks for your defaults (theme, color, author, publishing method, comment settings) and saves them in a preferences file.",
+    "It checks whether you gave it HTML, Markdown or plain text; plain text is saved as a Markdown file first.",
+    "It picks the publishing method and, if API credentials are missing, walks you through adding your AppID and AppSecret.",
+    "It settles the theme and color, checks the title, summary, author and cover image, and asks for anything missing.",
+    "Its bundled scripts, run with Bun, convert the article, upload images and save the draft, or paste it into the WeChat editor in Chrome.",
+    "It reports what was done, including the draft ID for API posts, and points you to the draft box to review and publish."
+  ],
+  "requirements": [
+    "A WeChat Official Account (微信公众号) that you can log in to.",
+    "Bun, or Node.js so the skill can run Bun through npx.",
+    "For the API method: your account's AppID and AppSecret, with your computer's IP address on the account's IP allowlist.",
+    "For the browser method: Google Chrome; on macOS, Accessibility permission for your terminal and the Xcode command line tools; on Linux, xdotool or ydotool.",
+    "Optional: an SSH-reachable server on the allowlist, for the remote API method."
+  ],
+  "examplePrompts": [
+    "Post article.md to my WeChat Official Account using the grace theme",
+    "Publish this Markdown file to WeChat as a draft",
+    "Make a WeChat image-text post with the photos in ./photos and this caption",
+    "Post this HTML article to my 公众号 using the browser method"
+  ],
+  "tags": [
+    "wechat",
+    "publishing",
+    "markdown",
+    "official account"
+  ]
+}

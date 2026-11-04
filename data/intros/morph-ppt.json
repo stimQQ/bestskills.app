@@ -1,0 +1,44 @@
+{
+  "tagline": "Builds PowerPoint decks where shapes glide, grow and rotate from slide to slide using Morph transitions, all planned before building.",
+  "overview": [
+    "Morph PPT is for anyone who wants a presentation with continuous, Keynote-style motion: a circle that drifts across the screen as you click, or a headline that shrinks into the corner to make room for the next point. It produces a real .pptx file that uses PowerPoint's built-in Morph transition. The work is done through OfficeCLI, a free open-source command-line tool that lets an AI agent create and edit Office files without Microsoft Office installed.",
+    "Morph only animates a shape when the same shape appears on neighbouring slides under exactly the same name. When that slips, the motion silently turns into a plain fade, which is the usual failure in AI-made decks. The skill gives the agent a naming system that separates background scenery, evolving content shapes and one-slide text, a rule for parking finished shapes just off the slide edge so they slide away instead of vanishing, and a motion plan written before any slide is built. It also points the agent to a library of 52 visual styles for palette and mood ideas.",
+    "You get three files: the .pptx, a re-runnable build script, and a brief that records the outline, the chosen style and the motion plan. Before calling the deck done, the agent runs checks for stray shapes, slides with no visible motion, mismatched names and text mangled by the shell, and every content slide gets speaker notes. Morph only plays in PowerPoint 365, PowerPoint Online, Keynote or WPS; LibreOffice, Google Slides and most web previews show static slides or a simple fade."
+  ],
+  "capabilities": [
+    "Creates a .pptx where named shapes move, resize, rotate or change colour between slides using PowerPoint's Morph transition.",
+    "Plans every slide-to-slide motion in a table before building, so shape names match and nothing lingers on screen.",
+    "Slides finished content off the edge of the canvas instead of deleting it, so exits animate visibly.",
+    "Picks a look from a library of 52 visual styles grouped by mood, then applies its palette and signature shapes.",
+    "Adds speaker notes to every content slide, since minimal morph slides rely on notes to carry the talk.",
+    "Checks the finished deck for stuck shapes, flat transitions, mismatched names and garbled price text like $9/mo.",
+    "Delivers a re-runnable build script and a planning brief alongside the deck, so changes are easy to redo."
+  ],
+  "useCases": [
+    "You're launching a product and want the hero shape to glide and grow across the opening slides like a keynote.",
+    "You have a five-step process and want one highlight shape to travel from step to step as you click through.",
+    "Your team presents in PowerPoint 365 and you want a story deck that feels continuous rather than a series of static pages.",
+    "You want section dividers where background shapes rearrange themselves to signal a new chapter of the talk."
+  ],
+  "howItWorks": [
+    "Checks that OfficeCLI is installed and, if not, installs it with a one-line command for macOS, Linux or Windows.",
+    "Works out the audience, purpose and storyline, then writes a brief with a slide-by-slide outline, a named visual style and a table of which shapes move on each slide.",
+    "Builds the deck with OfficeCLI commands, giving identical names to shapes that should morph and switching on the Morph transition for each following slide.",
+    "For longer decks, uses helper scripts (Python or Bash) that copy the previous slide, apply Morph and move old content off-canvas.",
+    "Runs file validation, shape-position checks and an HTML preview to catch leftover shapes, flat transitions and text errors, then hands over the deck with a reminder of which apps play Morph."
+  ],
+  "requirements": [
+    "OfficeCLI, a free command-line tool for Office files (the agent can install it with one command; Microsoft Office is not needed to build the file)",
+    "PowerPoint 365, PowerPoint Online, Keynote or WPS to actually see the Morph motion",
+    "OfficeCLI's base PowerPoint guide (officecli-pptx, from the same repository), whose design rules this skill assumes the agent has read",
+    "jq, a small command-line JSON tool used by several of the built-in checks",
+    "Python 3 if the agent uses the Python helper script for longer decks (a Bash version is also included)"
+  ],
+  "examplePrompts": [
+    "Make a 6-slide product launch deck with smooth morph transitions between slides.",
+    "Turn this outline into a PowerPoint where a circle moves and grows across each slide, Keynote style.",
+    "Build a .pptx where the shapes stay on screen and animate continuously as I advance.",
+    "Create a pitch deck for our coffee brand with continuous animation across slides."
+  ],
+  "tags": ["powerpoint", "slides", "animation", "morph", "presentations"]
+}

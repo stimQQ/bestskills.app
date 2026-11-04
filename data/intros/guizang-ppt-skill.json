@@ -1,0 +1,45 @@
+{
+  "tagline": "Builds polished web-page slide decks in a single HTML file, in an editorial magazine style or a Swiss grid style, with a full presenter mode.",
+  "overview": [
+    "This skill makes presentations as one self-contained HTML file that you open in a browser and swipe through sideways, instead of a PowerPoint file. It is written in Chinese by the creator Guizang (歸藏), who distilled it from his own talks, and it suits keynote-style talks, product launches, demo days and personal presentations with a strong visual voice. The author says it is not a good fit for large data tables, training courseware or decks that several people need to edit.",
+    "There are two fixed visual systems. Style A, electronic magazine meets e-ink, uses serif headlines, warm colours and a flowing WebGL background, like Monocle magazine with code pasted in. Style B, Swiss International Style, uses sans-serif type, a fine grid and dot background, a single strong accent such as International Klein Blue, square corners and extreme size contrast. Instead of writing slides from scratch, the agent copies a ready template and fills it with pre-built layouts (10 for Style A, 22 locked layouts for Style B), using preset colour themes or a script that turns your brand colour into a matching theme.",
+    "Every deck includes a presenter mode: press P for a speaker view with current and next slide, notes, a timer and rehearsal log, alongside a separate audience window with laser pointer, blackout and freeze. The agent writes speaker notes for each slide, checks the deck against a detailed checklist and validation scripts, and you preview it simply by opening index.html in a browser."
+  ],
+  "capabilities": [
+    "Generates a single-file HTML deck that pages sideways by arrow keys, scroll wheel or touch, with an overview grid.",
+    "Offers two visual styles, an editorial magazine look and a Swiss grid look, each with ready-made layouts.",
+    "Applies one of five magazine or four Swiss colour themes, or builds a constrained theme from your brand colour.",
+    "Writes speaker notes per slide with purpose, talking points, transitions and planned minutes within 90% of your time slot.",
+    "Includes a presenter view with audience-screen sync, timer, rehearsal records, optional auto-advance, laser pointer and blackout.",
+    "Places screenshots on built-in themed backgrounds and, in Codex, can generate matching photos or infographics.",
+    "Checks layouts with validation scripts and a quality checklist, including overflow and spacing measurements."
+  ],
+  "useCases": [
+    "You're giving a 30-minute industry talk next week and want slides that look like a design magazine, not a corporate template.",
+    "You're presenting an AI product at a demo day and want bold Swiss-style KPI pages and a timeline.",
+    "You've written a long article and want a 7-page deck for a meetup, with speaker notes to rehearse from.",
+    "You want to rehearse with a timer and see the next slide while the audience screen shows only the current one."
+  ],
+  "howItWorks": [
+    "Optionally checks the skill's GitHub source for updates and asks you before updating.",
+    "Asks up to seven questions: style A or B, audience, talk length, source material, images and screenshots, colour theme, and must-haves.",
+    "Copies the chosen HTML template into your project folder with an images folder, then sets a preset theme or runs a Node.js script to build one from your brand colour.",
+    "Plans the light and dark rhythm of the slides, fills in layouts from that style's layout library, and writes speaker notes for each slide.",
+    "Runs Node.js validation scripts for presenter mode and Swiss layouts, works through the checklist, then opens the deck in a browser for a visual check."
+  ],
+  "requirements": [
+    "A modern web browser to view and present the deck",
+    "Node.js, to run the brand-colour and validation scripts",
+    "An internet connection while presenting, since the web fonts and icons load from online services",
+    "Optional: Git, so the agent can check for updates to the skill",
+    "Optional: Playwright, which lets the Swiss-style validator measure the rendered pages",
+    "Optional: an image-generation tool for illustrations (the built-in flow targets Codex with OpenAI's image models)"
+  ],
+  "examplePrompts": [
+    "Make a Swiss-style web PPT from this article, around 7 slides.",
+    "Turn this Markdown into a magazine-style presentation for a 20-minute talk.",
+    "Add speaker notes and timing to every slide of this deck so I can rehearse in presenter mode.",
+    "Create a horizontal swipe deck for our product launch in the IKB blue Swiss theme."
+  ],
+  "tags": ["slides", "html", "presentations", "public-speaking", "design"]
+}

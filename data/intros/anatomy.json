@@ -1,0 +1,50 @@
+{
+  "tagline": "Builds detailed, interactive isometric drawings that explain a technical idea as a working machine, as SVG, HTML, React or printable PDF.",
+  "overview": [
+    "Anatomy makes explanatory figures for docs, blog posts, landing pages and articles. Instead of boxes and arrows, it invents a real physical object whose working is the concept: a cache that skips repeated work becomes a pin-tumbler lock, and one shared graphics context serving many canvases becomes a plotter with a single print head. The result is an isometric drawing (a 3D-looking view without perspective) made of dozens of small shaded parts that move when you hover, click or type. It is aimed at developers, technical writers and designers comfortable with Node.js projects.",
+    "The skill brings its own drawing kit, eight finished example figures and detailed craft rules. The agent gathers the true numbers behind the idea, picks the object and writes a parts list of 40 or more parts, then builds the geometry with the kit and paints it back to front. Each figure sits in a card with a title, a hint and a live readout driven by the same model that moves the parts. Optional WebGL effects add fire, water or lamp light, and a beta 3D mode lets parts turn. Scripts then screenshot the result in headless Chrome and check that every line ends on something.",
+    "You receive source code you own: a Node build script and the standalone page it writes, a single SVG file, or React components, in a light or dark theme. Finished figures can also be printed as A4 PDFs. It is slow on purpose: a simple figure can take up to an hour and a dense one two to four hours. It does not draw charts, people or maps."
+  ],
+  "capabilities": [
+    "Invents a machine, instrument or piece of furniture whose mechanism maps onto the idea you want explained.",
+    "Draws figures with 40 to 150 or more shaded solid parts, framed in a card with title, hint and live readout.",
+    "Adds calm motion that responds to pointer and keyboard and goes still for people who prefer reduced motion.",
+    "Adds WebGL effects such as fire, exhaust, water, caustics or lamp light that sit inside the drawing.",
+    "Outputs a standalone HTML page, a single SVG file or React and Next.js components, in light or dark theme.",
+    "Prints finished figures as A4 or Letter PDFs: a poster, a technical drawing or a two-to-four-page explainer.",
+    "Checks its own work with screenshots, a geometry audit and a line-end check in headless Chrome."
+  ],
+  "useCases": [
+    "You are writing a developer blog post about rate limiting and want an interactive figure readers can play with instead of a flowchart.",
+    "Your product's landing page needs a high-end technical illustration that shows how the system works.",
+    "Your documentation explains database connection pooling and you want a React figure that fits your site's dark theme.",
+    "You teach an engineering topic and want a printable A4 poster of a working apparatus with every part labeled."
+  ],
+  "howItWorks": [
+    "The agent sizes the job as a Figure, Hero or Epic and gives a time estimate for the larger sizes; it will not start an Epic without your go-ahead.",
+    "It collects the real numbers behind the idea, picks an object whose motion maps to it, and writes a parts list.",
+    "Using the bundled drawing kit in Node.js, it builds each part once, sorts parts in correct depth order and frames the figure in a card.",
+    "It adds motion, plus WebGL or 3D layers if needed, and writes the page, SVG or React files.",
+    "Bundled scripts capture desktop, phone and close-up screenshots in headless Chrome and run the geometry audit and line check until they pass.",
+    "On request it prints PDFs, or, only with your explicit yes, submits the figure to the Anatomy community gallery on GitHub."
+  ],
+  "requirements": [
+    "Node.js 20.10 or newer; the kit uses only built-in modules, so there is nothing to npm install",
+    "Google Chrome or Chromium, run headless for the screenshot and line checks",
+    "React 18 or newer, only if you want the figure as React or Next.js components",
+    "Optional: a GitHub account and the GitHub CLI, only for publishing a figure to the community gallery"
+  ],
+  "examplePrompts": [
+    "/anatomy explain how a token bucket rate limiter works, interactive",
+    "Make an isometric SVG explaining how a CDN edge cache handles hits and misses, dark theme",
+    "Draw a Bunsen burner where opening the air collar turns the flame blue, as one HTML file",
+    "Turn my finished figure into a printable A4 poster"
+  ],
+  "tags": [
+    "isometric",
+    "illustration",
+    "svg",
+    "diagrams",
+    "interactive"
+  ]
+}

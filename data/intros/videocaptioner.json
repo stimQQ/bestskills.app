@@ -1,0 +1,41 @@
+{
+  "tagline": "Transcribes, translates and burns styled subtitles into your videos from one command, with free speech recognition for Chinese and English.",
+  "overview": [
+    "VideoCaptioner, known in Chinese as 卡卡字幕助手, is an open-source subtitle tool from China, and this skill lets your AI agent drive its command-line version. It is for video creators, teachers and anyone who needs subtitles: turn speech into an SRT file, translate existing subtitles into another language, or produce a finished video with the captions burned into the picture.",
+    "The agent runs the videocaptioner program with the right options instead of writing subtitles by hand. It can use free speech recognition engines from the Chinese editing apps Bijian and Jianying, translate for free through Bing or Google, and burn subtitles in with FFmpeg in several styles: classic outlined text, an anime preset, a preset for vertical videos, or modern rounded background boxes with your own colours and fonts. Bilingual layouts can put the translation above or below the original line.",
+    "Free transcription only covers Chinese and English; other languages need OpenAI's Whisper API or a local whisper.cpp model. Fixing recognition errors, re-splitting lines and higher-quality AI translation need an API key for an OpenAI-compatible model. It can also download videos from YouTube or Bilibili first, and it handles audio files such as podcasts by skipping the video step."
+  ],
+  "capabilities": [
+    "Transcribes video or audio into SRT, ASS or JSON subtitles, free for Chinese and English.",
+    "Translates subtitles into around 38 languages with free Bing or Google, or an AI model for higher quality.",
+    "Uses an AI model to fix recognition errors and re-split subtitle lines when you provide an API key.",
+    "Burns subtitles into video in outline, anime, vertical or rounded-box styles with custom colours, fonts and sizes.",
+    "Creates bilingual subtitles with the translation above or below the original, or translation only.",
+    "Downloads videos from YouTube, Bilibili and similar sites before subtitling them."
+  ],
+  "useCases": [
+    "You recorded a Chinese-language tutorial and want an English-subtitled version for YouTube.",
+    "You have a podcast episode and need a clean transcript file.",
+    "You already have an SRT file and want bilingual Chinese and English subtitles for a Bilibili upload.",
+    "You make vertical short videos and want styled captions with rounded backgrounds burned in."
+  ],
+  "howItWorks": [
+    "The agent checks the tool's built-in help to confirm the current options before running anything.",
+    "It transcribes the speech with an engine that suits the language: free Bijian or Jianying for Chinese and English, Whisper for others.",
+    "If you want, it cleans up the text with an AI model and translates it with Bing, Google or an AI model.",
+    "It burns the subtitles into a new video with FFmpeg in your chosen style and quality, or saves subtitle files only.",
+    "Stages can run as one combined command or one at a time, so you can review subtitles before they go into the video."
+  ],
+  "requirements": [
+    "Python 3.10 to 3.12 with the videocaptioner package (pip install videocaptioner)",
+    "FFmpeg, for burning subtitles into video",
+    "An API key for an OpenAI-compatible model, only for AI cleanup, AI translation or the Whisper API"
+  ],
+  "examplePrompts": [
+    "Add English subtitles to this Chinese video and burn them in: lecture.mp4",
+    "Transcribe interview.mp3 to an SRT file.",
+    "Translate subs.srt into Japanese and keep the original text above the translation.",
+    "Burn these subtitles into my vertical video with rounded background boxes."
+  ],
+  "tags": ["subtitles", "transcription", "translation", "video", "bilibili"]
+}

@@ -1,0 +1,45 @@
+{
+  "tagline": "Plans, drafts, cites, reviews and formats academic papers step by step, from first outline to a LaTeX, Word or PDF manuscript.",
+  "overview": [
+    "Academic Paper is a writing assistant for graduate students, researchers and academics producing a journal article, conference paper, thesis chapter, literature review, case study or policy brief. It works across disciplines, with higher education research as its default reference field. Beyond full drafting it handles narrower jobs: planning a paper through guided questions, writing an abstract, checking or converting citations, turning reviewer comments into a revision plan, auditing a rebuttal letter, and writing an AI-use disclosure for a specific journal or conference.",
+    "It splits the work among twelve specialised roles, such as a literature strategist, an argument builder, a citation checker and a simulated peer reviewer, and stops for your confirmation after the setup interview and after the outline. Its rules are strict: every reference must be verified by DOI or web search, never invented; every paper gets data availability, ethics, author contribution, conflict of interest and funding statements; and the draft is reviewed on five dimensions with at most two revision rounds. Optionally it can learn your writing voice from three or more of your past papers.",
+    "You get a draft in Markdown and, when the extra tools are installed, a Word file through Pandoc or a LaTeX and PDF version, with citations in APA 7, Chicago, MLA, IEEE or Vancouver. The abstract is written separately in two languages, Traditional Chinese and English by default, rather than translated. The process is long and asks many questions, and its authors are clear that you remain the author: treat everything it produces as a draft to check."
+  ],
+  "capabilities": [
+    "Runs a setup interview, then drafts a full paper section by section with a word-count plan and an argument map.",
+    "Guides you chapter by chapter with Socratic questions when you are unsure how to structure the paper.",
+    "Checks citations against the reference list and DOIs, and converts between APA 7, Chicago, MLA, IEEE and Vancouver.",
+    "Writes bilingual abstracts with keywords, composed separately in each language rather than translated.",
+    "Turns unstructured reviewer comments into a revision roadmap and audits your rebuttal letter for missed points.",
+    "Writes venue-specific AI-use disclosure statements for journals and conferences such as Nature, NeurIPS, ICLR and The Lancet.",
+    "Produces figure code in Python or R and exports to LaTeX, Word, PDF or Markdown."
+  ],
+  "useCases": [
+    "You have a research question and a folder of sources and need a structured first draft of a journal article in APA 7.",
+    "You received three pages of reviewer comments and want a clear list of what to fix, what to push back on, and a response skeleton.",
+    "Your target journal wants IEEE references but your manuscript uses APA, and every citation needs converting and checking.",
+    "You are starting a thesis chapter, feel stuck on its structure, and want to be walked through it with questions instead of handed a draft.",
+    "Before submitting to a conference, you need an AI-usage statement that matches that venue's policy."
+  ],
+  "howItWorks": [
+    "It asks about paper type, discipline, target journal, citation style, output format, language and word count, and waits for you to confirm the setup.",
+    "It searches and screens the literature, or uses the sources you provide, then designs the outline and argument, which you approve before drafting.",
+    "It drafts the paper section by section, then checks the citations and writes the bilingual abstract in parallel.",
+    "A simulated peer reviewer judges the draft on originality, rigour, evidence, argument and writing, with up to two revision rounds.",
+    "It formats the final package as Markdown, Word through Pandoc, or LaTeX compiled to PDF with tectonic, and can add figure code."
+  ],
+  "requirements": [
+    "Works best in Claude Code; it can also be installed as a plugin in claude.ai or Claude Desktop on paid plans, where some automated checks and helper agents do not run.",
+    "Optional: Pandoc, to produce Word (.docx) files directly.",
+    "Optional: tectonic and the Source Han Serif TC font, for LaTeX-compiled PDF output.",
+    "Optional: Python, for the revision-patch workflow and a few extra checking commands.",
+    "Optional: an OpenAI or Google Gemini API key, if you want a second AI model to cross-check citations and reviews."
+  ],
+  "examplePrompts": [
+    "Write a paper on the impact of AI on higher education quality assurance.",
+    "Guide my paper: I want to write about declining birth rates and private university strategy but don't know how to structure it.",
+    "I got reviewer comments on my manuscript. Can you turn them into a revision roadmap?",
+    "Check my references and convert the citations to IEEE."
+  ],
+  "tags": ["academic writing", "research paper", "citations", "peer review", "latex"]
+}

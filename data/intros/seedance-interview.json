@@ -1,0 +1,40 @@
+{
+  "tagline": "Turns a feeling, a rough idea or a precise shot list into a Seedance 2.0 video brief by asking a few plain questions and proposing a draft.",
+  "overview": [
+    "The front door of the Seedance 2.0 prompt toolkit: a creative interview that turns whatever you bring into a production-ready brief. It adapts to three kinds of people. If you have no idea yet, it offers a few concrete starting points or drafts a concept from any scrap you give it. If you have a rough idea, it asks one short batch of plain questions. If you are a professional who already thinks in shots and lenses, it switches to your vocabulary and keeps your direction word for word.",
+    "Its questions follow strict rules: no more than five in one message, each about something you can picture rather than a technical setting, and each with a default you get by answering 'not sure'. Behind the scenes every plain answer decides a production setting: where people will watch decides the aspect ratio, and what they should feel shapes the camera, light, sound and pace. It runs the whole conversation in your language, with ready-made starting points in English, Chinese, Japanese, Korean, Spanish and Russian.",
+    "After one round of questions at most, it stops asking and shows a two- or three-sentence description of the finished video, the assumptions it made with one-word switches to change them, and a fuller director's brief. Casual users get the short version; professionals and multi-clip projects get a full shot contract. It then hands the brief to the prompt-writing parts of the toolkit, so it works as part of the full Seedance 2.0 package."
+  ],
+  "capabilities": [
+    "Recognizes whether you have no idea, a rough idea or professional direction, and changes its approach to match.",
+    "Offers up to three starting directions tailored to your idea, each with its trade-off explained in plain words.",
+    "Asks at most five numbered questions in one batch, each with a stated default for when you're unsure.",
+    "Translates feelings and viewing platforms into camera, lighting, sound, pacing and aspect ratio decisions without making you learn the terms.",
+    "Proposes a short treatment with switchable assumptions, so you can reply 'wider' or 'slower' instead of answering more questions.",
+    "For professionals and series, produces a shot contract covering shot size, lens feel, camera move, blocking, light, timing, audio and rights."
+  ],
+  "useCases": [
+    "You want a video for your bakery's Instagram but have no idea what it should show.",
+    "You have a half-formed idea about a grandmother teaching her grandson to cook and want help shaping it into a clip.",
+    "You are a director with a precise shot list and lens choices, and you want them turned into a Seedance-ready spec without being simplified.",
+    "Your idea is clearly bigger than one clip and you need a story plan before any prompt gets written."
+  ],
+  "howItWorks": [
+    "Works out which of the three kinds of user you are and drafts a safe starting premise from what you said.",
+    "Offers starting points or one batch of up to five plain questions, skipping anything your idea already answers.",
+    "Classifies the scene with an internal director's read and picks one coherent camera, light, blocking and sound setup.",
+    "Shows a mini-treatment, the assumptions it made with quick switches, and a production brief beneath.",
+    "Adjusts based on your reaction, then passes the brief to the prompt writer, or to the sequence planner for multi-clip stories."
+  ],
+  "requirements": [
+    "The full seedance-20 skill package installed, since the interview hands off to its other parts and reference files",
+    "Access to Seedance 2.0 through a service such as Dreamina, Jimeng, CapCut or an API provider when you want to generate the video"
+  ],
+  "examplePrompts": [
+    "I want to make a Seedance video but I don't know what about. Surprise me.",
+    "Help me turn my idea of a dog waiting at a train station into a video.",
+    "Interview me to build a Seedance brief for a 30-second perfume ad.",
+    "I have a shot list with lenses and blocking. Turn it into a Seedance shot contract."
+  ],
+  "tags": ["seedance", "ai video", "creative brief", "storytelling", "video prompts"]
+}

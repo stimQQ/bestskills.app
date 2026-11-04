@@ -1,0 +1,36 @@
+{
+  "tagline": "Drafts offer letters, employment agreements and employee handbook policies from fill-in templates, ready for a lawyer to review.",
+  "overview": [
+    "Employment Contract Templates gives your AI agent a ready set of HR documents to work from when you need to put a hiring decision in writing. It suits founders, office managers and small-business owners who handle hiring without a dedicated HR or legal team and want a solid first draft of an offer letter, an employment agreement or an employee handbook section instead of a blank page.",
+    "Instead of improvising, the agent works from three complete templates. The offer letter covers position, pay, benefits, contingencies and acceptance. The employment agreement has clauses on duties, term, compensation, confidentiality, intellectual property, non-compete and non-solicitation, termination and general provisions. The handbook section covers equal opportunity, anti-harassment, working hours, paid time off, sick leave, holidays, conduct, technology and social media. The agent also follows a short list of do's and don'ts, such as avoiding promises that could be read as an implied contract.",
+    "The templates follow US employment conventions, with at-will language, exempt and non-exempt status and 401(k) benefits, so readers elsewhere will need heavier adaptation. The skill states plainly that its output is not legal advice. Treat each draft as a starting point and have an employment lawyer in your jurisdiction review it before anyone signs."
+  ],
+  "capabilities": [
+    "Drafts an offer letter with title, start date, salary, bonus, equity, benefits, contingencies and a signature block.",
+    "Produces a full employment agreement covering duties, term, pay, confidentiality, IP assignment, termination and governing law.",
+    "Adds optional non-compete and non-solicitation clauses, flagged as varying in enforceability by jurisdiction.",
+    "Writes handbook policies on equal opportunity, harassment reporting, working hours, PTO, sick leave and conduct.",
+    "Switches between at-will and fixed-term wording depending on the arrangement you describe.",
+    "Points out risky phrasing, such as promises that might be read as an implied contract."
+  ],
+  "useCases": [
+    "You are making the first hire at a small company and need a professional offer letter to send by Friday.",
+    "Your startup has been hiring through informal emails and you want one consistent employment agreement for everyone from now on.",
+    "You need a basic handbook section on time off, harassment reporting and social media before new staff start.",
+    "You want a clean draft to bring to your lawyer so the review takes less time than drafting from scratch."
+  ],
+  "howItWorks": [
+    "You describe the role, the person and the terms: pay, start date, location, benefits and whether the job is at-will or fixed-term.",
+    "The agent picks the matching template (offer letter, employment agreement or handbook policy) from the skill's reference library.",
+    "It fills the bracketed placeholders with your details and removes or adapts clauses that do not apply.",
+    "It flags sections that depend on local law, such as non-compete terms, and reminds you to have legal counsel review the final document."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Write an offer letter for a full-time marketing manager starting March 1 at $85,000 with 15 days of PTO.",
+    "Draft an employment agreement for a senior engineer, including confidentiality and IP assignment clauses.",
+    "Create an employee handbook section covering PTO, sick leave and our anti-harassment policy.",
+    "Turn these hiring terms into a fixed-term 12-month employment contract."
+  ],
+  "tags": ["hr", "contracts", "offer letters", "hiring", "templates"]
+}

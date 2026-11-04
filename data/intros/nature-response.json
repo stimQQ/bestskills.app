@@ -1,0 +1,43 @@
+{
+  "tagline": "Turns an editor's decision letter and reviewer comments into separate point-by-point replies, a revision cover letter and a tracker of open items.",
+  "overview": [
+    "Nature Response helps researchers who have received a revise-and-resubmit decision and must answer every reviewer comment. Paste in the journal email, the reviewer reports, your notes on what you changed (in English or Chinese) or an existing rebuttal draft, and it drafts formal English replies, a cover letter for the editor, or a full revision package. It can also audit a draft you already wrote for missed comments, defensive tone or unsupported claims.",
+    "What it adds over a plain request is a strict process. It first confirms whether the decision is a major or minor revision and asks you if the letter does not say, then numbers every editor and reviewer comment. Reviewers are treated as unable to see each other's reports, so each gets a standalone letter that never mentions another reviewer, while an internal tracker handles overlaps and conflicts. It never invents experiments, line numbers or figure panels, and marks anything only you can supply as needing author input.",
+    "You get a strategy summary, a tracker showing each item's action, status and whether it blocks submission, per-reviewer letters and an optional cover letter. When you ask, it also produces LaTeX files from its templates, with revised manuscript text marked in red. If you write in Chinese, it adds a short Chinese checklist of facts you still need to provide. It drafts the correspondence; the experiments, analyses and final manuscript edits remain yours to do and confirm."
+  ],
+  "capabilities": [
+    "Reads a pasted journal email and pulls out the manuscript ID, decision type, deadline, required files and each reviewer's comments.",
+    "Numbers and classifies every comment by type and severity, then plans a response and manuscript change for each.",
+    "Writes a separate, self-contained English response letter for each reviewer, plus a concise cover letter for the editor.",
+    "Audits an existing rebuttal for skipped comments, defensive or accusatory wording, unsupported claims and missing locations.",
+    "Turns vague Chinese author notes such as 'we added experiments' into specific questions about what evidence is still needed.",
+    "Fills LaTeX templates for the cover letter, reviewer responses and a red-marked revised manuscript.",
+    "Checks a LaTeX package so quoted revised text, comment counts and marked versus clean manuscript versions still agree."
+  ],
+  "useCases": [
+    "Your paper came back with a major revision and three reviewer reports, and you need a plan for every comment before you start rewriting.",
+    "You wrote your revision notes in Chinese and need them turned into polished, restrained English replies for each reviewer.",
+    "Your co-author drafted a rebuttal that sounds irritated in places, and you want it checked for tone and for any comment it forgot to answer.",
+    "Two reviewers asked for opposite changes, and you need to answer each one without revealing what the other said.",
+    "The journal wants a LaTeX response letter and a manuscript with changes highlighted in red, and you want the files set up correctly."
+  ],
+  "howItWorks": [
+    "It works out what you need (a full package, a single reply, an audit or a cover letter) and confirms whether the decision is a major or minor revision.",
+    "It extracts the editor's instructions and each reviewer's comments, giving them stable IDs, and classifies each one by type, severity and required action.",
+    "It builds an internal tracker that is never shown to reviewers, then drafts a separate response for each reviewer and a cover letter if needed.",
+    "Each claimed change is tied to a manuscript location or left as a visible placeholder, and nothing is marked done without evidence you supplied.",
+    "It runs a quality check on completeness, tone and reviewer separation, and for LaTeX packages runs a Python script to catch mismatches before delivery."
+  ],
+  "requirements": [
+    "Part of the nature-skills collection: when it proposes manuscript edits it reads rules from the repository's shared support package, so install that package alongside it.",
+    "Optional: Python 3 to run the bundled LaTeX package consistency check (no extra packages needed).",
+    "Optional: a LaTeX installation if you want to compile the .tex letters and red-marked manuscript into PDFs yourself."
+  ],
+  "examplePrompts": [
+    "Here is the editor email and the reviewer comments. Draft a separate point-by-point response for each reviewer and a cover letter.",
+    "Turn my Chinese revision notes into English responses to Reviewer 1.",
+    "Check this rebuttal for missed comments, a defensive tone or claims without evidence.",
+    "Make a LaTeX response package and mark the changed manuscript text in red."
+  ],
+  "tags": ["peer review", "rebuttal letter", "academic", "journal revision", "latex"]
+}

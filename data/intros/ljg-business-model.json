@@ -1,0 +1,39 @@
+{
+  "tagline": "Turns project notes, interviews or a business plan into a Chinese nine-block Business Model Canvas image, marking what is known, guessed or missing.",
+  "overview": [
+    "Ljg Business Model, from Li Jigang's ljg-skills collection, draws a Business Model Canvas, the nine-block framework from the book Business Model Generation, from whatever material you have: a product description, interview notes, pitch text or a business plan. It is aimed at founders, product managers, students and consultants who want a clear one-page picture of who a business serves, what value it offers, how it delivers it, and how money comes in and goes out. The instructions and the finished canvas are in Chinese.",
+    "Its main difference from simply asking an AI is honesty about evidence. Every point on the canvas is labelled as coming from your material, as an inference with a stated reason, or as still to be filled in, and it does not fill gaps with industry assumptions or invent amounts, partners or scale. It keeps the classic layout, with costs and revenue along the bottom, tracks different customer groups across a multi-sided platform, and keeps users separate from payers and funding separate from revenue.",
+    "You get a landscape PNG, an editable HTML file and a JSON data file you can update later, for example when your pricing changes. A Bun script builds the canvas and a real browser screenshot exports it. The footer credits the original canvas from Strategyzer under its CC BY-SA 3.0 licence. It is not meant for valuation, general business analysis or the Lean Canvas variant."
+  ],
+  "capabilities": [
+    "Sorts your material into the nine canvas blocks, usually with two to four concrete points per block.",
+    "Labels each point as provided, inferred with its reasoning, or still to be filled in, and links it to its source.",
+    "Tracks several customer groups across blocks with codes such as C1 and C2 for multi-sided platforms.",
+    "Exports a landscape PNG plus editable HTML and JSON, with the width adjustable from 1200 to 2400 pixels.",
+    "Updates an existing canvas with new information, keeping unaffected points and flagging knock-on changes.",
+    "Checks the layout for overflow and missing blocks before export instead of shrinking or cutting text."
+  ],
+  "useCases": [
+    "You run a small startup and want a one-page canvas of your model built from the notes in your pitch document.",
+    "You interviewed both sides of a two-sided marketplace and want to see each side's value and revenue path on one chart.",
+    "Last week's canvas needs updating because you switched from per-order fees to an annual subscription.",
+    "For a class assignment, you need a clean Business Model Canvas of a case company built only from the case text."
+  ],
+  "howItWorks": [
+    "It confirms which business and scope you mean, asking one focused question if the material could describe several different models.",
+    "It reads its canvas guide for the nine block definitions, then sorts your material into the blocks with status labels and source references.",
+    "It writes the result as a JSON file and runs a Bun script that turns it into an offline HTML canvas.",
+    "It opens the HTML in a real browser, runs a built-in layout check and screenshots the canvas as a PNG at double resolution.",
+    "It shows you the PNG, links the HTML and JSON files, and points out missing information that affects understanding."
+  ],
+  "requirements": [
+    "Bun, a JavaScript runtime, to run the canvas rendering script.",
+    "A real browser your agent can open and screenshot to export the PNG; without one you get the HTML file only."
+  ],
+  "examplePrompts": [
+    "Draw a business model canvas from this: we supply small restaurants with ingredients and charge a commission on each order.",
+    "Turn these two-sided platform interview notes into a business model canvas.",
+    "Here is yesterday's canvas. We've switched to an annual subscription, please update it."
+  ],
+  "tags": ["business model canvas", "startups", "strategy", "chinese", "infographic"]
+}

@@ -1,0 +1,49 @@
+{
+  "tagline": "Picks the right publishing flow when you post videos, articles or image posts to Douyin, Xiaohongshu, Bilibili, YouTube and 13 more platforms.",
+  "overview": [
+    "Social Auto Upload is the front door to social-auto-upload, an open-source tool that publishes content to social platforms from your own computer. It is for creators and social media managers who post the same work to several places. It covers 17 destinations, mostly Chinese platforms such as Douyin, Xiaohongshu, Bilibili, Kuaishou, WeChat Channels (视频号), Weibo and Zhihu, plus YouTube, TikTok, Facebook and Instagram. The instructions are written in Chinese, and the agent can still talk to you in English.",
+    "It does not upload anything by itself. It works out which platform and content type you mean (a video, an article or an image post), then follows that platform's own publishing steps through the tool's sau command. It is deliberately careful: it asks when you have not named a platform instead of choosing one for you, checks the command's current options rather than guessing them, leaves logins to you without asking for passwords, and checks each platform's requirements separately even when the content is the same.",
+    "You end up with posts on the platforms you named, reported as published only when the platform or the command confirms it. If an upload times out, it looks for the post before trying again, so you do not get duplicates. The tool itself has to be installed first, which takes some command-line setup, and TikTok is handled through a separate Chrome-based flow rather than the sau command."
+  ],
+  "capabilities": [
+    "Matches your request to one of 17 platforms and to the right content type: video, article or image post.",
+    "Loads the detailed publishing steps for the chosen platform, or gives you the command to install them.",
+    "Checks that each target account is still logged in before publishing, and hands logins back to you.",
+    "Reviews the file, title, caption, tags, visibility, publish time and account before every post.",
+    "Publishes only to the platforms you name, checking each one's rules separately for the same content.",
+    "Confirms success from real evidence and checks for an existing post before retrying a failed upload."
+  ],
+  "useCases": [
+    "You finished a short video and want it on Douyin, Kuaishou and Xiaohongshu tonight without opening three creator dashboards.",
+    "You manage a brand's accounts and need a clear check of title, tags and publish time before anything goes live.",
+    "You wrote a long article and want to publish it on Zhihu and Xueqiu (雪球) with the images in place.",
+    "An upload seemed to hang and you want to know whether it went through before posting it again."
+  ],
+  "howItWorks": [
+    "It confirms the platforms, content type, account name and publishing method with you, asking if any platform is missing.",
+    "It opens the publishing instructions for each chosen platform, from the installed platform guide or the local copy of the project.",
+    "It runs the sau help command for that platform to confirm the current options before building any command.",
+    "It checks the account's login status; if you need to log in, it lets you do that on the platform's own page.",
+    "It reviews your file and post details, publishes platform by platform, and reports success only when there is proof."
+  ],
+  "requirements": [
+    "The social-auto-upload tool installed on your computer (Python 3.10 to 3.12, usually set up with uv), which provides the sau command.",
+    "The Chromium browser for patchright, the browser automation library the tool uses, installed once with patchright install chromium.",
+    "The detailed per-platform guides from the same package, or a local copy of the project's GitHub repository.",
+    "An account on every platform you want to post to; you complete each login yourself, by QR code or in a login window.",
+    "Optional: Node.js 22 or newer to publish Markdown articles with styled themes, and a proxy where Facebook, Instagram or YouTube are blocked."
+  ],
+  "examplePrompts": [
+    "Post videos/demo.mp4 to Douyin and Bilibili with the title 'Weekend in Hangzhou'",
+    "Publish this article to Zhihu and Xueqiu",
+    "Share these five photos as an image post on Xiaohongshu and Instagram",
+    "Which platforms can social-auto-upload publish articles to?"
+  ],
+  "tags": [
+    "social media",
+    "publishing",
+    "douyin",
+    "xiaohongshu",
+    "automation"
+  ]
+}

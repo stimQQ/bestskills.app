@@ -1,0 +1,48 @@
+{
+  "tagline": "Publishes your articles and videos to Zhihu, keeping images where you placed them, filling in topic and content labels, then checking the live post.",
+  "overview": [
+    "Zhihu Upload lets your AI agent publish to Zhihu (知乎), China's large question-and-answer and long-form writing platform. It is for writers, educators and creators who draft articles in Markdown, HTML or plain text, or who make videos, and want the agent to post them. It uses the sau command from the open-source social-auto-upload tool, which must be installed first. The instructions are in Chinese and the platform is Chinese.",
+    "Its strength is articles. Images written into your draft stay in the same paragraph on Zhihu, and the agent checks text, image order, formatting and links before submitting. If the Zhihu editor brings back an unfinished draft, it stops rather than overwrite it. For videos it knows Zhihu's limits on file size, length, title and description, and fills in the topic area, original or reposted status, and labels such as 'contains AI-generated content'. A prepare-only mode fills in the form and stops without publishing, so you can look first.",
+    "After publishing, it saves the post link in a result file and can open it to confirm the title matches. It treats 'prepared' as not published, and when the outcome is unclear it tells you to check Zhihu's creator center instead of posting twice. Custom covers, themes, columns, topic selection and scheduled posts (still experimental) are not fully supported yet."
+  ],
+  "capabilities": [
+    "Logs in to Zhihu in a browser window and checks that the saved session matches the right account.",
+    "Publishes articles from HTML, Markdown or TXT files with images kept in their original positions.",
+    "Uploads a video with title, description, topic area, original or repost status and a content label.",
+    "Lists Zhihu's current topic areas and label options so you can choose before posting.",
+    "Fills in and checks a post without publishing it, so you can review it first.",
+    "Opens the published post from its saved link to confirm it went up with the right title."
+  ],
+  "useCases": [
+    "You wrote a tutorial in Markdown with screenshots between paragraphs and want it on Zhihu exactly in that order.",
+    "You made an explainer video with AI voice-over and need it posted with the correct education topic and AI-content label.",
+    "You want to see how a long article will look in Zhihu's editor before it actually goes live.",
+    "An upload ended with an unclear result and you need to know whether the article was published before trying again."
+  ],
+  "howItWorks": [
+    "It logs you in with sau zhihu login under a name you choose; you type your password or code in the window yourself.",
+    "For articles, it checks the title length and your file, and for Markdown makes sure the one-time converter setup has been run.",
+    "For videos, it checks size, length, title and description limits, and fetches Zhihu's live topic and label menus when needed.",
+    "It fills in Zhihu's editor through an automated browser, then either stops for review or submits the post.",
+    "It reads the result file (published, prepared or unknown) and can open the post link to verify the title."
+  ],
+  "requirements": [
+    "The social-auto-upload tool installed on your computer (Python 3.10 to 3.12, usually set up with uv), so the sau command works; this skill only drives that tool.",
+    "Chromium for patchright, the browser automation library the tool uses, installed once with patchright install chromium.",
+    "A Zhihu account that you can log in to.",
+    "Node.js 22 or newer if you publish Markdown articles; HTML and TXT files do not need it."
+  ],
+  "examplePrompts": [
+    "Publish article.md to Zhihu with the title 'How I learned to cook in 30 days'",
+    "Upload this video to Zhihu as original content in the Education category",
+    "Fill in this Zhihu article but don't publish it yet",
+    "Check whether my last Zhihu post actually went live"
+  ],
+  "tags": [
+    "zhihu",
+    "articles",
+    "video upload",
+    "publishing",
+    "markdown"
+  ]
+}

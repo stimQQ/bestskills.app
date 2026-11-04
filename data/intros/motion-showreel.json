@@ -1,0 +1,44 @@
+{
+  "tagline": "Turns an idea into a code-animated MP4 of motion graphics, kinetic text or UI animation, with music, sound effects and optional narration.",
+  "overview": [
+    "Motion Showreel is for designers, creators and product teams who want an animated video built from graphics, typography or interface animation rather than filmed footage: a product promo, a motion portfolio piece, a logo reveal, kinetic type, a generative loop or a narrated explainer. The agent writes the animation as a web page and captures it frame by frame into a video. Pieces can run a few seconds or, split into chapters, up to 20 minutes. The skill's instructions are written in Chinese.",
+    "The process has fixed checkpoints. The agent first confirms the topic, length, landscape or portrait format, where music and sound effects come from, and whether there is narration. It then writes a brief with reference works to learn from, three candidate structures, a style from a library of 43 (Swiss editorial, ink-wash, synthwave, pixel game and more) and a list of clichés to avoid, and shows you style frames before animating. Music can be synthesized by built-in tools or cut to your own track using detected beats.",
+    "You preview the real picture and sound in a browser-based editing workspace and approve before any MP4 is exported. Automated checks then verify size, frame rate, duration, black frames and loudness. You receive the MP4, a poster image and editable source files. Text-to-speech narration only reads a script you wrote. It does not handle live-action footage, realistic people or editing of existing video."
+  ],
+  "capabilities": [
+    "Produces MP4 videos with editable source code, from short loops up to 20-minute chapter-based films",
+    "Offers three distinct visual directions as style frames when you have not picked a style",
+    "Draws on a 43-style library covering editorial, ink-wash, pixel game, comic panel, soft 3D and more",
+    "Synthesizes background music and sound effects, or syncs visuals to your own track's beats",
+    "Narrates your own script with Gemini or MiniMax text-to-speech, or uses a recording you supply",
+    "Analyzes a reference video you provide to measure its cuts, rhythm and motion",
+    "Checks size, frame rate, duration, black frames, loudness and loop seams before delivery"
+  ],
+  "useCases": [
+    "You are launching an app and want a 30-second animated promo showing the interface in motion.",
+    "You are a motion designer who needs a fresh logo reveal or title sequence for your portfolio.",
+    "You have written the script for a three-minute explainer and want animated visuals timed to the voiceover.",
+    "You have a favourite track and want kinetic typography cut to its beat for social media."
+  ],
+  "howItWorks": [
+    "On first use, runs a setup script that installs Playwright and a headless Chromium browser, which it uses to capture frames.",
+    "Asks for topic, duration, orientation, music, sound-effect and narration choices, then waits for your confirmation.",
+    "Writes a brief and renders style frames, either three for a chosen style or one each for three different directions, and waits again.",
+    "Builds the animation shot by shot, with picture, music, effects and narration all reading from one shared timeline.",
+    "Opens an editing workspace in your browser where you watch, scrub and adjust the audio mix before approving export.",
+    "Renders the MP4 with ffmpeg, runs automated quality checks and a review pass, then hands over the video, poster image and project files."
+  ],
+  "requirements": [
+    "Node.js 18 or newer",
+    "ffmpeg installed on your computer (for example with Homebrew on macOS or winget on Windows)",
+    "An agent that can run commands on your computer and open a local web page, not a chat-only app",
+    "Optional, for AI narration: a Google Gemini API key or a MiniMax API key"
+  ],
+  "examplePrompts": [
+    "Make a 20-second animated promo for my note-taking app, vertical format for social media.",
+    "Create an 8-second logo reveal for my studio, Northlight, with synthesized sound.",
+    "Here's my narration script. Turn it into a 2-minute animated explainer using Gemini text-to-speech.",
+    "I want a kinetic typography video timed to this music track."
+  ],
+  "tags": ["motion graphics", "video", "animation", "kinetic typography", "explainer"]
+}

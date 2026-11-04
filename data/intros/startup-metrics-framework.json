@@ -1,0 +1,37 @@
+{
+  "tagline": "Calculates and benchmarks the startup numbers investors ask about, from CAC, LTV and burn multiple to retention, GMV and sales pipeline.",
+  "overview": [
+    "Startup Metrics Framework helps founders, operators and anyone writing an investor update work out which numbers matter for their business and what good looks like. It covers SaaS, marketplace, consumer app and B2B sales models from pre-seed through Series A, so the agent can tell you which five to seven metrics deserve close attention at your stage instead of tracking fifty loosely.",
+    "The skill gives the agent explicit formulas and benchmark ranges rather than leaving it to guess. Examples include an LTV to CAC ratio above 3, CAC payback under 18 months, net dollar retention above 100 percent and a burn multiple under 2, alongside bands for DAU/MAU, Day 30 retention, viral coefficient, marketplace take rate and fill rate, and B2B win rates and sales cycle lengths. It also lists what investors typically expect at seed, Series A and later, plus common mistakes such as vanity metrics and unsegmented data.",
+    "You supply the raw numbers; the skill does not connect to your analytics or billing tools. What you get is calculated metrics, a comparison with the skill's benchmark ranges, and a compact dashboard-style summary you can paste into a board deck or investor email. The benchmarks are general rules of thumb, so treat them as context rather than verdicts."
+  ],
+  "capabilities": [
+    "Calculates MRR, ARR, growth rate, CAC, LTV, LTV:CAC, payback period, burn rate, runway and burn multiple.",
+    "Covers SaaS measures such as net new MRR, net dollar retention, gross retention, magic number, Rule of 40 and quick ratio.",
+    "Handles marketplace metrics: GMV, take rate, fill rate, repeat rate and supply-demand balance.",
+    "Measures consumer engagement with DAU/MAU, retention curves and viral coefficient.",
+    "Tracks B2B sales efficiency: win rate, sales cycle length, contract value, pipeline coverage and stage conversion.",
+    "Recommends focus metrics for pre-seed, seed and Series A, plus a daily-to-quarterly reporting rhythm.",
+    "Formats a short investor dashboard showing current values, trends and benchmark context."
+  ],
+  "useCases": [
+    "You are preparing a seed round and need to present CAC, LTV and payback in the form investors expect.",
+    "Your monthly board update is due and you want a one-screen metrics summary with trends and benchmarks.",
+    "You run a two-sided marketplace and are unsure whether your take rate and fill rate are healthy.",
+    "Your consumer app has plenty of downloads and you want to see whether retention and DAU/MAU tell a different story."
+  ],
+  "howItWorks": [
+    "The agent confirms your business model (SaaS, marketplace, consumer or B2B) and your funding stage.",
+    "It reads the skill's formula reference for revenue, unit economics and cash metrics, plus the section for your model.",
+    "It calculates each metric from the figures you provide and compares the results with the skill's benchmark ranges.",
+    "It picks five to seven core metrics for your stage, points out weak spots and formats a dashboard-style summary for investors or your team."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Our SaaS has $40K MRR, $1,500 CAC and 3% monthly churn. Calculate LTV, LTV:CAC and payback and tell me how we compare.",
+    "Which metrics should a pre-seed consumer app track, and what counts as good Day 30 retention?",
+    "Build an investor metrics summary from these monthly revenue, burn and new-customer figures.",
+    "Is a 12% take rate with a 70% fill rate healthy for a services marketplace?"
+  ],
+  "tags": ["startups", "metrics", "fundraising", "saas", "finance"]
+}

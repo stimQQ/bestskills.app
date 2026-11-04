@@ -289,14 +289,17 @@ function CodeBlock({ code, label }: { code: string; label?: string }) {
   );
 }
 
+// Anthropic's own document skills (built into claude.ai) live in the anthropics/skills repo.
 function PrebuiltSkillCard({ name, id, description }: { name: string; id: string; description: string }) {
   return (
-    <Link
-      href={`/skill/${id}`}
+    <a
+      href={`https://github.com/anthropics/skills/tree/main/skills/${id}`}
+      target="_blank"
+      rel="noopener noreferrer"
       className="p-4 rounded-xl bg-[#18181b] border border-[#27272a] hover:border-[#3f3f46] transition-colors"
     >
       <h4 className="text-base font-medium text-white mb-1">{name}</h4>
       <p className="text-sm text-[#71717a]">{description}</p>
-    </Link>
+    </a>
   );
 }

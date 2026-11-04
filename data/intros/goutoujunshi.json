@@ -1,0 +1,41 @@
+{
+  "tagline": "A Chinese-language dating and relationship adviser that steadies your emotions, reads chat evidence and suggests concrete next steps or messages.",
+  "overview": [
+    "Goutoujunshi, a joking Chinese term for a self-appointed strategist, is a relationship coach for anyone dealing with a crush, dating, a confusing chat, conflict, unequal effort, a breakup, reconciliation, infidelity or marriage and family issues. It is written in Chinese, draws on Chinese social and legal context, and supports straight, gay, lesbian, bisexual and other relationships. On first use it asks for a short profile of you and each person involved, including MBTI type, your own 0 to 100 overall rating and the backstory.",
+    "Each answer follows the same order: acknowledge your feelings, separate facts from guesses and unknowns, weigh reciprocity, practical circumstances, risk and opportunity cost, then give one clear recommendation with reasons. When there is a real trade-off it offers up to three versions: steady, playful and assertive. Screenshots and chat logs are read strictly: only visible words, speakers and timing count as facts, and it confirms who is who before analyzing. A bundled knowledge base covers relationship psychology, attachment, MBTI, consent, Chinese family law and safety, loaded only as needed.",
+    "If you just ask how to reply, the first thing you see is a message you can copy and send, followed by timing and what to do next. It reworks pickup-artist ideas such as cold reading into honest, reversible communication and refuses manipulation tactics like negging, gaslighting or sexual pressure. With your consent it keeps a small local profile across sessions, which you can view, pause or delete. It is not therapy, legal advice or a crisis service."
+  ],
+  "capabilities": [
+    "Writes ready-to-send replies with timing and follow-ups for a positive, vague or missing response",
+    "Analyzes chat screenshots, pasted logs and existing ChatLab data, separating visible facts from guesses",
+    "Compares several people you are considering on reciprocity, reliability, attraction and practical fit",
+    "Plans first moves, invitations and first dates, as well as scaling back one-sided effort or leaving gracefully",
+    "Keeps an optional, consent-based local relationship profile you can view, pause, revoke or delete",
+    "Recognizes danger such as domestic violence, stalking or coercion and points you to safety steps and support"
+  ],
+  "useCases": [
+    "Someone you like replied with just 'haha' and you want to know what to send next without overthinking it.",
+    "You are torn between two people and want a clear comparison of who is actually investing in you.",
+    "You have months of chat history with a partner who has gone cold and want an honest read of the trend.",
+    "You broke up recently, your ex wants to get back together, and you want to weigh it calmly."
+  ],
+  "howItWorks": [
+    "On first use, sends a short questionnaire about you, each person involved, the history, your goal and how upset you feel; urgent situations are handled first.",
+    "Acknowledges your emotions in a few sentences, then sets out known facts, reasonable guesses and key unknowns.",
+    "Loads only the one to three knowledge files relevant to your situation, such as conflict repair or online dating.",
+    "Gives a main recommendation with reasons, optional alternative versions, one small action to take now and a signal to watch for.",
+    "If you agree, saves a compact profile with a local Python script and tells you each time something is updated.",
+    "With ChatLab installed, queries your own imported chat exports by person and time range."
+  ],
+  "requirements": [
+    "Optional: Python 3, for the local long-term memory feature",
+    "Optional: ChatLab, a separate chat-analysis tool, together with chat exports you obtained yourself"
+  ],
+  "examplePrompts": [
+    "She replied 'haha ok' to my invitation. How should I respond?",
+    "Here are screenshots of our chats from the past week. Is he losing interest?",
+    "I'm choosing between two people I've been dating. Help me compare them.",
+    "We broke up a month ago and he wants to get back together. What should I do?"
+  ],
+  "tags": ["relationships", "dating", "chat analysis", "chinese", "emotional support"]
+}

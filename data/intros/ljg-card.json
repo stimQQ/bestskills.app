@@ -1,0 +1,42 @@
+{
+  "tagline": "Turns articles, notes or papers into long, carefully typeset PNG image cards: reading cards, word-for-word layouts, comics or whiteboards.",
+  "overview": [
+    "Ljg Card, from Li Jigang's ljg-skills collection, turns text into long shareable images 1,080 pixels wide. The skill is written in Chinese and suits anyone who wants to share reading notes, explainers or essays as images rather than plain text. Give it a URL, pasted text or a local file and choose one of four modes: a long reading card (the default), a word-for-word full-text layout, a black-and-white comic, or a vertical whiteboard that traces how an argument moves from question to conclusion.",
+    "The skill splits the work cleanly. An image model draws only scenes and actions, with no lettering, while every word, number, label and arrow is set precisely in HTML and then screenshotted, so the card never contains garbled AI text. The default card uses warm paper, sparse black line drawings and a single dark red accent. Explainer cards follow a teaching method that ties a concrete case to the concept and its result. The full-text mode changes no words, adds no new images, and is checked by a script that fails if any block is altered, dropped or reordered.",
+    "The finished PNG ends at the content's own conclusion and carries a footer with Li Jigang's logo and name on the left and your source on the right. Comic mode depends on an image generation tool in your agent, and the reading-card and whiteboard modes use one when a picture helps understanding. It is a demanding pipeline with strict visual checks, and the collection was written primarily for Codex."
+  ],
+  "capabilities": [
+    "Makes a long reading card with up to three quiet line-drawing scenes that show the idea as visible action.",
+    "Lays out a full article word for word as a clean white long image, verified block by block.",
+    "Turns an explanation into a black-and-white comic that builds a concept panel by panel around one running case.",
+    "Builds a vertical whiteboard mapping how an argument develops, with every source paragraph accounted for.",
+    "Keeps all text, numbers and labels in HTML so the images contain no garbled AI lettering.",
+    "Checks the whole image and overlapping slices before delivery, then reports the file path and pixel size."
+  ],
+  "useCases": [
+    "You read a long paper and want to share its key mechanism and evidence as one readable image card.",
+    "A friend's essay deserves a clean long-image version for sharing, and not a single word may change.",
+    "You want to explain a technical concept to non-experts as a short comic that builds the idea step by step.",
+    "You want readers to see how an article reaches its conclusion, not just the conclusion itself."
+  ],
+  "howItWorks": [
+    "It reads your URL, pasted text or file, confirms the title, author and source, and works inside its own temporary folder.",
+    "For the reading-card, comic and whiteboard modes it maps the content into a teaching or argument outline and plans each picture before anything is drawn.",
+    "When pictures are needed, it uses your agent's image generation tool, starting with one sample to fix the style, and saves each image locally.",
+    "It fills an HTML template with the text and images, then a Bun script screenshots it to PNG in a Playwright-controlled Chromium browser.",
+    "It inspects the full image and overlapping slices, then reports the PNG path, size, mode, number of generated images and check results."
+  ],
+  "requirements": [
+    "Bun, a JavaScript runtime, to run the rendering and checking scripts.",
+    "Playwright's Chromium browser, installed by running bun install and then bunx playwright install chromium in the skill folder.",
+    "An image generation tool available to your agent for comic mode, and for pictures in the reading-card and whiteboard modes; full-text mode needs none.",
+    "Optional: the KingHwa_OldSong font installed locally, the preferred typeface for full-text mode."
+  ],
+  "examplePrompts": [
+    "Cast this article into a long reading card: [URL]",
+    "Make this essay a full-text card with -f, and don't change a single word.",
+    "Turn this explanation of how DNS works into a comic with -c.",
+    "Cast this argument as a whiteboard with -w."
+  ],
+  "tags": ["image cards", "long image", "comics", "typography", "chinese"]
+}

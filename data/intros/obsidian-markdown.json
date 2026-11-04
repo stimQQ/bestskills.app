@@ -1,0 +1,40 @@
+{
+  "tagline": "Writes notes that work properly in Obsidian, with wikilinks, embeds, callouts, tags and properties in the exact syntax Obsidian expects.",
+  "overview": [
+    "Obsidian is a popular note-taking app that stores everything as plain Markdown files in a folder called a vault, but it adds its own syntax on top: double-bracket links between notes, embedded images and PDFs, colored callout boxes, and a properties block at the top of each note. This skill teaches your AI agent that dialect, so the notes it writes or edits for you behave correctly when you open them in Obsidian. It suits anyone who keeps research, study notes, project logs or a personal knowledge base there.",
+    "Without guidance, an AI usually writes generic Markdown: plain web links instead of wikilinks, bold text instead of callouts, tags in inconsistent formats. The skill gives the agent a clear note-building routine (properties first, then content, links, embeds and callouts) plus reference sheets for every callout type, embed form and property type. It also covers smaller Obsidian features such as highlights, hidden comments, footnotes, LaTeX math, Mermaid diagrams and block IDs, which let you link to a single paragraph instead of a whole note.",
+    "You end up with .md files that drop straight into your vault and render as intended in Obsidian's reading view. The skill only handles the file format: it does not open Obsidian, install plugins or reorganize your vault, and it assumes the agent can already read and write files in your vault folder."
+  ],
+  "capabilities": [
+    "Adds a properties block with title, tags, aliases, dates and custom fields at the top of each note.",
+    "Links notes with wikilinks, including links to a specific heading or a single paragraph via block IDs.",
+    "Embeds other notes, note sections, images at a set width, PDF pages and audio inline.",
+    "Formats tips, warnings, questions and summaries as callout boxes, including foldable ones.",
+    "Uses inline and nested tags, highlights, hidden comments and footnotes in Obsidian's syntax.",
+    "Writes LaTeX math and Mermaid diagrams, including diagram boxes that link to your notes."
+  ],
+  "useCases": [
+    "You paste rough lecture notes and want them turned into a tidy Obsidian note with tags, callouts for key definitions and links to related topics.",
+    "You are building a personal wiki and want the agent to create a set of notes that connect to each other with wikilinks rather than broken web links.",
+    "You keep meeting notes and want each one to carry properties like date, project and status so they can be sorted and filtered later.",
+    "You exported Markdown from another app and want it converted to use Obsidian embeds, callouts and tags."
+  ],
+  "howItWorks": [
+    "The skill activates when you mention Obsidian notes, wikilinks, callouts, tags or embeds, or when the agent works with .md files in a vault.",
+    "The agent starts the note with a properties block (title, tags, aliases and any fields you need), checking the reference sheet for the right property types.",
+    "It writes the body in standard Markdown and layers on Obsidian syntax: wikilinks for notes inside the vault, ordinary links only for outside websites.",
+    "It adds embeds, callouts, math or diagrams where they help, using the bundled reference sheets for the exact forms.",
+    "It saves the .md file in your vault and suggests checking it in Obsidian's reading view to confirm everything renders."
+  ],
+  "requirements": [
+    "The Obsidian app, to see the notes with links, embeds and callouts rendered",
+    "An agent that can read and write files in your vault folder, such as Claude Code or Codex opened inside the vault"
+  ],
+  "examplePrompts": [
+    "Turn these lecture notes into an Obsidian note with tags, callouts for key terms and links to related notes.",
+    "Create a project note for Website Redesign with status and deadline properties and embed the wireframe image.",
+    "Convert this Markdown file to Obsidian format, using wikilinks instead of regular links.",
+    "Add a collapsed FAQ callout and a couple of footnotes to my reading notes on Atomic Habits."
+  ],
+  "tags": ["obsidian", "markdown", "note-taking", "knowledge-base"]
+}

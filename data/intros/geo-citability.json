@@ -1,0 +1,39 @@
+{
+  "tagline": "Scores a web page on how likely AI assistants are to quote it, then rewrites the weakest sections in an answer-first, fact-rich style.",
+  "overview": [
+    "GEO Citability looks at a single web page and asks one question: if ChatGPT, Claude, Perplexity or Gemini answered a question on this topic, would they quote this page? It is aimed at bloggers, content writers, marketers and site owners who want their articles, guides and product pages to be the source an AI assistant cites.",
+    "The skill gives the agent a 100-point rubric with five weighted parts: answer quality (does each section open with a direct answer?), self-containment (does a passage make sense on its own?), structure (headings, short paragraphs, tables and lists), statistical density (specific numbers with named sources) and original data. It splits the page at each heading, scores every section separately and averages the results, drawing on published GEO research and notes on how different AI tools tend to choose their sources.",
+    "The output is a GEO-CITABILITY-SCORE.md report with an overall score, the share of sections scoring above 70, your three strongest and three weakest sections, rewritten openings for anything under 60 and a per-section score table. It judges the writing and structure of the page, not your site's authority or search rankings, and the score improvements it predicts are estimates."
+  ],
+  "capabilities": [
+    "Breaks a page into sections at each H2 or H3 heading and scores each one from 0 to 100.",
+    "Checks whether sections lead with a direct answer or definition instead of burying it.",
+    "Flags passages that lean on pronouns or earlier context and cannot be quoted on their own.",
+    "Counts concrete statistics and named sources, and calls out vague claims like 'studies show'.",
+    "Writes answer-first replacement openings for weak sections and suggests tables, lists or data to add.",
+    "Reports citability coverage: the percentage of sections scoring above 70."
+  ],
+  "useCases": [
+    "You wrote a long guide that ranks on Google, but AI assistants never mention it, and you want to know why.",
+    "You are refreshing old blog posts and need to know which sections to rewrite first.",
+    "Your product page reads well to people, but you suspect AI tools cannot pull a clean answer from it.",
+    "You are training a content team and want a concrete scoring rubric for AI-friendly writing."
+  ],
+  "howItWorks": [
+    "You give the agent a page URL; it fetches the page and keeps only the main content, preserving headings, lists and tables.",
+    "It splits the content into blocks at each heading and notes the word count, facts, definitions and structure of each.",
+    "Each block gets five sub-scores, weighted 30, 25, 20, 15 and 10 percent, which combine into a block score.",
+    "Block scores are averaged into a page score, and the top three and bottom three sections are highlighted.",
+    "For every block under 60 it drafts a suggested rewrite, then saves the full report as a Markdown file."
+  ],
+  "requirements": [
+    "Internet access for the agent, so it can fetch the page you want scored"
+  ],
+  "examplePrompts": [
+    "Score https://myblog.com/what-is-cold-brew for AI citability.",
+    "How likely is ChatGPT to quote this article? https://example.com/guide",
+    "Find the weakest sections on my pricing page for AI search and rewrite them.",
+    "/geo citability https://example.com/blog/best-article"
+  ],
+  "tags": ["geo", "content writing", "ai search", "seo", "copywriting"]
+}

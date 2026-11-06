@@ -1,0 +1,51 @@
+{
+  "tagline": "Turns a topic into a researched, narrated 4K explainer video with subtitles, thumbnails and music for Bilibili, YouTube or Xiaohongshu.",
+  "overview": [
+    "Video Podcast Maker is for creators who make knowledge videos: narrated explainers or video podcasts on a single topic. You type a topic and it researches it, writes a narration script, voices it with text-to-speech, animates the visuals in Remotion (a tool that builds video from code) and renders a 4K MP4 with background music. It is built first for Bilibili and also supports YouTube, Xiaohongshu, Douyin and WeChat Channels, with Chinese or English narration.",
+    "The method is what sets it apart. Audio is the master clock: timings come from the real voice recording, so slides, subtitles and chapters stay in sync. It must open Remotion Studio, a live preview, and wait for you to say render 4K before the final render. It brings rules against AI-sounding narration, a pronunciation dictionary for Chinese characters with several readings, design guidelines, and a check script that verifies length, sync and each platform's publish details.",
+    "Each video gets its own folder with the script, audio, subtitles, 16:9 and 4:3 thumbnails, the final video, publish text with title, tags and chapters, and optional vertical shorts. It can also learn a visual style from reference images or videos. The default voice, Microsoft Edge text-to-speech, is free; paid AI images or clips are optional and need your approval. A new Remotion project downloads about 2.2 GB, and the author urges you to polish the script yourself."
+  ],
+  "capabilities": [
+    "Researches a topic, plans 5-7 sections and writes a narration script for videos of 1 to 15 minutes.",
+    "Voices the script with free Edge text-to-speech or Azure Speech, fixing Chinese words with several readings.",
+    "Builds animated slides in Remotion and renders 3840 by 2160 video synced to the narration.",
+    "Adds subtitles generated from the narration and mixes in bundled background music.",
+    "Creates 16:9 and 4:3 thumbnails plus platform-specific titles, tags, descriptions and chapters.",
+    "Cuts 9:16 vertical shorts from longer sections for Douyin, WeChat Channels or Xiaohongshu.",
+    "Learns colour, layout and type styles from reference images or videos and saves them as reusable profiles."
+  ],
+  "useCases": [
+    "You run a Bilibili science channel and want a 10-minute explainer on how vaccines work without editing it by hand.",
+    "You want to turn a subject you know well into a YouTube video podcast with chapters and a thumbnail.",
+    "You already have a long video and want vertical highlight clips for Douyin.",
+    "You changed two lines of the narration and want the existing video rebuilt without starting over."
+  ],
+  "howItWorks": [
+    "A script checks that Python, Node.js, FFmpeg and your chosen voice service are set up.",
+    "It defines the topic, researches it, plans the sections and writes the narration script.",
+    "It gathers images and clips, generates thumbnails, then turns the script into audio, subtitles and a timing file.",
+    "It builds the Remotion composition, opens Studio for your review and waits for your go-ahead to render in 4K.",
+    "It renders the video, mixes background music, writes the publish info and runs a verification script.",
+    "If you agree, it cuts vertical shorts from the longer sections."
+  ],
+  "requirements": [
+    "macOS or Linux.",
+    "Python 3.8 or newer, Node.js 18 or newer, and FFmpeg.",
+    "A Remotion project; creating a new one downloads about 2.2 GB of packages plus a headless Chrome browser.",
+    "Optional: an Azure Speech key and region for Azure voices; the default Edge voice needs no key.",
+    "Optional: separately installed add-on skills and paid API keys, such as Gemini, for AI-generated thumbnails, images or video clips."
+  ],
+  "examplePrompts": [
+    "Create a video podcast about how large language models work",
+    "Make a 5-minute Bilibili explainer video about black holes",
+    "Turn this topic into a narrated YouTube knowledge video with chapters",
+    "I edited the narration script, please regenerate the video"
+  ],
+  "tags": [
+    "video podcasts",
+    "explainer videos",
+    "remotion",
+    "bilibili",
+    "text to speech"
+  ]
+}

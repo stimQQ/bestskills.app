@@ -1,0 +1,42 @@
+{
+  "tagline": "Finds the one root problem to tackle first when everything feels stuck, then turns it into a focused action plan and a Chinese report.",
+  "overview": [
+    "Yao Crux Skill is for anyone stuck in a messy situation with many problems, limited resources and no clear priority: a team missing targets, a struggling shop, a stalled project or a personal decision. It adapts the idea of the 'principal contradiction' from Mao Zedong's essay On Contradiction into a practical diagnosis: at this stage, which single conflict decides the outcome? The skill and its reports are in Simplified Chinese, pairing the formal terms with plain labels such as 'the most critical bottleneck' and 'watch it, but don't attack it yet'.",
+    "It does not diagnose too early. It first checks whether your goal, facts, stage, resources, constraints and past attempts are clear; if not, it asks up to three questions and stops. It then restates your situation for you to confirm, rewrites symptoms as 'force A versus force B' conflicts, and looks one layer up for a hidden root cause behind several visible problems. Three to seven candidates are scored on impact, leverage, urgency, changeability and evidence, with Bayesian-style updates and Occam's razor as tie-breakers. Things you can change are kept apart from hard outside conditions.",
+    "You get one to three breakthrough actions, each with an owner, deadline, resources and a metric, a watchlist of secondary problems with triggers, and a deliberately uneven resource split, usually 50 to 70 percent on the main issue. It adds a rough probability projection and says when the main issue is likely to shift. Bundled Python scripts export matching Markdown, HTML, Word and PDF reports with an iceberg diagram and charts. For medical, legal, investment or crisis situations it stays decision support and points you to professionals."
+  ],
+  "capabilities": [
+    "Scores whether your situation is described clearly enough before naming any diagnosis, and asks targeted follow-up questions.",
+    "Rewrites messy symptoms as specific conflicts between two forces and finds the hidden root cause behind them.",
+    "Tests the top candidate with three plain questions: does it decide the outcome, pull other problems along, and fit this stage?",
+    "Separates changeable internal factors from hard external conditions such as platform rules, law or market timing.",
+    "Recommends one to three actions, each with an owner, deadline, resources, metric and expected effect.",
+    "Proposes a focused split of time, attention and resources, with secondary risks capped and monitored.",
+    "Exports matching Chinese reports in Markdown, HTML, Word and PDF with an iceberg diagram and decision matrix."
+  ],
+  "useCases": [
+    "Your online store has falling sales, rising returns, a tired team and cash running low, and you cannot tell what to fix first.",
+    "Your B2B sales team is busy but conversion keeps dropping, and every meeting adds another priority.",
+    "Support tickets pile up, delivery dates slip and customers complain, and you suspect one upstream cause.",
+    "You are juggling a job, a side project and family duties and want to know where your limited energy should go."
+  ],
+  "howItWorks": [
+    "Extracts your goal, stage, constraints, resources, facts, stakeholders and previous attempts, and uses a bundled script to score how clear the picture is.",
+    "Asks up to three key questions if the picture is unclear, or restates a snapshot of your situation for you to confirm.",
+    "Lists three to seven candidate conflicts, including at least one upstream cause, and scores them with a weighted model.",
+    "Names the principal contradiction, its dominant side, the secondary contradictions and the conditions that would change the diagnosis.",
+    "Builds the action plan, resource split and probability projection, then runs Python scripts that create and check the Markdown, HTML, Word and PDF reports."
+  ],
+  "requirements": [
+    "Python 3 to run the bundled clarity check and report generator.",
+    "The python-docx package, or pandoc, for the Word report.",
+    "WeasyPrint for the PDF report; without it the other formats are still produced."
+  ],
+  "examplePrompts": [
+    "I'm stuck: sales are down, the team is burned out and cash is tight. What is the main contradiction here?",
+    "Too many priorities and not enough people. Help me find the one thing to fix first.",
+    "Our support backlog keeps growing. Find the root problem and give me a focused action plan.",
+    "Use principal contradiction analysis on my situation and give me a Word and PDF report."
+  ],
+  "tags": ["problem solving", "prioritization", "decision making", "chinese", "reports"]
+}

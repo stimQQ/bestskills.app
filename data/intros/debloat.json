@@ -1,0 +1,37 @@
+{
+  "tagline": "Tightens wordy but correct writing to its essential content, cutting padding, hedges and repetition while keeping every rule, fact and example.",
+  "overview": [
+    "Debloat is a tightening pass for writing that is accurate and up to date but has grown long through repeated edits: documentation, guides, policies, instructions for AI agents or any text read more often than it is written. It suits writers, editors and anyone who maintains long documents. It is not a full rewrite and does not restyle your voice. It runs only when you call it by name, for example by typing /debloat, and never starts on its own.",
+    "It first reads the whole piece and notes in one line what each section must convey. Then it hunts for specific kinds of bloat: padding that adds length but not meaning, qualifiers and asides a sentence can stand without, one sentence carrying three ideas, long lists that a rule plus a short list could replace, a point restated nearby, and long histories of why a decision was made where the rule alone is enough. It cuts these in place, then rereads with fresh eyes and cuts again.",
+    "Every rule, fact, constraint and example that carried weight is still there afterwards; only the length changes. Teaching material such as quick-start guides or worked examples keeps the length it needs to stay clear. If nothing is truly bloated, it changes nothing. When the real problem is the same content repeated across several documents, or text that has gone out of date, it stops and says so instead of compressing it."
+  ],
+  "capabilities": [
+    "Cuts padding, needless qualifiers and asides without dropping any rule, fact, constraint or example.",
+    "Splits overloaded sentences or removes the clauses that add nothing.",
+    "Collapses long walls of bullet points into a rule plus a short list.",
+    "Keeps a repeated point once instead of restating it within reach of itself.",
+    "Preserves your voice, your structure and the extra length teaching material needs.",
+    "Flags duplication across documents or outdated content instead of forcing a compression."
+  ],
+  "useCases": [
+    "Your team handbook page has been patched for two years and nobody reads past the first screen.",
+    "The instructions you keep for your AI assistant have grown into three pages of overlapping rules.",
+    "A project guide repeats the same warning in four places and you want it lean without losing anything.",
+    "Your policy draft is accurate, but every sentence carries two or three qualifiers."
+  ],
+  "howItWorks": [
+    "Pins the exact document you name and reads it end to end, noting what each section must convey.",
+    "Marks the bloat rather than the content: padding, extra qualifiers, fused sentences, long lists and nearby repeats.",
+    "Compresses in place without moving content elsewhere, checking each target exists before editing it.",
+    "Confirms every load-bearing claim survived, then rereads cold and trims again.",
+    "Stops and names duplication or outdated content rather than compressing it."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "/debloat our onboarding guide.",
+    "Use debloat on this policy page; it's correct but far too wordy.",
+    "Debloat this FAQ page without losing any of the rules.",
+    "Run debloat on my agent instructions file and keep every constraint."
+  ],
+  "tags": ["editing", "concise writing", "documentation", "plain language"]
+}

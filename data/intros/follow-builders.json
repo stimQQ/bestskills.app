@@ -1,0 +1,43 @@
+{
+  "tagline": "Delivers a daily or weekly digest of what leading AI founders, researchers and podcasts are saying, with a link to every source.",
+  "overview": [
+    "Follow Builders is a news digest for anyone who wants to keep up with AI by following people who build products rather than commentators. It tracks a centrally curated list, currently 26 AI builders on X (among them Andrej Karpathy, Swyx and Sam Altman), six AI podcasts including Latent Space and No Priors, and two official blogs, Anthropic Engineering and the Claude Blog. Your agent turns their recent posts, episode transcripts and articles into short summaries in English, Chinese, or both side by side.",
+    "You do not search the web or need API keys for the content. A script downloads one ready-made feed that the project refreshes daily, and the agent only rewrites what is in it. The rules are strict: every item must carry a link to the original post, video or article, nothing is invented, and job titles come from each person's own bio. Setup is a short conversation about frequency, time zone, language and delivery, and later you can ask for shorter summaries, a different focus or a new tone.",
+    "You can read digests in the chat by typing /ai, or have them sent by Telegram or email. Know the limits. You cannot add or remove sources yourself; you can only suggest them on GitHub. In Claude Code and similar tools, scheduled Telegram or email delivery runs without the AI, so it sends the raw collected content rather than finished summaries. Fully summarized automatic digests need the OpenClaw agent, which keeps running in the background."
+  ],
+  "capabilities": [
+    "Summarizes recent X posts from 26 curated AI builders, describing each person by the role in their bio.",
+    "Summarizes new episodes from six AI podcasts using full transcripts, with a link to the specific video.",
+    "Covers new articles from the Anthropic Engineering and Claude blogs.",
+    "Writes the digest in English, Chinese, or bilingual form with English and Chinese paragraphs interleaved.",
+    "Delivers on demand in chat, or on a schedule by Telegram or email.",
+    "Changes schedule, language, length, focus or tone when you ask in plain words."
+  ],
+  "useCases": [
+    "You want a five-minute morning read on what AI founders and researchers posted recently, without scrolling X.",
+    "You have no time for two-hour AI podcasts but want the key points of each new episode.",
+    "You prefer to read about the AI industry in Chinese, but the sources are all in English.",
+    "You want a weekly roundup sent to Telegram every Monday morning."
+  ],
+  "howItWorks": [
+    "On first use it asks how often and when you want the digest, your time zone, your language and how it should reach you.",
+    "For Telegram or email, it walks you through creating a Telegram bot or a free Resend email account and stores the key on your computer.",
+    "On each run, a Node.js script downloads the central feed of posts, transcripts and articles, plus the latest summary instructions.",
+    "The agent summarizes each builder's posts and any new podcast episode, keeps a source link for every item, and translates if needed.",
+    "It shows the digest in chat or sends it by Telegram or email, and sets up a scheduled job if you chose automatic delivery."
+  ],
+  "requirements": [
+    "Node.js, to run the bundled feed and delivery scripts (with a one-time package install in the scripts folder).",
+    "An internet connection to download the daily feed.",
+    "Optional: a Telegram bot token, created free through Telegram's BotFather, for Telegram delivery.",
+    "Optional: a Resend account and API key for email delivery; the free tier allows 100 emails a day.",
+    "Optional: a Mac or Linux computer for scheduled delivery through crontab, or the OpenClaw agent for fully summarized automatic digests."
+  ],
+  "examplePrompts": [
+    "Set up follow builders.",
+    "/ai",
+    "Give me today's AI builders digest in Chinese.",
+    "Switch to weekly digests on Monday mornings."
+  ],
+  "tags": ["ai news", "digest", "podcasts", "newsletter", "twitter"]
+}

@@ -1,0 +1,42 @@
+{
+  "tagline": "Rebuilds slide screenshots, image-only PPT files and PDF decks into PowerPoint files with editable text boxes, shapes, tables and separate images.",
+  "overview": [
+    "Image to Editable PPT is for anyone stuck with slides they cannot edit: screenshots, a PDF export, a scanned deck, or a PowerPoint file where every slide is just a picture. It rebuilds each page as a real PowerPoint slide in which readable text becomes native text boxes, simple shapes and lines become PowerPoint shapes, ordinary tables become editable tables, and complex artwork becomes separate images you can move. Speaker notes from a .pptx input are copied over unchanged. It does not create new presentations from scratch. The author built it for Codex, with documentation in Chinese, English and Korean.",
+    "The work runs through a bundled command-line tool, editppt, which tracks every page so an interrupted run can resume. It first measures each line of text for position and font size, ideally with Baidu's PaddleOCR service, which needs a free token; without one, a local detector gives rougher results. Pages are then rebuilt one at a time, or by parallel helper agents for longer decks. Backgrounds are repaired and icons cut out with an AI image model, either Codex's built-in image tool or an OpenAI-compatible image API. Each page must pass a check against its build record before the final deck is assembled and checked.",
+    "You get one .pptx with the same number and order of pages as your input. It is slow and expensive: the author says one page can take more than ten minutes, a ten-page deck may use up a ChatGPT Plus user's five-hour Codex allowance, and recommends it mainly for ChatGPT Pro users. Cut-out icons may not match the original exactly. The author suggests skipping it unless you really need editable slides."
+  ],
+  "capabilities": [
+    "Accepts one or more images, multi-page PDFs, and image-based PPT or PPTX files.",
+    "Turns readable text into native text boxes with measured positions and consistent font sizes.",
+    "Recreates simple shapes, curved lines, arrows and ordinary tables as editable PowerPoint objects.",
+    "Separates complex icons and illustrations into individual images and repairs the background behind them.",
+    "Copies speaker notes from PPTX input to the matching slides unchanged.",
+    "Rebuilds multi-page decks in parallel with helper agents and can resume interrupted runs.",
+    "Checks every page and the final file for missing objects, broken media and correct page order."
+  ],
+  "useCases": [
+    "A colleague sent you a PDF of their deck and you need to change the numbers before tomorrow's meeting.",
+    "You made slides as images with an AI tool and now need to edit the wording.",
+    "You only have screenshots of an old presentation and want to turn it back into a working PowerPoint file.",
+    "An agency delivered an image-only PPTX and you want to adjust the text and layout yourself."
+  ],
+  "howItWorks": [
+    "Checks that the editppt tool is installed and installs it with pipx if needed.",
+    "Runs editppt prepare to split your input into pages and measure the text, asking once for a PaddleOCR token if none is set.",
+    "Rebuilds a single page itself, or hands each page of a longer deck to a helper agent working in parallel.",
+    "Each page is rebuilt from text boxes, shapes, tables and image pieces, using the image model to repair backgrounds and cut out icons.",
+    "Validates each page against its build record, then assembles and checks the final .pptx and reports where it is saved."
+  ],
+  "requirements": [
+    "Python with pipx, to install the bundled editppt command-line tool",
+    "An AI image backend: Codex's built-in image tool with a ChatGPT plan (the author recommends Pro), or an OpenAI-compatible image API key in other agents",
+    "For multi-page inputs, an agent that can run helper subagents; the author recommends Codex with full access permissions",
+    "Optional but recommended: a free Baidu AI Studio access token for PaddleOCR text measurement"
+  ],
+  "examplePrompts": [
+    "Convert this PDF deck into an editable PowerPoint.",
+    "Turn these three slide screenshots into one editable PPTX.",
+    "This PPTX is all images; rebuild it so I can edit the text, and keep the speaker notes."
+  ],
+  "tags": ["powerpoint", "slides", "pdf to ppt", "ocr", "editable"]
+}

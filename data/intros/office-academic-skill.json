@@ -1,0 +1,42 @@
+{
+  "tagline": "Turns papers and thesis material into Chinese-first Word reading reports and editable PowerPoint decks for group meetings and defenses.",
+  "overview": [
+    "Office Academic Skill is for Chinese-speaking students and researchers who must turn academic material into Office files: a Word reading report on a paper, or a PowerPoint deck for a group meeting, course, thesis proposal, midterm review, defense or project presentation. It reads PDFs, Word files, arXiv papers and theses, and produces editable .docx and .pptx files. Explanations, report text, slide text and speaker notes default to Chinese, while English titles, formulas, variable names and references stay as they are.",
+    "For reading reports it first maps the source (title, authors, venue, sections, figures, equations, datasets), then writes a bilingual English-Chinese report and a Chinese-only version. The report covers background, method, experiments, results, contributions, limitations, reproducibility, relevance to your own topic, 5- and 10-minute talking points, likely audience questions and a table tracing each claim to its source. Every claim is labelled as coming from the paper, a figure or formula, code output, inference or suggestion, and missing details are marked as not given rather than guessed.",
+    "For slides it asks only for high-impact details, such as purpose, duration, audience and template, then follows a research or paper-reading structure with one point per slide and titles that state the conclusion. For defense decks it copies slides from your school template instead of rebuilding them, and it always works on a copy of your file. Before delivery it checks for text overflow, garbled Chinese, stretched images and leftover placeholder text. The file-building tools need some technical setup."
+  ],
+  "capabilities": [
+    "Turns a paper PDF into a bilingual or Chinese-only Word reading report with evidence labels and a source trace table.",
+    "Builds editable decks for literature reports, group meetings, courses, thesis proposals, midterm reviews and defenses.",
+    "Matches a school or company template by copying its native slides, never editing your original file.",
+    "Writes speaker notes, 5- and 10-minute talking points and the questions a supervisor is likely to ask.",
+    "Inspects and repairs existing .docx and .pptx files, making a new version or tracked-change style edits to Word documents.",
+    "Checks slides for text overflow, overlapping elements, stretched images, missing fonts and garbled Chinese."
+  ],
+  "useCases": [
+    "Your advisor wants a Word reading report on an arXiv paper by Friday, plus slides for next week's group meeting.",
+    "Your thesis defense is in two weeks and the department requires its own PowerPoint template, which you need filled from your thesis.",
+    "You inherited an old PPTX with leftover template text and overflowing boxes and want it cleaned up.",
+    "You want a bilingual report so you can read the English original and the Chinese explanation side by side."
+  ],
+  "howItWorks": [
+    "Asks for the purpose, length, audience, template and source files, or states reasonable defaults if you want it to go ahead at once.",
+    "Extracts text, figures, equations and metadata from the paper or thesis and labels where each claim comes from.",
+    "Writes the report or slide outline using its default structures, with conclusion-style titles and evidence-led slides.",
+    "Builds the .docx or .pptx with bundled Python and JavaScript tools, or drives PowerPoint itself on Windows for template cloning.",
+    "Inspects the output for missing text, garbled characters, overflow and stale placeholders, then reports file paths and the checks performed."
+  ],
+  "requirements": [
+    "Python 3 with python-pptx, Pillow, PyMuPDF and pypdf, for reading papers and inspecting or editing slides.",
+    "Node.js with the docx, pptxgenjs and playwright packages, for building new Word and PowerPoint files.",
+    "LibreOffice, for rendering slide thumbnails during layout checks.",
+    "Optional: Windows with Microsoft PowerPoint installed, for the template-cloning, slide-export and overflow-check scripts used on defense decks."
+  ],
+  "examplePrompts": [
+    "Read this paper and make a bilingual Word reading report.",
+    "Make a 15-minute group meeting PPT from this arXiv paper.",
+    "Fill my school's defense template with content from my thesis.",
+    "Check this PPTX for text overflow and leftover placeholder text."
+  ],
+  "tags": ["powerpoint", "word", "academic", "thesis defense", "chinese"]
+}

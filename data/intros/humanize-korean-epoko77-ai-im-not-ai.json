@@ -1,0 +1,42 @@
+{
+  "tagline": "Rewrites AI-generated Korean so it reads like a native writer, removing translationese and stock phrases without changing a single fact.",
+  "overview": [
+    "Humanize Korean is an editing tool for anyone who writes in Korean with help from ChatGPT, Claude or Gemini and finds the result sounds like translated English. Paste in a column, report, blog post or essay and it rewrites the style, rhythm and phrasing into natural Korean while leaving the content alone. The skill, its instructions and its trigger phrases are in Korean. Its authors describe it as a writing-quality tool, not a guarantee against AI detectors or a way to hide where a text came from.",
+    "It works from a catalog of 85 AI tells in ten groups, grounded in Korean translation-studies research. Examples include English-shaped constructions such as overused ~를 통해 and double passives, too many English glosses, mechanical first-second-third lists, stock closers like 결론적으로, uniform sentence rhythm, piled-up hedges, and heavy bold or emoji. A Python script first scores the text and picks a route: one careful pass for good writing, a diagnosis plus targeted rewrite for an ordinary AI draft, or diagnosis, rewrite and a final check against the original for heavy cases.",
+    "Numbers, units, dates, proper nouns, direct quotes and technical terms are never edited, the formal or casual register is kept, and a script measures how much changed: above 30 percent it warns, above 50 percent it rejects the rewrite. You get a status line with the change rate and grade, the rewritten text and a summary table. You can redo one paragraph or one category, or adjust the strength. It needs its full plugin installed, not just the skill folder."
+  ],
+  "capabilities": [
+    "Detects and rewrites 85 Korean AI-writing patterns, from translationese and passive overuse to connective spam and filler nouns.",
+    "Strips chatbot framing, such as 'Of course!' openers and 'hope this helps' sign-offs, before editing.",
+    "Leaves numbers, units, dates, proper nouns, quotes and terms of art exactly as written.",
+    "Keeps your genre and register, so a formal report stays formal and a casual blog stays casual.",
+    "Blocks over-editing with a measured change-rate gate that warns at 30 percent and stops at 50 percent.",
+    "Reruns a single paragraph, a single pattern category or a second pass on request, at conservative, default or strong intensity."
+  ],
+  "useCases": [
+    "You drafted a Korean company blog post with ChatGPT and colleagues say it reads like a translation.",
+    "Your Korean report is full of ~에 있어서 and ~를 통해 constructions and you want them fixed without touching any figures.",
+    "You wrote a newspaper-style column with AI help and want only the stiff phrasing changed, not your argument.",
+    "A rewrite went too far, so you want one paragraph redone more conservatively."
+  ],
+  "howItWorks": [
+    "Saves your text to a working folder, removes chatbot greetings and sign-offs, and guesses the genre from the opening.",
+    "Runs a Python scoring script that measures AI tells and recommends a light, standard or heavy route, unless you ask for quick or strict mode.",
+    "Light texts get one conservative pass; standard texts get a diagnosis of the three to six dominant patterns, then a targeted rewrite.",
+    "Heavy texts add a final check by a separate helper agent that compares the rewrite with the original and patches only problem spots.",
+    "Scripts restore any lost hedges, check the change rate and other gates, and the result arrives with its grade and summary table."
+  ],
+  "requirements": [
+    "Python 3 for the scoring and checking scripts (standard library only, no extra packages).",
+    "The full im-not-ai plugin, installed through the Claude Code plugin marketplace or the repository's install script, because the skill relies on helper agents and scripts outside its own folder.",
+    "Claude Code for the full multi-step process; some other command-line agents run only a single-pass version.",
+    "Access to Claude's Opus model, which its helper agents are set to use by default."
+  ],
+  "examplePrompts": [
+    "Remove the AI tone from this Korean text.",
+    "Make this ChatGPT-written Korean blog post sound natural.",
+    "Fix the translationese in this report, but don't change any numbers.",
+    "Redo just this paragraph, more conservatively."
+  ],
+  "tags": ["korean", "ai writing", "editing", "rewriting", "translationese"]
+}

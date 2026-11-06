@@ -1,0 +1,42 @@
+{
+  "tagline": "Writes Chinese WeChat Official Account articles in nine styles, with headline options, draw.io covers and diagrams, and optional draft upload.",
+  "overview": [
+    "WeChat Article Writer is a Chinese-language writing kit for people who run a WeChat Official Account (gongzhonghao, the long-form article platform inside WeChat) or a similar self-media channel. It covers four jobs: drafting a full article, making a cover image, making in-article diagrams, and studying a sample article to capture its writing style. The instructions, style guides and output are all in Chinese.",
+    "Instead of a generic draft, the agent first researches recent sources such as official docs, X, Reddit and forums, then writes to one of nine style guides, from the default tutorial voice to viral, checklist, roundup, hands-on review, contrarian, comeback story, emotional story and long personal essay. Each guide sets a length, between 2,000 and 7,000 Chinese characters. It adds five headline options and layout advice. Covers and diagrams are drawn as editable draw.io files sized for WeChat, by default a combined 1283 by 383 pixel cover holding both the wide and square versions.",
+    "You end up with a Markdown article, headline options, image files you can open and tweak, and either a guide for pasting through the free Doocs MD web editor or an automatic upload to your drafts folder. The default voice is modeled on the author's own account, including its persona and sign-off lines, so pick another style if that does not fit. Automatic upload needs your account's developer credentials, and the skill notes that unverified accounts can only create drafts, not publish."
+  ],
+  "capabilities": [
+    "Drafts 2,000 to 7,000 character Chinese articles in nine named styles, after researching current sources.",
+    "Suggests five headline options built on pain points, numbers, outcomes, emotion and suspense.",
+    "Gives layout advice: paragraph structure, where to place images, and which lines to set apart.",
+    "Draws covers in WeChat sizes plus 16:9 and 9:16, and step, flow, demo and before-after diagrams as draw.io files.",
+    "Exports the draw.io files to PNG automatically when the draw.io desktop app is installed.",
+    "Uploads the article, cover and images to your WeChat drafts folder through the official API.",
+    "Turns sample articles into a style profile, 15 to 30 writing rules, a reusable prompt and a self-check list."
+  ],
+  "useCases": [
+    "You want a 3,000-character Chinese tutorial on a new AI tool for your account, with a cover ready by tonight.",
+    "Your article explains a four-step setup and you need a clean step diagram to drop between paragraphs.",
+    "You admire a popular account's voice and want a written set of rules your team can follow.",
+    "You post several times a week and want each finished article to land in your WeChat drafts automatically."
+  ],
+  "howItWorks": [
+    "The agent works out whether you want an article, a cover, diagrams or a style analysis, and which of the nine styles to use.",
+    "For an article, it searches several sources for recent material, summarizes it, then writes following that style's guide.",
+    "It produces five headline options and layout notes marking where the cover and diagrams should go.",
+    "For images, it writes draw.io diagram files into an images folder and runs an export script to make PNGs if draw.io is installed.",
+    "If you ask to publish, it either walks you through pasting via the Doocs MD editor or runs a Node.js script that uploads everything to your drafts."
+  ],
+  "requirements": [
+    "A WeChat Official Account, plus its AppID and AppSecret if you want automatic upload to drafts",
+    "Node.js, to run the included upload script",
+    "The draw.io (diagrams.net) desktop app, to open the image files or export them to PNG automatically"
+  ],
+  "examplePrompts": [
+    "Write a WeChat article about Cursor Skills in the viral style.",
+    "Make a cover for this gongzhonghao article in a tech style.",
+    "Draw a step diagram for the four setup steps in this post.",
+    "Analyze the writing style of this article and turn it into reusable rules."
+  ],
+  "tags": ["wechat", "chinese", "articles", "covers", "writing style"]
+}

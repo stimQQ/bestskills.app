@@ -1,0 +1,45 @@
+{
+  "tagline": "Creates original one-ink or two-ink editorial posters with halftone photos, open space and bold type, from a theme, phrase or photo.",
+  "overview": [
+    "A design skill that produces posters, zine covers, social media covers, packaging art and journal pages in the look of limited-ink printing such as risograph (a stencil-based printing method known for grainy, bright inks). You give it a theme, a sentence, an object or a photo, and it composes a fresh layout each time. It suits designers, illustrators, small brands and creators who want a consistent printed look. It responds to requests in English or Chinese and keeps your supplied text in its original language.",
+    "Its value is a strict design system rather than a vague style prompt. It picks a white, cool gray or pale beige paper and at most two inks from fixed palettes with exact color codes, keeps 25 to 55 percent of the page empty, lets one object fill most of the page with the headline crossing it, and allows a single hand-drawn gesture. Layout follows a decision list: event notices become a ruled information poster, plants an archival plate. It avoids gradients, mockups, fake logos and automatic vintage aging, and never copies a reference's layout or wording.",
+    "Each run gives you the generated image, the exact prompt used and a short recipe naming the inks, layout, type and print process. The agent inspects the image and regenerates once if it breaks a rule, such as showing a third ink. If text still comes out garbled, it makes a text-light version and tells you to add the words in a layout tool. Without an image generator it writes only the prompt."
+  ],
+  "capabilities": [
+    "Turns a theme, phrase, object or photo into a vertical 3:4 poster, or any ratio you ask for.",
+    "Uses eight single inks and nine tested two-ink pairs, each with exact hex color codes.",
+    "Chooses from nine layout families, from image-led posters and specimen labels to schedules and journal pages.",
+    "Keeps a supplied photo's subject recognizable while converting it to halftone dots or simplified abstract shapes.",
+    "Invents a short English headline when you give none, and keeps your own wording exactly.",
+    "Checks the result for extra inks, empty space, type contrast and copying, and retries once if needed."
+  ],
+  "useCases": [
+    "You run a small coffee shop and want a blue halftone poster for a weekend tasting.",
+    "You want cover images for podcast episodes or Xiaohongshu posts in one consistent print style.",
+    "You have a portrait photo and want it turned into a one-ink zine cover.",
+    "You are designing packaging stickers and want artwork with a limited-ink, printed feel."
+  ],
+  "howItWorks": [
+    "It reads your request for the subject, intent, exact words and the role of any photo you supply.",
+    "It resolves a fixed recipe from its design catalogs: paper, inks, layout, type, empty space and print texture.",
+    "It writes a five-part image prompt covering canvas and inks, composition, subject, typography and things to avoid.",
+    "It generates the image with your agent's image tool, saves it to a folder on your Desktop and inspects it at full and thumbnail size.",
+    "It retries once if a rule is broken, then shows you the image, the prompt and the recipe."
+  ],
+  "requirements": [
+    "An image-generation tool your agent can use, such as a built-in image generator or an image-generation connector; without one you get only the prompt"
+  ],
+  "examplePrompts": [
+    "Use mono-color to make a vertical poster about a midnight convenience store. The headline is 'still open'.",
+    "Turn this portrait into a cobalt one-ink editorial zine cover.",
+    "Make a botanical green risograph field note about ferns, titled 'field note 07'.",
+    "Create a blue and orange overprint poster for a city cycling event."
+  ],
+  "tags": [
+    "posters",
+    "risograph",
+    "editorial design",
+    "image generation",
+    "duotone"
+  ]
+}

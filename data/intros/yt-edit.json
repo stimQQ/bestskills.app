@@ -1,0 +1,41 @@
+{
+  "tagline": "Turns a raw recording's transcript into a timecoded cut list of dead air, filler and retakes, so you can tighten the edit fast.",
+  "overview": [
+    "Yt Edit is part of a free YouTube toolkit for Claude. It helps you shorten a raw talking recording by reading its timestamped transcript and producing an edit decision list, a plain list of the exact stretches to cut with their start and end times. It is for YouTubers, podcasters and anyone who records themselves talking and dreads scrubbing through footage to find every pause and restart.",
+    "A bundled Python script looks for three things. Dead air is any gap between spoken lines longer than a set threshold, 0.45 seconds by default, and it trims from the middle of the gap so you keep a natural breath on each side. Filler is a line that is nothing but words like um, so yeah or basically. Repeats are sentences you restarted, found by comparing each line with the last real speech before it, so a retake with an um in between is still caught. It also adds up the time removed and the new runtime.",
+    "The skill never touches your video file: you apply the cuts yourself in whatever editor you use. Its figures count speech only, so a long silent demo in the video can make the estimated runtime wrong, and it warns you to check. If you have no transcript yet, it asks for one or suggests making one with Whisper or YouTube's automatic captions."
+  ],
+  "capabilities": [
+    "Lists every gap longer than your chosen threshold, trimmed from the middle so speech never sounds clipped.",
+    "Flags lines that contain only filler words such as um, uh, basically or you know.",
+    "Detects restarted sentences, even when a filler word sits between the two attempts.",
+    "Reads SRT and VTT subtitle files and Whisper JSON transcripts.",
+    "Reports the total time removed and the runtime you would end up with.",
+    "Prints the cut list as readable text or as JSON for other tools."
+  ],
+  "useCases": [
+    "You recorded a 20-minute tutorial full of pauses and want a list of cuts before you open your editor.",
+    "You rambled and restarted sentences several times and want every retake located with timecodes.",
+    "You want a rough idea of how long your video will be once the dead space is gone.",
+    "You edit videos for a client and want a quick first-pass cut list from their raw transcript."
+  ],
+  "howItWorks": [
+    "You provide a timestamped transcript of the raw recording, or the agent helps you make one with Whisper or YouTube's auto captions on an unlisted upload.",
+    "The agent runs the bundled deadair.py script, optionally with a different gap threshold.",
+    "The script marks DEAD, FILLER and REPEAT cuts with start and end times and the reason for each one.",
+    "The agent returns the cut list with the total removed and the new runtime, and points out where those numbers could mislead.",
+    "It ends with a block you can copy and asks whether to ship it or change it; you apply the cuts in your own editor."
+  ],
+  "requirements": [
+    "Python 3, with no extra packages, to run the cut-finding script",
+    "A timestamped transcript of the recording (SRT, VTT or Whisper JSON), or a tool such as Whisper or faster-whisper to make one",
+    "A video editor of your choice to apply the cuts"
+  ],
+  "examplePrompts": [
+    "Cut the dead space out of this recording. Here's the SRT.",
+    "I rambled in this take. Tighten it up from the transcript.",
+    "Edit this: find the retakes and filler in transcript.vtt.",
+    "How much shorter would this video be without the pauses?"
+  ],
+  "tags": ["youtube", "video editing", "transcripts", "dead air"]
+}

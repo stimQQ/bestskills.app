@@ -1,0 +1,42 @@
+{
+  "tagline": "Creates animated HTML diagrams that show how a process, concept or AI model works, with glowing nodes and flowing arrows for lessons.",
+  "overview": [
+    "Flowchart is for teachers, science communicators and video creators who need to show how something works, step by step, on screen. You describe a process, a concept or a model, and it writes one HTML page that animates the explanation: boxes appear in order, arrows draw themselves and glowing dots travel along the lines to show data moving. It is aimed at tech explainers, video lessons and slide illustrations, and its instructions are written in Chinese.",
+    "Instead of a static chart, it follows fixed rules. It matches your wording to one of seven diagram types: flowcharts, concept maps, mechanism demos, sequence diagrams for back-and-forth messages, side-by-side comparisons, timelines and simplified system overviews. Every diagram uses a dark tech look with blue, purple and orange nodes that appear one at a time, arrows drawn after them, particles flowing along paths and at least one continuous effect such as pulsing. It adds one way to interact: autoplay with pause and reset, stepping by click or key, or hover highlights with pop-up notes.",
+    "It comes with seven finished AI model animations, covering MLP, RNN, LSTM, GRU, Word2Vec, one-hot encoding and GPU parallelism, which it can use as style references. You get a single file of about 500 to 1,500 lines, plus the diagram type and the number of steps. The dark style is the default, and the output is a presentation piece rather than an editable diagram you can export to other tools."
+  ],
+  "capabilities": [
+    "Draws seven kinds of diagram: flowcharts, concept maps, mechanism demos, sequence diagrams, comparisons, timelines and system overviews.",
+    "Animates nodes appearing in order, arrows drawing in and glowing particles flowing along connections.",
+    "Picks the diagram type from your wording, such as steps, compare, history or how it works.",
+    "Adds autoplay with pause and reset, click-through steps, or hover highlights with explanations.",
+    "Uses seven bundled AI model animations, such as LSTM and Word2Vec, as style references.",
+    "Produces one self-contained HTML file drawn in SVG or CSS, with no external frameworks."
+  ],
+  "useCases": [
+    "You are making a video on how LSTM networks remember information and need an animation of the gates.",
+    "You teach networking and want the TCP handshake shown as messages moving between client and server.",
+    "You want an animated side-by-side comparison of HTTP and HTTPS for a slide.",
+    "You are explaining a security attack chain and want each stage to appear in turn with flowing arrows."
+  ],
+  "howItWorks": [
+    "Works out what you want explained and, if unclear, asks about the subject, the level of detail and whether it should feel popular or technical.",
+    "Chooses the most suitable diagram type based on the words you used.",
+    "Writes a single HTML page in its dark tech style with staggered, flowing animations and one interaction mode.",
+    "Reports the file path, the diagram type and how many nodes or steps it contains, then asks what to adjust."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Use flowchart to show how an LSTM works, focusing on the forget gate and input gate",
+    "Draw an animated flowchart of a penetration testing attack chain in a dark style",
+    "Compare the HTTP and HTTPS workflows in an animated diagram",
+    "Visualise the TCP three-way handshake as an animated sequence diagram"
+  ],
+  "tags": [
+    "diagrams",
+    "flowcharts",
+    "animation",
+    "explainer videos",
+    "chinese"
+  ]
+}

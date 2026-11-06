@@ -1,0 +1,39 @@
+{
+  "tagline": "Checks every factual claim in a press release or pitch against real sources, labels each one, and warns you before anything shaky gets sent.",
+  "overview": [
+    "Fact Check is a pre-send accuracy check for PR and marketing copy: press releases, journalist pitches, reactive comments, direct messages and other drafts headed to reporters. It suits founders, marketers and agency staff who cannot afford a wrong job title, an outdated statistic or a made-up quote. It pulls every checkable claim out of your draft, verifies each one separately with citations, and makes any remaining risk hard to miss. It does not rewrite or improve the draft.",
+    "It borrows methods professional fact-checkers use. It sorts sentences into opinion, trivial fact and claims worth checking. It reads laterally, looking up what others say about a source instead of trusting the source's own site. It climbs from blog lists to original filings and announcements, checks where quotes and screenshots came from, and wants two truly independent sources, since several sites reprinting one press release count as one. The burden of proof stays on the speaker, and its own memory never counts as evidence.",
+    "The result is a short verdict, then a numbered list of claims in draft order, each marked Verified, Disputed, Unverifiable or Missing source with links and notes, and a closing warning about what a person must still review. Freshness rules apply: a current job title backed only by a page more than 90 days old cannot be verified. Without web search it still lists every claim but cannot confirm them, and 'just trust me' is never accepted as a source."
+  ],
+  "capabilities": [
+    "Extracts every check-worthy claim, such as names, titles, numbers, dates, quotes and superlatives, keeping separate facts separate.",
+    "Verifies each claim independently and attaches direct source links, not search pages or vague publisher names.",
+    "Labels every claim Verified, Disputed, Unverifiable or Missing source, leaning cautious when evidence is indirect.",
+    "Applies freshness limits, such as 30 days for current job titles and 12 months for statistics.",
+    "Treats unfilled placeholders like 'XX%' and unattributed quotes as hard failures.",
+    "Ends with a warning that lists unresolved, disputed and stale claims a person must review before sending."
+  ],
+  "useCases": [
+    "Your press release calls you 'the fastest-growing' company in your niche and you need to know if that holds up.",
+    "You are about to email a reporter and mention their recent article, and want to confirm the date and byline.",
+    "A colleague's pitch quotes an industry survey with no link and you want it checked before it goes out.",
+    "Your agency's draft lists a client executive's previous job titles and you need them confirmed."
+  ],
+  "howItWorks": [
+    "Reads your draft and notes the current date, so words like 'recent' and 'currently' can be judged.",
+    "Extracts each factual claim in draft order, recording the exact words and any source the draft already gives.",
+    "Searches for and opens sources for each claim separately, working up toward original documents.",
+    "Compares each claim with its evidence, watches for contradictions and assigns one of the four labels.",
+    "Returns the verdict, the numbered claims with citations and a closing warning section."
+  ],
+  "requirements": [
+    "Web search or browsing in your agent so it can open sources; without it, claims can only be listed as unverified"
+  ],
+  "examplePrompts": [
+    "Fact-check this press release before we send it to journalists.",
+    "Is this pitch safe to send? Verify every claim and cite sources.",
+    "Check the numbers and quotes in this draft announcement.",
+    "Verify the names, titles and companies mentioned in this media pitch."
+  ],
+  "tags": ["fact-checking", "pr", "press releases", "citations", "verification"]
+}

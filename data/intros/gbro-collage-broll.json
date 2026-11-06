@@ -1,0 +1,48 @@
+{
+  "tagline": "Turns a short voiceover line into a five-second vertical paper-collage animation, with your approval at each step before paid generation.",
+  "overview": [
+    "Gbro Collage B-roll is for video creators who talk to camera and want stylish cutaway footage (B-roll) to place under a line of narration. You give it a sentence of about five seconds, or several, and it designs a visual metaphor and turns it into a vertical clip in an editorial halftone paper-collage style: black-and-white photo cut-outs with printed dot texture, coloured cardstock accents and a bold flat background, assembled piece by piece like stop-motion. The skill is written in Chinese.",
+    "Its core is a three-gate approval process meant to avoid wasting paid video generation. First it proposes only the metaphor for each line: meaning, mood, three to six key objects, colours and assembly order, then stops. After you approve, it generates the finished still frame and a numbered contact sheet, then stops again. Only after you approve the stills does it create an empty first frame in the same colour and send both frames to Google's Gemini Omni Flash video model to animate from empty to finished. Lines you do not approve stay behind for revision.",
+    "You get a silent 9:16, five-second, 720 by 1280 MP4 for each line, plus contact sheets and a side-by-side check of the last video frame against the approved still. Frames contain no text, logos or watermarks. The still-frame step relies on the image generator built into OpenAI's Codex; in other agents you need your own image tool or must supply the stills yourself. Video generation is billed to your Google account, and the clips are not layered or editable."
+  ],
+  "capabilities": [
+    "Condenses a narration line into one visual metaphor with three to six key objects, colours and an assembly order.",
+    "Generates a finished collage still frame and a numbered contact sheet for you to approve.",
+    "Animates each approved still from an empty colour field with Gemini Omni Flash first-and-last-frame video.",
+    "Strips the audio track with ffmpeg and delivers a silent 9:16 five-second MP4.",
+    "Checks each clip with frame-by-frame contact sheets and a last-frame comparison against the approved still.",
+    "Handles batches of lines and sends only the approved items on to the next stage."
+  ],
+  "useCases": [
+    "You are editing a talking-head video and need a striking five-second visual for an abstract point you make.",
+    "You have ten key lines in a script and want a consistent set of collage clips, one per line.",
+    "You want B-roll with a magazine-style look instead of generic stock footage.",
+    "You tried generating videos directly and wasted credits on clips built around the wrong idea."
+  ],
+  "howItWorks": [
+    "Runs a setup check for the Gemini API key, ffmpeg, Python and a shared Python environment, and walks you through anything missing.",
+    "Proposes a visual metaphor for each line and waits for your approval.",
+    "Writes a visual spec and an image prompt, generates the still frame, shows a contact sheet and waits again.",
+    "Prepares an empty first frame with ffmpeg and sends both frames to Gemini Omni Flash through its bundled Python script.",
+    "Removes the audio, builds review sheets, records its quality check and hands over the finished clips."
+  ],
+  "requirements": [
+    "A Google Gemini API key (GEMINI_API_KEY); video generation is billed per use to that Google account.",
+    "OpenAI Codex for its built-in image generator, or another image tool or your own still frames for the second step.",
+    "Python 3.10 or newer with the google-genai package, installed in a shared virtual environment the skill can create for you.",
+    "ffmpeg and ffprobe."
+  ],
+  "examplePrompts": [
+    "collage b-roll: Many people think AI will think for them, but it is more like a mirror that shows the gaps in their questions.",
+    "Make paper collage B-roll for these three lines from my script",
+    "Turn this sentence into a halftone collage animation",
+    "Metaphors 1 and 3 are approved. Change number 2 to something about a filing cabinet."
+  ],
+  "tags": [
+    "b-roll",
+    "paper collage",
+    "video generation",
+    "gemini",
+    "chinese"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "tagline": "Turns a topic, article or script into a stickman video, either as approved storyboards with clip prompts or as a finished narrated MP4 with captions.",
+  "overview": [
+    "Directing Stickman Videos is a video-production skill for faceless YouTube, TikTok and Shorts creators who want explainer or story videos starring stick figures. You give it a topic, a brief, an article link or a script; finished copy is not required. It has two modes. Director mode (A) gives you a story proposal and copy-ready prompts so you can generate the clips yourself and edit them in an app such as CapCut. Autopilot mode (B) builds a complete video on your computer, with narration, captions, illustrations, small animations and sound effects.",
+    "Director mode asks for the aspect ratio, length and visual style, with options ranging from a classic black-and-white minimalist look to prehistoric dark comedy, cozy storytelling and historical cartoon. It shapes the script in five stages, from an opening hook to a closing discussion question, and waits for your approval before writing one prompt per ten-second clip for Google's Gemini Omni Flash video model. Each prompt repeats a fixed character and narrator description so they stay consistent. Autopilot has four styles of its own, including retro TV and survival thriller, and shows you a roughly 20-second sample with sound before producing the full film.",
+    "In Director mode you leave with a proposal and prompts; generating and editing the clips is up to you. Autopilot delivers an MP4 plus subtitle files, but it depends on an image generator and a text-to-speech voice you have set up, which may be billed. Narration is in English by default, with other languages and voices on request. Once you are happy with the final video, it can also draft a thumbnail, title, description and pinned comment."
+  ],
+  "capabilities": [
+    "Writes a story proposal with a five-stage arc, an English voiceover and a translation in your language.",
+    "Produces one standalone prompt per ten-second clip for Gemini Omni Flash, with consistent character and narrator wording.",
+    "Supports 16:9 and 9:16 videos, restaging the action for each format.",
+    "Renders full videos locally with narration, one-line captions, illustrations, small animations and sound effects.",
+    "Shows a short sample with sound for your approval before producing the whole film.",
+    "Uses Google Gemini text-to-speech voices by default, with other providers, voices or languages if you choose.",
+    "Offers an optional thumbnail, title, description and pinned comment once the video is approved."
+  ],
+  "useCases": [
+    "You run a faceless YouTube channel and want a five-minute stickman explainer made from a blog post.",
+    "You want a 60-second TikTok story with a twist and prefer to generate and edit the clips yourself.",
+    "Your small business needs a short promo video in a simple hand-drawn style without hiring an animator.",
+    "You want a history explainer told by cartoon stick figures in period costume."
+  ],
+  "howItWorks": [
+    "On first use, shows a quick-start guide with links to sample videos for every style.",
+    "In Director mode, collects the ratio, length and style, writes the proposal and stops for your approval.",
+    "After approval, writes the clip-by-clip prompts for you to generate in a tool such as Google Flow.",
+    "In Autopilot mode, runs a setup check for Node.js and FFmpeg, confirms script, style and voice, and creates a project folder.",
+    "Generates narration and pictures through your configured services, times the captions, and renders a sample with its bundled renderer.",
+    "After you approve the sample, renders the full MP4 with subtitle files and a contact sheet of frames."
+  ],
+  "requirements": [
+    "For Autopilot: an agent that can run commands, such as Codex or Claude Code, plus Node.js 20 or newer, FFmpeg and FFprobe",
+    "For Autopilot: an image-generation tool and a text-to-speech service you can use, for example a Google Gemini API key (GEMINI_API_KEY); API calls may be billed",
+    "Optional for Autopilot: Python with OpenAI Whisper, for automatic caption timing",
+    "For Director mode: a video generator such as Google Flow and an editing app to assemble the clips"
+  ],
+  "examplePrompts": [
+    "Use Director mode to turn this topic into a 30-second 16:9 stickman video in style A3.",
+    "Use Autopilot mode to make a five-minute YouTube video from this article in style B1, with English narration and captions.",
+    "Make a 60-second vertical stickman story about why people procrastinate.",
+    "Check my image, voice and video setup, then give me a script and a 20-second sample."
+  ],
+  "tags": ["video", "stickman", "youtube", "storyboards", "animation"]
+}

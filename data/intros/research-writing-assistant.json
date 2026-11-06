@@ -1,0 +1,44 @@
+{
+  "tagline": "Guides you through a thesis or research paper chapter by chapter, with traceable citations, less AI-sounding prose and optional LaTeX output.",
+  "overview": [
+    "A research writing assistant for undergraduate and graduate students and early-career researchers working on a thesis, course paper, or journal or conference submission. The skill is written in Chinese and defaults to Chinese for theses and course papers, and to English for international journals and conferences. It is a bundle: an entry skill routes your request to about twenty modules covering brainstorming, chapter writing, literature review, writing guides for humanities, medicine and law, statistics, Python charts, diagram prompts, self-review and LaTeX.",
+    "Its main rule is that nothing gets written before the plan is agreed. A brainstorming stage asks one question at a time to settle the paper type, field, title, background, method and chapter structure, then creates a plan folder and one file per chapter. Each finished chapter gets two checks: first word count, structure and citation format, then a quality pass that strips mechanical transitions such as 'firstly' and 'it is worth noting that' and favors connected paragraphs over bullet lists. References are never invented. English sources can be searched; for Chinese sources it asks you to supply them or search CNKI yourself.",
+    "You get Markdown chapter files and, if you supply your university's or journal's LaTeX template, compilable .tex files. It does not create or format Word documents; you paste the text into Word or convert it with Pandoc. A bundled script searches PubMed, CrossRef, Semantic Scholar and arXiv and exports BibTeX, APA and other citation formats, and its Python scripts produce data charts that you render on your own computer."
+  ],
+  "capabilities": [
+    "Runs a one-question-at-a-time brainstorm to fix paper type, field, title, method and chapter outline before any writing.",
+    "Writes one chapter per file and asks you to confirm each chapter before moving on.",
+    "Checks each chapter for length, structure and citation format, then removes mechanical, AI-sounding phrasing.",
+    "Searches PubMed, CrossRef, Semantic Scholar and arXiv and exports references as BibTeX, APA, MLA and other styles.",
+    "Applies writing guides for engineering, humanities and social science, medicine and law.",
+    "Fills your own LaTeX template to produce .tex chapters that compile.",
+    "Writes Python scripts for data charts and image-AI prompts for flowcharts and architecture diagrams."
+  ],
+  "useCases": [
+    "You are a master's student with a topic and data but no idea how to structure your thesis chapters.",
+    "Your advisor said your literature review reads like a list, and you need it rewritten as a connected argument with traceable citations.",
+    "Your school provides a LaTeX template and you want each chapter produced as a .tex file that compiles.",
+    "Your draft is full of 'firstly', 'in addition' and 'it is worth noting that', and you want it to read as if a person wrote it."
+  ],
+  "howItWorks": [
+    "Starts at the entry module, which decides whether your task is a single section or a whole paper and routes it accordingly.",
+    "Holds a brainstorming conversation, confirms everything in a summary, then creates plan and chapters folders in your project.",
+    "Writes chapters one at a time, running the compliance check and the quality check on each before asking you to approve.",
+    "Looks up references with its search script and will not cite anything it cannot trace to at least two of author, year and source.",
+    "On request, reads your LaTeX template and outputs matching .tex files, or writes Python plotting scripts for your figures."
+  ],
+  "requirements": [
+    "The whole repository folder placed in your paper project, since the entry skill relies on its sub-modules, templates and scripts.",
+    "Python 3 for the literature search script and data charts (the skill can walk you through installing Miniconda and plotting packages).",
+    "A LaTeX distribution such as TeX Live if you want to compile the .tex output.",
+    "Optional: Pandoc, to convert Markdown chapters into a Word document.",
+    "Optional: a Semantic Scholar API key for higher search limits."
+  ],
+  "examplePrompts": [
+    "I want to write my master's thesis on landslide detection with deep learning.",
+    "Help me write the literature review chapter of my paper.",
+    "Use my LaTeX template and turn the chapters into .tex files.",
+    "Remove the AI-sounding phrases from this introduction without cutting any content."
+  ],
+  "tags": ["academic writing", "thesis", "literature review", "latex", "chinese"]
+}

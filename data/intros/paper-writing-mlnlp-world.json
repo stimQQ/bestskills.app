@@ -1,0 +1,44 @@
+{
+  "tagline": "Checks a LaTeX academic paper against a community checklist for formulas, tables, figures, citations and formal English before you submit.",
+  "overview": [
+    "A paper-checking assistant built on writing tips gathered by MLNLP-World, a Chinese machine learning and natural language processing research community. Its instructions are in Chinese, and it is aimed at students and researchers preparing English papers in LaTeX (the typesetting system most computer science papers use) for conferences such as ACL, EMNLP, COLING, AAAI and IJCAI. You can ask it to review a draft, polish the English or explain a specific writing convention.",
+    "Instead of general advice, it applies concrete house rules and gives the exact LaTeX command to fix each one: bold lowercase for vectors and bold capitals for matrices, numbers only on equations you refer to, no contractions or possessive apostrophes, softer words in place of absolutes like always or obvious, the right a or an before abbreviations, three-line tables without vertical rules, vector PDF figures with at most six colors that survive black-and-white printing, and the correct citation command for each conference template.",
+    "It finishes with a ten-point pre-submission check covering anonymity, page limit, spelling, consistent model names, figures, tables, formulas, citations, and whether your released code still contains personal details or hidden folders. A longer bundled reference explains more than 40 rules with examples and links to further reading. It is a checklist and polishing aid, not a full rewrite service, and its citation and template advice is tuned to computer science venues."
+  ],
+  "capabilities": [
+    "Reviews math notation: scalars, bold vectors and matrices, calligraphic sets, function commands and aligned multi-line equations.",
+    "Polishes academic English: removes contractions, fixes articles, softens absolute claims and keeps abbreviations consistent.",
+    "Checks that tables use the three-line booktabs style and that figures are vector, readable and print-friendly.",
+    "Picks the right citation command for ACL, EMNLP, COLING, AAAI or IJCAI templates.",
+    "Runs a ten-point final check covering anonymity, page count, figures, formulas, citations and released code.",
+    "Answers questions about paper-writing conventions and points to recommended guides."
+  ],
+  "useCases": [
+    "Your ACL submission is due in three days and you want a last pass over formulas and citations.",
+    "Your supervisor says your tables look messy and your figures do not print well in black and white.",
+    "You are a first-year PhD student and want to learn the unwritten rules of writing an NLP paper.",
+    "You are preparing a double-blind submission and want to make sure nothing reveals who you are."
+  ],
+  "howItWorks": [
+    "You share your LaTeX source, or a section of it, and say what you want checked.",
+    "The agent applies its core rules for notation, style, word choice, tables, figures and references.",
+    "For detail it consults the bundled reference of more than 40 rules, the full pre-submission checklist and a list of recommended reading.",
+    "It reports each problem together with the LaTeX fix, or works through the final checklist item by item."
+  ],
+  "requirements": [
+    "Your paper's LaTeX source files"
+  ],
+  "examplePrompts": [
+    "Check my paper's LaTeX for formatting and notation problems before I submit to EMNLP.",
+    "Polish the English in this related work section to an academic standard.",
+    "Run the final submission checklist on my paper.",
+    "Which citation command should I use in an AAAI paper?"
+  ],
+  "tags": [
+    "academic writing",
+    "latex",
+    "research papers",
+    "proofreading",
+    "students"
+  ]
+}

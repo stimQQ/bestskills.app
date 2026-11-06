@@ -1,0 +1,37 @@
+{
+  "tagline": "Finds AI-sounding phrases in Traditional Chinese writing and suggests natural rewrites, fixing mainland terms and punctuation for Taiwan.",
+  "overview": [
+    "An editing skill for people who write in Traditional Chinese, mainly for readers in Taiwan, and want drafts that sound like a person wrote them: newsletters, social posts, sales pages, course copy, customer replies, slides, announcements and emails. It works entirely in Chinese. It spots 38 kinds of AI writing habits, such as grand opening lines about the times we live in, empty upbeat conclusions, fence-sitting, rigid first-second-finally structures and too many dashes, bold words and emoji. It also swaps mainland Chinese terms for Taiwanese ones and turns half-width punctuation into full-width.",
+    "Its rules make it careful. It first decides where the text will appear and sets how hard to edit, lighter for social posts and firmer for sales pages. It locks prices, dates, names, links, quoted words and refund or warranty terms so they are never changed. Then, instead of rewriting straight away, it lists every suggested change with the original sentence, the reason and the proposed wording, and waits for you to pick which ones to apply. It never invents facts, stories or opinions; where a concrete detail is missing, it leaves a note asking you to fill it in.",
+    "After applying your choices it re-reads the result to confirm every fact survived, and long pieces get a self-score out of 50. You can also ask it only to point out problems without rewriting. When it runs unattended, such as in a scheduled job, it applies everything and reports afterwards. It does not add a personal voice, check facts or translate, and the author states plainly that it is not meant for fooling AI detectors."
+  ],
+  "capabilities": [
+    "Detects 38 kinds of AI writing habits in Traditional Chinese, from stock openings to canned dramatic pauses.",
+    "Replaces mainland Chinese terms with Taiwanese ones, such as the words for video and software, and enforces full-width punctuation.",
+    "Adjusts editing strength for social posts, newsletters, sales pages, customer replies and office documents.",
+    "Protects prices, discount codes, names, links, quotes and policy terms from being altered.",
+    "Lists every suggested change with the original line, the reason and a rewrite, then waits for your choice.",
+    "Flags unsourced claims as needing a source and leaves placeholders instead of making up details.",
+    "Scores long drafts out of 50 on directness, rhythm, trust, authenticity and concision."
+  ],
+  "useCases": [
+    "You drafted a newsletter with an AI tool and it reads like a press release; you want it to sound like you.",
+    "Your course sales page has slogans that feel hollow, but the price and refund terms must not change.",
+    "A colleague wrote an announcement in mainland-style Chinese and it needs Taiwanese wording and punctuation.",
+    "You want to know which lines of a Facebook post feel AI-written before you publish, without a rewrite."
+  ],
+  "howItWorks": [
+    "Works out where the text will be read and picks the editing strength, asking you if it is unclear.",
+    "Marks the facts, names, links, quotes and policy terms that must not change.",
+    "Goes through the 38 pattern types and the Taiwan wording rules, lists every suggested change by number, and asks which to apply.",
+    "Applies only the items you choose, checking first that a file is safe to edit, then re-reads to confirm no fact was lost."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Remove the AI feel from this Traditional Chinese newsletter draft.",
+    "This Facebook post sounds too AI. Make it read naturally for Taiwanese readers.",
+    "Proofread this sales page before I send it, and fix any mainland Chinese terms.",
+    "Just point out which sentences sound AI-written; don't rewrite anything."
+  ],
+  "tags": ["chinese", "taiwan", "editing", "humanizer", "proofreading"]
+}

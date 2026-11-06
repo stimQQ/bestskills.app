@@ -1,0 +1,47 @@
+{
+  "tagline": "Turns a plain description or your own numbers into a finished infographic image, with an automatic quality check and optional fact research.",
+  "overview": [
+    "Infographics is a generator for anyone who needs a clear visual summary of facts, steps or numbers, such as a timeline for a report, a comparison for a slide or a list of tips for social media. You describe what the infographic should show, ideally including the actual data points, and the agent runs a Python script that produces a PNG image. It comes from a scientific writing toolkit, but its layouts cover everyday business, marketing, health and education topics, and no design skills are needed.",
+    "Rather than making one image and hoping for the best, the script runs a generate-and-review loop. Google's Nano Banana image model draws the infographic, then a Gemini Flash model scores it out of 10 on layout, readable text, data display, color contrast and overall impact. If the score is below the bar for your purpose, from 6.5 for drafts to 8.5 for marketing, it rewrites the prompt using the critique and tries again, up to three rounds by default. You choose from 10 layout types, 8 industry color styles and 3 colorblind-safe palettes.",
+    "With the research option switched on, it first asks Perplexity's Sonar Pro search model for 5 to 8 recent facts and statistics with sources, saves them to a file and builds them into the image. You end up with versioned image files and a review log showing each score and critique. All model calls go through OpenRouter, so you need an OpenRouter key and pay for each run. Dense text can come out hard to read, so keep wording short and check every number and label before you publish."
+  ],
+  "capabilities": [
+    "Creates statistical, timeline, process, comparison, list, map, hierarchy, anatomy, resume and social media infographics.",
+    "Applies one of eight industry styles, such as corporate, healthcare, technology, nature, finance or nonprofit.",
+    "Uses colorblind-safe palettes (Wong, IBM or Tol) when accessibility matters.",
+    "Scores each image out of 10 and regenerates only when it falls below the threshold for your document type.",
+    "Optionally researches current facts and statistics on your topic, with sources, before drawing.",
+    "Saves a review log with every version's score and critique, so you can see why it stopped."
+  ],
+  "useCases": [
+    "You need a timeline of your company's milestones from 2010 to 2025 for the annual report, in navy and gold.",
+    "Your clinic wants a patient-journey graphic for the waiting-room screen and has no designer.",
+    "You are posting five tips about meditation on social media and want a clean list graphic to go with them.",
+    "You are giving a talk on the AI market and need a statistics graphic with up-to-date figures you can source."
+  ],
+  "howItWorks": [
+    "You describe the content, ideally with the actual items or numbers, and the agent picks a layout type, style, palette and document type.",
+    "If you want researched data, it first asks Perplexity Sonar Pro for recent facts and statistics and saves them with their sources.",
+    "It runs a Python script that sends a detailed design prompt to Google's Nano Banana image model through OpenRouter.",
+    "A Gemini Flash model reviews the image against a five-part checklist and returns a score and critique.",
+    "If the score misses the threshold, the script improves the prompt and regenerates, stopping once quality is met or after three tries.",
+    "You get the final PNG, the earlier versions and a JSON review log."
+  ],
+  "requirements": [
+    "Python 3 with the requests library",
+    "An OpenRouter API key (OPENROUTER_API_KEY); image generation, quality review and optional research are all billed to your OpenRouter account"
+  ],
+  "examplePrompts": [
+    "Make an infographic of 5 benefits of regular exercise for Instagram",
+    "Create a corporate-style timeline of our milestones: 2010 founded, 2015 first office abroad, 2020 IPO, 2025 1,000 staff",
+    "Research the latest global renewable energy adoption figures and turn them into a statistical infographic",
+    "Design a colorblind-safe comparison of electric vs hydrogen cars for my presentation"
+  ],
+  "tags": [
+    "infographics",
+    "data visualization",
+    "image generation",
+    "presentations",
+    "social media"
+  ]
+}

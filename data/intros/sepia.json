@@ -1,0 +1,38 @@
+{
+  "tagline": "Removes the deeper signs of AI writing from fiction, blog posts and work documents, fixing story structure first and word choice last.",
+  "overview": [
+    "Sepia is an editing and writing skill for text that has to read as written by a person. It covers two kinds of writing. Fiction and personal essays get their story structure repaired. Professional writing gets rules matched to its genre: release notes and announcements, replies on GitHub pull requests and issues, code-review comments, incident reports, tickets, technical articles and blog posts, and long-form journalism. Several of these genres are software-team documents, but fiction writers, bloggers and journalists are covered too. Chinese text gets extra calibration.",
+    "Most humanizers only swap words. Sepia is built on research, chiefly the StoryScope study, which found that AI fiction is recognisable from its structure even after the wording is edited: themes explained outright, tidy single-track plots, linear time, emotions shown only as bodily sensations, and endings where the hero grows and accepts. So for fiction it works in three passes, from narrative architecture to paragraph flow to surface style, with a 30-feature checklist. It aims for typical human levels rather than the opposite extreme, and picks 3 to 5 human-leaning moves per story instead of applying every rule.",
+    "It has four modes: write new text, review (diagnose without editing), refactor (small in-place fixes after a full list of problems) and recreate (a full rewrite from the extracted facts). It never invents numbers, versions, quotes or real-world references; missing details become questions or TODO notes, and quoted material stays as written. Optional voices include a Hemingway style and a Taiwan long-form journalism style. Its author says it writes for expert human readers and is not tuned to pass automated AI detectors."
+  ],
+  "capabilities": [
+    "Repairs AI-typical story structure in fiction: explained themes, tidy plots, linear timelines and growth-and-acceptance endings.",
+    "Applies genre rules for release notes, pull request replies, postmortems, tickets, technical articles, blog posts and journalism.",
+    "Reviews text and lists AI tells with quoted evidence, without changing anything.",
+    "Makes minimal in-place fixes, favouring deleting and replacing words over adding new ones.",
+    "Recreates a draft from scratch using only the facts and intent extracted from the original.",
+    "Loads the known writing habits of Claude, GPT, Gemini, DeepSeek or Kimi when you say which model wrote the text.",
+    "Adds Chinese-specific checks and offers opt-in voices such as Hemingway and Taiwan long-form journalism."
+  ],
+  "useCases": [
+    "You drafted a short story with AI and the narrator keeps explaining the theme in the last paragraph.",
+    "Your team's release notes read like marketing copy and you want them to lead with what changed for users.",
+    "You are writing a long feature article and want to check it for AI tells before sending it to your editor.",
+    "You have an AI-written blog post and want a diagnosis of what gives it away before deciding how much to rewrite."
+  ],
+  "howItWorks": [
+    "Decides what kind of text it is and loads the matching rule files, adding Chinese rules when the text is in Chinese.",
+    "Notes which AI model wrote the text and which one is editing it, if known, to load that model family's typical habits.",
+    "Picks one of four operations from your request: write, review, refactor or recreate.",
+    "For revisions, lists every problem first, then fixes them from the deepest layer, structure, down to wording.",
+    "Checks its own additions and replacements, removing filler and asking you for missing facts instead of inventing them."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Humanize this short story. It reads like AI wrote it.",
+    "Review this blog post for AI tells, but don't edit it yet.",
+    "De-AI these release notes with minimal changes.",
+    "Write a postmortem from these incident notes that doesn't read as machine-written."
+  ],
+  "tags": ["fiction", "editing", "humanize", "ai writing", "blog posts"]
+}

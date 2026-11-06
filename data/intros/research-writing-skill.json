@@ -1,0 +1,38 @@
+{
+  "tagline": "Drafts, revises and polishes research papers and theses in Chinese-first academic style, keeping formulas, citations and results intact.",
+  "overview": [
+    "Research Writing Skill is a writing assistant for Chinese-speaking researchers and graduate students working on journal papers, conference papers, theses and course reports. It drafts and revises sections such as the abstract, introduction, related work, methods, experiments, discussion and conclusion, and it helps with reviewer responses and LaTeX or Overleaf text. It writes in Chinese academic style by default and switches to English on request. Its authors tuned it for optics, optoelectronics, sensing, communications, signal processing and MATLAB simulation work, though the approach applies more widely.",
+    "Its main rule is honesty about sources. It never invents data, DOIs, journal details, settings or results, and it labels content as existing source data, confirmed by you, inferred from context, or a suggested extension. It builds an argument outline (problem, gap, method, evidence, contribution, limitation) before writing full prose. When revising, it replaces vague words such as 显著 (significant), 先进 (advanced) and 鲁棒 (robust) with measured conditions and comparison baselines, or removes them. English titles, formulas, variables and references stay unchanged.",
+    "It also carries optional craft guides adapted from a systems and networking paper-writing project: a brainstorming guide for turning a vague idea into a paper plan, section-by-section patterns, self-check question lists and figure-planning templates. Each delivery ends with a short note on what was drafted, which source material was used, which claims still need your data or citations, and any doubtful terminology or parameters. It produces text, not Word or PowerPoint files."
+  ],
+  "capabilities": [
+    "Drafts any paper section in Chinese or English from your notes, results, figures and advisor comments.",
+    "Revises existing text for logic, terminology consistency and citation accuracy while keeping your meaning and terms.",
+    "Labels statements as source data, user-confirmed, inferred or a suggested extension.",
+    "Replaces vague claims like 'significant' or 'robust' with measured conditions and comparison baselines.",
+    "Helps plan rebuttals and point-by-point responses to reviewer comments.",
+    "Works directly in LaTeX or Markdown, preserving formulas, variable definitions and reference entries.",
+    "Offers brainstorming, section-structure and figure-planning guides when a paper idea is still unclear."
+  ],
+  "useCases": [
+    "Your thesis chapter on a fiber sensing experiment keeps saying 'significantly improved' with no baseline, and your advisor wants numbers.",
+    "You have MATLAB simulation outputs and a rough outline and need a first Chinese draft of the methods and experiments sections.",
+    "Reviewers sent back a long list of comments and you need help structuring a point-by-point response.",
+    "You are editing a paper in Overleaf and want the related work reorganized by theme without breaking any LaTeX."
+  ],
+  "howItWorks": [
+    "Clarifies the target (journal, conference, thesis or course report), language, length, audience and required format.",
+    "Collects your source material: notes, results, figures, tables, simulation outputs, references and advisor comments.",
+    "Builds an argument outline before writing full paragraphs, following default section patterns unless your school or journal template says otherwise.",
+    "Drafts or revises the text, adding evidence labels to quantitative and literature claims, and opens its bundled guides only when relevant.",
+    "Ends with a summary of what changed, which sources were used and which claims still need your data or citations."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Write the introduction for my paper on distributed fiber sensing in Chinese.",
+    "Polish this methods section and replace vague claims with measurable ones.",
+    "Help me draft a response to these reviewer comments.",
+    "Revise my thesis abstract in LaTeX without touching the formulas."
+  ],
+  "tags": ["academic writing", "thesis", "chinese", "research papers", "latex"]
+}

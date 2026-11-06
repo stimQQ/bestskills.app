@@ -1,0 +1,47 @@
+{
+  "tagline": "Guides your agent through a six-phase research process that turns scattered sources on an unfamiliar topic into notes or a publish-ready article.",
+  "overview": [
+    "A research and writing workflow from the developer Tw93's Waza toolkit, for when you need to get to grips with an unfamiliar field: a writer preparing a deep-dive article, a student building a study reference, or someone who has to understand a new subject quickly for work. It is meant for research across many sources, not quick lookups or summarizing a single page, and it responds to requests in English or Chinese.",
+    "Rather than letting the AI write from memory, it works in phases: collect primary sources (original papers, official blogs, posts by the people who built things, not explainers), digest them, outline, fill in, refine and self-review. Every outline section must be backed by a source, key claims are tested before they count as insight, generic wisdom is cut, and when two sources disagree both positions stay visible. It chooses one of four modes: deep research, quick reference notes, write-to-learn from your own materials, or a single definitive article.",
+    "Depending on the mode you get research notes, an outline or a draft ready for you to publish, plus the saved sources. It asks you to read the final draft yourself, start to finish, at least twice, and it never posts anything unless asked. It works best with the author's companion reading and writing tools from the same toolkit; without them it uses the agent's own web tools and warns that paywalled, script-heavy or Chinese-platform pages may be missed."
+  ],
+  "capabilities": [
+    "Chooses between deep research, quick reference notes, write-to-learn or a single definitive article, based on your request.",
+    "Gathers 5 to 10 primary sources for a blog post, or 15 to 20 for a deep technical survey.",
+    "Tests each key idea before it reaches the outline and cuts generic advice.",
+    "Keeps contradictions between sources visible, noting each side's evidence instead of silently picking one.",
+    "Builds an outline in which every section is backed by named sources.",
+    "Edits the draft for redundancy, gaps and AI-sounding filler without changing your voice.",
+    "In definitive-article mode, adds worked examples, common mistakes and a short further reading list."
+  ],
+  "useCases": [
+    "Your editor wants a long explainer on a technology you have never covered, due next week.",
+    "You are a student and want one solid reference document on a topic before an exam.",
+    "You have a folder of saved articles and PDFs and want to force yourself to understand them by writing.",
+    "Your team keeps asking the same questions about a subject and you want one article that answers all of them."
+  ],
+  "howItWorks": [
+    "It works out which mode fits your request, asking only if the choice would change the result.",
+    "It searches the web to map the topic, then fetches primary sources and files them by sub-topic.",
+    "It digests each source, testing key claims and dropping generic or one-off ideas.",
+    "It writes an outline with sources behind every section, then drafts section by section, going back to research wherever the writing stalls.",
+    "It edits for flow and filler, then hands you the draft to read yourself before you decide to publish."
+  ],
+  "requirements": [
+    "An agent with web search and web page fetching, such as Claude Code",
+    "Optional: the read and write skills from the same Waza toolkit, for better page fetching and a final cleanup pass"
+  ],
+  "examplePrompts": [
+    "Deep dive into how vector databases work and write me a publish-ready article.",
+    "I need a quick reference on sourdough fermentation. Notes only.",
+    "Here is a folder of papers on sleep and memory. Help me understand them by writing an article.",
+    "Write the one article on podcast microphones that people will never need to look past."
+  ],
+  "tags": [
+    "research",
+    "long-form writing",
+    "learning",
+    "articles",
+    "sources"
+  ]
+}

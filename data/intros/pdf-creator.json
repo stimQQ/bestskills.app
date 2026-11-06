@@ -1,0 +1,43 @@
+{
+  "tagline": "Turns Markdown into print-ready or phone-friendly PDFs with proper Chinese typography, a choice of themes and a page-by-page visual check.",
+  "overview": [
+    "PDF Creator converts Markdown files into finished PDF documents, with special care for Chinese text. It is for anyone who writes in Markdown and needs a handout, training guide, contract or course outline to print on A4, or to send to someone who will read it on a phone, for example over WeChat. It can also help turn a manufacturer's PDF manual into a short illustrated guide in Chinese. Many of its rules and examples are written with Chinese documents in mind.",
+    "Rather than letting the agent improvise with pandoc and a browser, it runs a bundled Python script with five themes: default for formal print, cjk-auto for uneven tables, warm-terra and warm-terra-menu for training material, and mobile for phones. It picks the rendering engine, WeasyPrint or headless Chrome, according to the theme's fonts, so Chinese text does not turn into blanks in Preview or Adobe Reader. It stops Chinese words splitting badly in table cells and warns about orphaned characters and broken brackets.",
+    "After every PDF it renders each page as an image, and the agent must look at them before handing the file over; a separate checker confirms that table borders were not silently cut off. Whole folders can be converted in one batch. It does not convert Word or WPS files. In Claude Code you start it by name rather than it switching on automatically."
+  ],
+  "capabilities": [
+    "Converts Markdown to PDF with five built-in themes for formal print, training material and phone reading.",
+    "Chooses WeasyPrint or Chrome automatically so Chinese fonts display correctly in common PDF readers.",
+    "Keeps Chinese words from breaking mid-word in tables without editing your Markdown.",
+    "Renders every page to an image for a visual check and flags awkward Chinese line breaks.",
+    "Detects table borders that Chrome silently cut off at the page edge.",
+    "Batch-converts a folder of Markdown files with one theme.",
+    "Helps rework a manufacturer's PDF manual into a short illustrated Chinese guide."
+  ],
+  "useCases": [
+    "You wrote a training course outline in Markdown and need a printable A4 PDF for tomorrow's session.",
+    "You want to send a Chinese how-to guide over WeChat that is comfortable to read on a phone.",
+    "You have twenty Markdown notes to turn into PDFs that all share the same look.",
+    "Your last PDF export showed Chinese characters as boxes and you need one that opens cleanly everywhere."
+  ],
+  "howItWorks": [
+    "You start the skill and name your Markdown file; it picks a theme from the content, or asks whether you need a phone version.",
+    "Its script converts the Markdown to HTML with pandoc, adds Chinese typography rules and renders the PDF with WeasyPrint or Chrome.",
+    "It saves page previews to a temporary folder and prints a checklist plus any Chinese layout warnings.",
+    "The agent reads each page image, fixes the Markdown if something looks wrong, and reruns the conversion.",
+    "If the document has tables, it runs the border check before delivering the PDF."
+  ],
+  "requirements": [
+    "uv, the Python package runner, and Pandoc.",
+    "WeasyPrint, which uv installs for you, or Google Chrome or Microsoft Edge for the browser engine.",
+    "Poppler, for example installed with brew install poppler on a Mac, for page previews and checks.",
+    "For Chinese documents, Chinese fonts such as Songti SC, Heiti SC or PingFang SC, which are standard on macOS."
+  ],
+  "examplePrompts": [
+    "Turn this Markdown training outline into a printable PDF with the warm-terra theme.",
+    "Make a phone-friendly PDF of this guide that I can send on WeChat.",
+    "Convert all the Markdown files in this folder to PDFs.",
+    "Create an A4 PDF from notes.md with proper Chinese fonts."
+  ],
+  "tags": ["pdf", "markdown", "chinese", "printing", "documents"]
+}

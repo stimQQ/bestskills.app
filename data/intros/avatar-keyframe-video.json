@@ -1,0 +1,43 @@
+{
+  "tagline": "Builds action clips of a fantasy hero summoning a giant copy of themselves, using consistent keyframes and the image-to-video tool you choose.",
+  "overview": [
+    "Avatar Keyframe Video is a Chinese-language production method for one effect from Chinese fantasy fiction: a character summoning a towering, translucent version of themselves (a 'faxiang', or dharma form) that moves and strikes in sync with them. It suits creators making xianxia and novel-adaptation clips. It covers the hero and the giant in one frame, a power field spreading out, the giant turning solid and a shared attack. It does not adapt whole novels or make slideshow-style videos.",
+    "Rather than asking a video model for the whole scene at once, it splits the moment into still keyframes, often eight states from gathering power to aftermath, and checks each image before moving on. Each new frame is made from an approved style image plus the last good frame. A continuity table locks face, costume, which hand holds the weapon and camera position, and the giant must use the same arm as the hero, not a mirror image. Video is then generated between neighbouring frames, one segment at a time.",
+    "It is not tied to any platform and uses whichever image and video tools you have. If none are available, it delivers keyframe prompts and segment briefs instead of claiming a finished video. It records the tools, retries and credits used, never raises a budget cap you set, and does not submit paid video jobs when you only asked for a plan. A bundled script checks the final file for joins, black frames and volume, but a person still has to judge the motion."
+  ],
+  "capabilities": [
+    "Sets up a continuity table for face, costume, weapon hand, setting, lighting and how the giant matches the hero.",
+    "Plans a chain of visible states, such as gathering power, appearing, turning solid, raising the blade and striking.",
+    "Writes keyframe prompts that hold back later effects, so the giant face never appears before its moment.",
+    "Repairs only the wrong part of a frame, such as the giant's arm, while keeping everything that was correct.",
+    "Splits the motion into video segments with start state, end state, camera move, sound beats and final pose.",
+    "Fixes sync and join problems with trims, matched cuts and short crossfades, keeping every earlier version.",
+    "Audits the finished video with a script that samples frames at each cut and detects black frames and loudness."
+  ],
+  "useCases": [
+    "You run a xianxia novel channel and want a 20-second clip of the hero summoning a giant form on a rainy street.",
+    "You already have an approved style image and need a matching set of keyframes before paying for video generation.",
+    "Your first attempt shows the giant still holding the sword up after the hero has struck, and you want it fixed.",
+    "You have a scene breakdown from a novel and need it turned into a step-by-step video plan."
+  ],
+  "howItWorks": [
+    "Works out where you are: starting fresh, picking up from approved images, or stopping at a plan if that is all you asked for.",
+    "Chooses image and video tools from those you name or have available, after checking what each can actually do.",
+    "Generates keyframes one at a time from the style image and the previous approved frame, inspecting each before continuing.",
+    "Turns each pair of neighbouring frames into a segment brief and submits it to the chosen image-to-video tool.",
+    "Reviews the real footage, repairs sync and identity problems, arranges sound for build-up, strike and aftermath, and assembles the cut.",
+    "Runs a Python and ffmpeg check on the final file and reports the tools, retries, costs and remaining flaws."
+  ],
+  "requirements": [
+    "An image generation and editing tool your agent can use, for the keyframes",
+    "An image-to-video generation service for the motion clips; these usually charge per clip or in credits",
+    "Python 3, ffmpeg and ffprobe for the optional final video check"
+  ],
+  "examplePrompts": [
+    "Make a 20-second clip of my hero summoning a giant dharma form and slashing in sync with it.",
+    "Plan the keyframes for a faxiang reveal, but stop before any paid video generation.",
+    "Fix frame 7: the giant is still raising its sword while the hero has already struck.",
+    "Turn these approved keyframes into video segments and assemble the final cut."
+  ],
+  "tags": ["ai video", "keyframes", "xianxia", "image to video", "chinese"]
+}

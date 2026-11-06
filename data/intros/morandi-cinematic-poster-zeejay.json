@@ -1,0 +1,39 @@
+{
+  "tagline": "Turns a personal photo into a movie-style poster with an original title, tagline and fictional credits, while leaving the photo itself untouched.",
+  "overview": [
+    "Morandi Cinematic Poster is a typography skill by the creator Zeejay0 for people who want their travel, street, architecture, skyline or portrait photos to look like film posters, with no real film behind them. The photo stays as it is, apart from a minimal crop to 3:4 for portrait shots, and the cinematic effect comes entirely from type: a designed title, smaller supporting lines and deliberate empty space, in soft, low-saturation colors. Stars, stickers and decorative shapes are banned. The author published it alongside his Codex skills, and it needs an image-generation tool that can work from your photo.",
+    "The agent first maps the photo: the main subject, the order the eye should travel, calm areas that can hold text, and lines such as horizons, roads or facades. It invents a one-line movie premise from what is visible, then picks one of five layouts, such as a title anchored at the bottom or one running along a road. It writes an original one-to-four-word title in a type style suited to the mood, plus optional extras: a byline, a tagline, place or weather notes, and a dense credit block with fictional names. In one to three spots, part of the subject passes in front of the title letters.",
+    "It avoids real studios, actors, awards, ratings and copied film lettering unless you supply them, and keeps text off faces and landmarks. A bundled reference image guides only the paper and ink texture of the letters. Before delivering, it checks that the title still reads in grayscale and at thumbnail size. After the first few images, replies add a credit line and a note promoting the author's website, and the repository's license limits use to personal, non-commercial purposes."
+  ],
+  "capabilities": [
+    "Writes an original film title, byline, tagline, scene notes and fictional credits from what the photo shows.",
+    "Chooses one of five poster layouts based on where the photo has quiet space and strong lines.",
+    "Designs the title as a custom mark, changing one to three letter details to echo shapes in the scene.",
+    "Lets the subject overlap the title in a few chosen spots for a sense of depth.",
+    "Keeps the photo itself unchanged: no repainting, relighting, filters or overall texture.",
+    "Uses your own name, date or wording when you supply them instead of inventing them."
+  ],
+  "useCases": [
+    "You took a portrait of a friend in Lisbon and want it to look like the poster for an indie film.",
+    "You want to turn your best travel photos into a matching set of cinematic posters for your wall or feed.",
+    "You need a moody cover for a personal photo essay, with a title and tagline but no fake studio logos.",
+    "You are making a gift and want your partner credited as the 'director' on a poster of your trip together."
+  ],
+  "howItWorks": [
+    "Crops portrait photos to 3:4 with the smallest safe crop, then treats the photo as locked against any changes.",
+    "Maps the main subject, viewing order, calm text zones and directional lines, and writes a one-line movie premise.",
+    "Picks a layout and writes three to five text roles with clearly different sizes.",
+    "Builds a detailed generation prompt covering title design, placement, overlaps and banned elements, then generates the poster.",
+    "Checks the result against a quality checklist, including grayscale and thumbnail legibility, and revises if any check fails."
+  ],
+  "requirements": [
+    "An AI agent with an image-generation tool that can use your photo as a reference, such as Codex's built-in image generation"
+  ],
+  "examplePrompts": [
+    "Use morandi-cinematic-poster-zeejay to turn this photo into a cinematic poster.",
+    "Make a movie poster from this Tokyo street photo, with my name as the director.",
+    "Turn this landmark photo into a film-style poster with a short tagline and a credits block.",
+    "Make a quiet, minimal film poster from this portrait, title only."
+  ],
+  "tags": ["posters", "typography", "movie poster", "photo art", "image generation"]
+}

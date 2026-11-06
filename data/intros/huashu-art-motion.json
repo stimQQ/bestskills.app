@@ -1,0 +1,49 @@
+{
+  "tagline": "Animates videos in code: moving art-style scenes from cave art to Van Gogh and pixel art, plus explainer clips timed to a voiceover.",
+  "overview": [
+    "An animation skill by the Chinese creator Huashu (花叔) that has your coding agent draw and animate video with code rather than generate it with a video AI model. It covers two kinds of work: art animation, where scenes in styles from cave painting and Van Gogh to Monet and 8-bit pixel art actually move, and explainer animation for narrated videos in the manner of Kurzgesagt, Vox, whiteboard sketching, 3Blue1Brown, kinetic type or finance charts. The instructions are written in Chinese. It suits video creators and explainer channels.",
+    "It brings a director's rulebook and a working engine. Before any code, the agent writes a shot list that locks one art style, one palette and a concrete object in every shot, and a checker script rejects weak plans. It draws on 36 tested style recipes plus experimental ones, nine explainer formats, eight of which render precisely timed clips from a short settings file, and tools to break down and recreate a reference animation. The rules target what makes AI videos look cheap: slideshow pacing, constant zooms and blue-purple gradients.",
+    "You get MP4 shots joined into a finished film, with your existing voiceover or a synthesized one if needed, plus a delivery note. A quality script and a final gate stop delivery if the film barely moves, has empty frames or is mostly blue-purple, and a separate reviewer agent watches the result. This is a heavy, technical workflow, so expect installs, rendering time and iteration. In most styles, people and characters come from AI image frames; without image generation it shows only hands and backs."
+  ],
+  "capabilities": [
+    "Animates scenes in 36 tested art styles, from cave painting and Egyptian murals to Van Gogh, Monet and 8-bit pixel art.",
+    "Renders explainer clips in formats inspired by Kurzgesagt, Vox, whiteboard drawing, 3Blue1Brown, kinetic type and finance charts.",
+    "Breaks a reference animation down into transitions, beat grid and motion, then recreates the mechanism for a new subject.",
+    "Builds long-scroll films in which a character walks out of one painting's world and into the next.",
+    "Composes music and timing in code, using a beat grid and closing sound effects.",
+    "Adds narration from your existing recording, the macOS system voice or an optional voice clone.",
+    "Checks motion, empty frames, text overflow and blue-purple color before allowing delivery."
+  ],
+  "useCases": [
+    "You run a science explainer channel and want animated segments timed exactly to your voiceover.",
+    "You saw a short art-history speedrun animation online and want to recreate the idea with your own subject.",
+    "You want a short film of yourself walking through famous paintings for a social post.",
+    "You need animated finance charts for a market commentary video."
+  ],
+  "howItWorks": [
+    "It works out the task: recreate an animation, make a styled piece, animate a voiceover or score music.",
+    "It writes a shot list that fixes one style, one palette and a concrete object per shot, and reruns a checker script until no red flags remain.",
+    "It copies its animation engine into your project and renders each shot as an MP4 in a hidden Chrome browser, or from a short settings file for explainer clips.",
+    "It joins the shots with ffmpeg, mixes in narration if there is any, and runs quality checks on every shot.",
+    "A separate reviewer agent watches the film, then a delivery script either blocks it with fixes to make or copies the final video with a delivery note."
+  ],
+  "requirements": [
+    "uv (a Python tool runner), ffmpeg and Playwright's Chromium browser, installed on your computer",
+    "An agent that can run commands and launch helper agents, such as Claude Code; less capable models are kept to a stricter step-by-step path",
+    "Optional: an image-generation tool in your agent, for frames showing real people or characters",
+    "Optional, for new narration: a Mac for the built-in system voice, or a paid Volcano Engine (Volcengine) account for voice cloning"
+  ],
+  "examplePrompts": [
+    "Make a 30-second animation of a cat walking through a Van Gogh painting.",
+    "Break down this animation and recreate it in code: reference.mp4",
+    "Turn my voiceover into a Kurzgesagt-style explainer animation.",
+    "Animate a finance chart showing our revenue growth over five years."
+  ],
+  "tags": [
+    "animation",
+    "video",
+    "explainer videos",
+    "art styles",
+    "motion graphics"
+  ]
+}

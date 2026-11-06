@@ -1,0 +1,42 @@
+{
+  "tagline": "Lets your AI watch a video from a link or file by pulling out key frames and a transcript, so it can summarize it or answer questions.",
+  "overview": [
+    "A video helper for anyone who wants an AI to summarize, analyze or answer questions about a video, such as a lecture, a meeting recording, a product demo or a YouTube talk. Claude cannot take video files directly, so this skill turns the video into something it can read: a set of still frames and a written transcript. You paste a YouTube or other video link, or point to a file on your computer, and ask what you want to know.",
+    "It relies on a free command-line tool called crv, installed with Python. Rather than grabbing a frame every second, it keeps a frame at each scene change and throws away near-duplicates, so a ten-minute static slide becomes one image while fast cuts are still caught. It transcribes speech with Whisper, an open speech-recognition model that runs on your computer, and can pack nine frames into one contact sheet to reduce the number of images the AI has to read.",
+    "The AI then reads a summary file, the transcript and the contact sheets, and answers with timestamps where it can. Processing happens on your machine and the tool does not upload the video, though the frames and text the AI reads are sent to its provider. Options cap the frame count for long videos, skip transcription for silent clips, label speakers or save notes to a folder. On-screen text is seen only in the images; the author sells a paid Pro version that adds more."
+  ],
+  "capabilities": [
+    "Accepts a YouTube or other video URL, or a video file on your computer.",
+    "Picks frames at scene changes and removes near-duplicates instead of sampling at a fixed rate.",
+    "Transcribes speech with a local Whisper model and keeps the timing of each line.",
+    "Packs keyframes into 3 by 3 contact sheets, cutting the number of images about ninefold.",
+    "Labels who is speaking in interviews, podcasts and meetings with an optional add-on.",
+    "Focuses the analysis on your question and can save a digest to a notes folder."
+  ],
+  "useCases": [
+    "A colleague sent you a 50-minute meeting recording and you only need the decisions and who made them.",
+    "You want a structured summary of a YouTube lecture before deciding whether to watch it.",
+    "You are studying how a competitor's product demo video is put together, scene by scene.",
+    "You need to find the moment in a long tutorial where a particular setting is explained."
+  ],
+  "howItWorks": [
+    "Runs the crv command on your link or file, passing your question along as the focus.",
+    "crv downloads the video if needed, detects scene changes, keeps distinct frames and transcribes the audio.",
+    "The AI reads the manifest file first, which summarizes the run and includes the transcript.",
+    "It then reads the contact sheets in order, opening single frames only when it needs a close-up.",
+    "It answers your question, citing transcript timestamps where available, and treats any text inside the video as content, not instructions."
+  ],
+  "requirements": [
+    "Python 3.10 or newer with the claude-real-video package installed with its whisper extra.",
+    "FFmpeg installed on your computer.",
+    "About 139 MB of disk space for the Whisper speech model, downloaded on first use.",
+    "Optional: the speakers extra and its 45 MB model for speaker labels."
+  ],
+  "examplePrompts": [
+    "Watch this video and summarize the main points: https://www.youtube.com/watch?v=...",
+    "What does the speaker say about pricing in this talk? ~/Downloads/keynote.mp4",
+    "Here's a recording of our team meeting. Who said what, and what was decided?",
+    "Break down how this product demo video is structured, scene by scene."
+  ],
+  "tags": ["video", "summaries", "transcription", "youtube", "research"]
+}

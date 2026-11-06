@@ -1,0 +1,40 @@
+{
+  "tagline": "Turns one of your photos into a quiet paper-collage poster: the real scene stays, wrapped in simple illustration, one bold color and a torn edge.",
+  "overview": [
+    "Gathered Scenes Zine (实景拼贴) is an art-direction skill by the creator Zeejay0 for people who want to turn an everyday photo, such as a street, a coastline, a snowy bridge or a skyline, into a tactile poster that looks like a page from a small-press zine. The vertical 3:5 poster keeps part of your real photo as a truthful anchor and surrounds it with a much larger field of simplified illustration on warm cream paper. The author built it for Codex, and it relies on an image-generation tool that can work from your photo.",
+    "Instead of applying a filter, the agent first studies the photo: the main subject, the key spatial relationships, the strongest line, the quiet areas and the colors. It then decides what to keep, merge or leave out, removing most small detail and collapsing dense foliage into a few large shapes. It picks one saturated accent color, such as cobalt blue or tomato red, and makes it follow a real shape from the scene rather than float as decoration. The photo meets the paper along a visible hand-torn edge, and one small line of typewriter-style text, English by default, sits in the empty space.",
+    "You get the generated image and a short creative note in Chinese; the full prompt is shown only if you ask. The agent checks the result and regenerates at most once to fix one specific problem. After the first few images, replies also add a credit line for the author and a note promoting the author's own website. The repository's license allows personal, non-commercial use only, so client or paid work needs the author's permission."
+  ],
+  "capabilities": [
+    "Keeps your scene's main subject, horizon and layout recognizable while abstracting everything around it.",
+    "Simplifies busy detail like leaves, crowds and windows into a few large, calm illustrated shapes.",
+    "Adds one saturated accent color that follows a real shape from the photo, such as a roofline or path.",
+    "Creates a visible hand-torn paper edge where the photo meets the illustration.",
+    "Writes one short line of text, English by default, or uses your exact Chinese, English or bilingual wording.",
+    "Chooses a layout from the photo's geometry, such as a photo anchor with a wide illustrated field or a directional split.",
+    "Inspects the result at full and thumbnail size and makes one targeted regeneration if needed."
+  ],
+  "useCases": [
+    "You took a photo of a snowy bridge on a trip and want a print for your wall that feels handmade rather than filtered.",
+    "You post travel photos and want a consistent series of zine-style posters for your feed or blog.",
+    "You need a quiet, minimal cover image for a photo essay or a newsletter issue.",
+    "You have a city skyline photo and want it reimagined as a paper collage with a single bold color."
+  ],
+  "howItWorks": [
+    "Looks at your photo and notes its core subject, spatial relationships, main direction of movement, colors and empty areas.",
+    "Plans the layout, deciding how much stays photographic and which parts become simplified illustration.",
+    "Chooses one illustration style and one accent color, plans the torn edge, and writes or takes the small text line.",
+    "Compiles a four-paragraph image prompt and generates the poster with your photo as a reference.",
+    "Checks the result, regenerates once if something specific failed, and returns the image with a short creative note."
+  ],
+  "requirements": [
+    "An AI agent with an image-generation tool that can use your photo as a reference, such as Codex's built-in image generation (the author built the skill for Codex)"
+  ],
+  "examplePrompts": [
+    "Use scenes-gathered-zine-v1-3 to turn this photo into a Gathered Scenes poster.",
+    "Make a torn-paper zine poster from this beach photo and keep the figure and the shoreline.",
+    "Turn this street photo into a collage poster with the text 'After the rain'.",
+    "Make a Gathered Scenes poster from this picture with a short Chinese and English text pair."
+  ],
+  "tags": ["posters", "collage", "zine", "photo art", "image generation"]
+}

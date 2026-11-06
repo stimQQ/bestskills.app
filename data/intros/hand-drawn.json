@@ -1,0 +1,43 @@
+{
+  "tagline": "Turns what you want drawn into a complete image prompt in one of 23 hand-drawn styles, from crayon and ink wash to pixel art and paper craft.",
+  "overview": [
+    "Hand Drawn is a library of prompt recipes for people who want illustrations with a hand-made look: picture-book art for a family story, stick-figure explainer comics, Chinese ink-wash pictures or cute vinyl-toy characters. You say what to draw and which style, by Chinese name, number or English alias such as ghibli or pixel-art, and get a complete prompt to paste into your own image generator. It does not create images. The skill is written in Chinese, and most recipes are Chinese, though styles 12 to 20 use English templates.",
+    "It brings 23 fixed recipes, numbered 1 to 20, 22 and 23, plus a 3.1 variant. They include a minimal stick-figure comic, a child's crayon scribble, Ghibli-style watercolor, a bean-people infographic, a deliberately bad MS Paint doodle, ballpoint scribble, ink wash, retro pixel art, Nordic paper craft, gouache storybook, vinyl toys and shadow puppets. A bundled Python script copies the chosen recipe word for word and fills blanks like the subject, main color or panel list from your description. No aspect ratio is forced unless you give one.",
+    "Usually you get a single prompt in a copyable block. If you name no style, it suggests two or three with reasons, or shows the full menu, and waits. Styles 3.1, 19, 20 and 22 instead produce a JSON bundle with reference images and review steps meant for production work, which your image tool has to accept. Style 22 can redraw a photo you supply in vermilion and black ink."
+  ],
+  "capabilities": [
+    "Offers 23 fixed style recipes, including crayon scribbles, Ghibli-style watercolor, ink wash, retro pixel art, Nordic paper craft and shadow puppets.",
+    "Accepts a style by Chinese name, number or English alias, and suggests two or three options when you name none.",
+    "Fills in the subject, main color, panel count and other blanks from your description, leaving no placeholders behind.",
+    "Splits explainer content into multi-panel layouts for the stick-figure comic and bean-people infographic styles.",
+    "Leaves the aspect ratio open unless you ask for one, such as 3:4 or 16:9.",
+    "Produces JSON bundles with reference image links and review steps for the four styles that rely on a fixed visual anchor.",
+    "Redraws a photo you supply in vermilion ink-wash style, keeping its people, pose and objects."
+  ],
+  "useCases": [
+    "You are making a picture book about your family and want each page to look like a parent and child drew it in crayon.",
+    "You need a four-panel stick-figure comic explaining how to brew pour-over coffee for a blog post.",
+    "You want a Chinese ink-wash illustration of a bird on a branch for an article cover.",
+    "You have a photo of a friend with a bicycle and want it redrawn as a vermilion-and-ink painting."
+  ],
+  "howItWorks": [
+    "You say what to draw and, optionally, which style; without one, the agent suggests a few with reasons and waits for your choice.",
+    "It runs the bundled Python script to pull the chosen recipe exactly as written, without shortening or rewording it.",
+    "It fills each blank, such as the subject, colors or panel list, from what you described.",
+    "It adds your aspect ratio if you gave one; layout styles get only a loose hint such as a multi-panel grid.",
+    "It returns the finished prompt in a copyable block, or a JSON bundle with reference images and review steps for the anchored styles."
+  ],
+  "requirements": [
+    "An AI image generator to turn the prompts into pictures; the skill only writes text",
+    "Python 3.10 or newer, with no extra packages, to run the bundled prompt script",
+    "For styles 3.1, 19, 20 and 22: an image tool that accepts reference images, and internet access on first use to download them",
+    "For final production with styles 19 and 20: the exact image model version named in the bundle, for style 19 OpenAI's gpt-image-2-2026-04-21"
+  ],
+  "examplePrompts": [
+    "Give me a Ghibli-style prompt of a cat holding an umbrella in the rain.",
+    "Use style 8 ink wash: a bird perched on a thin branch, 3:4.",
+    "Make a stick-figure explainer comic prompt about setting up a home Wi-Fi router.",
+    "Which hand-drawn style would suit a picture book about a bunny's first day at school?"
+  ],
+  "tags": ["image prompts", "illustration", "hand-drawn", "picture books", "art styles"]
+}

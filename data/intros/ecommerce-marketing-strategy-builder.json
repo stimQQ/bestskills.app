@@ -1,0 +1,45 @@
+{
+  "tagline": "Builds a complete marketing plan for your online store, from customer persona and competitor review to channel budgets and a 90-day plan.",
+  "overview": [
+    "Ecommerce Marketing Strategy Builder drafts a full marketing plan for an online shop on Shopify, Amazon, Etsy, WooCommerce, TikTok Shop or a similar platform. It is meant for founders and small teams who have a product and a budget but no clear plan for which channels to use. It covers paid ads, SEO and content, email and SMS, social media, influencers and affiliates, and referral or loyalty programs, and it needs no API keys.",
+    "The agent gathers what it needs in one message of quick multiple-choice questions about your stage, goal, sales channels, why customers buy and what you already have, such as an email list or followers. It then builds a customer persona, researches competitors' pricing, positioning and reviews, and ranks channels with budget splits suited to your stage. Its numbers lean on cited benchmarks, for example channel returns reported by Omnisend and budget norms from Gartner, and every estimate it makes is flagged.",
+    "The finished plan includes the persona, a competitive landscape with market gaps and a pricing recommendation, a channel-by-channel playbook, a 90-day action plan broken into weeks, and a KPI table with targets. It is a strategy document only: it cannot see your analytics, write your emails, set up automated flows or run your ad accounts."
+  ],
+  "capabilities": [
+    "Builds a target customer persona with demographics, motivations, online habits and the phrases they use.",
+    "Analyses competitors' pricing, positioning, strengths, weaknesses and marketing channels to find gaps.",
+    "Ranks marketing channels and splits your budget depending on whether you are launching, growing or established.",
+    "Plans email and SMS flows, SEO and content themes, social content pillars and influencer deals.",
+    "Suggests where to price against competitors and when to start a referral or loyalty program.",
+    "Lays out a week-by-week 90-day plan with milestones and KPI targets such as acquisition cost and repeat rate."
+  ],
+  "useCases": [
+    "You are launching premium dog treats on Shopify with $3,000 a month for marketing and need a plan.",
+    "You sell handmade jewelry on Etsy and want to grow your own site using your Instagram and email list.",
+    "Your new skincare brand has a $10,000 monthly budget and a revenue goal, and you need to split it sensibly.",
+    "You keep trying random channels and want one prioritised plan to follow for the next three months."
+  ],
+  "howItWorks": [
+    "Pulls product, price, margin, budget and goals from your message and spots what is missing.",
+    "Asks a single round of a/b/c questions, plus a couple of open ones such as competitor names.",
+    "Researches your category and competitors to build the persona and competitive landscape.",
+    "Ranks channels using benchmark budget splits and writes a plan for each chosen channel.",
+    "Compiles a weekly 90-day roadmap and a KPI table, marking any estimated figures."
+  ],
+  "requirements": [
+    "Optional: web search in your agent, so it can research competitors rather than rely only on what you tell it"
+  ],
+  "examplePrompts": [
+    "Build a marketing strategy for my Shopify store selling premium dog treats at $24.99.",
+    "I sell handmade jewelry on Etsy with 800 email subscribers. How do I grow beyond Etsy?",
+    "Create a 90-day marketing plan for my skincare brand with a $10,000 monthly budget.",
+    "Which marketing channels should a new candle shop focus on first?"
+  ],
+  "tags": [
+    "ecommerce",
+    "marketing plan",
+    "email marketing",
+    "social media",
+    "budgeting"
+  ]
+}

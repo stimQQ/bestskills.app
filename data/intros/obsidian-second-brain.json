@@ -1,0 +1,46 @@
+{
+  "tagline": "Turns your Obsidian vault into an AI-run second brain that saves what you discuss, links it everywhere it belongs and keeps itself tidy.",
+  "overview": [
+    "Obsidian Second Brain lets an AI agent run your Obsidian vault, the folder of Markdown notes behind the free Obsidian app, as a living knowledge base. It builds on Andrej Karpathy's LLM Wiki idea. It suits people who keep notes on people, projects, ideas, meetings and research, including creators, researchers, managers and freelancers. It can set up a new vault with presets for executives, builders, creators or researchers, or learn the conventions of a vault you already have.",
+    "Its main rule is that nothing is saved in isolation. When the agent saves a decision, a new contact or a task, it also updates the related project, the kanban board and today's daily note. New sources rewrite existing pages instead of piling up beside them, contradictions get resolved or flagged, and changed facts are kept as a dated timeline rather than overwritten. Every note gets a short summary for future AI readers, consistent metadata and source links, and a rules file at the vault root keeps every session following the same conventions.",
+    "It comes as several dozen slash commands: saving a whole conversation, daily notes, tasks, people, weekly reviews, health checks, and thinking tools that test an idea against your own notes or surface patterns you haven't named. Research commands summarize YouTube videos and podcasts or research the web, and optional scheduled agents tidy the vault overnight. It is sprawling, works best in Claude Code, and some research features need paid API keys."
+  ],
+  "capabilities": [
+    "Saves everything worth keeping from a conversation, such as people, decisions, tasks and ideas, into the right notes with one command.",
+    "Creates daily notes, weekly reviews and kanban task cards, linking each new note from the related pages.",
+    "Ingests articles, PDFs, transcripts and Word documents, rewriting existing pages rather than just adding new ones.",
+    "Runs vault health checks for duplicates, broken links, orphan notes, stale tasks and contradictions.",
+    "Challenges your plans against your own past notes and surfaces recurring themes you haven't put into words.",
+    "Summarizes YouTube videos and podcast episodes and researches topics on the web, saving cited notes.",
+    "Sets up scheduled agents that create the morning note and consolidate the vault each night."
+  ],
+  "useCases": [
+    "You had a long planning chat with the AI and want every decision, task and person mentioned filed into your notes.",
+    "You keep notes on clients and collaborators and want each conversation logged on the right person's page.",
+    "You read a lot and want each new article to update what your vault already says on that topic, not just sit in a folder.",
+    "Your vault has become messy and you want duplicates, broken links and outdated claims found and fixed.",
+    "You want a long YouTube video or podcast episode saved as a note with its key points and quotes."
+  ],
+  "howItWorks": [
+    "The agent reads the vault's rules file if there is one, scans the folder structure and reads a few notes to match your style.",
+    "For a save, it sorts what the conversation produced into people, projects, tasks, decisions and ideas, and sends parallel helper agents to update each group.",
+    "Each note follows its format: a summary for future agents, metadata, dated facts, source links and links to related notes.",
+    "It updates kanban boards, today's daily note, the vault index and the operation log so no note is left orphaned.",
+    "Bundled Python scripts handle vault setup, health checks and research, calling services such as Perplexity, Grok or Gemini when keys are set.",
+    "Optional hooks and scheduled agents in Claude Code load your vault context at the start of a session, save after long sessions and tidy the vault on a timetable."
+  ],
+  "requirements": [
+    "An Obsidian vault (the Obsidian app is free), or let the skill create one for you",
+    "Python 3.10 or newer with uv for the bundled scripts",
+    "Claude Code for the hooks and scheduled agents, plus a Google Calendar connector for the calendar command",
+    "For research commands: an xAI Grok API key for X posts and podcast summaries, and a Google Gemini API key for YouTube summaries and research grounded in your notes; a Perplexity key is optional because web research falls back to free sources",
+    "Optional: yt-dlp and ffmpeg to read what is shown in videos, and LibreOffice to ingest Word documents"
+  ],
+  "examplePrompts": [
+    "Save this conversation to my vault.",
+    "Create today's daily note and pull in anything due from my boards.",
+    "Run a health check on my Obsidian vault.",
+    "Summarize this YouTube video and save it to my notes."
+  ],
+  "tags": ["obsidian", "second brain", "note-taking", "knowledge base", "pkm"]
+}

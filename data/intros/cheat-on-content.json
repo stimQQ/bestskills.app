@@ -1,0 +1,50 @@
+{
+  "tagline": "Turns your gut feeling about which posts will do well into written predictions that you check against real numbers and refine over time.",
+  "overview": [
+    "Cheat On Content is for creators who want to get better at judging their own content instead of guessing. It sets up a loop: score a draft against a rubric, write a blind prediction of how it will perform before publishing, collect the real numbers three days later, review what you got wrong, and update the scoring rules. The method fits anything with measurable results, but the built-in rubric is for opinion and commentary videos, fitted from 25+ videos by one Chinese creator. The skill and its prompts are in Chinese.",
+    "What it adds is discipline the AI would not keep on its own. Predictions are locked once written, enforced by a Claude Code hook, so you cannot quietly edit them after seeing results. Changing the rubric means re-scoring every past sample, passing a ranking test and getting an independent review from a different AI model. Outdated notes are deleted rather than piled up. It also learns from benchmark accounts you admire, suggests topics, gathers trending topics, builds an audience profile from comments, and tracks how much filmed but unpublished content you have against your posting schedule.",
+    "Everything lives as files in a project folder you control: rubric notes, prediction logs, retrospectives, a topic pool and a status board. Expect weak predictions at first; the author says the first five land within roughly plus or minus 50 percent, which is why importing a benchmark account is strongly recommended. Automatic stats collection uses scripts that need your platform logins; otherwise you paste the numbers in yourself."
+  ],
+  "capabilities": [
+    "Scores drafts on seven dimensions, such as emotional resonance, social relevance and hook strength, with reasons for each score.",
+    "Writes locked, blind predictions before you publish, then adds a retrospective once the results are in.",
+    "Learns patterns from benchmark accounts you import, using scripts you paste or videos it transcribes.",
+    "Ranks topics from your topic pool and pulls trending topics from sources such as Weibo and Zhihu hot lists.",
+    "Builds an audience profile from the comments collected during retrospectives.",
+    "Proposes rubric upgrades only after re-scoring past samples and an outside model's review.",
+    "Shows a status board of pending retrospectives, your content backlog and calibration progress."
+  ],
+  "useCases": [
+    "You post opinion videos on Douyin and can never tell in advance which ones will take off.",
+    "You are starting a channel from zero and want to learn from five accounts in your niche before filming anything.",
+    "Your last three videos underperformed and you want to know whether the hooks or the topics were the problem.",
+    "You run a Xiaohongshu account or a newsletter and want a system for tracking which ideas actually work."
+  ],
+  "howItWorks": [
+    "You start with an init command; it asks about your content format, posting rhythm and platform, then creates the project folders and files.",
+    "It recommends importing a benchmark account and studies its scripts, or transcribes its videos with Whisper, to find patterns.",
+    "For each final draft, an isolated helper that cannot see past results does the scoring, and the prediction is saved and locked.",
+    "You log when you film and publish; three days later it gathers the numbers, pasted by you or fetched by a platform script, and writes the retrospective.",
+    "When predictions keep missing in the same direction, it proposes a rubric upgrade, re-scores past samples and asks another model to audit the change."
+  ],
+  "requirements": [
+    "Claude Code for the full experience: the prediction lock and start-of-session status report are Claude Code hooks (it also runs in Codex, without them)",
+    "Git, which keeps the history of your rubric changes",
+    "Optional: Python for automatic stats; Bilibili needs only the httpx package, while Douyin, Xiaohongshu, LinkedIn and WeChat Channels use Playwright and your own login",
+    "Optional: whisper-cpp or openai-whisper plus ffmpeg to transcribe benchmark videos",
+    "Optional: an llm-chat connection to a second AI model for independent rubric audits; without it, upgrades are marked as self-reviewed"
+  ],
+  "examplePrompts": [
+    "init cheat-on-content",
+    "Score this draft: scripts/2026-11-06_01_housing.md",
+    "Start a prediction for this script before I film it.",
+    "Retro this video, the three-day numbers are in."
+  ],
+  "tags": [
+    "content-strategy",
+    "creators",
+    "douyin",
+    "analytics",
+    "video"
+  ]
+}

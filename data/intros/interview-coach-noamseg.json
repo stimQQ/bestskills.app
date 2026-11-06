@@ -1,0 +1,47 @@
+{
+  "tagline": "Coaches you through job interviews: scores your answers, runs mock interviews, builds a bank of stories and remembers your progress between sessions.",
+  "overview": [
+    "Interview Coach is a structured coaching system for job seekers preparing for interviews in product management, engineering, design, data science, research, marketing or operations. You start with a kickoff, share your resume, target role and timeline, and it builds a coaching profile. From there you use plain commands such as prep, practice, mock, analyze or salary. It covers the whole search, from decoding job descriptions and tuning your resume and LinkedIn profile to thank-you notes and offer negotiation.",
+    "What sets it apart is rigor and memory. Every answer is scored from 1 to 5 on substance, structure, relevance, credibility and differentiation, meaning whether only you could have given it, and weak scores are traced to a root cause with a matching drill. It asks one question at a time, has you reflect before it critiques, labels its confidence, and avoids claims about companies it cannot back up. You can paste real interview transcripts from tools such as Zoom, Otter or Google Meet for scoring, and set how blunt the feedback should be on a 1 to 5 scale.",
+    "Progress is saved to a file called coaching_state.md in your working folder, holding your story bank, scores, drill stage, interview outcomes and coaching notes, so the next session picks up where you left off and recommends the most useful next step. That memory only works in an agent that can read and write files. For system design, case study and mixed technical rounds, it says upfront that it coaches how you communicate rather than the technical content itself."
+  ],
+  "capabilities": [
+    "Scores answers on five dimensions, calibrated to seniority, and links weak spots to root causes and targeted drills.",
+    "Runs mock interviews of 4 to 6 questions in behavioral, panel, system design, case study and mixed formats.",
+    "Analyzes pasted transcripts from Zoom, Otter, Google Meet, Teams and similar tools.",
+    "Builds a story bank and maps your stories to the questions each company is likely to ask.",
+    "Decodes job descriptions, reviews your resume and LinkedIn profile, and drafts outreach and thank-you notes.",
+    "Coaches salary-expectation answers early in the process and negotiation after an offer, with scripts.",
+    "Saves your progress between sessions and recommends the highest-value next step each time."
+  ],
+  "useCases": [
+    "You have a product manager interview at a large tech company on Thursday and want a prep brief and likely questions.",
+    "Your last interview went badly and you have the Zoom transcript; you want to know exactly where your answers fell short.",
+    "A recruiter keeps asking for your salary expectations and you don't know what number to give.",
+    "You keep blanking on behavioral questions and want ready stories you can recall under pressure.",
+    "You got an offer and want to negotiate without putting it at risk."
+  ],
+  "howItWorks": [
+    "At the start of each session it reads coaching_state.md if it exists and suggests the most useful next command; otherwise it offers a kickoff.",
+    "When you give a command such as prep, mock or analyze, it loads that command's detailed workflow and scoring rules.",
+    "It asks one question at a time, scores your answers on the five-part rubric with confidence labels, and branches to drills based on your weakest area.",
+    "For company research and prep it searches the web and notes how well each claim about the company is sourced.",
+    "It saves updates to coaching_state.md after each major step and ends with a recommended next move."
+  ],
+  "requirements": [
+    "An agent that can read and write files in a folder, such as Claude Code, Cursor or Codex, so it can save your progress"
+  ],
+  "examplePrompts": [
+    "Kickoff: here's my resume, I'm targeting senior product manager roles",
+    "Prep me for my interview at Stripe next week",
+    "Analyze this interview transcript and tell me what to fix",
+    "Run a mock behavioral interview for a data scientist role"
+  ],
+  "tags": [
+    "job interviews",
+    "career",
+    "mock interviews",
+    "resume",
+    "negotiation"
+  ]
+}

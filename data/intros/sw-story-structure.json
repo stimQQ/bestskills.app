@@ -1,0 +1,43 @@
+{
+  "tagline": "Outlines and repairs the structure of screenplays and stage plays, from plot points and the midpoint to openings, climaxes and endings.",
+  "overview": [
+    "A story structure guide for screenwriters and playwrights working on feature films, short plays and stage drama. It brings together six systems: Syd Field's three-act paradigm and plot points, Blake Snyder's Save the Cat beat sheet and card board, Robert McKee's Story, Julian Hoxter's nine beats, Neill Hicks' view of the three acts as attraction, anticipation and satisfaction, and Lu Jun's methods for Chinese short plays. The guidance is written in Chinese, but it answers in the language you ask in.",
+    "It treats the systems as layers that fit together: Field gives the skeleton, Snyder the page numbers, McKee the principles, Hoxter the beat names, Hicks the audience psychology, and Lu Jun practical techniques for openings, climaxes and endings. It brings concrete checks: does every scene turn a value from positive to negative, does the inciting incident land by page 12, does the hero choose to enter act two, is the last act the shortest. A 13-question diagnostic and a 12-step workflow from logline to finished draft come with it.",
+    "You get loglines, beat sheets, a 40-card board layout, step outlines and specific notes on what is sagging or missing. Reference material includes a comparison table of the six systems, plot points from well-known films and worked examples. Its page targets assume a standard feature screenplay of about 110 to 120 pages, so TV episodes need different numbers, and the creative choices about your story remain yours."
+  ],
+  "capabilities": [
+    "Turns a premise into a logline, a 15-beat Save the Cat sheet with page targets, and a 40-card board.",
+    "Places the inciting incident, both plot points, the midpoint, the all-is-lost moment and the climax.",
+    "Diagnoses a saggy second act and suggests subplots, extra act climaxes or bigger reversals.",
+    "Offers eight ways to open and eight ways to end a short play, plus common faults in climaxes and turns.",
+    "Helps you choose between classic, minimalist and non-linear designs using McKee's story triangle.",
+    "Checks every scene for a real change in value and flags scenes that only deliver exposition."
+  ],
+  "useCases": [
+    "You have a premise and a rough ending and need a beat-by-beat outline before you start writing.",
+    "Readers say your second act drags and nothing happens between pages 30 and 75.",
+    "You are writing a 20-minute stage play and the ending feels flat.",
+    "You want to test whether your script's midpoint and its lowest point mirror each other properly."
+  ],
+  "howItWorks": [
+    "You share a premise, outline, treatment or draft and say what is not working.",
+    "It asks the core questions first: the ending, the opening, the two plot points, and who wants what.",
+    "It maps your story onto the beat sheets and levels of structure, noting beats that are missing, late or repeated.",
+    "It runs its structure checklist and gives specific fixes, naming the system each one comes from.",
+    "For a new project it walks you from logline to cards, step outline, treatment and first draft."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Help me outline my screenplay using the Save the Cat beat sheet",
+    "My second act is sagging, here is the outline, what's wrong?",
+    "Turn this premise into plot points and index cards",
+    "Give me a stronger ending for this short stage play"
+  ],
+  "tags": [
+    "screenwriting",
+    "story structure",
+    "outlining",
+    "playwriting",
+    "save the cat"
+  ]
+}

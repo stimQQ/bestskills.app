@@ -1,0 +1,45 @@
+{
+  "tagline": "Turns an academic paper into 1 to 10 explainer images that show how its method actually works, in a hand-drawn notes or journal-figure style.",
+  "overview": [
+    "For students, researchers and science communicators who want to explain a paper's method visually, whether for reading notes, a project README, slides or a Xiaohongshu post. You give it a PDF or an arXiv link and it plans a small set of illustrations: a cover, a method overview, close-ups of each key mechanism and one key result. Its instructions are written in Chinese, and the images can be labelled in Chinese, English or both.",
+    "Its rule is to draw only what words cannot easily explain: the flow from input to output, the inner workings of the main idea, and the most convincing result, while skipping background, related work and minor experiments. Before generating anything it proposes a plan with a recommended number of images and its reasons, then waits for you to confirm language, scope, count, style and purpose. Each page gets a detailed written layout, down to what every box and arrow says, before a structured image prompt is written.",
+    "There are two styles: sketchnote, bright and warm hand-drawn study notes on an off-white background, and paper-figure, clean vector-like diagrams similar to overview figures in top journals. You get the images plus a Markdown page that pairs each picture with a short explanation and three takeaways. It does not create images on its own but uses an image tool your agent already has, and AI images can still garble labels, so check them against the paper."
+  ],
+  "capabilities": [
+    "Reads a paper from a PDF or arXiv link and lists which parts are worth illustrating.",
+    "Recommends a set of 1 to 10 images and explains why, before generating anything.",
+    "Draws method overviews, mechanism close-ups and key-result figures with labelled boxes, arrows and dimensions.",
+    "Offers a warm sketchnote style or a clean journal-figure style, with Chinese, English or bilingual labels.",
+    "Checks each page's information density, splitting crowded pages and filling empty ones with small examples.",
+    "Delivers a Markdown summary with each image, a short explanation and three key takeaways."
+  ],
+  "useCases": [
+    "You are presenting a paper at a reading group tomorrow and want one clear figure of how the model works.",
+    "You run a science account and want a set of hand-drawn explainer cards for a new arXiv paper.",
+    "Your project README needs a polished method overview image at the top.",
+    "You keep losing track of a complex attention mechanism and want it drawn out piece by piece."
+  ],
+  "howItWorks": [
+    "You give it a PDF path or arXiv link, optionally with a style, language and image count.",
+    "It reads the paper and separates what needs a picture from what a sentence can cover.",
+    "It proposes a set of images and asks you to confirm language, scope, count, style and purpose.",
+    "For each page it writes a detailed layout description, then a structured prompt listing style, labels, colours and banned elements.",
+    "It generates the images with your agent's image tool and writes a Markdown page combining them with explanations."
+  ],
+  "requirements": [
+    "An image generation tool your agent can use, such as the built-in image generator in Codex or an image-generation skill in Claude Code, which usually needs its own API key."
+  ],
+  "examplePrompts": [
+    "Illustrate the method of this paper: https://arxiv.org/abs/1706.03762",
+    "Make one English paper-figure style overview of this PDF for my README",
+    "Generate 4 sketchnote images in Chinese explaining this paper's core mechanism",
+    "Draw the key mechanism of this paper so I can understand it at a glance"
+  ],
+  "tags": [
+    "research papers",
+    "diagrams",
+    "sketchnote",
+    "science communication",
+    "chinese"
+  ]
+}

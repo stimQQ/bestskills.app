@@ -1,0 +1,49 @@
+{
+  "tagline": "Builds Japanese consulting-style slide decks for executive meetings, checked against a detailed rulebook and exported to PDF or PowerPoint.",
+  "overview": [
+    "Consulting PPTX Skill is for office workers, consultants and managers who write Japanese business decks good enough for a board or executive meeting. It was published by the team behind Jinba, an AI workflow platform, and everything from the instructions to the automatic checks is in Japanese. Decks are built as 16:9 HTML pages, one section per slide, and printed to PDF; an editable PowerPoint file is made only when you ask for one.",
+    "At its core is a long rulebook of slide conventions: the conclusion goes in the title, one sentence per bullet, no rounded corners, trends always shown as charts. It writes the storyline as one claim per slide before choosing layouts, then builds from 20 tested parts drawn from a 65-layout library. Every number must be checked against a primary source and logged in a sources file. Scripts flag rule breaks, overflowing text, pages more than 40 percent empty and AI-sounding Japanese phrases.",
+    "At the end it renders every page to images for a visual check, writes a QA log, and gives the deck to a fresh agent that knows nothing about how it was made, for a review of wording and logic. It can also measure an existing PowerPoint file and build new pages on that file's own master. By default a credit line naming the skill goes on the last page, and decks about AI adoption may mention Jinba unless you say not to."
+  ],
+  "capabilities": [
+    "Writes a one-claim-per-slide storyline from researched facts before picking any layout.",
+    "Assembles decks from 20 tested slide parts, including tables, charts, process arrows and roadmaps.",
+    "Logs every figure with its source and calculation, and warns when a number on a slide has no source.",
+    "Checks decks for rule breaks, overflow, footer overlaps, large empty areas and AI-sounding phrases.",
+    "Prints the deck to PDF and page images through a headless Chromium browser for visual review.",
+    "Converts the finished HTML deck into a PPTX whose text, shapes and tables stay editable.",
+    "Builds extra pages on your company's existing PowerPoint master so they paste in without format changes."
+  ],
+  "useCases": [
+    "Your manager needs a ten-page Japanese proposal for next week's executive meeting that reads like a consulting firm's work.",
+    "You have your company's PowerPoint template and need three new pages that match it exactly.",
+    "You prepare a monthly report deck and want this month's version built on last month's approved final.",
+    "You keep getting AI slides with vague titles and invented numbers and want every figure sourced."
+  ],
+  "howItWorks": [
+    "It defines the purpose, audience and scope in a few lines, and asks who the deck is for if that is unclear.",
+    "It researches primary sources and logs every number in a sources file next to the deck.",
+    "It writes the storyline, picks a layout for each line and generates a skeleton deck with a Python script.",
+    "It fills in every slide, then runs the rule, layout and source checks and fixes every failure.",
+    "It renders a PDF and page images, inspects each page and records the results in a QA file.",
+    "It sends the deck to a fresh reviewer agent, decides which suggestions to adopt, and converts to PPTX if asked."
+  ],
+  "requirements": [
+    "Python 3 and Node.js, with a one-time setup that downloads a headless Chromium browser (about 95 MB) for PDF output and layout checks.",
+    "For PowerPoint output: Node.js 22 or newer and the python-pptx Python package; ffmpeg only if you embed video.",
+    "On Linux, Japanese fonts installed separately."
+  ],
+  "examplePrompts": [
+    "Make consulting-quality slides in Japanese for our board meeting on cutting logistics costs",
+    "Build a deck that follows the slide rules for our digital transformation roadmap",
+    "Add two pages to this pptx in the same format",
+    "Turn this proposal outline into an executive-meeting deck and export it as PPTX"
+  ],
+  "tags": [
+    "slides",
+    "powerpoint",
+    "consulting",
+    "business decks",
+    "japanese"
+  ]
+}

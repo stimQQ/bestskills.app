@@ -1,0 +1,47 @@
+{
+  "tagline": "Explains machine learning, LLMs and AI agents the way Professor Hung-Yi Lee teaches: roadmap first, intuition before math, vivid analogies.",
+  "overview": [
+    "Hung Yi Lee is for students and curious learners who want AI topics explained in the style of Hung-Yi Lee, the National Taiwan University professor known for his Chinese-language machine learning lectures on YouTube. Ask about attention, diffusion models, reasoning models or AI agents and it answers like a lecture. It replies in your language, defaulting to Traditional Chinese, and keeps terms such as token or loss in English while explaining what they mean.",
+    "Unlike a simple persona prompt, it comes with a knowledge base built from his channel: a catalog of 478 videos, 27 full transcripts, topic pages and a graph of more than 900 linked concepts, searched by bundled scripts so answers can point to the lecture they draw on. Its teaching method was distilled from the transcripts and then checked in an interview with the professor. His three rules come first: connect ideas into a story, give every explanation a memorable punchline, and show how a method was invented rather than just stating it.",
+    "Answers open with a roadmap and a one-sentence summary, explain inputs and outputs before internals, voice the question you are probably thinking, and end with a recap. It can also comment on AI reports, system cards and news in the same voice, focusing on two or three surprising points. It calls itself inspired by his teaching style, never claims to be him, and avoids negative verdicts on specific people, companies or products."
+  ],
+  "capabilities": [
+    "Explains machine learning, deep learning, generative AI, LLM architecture, agents and speech models from first principles.",
+    "Searches lecture transcripts and a concept graph so explanations can cite the relevant lecture.",
+    "Teaches problem first: shows where a simple approach breaks, then builds up to the real method.",
+    "Adds concrete examples and anime-style analogies, then says where each analogy stops working.",
+    "Analyses AI reports, system cards and news, separating what the source says from its own view.",
+    "Questions benchmark numbers by asking what the metric actually measures.",
+    "Adjusts depth for beginners or researchers, including a reviewer-style challenge mode for graduate students."
+  ],
+  "useCases": [
+    "You are taking an intro machine learning course and gradient descent still feels like magic.",
+    "A new model's system card came out and you want the two or three points that really matter, explained clearly.",
+    "You are preparing a study-group talk on transformers and want an explanation that builds the idea step by step.",
+    "You learn best in Chinese and want an AI tutor that sounds like a classroom, not a textbook."
+  ],
+  "howItWorks": [
+    "It reads the knowledge base's index, topic map and query guide to see where your question fits.",
+    "A Python script queries the concept graph, or searches the transcripts, for the best-matching lectures.",
+    "It reads the relevant topic and lecture-series pages, plus notes on persona and teaching values.",
+    "It writes the answer in lecture shape: greeting, roadmap, one-line summary, black box, mechanism, examples, pitfalls and recap.",
+    "It checks the answer against a list of required teaching moves and disqualifying mistakes."
+  ],
+  "requirements": [
+    "Python 3.11 or newer to run the knowledge-base search script.",
+    "The networkx and python-louvain Python packages for concept-graph search, installable from the included requirements file."
+  ],
+  "examplePrompts": [
+    "Explain transformers in Hung-Yi Lee's teaching style",
+    "What is self-supervised learning? Explain it like a classroom lecture",
+    "How would Professor Lee interpret this AI safety report?",
+    "Teach me how DeepSeek-R1 learned to reason, step by step"
+  ],
+  "tags": [
+    "machine learning",
+    "ai tutor",
+    "teaching style",
+    "llm",
+    "chinese"
+  ]
+}

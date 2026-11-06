@@ -1,0 +1,43 @@
+{
+  "tagline": "Diagnoses what is holding your online store back using your own numbers, then ranks the fixes and builds a 90-day growth plan.",
+  "overview": [
+    "Ecommerce Growth Strategy is a planning advisor for people who sell online, whether on Shopify, Amazon, Etsy, Walmart, TikTok Shop, eBay or their own site. It suits sellers at any stage, from pre-launch to over $200K a month, who want to know what to work on next: more traffic, better conversion, bigger orders, more repeat buyers, or a new channel or product line. It needs no accounts or API keys.",
+    "Instead of a generic list of tips, the agent asks one round of multiple-choice questions about your stage, main bottleneck, channels, budget and key numbers. It then calculates your unit economics, the basic maths of each sale: customer acquisition cost, lifetime value, contribution margin and payback period, and compares them with published benchmarks. It maps options with an e-commerce version of the Ansoff Matrix, a classic growth framework, scores each by impact and effort, and checks readiness before suggesting a new marketplace.",
+    "You get a structured report with a health check table, your top three opportunities explained in detail, channel and product expansion assessments when relevant, a 90-day roadmap in three phases with milestones and decision points, and KPI targets. It works only from what you tell it, so any numbers you leave out are estimated from category benchmarks and clearly marked as estimates."
+  ],
+  "capabilities": [
+    "Calculates acquisition cost, lifetime value, their ratio, contribution margin and payback period from your figures.",
+    "Finds which of five levers, traffic, conversion, order value, retention or expansion, has the most room.",
+    "Ranks growth ideas on an impact versus effort matrix so quick wins come first.",
+    "Runs a readiness checklist and suggests which marketplace to add next, based on where you sell today.",
+    "Assesses adjacent product ideas with a risk rating and a three-phase launch plan.",
+    "Builds a 90-day roadmap with actions, milestones, KPIs and if-this-then-that decision points."
+  ],
+  "useCases": [
+    "Your Shopify store makes $8K a month and you want to reach $20K in six months but don't know where to focus.",
+    "You sell on Amazon and are torn between expanding to Walmart, TikTok Shop or launching new products.",
+    "Your Etsy shop's sales have flattened and you want to know whether traffic, conversion or repeat buyers is the problem.",
+    "You are about to launch and want to know what to do first, and what to hold off on."
+  ],
+  "howItWorks": [
+    "Pulls your product, platform, revenue and goals from your first message.",
+    "Asks one follow-up with lettered multiple-choice questions you can answer in a single line.",
+    "Calculates your unit economics and compares them with benchmark ranges from cited industry sources.",
+    "Maps opportunities by growth path, scores them, and details the top priorities with tactics, timelines and risks.",
+    "Writes a 90-day roadmap and a KPI tracking table, ending with what to do this week."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "I sell pet clothes on Shopify at $8K a month with a 65% margin. How do I reach $20K?",
+    "Should my Amazon kitchen gadget brand expand to Walmart or TikTok Shop first?",
+    "My Etsy jewelry shop has stalled at $3K a month. What's my best path to $10K?",
+    "Diagnose why my store's growth has stopped and give me a 90-day plan."
+  ],
+  "tags": [
+    "ecommerce",
+    "growth",
+    "business planning",
+    "shopify",
+    "amazon"
+  ]
+}

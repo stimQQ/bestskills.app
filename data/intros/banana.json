@@ -1,0 +1,45 @@
+{
+  "tagline": "Plans, creates, edits and compares Gemini images, showing you the exact prompt and estimated cost before every paid request.",
+  "overview": [
+    "Banana is an image art director for Claude Code. It suits marketers, creators, designers and small business owners who need posters, thumbnails, banners, product shots, mockups, character sheets, infographics or edits of their own photos, made with Google's Gemini image models (Nano Banana 2.1, Nano Banana 2 Lite and Nano Banana Pro). Its defining trait is caution about money and rights: nothing is sent to Google until you have seen the plan and said yes, and one approval covers exactly one paid attempt.",
+    "Instead of firing off a quick prompt, the agent first writes a structured visual brief: goal and audience, exact text, what must not change, composition, lighting, materials, references and output size. It turns that into a director-style prompt, picks the model that fits (Pro for dense text, brand precision or style references), and shows the prompt, privacy settings and a rough cost estimate. After generating, it inspects the actual image and returns pass, targeted fix, regenerate or blocked. For uploaded photos, logos or faces, it asks you to confirm your rights before planning.",
+    "Extras include comparing up to three prompts across three models, continuing from an earlier image for consistency, reusable style presets, and a local typesetting step that places exact text and approved logos over a generated image, since AI-drawn text can be misspelled. A private log tracks estimated spending. The approval steps make it slower than a one-line image tool, and it cannot guarantee consistency, spelling or the final bill."
+  ],
+  "capabilities": [
+    "Generates posters, thumbnails, banners, product shots, infographics and more with Gemini's Nano Banana models.",
+    "Edits a photo with one clear change while locking identity, product shape or brand details.",
+    "Compares up to three prompt variants across three models and recommends a winner.",
+    "Adds exact text and approved logos as local layers when spelling must be perfect.",
+    "Shows the exact prompt, model, privacy settings and estimated cost, then waits for your approval.",
+    "Reviews each finished image against the brief and suggests approval, a targeted fix or a redo.",
+    "Saves reusable style presets and keeps a private log of estimated spending."
+  ],
+  "useCases": [
+    "You need a 16:9 YouTube thumbnail with your channel name spelled exactly right.",
+    "You sell ceramic mugs and want lifestyle shots that keep the real mug's shape and glaze.",
+    "You want the same cartoon character in several different scenes for a children's story.",
+    "Your brand has a fixed palette and logo, and every campaign image needs to follow them.",
+    "You can't decide between Gemini models and want to compare three versions before spending more."
+  ],
+  "howItWorks": [
+    "Works out what you want: advice, a new image, an edit, a continuation, a comparison, text layout or a cost check.",
+    "Writes a visual brief covering goal, exact copy, locked details, composition, light, materials and references, and asks you to confirm it.",
+    "Compiles the prompt, picks the model and size, and shows a plan with the estimated cost without contacting Google.",
+    "After you approve, runs its bundled Python scripts or plugin tools to call the Gemini API and save the image with a metadata file.",
+    "Inspects the actual pixels against the brief, then recommends passing, a targeted fix, regenerating or stopping."
+  ],
+  "requirements": [
+    "Claude Code (version 2.1.199 or newer for the plugin install)",
+    "Python 3.11 or newer",
+    "A Gemini API key from a Google AI project with billing turned on; Google charges for every generated image",
+    "macOS or Linux; on Windows, use WSL",
+    "Optional: ImageMagick for local resizing, format conversion and background removal"
+  ],
+  "examplePrompts": [
+    "Generate a 16:9 hero image for my GitHub project with empty space on the left for text.",
+    "Edit this product photo to put the bottle on a beach at sunset, keeping the label exact.",
+    "Make a character sheet for my mascot so I can keep it consistent across images.",
+    "Compare Nano Banana Pro and Nano Banana 2.1 for this poster idea."
+  ],
+  "tags": ["image generation", "image editing", "gemini", "nano banana", "thumbnails"]
+}

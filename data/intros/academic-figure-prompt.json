@@ -1,0 +1,45 @@
+{
+  "tagline": "Reads your paper and writes long, precise English prompts that AI image tools can turn into clean conference-style figures for diagrams and pipelines.",
+  "overview": [
+    "Academic Figure Prompt helps researchers and students get publication-style figures out of AI image generators such as Gemini (Nano Banana), DALL-E or Midjourney. You give it your paper or a chapter as LaTeX, Word or PDF, and it writes a detailed prompt for each figure you need: framework overviews, network architectures, pipelines, module close-ups, comparison or ablation figures, and grids of data patterns. The instructions and explanations are in Chinese, while the prompts it produces are in English.",
+    "It does more than describe a diagram in a sentence. It first reads the paper to pull out the methods, data flow, symbols and dimensions, and studies any reference figure you supply. Unless you have chosen colours, it shows eight preset palettes, including a colour-blind-safe scheme, plus links to colour tools, and waits for your choice. Each prompt then follows four layers: an overall description, a section-by-section breakdown, global labels such as dimensions and feedback arrows, and a closing style block.",
+    "Its style rules aim to avoid the typical AI-generated look: mostly white space, white boxes with thin coloured borders, no more than three colours plus greys, no gradients, small monochrome thumbnails inside boxes and formulas next to operations. You get one ready-to-copy prompt per figure, with a suggested aspect ratio. It writes prompts only: generating the images, and checking that the result matches your paper, is up to you."
+  ],
+  "capabilities": [
+    "Reads LaTeX, Word or PDF papers and identifies which figures each section needs.",
+    "Analyses a reference figure's colours, layout, box styles, labels and arrows when you provide one.",
+    "Offers eight colour schemes, including the colour-blind-friendly Okabe-Ito palette, or uses your own hex codes.",
+    "Writes detailed English prompts with section breakdowns, tensor dimensions, formulas and connection arrows.",
+    "Provides templates for five figure types: framework, network architecture, module detail, comparison and data pattern grids.",
+    "Checks every prompt against a quality list covering empty boxes, colour count and grayscale readability."
+  ],
+  "useCases": [
+    "You are submitting to CVPR or NeurIPS and need a clean framework diagram but have no time to draw it by hand.",
+    "Your thesis chapter describes a multi-stage model and you want consistent figures for every section.",
+    "Your supervisor shared a figure from another paper and you want yours to match its look with your own content.",
+    "You tried asking an image generator for an architecture diagram and got a colourful, cluttered result."
+  ],
+  "howItWorks": [
+    "You share your paper or chapter, plus any reference figure you like.",
+    "It reads the paper to understand the method, components, data flow, symbols and dimensions.",
+    "It asks you to pick one of eight colour schemes or give your own, unless you already specified one.",
+    "It writes a four-layer English prompt for each figure, using the matching template for that figure type.",
+    "It checks each prompt against its quality list and delivers it with a suggested aspect ratio, grouped by chapter for a whole paper."
+  ],
+  "requirements": [
+    "Access to an AI image generator such as Gemini (Nano Banana), DALL-E or Midjourney, used separately to turn the prompts into images."
+  ],
+  "examplePrompts": [
+    "Generate figure prompts for my paper, here is the LaTeX source",
+    "Write a CVPR-style framework diagram prompt for the method in Section 3",
+    "I need an architecture diagram prompt for my model, use the Teal and Amber colour scheme",
+    "Make a comparison figure prompt for these three ablation variants"
+  ],
+  "tags": [
+    "academic figures",
+    "research papers",
+    "image prompts",
+    "diagrams",
+    "chinese"
+  ]
+}

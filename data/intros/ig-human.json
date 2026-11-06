@@ -1,0 +1,45 @@
+{
+  "tagline": "Cleans AI fingerprints out of captions, scripts and replies, from em dashes and stock phrases to hidden characters, then scores how human it reads.",
+  "overview": [
+    "Ig Human is a clean-up tool for short text that has to sound like a real person: Instagram captions, voiceover scripts, comments, replies and DMs. It was written for Instagram creators, but the cleaning works on any draft. The reasoning is that captions are short and scripts are read aloud, so one machine-sounding line stands out far more than it would in a long essay.",
+    "It brings two Python scripts and an editable word list rather than relying on the AI's judgment alone. The first script deletes invisible characters such as zero-width spaces, turns em dashes into commas and curly quotes into straight ones, and swaps 154 stock words and phrases, like delve, leverage and 'follow for more', for plain ones. It flags, but does not rewrite, structural tells such as 'It's not just X, it's Y', groups of three and hashtag walls; the agent rewrites those lines by hand. The second script scores the text from 0 to 100 on five checks: sentence-length variety, specific details, stock-word density, typographic fingerprints and conversational voice.",
+    "You get the cleaned text together with before and after scores. A pass needs 70 overall with no single check under 55. Everything runs on your own computer and nothing is uploaded. The author is clear that these are its own rules of thumb, not GPTZero, Turnitin or any other commercial detector, and the skill will not tell you your text is undetectable."
+  ],
+  "capabilities": [
+    "Deletes invisible characters that survive copy-paste, such as zero-width spaces, soft hyphens and byte-order marks.",
+    "Replaces em dashes, curly quotes and ellipsis characters with plain keyboard punctuation, then tidies leftover double punctuation.",
+    "Swaps 154 stock AI words and phrases, including Instagram cliches like 'stop scrolling', for plain wording.",
+    "Flags structural tells such as 'not just X, it's Y', rule-of-three lists, emoji bullets and hashtag walls.",
+    "Scores text on five checks and shows a before-and-after comparison.",
+    "Lets you edit the word list so phrases you genuinely use are left alone."
+  ],
+  "useCases": [
+    "You drafted a caption with ChatGPT and it reads like a brand account, full of dashes and words like 'leverage'.",
+    "You pasted a script from a document and want to be sure no hidden characters came along with it.",
+    "You want to check that a reply to a follower sounds like you before you send it.",
+    "People keep calling your newsletter intro 'AI-sounding' and you want to know which signals are causing it."
+  ],
+  "howItWorks": [
+    "You paste a draft or point the agent at a file.",
+    "The agent runs the cleaning script, which removes hidden characters, fixes typography and swaps stock phrases, and reports every change.",
+    "It reads the structural flags the script raised and rewrites those lines by hand, keeping the meaning.",
+    "It runs the scoring script on the original and the cleaned version to show the difference.",
+    "If the result does not pass, it works on the weakest check and tries again, then shows you the cleaned text with its score."
+  ],
+  "requirements": [
+    "Python 3 on your computer to run the cleaning and scoring scripts (no extra packages needed)."
+  ],
+  "examplePrompts": [
+    "Humanize this caption before I post it",
+    "Does this sound like AI? Be honest.",
+    "Remove the em dashes and AI words from this script",
+    "De-slop this reply to a follower's comment"
+  ],
+  "tags": [
+    "humanize",
+    "instagram",
+    "captions",
+    "ai writing",
+    "editing"
+  ]
+}

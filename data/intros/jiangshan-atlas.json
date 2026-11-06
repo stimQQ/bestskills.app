@@ -1,0 +1,42 @@
+{
+  "tagline": "Places Chinese history, classical poems, battles and historical figures on an interactive map at the right year, with a shareable link.",
+  "overview": [
+    "Jiangshan Atlas connects your agent to the Jiangshan Historical Atlas (江山时序), an open-source interactive map of China from 403 BCE to 2026 CE. It is for students, teachers, history and poetry lovers, and writers who want to see where and when something happened. Ask about a battle, a line of classical poetry, a scene from a classic novel or a historical figure, and it answers with a link that opens the map at that year and place. Questions and place names work in Simplified or Traditional Chinese, English or Pinyin.",
+    "The skill's main rule is to work out the year and place before building anything. It maps a poem or novel scene to its historical year, strips event words from place names, and checks names that meant different places in different dynasties: Jiangzhou was modern Chongqing under the Han but Jiujiang under the Song. A bundled Python script then returns structured context, such as the ruling regime, the circuit or province and prefecture of that era, the modern province and the nearest ancient city.",
+    "It can also draw routes across one or many years, such as Su Shi's exiles, and life timelines for 125+ curated figures, including where two to four people's paths crossed, like Li Bai and Du Fu. On request it saves a high-resolution PNG map. Historical borders are approximate, and events before 403 BCE are shown at that earliest year, with the real date explained in the answer."
+  ],
+  "capabilities": [
+    "Turns a historical question, poem or novel scene into a map link set to the right year and place.",
+    "Returns the era's regime, circuit or province, prefecture, modern province and nearest ancient city.",
+    "Draws numbered routes for journeys within one year or across many years.",
+    "Shows life timelines for 125+ historical figures and where two to four of them met.",
+    "Highlights one prefecture with its era-specific name in a tooltip.",
+    "Saves a high-resolution map screenshot as a PNG when you want an image.",
+    "Shows the map interface in Simplified Chinese, Traditional Chinese or English."
+  ],
+  "useCases": [
+    "You are teaching Han Yu's poem with the line 雪拥蓝关马不前 and want to show students where and when it was written.",
+    "You are reading Water Margin and want to see where Song Jiang was nearly executed in Jiangzhou.",
+    "You want a map of Su Shi's exile route from Huzhou to Danzhou for a blog post.",
+    "You are curious where Li Bai and Du Fu actually met, and how their later lives diverged."
+  ],
+  "howItWorks": [
+    "The agent works out the dynasty, an exact year and the correct place name for that era.",
+    "It builds a link to the online atlas with the year and place, a route, one or more people, or a highlighted prefecture.",
+    "It runs the bundled Python script with its inspect option to confirm the place was recognised and to fetch the historical context.",
+    "Only if you ask for an image does the script open the map in headless Chrome and save a PNG, checking that it is not blank.",
+    "The agent replies with its reasoning, the link and any map image."
+  ],
+  "requirements": [
+    "Python 3",
+    "Google Chrome or Chromium installed, for historical details and map images (Node.js can stand in for details if you have a local copy of the atlas project)",
+    "An internet connection to load the atlas from deanchen.me, unless you have a local copy of the atlas project"
+  ],
+  "examplePrompts": [
+    "Where and when was 雪拥蓝关马不前 written? Show me on a map.",
+    "Map Su Shi's exile route through Huangzhou, Huizhou and Danzhou.",
+    "Where did Li Bai and Du Fu meet?",
+    "Which region governed Huangzhou in 1083? Render the map as an image."
+  ],
+  "tags": ["chinese-history", "maps", "poetry", "education"]
+}

@@ -1,0 +1,37 @@
+{
+  "tagline": "Has a simulated panel of 7 to 10 experts score your copy, page or plan out of 100, then revises it for up to three rounds to reach 90.",
+  "overview": [
+    "Expert Panel is a quality check for almost anything you write or plan: social posts, newsletters, email sequences, landing pages, ads, headlines, strategy documents, charts or candidate evaluations. You hand it the piece, and the AI plays a panel of 7 to 10 specialists suited to the content and your industry, scores the work and improves it. It is part of Eric Siu's open-source AI Marketing Skills collection and suits marketers, founders and content teams who want a tougher review than 'looks good'.",
+    "Each panel starts from a ready-made line-up where one exists (LinkedIn, X articles, newsletters, YouTube Shorts, Instagram, podcast quotes, recruiting and SEO strategy), plus one to three experts for your field. Two seats are always filled: an AI writing detector, whose score counts one and a half times, and a brand voice checker. Scoring follows one of five rubrics for content, strategy, conversion, visuals or evaluations. If the average is under 90, it names the top three weaknesses, revises and scores again, for at most three rounds. It can also compare A, B and C variants and pick a winner.",
+    "You get the final version with its score at the top and the full round-by-round scoring history underneath. If it cannot reach 90 in three rounds, it returns the best version with an honest score and a note on what is holding it back. When you reject work it approved, it saves the reason as a pattern and deducts points for it in future runs. The experts are personas played by the same AI, not real reviewers."
+  ],
+  "capabilities": [
+    "Builds a panel of 7 to 10 expert personas matched to the content type and your industry.",
+    "Always includes an AI writing detector, weighted 1.5 times, that checks 24 common AI writing patterns.",
+    "Scores against one of five rubrics: content, strategy, conversion, visual or candidate evaluation.",
+    "Revises and rescores until the weighted average reaches 90, stopping after three rounds.",
+    "Compares several variants, ranks them, and improves only the strongest one.",
+    "Learns from your rejections by saving rules that cost points in later reviews."
+  ],
+  "useCases": [
+    "You have three subject lines for a product launch email and want to know which one is strongest and why.",
+    "Your new landing page copy feels flat and you want it reviewed through a conversion lens before it goes live.",
+    "You drafted a quarterly marketing strategy and want it stress-tested before sharing it with your manager.",
+    "You want a LinkedIn post checked for AI-sounding phrasing and a weak hook before you post it."
+  ],
+  "howItWorks": [
+    "Works out what is being scored, the offer and audience, and whether there are variants, asking only if it is unclear.",
+    "Assembles the panel from its built-in expert lists, adds field-specific experts and applies any saved rejection patterns.",
+    "Picks the matching rubric and scores the piece, showing each expert's score and a one-line reason.",
+    "Fixes the three biggest weaknesses and rescores, for up to three rounds, until the average reaches 90.",
+    "Presents the winner and its score, then the full scoring history; if you later reject the result, it records why."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Expert panel this landing page.",
+    "Rate these three headline variants and tell me which is better.",
+    "Score this newsletter draft and keep improving it until it hits 90.",
+    "Quality check this strategy doc before I send it."
+  ],
+  "tags": ["feedback", "scoring", "copywriting", "quality check", "marketing"]
+}

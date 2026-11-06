@@ -1,0 +1,46 @@
+{
+  "tagline": "Generates and edits images with OpenAI's GPT Image 2 and 2.5 models through a ready-made command-line tool and a gallery of about 160 example prompts.",
+  "overview": [
+    "GPT Image is a playbook that lets your agent create and edit pictures with OpenAI's GPT Image models: Image 2, plus two 2.5 versions, Flare for fast everyday work and Sunburst for precise edits. It suits anyone with an OpenAI API key who makes posters, typography, product shots, interface mockups, infographics, research figures or edits to existing photos. The agent runs a packaged command-line tool instead of writing its own code, and the finished images are saved as files on your computer.",
+    "Its main habit is care with model choice and cost. If you say something vague like 'GPT 2.5', the agent asks which of the three models you mean instead of guessing. It makes one image unless you ask for more, and checks before extra paid variants or higher quality. For Image 2 it borrows from a matching category in a gallery of roughly 160 prompts across 31 categories, from anime and pixel art to tattoo design and research paper figures. For 2.5 it uses short guides on generation, layout and text, and editing. It supports edits from reference images and masked inpainting, where only a marked area changes.",
+    "You get the file path, the key settings used and, when useful, one suggestion for refining the image. Every call is billed to your own OpenAI account. Errors such as missing model access, quota limits or policy refusals are reported to you rather than retried with another model. If your agent already has its own image tool and you prefer it, the skill uses that instead."
+  ],
+  "capabilities": [
+    "Creates images from text, edits images using one or more references, and repaints only a masked area.",
+    "Asks you to choose between Image 2, 2.5 Flare and 2.5 Sunburst whenever the model is unclear.",
+    "Draws on a gallery of about 160 example prompts in 31 categories for Image 2 work.",
+    "Offers size presets for square, portrait, landscape, print and widescreen, plus transparent backgrounds on 2.5.",
+    "Sets quality from cheap drafts to the 2.5-only xhigh and max levels, discussing cost before going higher.",
+    "Reports saved file paths and passes on API errors instead of quietly repeating billable requests."
+  ],
+  "useCases": [
+    "You need a poster with an exact headline and want the agent to handle the text carefully.",
+    "You have a product photo and want the background replaced while the product stays the same.",
+    "You are drafting a figure for a research paper and want to start from a proven example prompt.",
+    "You want a couple of cheap low-quality drafts before paying for one high-quality final image."
+  ],
+  "howItWorks": [
+    "Classifies your request as a new image, an edit, a masked edit or a multi-reference job, and settles which model to use.",
+    "Loads one relevant gallery category or guide, only when your brief needs it.",
+    "For costly or ambiguous jobs, proposes one to three directions with the planned size and quality.",
+    "Checks that the gpt-image command or the uv runner is available and that your OpenAI key is set, without writing any secrets.",
+    "Runs the command-line tool with the chosen model and reports where the images were saved."
+  ],
+  "requirements": [
+    "Python 3.11 or newer, plus the gpt-image command or the uv/uvx tool that can run it",
+    "An OpenAI API key (OPENAI_API_KEY) with access to GPT Image models; every call is billed to your OpenAI account"
+  ],
+  "examplePrompts": [
+    "Generate a minimalist jazz festival poster with GPT Image 2.5 Flare.",
+    "Edit photo.png so the sofa is dark green, using Sunburst.",
+    "Make a graphical abstract for my paper with GPT Image 2.",
+    "Create a sticker-style logo with a transparent background."
+  ],
+  "tags": [
+    "image generation",
+    "gpt image",
+    "photo editing",
+    "prompts",
+    "posters"
+  ]
+}

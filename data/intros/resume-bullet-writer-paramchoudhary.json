@@ -1,0 +1,38 @@
+{
+  "tagline": "Rewrites duty-style resume bullets like 'Responsible for managing team' into short achievement statements with real numbers and results.",
+  "overview": [
+    "Resume Bullet Writer is for anyone whose resume lists what they were responsible for rather than what they achieved. You paste in bullets such as 'Helped with customer service' or 'Worked on improving processes', and the agent turns each one into a one- or two-line statement with a strong verb, a number and a result. It includes before-and-after examples for software engineering, product management, sales, marketing, customer success, data analysis and operations, plus advice for graduates, career changers and people with employment gaps.",
+    "The skill gives the agent three formulas: Google's X-Y-Z ('accomplished X, as measured by Y, by doing Z'), a one-line version of STAR (situation, task, action, result) and CAR (challenge, action, result). It carries lists of action verbs grouped by purpose, such as leadership, growth or problem-solving, and five kinds of metric to look for: money, percentages, time, scale and before-and-after comparisons. Before rewriting, the agent asks you questions about scope, starting and ending numbers, what you did and what changed.",
+    "For each bullet you get the original, what was weak about it, the improved version and a note on what changed. The skill can only use numbers you give it. When you lack exact figures it suggests approximations, ranges, conservative estimates or counts of activities, such as 30 customer interviews, instead. Nothing is checked against records, so keep only figures you could explain in an interview."
+  ],
+  "capabilities": [
+    "Rewrites duty-style bullets into achievement statements built around an action verb, a metric and a result.",
+    "Applies the X-Y-Z formula, a condensed STAR structure or the CAR method, depending on the story behind the bullet.",
+    "Swaps weak openers like 'responsible for' and 'helped with' for verbs such as Streamlined, Led or Resolved.",
+    "Helps you find numbers: money earned or saved, percentages, time saved, team or customer counts, and before-and-after figures.",
+    "Offers fallbacks when exact figures are unknown: approximations, ranges, conservative estimates or activity counts.",
+    "Explains every rewrite, listing what was weak in the original and what the new version adds.",
+    "Trims long bullets to one or two lines by keeping the most impressive metric."
+  ],
+  "useCases": [
+    "Your resume says 'Managed social media accounts' and you know the follower count grew a lot but never wrote it down.",
+    "You are a recent graduate whose strongest experience is running a university club and one internship.",
+    "You are applying for sales roles and want your quota results to stand out instead of 'Met with clients'.",
+    "A recruiter told you your resume reads like a job description, and you have ten bullets to fix before Friday."
+  ],
+  "howItWorks": [
+    "Reads each bullet and names its problem: passive wording, no metric, vague language, a duty instead of an achievement, or too much length.",
+    "Asks you clarifying questions about scale, starting and ending numbers, the actions you took and the business result.",
+    "Picks a formula (X-Y-Z, STAR or CAR) and rebuilds the bullet around a strong verb and at least one number.",
+    "Shortens it to one or two lines and checks it against a list: verb, metric, outcome, scale and relevance to the target role.",
+    "Returns the original, the issues, the improved version and what changed, bullet by bullet."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Make these resume bullets stronger and add metrics where you can.",
+    "Rewrite 'Responsible for customer support' as an achievement.",
+    "Help me quantify my achievements in this marketing role. Here are my current bullets.",
+    "Turn my internship duties into results-driven resume bullets."
+  ],
+  "tags": ["resume", "bullet points", "job search", "career", "writing"]
+}

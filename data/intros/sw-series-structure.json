@@ -1,0 +1,44 @@
+{
+  "tagline": "Breaks TV episodes into acts and plans whole seasons, from teasers and act outs to A/B/C story weaving, pilot beats and finales.",
+  "overview": [
+    "A structure guide for TV writers, focused on the one-hour drama episode and the shape of a season. It draws on television writing books by Calvisi, Douglas, Oberg, Landau, Goldberg and Rabkin, Miller, Rabkin and Blum, and adds act lengths measured from published scripts of The West Wing, Succession, The Sopranos, Downton Abbey and Fleabag. The guidance is written in Chinese, but it answers in the language you use.",
+    "It separates the delivery format, meaning how many act breaks a channel needs for its ad slots, from the three-part structure you actually design with. It brings page anchors for four, five and six-act broadcast episodes, three tests for finding hidden acts in streaming scripts, ten cliffhanger types and eight kinds of act out, rules for weaving A, B and C stories and runners, a five-part scene structure, and season patterns such as bottle episodes, two-parters and a six-episode season modelled on Fleabag. Where the books disagree, it shows both sides and a rule for choosing.",
+    "You get act grids, beat sheets, act-out choices and a 19-point episode checklist. Its page numbers apply to American one-hour episodes; it warns that half-hour comedies and 45-minute Chinese series use different counts and covers them only briefly. Most tables and detailed data live in a reference file in the same folder, so install the whole folder."
+  ],
+  "capabilities": [
+    "Breaks an episode into a teaser plus four, five or six acts with page anchors and scene counts.",
+    "Finds invisible act breaks in streaming scripts using story days, location changes and turns in the central question.",
+    "Chooses act outs and cliffhangers from typed lists, checking that they grow from character risk rather than cheap shocks.",
+    "Weaves A, B and C stories and runners, with rules on which story should close each act.",
+    "Beats out a one-hour pilot against Calvisi's page ranges and Miller's landmarks.",
+    "Plans season shape, including tentpoles, bottle and container episodes, two-parters, finales and six-episode seasons."
+  ],
+  "useCases": [
+    "You are writing a spec pilot for a network drama and need to know where each act break falls.",
+    "Your episode outline has three storylines but the middle feels shapeless.",
+    "You want to understand how Succession hides its acts before writing your own streaming script.",
+    "Your budget allows one location, and you need a bottle episode that still moves the season forward.",
+    "You are mapping a six-episode limited series and want each episode to have a distinct job."
+  ],
+  "howItWorks": [
+    "You describe the show, the platform it is for and the episode idea, or paste an outline or draft.",
+    "It settles the series type, story type and format first, since these decide how many acts you need.",
+    "It reads only the sections that match your task, such as act breaking, pilot beats, diagnosis or season planning.",
+    "It fills an act grid, works backwards from the opening, the worst moment and the ending, then weaves the storylines.",
+    "It checks the result against its episode checklist and flags weak act outs, exposition-only scenes or missing stakes."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Break my one-hour pilot into a teaser and five acts and place the act outs",
+    "Here's my episode outline, weave the A, B and C stories properly",
+    "Help me plan the episode order for a six-episode season",
+    "Where are the hidden act breaks in this streaming script?"
+  ],
+  "tags": [
+    "tv writing",
+    "screenwriting",
+    "pilots",
+    "episode structure",
+    "season planning"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "tagline": "Gathers and verifies up to 60 scholarly references for your manuscript and packages them as an evidence matrix, BibTeX file and section briefs.",
+  "overview": [
+    "Research Lookup is a literature-gathering assistant for researchers, graduate students and science writers who are preparing a paper or research brief and need solid background evidence. You give it the research question and, ideally, details such as the study type, population, outcomes and target journal, and it collects published studies, reviews and methods papers relevant to your manuscript. It is built for scientific writing rather than quick factual questions, and it relies on Parallel, a commercial web search service, to do the searching.",
+    "Instead of one search, the script runs several targeted passes: recent peer-reviewed studies, systematic reviews and meta-analyses, foundational papers, methods and mechanisms, and contradicting or null findings, plus a broader pass to catch blind spots. It favors sources such as PubMed, Europe PMC, Crossref, OpenAlex, Semantic Scholar and arXiv. Promising results are de-duplicated, then opened and read to confirm authors, year, DOI, study design, sample size, findings and limitations. Retracted papers are never used to support claims, preprints are labeled, and it will not pad the list with weak sources to hit the target.",
+    "You get a research packet folder: the full packet in readable and data form, references in JSON and BibTeX (the format reference managers and LaTeX use), an evidence matrix, a claim-to-source map, a summary of agreements, conflicts and gaps, and briefs for the Introduction, Methods rationale and Discussion. A coverage report states any shortfall. It cannot run a formal systematic review, write your Results or read full text behind paywalls, and your query text is sent to Parallel."
+  ],
+  "capabilities": [
+    "Targets 60 verified, unique references and reports a shortfall honestly instead of padding the list.",
+    "Searches separately for recent studies, reviews, foundational papers, methods precedent and contradicting evidence.",
+    "Checks each source's authors, venue, DOI, design, sample size, findings, limitations and retraction status.",
+    "Exports citation-ready references in JSON and BibTeX.",
+    "Builds an evidence matrix, a claim-to-source map and briefs for the Introduction, Methods and Discussion.",
+    "Also runs a quick bounded web lookup or, when you ask, a longer deep-research report."
+  ],
+  "useCases": [
+    "You are drafting the introduction to a cohort study and need recent evidence on how an intervention affects your outcome.",
+    "A reviewer asked you to discuss conflicting findings, and you want the null and contradictory studies gathered in one place.",
+    "You need a BibTeX file of verified references for the literature chapter of your thesis.",
+    "You are writing the background section of a grant and want each claim linked to a specific source excerpt."
+  ],
+  "howItWorks": [
+    "The agent collects what you know about the manuscript, such as research question, study type, population, outcomes and target journal, without inventing missing details.",
+    "It runs a Python script that sends several targeted academic searches to Parallel's search service.",
+    "Candidates are de-duplicated and ranked, then the strongest are opened with Parallel's extraction tool to verify their details and findings.",
+    "The script writes the research packet: references, evidence matrix, synthesis, section briefs, a coverage report and a log of every search.",
+    "The agent goes through the packet with you and keeps single-source, unsupported or conflicting claims flagged for your judgment."
+  ],
+  "requirements": [
+    "Python 3, plus the uv tool to install Parallel's command-line client (parallel-web-tools 0.7.1)",
+    "A Parallel (parallel.ai) account, signed in through the command-line client or a PARALLEL_API_KEY; searches and source extraction are charged to that account",
+    "Optional: an OpenRouter API key if you want Perplexity as an alternative or backup search"
+  ],
+  "examplePrompts": [
+    "Gather the literature for my manuscript on exercise and depression in older adults, around 60 references",
+    "Find studies that contradict the claim that intermittent fasting improves insulin sensitivity",
+    "Build a research packet with BibTeX for my paper's introduction and discussion",
+    "Do a deep, exhaustive research report on methods for detecting CRISPR off-target effects"
+  ],
+  "tags": [
+    "literature review",
+    "academic research",
+    "citations",
+    "scientific writing",
+    "references"
+  ]
+}

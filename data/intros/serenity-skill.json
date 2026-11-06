@@ -1,0 +1,39 @@
+{
+  "tagline": "Researches tech stocks by tracing supply-chain bottlenecks, then ranks what to study first with dated evidence and counterarguments.",
+  "overview": [
+    "Serenity Skill is a research method for individual investors interested in technology and advanced manufacturing stocks, with China's A-share market as the default unless you name another. It is an independent interpretation of public supply-chain analysis posted by Serenity (aleabitoreddit on X, AleaBito on Reddit), not an official product. You can use it to scan a theme such as AI chips, to test a claim like 'this company is a core supplier', to compare a few candidates, or to learn the method step by step.",
+    "Instead of starting from a popular ticker, it starts from a technology buildout and asks which inputs are hard to expand or replace, which companies sell them, and whether that can turn into earnings. It keeps development, sampling, qualification, production, orders and recognized revenue separate, so an announcement is not treated as a sale. It relies on current, dated filings, such as reports on China's CNINFO disclosure site and investor Q&A records, and it opens the underlying document rather than trusting a search snippet.",
+    "A theme scan usually ends with three to five candidates, or fewer if the evidence is thin. Each gets a high, medium or low research priority, its exact role, the supporting evidence, open gaps and the condition that would change the view. These labels decide what to research next; they do not predict returns. It gives no trade instructions, position sizes or price targets, and its quality depends on your agent's ability to search and read current documents."
+  ],
+  "capabilities": [
+    "Scans a technology theme by comparing supply-chain layers before ranking companies for further research.",
+    "Tests a label such as 'core CPO (co-packaged optics) supplier' against current disclosures, customers and attributable revenue.",
+    "Compares companies on business position, earnings exposure, evidence, valuation pressure and failure conditions over the same reporting period.",
+    "Links material claims to dated sources and separates disclosed facts from its own inference.",
+    "States the strongest counterargument and the specific evidence that would lower a priority.",
+    "Teaches the method through guided practice, one focused question at a time."
+  ],
+  "useCases": [
+    "Everyone is talking about AI chips and you want to know which part of the supply chain is actually hard to expand.",
+    "A stock forum calls a company a key optical-module supplier and you want to check what its filings really show.",
+    "You have three A-share candidates in the same theme and want them compared fairly.",
+    "You want to learn how to research supply-chain bottlenecks yourself instead of following tips."
+  ],
+  "howItWorks": [
+    "Chooses the task type (theme scan, company challenge, comparison or learning) and confirms the market, defaulting to A-shares.",
+    "Maps the demand or technical change, the constrained components or materials, and the alternatives customers could use.",
+    "Searches current filings, exchange announcements, investor Q&A and market data with your agent's own web tools, noting dates and reporting periods.",
+    "Checks each company's real products, customers, commercial stage, earnings impact and dated valuation, and looks for credible alternatives.",
+    "Returns research priorities with evidence, counterarguments and next checks, using a memo template when a structured report helps."
+  ],
+  "requirements": [
+    "An AI agent with web search or browsing that can open current company filings and market data; without it, answers stay preliminary."
+  ],
+  "examplePrompts": [
+    "Research A-share AI semiconductor companies using the supply-chain bottleneck method.",
+    "Challenge the claim that this company is a core CPO supplier.",
+    "Compare these three companies on earnings exposure and evidence.",
+    "Teach me the Serenity supply-chain method, one question at a time."
+  ],
+  "tags": ["investing", "stock research", "a-shares", "supply chain", "finance"]
+}

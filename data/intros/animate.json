@@ -1,0 +1,45 @@
+{
+  "tagline": "Makes short animated explainer and story videos in styles like cut paper, ink drawing or pixel art, with music made to match, rendered to MP4.",
+  "overview": [
+    "Animate is for creators, marketers and educators who want a short animated video, such as a 60-second history, a product reel or a little story, without opening animation software. The agent draws every frame in code on a web canvas, composes the music in code as well, and renders the result to MP4 with a hidden browser and FFmpeg. It comes with seven styles: cut paper, crosshatch ink, riso print, sketchbook, math-lesson diagrams, pixel art and isometric line art, and it can create a new style from references you supply.",
+    "The skill adds a production process rather than a single prompt. After a few setup questions, it stops at three checkpoints for your approval: a beat-by-beat story table, two to four sample frames in the chosen look, and a full storyboard. Nothing is animated until the storyboard is approved. Every factual claim shown on screen is checked with a web search and listed with its source. A review tool then checks for cut-off or overlapping text, text hidden under phone screen controls, and whether the loudest sound lands on the payoff.",
+    "Options include a voice-over with scenes timed to the spoken words, your own music track with cuts placed on its beats, real screenshots of your product, and several shapes such as 9:16, 1:1 and 16:9 from one piece. The authors state which story formats and styles have been proven in finished pieces and which are still untested, and the agent tells you it cannot listen to the soundtrack itself."
+  ],
+  "capabilities": [
+    "Offers seven built-in visual styles and can build a new one matched to your reference images or videos.",
+    "Plans the story as a numbered beat table with timings, transitions and where the silence and big hit fall.",
+    "Composes an original soundtrack in code, or cuts the animation to the beats of your own track.",
+    "Adds an optional voice-over and times each scene to the spoken words.",
+    "Exports 9:16, 1:1, 16:9 and 4:5 versions of the same piece.",
+    "Shows real screenshots of your own website or app when the video is about a product.",
+    "Runs measured checks on text placement, sound levels and pacing before delivery."
+  ],
+  "useCases": [
+    "You want a 45-second animated history of your industry to post on LinkedIn and YouTube Shorts.",
+    "You launched an app and need a short product reel that shows the real screens.",
+    "You have a narration script and want an illustrated video timed to your voice.",
+    "You love a particular hand-drawn look and want an explainer made in that style."
+  ],
+  "howItWorks": [
+    "Asks what the video is about, where it will be posted, how long it should be, and about voice, look and music.",
+    "Shows a story table for approval, then two to four style frames, then a full storyboard.",
+    "Draws each scene in code into a single HTML file and composes the score.",
+    "Renders the frames with Playwright's headless Chromium browser and joins them into MP4 files with FFmpeg.",
+    "Runs a review tool that makes contact sheets and checks text, sound and pacing, fixing problems until it passes.",
+    "Delivers the video with the check results, the weakest shot and anything it could not verify."
+  ],
+  "requirements": [
+    "Node.js 18 or newer.",
+    "Playwright with its Chromium browser, installed through npm.",
+    "FFmpeg installed on your computer.",
+    "Optional: Python with the faster-whisper package, for exact voice-over word timing.",
+    "Optional: an ElevenLabs account connected to Claude for AI narration, which costs about one credit per character."
+  ],
+  "examplePrompts": [
+    "Make a 45-second animated history of the bicycle in cut-paper style.",
+    "Create a short explainer video about how vaccines work, vertical for Reels.",
+    "Turn my product launch into an animated reel using screenshots of my site.",
+    "Animate this script in the style of these reference images."
+  ],
+  "tags": ["animation", "explainer video", "motion graphics", "reels"]
+}

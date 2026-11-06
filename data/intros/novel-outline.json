@@ -1,0 +1,40 @@
+{
+  "tagline": "Turns a novel into a checked short-drama adaptation plan: tiered cast, payoff beats, episode synopses and a production asset list.",
+  "overview": [
+    "Novel Outline is for people adapting a novel or long story into a vertical short drama, especially one produced with AI-generated images and video. You give it the book plus two decisions, the number and length of episodes and the genre, and it produces a five-part adaptation outline: adaptation notes, a tiered cast list, a table of payoff beats (the big satisfying moments these dramas run on), per-episode synopses with hooks, and a production asset list. The skill and its reports are Chinese-first, with an English report interface available.",
+    "What makes it different from asking the AI for an outline is that the rules are checked by a script, not by the model's good intentions. Fourteen checks cover things like caps on leads and supporting roles, a limit on main locations that grows with episode count, no more than three episodes without a payoff, a hook in episode one, and no dialogue in synopses. It also stops after a quick skeleton so you can approve which storylines were cut, which characters were merged and where the biggest payoff lands before any episodes are written.",
+    "You end up with an outline.json data file, a Markdown version and a single-page HTML review report with a beat timeline, an episode-by-character grid and a pass or fail mark for every check. A checkup mode diagnoses an outline you already have. It does not write dialogue, storyboards or image prompts, and it only works from text you supply, never from a book title alone."
+  ],
+  "capabilities": [
+    "Adapts a novel into adaptation notes, a tiered cast, a payoff-beat table, episode synopses and a computed asset list.",
+    "Splits very long novels into volumes and summarises them, telling you plainly if the end of the book was not covered.",
+    "Backs key adaptation decisions with word-for-word quotes from the source text.",
+    "Runs 14 scripted quality checks and fixes every failure before delivering.",
+    "Pauses for your approval on cut storylines, merged characters and the timing of major payoffs.",
+    "Diagnoses an existing outline in checkup mode and shows exactly which rules it breaks.",
+    "Renders a self-contained HTML report in Chinese or English that opens offline."
+  ],
+  "useCases": [
+    "You have the rights to a 300-chapter web novel and need a 60-episode short-drama outline to pitch next week.",
+    "Your team's outline feels slow in the middle and you want to see exactly where episodes go without a payoff.",
+    "You are producing an AI short drama and need to keep the number of recurring characters and locations manageable.",
+    "A producer asks why a subplot was cut, and you want each decision tied to a passage in the original book."
+  ],
+  "howItWorks": [
+    "The agent asks once for episode count and length, genre, how closely to follow the book (faithful, core-only or premise-only) and anything you want kept.",
+    "For long books, a bundled Node.js script splits the text by chapter and the agent summarises each volume, using parallel helpers when available.",
+    "It drafts the cuts, merged characters, locations and beats, checks them with the script, and asks you to sign off before going further.",
+    "It writes episode synopses in batches of up to ten, merges them, and reruns the 14 checks until every one passes.",
+    "Finally it renders the Markdown file and HTML report and tells you the episode, character, location and beat counts."
+  ],
+  "requirements": [
+    "Node.js 18 or newer (the bundled scripts need no extra packages and no API key)"
+  ],
+  "examplePrompts": [
+    "Adapt this novel into a 60-episode short drama, 2 minutes per episode, urban revenge genre.",
+    "Turn the attached book into a short-drama outline and show me the cuts before you write episodes.",
+    "Run a checkup on this existing short-drama outline and tell me which rules it breaks.",
+    "Make the outline report in English."
+  ],
+  "tags": ["short-drama", "adaptation", "screenwriting", "novel", "outline"]
+}

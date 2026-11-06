@@ -1,0 +1,43 @@
+{
+  "tagline": "Builds a slide-style HTML presentation that flips page by page with staggered animations, ready for screen-recorded explainer videos.",
+  "overview": [
+    "PPT Animation is for people who make explainer videos, teach online or give technical talks and want animated slides without opening PowerPoint. You describe a topic, such as the TCP handshake or how neural networks work, and it writes one HTML file that behaves like a slide deck in your browser: full-screen 16:9 pages you flip with the arrow keys, the mouse wheel or a click. The skill's instructions and prompt templates are written in Chinese.",
+    "What it adds is a fixed set of rules for how the deck looks and moves. You choose from five themes: dark tech (the default), warm newspaper paper, clean white, cyberpunk red-orange and dark gradient. On every page the title appears first and the rest eases in piece by piece over about two seconds, instead of everything popping up at once. Each page must include at least one graphic, such as a chart, flow diagram or icon group, drawn in CSS or SVG (a vector image format) rather than pulled from image files.",
+    "You get a single file of roughly 800 to 1,500 lines with page numbers and a thin progress bar, a one-line summary of each page, and a question about what to adjust. It handles follow-ups like hiding page numbers, enlarging text for video, cutting words in favour of graphics or switching to the warm style. It does not create PowerPoint or Keynote files; the result is meant to be shown or recorded in a browser."
+  ],
+  "capabilities": [
+    "Generates a full-screen 16:9 slide deck as one HTML file with all styles and scripts built in.",
+    "Supports page turning with the arrow keys, the mouse wheel or clicking either side of the screen.",
+    "Offers five visual themes, from dark tech and cyberpunk red to warm paper and clean white.",
+    "Animates each page so the title appears first and the other elements ease in one after another.",
+    "Draws charts, flow diagrams and icon groups in CSS or SVG instead of relying on images.",
+    "Handles tweaks such as hiding page numbers, enlarging text, cutting words or adding kaomoji decorations."
+  ],
+  "useCases": [
+    "You are recording a tech explainer video and want slides that reveal each point as you talk.",
+    "You teach a live online class and want a deck that opens in any browser with nothing to install.",
+    "You have a written explanation of a concept and want it turned into a six-page visual walkthrough in a dark theme.",
+    "Your current slides are too wordy for video and you want bigger text and more graphics."
+  ],
+  "howItWorks": [
+    "Confirms the topic, the number of pages (five to ten is suggested), the theme and the purpose, skipping anything you already gave.",
+    "Uses the chosen theme's colours and style as the base for the deck.",
+    "Writes a single HTML file with keyboard, wheel and click navigation, page numbers and a progress bar.",
+    "Gives every page a staggered entrance animation and at least one drawn graphic.",
+    "Reports where the file was saved, summarises each page in one line and asks what to change."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Make a 6-page animated slide deck about the TCP three-way handshake in the dark tech theme",
+    "Turn this explanation of neural networks into PPT-style HTML slides with lots of graphics",
+    "Switch the deck to the warm paper style and make the text bigger for video",
+    "Remove the page numbers and progress bar but keep keyboard page turning"
+  ],
+  "tags": [
+    "slides",
+    "html presentation",
+    "animation",
+    "explainer videos",
+    "chinese"
+  ]
+}

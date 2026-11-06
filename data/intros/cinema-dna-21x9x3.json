@@ -1,0 +1,42 @@
+{
+  "tagline": "Turns a story idea, character or reference image into cinematic widescreen stills, three-shot strips or nine-shot storyboards, plus video prompts.",
+  "overview": [
+    "Cinema DNA is for filmmakers, storyboard artists, AI video creators and writers who want images that feel like frames from a film rather than generic AI pictures. From a line of plot, a full story, characters or reference images, it designs one widescreen still, a three-shot sequence or a nine-shot storyboard, and can write video motion and camera prompts for each shot. The skill is written in Chinese, gives Chinese director notes for Chinese projects, and otherwise follows your language.",
+    "Its rule is that a cinematic feel comes from where the camera stands, how people relate to the space, visible action and real light sources, not from adjectives or film filters. Before generating, it keeps a continuity record of the world, characters, props and who holds what in each shot, plus a shot list. Each shot is generated separately and combined afterwards, so one bad frame can be replaced. For video it first decides whether an image shows the start, middle or end of an action, and describes subject movement and camera movement separately.",
+    "You get standalone shots at about 2.39:1, a vertical three-shot strip or a 3x3 overview, and, if asked, a folder of plain TXT prompts with a director's control card per shot. It checks story facts, identity, prop ownership and spatial logic before judging beauty, and retries a failed shot at most twice. It relies on whatever image tool your agent provides and does not make video unless you ask and a video tool is available. Its author does not promise perfect character consistency."
+  ],
+  "capabilities": [
+    "Plans single cinematic stills, three-shot sequences and nine-shot storyboards from a story, characters or reference images.",
+    "Keeps a continuity record of characters, costumes, props and who holds what across every shot.",
+    "Chooses camera position, framing and where the eye travels from character relationships and the space.",
+    "Preserves a reference's hand-drawn or animated style instead of forcing a live-action look.",
+    "Writes per-shot video prompts that separate subject motion, camera moves and focus changes.",
+    "Delivers TXT prompt files and director cards in a tidy folder for each shot.",
+    "Combines finished shots into vertical triptychs and a 3x3 overview sheet with a bundled script."
+  ],
+  "useCases": [
+    "You have a short film idea about a family breakfast and want three frames that show who is avoiding whom.",
+    "You are pitching a music video and need a nine-shot storyboard with consistent characters and props.",
+    "You drew a character in your own style and want a storyboard that keeps your linework, not a photoreal version.",
+    "You already have nine stills and need an image-to-video prompt for each, with camera moves that match the frame."
+  ],
+  "howItWorks": [
+    "Confirms what you want: one frame, three shots, nine shots, prompts only, or images with video prompts.",
+    "Locks the story facts, the role of each reference image, and a continuity record of characters, props and space.",
+    "Builds a shot list with each shot's event, camera position, visible evidence and which earlier shots it depends on.",
+    "Generates each shot separately with the agent's image tool, checks it against the story, and redoes only shots that fail.",
+    "Combines shots into strips or a 3x3 board with a PowerShell script, and writes director cards and short video prompts if requested."
+  ],
+  "requirements": [
+    "An image generation tool in your agent, such as Codex's built-in image generation, for actual pictures; prompts-only mode needs nothing extra.",
+    "Windows with PowerShell for the bundled storyboard layout script; on other systems the agent needs an equivalent image tool.",
+    "A separate AI video tool if you want the video prompts turned into actual clips."
+  ],
+  "examplePrompts": [
+    "Make a three-shot cinematic sequence: an old apartment at dawn, the family is eating but one person won't sit down.",
+    "Create a nine-shot storyboard for this story and keep the characters and props consistent.",
+    "Just give me shot designs and prompts for a rainy car race triptych, no images.",
+    "Write image-to-video camera prompts for each of these nine storyboard frames."
+  ],
+  "tags": ["storyboard", "cinematic", "ai images", "video prompts", "film"]
+}

@@ -1,0 +1,39 @@
+{
+  "tagline": "Writes and revises Chinese posts, articles and stories that sound like a real person talking, and refuses to pad thin material.",
+  "overview": [
+    "Human Writing, shown as 活人感写作 once installed, is a Chinese writing skill by the author Khazix for Zhihu answers, forum posts, WeChat articles, blogs, profiles, history pieces, news and industry analysis, popular science, tutorials, reviews, personal essays, fiction, dialogue, voiceover scripts and speeches. It aims for text that reads like someone who has seen things, checked the facts and is explaining them plainly, rather than corporate, slogan-like, marketing or chatbot prose. The skill and its rules are written in Chinese.",
+    "Its key rule is that material comes before length. For a factual piece of 1,200 characters or more, it must first list at least five concrete pieces of material, each traced to something you said or a reliable source. If it cannot, it researches, asks you at most three questions, or writes a shorter answer of about 600 characters instead of repeating itself. Fiction may invent characters and scenes, but each scene needs action and change. Every paragraph must add something new, and the piece ends when the story is told.",
+    "The finished text follows strict bans: no colons except before direct quotes, no dashes, no 不是……而是…… setups that knock down a misunderstanding nobody had, no runs of three parallel phrases, no business or chatbot jargon, and no abstract metaphors in non-fiction. A bundled Python script checks long drafts for these. You get only the piece itself, with a few sources listed at the end of fact-based articles. It does not build an author profile or learn your personal style."
+  ],
+  "capabilities": [
+    "Writes Chinese long-form answers, articles, essays, stories, dialogue, scripts and speeches in a natural, spoken voice.",
+    "Checks whether there is enough real material before writing a long factual piece, and researches or asks when there is not.",
+    "Treats factual writing, where facts, quotes and numbers must be verified, differently from fiction, where it may invent freely.",
+    "Removes reversal setups, triple parallels, noun-heavy phrasing, colons, dashes and business or AI jargon.",
+    "Revises existing drafts paragraph by paragraph to cut repetition and vary sentence rhythm.",
+    "Runs a Python checker on long drafts and keeps revising until every banned pattern is gone."
+  ],
+  "useCases": [
+    "You want a 2,000-character Zhihu answer about a product you have used, but have only three general thoughts so far.",
+    "Your WeChat article draft reads like a press release and you want it to sound like a person explaining things to a friend.",
+    "You need a short story or forum-style first-person tale in Chinese with believable characters and dialogue.",
+    "You are writing a voiceover script for a history video and want it accurate but not stiff."
+  ],
+  "howItWorks": [
+    "Decides whether the piece is factual, fictional or mixed, and checks what material actually supports it.",
+    "If factual material is short, it searches public sources, asks you up to three questions, or narrows the topic and shortens the piece.",
+    "Works out internally who is speaking, why now, which details carry the piece and what the reader will ask next.",
+    "Writes the first draft, loading only the guides that match the task, such as forum prose, real-world facts, fiction or special formats.",
+    "After drafting, it applies its revision rules and, for long drafts, runs the checker script until all bans are cleared."
+  ],
+  "requirements": [
+    "Optional: Python 3, to run the bundled checker script on long drafts."
+  ],
+  "examplePrompts": [
+    "Write a Zhihu answer about why I switched from iPhone to Android, using these notes.",
+    "Rewrite this WeChat article so it sounds like a real person, not a press release.",
+    "Write a short first-person Chinese story about a night-shift nurse.",
+    "Revise this draft and remove the AI-sounding phrases."
+  ],
+  "tags": ["chinese", "writing", "zhihu", "wechat", "storytelling"]
+}

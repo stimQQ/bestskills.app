@@ -1,0 +1,38 @@
+{
+  "tagline": "Scores every clause of a contract for risk, estimates what each one could cost you, and drafts fairer wording to ask for instead.",
+  "overview": [
+    "Deep Risk Analysis is a contract review method for freelancers, small business owners, office workers and anyone handed an agreement to sign without a lawyer nearby. You give it a contract as a file, a web link or pasted text, and the agent goes through it clause by clause looking for terms that could cost you money or lock you in. It handles common contract types such as service agreements, employment contracts, NDAs, leases and vendor agreements.",
+    "Instead of a quick summary, it scores each clause from 1 to 10 against a fixed list of risk categories, including uncapped liability, broad indemnification (promising to cover the other side's losses), auto-renewal traps, non-compete scope and grabs on your intellectual property. It also hunts for risks people usually miss: definitions written so broadly they widen later obligations, cross-references that quietly pull in waivers, and duties that survive after the contract ends. For every clause scoring 5 or higher it quotes the text, explains it, estimates the money at stake and writes replacement wording.",
+    "You end up with a report file called RISK-ANALYSIS.md containing an overall score, a risk table, the total estimated exposure and the five fixes to push for first. It reads the contract from the side of the person who did not write it, and it is told not to inflate risks. It is informational only and opens with a disclaimer: it is not legal advice, and laws differ by country and state, so an important deal still deserves a lawyer."
+  ],
+  "capabilities": [
+    "Scores every clause from 1 to 10 and labels it high, medium or low risk.",
+    "Estimates the potential cost of each risky clause and adds up a worst-case total.",
+    "Finds hidden traps such as over-broad definitions, buried exceptions and duties that outlast the contract.",
+    "Writes balanced replacement wording you can propose for each problem clause.",
+    "Explains in everyday language what each risky clause actually means for you.",
+    "Ranks the five most important issues to fix before you sign.",
+    "Compares the terms with what is normal for that type of contract."
+  ],
+  "useCases": [
+    "A client sent you a 20-page services agreement and you want to know what could hurt you before signing.",
+    "Your new job offer includes a non-compete clause and you want to see how far it really reaches.",
+    "Your software vendor's renewal contract arrived and you suspect an auto-renewal or price-increase trap.",
+    "You are about to sign a commercial lease and want a ranked list of points to negotiate."
+  ],
+  "howItWorks": [
+    "Reads the contract from a file, a web link or pasted text, and notes the type, parties, start date and governing law.",
+    "Goes through every clause and scores it against eleven risk categories, from financial exposure to intellectual property assignment.",
+    "Searches for commonly missed traps in definitions, cross-references, buried exceptions and clauses that survive termination.",
+    "For each clause scoring 5 or more, quotes it, explains it, estimates the cost and drafts fairer wording.",
+    "Writes the RISK-ANALYSIS.md report next to your contract, with a risk table, top five priorities and a legal disclaimer."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Analyze the risks in this contract before I sign it.",
+    "Which clauses in this freelance agreement could cost me the most money?",
+    "Score this lease clause by clause and tell me what to push back on.",
+    "Is there anything hidden in this NDA I should worry about?"
+  ],
+  "tags": ["contracts", "legal", "risk review", "negotiation"]
+}

@@ -1,0 +1,38 @@
+{
+  "tagline": "Plans your website content as topic clusters: a pillar guide, 6 to 12 supporting articles, internal links and a publishing calendar.",
+  "overview": [
+    "Content Strategy helps you plan what to publish on your website so that it keeps bringing in search traffic, instead of writing one-off posts. It suits bloggers, small business owners, marketers and content teams who already have a rough list of keywords or topics. It is part of an open-source marketing library by kostja94 and focuses on content for Google search, not on social media or email.",
+    "Its core method is the topic cluster. For each of 3 to 7 core topics you plan a long pillar guide of roughly 2,000 to 5,000 words plus 6 to 12 focused cluster articles of 800 to 2,500 words, all linked to each other. It rates content types by search value, so how-to guides, comparisons and glossaries rank high while funding news and release notes rank low. It recommends about 70 to 75 percent evergreen content and 25 to 30 percent timely pieces, with regular refreshes.",
+    "The output is a cluster map, a content calendar with topics, keywords and deadlines, an internal linking plan and a schedule for updating older posts. It plans content rather than writing the articles, and it works best when you bring keyword research with you, since it does not fetch search data itself. Some figures it quotes, such as traffic gains and extra AI citations from clustering, are general industry claims without a named source."
+  ],
+  "capabilities": [
+    "Builds topic cluster maps with one pillar page and 6 to 12 supporting articles per topic.",
+    "Sets target lengths: 2,000 to 5,000 words for pillar guides and 800 to 2,500 for cluster articles.",
+    "Plans internal links from pillar to cluster, cluster back to pillar, and between related clusters.",
+    "Rates content types by search value, from how-to guides and comparisons down to press news and product updates.",
+    "Balances evergreen and timely content at roughly 70 to 75 percent evergreen, refreshed every 6 to 12 months.",
+    "Produces an editorial calendar ordered by search volume, intent, feasibility and your team's capacity.",
+    "Reviews your existing pages to decide which can become pillars or clusters and where the gaps are."
+  ],
+  "useCases": [
+    "You have 60 scattered blog posts and want to reorganize them into a few clear topics that Google understands.",
+    "You have a keyword list and need a three-month publishing calendar your two-person team can actually deliver.",
+    "You run a gardening site and want to know which subtopics belong under a 'Vegetable Gardening Guide' pillar.",
+    "Several of your posts compete for the same search term and you want one clear page per topic."
+  ],
+  "howItWorks": [
+    "Starts from your keywords, your existing content, how much you can publish and what you want to achieve.",
+    "Picks 3 to 7 core topics based on business relevance, search demand and how beatable the competition is.",
+    "Maps subtopics for each one from People Also Ask, competitor pages and keyword tools, and checks which existing pages fit.",
+    "Lays out the pillar and cluster articles, the links between them and the mix of evergreen and timely pieces.",
+    "Turns the plan into a calendar ordered by opportunity and capacity, with quarterly dates for refreshing content."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Build a topic cluster plan for my personal finance blog.",
+    "Create a three-month SEO content calendar from these keywords.",
+    "Which of my existing blog posts could become a pillar page?",
+    "Plan a pillar page and supporting articles about home coffee brewing."
+  ],
+  "tags": ["content strategy", "seo", "topic clusters", "content calendar", "blogging"]
+}

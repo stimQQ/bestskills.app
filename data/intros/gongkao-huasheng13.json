@@ -1,0 +1,39 @@
+{
+  "tagline": "Coaches you for China's civil service exams with step-by-step solutions, speed-calculation tricks, mock-test reviews and study plans.",
+  "overview": [
+    "A study coach for China's civil service exams (公考), covering the national exam, provincial and joint exams, and public institution exams. It is for candidates preparing for both papers: the aptitude test (行测), with data analysis, math, verbal, reasoning and general knowledge sections, and the essay test (申论). The skill is written entirely in Chinese and organizes methods from the public teaching of Huasheng Shisan (花生十三), a well-known exam tutor.",
+    "Rather than just giving an answer, it follows a set routine for every question: name the question type, apply the matching method, calculate, give the answer, then list common traps and similar variations. For data analysis and math it always shows speed-calculation steps, such as truncated division (截位直除) and the 415 fraction method. It draws on 20 reference files with formulas, idiom lists, figure-reasoning rules, essay templates and current affairs notes, plus 74 practice questions.",
+    "It can also review a full mock test you have taken, reporting accuracy by section, time spent and weak question types, and it builds a three-stage study plan after asking about your level, time left and target post. For essays it gives an angle, structure and material directions rather than a finished essay, so you still write it yourself. Its examples use public past questions or made-up data, not paid course material."
+  ],
+  "capabilities": [
+    "Solves a pasted or photographed question with type, method, working, answer, common traps and similar variations.",
+    "Teaches data analysis speed methods such as the ABRX framework, truncated division and the 415 fraction method.",
+    "Explains each section's methods, from math word problems and figure reasoning to idioms and reading comprehension.",
+    "Recommends an answering order and time split for the aptitude test, including which math questions to skip.",
+    "Reviews a full mock test, reporting accuracy by section, timing and weak question types.",
+    "Gives essay outlines with angle, structure, sub-arguments and material ideas instead of finished essays.",
+    "Builds a foundation, intensive and final-sprint study plan based on your level and time left."
+  ],
+  "useCases": [
+    "You keep running out of time on data analysis and need to finish 20 questions in about 25 minutes.",
+    "You photographed a definition question you got wrong and want to understand why the answer is C.",
+    "You have three months before the provincial exam and a full-time job, and need a realistic study plan.",
+    "You just finished a practice paper and want to see which question types are costing you the most points.",
+    "You have no idea how to structure the long essay at the end of the 申论 paper."
+  ],
+  "howItWorks": [
+    "Works out what you need: one question explained, a section's methods, a mock-test review, a study plan or timing advice.",
+    "Identifies the question type and opens the matching reference file with its standard method and formulas.",
+    "Walks through the solution in a fixed format, always showing the speed-calculation steps for data and math questions.",
+    "For mock tests, collects your answers, explains each wrong one and writes a review with accuracy, timing and next steps.",
+    "For study plans, first asks about the exam type, target post, mock scores, time left and daily study hours."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "How do I solve this data analysis question faster? Here is the question.",
+    "Explain the 415 fraction method for civil service exam data analysis.",
+    "I have 60 days until the national civil service exam. Make me a study plan.",
+    "Review my mock aptitude test. Here are my answers and how long each section took."
+  ],
+  "tags": ["civil service exam", "exam prep", "chinese", "study plan", "gongkao"]
+}

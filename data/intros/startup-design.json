@@ -1,0 +1,41 @@
+{
+  "tagline": "Takes a startup idea from first sketch to a researched, scored go or no-go decision, with a full set of planning documents.",
+  "overview": [
+    "A structured planning partner for anyone with a business idea they want to test before spending real money, whether a side project, a small company or a new product. It works through the idea in stages: a short interview about you, the idea and your constraints, then market research, strategy, brand, product and money, and finally a verdict. Each stage saves its own document into a project folder, and a progress file lets you stop and pick up again in a later session. A Fast Track mode gives a quicker go or no-go with fewer files.",
+    "What sets it apart from simply asking for a business plan is its method and its honesty rules. It opens with a five-minute check for a dominant competitor, earlier failed attempts and legal blockers. Research then runs in four rounds of web searches covering market size, competitors, customers and sales channels, with sources rated by quality and key findings cross-checked. Every claim is tagged as data, estimate, assumption or opinion, each phase ends with red and yellow flags, and a research checkpoint gives a green, yellow or red light before going further.",
+    "You end up with documents such as a Lean Canvas, positioning, a go-to-market plan, an MVP definition, revenue and cost projections, a risk matrix, kill criteria, a 1 to 10 scorecard and a 30-day action plan. It strongly recommends interviewing at least five potential customers, which takes one to two weeks of your own time. You can skip this, but the financial numbers then stay labelled as unvalidated assumptions. A full run is long and uses many web searches. Output is in English unless you write in another language."
+  ],
+  "capabilities": [
+    "Runs a quick pre-flight check for dominant competitors, past failures and legal blockers before any deep work.",
+    "Interviews you about the idea, team, market, business and constraints, including hard questions that expose blind spots.",
+    "Brainstorms five to eight variations of the idea, then helps you fold the best parts back in.",
+    "Researches market size, competitors, customer pain points and sales channels in four rounds of web searches, rating each source.",
+    "Provides a customer interview guide and a pass rule: four of five interviewees must confirm the problem unprompted.",
+    "Writes strategy, brand, product and financial documents, including three-scenario projections and an assumption sensitivity table.",
+    "Ends with a scorecard verdict, kill criteria, cheapest-first experiments and a week-by-week 30-day plan."
+  ],
+  "useCases": [
+    "You have an app idea you keep thinking about and want an honest read on whether it is worth your evenings.",
+    "You are thinking of leaving your job to start a business and want the market, competitors and numbers checked first.",
+    "You need a Lean Canvas, positioning and financial projections for an incubator application or a pitch.",
+    "Your first session ran out of time halfway, and you want to continue from where the research stopped."
+  ],
+  "howItWorks": [
+    "Looks for a progress file in the folder and resumes from the last finished phase if there is one.",
+    "Runs a quick pre-flight search, interviews you a few questions at a time, and brainstorms variations of the idea.",
+    "Scores how complex the market is, suggests a light, standard or deep research level, and runs the web research rounds, using parallel helper agents when your agent supports them.",
+    "Pauses for a green, yellow or red verdict, then offers a customer interview stage you can run now or postpone.",
+    "Writes strategy, brand, product, financial and validation documents, checking key assumptions with you before the brand and the numbers.",
+    "Shows a summary dashboard, then saves a README overview and a 30-day action plan, flagging common founder mistakes."
+  ],
+  "requirements": [
+    "Web search in your agent for live research; without it, the skill falls back to the AI's own knowledge and marks every finding as unverified"
+  ],
+  "examplePrompts": [
+    "I have an idea for a meal-planning app for busy parents. Is it worth pursuing?",
+    "Help me validate my business idea and build a Lean Canvas.",
+    "Do a quick validation of a subscription box for indie board games.",
+    "Pick up my startup plan from where we stopped last time."
+  ],
+  "tags": ["startup", "business plan", "market research", "validation"]
+}

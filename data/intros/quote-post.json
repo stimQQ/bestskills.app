@@ -1,0 +1,45 @@
+{
+  "tagline": "Drafts nine short original quotes to match your LinkedIn caption, then writes a Gemini prompt that turns your chosen quote into a 1080x1350 graphic.",
+  "overview": [
+    "Quote Post helps you make a LinkedIn quote graphic: a short line of text on an image, posted alongside a caption. It is aimed at people who post on LinkedIn for an audience of employees and early-career professionals, where motivational content is common. The author describes it as a low-effort post format. If your voice is analytical or dry rather than motivational, it points out the mismatch and asks whether quote posts suit you before going further.",
+    "It runs a fixed two-step routine instead of a single request. First you paste your caption and it returns nine original quotes in three groups: growth, resilience and contrarian. Each is under 15 words, plain and human, and strong in its first three words. You pick one or write your own. Then it asks for a reference image, or suggests one of four styles, and writes a ready-to-paste prompt for Google Gemini's image mode to recreate that style with your quote.",
+    "You end up with the quote and a prompt, not a finished image: you paste the prompt into Gemini yourself with the reference image attached. Quotes are always fresh, never credited to real people unless you ask, it avoids em dashes, and it writes in British English unless your voice file says otherwise. It reads your about-me and voice files if your project has them, and says plainly that performance is unproven until you test it."
+  ],
+  "capabilities": [
+    "Writes nine original quotes under 15 words, grouped into growth, resilience and contrarian themes.",
+    "Ties every quote option to the message of the caption you paste in.",
+    "Suggests four visual styles if you have no reference image, from hand-drawn notebook to bold poster.",
+    "Writes a Gemini image prompt fixed at 1080 by 1350 pixels, the 4:5 vertical size for the LinkedIn feed.",
+    "Matches quotes to your tone when your project includes a voice file.",
+    "Refuses to invent attribution, so quotes are never falsely credited to famous people."
+  ],
+  "useCases": [
+    "You have written a LinkedIn caption about switching careers and want a punchy quote graphic to go with it.",
+    "You saw a quote post style on Pinterest and want to recreate it with your own words.",
+    "You want a simple post for a busy week that still sounds like you.",
+    "You coach graduates and want a motivational graphic that suits that audience."
+  ],
+  "howItWorks": [
+    "It starts straight away by asking you to paste the caption the quote will go with.",
+    "It returns nine quote options in three groups and asks you to pick one, such as 2b, or paste your own.",
+    "It asks for a reference image from Pinterest, LinkedIn or Google Images, or suggests a style if you have none.",
+    "It writes a Gemini prompt in a code block with your quote, the size and style rules filled in.",
+    "It tells you to paste the prompt into a new Gemini chat with the reference image in image mode, and notes that results are untested."
+  ],
+  "requirements": [
+    "A Google account to use Gemini's image creation mode, where you paste the prompt yourself to make the graphic."
+  ],
+  "examplePrompts": [
+    "Build me a quote post for this caption",
+    "Make a quote graphic to go with my LinkedIn post about burnout",
+    "I want a motivational post for LinkedIn this week",
+    "Give me some quote options for this caption and a Gemini prompt"
+  ],
+  "tags": [
+    "linkedin",
+    "quotes",
+    "social graphics",
+    "gemini",
+    "image prompts"
+  ]
+}

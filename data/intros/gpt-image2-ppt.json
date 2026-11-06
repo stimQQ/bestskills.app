@@ -1,0 +1,44 @@
+{
+  "tagline": "Turns an outline into a 16:9 PowerPoint deck by drawing each slide with OpenAI's gpt-image-2, in one of about 265 styles or copying your template.",
+  "overview": [
+    "GPT Image2 PPT makes presentations by having OpenAI's gpt-image-2 image model draw every slide as a finished picture, then packing the pictures into a 16:9 PowerPoint file. It suits people who want striking visuals for product launches, investor pitches, weekly reports, course slides, thesis defences or book talks. Its instructions and most style notes are in Chinese, and it works with Claude Code, Codex and similar agents. Every slide is a paid image generation.",
+    "Before making anything, it asks about your content, audience and page count, suggests a style and offers a one-slide test. It writes a slide-by-slide outline for you to approve, then converts it for its Python scripts. You can pick from 10 starter styles, 22 featured styles and 233 more from a designer, each with a set of page layouts so slides do not repeat. Or you can supply a .pptx template, which it renders to images and imitates page by page. Six starter outlines cover common deck types.",
+    "You get one 1536 by 864 image per slide, the prompts used and a .pptx. By default each slide's background and text are a single flat picture, so the wording cannot be edited in PowerPoint and small numbers should be double-checked. Real photos, logos or charts you provide are placed on top as separate, movable pictures. A heavier, opt-in editable mode rebuilds text and shapes as native objects. Later you can change one element on one slide or roll it back."
+  ],
+  "capabilities": [
+    "Draws every slide as a full designed image with gpt-image-2 and assembles them into a 16:9 .pptx.",
+    "Offers about 265 visual styles, from Swiss grid and Japanese wabi-sabi to Y2K chrome and thesis-defence looks.",
+    "Imitates a .pptx template you supply, using each template page as a visual reference.",
+    "Places your real photos, logos or charts as separate movable objects instead of letting the model redraw them.",
+    "Changes one element on one slide, such as a subtitle, and can roll a slide back to an earlier version.",
+    "On request, rebuilds slides with editable text, shapes, connector lines and separate image layers."
+  ],
+  "useCases": [
+    "You have an outline for an investor pitch and want a polished, consistent deck without designing slides yourself.",
+    "Your company has a branded .pptx template and you want new content in the same look.",
+    "You need a thesis defence deck in an academic style and want to test one slide before paying for the rest.",
+    "Your deck is done, but the subtitle on slide 3 is wrong and you want only that line changed."
+  ],
+  "howItWorks": [
+    "Asks about your content, audience, page count and preferred style, and whether to test one slide first.",
+    "Writes a Markdown outline for your approval, then converts it with a Python script into a structured slide plan.",
+    "Loads the chosen style, or renders your template to images with PowerPoint, Keynote or LibreOffice and analyses its layouts.",
+    "Calls OpenAI's image service for each slide, starting with a single test slide, and saves the images.",
+    "Packs the images, plus any real pictures you supplied, into a .pptx in a time-stamped output folder.",
+    "For later fixes, regenerates only the targeted slide with the requested change and rebuilds the deck."
+  ],
+  "requirements": [
+    "Python 3 with the packages it lists, including python-pptx, PyMuPDF, Pillow and the OpenAI library",
+    "An OpenAI API key, or a compatible relay service, with access to gpt-image-2; images are billed per picture",
+    "Alternatively, a logged-in Codex CLI or the Codex app's built-in image tool in place of the API key",
+    "PowerPoint on Windows, Keynote on macOS or LibreOffice, only for template copying and editable mode",
+    "Installation from the full GitHub repository with its install script, since the styles and scripts live there"
+  ],
+  "examplePrompts": [
+    "Make a 10-slide investor pitch deck for my meal-kit startup in the clean tech blue style.",
+    "Create a presentation that copies the look of this company-template.pptx.",
+    "Generate one test slide in the Japanese wabi-sabi style before doing the full deck.",
+    "On slide 3, change the subtitle to 'Fragmented medical data' and keep everything else."
+  ],
+  "tags": ["slides", "presentations", "powerpoint", "gpt image", "templates"]
+}

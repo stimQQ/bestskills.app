@@ -1,0 +1,49 @@
+{
+  "tagline": "Turns a few sentences about your product into a 15-second, beat-locked hype promo with its own synthesised music, rendered to MP4.",
+  "overview": [
+    "Explainer High Energy is for founders, marketers and creators who want a short, punchy promo for a product, app or brand, such as a teaser, a launch sting or a showreel-style hype reel. You answer one short brief: the product (ideally its website), the one thing viewers should remember, brand colours, and 16:9 or 9:16. The agent then builds the whole video in code and renders it to MP4. The default length is 15 seconds at 128 beats per minute, with a range of 12 to 20 seconds.",
+    "The skill brings a fixed visual recipe. The video is six to eight short scenes picked from set types, such as a spark that floods the screen, a giant title slam, three value words swapped on the beat, a signature 3D or particle moment, a floating product interface card and an end card. Every scene hands over to the next through a moving shape rather than a plain cut, a camera viewfinder overlay with scene numbers and a timecode runs throughout, and the music and sound effects are synthesised on the same timeline.",
+    "You receive an HTML page you can scrub through in your browser, a quick draft MP4 to review and request changes on, then a final 60 frames-per-second MP4 with motion blur and sound, plus a silent copy. It will not invent statistics, customer counts, ratings or offers: numbers appear only if you or your website provide them, and logos only if you supply the file. The final render with motion blur takes much longer than the draft, and the agent tells you before starting it."
+  ],
+  "capabilities": [
+    "Reads your product website for its real wording, features, colours and font names before writing any on-screen text.",
+    "Plans a beat sheet of six to eight scenes locked to a 120 to 140 BPM grid.",
+    "Animates bold kinetic typography, a 3D cube field, particle flow or liquid shapes, and a product interface moment.",
+    "Synthesises a punchy soundtrack with kick, clap, bass, risers and whooshes, or adds effects on top of your own track.",
+    "Renders 16:9 (1920 by 1080) or 9:16 (1080 by 1920) MP4 files with motion blur and level-balanced audio.",
+    "Swaps its default palette for your brand colours and fonts, and embeds the fonts so the render looks as designed."
+  ],
+  "useCases": [
+    "You are launching an app next week and want a 15-second teaser to post before the release.",
+    "You need a vertical hype clip for a product announcement on your phone-first social channels.",
+    "You want an opening sting for a pitch or demo day that feels like an agency showreel.",
+    "You have your own music track and want a short brand promo cut to its beat."
+  ],
+  "howItWorks": [
+    "Asks for the product, key message, brand, format, length, music and direction in one message, then decides anything left blank and says what it chose.",
+    "Reads your website if you gave one, then writes a beat sheet listing each scene, its timing, transitions and sounds.",
+    "Builds the video as a single HTML page that can draw any moment on request, with the soundtrack synthesised in the browser.",
+    "Uses Playwright's headless Chromium browser to capture still frames into a contact sheet, checks them and fixes problems.",
+    "Renders a fast draft MP4 for your review, then the final 60 fps version with motion blur, assembled and mixed with FFmpeg.",
+    "Delivers the HTML, the MP4s and a note covering the beat sheet, what is placeholder and ideas for a second version."
+  ],
+  "requirements": [
+    "Node.js 18 or newer.",
+    "Playwright with its Chromium browser, which the agent installs in your working folder.",
+    "FFmpeg installed on your computer.",
+    "An internet connection, to read your product website and download the web fonts it embeds."
+  ],
+  "examplePrompts": [
+    "Make a 15-second hype promo for my app, here is the website.",
+    "Create a vertical launch teaser for our new note-taking tool.",
+    "I need a showreel-style sting for my brand using these colours and this logo.",
+    "Make a high-energy product promo cut to the beat of track.mp3."
+  ],
+  "tags": [
+    "promo video",
+    "motion graphics",
+    "product launch",
+    "kinetic typography",
+    "hype reel"
+  ]
+}

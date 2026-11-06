@@ -1,0 +1,40 @@
+{
+  "tagline": "Designs six or more simple vector logo concepts for your brand, then places your favorite on studio-style backgrounds for a polished showcase.",
+  "overview": [
+    "A logo design helper for founders, makers and small teams who need a clean symbol for a product or brand without hiring a designer for the first round. It asks for your product name, industry, core idea and taste in style, color and mood, then draws at least six distinct concepts as SVG, a vector image format that stays sharp at any size. The marks are abstract symbols built from geometric shapes, dot patterns, line systems or mixes of these.",
+    "What sets it apart is a written design guide the AI follows: one or two core elements per logo, 40 to 50 percent empty space, set line weights and spacing, deliberate asymmetry and no decoration for its own sake. Each concept comes with a short explanation of how it connects to your product, shown side by side on an interactive web page. You can narrow the set down, adjust spacing, color or rotation, or combine parts of different variants without starting over.",
+    "Once you pick a direction, it exports the logo as a 1024-pixel PNG with a transparent background and can create showcase images with Google's Gemini image model, nicknamed Nano Banana, placing your logo on one of 12 background styles, from dark studio lighting to Swiss flat design. Those images need your own Gemini API key; the SVG concepts do not. You finish with a presentation page, the SVG and PNG files and the showcase images."
+  ],
+  "capabilities": [
+    "Asks a few short questions about your brand, industry, core concept and style preferences.",
+    "Draws at least six distinct SVG logo concepts, from single shapes to layered compositions, with a rationale for each.",
+    "Builds an interactive comparison page showing all variants in a grid.",
+    "Refines chosen variants by size, spacing, rotation, color or gradient, or merges elements from several.",
+    "Converts the final SVG into a transparent 1024 by 1024 PNG.",
+    "Generates showcase images on 12 background styles, six dark and six light, recommending four that suit your brand."
+  ],
+  "useCases": [
+    "You are launching a small productivity app next month and need a logo for the website and app icon.",
+    "You have a name for your newsletter and want to see several visual directions before choosing one.",
+    "You want a professional-looking logo presentation to put in a pitch deck or on a landing page.",
+    "Your side project still has a placeholder logo and you want a cleaner, more distinctive mark."
+  ],
+  "howItWorks": [
+    "Asks for the product name, industry, core idea and preferences for style, color and mood.",
+    "Matches your answers to patterns in its design guide and writes six or more SVG concepts with explanations.",
+    "Lays them out on an interactive showcase page from its HTML template, then refines the ones you pick.",
+    "Converts your chosen logo to PNG with a Python script that uses the cairosvg library.",
+    "Sends the PNG to Gemini's image model through a second script to create showcase images, then assembles a final presentation page."
+  ],
+  "requirements": [
+    "Python 3.8 or newer with the google-genai, python-dotenv, cairosvg and Pillow packages (cairosvg also needs the Cairo graphics library).",
+    "A Google Gemini API key, or a compatible third-party endpoint, for the showcase images only."
+  ],
+  "examplePrompts": [
+    "Create a logo for my AI note-taking app called Driftnote.",
+    "Design a few logo concepts for my fintech startup. I like minimal, monochrome and trustworthy.",
+    "I like variants 2 and 5. Combine the dot pattern from 2 with the shape of 5.",
+    "Make showcase images of this logo on a few premium backgrounds."
+  ],
+  "tags": ["logo", "branding", "svg", "design"]
+}

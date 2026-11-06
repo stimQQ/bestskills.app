@@ -1,0 +1,41 @@
+{
+  "tagline": "Finds and fixes AI-sounding patterns in English text, with modes to only flag them, rewrite the text, or edit a file in place.",
+  "overview": [
+    "Avoid AI Writing is an editing skill for English prose that reads as machine-made: blog posts, LinkedIn posts, investor emails, documentation and casual messages. It is for writers, marketers and anyone polishing AI-assisted drafts, and also for people who want to check a text without changing it. It works in Claude Code, Codex, Cursor, OpenClaw and other agents that support skills. Its author, Conor Bronsdon, presents it as a writing-quality tool, not an AI detector, and warns that its flags are signals rather than proof.",
+    "It brings a catalogue of 74 pattern types and a 112-entry word replacement table, covering words like 'delve' and 'leverage', chatbot sign-offs, vague 'experts believe' claims, hedge-stacked predictions and transitions like 'Moreover'. Patterns sit in three severity tiers, so a quick pass fixes the worst first. You can choose a context (LinkedIn, blog, technical blog, investor email, docs or casual) and a voice (casual, professional, technical, warm or blunt). Strict rules stop the rewrite from adding facts, experiences, opinions or fake human touches such as choppy sentence fragments.",
+    "In rewrite mode you get one final version, a short note on what changed, how many editing passes were used (at most two) and what was left alone, such as quotes, code or links. Detect mode lists the problems and says which are clear issues and which are judgment calls. Edit mode changes a prose file directly and refuses code and data files. Optional checks run as bundled Node.js scripts; without them, it labels its review as model-only. The rules are calibrated for English."
+  ],
+  "capabilities": [
+    "Flags AI patterns in three severity tiers, from chatbot leftovers and unsourced claims to em dash overuse.",
+    "Replaces stock AI words with plainer ones from a 112-entry table, keeping words that are right in context.",
+    "Offers detect-only, rewrite and edit-in-place modes for pasted text or prose files.",
+    "Adjusts its rules to six contexts, including LinkedIn, blog posts, investor emails and documentation.",
+    "Applies an optional voice: casual, professional, technical, warm or blunt.",
+    "Leaves quotations, code, tables, links and attributed passages untouched, reporting any patterns inside them.",
+    "Refuses to add facts, numbers, opinions or personal experiences that are not in your text."
+  ],
+  "useCases": [
+    "You drafted a LinkedIn post with AI and it opens with 'In the rapidly evolving world of' and ends with a row of hashtags.",
+    "A freelancer sent you an article and you want to see which phrases sound machine-written without changing it.",
+    "Your help docs are full of 'robust', 'leverage' and 'utilize', and you want the files cleaned in place.",
+    "You need an investor update to sound blunt and direct without losing any of its numbers."
+  ],
+  "howItWorks": [
+    "Loads its full pattern catalogue, word tiers and context profiles before looking at your text.",
+    "Works out the mode from your request: flag only, rewrite, or edit a named file.",
+    "Audits the text, deciding for each match whether it is a real problem in this context or a fine choice.",
+    "Makes targeted edits within the scope you asked for, then reviews once more and fixes what survived, in at most two passes.",
+    "Optionally runs bundled Node.js scripts to normalise quote marks and check that nothing protected was changed.",
+    "Returns the final text or the issue list, with a verification note on passes used, checks run and what remains."
+  ],
+  "requirements": [
+    "Optional: Node.js, to run the bundled quote-mark and preservation checking scripts"
+  ],
+  "examplePrompts": [
+    "Remove the AI-isms from this blog post.",
+    "Scan this, don't rewrite. What AI patterns are in it?",
+    "Clean up the AI writing in draft.md directly.",
+    "Rewrite this in a blunt voice for LinkedIn and make it sound less like AI."
+  ],
+  "tags": ["editing", "ai writing", "humanize", "writing"]
+}

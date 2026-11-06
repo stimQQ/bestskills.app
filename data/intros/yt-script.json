@@ -1,0 +1,40 @@
+{
+  "tagline": "Turns a raw video idea into a spoken YouTube script, with five scored hook options and an on-screen note for every beat.",
+  "overview": [
+    "Yt Script is part of a free YouTube toolkit for Claude and writes the script for your next video from a rough idea. It is for YouTubers and video creators who sit down to record and still don't know what to say in the first fifteen seconds. It writes in your own voice: it reads a short voice profile you keep, and if you don't have one yet, it asks for three of your own videos, works out how you talk on camera and saves that profile for next time.",
+    "Rather than handing you one opening line, it drafts five hooks based on a library of 21 hook formulas, such as The Statistic, The Mistake or Before and After, and runs them through a small bundled Python scorer. The scorer rates each hook on specificity, speaking directly to the viewer, stakes, curiosity and length, and weighs the weakest of those heavily. You see the top two with their scores. The script then follows a fixed shape: the hook, a quick turn into the content with no channel intro, one idea per beat, an explicit payoff and a single call to action.",
+    "You get the two best hooks with their score panels, the full script beat by beat with an on-screen note on every beat, a runtime estimate at 150 words per minute and a line explaining why the winning formula fits your idea. It never invents numbers or sources, and it never publishes anything. The authors are honest that the scorer is a rough guide: it is good at catching weak hooks but cannot predict which of your own videos will do best."
+  ],
+  "capabilities": [
+    "Drafts five hook options from 21 named hook formulas and keeps the two strongest.",
+    "Scores each hook from 0 to 100 on specificity, viewer address, stakes, curiosity and length, and names the weakest part to fix.",
+    "Writes the full spoken script beat by beat, with a note on what is on screen for every beat.",
+    "Learns your on-camera voice from three of your videos and saves it as a reusable profile.",
+    "Estimates the video's runtime at 150 words per minute.",
+    "Leaves channel intros and subscribe pitches out of the opening, and asks for real figures instead of inventing them."
+  ],
+  "useCases": [
+    "You are recording tomorrow and have a topic, but no idea how to open the video.",
+    "Your recent videos lose viewers in the first 30 seconds and you want stronger, tested hooks.",
+    "You have three possible opening lines and want to see which one scores best before you film.",
+    "You want a script that sounds like you rather than a generic YouTube voice, because you have to read it out loud."
+  ],
+  "howItWorks": [
+    "The agent reads your saved voice profile, or asks for three of your videos and builds one from them.",
+    "It writes five hooks against the formula library and runs them through the bundled hookscore.py script.",
+    "It keeps the top two hooks and shows both with their score panels and the weakest property of each.",
+    "It writes the script: the hook, the turn into the topic, body beats marked with what is on screen, the payoff and one closing ask.",
+    "It adds a runtime estimate and a note on the winning formula, then ends by asking whether to ship it or change it."
+  ],
+  "requirements": [
+    "Python 3, with no extra packages, to run the hook-scoring script",
+    "Three of your own videos or their transcripts the first time, so it can build your voice profile"
+  ],
+  "examplePrompts": [
+    "Write a script for my next video about how I film a week of content in one afternoon.",
+    "Give me hook options for a video on why most beginner channels quit.",
+    "I'm about to record and I don't have the first fifteen seconds. Help.",
+    "/yt-script a video comparing three budget microphones"
+  ],
+  "tags": ["youtube", "video scripts", "hooks", "creators"]
+}

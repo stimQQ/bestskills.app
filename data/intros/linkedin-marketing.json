@@ -1,0 +1,43 @@
+{
+  "tagline": "Drafts LinkedIn posts, comments and replies in your voice, checks them for AI tells, and posts only after you approve.",
+  "overview": [
+    "A bundle of twelve LinkedIn skills for founders, consultants, marketers and anyone building a presence on LinkedIn. It covers the everyday jobs: writing a post, commenting on someone else's post, replying to comments, checking a draft before it goes out, borrowing the hook structure of a post that did well, planning a week of content, rewriting your profile, turning a tweet or video into a LinkedIn post, and running a posting program for a whole team. This entry is the front door: it reads your request and hands it to the right specialist.",
+    "What it adds over plain prompting is a fixed set of house rules and a strict approval step. Every draft follows the same voice rules: roughly one em dash per 100 words, no stock AI words such as 'leverage' or 'delve', specific numbers instead of adjectives, posts of 900 to 1,300 characters with the hook in the first 210, and comments of 200 to 350. It draws on a library of 20 hook formulas and, for founders, ten ready-made content angles. It can also interview you once and keep your real stories and numbers on file for later drafts.",
+    "Nothing is published until you say so. With no setup at all, it hands you a copy-paste block and the link to paste it into. Connecting a free Publora account lets approved drafts post automatically (the free tier covers 15 LinkedIn posts a month), and an optional Apify token lets it fetch posts and comment threads by link, at roughly $1 to $5 per 1,000 items after $5 of free monthly credit. Without Apify you simply paste the text in yourself."
+  ],
+  "capabilities": [
+    "Writes LinkedIn posts from a topic using 20 hook formulas, chosen by what you want the post to achieve.",
+    "Drafts comments on other people's posts and replies to comments on yours, including a whole thread at once.",
+    "Audits a draft before publishing for AI-sounding phrasing, emoji overuse and LinkedIn reach rules.",
+    "Reverse-engineers the hook of a viral post into a blank template you can fill with your own topic.",
+    "Builds a 7-day plan with daily topics, formats, hooks, posting times and posts worth commenting on.",
+    "Rewrites your headline, About, Featured and Experience sections, and turns tweets, videos or blogs into native posts.",
+    "Interviews you to build a Story Bank of real roles, numbers and turning points that every draft reads."
+  ],
+  "useCases": [
+    "You are a founder who wants to post twice a week but stares at a blank page every Monday.",
+    "Yesterday's post has 30 comments and you want thoughtful replies drafted for the ones worth answering.",
+    "You wrote a post with ChatGPT and want it checked for phrasing that reads as AI before you publish.",
+    "A competitor's post went viral and you want to understand its structure and reuse it for your own topic.",
+    "Your profile headline still describes your old job and you want it rewritten to attract inbound leads."
+  ],
+  "howItWorks": [
+    "Reads your request and routes it to the matching skill in the bundle, such as the post writer, comment drafter or profile optimizer.",
+    "If you pasted a LinkedIn link, works out which post or comment it points to and fetches the text through Apify when connected; otherwise asks you to paste it.",
+    "Loads your saved voice profile and Story Bank if you have filled them, then drafts using its voice rules and hook library.",
+    "Shows you the draft, with a suggested reaction where relevant, and waits for 'post', 'yes' or your edits.",
+    "On approval, publishes through Publora (or a posting command you set up yourself), or gives you a copy-paste block if no publishing service is connected."
+  ],
+  "requirements": [
+    "Optional: a free Publora account linked to your LinkedIn, plus its API key or the Publora connector in claude.ai, for automatic posting (free tier: 15 LinkedIn posts a month).",
+    "Optional: an Apify account and API token to fetch posts and comments by link (pay per use, about $1 to $5 per 1,000 items, with $5 of free credit each month).",
+    "Python 3 with the bundle's listed packages, if you use the automatic posting or fetching."
+  ],
+  "examplePrompts": [
+    "Write me a LinkedIn post about why we stopped hiring for culture fit.",
+    "Comment on this post with a thoughtful take: https://www.linkedin.com/posts/...",
+    "Audit this draft for AI tells before I publish it.",
+    "Create a 7-day LinkedIn content plan. I'm a B2B SaaS founder targeting marketing leaders."
+  ],
+  "tags": ["linkedin", "social media", "personal branding", "comments", "content planning"]
+}

@@ -1,0 +1,39 @@
+{
+  "tagline": "Pulls the characters out of a novel or short story and gives each one a profile, an image prompt, a voice prompt and a model-sheet layout.",
+  "overview": [
+    "Novel Characters is for writers, short-drama makers and illustrators who want a character bible built from an existing story. Give it a novel or short story and it finds the characters, merges the different names each one goes by, keeps the most important (30 by default) and writes a card for each: a profile of personality, role and arc, an English prompt for an image generator, an English prompt for a text-to-speech voice, and layout instructions for a character sheet with a half-body portrait, front, side and back views, and a detail strip.",
+    "The difference from simply asking the AI is the checking. Bundled scripts split long books into chunks, merge the character lists, assemble the cards and then validate them: quotes must appear word for word in the source, image prompts must not contain character names, and readable fields must be in the report language while generation prompts stay in English. The agent fixes every reported problem and reruns the check. If you already have an adaptation outline file from the same collection, it starts from that cast list instead of re-deciding who matters.",
+    "You end up with a JSON file, a Markdown file and an interactive HTML report. The report defaults to Chinese, English and Japanese are built in, and the agent can translate the interface into any other language. It does not generate images itself; once you make them elsewhere and drop them into an images folder, rerunning the report embeds them."
+  ],
+  "capabilities": [
+    "Finds characters across a whole book, including ones known only by nicknames or titles, and merges duplicate names.",
+    "Writes a profile for each character covering personality, role and arc, with supporting quotes from the text.",
+    "Produces English image prompts plus a character-sheet layout: half-body portrait, front, side and back views, and details.",
+    "Produces English voice prompts ready for a text-to-speech tool.",
+    "Checks every quote against the source and keeps names out of image prompts.",
+    "Builds an interactive HTML report in Chinese, English, Japanese or another language you choose."
+  ],
+  "useCases": [
+    "You are turning your web novel into an AI short drama and need consistent looks and voices for 20 recurring characters.",
+    "You want character reference sheets for a fan comic, but the book describes people only in scattered lines.",
+    "Your story has a character called by three different names and you need one clean cast list.",
+    "You need an English cast summary of a Chinese novel for a pitch deck."
+  ],
+  "howItWorks": [
+    "The agent confirms the report language (Chinese unless you say otherwise) and saves pasted text to a file so quotes can be checked later.",
+    "A Node.js script splits the book into chunks, and the agent scans each chunk for characters, in parallel when helpers are available.",
+    "The script merges the lists, and the agent reviews suggested merges, such as a surname and a full name that belong to the same person.",
+    "The agent writes one card per character plus a short story summary, then the script assembles and validates the cast.",
+    "After every check passes, it renders the Markdown file and HTML report and tells you how many characters were covered."
+  ],
+  "requirements": [
+    "Node.js 18 or newer (the bundled scripts need no extra packages and no API key)",
+    "Optional: a separate image generator if you want to turn the prompts into finished character sheets"
+  ],
+  "examplePrompts": [
+    "Pull the characters out of this novel and make character cards for the top 15.",
+    "Create character sheets and voice prompts for everyone in this short story, with the report in English.",
+    "Analyze the characters in my manuscript and give me an image prompt for each one."
+  ],
+  "tags": ["characters", "character-design", "short-drama", "prompts", "novel"]
+}

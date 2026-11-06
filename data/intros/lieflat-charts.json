@@ -1,0 +1,40 @@
+{
+  "tagline": "Turns your data into polished, animated HTML charts, browser slide decks or full-page reports, built from a library of 63 tested chart templates.",
+  "overview": [
+    "Lieflat Charts, by the developer 躺在废墟里, is a data-visualization kit aimed at non-programmers: writers, operations staff and people who make slides. You describe what you want in everyday words, such as 'chart this quarter's conversions for a WeChat article', and paste your data. The agent picks a suitable chart and builds it as a single HTML file you can open in a browser. The skill's instructions are written in Chinese, and its report and deck templates come in Chinese and English versions.",
+    "The agent does not draw charts from scratch. It reads the shape of your data, compares at least three candidates from its library of 63 templates, and adapts the real code of the one it picks. There are three families: Lupi Editorial, with fine lines and one dot per record for slow reading; Lupi Basics, familiar bars, lines and donuts with an editorial finish; and Glance, bold shapes for dashboards read in seconds. The default look is black and gray, with three color presets or your brand colors when they fit. It refuses misleading designs such as bar charts with broken axes.",
+    "By default you get charts. Ask explicitly for a deck and you get a page-flipping HTML presentation that can be printed to PDF; ask for a report and it fills one of 12 full-page templates, such as a monthly report or white paper. Decks are not editable PowerPoint files. Charts that use ECharts, Chart.js, maps or web fonts need an internet connection unless those files are built in, and maps appear only when you ask."
+  ],
+  "capabilities": [
+    "Chooses a chart by data shape: comparisons, shares, time series, rankings, funnels, distributions or networks.",
+    "Builds each chart from one of 63 tested templates and records which template it used.",
+    "Produces page-flipping HTML slide decks with entrance animations that print to PDF, one slide per page.",
+    "Fills one of 12 full-page report templates, in Chinese or English, with your data and conclusions.",
+    "Uses a black-and-gray palette, one of three color presets, or a palette built from your brand colors.",
+    "Adds scroll-in animation, reduced-motion support, and hover details only where elements hold real data.",
+    "Draws US state or world country maps when you explicitly ask for a map."
+  ],
+  "useCases": [
+    "You have survey percentages and need a striking chart for a WeChat post or newsletter.",
+    "Your team wants a weekly dashboard-style page that can be understood at a glance.",
+    "You need a ten-slide data presentation and are happy to present it from a browser or as a PDF.",
+    "You are writing an annual report and want a full-page layout with key figures, charts and side notes."
+  ],
+  "howItWorks": [
+    "Decides from your wording whether you want charts (the default), a slide deck or a full report.",
+    "Reads the shape of your data and compares at least three template candidates, noting why the others were rejected.",
+    "Opens the chosen template's code and swaps in your data, title, notes and source line.",
+    "Locks one color system for the whole delivery and checks contrast, overlapping labels and minimum font sizes.",
+    "Runs a syntax check and a fourteen-point self-review before handing over the HTML file."
+  ],
+  "requirements": [
+    "A web browser to view the HTML files, and an internet connection for charts that load ECharts, Chart.js, map data or web fonts"
+  ],
+  "examplePrompts": [
+    "Visualize this quarter's conversion data for a WeChat article.",
+    "Make three charts from this sales table showing what grew and what shrank.",
+    "Turn this data into a ten-slide presentation.",
+    "Create a monthly report page in English from these metrics."
+  ],
+  "tags": ["charts", "data visualization", "reports", "presentations", "html"]
+}

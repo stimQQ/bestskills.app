@@ -1,0 +1,43 @@
+{
+  "tagline": "Builds a digital version of you from your chats, diaries, photos and self-description, so the AI can talk and think in your style.",
+  "overview": [
+    "Create Yourself turns you into an AI skill. You answer three quick questions (a nickname, a line about your age, job and city, and a line describing your personality, such as MBTI type or star sign), then add whatever material you like: WeChat or QQ chat exports, diaries, social media screenshots, notes, photos, or simply things you tell it. It then writes a new skill that replies like you. It works in English or Chinese, and its chat parsers are built for Chinese messaging apps.",
+    "The method splits you into two parts. Self Memory holds your experiences, values, habits, important memories and relationships. Persona is a five-layer description of how you talk and act, from hard rules about what you would never say, through speech style and catchphrases, to emotional and decision patterns. Bundled Python tools pull your own messages out of chat exports, read dates and places from photo data to build a timeline, and keep versions so you can roll back.",
+    "You end up with a self skill in your project's .claude/skills folder with three ways to call it: the full you, a memory mode for recalling and reflecting on your life, and a persona-only mode. Tell it you would never say something and it records the correction. It is written for Claude Code, and the result is only as good as the material you give it."
+  ],
+  "capabilities": [
+    "Interviews you with three short questions; everything except a nickname can be skipped.",
+    "Parses WeChat exports from WeChatMsg, LiuHen and PyWxDump, and QQ exports in txt or mht format.",
+    "Reads diary entries, notes and social media screenshots directly.",
+    "Extracts dates and locations from photo metadata to sketch a life timeline.",
+    "Generates a runnable self skill with full, memory-only and persona-only modes.",
+    "Updates the skill when you add new files or correct how it talks.",
+    "Backs up every version and can roll back or delete a self skill."
+  ],
+  "useCases": [
+    "You want an AI sparring partner that answers the way you would, to think through a hard decision.",
+    "You have years of diaries and want a version of yourself that can remind you what you felt and did.",
+    "You are curious how you come across in chats and want your catchphrases and habits spelled out.",
+    "You want a snapshot of who you are at 25 that you can talk to again in ten years."
+  ],
+  "howItWorks": [
+    "You start it with /create-yourself and answer three intake questions.",
+    "You choose your material; Python scripts parse chat exports and photo metadata, while the agent reads text files and screenshots directly.",
+    "The agent analyzes everything along two lines, memory and persona, and shows you a short summary to confirm or adjust.",
+    "A writer script saves the memory file, persona file, metadata and a combined skill into .claude/skills under the name you chose.",
+    "Later, new files or corrections are merged in, with the current version backed up first."
+  ],
+  "requirements": [
+    "Claude Code, since the skill writes into its .claude/skills folder (the authors also list OpenClaw)",
+    "Python 3.9 or newer",
+    "Optional: the Python packages requests, Pillow and pypinyin, used by the parsing tools",
+    "Optional: a separate chat export tool, such as WeChatMsg or PyWxDump on Windows or LiuHen on macOS, to get your WeChat history out"
+  ],
+  "examplePrompts": [
+    "/create-yourself",
+    "I want to distill myself into a skill using my WeChat chat history.",
+    "Make a skill of myself from these diary files and photos.",
+    "That's wrong, I would never say it like that."
+  ],
+  "tags": ["digital-twin", "persona", "self-reflection", "journaling", "wechat"]
+}

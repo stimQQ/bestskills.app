@@ -1,0 +1,37 @@
+{
+  "tagline": "Reads where a market sits in its cycle, Howard Marks style, and says whether to be defensive, neutral, opportunistic or aggressive.",
+  "overview": [
+    "Marks Cycles is a market-posture skill for investors who want to know whether now is a time to take more risk or less. It applies Howard Marks's thinking from his Oaktree memos and books such as The Most Important Thing and Mastering the Market Cycle. You name a market or asset class, such as US stocks, high-yield bonds or a sector, and the agent judges where it sits in the cycle and whether investors are being paid enough for the risk they are taking.",
+    "The agent places the market in one of six phases (early, mid, late, stressed, panic or recovery) using credit conditions, valuations, spreads, leverage and default risk. It separates first-level thinking ('this is a good asset') from second-level thinking ('given what everyone expects and the current price, is it attractive?'). It compares price, value and risk premium, reads the mood for fear, greed, complacency and forced selling, and sizes positions by margin for error rather than confidence. Low volatility is never treated as low risk, and forecasts avoid false precision.",
+    "You get a cycle memo with a verdict of Defensive, Neutral, Opportunistic, Aggressive or Stand Down, plus sections on cycle position, the two levels of view, risk premium, psychology, portfolio posture, what would change the view and missing data. Reference cases include the 2006 to 2007 run-up to the financial crisis, distressed credit in 2008 to 2009 and March 2020. It brings no live data feed, so it works best when you or the agent supply current spreads, yields and sentiment."
+  ],
+  "capabilities": [
+    "Places a market in its cycle: early, mid, late, stressed, panic or recovery.",
+    "Contrasts the obvious first-level view with a second-level view of what is already priced in.",
+    "Judges whether the risk premium, such as a credit spread or yield, pays enough for the risk.",
+    "Reads market psychology for fear, greed, complacency and forced selling.",
+    "Recommends a portfolio posture and sizes exposure by margin for error rather than confidence.",
+    "Names the signals, such as shrinking spreads or refinancing stress, that would change the view."
+  ],
+  "useCases": [
+    "Stocks have rallied for two years, everyone at work is bullish, and you wonder whether to trim.",
+    "Credit spreads have suddenly widened after bad news and you want to know whether it is a buying chance.",
+    "You manage a family portfolio and need to decide how much cash to hold this year.",
+    "A popular view says a sector cannot lose, and you want a second-level look before following the crowd."
+  ],
+  "howItWorks": [
+    "Collects the market or asset class, valuations, yields or spreads, credit and liquidity conditions, sentiment, and your exposure and tolerance for losses.",
+    "Locates the cycle phase from credit availability, investor psychology, valuations, leverage and default risk.",
+    "Separates the first-level and second-level views and compares price, value and risk premium.",
+    "Assesses fear, greed and forced selling, then picks a posture and position sizing based on margin for error.",
+    "Writes a cycle memo with a verdict, what would change it, and the data that is still missing."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Where are we in the credit cycle right now? Give me a Howard Marks view.",
+    "Should my portfolio be defensive or aggressive at current US stock valuations?",
+    "Apply second-level thinking to the consensus that interest rates will keep falling.",
+    "High-yield spreads just widened sharply. Is risk being rewarded yet?"
+  ],
+  "tags": ["investing", "market cycles", "risk", "howard marks", "portfolio"]
+}

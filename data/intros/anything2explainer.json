@@ -1,0 +1,44 @@
+{
+  "tagline": "Turns a topic or article into a narrated motion-graphics explainer video in Chinese or English, with voiceover, subtitles and a chapter progress bar.",
+  "overview": [
+    "Anything2explainer makes original science and technology explainer videos for teachers, creators and anyone who wants to explain an idea on screen. Give it a topic, such as how vector databases work, or an article to adapt, then choose a length of 2 to 8 minutes and Chinese or English. Every video has the same look, inspired by the Douyin creator @图灵宇宙: a black canvas with a dot-field or star-field backdrop, white line drawings with purple highlights, heavy headline type, subtitles and a chapter progress bar. The step-by-step instructions are written mostly in Chinese.",
+    "Every frame is drawn in code with Remotion, a tool for making videos with web code, so there is no stock footage and no AI video model. The skill ships a working project template, a library of graphic elements and lighting effects, voiceover and rendering scripts, detailed style and motion rules, and a complete sample film about RAG as the quality bar. The agent researches the topic with a source link for every fact shown, writes and voices the narration, storyboards each shot, then sends several helper agents to build shots in parallel and others to review the rendered frames.",
+    "You get a 1280 by 720 MP4 at 30 frames per second, plus the research notes, script, storyboard and review reports. A run takes about one to three hours and 2 to 3 GB of disk space, and it pauses four times for your approval: length and language, the narration, the voice, and a 30-second preview. The default voices are free but not the best available, vertical video is not supported, and the toolkit is licensed for noncommercial use only unless the author agrees, though the videos you make are yours."
+  ],
+  "capabilities": [
+    "Researches the topic and keeps a source link for every number, name and term that appears on screen.",
+    "Writes narration to your chosen length, from a single-chapter 2-minute piece to a 5 to 8 minute film with chapters.",
+    "Voices it with free text-to-speech by default, Yunxi for Chinese and Liam for English, or uses audio you supply.",
+    "Adds subtitles aligned to the voice, chapter cards, a top caption bar and a bottom chapter progress bar.",
+    "Splits shot building across parallel helper agents, then renders the full MP4 with Remotion.",
+    "Runs automatic checks for frozen stretches, gaps in coverage and unsourced facts, plus agent review of rendered frames."
+  ],
+  "useCases": [
+    "You teach a course and want a 4-minute explainer on how AI chatbots look up documents, with a source behind every fact.",
+    "You run a Chinese tech channel and want to turn your latest article into a narrated video with subtitles.",
+    "Your team needs an English overview video of a technical concept for new hires, without hiring an animator.",
+    "You want a short single-chapter explainer under three minutes in landscape format for your website."
+  ],
+  "howItWorks": [
+    "Asks for the length and language, sets up a Remotion project from the template, and sends a helper agent to research the topic with sources.",
+    "Writes the narration and chapter names for your approval, asks about the voice, then generates the voiceover and a frame-accurate timeline.",
+    "Writes a shot-by-shot storyboard and adds a few topic-specific icons to the graphics library.",
+    "Builds the first group of shots and renders a 30-second preview so you can approve the look, text size and pacing.",
+    "Sends parallel helper agents to build the remaining shots, renders the full video and measures every frame.",
+    "Has review agents check each chapter, fixes problems over one or two more renders, and writes delivery notes."
+  ],
+  "requirements": [
+    "An agent that can run shell commands and launch helper agents, such as Claude Code or Codex",
+    "Node.js 18 or newer for Remotion, and FFmpeg",
+    "Python 3 with edge-tts, numpy, Pillow and scipy; edge-tts uses a free Microsoft voice service over the internet",
+    "For English narration: the kokoro package and espeak-ng, which run locally",
+    "At least 5 GB of free disk space; built on macOS and also run on Linux, while Windows is untested"
+  ],
+  "examplePrompts": [
+    "Make me an explainer video about vector databases, about 4 minutes, in English.",
+    "Turn this article into a 3-minute Chinese explainer video with subtitles.",
+    "Create a 5-minute narrated explainer on how CRISPR gene editing works.",
+    "Make a short explainer on what an API is, under three minutes, in English."
+  ],
+  "tags": ["explainer video", "motion graphics", "remotion", "education", "voiceover"]
+}

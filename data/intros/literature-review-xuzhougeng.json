@@ -1,0 +1,43 @@
+{
+  "tagline": "Searches real scholarly databases, checks every DOI and retraction, and writes a literature review as argued prose with clickable citations.",
+  "overview": [
+    "Literature Review is for students, researchers and science writers who need a trustworthy answer to questions like 'what is the evidence on X', 'which paper first showed Y' or 'how do methods A and B compare'. It comes from Wisp Science, an open-source research workbench, and is built around one rule: every citation must come from a live database lookup, never from the AI's memory, which is where invented references and fake DOIs come from.",
+    "It ships with a small Python helper that queries OpenAlex and Crossref, two free scholarly databases. The agent searches, then follows the citation trail backward to foundational papers and forward to newer work that builds on or disputes them, aiming for fifteen or more primary papers on a broad question. It checks that each DOI is registered, looks for retraction notices on surprising findings, and says plainly when a claimed result does not exist instead of citing the nearest match.",
+    "The review is organized by theme or question, not paper by paper, and states confidence to match the evidence: large trials plainly, single studies as 'one group reported', preprints flagged. Citations appear inline as author and year linked to the DOI. Longer reviews are also saved as a Markdown file after a style check. The helper returns titles, years, citation counts and open-access links, so judging what a paper really says still depends on reading it."
+  ],
+  "capabilities": [
+    "Finds the original or most-cited primary paper behind a claim and looks up its DOI instead of guessing.",
+    "Searches roughly 250 million scholarly works in OpenAlex, most-cited first, with optional date filters.",
+    "Follows citations backward to foundational papers and forward to newer work that extends or challenges them.",
+    "Checks every DOI against Crossref and doi.org, and flags retracted papers where Crossref records it.",
+    "Writes thematic evidence summaries, method comparisons ending in a recommendation, and gap analyses tied to specific papers.",
+    "Matches stated confidence to evidence strength and flags preprints and contested findings.",
+    "Runs a style check for sentence-length headings, flat structure, em-dash overuse and process notes before saving."
+  ],
+  "useCases": [
+    "Your thesis chapter needs a summary of the evidence on intermittent fasting and you do not trust citations a chatbot gave you.",
+    "A colleague mentions 'the paper that showed X' and you want the original study, not a review or news story.",
+    "You must compare two lab methods and recommend one, with references your supervisor can click.",
+    "You are writing a grant and need to show the open gaps in a field, each backed by specific papers.",
+    "You heard about a sensational study and want to know whether it was later retracted."
+  ],
+  "howItWorks": [
+    "Works out what kind of answer you need: a single citation, an evidence summary, a comparison or a gap analysis.",
+    "Searches OpenAlex and Crossref through its Python helper, plus PubMed or any other literature tools your agent has.",
+    "Takes the two or three most relevant results and follows their references and citing papers to fill in the picture.",
+    "Verifies every DOI it plans to cite, checks for retractions, and reports failed lookups rather than treating them as empty results.",
+    "Writes the review as themed prose with inline linked citations, runs a style check, and saves longer reviews as a Markdown file."
+  ],
+  "requirements": [
+    "Python 3 to run the bundled lookup helper, which uses only Python's built-in libraries.",
+    "Internet access to OpenAlex, Crossref and doi.org; your search queries are sent to these services.",
+    "Optional: an OpenAlex API key and a contact email, set as the OPENALEX_API_KEY and WISP_LITERATURE_CONTACT_EMAIL environment variables."
+  ],
+  "examplePrompts": [
+    "What's the evidence that microplastics harm human health? Cite real papers.",
+    "Find the original paper that introduced CRISPR-Cas9 genome editing.",
+    "Compare RNA-seq and microarrays for gene expression studies and recommend one.",
+    "Where are the research gaps in long COVID treatment?"
+  ],
+  "tags": ["literature review", "citations", "research", "academic", "science"]
+}

@@ -1,0 +1,46 @@
+{
+  "tagline": "Turns a paper or article into a designed slide deck by generating every 16:9 slide as an AI image, then packaging them as PPTX and PDF.",
+  "overview": [
+    "For students, researchers and speakers who need slides for a lab meeting, thesis defence, public talk or business research briefing and want them to look designed rather than templated. It takes an arXiv or DOI link, a PDF, an article, notes or an existing outline, plus any reference images. Its instructions are written in Chinese, and you choose the language that appears on the slides.",
+    "Instead of arranging text boxes in PowerPoint, it works like a visual director. It first saves an analysis, a deck brief and a slide-by-slide outline in which each slide has one message, a planned visual, the text allowed on it and its evidence. Then it writes a prompt file for every slide and generates each one as an image, using the cover as the style reference. It insists on a real image generator and will not fake slides with code-drawn graphics. Where it helps, it plans to place real figures or tables cropped from the paper.",
+    "There are four style presets: journal-minimal, inspired by Nature and IEEE figures; business-research; warm-notes; and liquid-glass, an Apple-like translucent look. A bundled script merges the images into PPTX and PDF, and any slide can be redone by editing its prompt. The trade-off is that each slide is a flat picture, so its text cannot be edited in PowerPoint, AI-rendered text can contain errors, and it is a poor fit for table-heavy, financial or company-template decks."
+  ],
+  "capabilities": [
+    "Reads papers, articles or notes and proposes a slide count, style and the core story to tell.",
+    "Writes a deck brief and per-slide outline with one message, visual plan, text and evidence for each slide.",
+    "Generates each 16:9 slide as an image in one of four style presets, keeping the look consistent.",
+    "Plans where real figures, tables or screenshots from the source should appear instead of invented visuals.",
+    "Merges the finished slide images into matching PPTX and PDF files with a bundled Python script.",
+    "Redoes single slides on request, such as making slide 5 more academic, by editing that slide's prompt."
+  ],
+  "useCases": [
+    "You have a lab meeting on Friday and want a 12-slide deck on a new paper that does not look like a stock template.",
+    "You are giving a public talk and want cover and section slides with a polished glass look.",
+    "You need a research briefing from an industry report, with a few strong numbers per slide.",
+    "Your thesis defence slides look plain and you want a cleaner journal-style redesign."
+  ],
+  "howItWorks": [
+    "You share the paper, article or notes, and it saves an analysis of the topic, audience and key points.",
+    "It asks up to three questions: slide count and purpose, style, and whether to use real figures from the source.",
+    "It writes a deck brief, an outline and a prompt file for every slide before generating anything.",
+    "It generates the slides with your image tool, starting with the cover as the style reference and checking for drift every few pages.",
+    "It runs a Python script that merges the images into PPTX and PDF, then checks quality and keeps a generation log."
+  ],
+  "requirements": [
+    "An image generation tool your agent can use, such as the built-in image generator in Codex or a backend like Gemini, OpenAI or Seedream, which normally needs its own API key.",
+    "Python 3 with the Pillow and python-pptx packages, to merge the slides into PPTX and PDF."
+  ],
+  "examplePrompts": [
+    "Make a 12-slide deck from this paper: https://arxiv.org/abs/1706.03762",
+    "Turn my notes into slides in the liquid-glass style",
+    "Create journal-style slides for my group meeting from this PDF and use the paper's real figures",
+    "Redo slide 5 so it looks more academic"
+  ],
+  "tags": [
+    "slides",
+    "presentations",
+    "research papers",
+    "pptx",
+    "ai images"
+  ]
+}

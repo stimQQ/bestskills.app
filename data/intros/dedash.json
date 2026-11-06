@@ -1,0 +1,37 @@
+{
+  "tagline": "Removes em-dashes from text you choose, picking commas, colons, full stops or a small rewrite for each one based on the job the dash was doing.",
+  "overview": [
+    "Dedash is a punctuation clean-up tool for prose. Heavy use of the em-dash (the long dash) is widely read as a sign of AI-written text, and this skill removes those dashes from exactly the passage, file, selection or folder you point to, without touching anything else. It suits writers, editors and marketers polishing drafts, posts or documentation. It runs only when you call it by name, for example by typing /dedash, and never starts on its own.",
+    "It does not run a blanket find-and-replace. It reads each dash in context and decides what job it does. An aside that could be lifted out becomes commas or brackets. A phrase that renames the noun before it gets a colon or comma. A sudden turn becomes a full stop, semicolon or comma. A dash standing in for 'and', 'but' or 'because' leads to a small rewrite. It also catches look-alike characters, such as the horizontal bar and double-length dashes, and en-dashes used the same way.",
+    "Hyphens, minus signs, ranges such as 1990–2020 or London–Paris, code, links, file paths and quotations stay as they are, and it never swaps a dash for a hyphen. Dashes that look deliberate in stylised writing are reported as judgment calls instead of being changed. After editing, it rereads each changed sentence to fix awkward rhythm, then reports the scope it checked, how many dashes it found and changed, and which replacements it used."
+  ],
+  "capabilities": [
+    "Finds every dash doing an em-dash's job in your chosen scope, including look-alike characters and some en-dashes.",
+    "Picks commas, brackets, colons, semicolons or full stops for each dash according to its role in the sentence.",
+    "Rewrites the smallest clause when a dash was standing in for a missing 'and', 'but' or 'because'.",
+    "Leaves hyphens, minus signs, ranges, code, links, file paths and quotations untouched.",
+    "Flags deliberate or ambiguous dashes as judgment calls rather than changing them blindly.",
+    "Reports the scope checked, how many dashes were found and changed, and the replacement used for each role."
+  ],
+  "useCases": [
+    "Your blog draft has a long dash in every paragraph and readers keep asking whether AI wrote it.",
+    "You are cleaning up a long help article and want the dashes gone without breaking code samples or links.",
+    "Your company style guide bans em-dashes and you have a folder of older documents to fix.",
+    "You want to tidy a newsletter while keeping date ranges like 2019–2024 intact."
+  ],
+  "howItWorks": [
+    "Takes the exact scope you name, such as a passage, file, selection or folder, and never widens it without asking.",
+    "Locates each dash and judges the role it plays in the sentence rather than which character it is.",
+    "Replaces each one individually with the punctuation or small rewrite that role needs, editing files in a way that keeps special characters intact.",
+    "Rereads every changed sentence in place and fixes rhythm, stray spaces or lost connecting words.",
+    "Reports counts, replacements by role, anything left alone and any judgment calls."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "/dedash this blog post draft.",
+    "Use dedash on guide.md, but leave the date ranges alone.",
+    "Run dedash on the paragraph I just selected.",
+    "Use dedash to get rid of the long dashes in my newsletter folder."
+  ],
+  "tags": ["punctuation", "editing", "em-dash", "ai writing", "proofreading"]
+}

@@ -1,0 +1,46 @@
+{
+  "tagline": "Lays out your article as styled HTML you can paste straight into the WeChat Official Account editor, with six ready-made themes.",
+  "overview": [
+    "Gzh Design is a layout tool for WeChat Official Accounts (gongzhonghao, the long-form article platform inside WeChat). You bring a finished article as Markdown, Word, PDF or plain text, and it produces a styled version you can paste into the WeChat editor without losing the formatting. The skill and its themes are written in Chinese and aimed at Chinese-language creators who publish on WeChat. It only handles layout and does not write the article for you.",
+    "WeChat's editor strips many web features, so the skill builds each page from a library of pre-made components, with every style written inline and every piece of text wrapped the way the editor expects. There are six themes, such as Moyu Green for tutorials and reviews, Red and White for opinion pieces and Zen Whitespace for essays, and the agent recommends one based on your topic. It numbers sections, underlines one to three key phrases in each paragraph, adds an intro card, a short table of contents and an author signature, and converts punctuation to full-width Chinese marks.",
+    "Before delivering, the agent runs a checking script and fixes every error and punctuation warning. You get a clean HTML file plus a preview page with a copy button: open it, click copy, and paste into WeChat. You can also describe a style or share a reference image to generate and save a new theme. Figures inside PDFs cannot be extracted, so they appear as placeholders for you to fill in."
+  ],
+  "capabilities": [
+    "Converts Markdown, Word (.docx), PDF and plain text into paste-ready WeChat article HTML.",
+    "Offers six themes and recommends one by topic, or picks one itself in one-click mode.",
+    "Numbers sections, adds English section labels, and underlines one to three key phrases per paragraph.",
+    "Builds an intro card, a three-point table of contents and a single author signature block.",
+    "Formats code blocks, images and GIFs so they display properly in WeChat.",
+    "Checks the output with a script for banned tags, missing text wrappers and half-width punctuation.",
+    "Generates a new theme from your description or a reference image and saves it for reuse."
+  ],
+  "useCases": [
+    "You wrote a tutorial in Markdown and want it to look polished on your WeChat account without fiddling in a layout editor.",
+    "Your draft is a Word document and you need it formatted for tonight's WeChat post.",
+    "Pasting from other tools keeps losing your styles in the WeChat editor and you want output that survives the paste.",
+    "You want your account to have its own look, based on a screenshot of a style you like."
+  ],
+  "howItWorks": [
+    "You give the agent your article as a file or text. Non-Markdown input is converted first, using a Python script for Word files.",
+    "It shows you the detected sections and images to confirm, unless you asked it to lay out automatically.",
+    "It recommends a theme based on the type of article, then loads that theme's component library and the shared library for code and images.",
+    "It assembles the HTML from those components, adding section numbers, underlines, the intro card and the signature.",
+    "It runs the checking script and fixes problems until there are no errors, then makes a preview page with a copy button for pasting into WeChat."
+  ],
+  "requirements": [
+    "Python 3, to run the checking, Word conversion and preview scripts",
+    "A WeChat Official Account to publish to"
+  ],
+  "examplePrompts": [
+    "Lay out article.md for my WeChat Official Account with the Moyu Green theme",
+    "Turn this Word document into WeChat article HTML, auto layout, don't ask me",
+    "Format my essay for gongzhonghao in a calm, minimal style",
+    "Make a new WeChat layout theme based on this reference image"
+  ],
+  "tags": [
+    "wechat",
+    "layout",
+    "chinese",
+    "markdown"
+  ]
+}

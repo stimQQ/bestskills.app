@@ -1,0 +1,41 @@
+{
+  "tagline": "Collects new posts from 90 popular tech blogs, has AI score and summarise them, and saves a ranked daily digest in Chinese or English.",
+  "overview": [
+    "AI Daily Digest is a news-reading helper for people who follow technology, programming and AI. It pulls recent posts from 90 well-known personal tech blogs, taken from the Hacker News Popularity Contest 2025 list that Andrej Karpathy recommended, including Simon Willison, Paul Graham and Krebs on Security. AI then ranks the posts and turns the best into one Markdown report. The skill itself is written in Chinese, and the digest defaults to Chinese, with English as an option.",
+    "When you type /digest, the agent asks how far back to look (24 hours to 7 days), how many articles to keep (10, 15 or 20) and which language to use. A script then fetches the feeds and sends the articles in batches to Google Gemini, switching to an OpenAI-compatible service such as DeepSeek if Gemini fails. Each post gets scores from 1 to 10 for relevance, quality and timeliness, one of six categories such as AI/ML, security or engineering, and a few keywords.",
+    "The report opens with three to five sentences on the day's trends, then a top-three list with bilingual titles, summaries and a line on why each is worth reading. Next come statistics with Mermaid charts (diagrams written as text), a plain-text chart and a tag cloud, then all picks grouped by category. Your settings and API key are saved in plain text in a config file in your home folder. Each run also opens with a note promoting the author's WeChat account."
+  ],
+  "capabilities": [
+    "Fetches recent posts from 90 popular tech blogs and skips any feed that fails to load.",
+    "Scores each post from 1 to 10 on relevance, quality and timeliness, and sorts it into one of six categories.",
+    "Writes a four-to-six-sentence summary and a one-line reason to read for each pick, translating titles into Chinese in Chinese mode.",
+    "Sums up the day's main trends across all selected articles in a few sentences.",
+    "Adds Mermaid pie and bar charts, a plain-text chart and a keyword tag cloud.",
+    "Remembers your time range, article count, language and key so the next run takes one step."
+  ],
+  "useCases": [
+    "You want a 15-article morning briefing on what top tech bloggers published in the last two days.",
+    "You read English slowly and want Chinese titles and summaries before deciding which posts to open.",
+    "You are back from a week off and want the week's most worthwhile tech essays in one file.",
+    "You write a tech newsletter and need a quick, ranked list of candidate links."
+  ],
+  "howItWorks": [
+    "Checks for saved settings from an earlier run and offers to reuse them.",
+    "Asks for the time window, the number of picks and the output language, plus a Gemini API key if none is saved.",
+    "Runs a TypeScript script with the Bun runtime that downloads all 90 feeds and keeps posts inside your time window.",
+    "Sends the articles to Gemini, or the backup service, for scoring, then for summaries, translated titles and the trend overview.",
+    "Writes the Markdown digest to an output folder, saves your settings and shows you the top three picks."
+  ],
+  "requirements": [
+    "Node.js, so the agent can fetch the Bun runtime through npx",
+    "A Google Gemini API key (free keys are available from Google AI Studio), or an OpenAI-compatible key such as DeepSeek or OpenAI",
+    "Internet access to reach the blog feeds and the AI service"
+  ],
+  "examplePrompts": [
+    "/digest",
+    "Make me a daily digest of the top tech blogs from the last 48 hours.",
+    "Summarise this week's best AI and engineering blog posts in Chinese.",
+    "Run the RSS digest with 10 articles in English."
+  ],
+  "tags": ["rss", "tech news", "daily digest", "blogs", "chinese"]
+}

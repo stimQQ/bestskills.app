@@ -1,0 +1,40 @@
+{
+  "tagline": "Helps you decide where to aim your SEO effort, whether your site is starting from zero or already has Google Search Console data.",
+  "overview": [
+    "SEO Growth is a strategy method for people who run a blog, content site or small business website and want visitors from Google: founders, marketers and content writers. It does not write pages for you. It answers the question that comes before writing, which is what to work on next. Typical reasons to use it are a new site with no rankings, traffic that has stalled despite regular publishing, or pages that show up in search but rarely get clicked.",
+    "The method comes from two content sites its authors ran, and it splits advice by situation. With no data, it says a new site cannot win established keywords, so you hunt a term that emerged in the last month, run it through seven checks (including what the reader will do after reading), publish one page and judge it at day 7 and day 21. With data, it finds your breadwinner page, the one earning about 30% or more of clicks, works out what kind of page it is, and repeats that shape.",
+    "Before advising, it asks for three numbers from Google Search Console, Google's free report on how your site appears in search: total clicks over 28 days, your top page's share and your best ranking for a term that is not your brand name. It also explains which kinds of searches never produce clicks, so you stop fixing pages that are not broken. It was built on business-to-business content sites and says plainly that local, e-commerce, health and finance sites were not tested."
+  ],
+  "capabilities": [
+    "Tells you which of its two playbooks fits your site, judged separately for each topic area.",
+    "Finds emerging search terms from your bookmarks, new releases and social discussion before competitors arrive.",
+    "Checks a topic idea against seven gates, including competition, the reader's next step and overlap with your pages.",
+    "Identifies your best-earning page and the page type behind it so you can repeat what works.",
+    "Screens low-click pages for search types that never get clicks, such as lookups made by AI assistants.",
+    "Tells you when a topic is saturated and it is time to open a new one.",
+    "Outlines how to turn the routine into scheduled agent jobs, with a person approving every change."
+  ],
+  "useCases": [
+    "You launched a new site two months ago, publish weekly, and still get almost no search traffic.",
+    "Your blog's traffic has been flat for months even though you keep adding articles.",
+    "One page gets thousands of impressions in Search Console but almost no clicks, and you wonder if it is broken.",
+    "You are debating whether to write a 12-article series on a topic or start with a single page."
+  ],
+  "howItWorks": [
+    "Asks for a 28-day Google Search Console window: total clicks, your top page's share and best non-brand position.",
+    "Decides whether each part of your site is in the cold-start playbook or the with-data playbook.",
+    "Opens the matching guide, covering how to hunt emerging terms, how to read the numbers or how to build on a winner.",
+    "Gives specific next moves, such as one page to publish, a topic to drop or a winning page to strengthen.",
+    "Sets checkpoints, such as reviewing a new page at day 7 and deciding at day 21 whether to keep going."
+  ],
+  "requirements": [
+    "A website with Google Search Console set up, or a plan to set it up first, since most advice depends on its data."
+  ],
+  "examplePrompts": [
+    "My site is brand new with zero rankings. What should I write first?",
+    "Our blog traffic plateaued even though we publish every week. Why?",
+    "This page ranks on page one but gets almost no clicks. Is it broken?",
+    "Should we build a whole content cluster around this keyword or just one page?"
+  ],
+  "tags": ["seo", "content strategy", "search console", "website growth"]
+}

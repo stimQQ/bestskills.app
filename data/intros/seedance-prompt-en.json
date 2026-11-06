@@ -1,0 +1,39 @@
+{
+  "tagline": "Writes structured video prompts for ByteDance's Seedance 2.0 on Jimeng, giving a clear job to every image, clip and audio file you upload.",
+  "overview": [
+    "Seedance Prompt En is a prompt-writing guide for Seedance 2.0, ByteDance's AI video model on its Jimeng platform. It is for creators making short ads, short-drama scenes, music videos, dance clips or explainer animations who want more control over the result. The skill only writes prompts in English; you paste them into Jimeng yourself, together with your images, videos and audio files.",
+    "Its core tool is the @ reference system: every uploaded file gets an explicit role, such as @Image1 as the first frame, @Video1 for camera movement or @Audio1 for background music. The guide carries the model's limits (up to 9 images, 3 videos and 3 audio files, 12 files in total, 4 to 15 seconds of output), a prompt formula, second-by-second timing for longer clips, a glossary of camera moves and shot sizes, patterns for ten kinds of task, and ready templates for product ads, short dramas, dance videos and scenery montages.",
+    "You get a finished prompt with a short explanation of the choices and, where useful, a simpler or bolder alternative. The guide reminds you that the platform blocks uploads showing realistic human faces and that using reference videos costs a little more. It is based on ByteDance's own Seedance 2.0 manual and case collection, so details may change as the model is updated."
+  ],
+  "capabilities": [
+    "Assigns a clear role to each uploaded image, video and audio file using @ references.",
+    "Breaks clips longer than about ten seconds into timed segments, such as 0 to 3 seconds and 3 to 6 seconds.",
+    "Uses precise camera terms like dolly zoom, orbit, whip pan and one-take tracking shots.",
+    "Writes prompts for extending, editing or beat-matching an existing video to music.",
+    "Adds sound design, dialogue and style directions to each prompt.",
+    "Checks file counts, durations and the no-real-faces rule before finalising."
+  ],
+  "useCases": [
+    "You have three product photos and a competitor's ad clip, and want a 15-second ad with the same camera style.",
+    "You want to extend a 5-second clip of your café by another 10 seconds, ending on your shop name and opening hours.",
+    "You need a tense 15-second short-drama scene with dialogue and sound effects.",
+    "You want six landscape photos cut together to the rhythm of a song."
+  ],
+  "howItWorks": [
+    "The agent asks what kind of video you want, its mood and its length.",
+    "It asks which images, videos and audio files you have and maps each one to a job.",
+    "It drafts the prompt using the formula: subject, scene, action, camera, timing, effects, audio and style.",
+    "It checks the draft against Seedance limits and common mistakes, such as vague references or conflicting camera directions.",
+    "It explains its choices and offers a simpler or more ambitious variation."
+  ],
+  "requirements": [
+    "A Jimeng account with access to Seedance 2.0 to actually generate the videos, which the platform charges for; the skill itself only writes text"
+  ],
+  "examplePrompts": [
+    "Write a Seedance 2.0 prompt for a 15-second sneaker ad using my three product photos.",
+    "Help me write a Jimeng video prompt that copies the camera movement from this reference clip.",
+    "Create a Seedance prompt that extends my 5-second coffee shop video by 10 seconds.",
+    "Write a short-drama scene prompt for Seedance with dialogue and sound effects."
+  ],
+  "tags": ["seedance", "ai-video", "video-prompts", "jimeng"]
+}

@@ -1,0 +1,45 @@
+{
+  "tagline": "Writes an Instagram caption built around what shows before the '... more' cut, with one clear ask and search-friendly wording, then lints it.",
+  "overview": [
+    "Ig Caption writes the text that goes under an Instagram Reel, photo or carousel. It is for creators, freelancers and small brands who have the post ready and need the caption. It starts by deciding which job the caption has: if a Reel already hooks viewers in its first seconds, the caption should not compete and instead carries the ask and context; if the post is a photo or carousel, the first line is the hook.",
+    "It brings a fixed shape and a checking script rather than generic tips. The first 125 characters, roughly what the feed shows before '... more', get the ask or the hook, never a greeting, hashtag or emoji. Then come short paragraphs, one call to action and at most five specific hashtags, since Instagram now caps posts at five. The phrases you want to be found for go into normal sentences because Instagram search reads caption text. Links in the caption are flagged as dead text.",
+    "A small Python script prints the caption the way the feed shows it, then marks each check as pass, warn or fail: length, first line, hashtags, links, number of asks and emoji density. You get a copy-ready caption with a short receipt listing the job, characters used before the cut, the ask and where your search terms sit. Nothing is posted for you; you paste it yourself."
+  ],
+  "capabilities": [
+    "Decides whether the caption should carry the hook or support a Reel that already has one, and says why.",
+    "Shows exactly what fits in the roughly 125 characters visible before the '... more' cut.",
+    "Places your chosen search phrases inside natural sentences in the caption body.",
+    "Checks for one call to action, no links, no generic hashtags like #fyp and at most five tags.",
+    "Flags heavy emoji use, over four per 100 characters, and captions over the 2,200-character limit.",
+    "Writes alt text for photos and carousels, and a separate first comment when you have a link to share."
+  ],
+  "useCases": [
+    "Your Reel is edited and ready, and you need a caption that pushes viewers to comment a keyword for your free guide.",
+    "You post carousels and want the first line to make people tap 'more' instead of scrolling past.",
+    "You still paste a block of 20 hashtags from your notes app and want to know what to replace it with.",
+    "You want your post to show up when people search Instagram for a phrase like 'wedding photographer Leeds'."
+  ],
+  "howItWorks": [
+    "It asks what the post is and decides whether the caption is the hook or the support act for a Reel.",
+    "It asks for two or three phrases you want to be found for, then drafts the caption in the fixed shape.",
+    "It runs a clean-up pass for AI-sounding phrasing; the full loop uses a companion tool from the same Instagram pack.",
+    "It runs the Python linter with your search phrases, fixes every fail and explains each warning it keeps.",
+    "It prints the copy-ready caption followed by a short receipt summarising the checks."
+  ],
+  "requirements": [
+    "Python 3 on your computer to run the caption checker (no extra packages needed)."
+  ],
+  "examplePrompts": [
+    "Write the caption for this reel about pricing client proposals",
+    "Caption this carousel: 5 mistakes I made in my first year freelancing",
+    "What hashtags should I use on this post?",
+    "Check my caption before I post it"
+  ],
+  "tags": [
+    "instagram",
+    "captions",
+    "hashtags",
+    "reels",
+    "social media"
+  ]
+}

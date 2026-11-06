@@ -1,0 +1,40 @@
+{
+  "tagline": "Edits AI-written Japanese into natural, readable prose, fixing odd metaphors and unclear subjects while keeping every claim and condition intact.",
+  "overview": [
+    "yomiyasu (よみやす, 'easy to read') is an editing skill for Japanese text only; its instructions, reports and check results are all in Japanese. It is for people who draft Japanese with AI help: writers of technical articles, specifications, internal reports, minutes, emails and blog posts. It runs only when you name it, for example 'yomiyasu で推敲して'. Called with nothing pasted, it edits the AI's previous answer or the single draft file in your folder, saving a new file instead of overwriting it.",
+    "Its first rule is to keep the meaning: what each sentence claims, what it stresses, how firmly it says it, and whether it is a fact, opinion, request or hearsay. It also adds nothing that is not in your text or materials. Within that, it fixes typical AI habits: tools written as if they had feelings, odd metaphor verbs, empty labels like 重要なのは, ad-copy fragments, overblown nouns, extra comma pauses, emoji and em dashes. It recognises 13 document types, such as minutes, slides, emails and promotional articles, and keeps each one's normal style.",
+    "You get the rewritten text, up to five notable changes, AI-like wording it kept on purpose, up to three questions where the meaning was unclear, and a record of the checks run. Bundled Python scripts flag changed numbers, negations or swapped subjects between versions. The checks only catch fixed patterns, it leaves spelling variants alone, and the author tested it mainly with Claude Code and Codex on macOS."
+  ],
+  "capabilities": [
+    "Rewrites unnatural metaphors, personified tools and vague subjects in AI-generated Japanese without changing what each sentence claims.",
+    "Keeps the strength of every statement, so possibilities, permissions, obligations and guarantees are not quietly weakened or strengthened.",
+    "Removes AI habits such as empty self-labels, ad-copy fragments, pause commas, emoji, trailing colons and em dashes.",
+    "Recognises 13 document types, including minutes, slides, emails, papers, essays and promotional pieces, and respects their conventions.",
+    "Adjusts politeness when you say who is writing to whom, such as an email to a client.",
+    "Runs bundled checks that flag changed numbers, negations, swapped subjects and shifted sentence types.",
+    "Asks the writer up to three questions instead of guessing when a passage's meaning is unclear."
+  ],
+  "useCases": [
+    "An AI drafted your Japanese tech blog post and it is full of phrases like 'コードが語る' and dramatic one-line fragments.",
+    "You are sending a Japanese incident report to your manager and want it to read naturally without changing any times or facts.",
+    "Your team's AI-written pull request descriptions in Japanese sound stiff and lean too heavily on bold text.",
+    "You wrote an enthusiastic Japanese review of a local restaurant and want it tidied without losing its energy."
+  ],
+  "howItWorks": [
+    "You name yomiyasu and paste Japanese text or point to a draft file, optionally adding the document type, the readers and who is writing to whom.",
+    "The agent reads the whole text, settles the document type, and notes each sentence's claim, emphasis, certainty and role.",
+    "It runs the bundled lint script on the original for candidate problems, then rewrites the text against its rules.",
+    "It saves the final draft separately and runs a check script that lints it and compares it with the original, then corrects any drift once.",
+    "It returns the rewritten text with its change list, kept expressions, questions for you and a record of the checks that ran."
+  ],
+  "requirements": [
+    "Python 3 (standard library only) to run the bundled checks; without it the skill still edits but reports the checks as not run"
+  ],
+  "examplePrompts": [
+    "Use yomiyasu to polish this Japanese blog post the AI wrote.",
+    "Proofread this Japanese email to our client's project lead with yomiyasu.",
+    "Run yomiyasu on the draft in this folder and save the result as a new file.",
+    "Rewrite this Japanese incident report with yomiyasu and give me the text only."
+  ],
+  "tags": ["japanese", "editing", "ai writing", "proofreading", "business writing"]
+}

@@ -1,0 +1,44 @@
+{
+  "tagline": "Works out what you can afford to pay for ads, picks Google, Meta or TikTok for your product, splits the budget and drafts ad copy and creative briefs.",
+  "overview": [
+    "Ecommerce PPC Strategy Planner helps online sellers plan paid advertising, also called pay-per-click or PPC, across Google Ads, Meta (Facebook and Instagram) and TikTok. It suits Shopify and WooCommerce store owners, standalone shops and marketplace sellers looking for outside traffic. It has two modes: Build, for planning ads from scratch, and Optimize, for reviewing campaigns you already run and moving money between them. No API keys are needed.",
+    "Its core is simple ad maths. From your price and costs it calculates break-even ROAS, the return on ad spend you need just to avoid losing money, plus a target ROAS and the most you can pay per sale. It asks how customers find products like yours, by searching, by seeing them or by watching a demo, and uses the answer to choose the main platform. Budgets follow fixed split tables, and ad copy is written to each platform's character limits.",
+    "In Build mode you get a financial framework, a platform mix, a campaign brief per platform with three ad copy variations, a creative brief, ready-to-paste prompts for AI image tools, a 15-second video shot list and a 30-day test plan. In Optimize mode you get an audit table and prioritised budget shifts. It cannot connect to ad accounts, read live data or make the images and videos itself."
+  ],
+  "capabilities": [
+    "Calculates break-even ROAS, target ROAS and the maximum cost per sale from your price and product cost.",
+    "Recommends Google, Meta or TikTok as your main platform based on how your buyers discover products.",
+    "Splits your monthly budget across prospecting, retargeting and testing, sticking to one platform under $1,000.",
+    "Writes campaign briefs covering campaign type, targeting, bidding and daily budget for each platform.",
+    "Drafts three ad copy variations per platform within Google, Meta and TikTok character limits.",
+    "Produces creative briefs, AI image prompts and a second-by-second shot list for short video ads.",
+    "Audits running campaigns against break-even and target ROAS, then says what to scale, fix or pause."
+  ],
+  "useCases": [
+    "You sell handmade candles on Shopify with $2,000 a month for ads and don't know which platform to start on.",
+    "You are launching a fitness product and want a budget split and ad copy ready before your first campaign.",
+    "Google Shopping is profitable but your Facebook ads are not, and you want to know whether to shift money.",
+    "Your TikTok ads get lots of views but few sales, and you need specific fixes."
+  ],
+  "howItWorks": [
+    "Reads your product, price, margins, budget and any ad results from your message.",
+    "Asks one follow-up for missing essentials, including how customers usually find products like yours.",
+    "Calculates the ROAS framework and picks a platform mix using built-in benchmark tables.",
+    "In Build mode, writes platform briefs, ad copy, creative direction and a 30-day test plan.",
+    "In Optimize mode, compares each platform with break-even and target ROAS and lists budget shifts in priority order."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "I sell candles at $34 that cost $8 to make, with $2,000 a month for ads. Where should I advertise?",
+    "Plan Google, Meta and TikTok ads for my $29.99 resistance band set with a $5,000 budget.",
+    "My Google Shopping ROAS is 3.2x and Facebook is 1.4x with a 45% margin. Should I move budget?",
+    "Write ad copy and a video shot list for my dog bandana store."
+  ],
+  "tags": [
+    "ecommerce",
+    "ads",
+    "ppc",
+    "google ads",
+    "meta ads"
+  ]
+}

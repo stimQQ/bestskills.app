@@ -1,0 +1,37 @@
+{
+  "tagline": "Rewrites every clause of a contract in everyday English and flags the parts that are confusing, surprising or broader than they look.",
+  "overview": [
+    "Plain English Translation is for people who have to sign contracts but do not read legalese: freelancers, tenants, employees, small business owners and students. You hand it a contract as a file, a web link or pasted text, and the agent explains it section by section in the kind of language you would use with a smart friend who has never read a contract, aiming at roughly an eighth-grade reading level.",
+    "It goes further than a summary. Every section, including the boilerplate at the end where important terms often hide, gets the original wording next to a one-to-three sentence translation. Clauses are flagged when they look deliberately confusing, mean something different from what a non-lawyer would assume, reach wider than they seem, create an easy-to-miss obligation, or say the opposite of what most people expect. The five to ten clauses with the biggest impact also get a note on what they really mean for you, with concrete examples.",
+    "The output is a Markdown file named PLAIN-ENGLISH plus the contract's name. It opens with a one-page summary of what you agree to, what the other side agrees to, how long it lasts, how to get out and what happens if something goes wrong, and it ends with a glossary of the legal terms used and a count of flags. It explains meaning rather than telling you whether to sign, and it is not legal advice."
+  ],
+  "capabilities": [
+    "Translates every section, boilerplate included, into one to three plain sentences beside the original wording.",
+    "Flags clauses that are deliberately confusing, surprisingly broad, hiding an obligation or contrary to expectations.",
+    "Adds real-world examples for the five to ten clauses that affect you most.",
+    "Writes a one-page summary of your duties, the other side's duties, duration, exit options and disputes.",
+    "Builds a glossary containing only the legal terms that appear in your contract.",
+    "Points out when a clause could reasonably be read two different ways."
+  ],
+  "useCases": [
+    "Your new employer sent a 15-page employment agreement and you want to understand it before your first day.",
+    "You are renting an apartment and the lease is full of words like indemnify and severability.",
+    "A brand wants you to sign a creator partnership agreement and you want to know which rights you are giving away.",
+    "You want to know what a service's terms actually commit you to before you subscribe."
+  ],
+  "howItWorks": [
+    "Reads the contract from a file, a link or pasted text and identifies its type, the parties and its purpose.",
+    "Translates each section and clause in order, keeping the original text alongside the plain version.",
+    "Adds warning flags and expanded real-world notes wherever a clause could surprise or harm you.",
+    "Writes a quick-reference summary at the top, then a glossary and a table of every flag at the end.",
+    "Saves the result as a Markdown file next to your original, or in the current folder if you pasted the text."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Translate this contract into plain English.",
+    "What am I actually agreeing to in this employment agreement?",
+    "Explain my lease clause by clause like I have never read a contract.",
+    "Is any of the wording in these terms deliberately confusing?"
+  ],
+  "tags": ["contracts", "plain english", "legal", "explainer"]
+}

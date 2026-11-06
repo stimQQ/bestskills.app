@@ -1,0 +1,48 @@
+{
+  "tagline": "Turns your script and finished voiceover into a polished explainer video, with animation, footage and sound timed to each spoken word.",
+  "overview": [
+    "A production pipeline for voiceover and talking-head explainer videos: science explainers, product reviews, news breakdowns and opinion pieces. You bring a script and a finished voiceover, from your own recording or any text-to-speech tool, plus optional footage of yourself. The agent plans every shot, writes the animation as code in Remotion, a framework that builds videos from web code, and renders an MP4. It is designed first for Chinese narration, mixed Chinese and English works, and its instructions are written in Chinese. Videos are 1920 by 1080 landscape by default, or vertical for Douyin.",
+    "What it adds is a strict method plus tools. A script trims filler words, stutters and long pauses from real recordings, then lines up every character of your script with the audio on your own computer, so effects land on exact words. Each sentence is labeled by purpose, such as data, comparison or quote, which decides which of 108 tested animation recipes to use; each recipe has ready code, known pitfalls and matching sound effects. Slow camera pushes, one focus per moment and rotating layouts keep it from looking like a slideshow, and some shots must use real footage or screenshots.",
+    "You approve a one-shot preview before the full build. At the end you get a loudness-balanced MP4 and a browser workbench with separate tracks for subtitles, shots, backgrounds, voice and sound effects, where you can change text, colors, sizes and positions and export again. Automatic checks catch frozen frames, jitter, mistimed beats and buried sound effects, and a fresh sub-agent reviews the frames. It does not create a digital presenter, setup is heavy, renders take minutes, and the tool is free only for non-commercial use."
+  ],
+  "capabilities": [
+    "Cuts filler words, stutters and long pauses from your recording, showing you a report before anything is removed.",
+    "Aligns your script to the voiceover character by character on your computer and flags sentences that need a listen.",
+    "Chooses from 108 animation recipes, such as kinetic titles, data charts, comparisons and page tours, based on what each sentence does.",
+    "Films real web pages by scrolling, zooming and highlighting full-page screenshots instead of pasting static images.",
+    "Finds no-attribution stock footage and photos from Pexels, Pixabay, Mixkit and NASA, and keeps your presenter as a corner badge.",
+    "Adds plain subtitles, matching sound effects kept below the voice, and one consistent frame style around video clips.",
+    "Checks the render for frozen frames, jitter, mistimed beats and inaudible effects before handing over the finished video."
+  ],
+  "useCases": [
+    "You recorded a 100-second science explainer in Mandarin and want captions, charts and footage that move exactly when you say each point.",
+    "You make tech news commentary and want each claim backed by the real GitHub page or product site on screen, scrolled and highlighted.",
+    "You have a script but no recording, and want an AI voice and a finished video in one go.",
+    "You filmed yourself talking and want stock footage around you, with text and cards kept clear of your face.",
+    "You need a vertical version of an explainer to post on Douyin."
+  ],
+  "howItWorks": [
+    "Checks and updates its shared video toolkit, then settles the frame size and a visual style derived from your script's topic.",
+    "Trims and aligns your voiceover, or generates one with Fish Audio, and labels what each sentence is doing.",
+    "Gathers stock clips, photos and live page screenshots, then writes a shot-by-shot plan with every animation tied to a word.",
+    "Builds the video in Remotion code, renders the first shot with sound and waits for your approval before doing the rest.",
+    "Renders shots in parallel, runs its automatic checks and has a fresh sub-agent review frames, then fixes the serious problems.",
+    "Balances the loudness, delivers the MP4 and opens a local multi-track workbench in your browser for final adjustments."
+  ],
+  "requirements": [
+    "Node.js 18 or newer; first setup downloads about 760 MB of shared video tools, including a headless browser.",
+    "Python 3.10 or newer, plus a one-time 767 MB speech model download for word timing, or a 460 MB Whisper model fetched automatically.",
+    "FFmpeg for audio and video processing.",
+    "A finished voiceover (WAV or MP3) that matches your script word for word, or a Fish Audio API key to generate one.",
+    "Optional: free Pexels and Pixabay API keys for stock footage, and Playwright, a browser automation tool, for capturing real web pages.",
+    "macOS or Linux is the safer choice, since its setup and helper scripts are written for the bash shell.",
+    "Permission from the author for any commercial use of the tool; personal, education and research use is free."
+  ],
+  "examplePrompts": [
+    "Use video-talkcraft to turn this script and voiceover.wav into an explainer video.",
+    "Make a 100-second explainer about the new GPU launch. The script and audio are in this folder.",
+    "I don't have a recording. Generate the voice with Fish Audio and make a vertical video for Douyin.",
+    "Cut the ums and long pauses from my recording first, then make the video."
+  ],
+  "tags": ["explainer video", "voiceover", "motion graphics", "remotion", "chinese"]
+}

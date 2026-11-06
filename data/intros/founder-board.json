@@ -1,0 +1,39 @@
+{
+  "tagline": "Puts your business idea before a three-member AI board that scores it, names the risks that could kill it and votes fund or pass.",
+  "overview": [
+    "A stress test for anyone thinking of starting something: a shop, a service, an app or a side business. You describe the idea, and three AI board members each read it through one published business framework: an Offers lens drawn from Alex Hormozi's book $100M Offers, a Monopoly lens from Peter Thiel's Zero to One, and a Product lens from Walter Isaacson's biography of Steve Jobs. It is meant as the first meeting in a longer founder workflow, but it runs on its own.",
+    "Instead of one blended opinion, you get three reviews written by separate sub-agents, so the lenses do not blur together. Each lens has its own checklist: market quality and the value of the offer for Offers, competition, durability and how customers will be reached for Monopoly, focus and the customer's first five minutes for Product. Each member gives a score from 1 to 10, the top three risks, the questions it would ask you and a vote: fund, fund with conditions, or pass. The members never pretend to be the real authors.",
+    "You end up with a few short files in a founder folder in your project: an idea summary, the three memos and a chair's summary with the vote, the risks more than one member raised, a checklist of conditions and the strongest version of the business the board can see. It will not invent market sizes, budgets or competitors; numbers nobody has yet are listed as open questions. A pass is reported plainly, and the board judges the business, not you."
+  ],
+  "capabilities": [
+    "Writes a one-page idea summary from your conversation, asking at most three questions if the name, customer, product or price is missing.",
+    "Runs three independent board members at the same time, each applying only one framework.",
+    "Scores the idea from 1 to 10 per lens and votes fund, fund with conditions, or pass.",
+    "Lists the top three risks that would kill the business, most dangerous first, plus the questions each member would ask.",
+    "Merges every condition the board sets into one checklist you can work through.",
+    "Describes the strongest version of the business it can see, even when that differs from your pitch."
+  ],
+  "useCases": [
+    "You want to open a small bakery in your town and want someone to poke holes in the plan before you sign a lease.",
+    "You have an idea for a side-project app and want to know whether it is a real business or just a feature.",
+    "A friend has asked you to join a business and you want a structured second opinion before saying yes.",
+    "You are choosing between two ideas and want to see how each scores under the same three lenses."
+  ],
+  "howItWorks": [
+    "Takes the idea from your message or the conversation and writes it into an idea file, asking for any missing basics.",
+    "Writes a standalone brief so the board members, which cannot see your chat, have everything they need.",
+    "Launches three sub-agents at once, each reading the brief and its one framework from the skill's lens notes.",
+    "Each member writes a short memo with a score, strengths, top risks, questions and a vote.",
+    "Reads the three memos and writes the chair's summary: the vote, the average score, shared risks, merged conditions and the best version of the idea."
+  ],
+  "requirements": [
+    "An agent that can launch sub-agents, such as Claude Code; the steps are written around Claude Code's Agent tool."
+  ],
+  "examplePrompts": [
+    "Test my business idea: a weekend dog-walking service for busy families in my neighborhood, $25 per walk.",
+    "Pressure-test this: I want to sell handmade ceramic planters online.",
+    "What would a board say about a subscription box for indie board games?",
+    "Is this a good business? A mobile bike repair van that visits office parks."
+  ],
+  "tags": ["business idea", "startup", "feedback", "small business", "planning"]
+}

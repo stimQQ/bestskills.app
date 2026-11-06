@@ -1,0 +1,37 @@
+{
+  "tagline": "Rewrites Chinese AI and tech posts so they sound like you wrote them, stripping AI-style phrasing while keeping your facts and opinions.",
+  "overview": [
+    "Ra 人话 ('plain human talk') is an editor for Chinese-language writing about AI and technology: X posts and threads, technical essays, product notes and model reviews. It is for Chinese writers who draft with AI help and find the result smooth but faceless. You paste a draft, and by default it gives back only the revised text. If you ask why a passage sounds machine-written, it gives a short diagnosis instead.",
+    "It works from a list of banned patterns common in AI-generated Chinese. These include 'not A, but B' contrasts, filler markers such as 'actually' (其实) or 'in essence' (本质上), tutorial hooks like 'don't rush, first do Y', lecture-style colons, vague words like 'this thing', loose comparisons and slogan endings. Before rewriting, it sorts your material into facts, judgments, experience and actions, deletes empty framing, then writes short paragraphs and rescans for any banned pattern left.",
+    "It keeps numbers, product and model names, dates and the English technical terms Chinese tech writers normally use, such as API or token. It also keeps your stance and your doubts, and it will not add examples, data, quotes or experiences you did not provide. X posts default to three to five paragraphs without emoji, hashtags or numbered lists. It only handles Chinese text and is tuned for AI and tech subjects."
+  ],
+  "capabilities": [
+    "Removes AI-style sentence shells such as 'not A, but B' and 'more importantly' from Chinese drafts.",
+    "Keeps facts, figures, model names, dates and common English technical terms exactly as written.",
+    "Preserves your opinions and uncertainty instead of smoothing them into neutral, polished prose.",
+    "Fixes vague references and wrong tense, such as 'I will use X' for a tool you already tested.",
+    "Shapes X posts into three to five short paragraphs that end on a concrete point, not an instruction to readers.",
+    "On request, quotes three to six phrases that sound AI-written and names the pattern behind each one."
+  ],
+  "useCases": [
+    "You wrote a Chinese thread about testing a new model with AI help, and it reads like a press release.",
+    "Your technical essay is full of 'the key is' and 'essentially', and you want it to sound like you again.",
+    "A friend says your product note feels AI-written and you want to know exactly which sentences give it away.",
+    "You need to turn rough notes on an AI tool comparison into a short, direct Chinese X post."
+  ],
+  "howItWorks": [
+    "Identifies the target format: X post, long article, product note, model review or internal note.",
+    "Sorts the draft into facts, judgments, personal experience and suggested actions.",
+    "Deletes empty framing such as AI disclaimers, lecture-style setups, value-lifting summaries and repeated conclusions.",
+    "Rewrites in short public-writing paragraphs, in the first person where you describe your own tests.",
+    "Scans the result for every banned pattern and rewrites any sentence that still contains one."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Remove the AI flavour from this Chinese post about Claude Code.",
+    "Make this Chinese tech essay sound like I actually wrote it.",
+    "Why does this paragraph read like AI? Point out the phrases.",
+    "Turn these notes on my model test into a Chinese X post."
+  ],
+  "tags": ["chinese", "de-ai writing", "editing", "tech writing", "x posts"]
+}

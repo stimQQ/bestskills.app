@@ -1,0 +1,41 @@
+{
+  "tagline": "Burns TikTok and Shorts-style captions into your video, with each word lighting up as it is spoken, and can copy a look from a screenshot.",
+  "overview": [
+    "Karaoke Captions is for short-form video creators who want the bold, word-by-word highlighted subtitles common on TikTok, Reels and YouTube Shorts. You give the agent a video, and it transcribes the speech, times every word and burns captions into a new MP4 where the current word changes color as it is said. Everything runs on your own computer, but only on a Mac with Apple Silicon, because transcription uses MLX Whisper, a Mac-optimized version of OpenAI's Whisper speech model.",
+    "The skill brings a small set of scripts rather than relying on the AI alone. One extracts word timings, one turns them into an ASS subtitle file (a subtitle format that supports colors, outlines and karaoke effects), and one uses FFmpeg to render the final video. Two presets are included, neon green or yellow highlights in Arial Black capitals with four words on screen at a time, and another script reads a screenshot of captions you like and matches their highlight color, text color, outline and shadow.",
+    "You can ask for changes in plain words, such as bigger text, captions moved higher, a different highlight color or fewer words on screen, and the agent adjusts the style settings. It can render a short preview clip or a single frame first so you can check the look before the full render. Chinese videos work by setting the language when transcribing."
+  ],
+  "capabilities": [
+    "Transcribes speech and records the start and end time of every word.",
+    "Highlights each word as it is spoken, showing short phrases of about four words at a time.",
+    "Matches highlight color, text color, outline and shadow from a screenshot of captions you like.",
+    "Adjusts font, size, colors, outline, shadow, position and words per line when you ask.",
+    "Renders a short preview segment or a single still frame before the final video.",
+    "Starts new caption lines at pauses in speech and at punctuation."
+  ],
+  "useCases": [
+    "You recorded a 60-second talking-head clip for TikTok and want captions that hold viewers who watch with the sound off.",
+    "You saw a creator's caption style you like and want your Reels to look the same.",
+    "You post YouTube Shorts every week and are tired of timing subtitles by hand in an editor.",
+    "Your captions cover a product at the bottom of the frame and need to move higher."
+  ],
+  "howItWorks": [
+    "Transcribes the video on your Mac with MLX Whisper and saves every word with its timing.",
+    "Picks a style preset, or reads your reference screenshot and writes a matching style file.",
+    "Generates an ASS subtitle file with word-by-word color changes and a soft drop shadow.",
+    "Renders a preview clip or still frame with FFmpeg so you can check size and placement.",
+    "Burns the captions into the final MP4 once you are happy with the look."
+  ],
+  "requirements": [
+    "A Mac with Apple Silicon, which MLX Whisper needs for transcription.",
+    "Python 3.10 or newer with the mlx-whisper, numpy and Pillow packages; the Whisper model downloads on first use.",
+    "FFmpeg with libass subtitle support, for example installed with Homebrew."
+  ],
+  "examplePrompts": [
+    "Add TikTok-style karaoke captions to this video.",
+    "Burn word-by-word highlighted subtitles into my Short, in yellow.",
+    "Match the caption style in this screenshot and apply it to my clip.",
+    "Make the captions bigger and move them up so they don't cover the bottom of the frame."
+  ],
+  "tags": ["captions", "subtitles", "tiktok", "short video"]
+}

@@ -1,0 +1,45 @@
+{
+  "tagline": "Calculates your Zi Wei Dou Shu birth chart with a script and explains its palaces, stars and ten-year periods in plain words, in Chinese.",
+  "overview": [
+    "A Chinese astrology skill for people curious about Zi Wei Dou Shu (紫微斗数, Purple Star Astrology), which maps a person's birth date and hour onto twelve palaces covering the self, career, wealth, marriage and other areas of life. It works in Chinese and acts as a reading companion: it can explain a term, check a chart you got from an app, cast a new one from scratch, focus on one topic, look at a ten-year period or a single year, or compare two people's charts.",
+    "The chart comes from a bundled Python script, not from the AI's memory. It places the life and body palaces, the five-element bureau, the fourteen main stars and the minor stars, the four transformations, the ten-year periods and, if you name a year, that year's overlay, then checks itself, for example that all fourteen main stars are present. Before running it, the skill asks a few questions at a time and states the choices that change the result, such as whether a birth after 11pm counts as the next day and how a leap-month birth is handled.",
+    "Readings follow a fixed order: overall character, the life palace and its linked palaces, star strength, the transformations, the six core palaces (life, career, wealth, spouse, travel and well-being), and only then any named chart patterns. Difficult signs are framed as challenges rather than fate, health questions come with advice to see a doctor, and it does not predict lifespan. If your birth hour is uncertain, it compares the candidate hours instead of pretending to be exact."
+  ],
+  "capabilities": [
+    "Casts a full chart with a Python script: palaces, main and minor stars, transformations, bureau and ten-year periods.",
+    "Adds the ten-year and yearly overlays for any year you ask about, with their own transformations.",
+    "Asks only the few questions that change the chart and states which conventions it used.",
+    "Checks a chart from another app or teacher against its own calculation and explains any differences.",
+    "Interprets the six core palaces first, then other palaces as your question requires.",
+    "Compares candidate charts when your birth hour is uncertain, and reads two charts for compatibility."
+  ],
+  "useCases": [
+    "You want to understand your own Zi Wei chart and what it suggests about your strengths and challenges.",
+    "You got a chart from an app and want it checked and the stars in your career palace explained.",
+    "You are wondering what the coming year looks like within your current ten-year period.",
+    "You only know you were born 'in the early morning' and want to see how the reading changes between two possible hours."
+  ],
+  "howItWorks": [
+    "Asks what you want to look at and whether you already have a chart, then your birth date, hour, sex and calendar type.",
+    "Confirms conventions such as late-night births and leap months, and notes any uncertainty.",
+    "Writes your details into an input file and runs its Python charting script, taking the chart exactly as calculated.",
+    "Shows a chart summary, then interprets it in a fixed order using its reference notes on stars, transformations and patterns.",
+    "Ends with your strengths, the main growth challenge, career and relationship suggestions, and a reminder that the chart is not fate."
+  ],
+  "requirements": [
+    "Python 3.10 or newer with the lunar_python package (the skill gives the pip install command)."
+  ],
+  "examplePrompts": [
+    "Read my Zi Wei Dou Shu chart. I was born on May 15, 1990 at 2:30pm, female.",
+    "Here is my chart from an app. What do the stars in my career palace mean?",
+    "What does 2027 look like for me in Zi Wei Dou Shu?",
+    "What does Tan Lang in the life palace mean?"
+  ],
+  "tags": [
+    "zi wei dou shu",
+    "astrology",
+    "chinese astrology",
+    "fortune telling",
+    "chinese"
+  ]
+}

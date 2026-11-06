@@ -1,0 +1,40 @@
+{
+  "tagline": "Interviews you and studies 3 to 5 of your writing samples to build a voice profile the AI reads before it drafts anything for you.",
+  "overview": [
+    "Voice Builder is a one-time setup step for anyone who wants an AI to write like them: LinkedIn creators, newsletter writers, founders, marketers and bloggers. You run it at the start of a project. It asks six short questions about who you are and who you write for, then asks for three to five pieces of writing to learn from, such as posts, newsletter issues, essays or emails. It is the foundation of Charlie Hills's Social Media Skills collection, and any later drafting request in the same project can read what it creates.",
+    "Instead of guessing your style from one example, it looks for patterns that repeat across all the samples: sentence length, paragraph rhythm, how you open and close, the hooks you use, tone, recurring phrases and calls to action. It also records what is missing, such as em dashes that appear in none of your samples or hook types you never use. Patterns found only through absence are marked provisional with sample counts, and rules you state yourself are kept separate from them. It will not invent patterns that are not in the samples.",
+    "You end up with two short files in your project folder: about-me.md, covering your role, audience, topic pillars, point of view, brand promise and off-limits subjects in under 300 words, and voice.md, the voice profile, in under 500 words. You can edit both at any time. It writes in British English unless your samples are clearly American. If you have no samples, it can load a starter set of Charlie Hills's LinkedIn posts, but that gives you his style, not yours."
+  ],
+  "capabilities": [
+    "Runs a six-question interview covering your role, audience, topics, point of view, brand promise and off-limits subjects.",
+    "Analyses 3 to 5 writing samples for sentence length, rhythm, hooks, openings, closings, tone and signature phrases.",
+    "Records absence signals, such as punctuation, hook types or phrasings that never appear in your samples.",
+    "Writes about-me.md and voice.md into your project folder so later drafting requests can read them.",
+    "Notes contradictions between samples in the profile instead of smoothing them over.",
+    "Updates the existing profile files in place when you ask for a refresh, keeping unrelated facts and rules.",
+    "Offers a starter sample set from the author if you have no writing of your own ready."
+  ],
+  "useCases": [
+    "You have started posting on LinkedIn with AI help and the drafts sound nothing like you.",
+    "You have a dozen newsletter issues and blog posts and want the AI to learn your style from them once, not in every chat.",
+    "You are setting up a new content project and want your audience, topics and no-go subjects written down where the AI will see them.",
+    "Your writing has changed over the past year and you want to refresh your voice profile with newer samples."
+  ],
+  "howItWorks": [
+    "Starts straight away with a first batch of four interview questions with suggested answers, then asks the remaining two.",
+    "Writes about-me.md from your answers, kept under 300 words.",
+    "Asks you to paste 3 to 5 writing samples, and asks for more if you give fewer than three.",
+    "Reads every sample and extracts the voice, structure, topic and absence patterns that repeat across them.",
+    "Writes voice.md, then tells you both files are ready and suggests next steps such as writing or scoring a post."
+  ],
+  "requirements": [
+    "A Codex or Claude project where the agent can save files, since the profile is stored as two files in the project folder"
+  ],
+  "examplePrompts": [
+    "Build my voice",
+    "I want Claude to sound like me. Here are four of my LinkedIn posts.",
+    "Train on my newsletter issues and set up my content system.",
+    "Learn my voice from these blog posts before we write anything."
+  ],
+  "tags": ["voice", "writing style", "linkedin", "personal brand", "onboarding"]
+}

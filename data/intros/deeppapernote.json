@@ -1,0 +1,43 @@
+{
+  "tagline": "Reads one research paper in depth and writes a structured note with formulas, key results, figures and limits, saved to Obsidian or a folder.",
+  "overview": [
+    "DeepPaperNote is a paper-reading assistant for students, researchers and engineers who want lasting notes rather than rewritten abstracts. Give it one paper as a title, DOI, link, arXiv ID, Zotero item or local PDF, and it produces one deep-reading note in English or Simplified Chinese. Notes are saved to your Obsidian vault (a note app built on plain Markdown files) or to the current workspace. It handles one paper at a time and shifts its emphasis for AI methods, benchmarks, clinical studies and humanities or social-science papers.",
+    "It follows a fixed pipeline of bundled Python scripts instead of summarising from memory. It looks for the paper in your local Zotero library first, then fetches the best PDF available, extracts the full text, figures and tables, and builds an evidence bundle. The agent then plans the note and writes it. The note covers the research problem, the task definition, the data, how the method works step by step, key results in tables, what the paper does not prove, and why it is worth keeping.",
+    "Each note starts with Obsidian properties such as tags and aliases, then a faithful rendering of the abstract, a contributions section and the key formulas. A figure is inserted only when the match is certain; otherwise a placeholder stays. Script checks and two review passes run before saving. If no usable PDF can be found, it stops and asks for one instead of writing a shallow note. It never overwrites an existing note without asking, and it writes for a technically fluent reader."
+  ],
+  "capabilities": [
+    "Finds the paper from a title, DOI, URL, arXiv ID, Zotero item or local PDF, checking your Zotero library first.",
+    "Extracts the full text, figures and tables from the PDF rather than working from the abstract alone.",
+    "Writes a note covering the problem, data, method flow, key numbers, limitations and reusable takeaways.",
+    "Puts main result comparisons into compact tables and writes key formulas in proper math notation.",
+    "Inserts a figure only when it is sure the image matches, otherwise keeps a labelled placeholder.",
+    "Writes in English or Simplified Chinese and checks that the two languages are not mixed in the prose.",
+    "Saves to your Obsidian vault or workspace, reusing an existing paper folder instead of creating a duplicate."
+  ],
+  "useCases": [
+    "You must present a dense machine learning paper at next week's lab meeting and want the method explained step by step.",
+    "You keep a research wiki in Obsidian and want each paper you read to become a linked, searchable page.",
+    "Your supervisor sent an arXiv link and you want the key results and limitations laid out before you read closely.",
+    "The paper is already in your Zotero library and you don't want to download or match it again."
+  ],
+  "howItWorks": [
+    "On first use, asks for your default note language and save location, Obsidian vault or workspace, and remembers them.",
+    "Identifies the paper, collects metadata from sources such as the publisher, arXiv, Semantic Scholar or OpenAlex, and gets the PDF.",
+    "Runs Python scripts that extract text, figures and tables, and checks your vault for an existing note on the same paper.",
+    "Builds an evidence bundle and a figure plan, then has the agent plan and write the note.",
+    "Runs automated checks plus a quality review and a readability review, revising until they pass.",
+    "Saves the note with any confirmed figures and reports the path, the check results and the figure counts."
+  ],
+  "requirements": [
+    "Python 3.10 or newer with the PyMuPDF package",
+    "Obsidian, if you want notes saved into a vault rather than the workspace",
+    "Optional: the Zotero desktop app to use your local library, and OCR tools for scanned PDFs"
+  ],
+  "examplePrompts": [
+    "Generate a deep-reading note for this paper: https://arxiv.org/abs/1706.03762",
+    "Turn this PDF into an Obsidian research note.",
+    "Write a detailed English note on the paper with this DOI, and save it to my vault.",
+    "Make a Simplified Chinese deep-reading note for the retrieval-augmented generation paper in my Zotero library."
+  ],
+  "tags": ["research papers", "obsidian", "note-taking", "academic", "zotero"]
+}

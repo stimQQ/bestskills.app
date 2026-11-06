@@ -1,0 +1,40 @@
+{
+  "tagline": "Turns one raw idea into a LinkedIn post in your own voice, with three hook options and a copy-ready draft that you post yourself.",
+  "overview": [
+    "Li Post is a LinkedIn writing assistant for founders, consultants, freelancers and anyone building a professional audience who has an idea but no post. You give it one rough thought, such as a result you got or a mistake you made, and it returns a finished text post that sounds like you. It is part of a free LinkedIn pack by Jake Schincariol and writes in English. It never publishes anything: you copy the text and post it yourself.",
+    "Before writing, it learns your voice from a short profile file, or asks for three of your past posts and builds that profile for you. It then runs your idea against 21 hook formulas, such as Time Anchor, Mistake Confession and Contrarian Take, and offers three different opening lines with a recommendation. The draft follows a fixed shape: a first line that survives the mobile cut-off, short paragraphs, one turn and one specific closing question. Rules ban engagement bait, links in the body, more than three hashtags and invented numbers.",
+    "You end up with three hook options, one full draft of roughly 900 to 1,300 characters, and a short receipt showing the hook used and the length. If you reply yes, the post is logged to a local file so you build a history. The final cleanup pass, which strips AI-sounding words and invisible characters, relies on a companion humanizer from the same pack. When a number is missing, the draft keeps a {{your number}} placeholder instead of guessing."
+  ],
+  "capabilities": [
+    "Builds a voice profile from three of your past posts and writes every draft to match it.",
+    "Picks three different hooks from 21 formulas and says which one it would post and why.",
+    "Drafts a 900 to 1,300 character post shaped for mobile: hook, payoff, short paragraphs, turn and close.",
+    "Asks one batched question when an idea is too thin, instead of padding it with filler.",
+    "Leaves placeholders for missing numbers and never invents clients, metrics or revenue under your name.",
+    "Keeps links out of the post body and tells you to put them in the first comment.",
+    "Logs each approved post with its date, hook and first line in a local history file."
+  ],
+  "useCases": [
+    "You built an internal tool that cut proposal time from five hours to twenty minutes and want to post about it this week.",
+    "You have a strong opinion about hiring, but every draft you write sounds like generic LinkedIn advice.",
+    "You want three different opening lines for the same story so you can choose the one that fits your audience.",
+    "People tell you your posts sound like AI, and you want them to sound like you again."
+  ],
+  "howItWorks": [
+    "Reads your saved voice profile, or asks for three of your own posts and writes the profile for you.",
+    "If the idea is vague, asks once what happened, to whom, and what it cost or returned.",
+    "Checks the idea against the 21 hook formulas that ship with the skill and shows three numbered options with a pick.",
+    "Writes the full post on the strongest hook, then passes it through the companion humanizer to strip AI tells.",
+    "Prints a copy-ready block with the hook, length and human score, and waits for your yes before logging it."
+  ],
+  "requirements": [
+    "The companion li-human humanizer from the same LinkedIn pack for the cleanup pass, which runs two Python 3 scripts"
+  ],
+  "examplePrompts": [
+    "Turn this into a LinkedIn post: we cut our proposal time from 5 hours to 20 minutes.",
+    "Give me three hook options for a post about the client I lost last month.",
+    "Write my LinkedIn voice profile from these three past posts.",
+    "Draft a LinkedIn post about why I stopped posting every day."
+  ],
+  "tags": ["linkedin", "social posts", "hooks", "personal branding", "copywriting"]
+}

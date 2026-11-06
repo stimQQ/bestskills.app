@@ -1,0 +1,45 @@
+{
+  "tagline": "Builds and maintains a personal knowledge base from articles, PDFs and links, turning each source into linked wiki pages you can query later.",
+  "overview": [
+    "LLM Wiki turns scattered reading into a personal wiki that keeps growing. It is based on Andrej Karpathy's llm-wiki idea and is aimed mainly at Chinese-speaking learners, researchers and note-takers, with instructions in Chinese and support for WeChat articles, Zhihu and Xiaohongshu alongside web pages, X, YouTube, PDFs and local files. You can choose Chinese or English for the wiki itself. Everything is stored as plain Markdown files on your computer, which you can browse in Obsidian or any text editor.",
+    "Instead of rereading your files every time you ask a question, the agent digests each source once and files it: a summary page, pages for key people, concepts and tools, topic pages, an index and a log, all joined with two-way links. Each extracted fact is tagged as taken from the source, inferred, ambiguous or unverified. A purpose page keeps the wiki pointed at your research goal, a cache skips sources that have not changed, and scripts check for broken links and orphan pages.",
+    "Over time you can ask questions and get answers that cite your own pages, generate deep-dive reports, comparison tables or timelines, and open an interactive offline knowledge graph in your browser. Before digesting a source it asks you to confirm it contains no phone numbers, ID numbers, passwords or API keys, because it does not filter them. Automatic extraction from web pages, WeChat, X, YouTube and Zhihu needs optional add-ons, and Xiaohongshu posts must be pasted in by hand."
+  ],
+  "capabilities": [
+    "Creates a ready-made wiki folder with a research purpose page, index, log and templates in one step.",
+    "Digests a link, file or pasted text into a summary, entity pages and topic pages with two-way links.",
+    "Processes a whole folder of PDF, Markdown, text and HTML files, pausing every five files to check in.",
+    "Answers questions from your wiki with page citations and can save good answers back as new pages.",
+    "Writes deep-dive reports, comparison tables or timelines that combine many sources.",
+    "Builds a searchable, offline interactive knowledge graph as a single HTML file.",
+    "Runs health checks for broken links, orphan pages, missing index entries and contradictions."
+  ],
+  "useCases": [
+    "You read dozens of WeChat articles and papers about AI agents each month and forget most of them.",
+    "You are researching competitors and want every article you find filed and linked by company and topic.",
+    "You have a folder of 40 PDFs from a course and want a connected set of study notes.",
+    "You had a useful conversation with the AI and want its key insights and decisions saved into your notes.",
+    "You want a timeline of how a technology developed, built from everything you have collected."
+  ],
+  "howItWorks": [
+    "Asks for a topic, language and save location, then sets up the wiki folder with a shell script.",
+    "For each new source, asks you to confirm it holds no sensitive personal data, then saves the original.",
+    "Extracts text from links with optional add-on tools, or reads local files and pasted text directly.",
+    "Analyses the source in two steps, checks the analysis with a validation script, then writes or updates wiki pages.",
+    "On request, answers questions, writes reports, and builds the knowledge graph using Node.js and jq.",
+    "Runs a lint script for broken links and orphan pages, then reviews contradictions and suggests fixes."
+  ],
+  "requirements": [
+    "An agent that can run shell commands and edit local files, such as Claude Code, Codex, OpenClaw or Hermes",
+    "jq and Node.js for building the knowledge graph and coverage checks",
+    "Optional add-on extractors for web pages, X, WeChat, YouTube and Zhihu, which need uv and bun or npm, plus Chrome for pages that require a login",
+    "Optional: Obsidian for browsing the wiki"
+  ],
+  "examplePrompts": [
+    "Help me set up a knowledge base for my AI learning notes.",
+    "Add this WeChat article to my knowledge base.",
+    "What does my wiki say about AI agents?",
+    "Draw a knowledge graph of my wiki."
+  ],
+  "tags": ["knowledge base", "note-taking", "obsidian", "research", "chinese"]
+}

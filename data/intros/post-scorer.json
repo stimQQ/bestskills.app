@@ -1,0 +1,41 @@
+{
+  "tagline": "Scores a LinkedIn draft on five criteria against what your own best posts did, then gives specific fixes before you publish.",
+  "overview": [
+    "Post Scorer reviews a LinkedIn post before you publish it. It is for creators, founders and marketers who post regularly and want honest feedback grounded in their own results rather than generic advice. It comes from Charlie Hills's Social Media Skills collection and was designed both for live scoring on a big screen at events and for everyday review. If your project has a voice profile (voice.md and about-me.md), it also checks whether the draft sounds like you.",
+    "The difference is the data. With an export of your past posts and their engagement counts, or a paid Apify scrape of up to 100 of your posts, it ranks every post by reactions plus three times comments and studies your top and bottom 10 percent: hook types, length, format, calls to action, topics and sentence rhythm. Your draft is then scored from 1 to 10 on hook strength, voice match, value density, structure and format, and publish readiness. Each finding is labelled as based on your history or as editorial judgement.",
+    "You get a compact scorecard with a one-line verdict, a comparison with your top posts and up to three fixes, plus an offer to rewrite the weakest part. Without any data it still gives an editorial-only review and says so plainly, and without a voice profile it scores out of 40 instead of 50. It states that a high score does not predict reach, never fills gaps with invented numbers, and collects post text and counts only, never comments."
+  ],
+  "capabilities": [
+    "Scores a LinkedIn draft from 1 to 10 on hook strength, voice match, value density, structure and format, and publish readiness.",
+    "Finds the hook types, lengths, formats, calls to action and topics behind your top 10 percent of posts.",
+    "Checks the draft's voice against your voice.md, including phrasings your profile says you never use.",
+    "Gives up to three fixes, each backed by your own data or clearly labelled editorial.",
+    "Falls back to an editorial-only review when no performance data is available, and says so on the scorecard.",
+    "Rewrites the weakest section using patterns from your top posts if you ask."
+  ],
+  "useCases": [
+    "You have a LinkedIn draft ready for tomorrow morning and want to know if the hook is weaker than your usual best performers.",
+    "You are speaking at an event and want to score posts live on a big screen.",
+    "Your last few posts flopped and you want to see what your top posts had in common.",
+    "You exported your LinkedIn post history and want feedback based on it rather than on general best practice."
+  ],
+  "howItWorks": [
+    "Asks you to paste the post, unless you already did.",
+    "Reads your voice files if present, then looks for an export or saved post data in the project and checks whose it is and when it was collected.",
+    "If there is no data, offers three routes: upload an export, run an Apify scrape after confirming the account and cost, or take an editorial-only review.",
+    "Ranks your past posts by engagement and extracts the patterns of the top and bottom 10 percent.",
+    "Scores the draft on five criteria and prints a scorecard with a verdict, a top-post comparison and fixes, then offers a rewrite."
+  ],
+  "requirements": [
+    "Optional: an export of your own LinkedIn posts with reaction and comment counts, for data-based scoring",
+    "Optional: an Apify account (a paid web-scraping service) connected to your agent, to fetch your post history automatically",
+    "Optional: voice.md and about-me.md in your project, for the voice match score"
+  ],
+  "examplePrompts": [
+    "Score my post",
+    "Rate this LinkedIn post before I publish it.",
+    "Here's my post export. Review this draft against my top performers.",
+    "How good is this post? Be honest."
+  ],
+  "tags": ["linkedin", "post review", "analytics", "feedback"]
+}

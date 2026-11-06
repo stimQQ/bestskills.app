@@ -1,0 +1,38 @@
+{
+  "tagline": "Creates very simple, cute, rounded mascot characters on a solid-color square that stay recognizable even at tiny icon sizes.",
+  "overview": [
+    "IP as Logo is for founders, designers and makers who want a mascot character (an IP, in Chinese marketing terms) that can double as a logo. It produces extremely simplified, lovable characters, usually familiar animals, built from a few big rounded shapes and peeking in from the lower-left corner of a square with one solid background color. The goal is a symbol that still reads at 32 by 32 pixels, not a detailed illustration.",
+    "The skill brings a strict style recipe and a fixed process. If you are working in a product folder, it reads the README, docs or landing-page copy; otherwise it asks one round of questions. It then proposes three directions, each tied to a product trait, and offers to make six candidates. Every image follows hard limits: four to seven basic shapes, one defining feature, exactly two character colors plus one gently muted background, no sharp tips or thin lines, and a prompt that never tells the image model it is making a logo.",
+    "You get six separate full-resolution square images, labelled A1 to C2, with the prompt and colors used for each. They are delivered exactly as generated, with no filtering, ranking or automatic retries, so expect some misses and ask for another round when needed. It does not make SVG or other vector files; the results are ordinary images from an image model."
+  ],
+  "capabilities": [
+    "Proposes three mascot directions linked to your product, using its README, docs or landing-page copy when available.",
+    "Generates six independent square candidates: two per direction, or six variants of a single direction.",
+    "Keeps each character to four to seven rounded shapes and one defining feature.",
+    "Uses exactly two character colors and one solid, slightly muted background unless you ask otherwise.",
+    "Adapts its prompt to the image model, using a separate negative-prompt field when the model has one.",
+    "Reports the label, direction, file path, prompt, colors and size of every result."
+  ],
+  "useCases": [
+    "You are launching a note-taking app and want a friendly animal mascot that also works as the app icon.",
+    "You already know you want a ghost character and need three different takes on it to compare.",
+    "Your brand has fixed background colors and you want mascots designed to sit on them.",
+    "You need a cute, simple character for a community avatar or newsletter header."
+  ],
+  "howItWorks": [
+    "The agent looks for a subject in your request and, if you are in a product folder, reads its README, docs and design tokens.",
+    "If it still lacks context, it asks one combined question about what the product does, who it serves and how it should feel.",
+    "It proposes three one-line directions and waits for your go-ahead on six images.",
+    "It checks which image model is available, such as GPT Image 2 or Nano Banana Pro, and fills in its prompt template.",
+    "It generates each image separately, in parallel when helpers are available, and presents all six together."
+  ],
+  "requirements": [
+    "Access to a top image model in your agent, either built in or through your own API key: GPT Image 2 preferred, or Seedance 5.0 Pro, Nano Banana Pro or Nano Banana 2 (Google Gemini image models)"
+  ],
+  "examplePrompts": [
+    "Create a very simple, cute rounded ghost mascot on a solid deep navy background.",
+    "Design an IP mascot for this product and show me three directions first.",
+    "Make six cute animal mascot candidates for my coffee brand."
+  ],
+  "tags": ["mascot", "logo", "character-design", "branding", "image-generation"]
+}

@@ -1,0 +1,40 @@
+{
+  "tagline": "Reads a biology or biomedical paper figure by figure and shows how strong its evidence really is: controls, causality, rescue and limits.",
+  "overview": [
+    "Audit Biomedical Paper Evidence is a critical reading guide for life-science students, researchers and journal club presenters who want to know whether a paper's conclusions are actually supported. Its instructions and report template are written in Chinese. You provide the paper itself, as a PDF, text, abstract, figure, caption or screenshot. It comes from Wisp Science, an open-source research workbench, and works only on material you supply: a title or DOI alone is not enough.",
+    "It follows a fixed checking framework instead of writing a general summary. It sorts each experiment into screening, targeted validation, phenotype confirmation or mechanism, and will not treat a screening hit as proof of mechanism. For every panel it identifies the variables, groups, controls and readouts, then rates each arrow in the proposed mechanism as correlation, direction, necessity, sufficiency or rescue support. It also checks whether rescue experiments restore the core phenotype, and what methods like Western blot, Co-IP and imaging can and cannot prove.",
+    "The result is a nine-part report: the core question and claim, the material reviewed, panel-by-panel analysis, the mechanism chain, a causality and rescue audit, a method matrix, alternative explanations and missing controls, next questions, and a clear split between the paper's evidence and the analyst's inferences. It will not give medical advice, clinical decisions or step-by-step lab protocols, and when it cannot see an image it says its judgment rests on text only."
+  ],
+  "capabilities": [
+    "Identifies the paper's central scientific question and the authors' main claim in one sentence each.",
+    "Explains each figure panel's variables, groups, controls, readouts and what is directly observed.",
+    "Rates each link in a mechanism as correlation, directional, necessary, sufficient or rescue-supported.",
+    "Audits rescue experiments for direction, level, controls and whether the core phenotype really recovers.",
+    "Builds a method matrix showing what Western blot, Co-IP, pulldown, imaging and animal work can and cannot show.",
+    "Lists alternative explanations, missing controls and limits on generalizing from cell or animal models.",
+    "Separates evidence in the paper from inference, and marks judgments based only on text when images are unreadable."
+  ],
+  "useCases": [
+    "You are presenting a high-profile paper at journal club and want to know which mechanism claims are weaker than the abstract suggests.",
+    "A figure shows that knocking down a gene changes a marker, and you want to know whether that proves causality.",
+    "You are reviewing a manuscript and need a structured list of missing controls and alternative explanations.",
+    "You have a screenshot of Figure 4 and its caption and want each panel explained in plain terms."
+  ],
+  "howItWorks": [
+    "Checks that you supplied readable paper material and that the request is about evidence, not medical or lab-protocol advice.",
+    "Lists exactly what it can see, which figures and panels are covered, and what it cannot judge.",
+    "States the core question, then walks through each panel's design, controls, readouts and the authors' interpretation.",
+    "Links the panels into an evidence chain and audits causality, rescue experiments and method limits using its reference framework.",
+    "Returns the nine-part report with missing controls, alternative explanations and the smallest next questions worth testing."
+  ],
+  "requirements": [
+    "An AI model that can view images if you want the figures themselves analyzed; with text alone it reasons only from captions and body text."
+  ],
+  "examplePrompts": [
+    "Audit the evidence in this paper. Does Figure 3 really prove the mechanism?",
+    "Explain each panel of this figure, including the controls.",
+    "Is the rescue experiment in Figure 5 convincing?",
+    "What controls are missing from this study, and what alternative explanations remain?"
+  ],
+  "tags": ["research papers", "biomedical", "critical reading", "journal club", "science"]
+}

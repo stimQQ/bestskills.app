@@ -1,0 +1,40 @@
+{
+  "tagline": "Pulls the latest stories from Hacker News, GitHub, Weibo, BBC, AI newsletters and more, then writes a news briefing in Chinese with analysis.",
+  "overview": [
+    "News Aggregator Skill is a daily news briefing tool for people who want one place to scan technology, AI, finance and world news. It collects items from more than 40 sources, including Hacker News, GitHub Trending, Product Hunt, Hugging Face papers, 36Kr, WallStreetCN, Weibo trending topics, BBC, The Guardian, Al Jazeera, AI newsletters, podcasts and essayists such as Paul Graham. All reports are written in Simplified Chinese, so it suits readers who are comfortable in Chinese.",
+    "Instead of relying on the AI's memory, a Python script fetches real items from the sources you choose, optionally filtered by keyword, and can download full article text for deeper analysis. The agent then formats every item with a translated title, source, time, popularity, a one-line summary and an insight on background and impact, following source-specific rules: Hacker News keeps its discussion link, Weibo keeps exact heat numbers, and international news is limited to the last 24 hours. Preset profiles produce general, finance, tech, social or AI morning briefings, and you can add your own RSS feeds.",
+    "Each report is saved as a Markdown file in a dated folder and shown to you in full. The rules forbid inventing stories: everything comes from the fetched data, missing times are marked as unknown, and items pulled in from a wider time window are flagged. Saying the Chinese phrase 如意如意 opens a numbered menu of sources. A few sources need a headless browser, and Reuters is fetched through Google News rather than an official feed."
+  ],
+  "capabilities": [
+    "Fetches current items from 44+ sources across tech, AI research, finance, Chinese social media and international news.",
+    "Filters by keyword, expanding broad terms such as AI into related terms like LLM, GPT and Agent.",
+    "Downloads full article text for richer analysis when you ask for a deep dive.",
+    "Writes each item in Chinese with title, source, time, popularity, summary and an insight.",
+    "Runs preset morning briefings for general, finance, tech, social, AI and reading-list topics.",
+    "Adds your own RSS and Atom subscriptions through an OPML file exported from a feed reader."
+  ],
+  "useCases": [
+    "Every morning you want a ten-minute Chinese summary of what is trending on Hacker News, GitHub and Product Hunt.",
+    "You follow AI and want this week's notable Hugging Face papers and newsletter highlights in one report.",
+    "You track Chinese markets and want WallStreetCN and 36Kr headlines with short analysis before work.",
+    "You want the last 24 hours of world news from BBC, The Guardian and Al Jazeera summarized in Chinese."
+  ],
+  "howItWorks": [
+    "Works out which sources and keywords you want, or shows a numbered menu when you ask.",
+    "Runs its Python fetch script, which pulls items from the sources' sites and feeds, using a headless Chrome browser for a few.",
+    "Reads the results and writes every item into one report template in Simplified Chinese.",
+    "Applies source-specific rules, uses only fetched data, and marks supplementary or undated items.",
+    "Saves the report as Markdown in a dated reports folder and shows it to you."
+  ],
+  "requirements": [
+    "Python 3.8 or newer with the requests and beautifulsoup4 packages",
+    "Playwright with its Chromium browser, needed for Hugging Face Papers and Ben's Bites"
+  ],
+  "examplePrompts": [
+    "Give me today's tech news from Hacker News and GitHub.",
+    "Run the AI daily briefing.",
+    "What has happened in international news in the last 24 hours?",
+    "Scan all sources for news about AI agents, with deep analysis."
+  ],
+  "tags": ["news", "daily briefing", "ai news", "rss", "chinese"]
+}

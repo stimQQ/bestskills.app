@@ -1,0 +1,42 @@
+{
+  "tagline": "Plans a deck with you, shows preview images of several visual styles, then generates each slide as an image and packs them into a PPTX.",
+  "overview": [
+    "A presentation workflow for people who have a topic or rough notes and want a polished deck, such as a thesis defence, a project report, a pitch, a product introduction or a training session. It treats you as the client and the AI as the design agency. After a light intake about purpose, audience, length, materials and identity anchors such as your school, company or lab, it gives a short judgment of the deck and waits for your confirmation. It was written by a Chinese author, and its checkpoint names and some fixed questions are in Chinese.",
+    "Its main difference is that you choose a look from real pictures, not descriptions. It first builds a content report so previews carry real content, asks three quick style questions (bright or dark, professional or stylized, how many directions), and generates a cover, contents page and body page for each direction in a preview web page. After you pick, it notes what you actually liked, writes a design spec, a page-by-page blueprint and a rules file, then generates each slide as a full image. Edits are made by regenerating images, not by pasting text on top.",
+    "You review slides in a local web page, mark areas to change and paste the feedback back, and only after approval does it export the PPTX. Because each slide is one picture, text and shapes are usually not editable in PowerPoint; the author describes the result as a high-fidelity visual deck. It needs an image-generation tool in your agent, with GPT Image 2 as the author's default, and the instructions acknowledge that image models have limits when rendering text."
+  ],
+  "capabilities": [
+    "Clarifies purpose, audience, length and materials in a light intake and confirms a baseline judgment before any design work.",
+    "Writes a content report first when your material is thin, so previews show real content instead of placeholders.",
+    "Generates cover, contents and body-page previews for several style directions, shown side by side in a local web page.",
+    "Refines a direction you like instead of forcing a final choice, then records which elements to keep.",
+    "Writes a design spec, a slide-by-slide blueprint and a rules file before generating the full deck.",
+    "Can make several candidate images per slide for you to choose from on a selection page.",
+    "Collects marked-up review feedback, regenerates the affected slides, and exports the PPTX only after you approve."
+  ],
+  "useCases": [
+    "You have a thesis defence in two weeks and only an outline and a few charts.",
+    "You need a product introduction deck for clients and want to see a few visual directions before committing.",
+    "Your team report needs to look more designed than the company template allows.",
+    "You have a written report and want it turned into a presentation that looks consistent from cover to last page."
+  ],
+  "howItWorks": [
+    "Asks a few light questions, gives a baseline judgment of the deck and waits for you to confirm the requirements.",
+    "Builds a content report, asks three style questions, and generates preview images for each direction in a bundled preview page.",
+    "After you confirm a style, writes the design spec, slide blueprint and rules file, and asks for a go-ahead before generating.",
+    "Asks whether you want one image or several candidates per slide, then generates the slides with your agent's image tool.",
+    "Opens a review page where you mark changes, draws your marks onto the images with a small Python script, regenerates, and exports the PPTX once you approve."
+  ],
+  "requirements": [
+    "An image-generation tool your agent can call, such as GPT Image 2 through a built-in tool, an MCP server or another skill (usually a paid service)",
+    "Python 3 with the Pillow package, for drawing review marks onto slide images",
+    "A web browser to open the preview, candidate and review pages"
+  ],
+  "examplePrompts": [
+    "Help me make a PPT for my master's thesis defence on urban heat islands.",
+    "Turn this project report into a 12-slide presentation for my manager.",
+    "Make a product introduction deck for our smart water bottle, and show me a few styles first.",
+    "I only have a topic, the future of remote work. Help me build a 15-minute presentation."
+  ],
+  "tags": ["slides", "powerpoint", "presentations", "image generation", "design"]
+}

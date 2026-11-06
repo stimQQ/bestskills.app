@@ -1,0 +1,37 @@
+{
+  "tagline": "Decides where each color goes on your poster, web page, slide or package, how much space it gets, and what it must never do.",
+  "overview": [
+    "Palette Applier is for designers, marketers and content makers who already have a color palette, usually built from Chinese traditional colors, but find it falls apart once it meets a real layout. It covers posters, social covers, web and landing pages, app screens, cards, presentation slides, editorial pages and packaging. You give it your colors plus a screenshot, a layout description or the surface you are designing for, and it tells you where each color belongs.",
+    "It works from how a reader's eye moves, not from which color is prettiest. It reads the surface first: for a poster, the first glance, title and details; for an app, the background, text, buttons and states; for packaging, the front panel, variant and legal text. Each color gets a job (large quiet background, content, action, rhythm or small detail), and the strongest contrast goes to the most important message. It then sets area shares, roughly 50 to 75 percent background, 15 to 35 percent structure and content, 3 to 10 percent accent and under 3 percent detail.",
+    "You get a diagnosis of what the layout needs from color, a role map with color names, HEX codes, components and ratios, the expected reading order, placement rules for that surface, and three concrete mistakes to avoid. It does not add new colors unless something is truly broken, and explains any replacement. If your palette is missing a role the layout needs, it says so first. Outside HEX codes are mapped to the nearest color in its bundled list of 742 Chinese traditional colors."
+  ],
+  "capabilities": [
+    "Assigns each color a job, such as background, content, action, rhythm or detail, tied to specific components.",
+    "Sets area ratios so accents stay small and backgrounds stay calm.",
+    "Writes placement rules specific to posters, web pages, app screens, slides, editorial pages or packaging.",
+    "Diagnoses the color hierarchy of an existing screenshot or layout before suggesting changes.",
+    "Lists three concrete misuse cases that would break the design.",
+    "Maps outside HEX codes to the nearest of 742 named Chinese traditional colors."
+  ],
+  "useCases": [
+    "Your five-color palette looked great as swatches, but on the landing page the button, title and decoration all fight for attention.",
+    "You are reusing a poster palette for a slide deck and need placement rules that suit slides.",
+    "You are designing tea packaging and need to decide which color goes on the front panel, the variant label and the seal.",
+    "You have a screenshot of your app and want to know why nothing on it stands out."
+  ],
+  "howItWorks": [
+    "Identifies the surface and how the eye should move through it, from first glance to small details.",
+    "Converts your colors into roles: background fields, content, actions, rhythm elements and details.",
+    "Gives the strongest contrast to the most important message and assigns each role a share of the area.",
+    "Adds placement rules for that specific surface and checks whether your palette is missing a role.",
+    "Returns a role map, reading path, placement rules and a short misuse checklist."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Here is my palette. Where should each color go on this event poster?",
+    "Apply these traditional colors to a mobile app screen: background, text, buttons and selected states.",
+    "My landing page looks messy with these colors. Here is a screenshot, what is wrong?",
+    "How should I use this palette across a 12-slide presentation?"
+  ],
+  "tags": ["color", "layout", "chinese traditional colors", "design", "posters"]
+}

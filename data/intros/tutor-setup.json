@@ -1,0 +1,42 @@
+{
+  "tagline": "Turns your PDFs, notes and web pages into an Obsidian study vault with linked concept notes, cheat sheets and practice questions.",
+  "overview": [
+    "Tutor Setup builds a study vault for Obsidian, the note-taking app that links Markdown notes to each other. Point it at a folder of PDFs, text files, Markdown, saved web pages or e-books, or give it a web link, and it turns the material into organised concept notes and practice questions. It suits students preparing for exams or certifications and anyone learning from a stack of documents. A second mode maps a software project for new developers instead.",
+    "It works through fixed phases. It reads every source and checks the real contents of each file instead of trusting file names, then lists every topic so nothing is skipped, even topics mentioned only briefly. It creates a dashboard with a topic map, a quick-reference sheet and an exam-traps page, then concept notes with comparison tables, simple diagrams and tips. Every topic folder gets at least eight practice questions with answers hidden in folding blocks, and everything is cross-linked.",
+    "You end up with a StudyVault folder of interlinked Markdown notes to open in Obsidian. Notes follow the language of your sources, though a few template labels are in Korean, the author's language, unless the agent translates them. It only reads files inside the folder you start it in, so copy your materials there first. In a software project it builds architecture notes, module notes and onboarding exercises instead."
+  ],
+  "capabilities": [
+    "Scans the current folder for PDF, text, Markdown, HTML and EPUB files, or reads a web page you give it.",
+    "Checks each file's real contents and maps topics to source pages instead of guessing from file names.",
+    "Writes concept notes with comparison tables, simple text diagrams, tips and warnings.",
+    "Adds at least eight practice questions per topic, with answers hidden until you open them.",
+    "Builds a dashboard with a topic map, quick-reference sheet, exam traps and weak areas.",
+    "Links every note to related notes with Obsidian wiki-links and a consistent tag system.",
+    "In a code project, creates an onboarding vault with architecture notes, module notes and exercises."
+  ],
+  "useCases": [
+    "You have six PDF chapters for a certification exam and want structured notes and practice questions before test day.",
+    "Your lecture slides and readings are scattered across files and you want one linked set of notes in Obsidian.",
+    "You want a quick-reference sheet and a list of common exam traps from a textbook.",
+    "You joined a team with a large codebase and want a guided onboarding vault to learn it."
+  ],
+  "howItWorks": [
+    "It looks for software project files to choose document or codebase mode, and asks you to confirm.",
+    "It converts PDFs to text with pdftotext, reads the other files and shows you which topics each file covers.",
+    "It builds a full topic list, sets up tags and creates numbered folders inside a StudyVault folder.",
+    "It writes the dashboard, concept notes and practice questions, and cross-links them all.",
+    "It reviews the vault against a quality checklist and fixes anything that fails."
+  ],
+  "requirements": [
+    "Obsidian, to open and use the finished vault.",
+    "pdftotext, part of Poppler, for PDF sources; for example brew install poppler on a Mac.",
+    "Built for Claude Code, where you start it with /tutor-setup."
+  ],
+  "examplePrompts": [
+    "Turn the PDFs in this folder into an Obsidian study vault with practice questions.",
+    "Make study notes and an exam traps page from my textbook chapters.",
+    "Build a study vault from this online tutorial page.",
+    "Generate an onboarding vault for this codebase so new developers can learn it."
+  ],
+  "tags": ["study notes", "obsidian", "exam prep", "students", "learning"]
+}

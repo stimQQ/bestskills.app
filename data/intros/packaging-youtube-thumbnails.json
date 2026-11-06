@@ -1,0 +1,48 @@
+{
+  "tagline": "Writes YouTube titles and thumbnail concepts that fit your channel's look, renders variants for A/B tests and learns from your Studio results.",
+  "overview": [
+    "For YouTube creators and their editors who want each new video's title and thumbnail to be on-brand and also clearly different from what they have tried before. You give it the new video's transcript, recording, notes or brief. The first time, it studies about 20 recent long-form thumbnails from your channel and saves a channel profile with your colours, subject, typography, layout rules and things to avoid, then reuses that profile for every later video.",
+    "It packages each video as distinct promises to test rather than cosmetic variations: by default three packages, built on a verdict or contrarian tension, on proof or an outcome, and on practical usefulness. Each gets an exact title, zero to four words of thumbnail text, a composition, a list of visual elements, its hook logic, a risk and a score. It turns words like wins, easier or versus into size and position, checks that product logos are the real ones, and limits each thumbnail to three main visual groups so it reads on a phone.",
+    "Rendered thumbnails are checked at full and feed size, and a Python script tests safe margins, the timestamp corner and, after precise edits, that nothing outside the edit area changed. You get a review board grouped by title, versioned files and, on request, a ZIP handoff for your editor. Shared YouTube Studio numbers are stored locally, and a lesson is adopted only after three comparable videos. Without an image generator it delivers written briefs only, and it never changes a live video without your approval."
+  ],
+  "capabilities": [
+    "Builds a saved channel profile from about 20 recent thumbnails, then reuses it instead of re-auditing every time.",
+    "Writes title and thumbnail packages that test genuinely different promises, scores them and recommends one.",
+    "Turns relationships like winner, easier or versus into visual size and position, then checks the image cannot be misread.",
+    "Verifies product and app logos against official files before they appear in a thumbnail.",
+    "Checks renders for safe margins, the timestamp corner and phone-size readability with a bundled Python script.",
+    "Makes surgical edits to one area of a thumbnail and confirms the rest stayed unchanged.",
+    "Logs YouTube Studio results locally and proposes lessons only after repeated comparable evidence."
+  ],
+  "useCases": [
+    "You just recorded a tool roundup video and need three title and thumbnail options to A/B test.",
+    "Your recent thumbnails all look the same, and you want new concepts that still feel like your channel.",
+    "Your editor needs a clean handoff folder with final thumbnails, brand files and title pairings.",
+    "A video underperformed and you want to compare its 72-hour numbers with similar uploads."
+  ],
+  "howItWorks": [
+    "It looks for your saved channel profile; if there is none, it studies your recent thumbnails and creates one.",
+    "It reads the transcript or notes and pulls out the viewer, the main claim, the proof, the stakes and any caveats.",
+    "It drafts the requested packages in distinct lanes, applies its simplicity and clarity rules, and scores each one.",
+    "It renders variants with an image generator, saves each as a new version and runs its Python safety checks.",
+    "It shows the variants side by side for your feedback, revises them, and builds the editor handoff when asked."
+  ],
+  "requirements": [
+    "An image generation tool your agent can call; it is built around the image generator in Codex and otherwise returns written briefs.",
+    "Python 3 with the Pillow library, for the thumbnail checks.",
+    "A YouTube channel with existing thumbnails or approved brand examples, and optionally your YouTube Studio metrics."
+  ],
+  "examplePrompts": [
+    "Here's my transcript, create three title and thumbnail packages for this video",
+    "Build a channel profile from my YouTube channel before we start",
+    "Make the logo in variant B bigger but keep everything else the same",
+    "Here are my 72-hour Studio numbers, what did we learn from this thumbnail?"
+  ],
+  "tags": [
+    "youtube",
+    "thumbnails",
+    "titles",
+    "a/b testing",
+    "creators"
+  ]
+}

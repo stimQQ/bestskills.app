@@ -1,0 +1,45 @@
+{
+  "tagline": "Diagnoses and rewrites screen and stage dialogue so every line carries subtext, sounds like one specific character and stops explaining the plot.",
+  "overview": [
+    "A dialogue coach for screenwriters and playwrights working on film, TV or stage scripts. It gathers the dialogue teaching of Robert McKee's book Dialogue, Richard Walter, Neill Hicks, Lajos Egri, Blake Snyder and the Chinese drama theorist Lu Jun, plus the conventions of screwball comedy. The guidance itself is written in Chinese, because many of its sources are Chinese originals or translations, but it answers in whatever language you ask in and keeps craft terms tied to their original names.",
+    "Instead of polishing lines for sound, it treats every line as an action: what the character wants, which tactic the words carry out, and what stays unsaid. It checks scenes against named flaws such as on-the-nose lines, characters telling each other what both already know, repeated beats, stiff two-person exchanges and weak final words in a speech. It applies tests like covering the character names to see whether each voice is still recognisable, and it plans a scene beat by beat before rewriting it.",
+    "You get a diagnosis of what is wrong with a scene and a rewrite that turns exposition into ammunition, adds subtext or silence, and gives each speaker their own vocabulary. Seven worked scene analyses, from The Sopranos, Frasier, A Raisin in the Sun, The Great Gatsby and Lost in Translation among others, serve as models. It is a craft guide rather than a script formatter, it often traces bad dialogue back to weak story or character design, and it does not cover lyrics for Chinese opera."
+  ],
+  "capabilities": [
+    "Rewrites on-the-nose or expository lines so information comes out through conflict, as a weapon, or held back as a secret.",
+    "Gives each character distinct vocabulary, grammar and rhythm, then checks them with the cover-the-names test.",
+    "Turns a stiff two-person exchange into a three-way one by adding a third person or object for the conflict.",
+    "Breaks a scene into action and reaction beats to find repeated beats and turning points that land too early or late.",
+    "Runs a 13-point checklist covering filler words, parentheticals, exclamation marks, long speeches and characters who agree too much.",
+    "Writes comedy exchanges using clarity, exaggeration, timing and incongruity, including fast screwball-style banter.",
+    "Suggests where a silence, a gesture or a look can replace lines entirely."
+  ],
+  "useCases": [
+    "Your table read went flat because every character sounds like you, and you want each voice to be recognisable on the page.",
+    "Your opening pages are full of characters explaining backstory to each other and a reader called it clunky.",
+    "A key confrontation repeats the same plea three times and you cannot see why the scene drags.",
+    "You are writing a romantic comedy and want the leads' banter to be quicker and sharper.",
+    "You are writing a stage play and want lines that feel literary but are still easy for an audience to follow."
+  ],
+  "howItWorks": [
+    "You paste a scene or describe the dialogue problem, in any language.",
+    "It works out what each character wants, the tactic behind each line and what they are hiding, using McKee's beat analysis.",
+    "It checks the lines against its lists of credibility, language, content and design flaws, plus Walter's banned habits.",
+    "It rewrites the scene or offers options, explaining which rule each change follows.",
+    "When lines will not improve, it points back to the event or character design that is causing the problem."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "My dialogue is all on the nose, can you fix this scene?",
+    "Make these three characters sound different from each other",
+    "The exposition in my opening scene feels forced, rewrite it",
+    "Punch up the banter in this screwball comedy scene"
+  ],
+  "tags": [
+    "screenwriting",
+    "dialogue",
+    "playwriting",
+    "subtext",
+    "scripts"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "tagline": "Works out how to describe your product so the right buyers see why it is different, ending in a tested positioning statement.",
+  "overview": [
+    "A positioning skill for founders and marketers who struggle to explain what their product is, who it is for and why it beats the alternatives. It follows April Dunford's positioning framework and adds jobs-to-be-done thinking (the job a customer hires a product to do), Geoffrey Moore's positioning statement template and Marty Neumeier's Onliness Test, which asks whether you can honestly say your product is the only one that does something. You answer one or two short rounds of questions, or it reuses earlier research files it finds in the project folder.",
+    "Instead of brainstorming slogans, it researches first. Two rounds of web searches map every alternative a customer might choose instead, including spreadsheets, hiring someone or doing nothing; mine reviews and forums for customers' own words; and compare three to five possible market categories and relevant trends. It then builds the position in a fixed order: alternatives, unique attributes (which it asks you to confirm), value themes, best-fit customers, market category and an optional trend. The result must pass the Onliness Test and a simple memorability check, or it goes back and tries again.",
+    "You receive a positioning document with a strength rating for each part, Moore and Neumeier statements, an elevator pitch, tagline ideas with a column for how each could be misread, an alternatives map, a category analysis and a messaging guide with words to use and avoid. It pushes back on positioning for everyone, aspirational claims and inventing a brand-new category. The author estimates 10 to 15 minutes in Claude Code. Without web search it relies on the AI's own knowledge and marks findings as unverified."
+  ],
+  "capabilities": [
+    "Maps every competitive alternative, including manual workarounds and doing nothing, with the job each is hired for and what makes people switch.",
+    "Collects the exact words customers use for their problem from reviews, forums and communities.",
+    "Compares three to five candidate market categories and recommends the one that makes your strengths matter most.",
+    "Pauses for you to confirm, add or remove unique attributes before building on them.",
+    "Writes a Moore positioning statement, an Onliness statement, an elevator pitch, tagline options and one-liners for different channels.",
+    "Stress-tests the result with the Onliness Test and a memorability check before finishing.",
+    "Produces a messaging guide: what to say first, the category label to use everywhere, and words to use and avoid."
+  ],
+  "useCases": [
+    "People keep comparing your product to the wrong competitor and you want to change how they see it.",
+    "Your homepage headline lists features and you need a clear statement of who the product is for and why it matters.",
+    "You are deciding whether to call your product a CRM, a sales tool or something new.",
+    "You are about to rewrite your pitch deck and want positioning backed by real customer language."
+  ],
+  "howItWorks": [
+    "Asks a few questions about the product, your customers and what they use today, or reads earlier research files in the folder.",
+    "Suggests a light, standard or deep research level based on how complex the market looks.",
+    "Runs two rounds of web research, first on alternatives and customers, then on market categories and trends, in parallel where your agent allows.",
+    "Checks in with a short summary, then builds the positioning step by step, stopping for you to confirm the unique attributes.",
+    "Runs the Onliness and memorability tests, writes five documents, and does a final check for contradictions and unsupported claims."
+  ],
+  "requirements": [
+    "Web search in your agent for live research; without it, findings come from the AI's own knowledge and are marked as unverified"
+  ],
+  "examplePrompts": [
+    "How should we position our bookkeeping app for freelancers?",
+    "Help me write a positioning statement for my product.",
+    "We keep getting compared to Notion. How are we actually different?",
+    "Which market category should my AI meeting notes tool compete in?"
+  ],
+  "tags": ["positioning", "marketing", "messaging", "startup", "strategy"]
+}

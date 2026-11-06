@@ -1,0 +1,45 @@
+{
+  "tagline": "Helps you draft a fair, evidence-based peer review of a manuscript or proposal, with standard checklists, claim checks and confidentiality safeguards.",
+  "overview": [
+    "Peer Review supports researchers who have been asked to review a scientific manuscript, preprint, protocol or grant proposal and want a rigorous, constructive draft. It also helps authors plan responses to reviewer comments. It treats the human reviewer as fully responsible: everything it produces is labeled a working draft that you must check, rewrite in your own judgment and submit yourself. It will not recommend acceptance or rejection, because that decision belongs to the editor.",
+    "The skill starts with an intake form covering your authorization to read the work, conflicts of interest, the journal's confidentiality and AI-use policy, and what happens to the files afterwards; a script blocks the review until these are filled in. It then picks reporting guidelines such as CONSORT, PRISMA, STROBE, ARRIVE or TRIPOD+AI for the study type, maps each main claim to its supporting evidence, and works through methods, statistics, reproducibility, ethics, figures and citations in a fixed order. Every comment must give a location, observation, criterion, why it matters and a requested action.",
+    "Its bundled Python tools run locally, make no network or AI calls, and report IDs and counts rather than manuscript text. You end up with a private review draft that separates comments to authors from confidential comments to the editor, checked by a linter for tone, leftover placeholders and missing fields. It has no PDF conversion step, cannot confirm that cited papers exist or support a claim, and never claims to have reproduced an analysis unless you actually ran it."
+  ],
+  "capabilities": [
+    "Holds the review until authorization, conflicts, venue policy and file-retention plans are documented.",
+    "Selects reporting guidelines such as CONSORT, PRISMA, STROBE, ARRIVE, STARD or TRIPOD+AI from a study profile.",
+    "Maps each central claim to its supporting results, figures or citations and flags mismatches.",
+    "Audits methods, statistics and reproducibility in a set order, from study design to generalizability.",
+    "Checks citation keys in a Markdown manuscript against your reference list.",
+    "Generates a review scaffold with separate author and confidential editor sections, then lints it for tone and completeness."
+  ],
+  "useCases": [
+    "A journal invited you to review a randomized trial and you want to be sure you have checked it against CONSORT.",
+    "You are guiding a PhD student through their first peer review and want a structured, fair template to work from.",
+    "Your own paper came back with major revisions and you need a plan for answering each comment.",
+    "You suspect a paper's conclusions go beyond its data and want a claim-by-claim check before writing your comments."
+  ],
+  "howItWorks": [
+    "You fill in an intake form, and a local script confirms authorization, conflicts and venue policy before any reading starts.",
+    "The agent writes a neutral map of the study's question, design, outcomes and main claims, without judging it.",
+    "Local scripts select reporting guidelines and check your claim-evidence matrix, statistics checklist and citation keys.",
+    "The agent reviews methods, reproducibility, ethics, figures and tables, and asks for specialist review where a method is beyond its depth.",
+    "A script builds a private review draft, and a linter checks tone, channel separation and actionable comments before you rewrite and submit it."
+  ],
+  "requirements": [
+    "Python 3.11 or newer (standard library only, no extra packages)"
+  ],
+  "examplePrompts": [
+    "Help me draft a peer review of this manuscript; I'm the journal's assigned reviewer",
+    "Which reporting guidelines apply to this diagnostic accuracy study?",
+    "Check whether the claims in this preprint are supported by its results and figures",
+    "Plan my response to the reviewers' comments on our revised paper"
+  ],
+  "tags": [
+    "peer review",
+    "academic research",
+    "manuscripts",
+    "research ethics",
+    "statistics"
+  ]
+}

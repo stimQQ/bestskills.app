@@ -1,0 +1,37 @@
+{
+  "tagline": "Polishes your Chinese writing with as few changes as possible, so the edited text still sounds like you instead of like an AI.",
+  "overview": [
+    "Renwei Writing (人味儿写作, roughly \"writing that still has a person in it\") is an editing guide for Chinese text. It is for anyone who hands their own draft, such as a post, speech, essay or piece of copy, to an AI for polishing and gets back something smoother that no longer sounds like them. It also covers the rework case, when a ghostwritten piece feels too much like AI. The skill is written in Chinese, and its examples and checks target Chinese writing.",
+    "Ordinary AI polishing tends to add flourishes with every pass. This skill sets the opposite rules: change little, and only where a reader would truly stumble. Rough edges, filler words like 呢 and 吧, and uneven rhythm are treated as the author's fingerprints rather than flaws. It forbids slogans, neat parallel lines, showy metaphors and invented scene details, and leans toward plain description when unsure. After editing, it checks only the changed sentences against a list of AI habits adapted from Wikipedia's Signs of AI writing guide.",
+    "You get a lightly edited text plus a list of every change and the reason for it, with uncertain edits marked so you can undo them. It will not make your writing fancier, and it is not meant for writing from scratch. It is free for personal and open-source use; closed-source commercial use needs a license from the authors."
+  ],
+  "capabilities": [
+    "Edits Chinese drafts with minimal changes, fixing only spots where a reader would genuinely trip.",
+    "Keeps the author's filler words, spoken phrasing and uneven rhythm instead of smoothing them away.",
+    "Avoids adding slogans, neat parallel lines, showy metaphors or invented times and places.",
+    "Checks its own edits for AI habits such as dashes, \"not X but Y\" contrasts, groups of three and grand endings.",
+    "Lists every change with its reason and marks uncertain ones you may want to undo.",
+    "Undoes earlier over-editing when you ask for several rounds of polishing."
+  ],
+  "useCases": [
+    "You wrote a heartfelt WeChat post and want clumsy sentences fixed without it turning into ad copy.",
+    "An AI ghostwrote a speech for you and it reads as polished but empty, so you want your own voice back.",
+    "You asked for three rounds of polishing and each version got prettier and less like you.",
+    "You edit other people's articles and want a clear rule for what to leave alone."
+  ],
+  "howItWorks": [
+    "Reads your text and starts from the assumption that its rough edges are your voice, not mistakes.",
+    "Decides sentence by sentence whether anything truly needs changing, keeping edits few and preferring to cut rather than add.",
+    "Rewrites any doubtful spot in plainer words instead of more decorative ones.",
+    "Runs a checklist over only the sentences it changed, catching AI patterns such as dashes, slogans and empty upbeat endings.",
+    "Returns the edited text with a list of each change and why, leaving the final say to you."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Polish this paragraph for me, but don't make it sound like AI wrote it.",
+    "This ghostwritten post has no human feel. Can you fix it without rewriting everything?",
+    "Edit my essay lightly and tell me every change you made and why.",
+    "Tighten this Chinese copy but keep my voice."
+  ],
+  "tags": ["chinese", "editing", "ai writing", "polishing", "voice"]
+}

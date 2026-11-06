@@ -1,0 +1,44 @@
+{
+  "tagline": "Turns one topic, photo or talking-head clip into a narrated Vox-style paper-collage video with motion, voiceover, music and captions.",
+  "overview": [
+    "Vox Director makes short explainer and ad videos in the torn-paper collage look made popular by Vox explainers: cut-outs, tape, halftone dots, newspaper clippings, bold flat colors and big headlines. It is for creators, marketers and small brands who want a 15 to 60 second film without opening an editing app. Give it a topic and it does everything. You can also start from a talking-head video you recorded, a single photo of a person or product, or a presenter image that speaks some lines on screen.",
+    "The skill is built on the idea that the collage look comes from the still image, and motion is added afterward. It plans the story with one of 14 narrative arcs, splits each beat into a wide and a detail shot with varied camera moves, and offers nine theme presets such as American retro, Swiss modern, punk zine and Chinese ink. Each stage is a Python script calling AI models through Atlas Cloud: Nano Banana 2 for the collage posters, Gemini Omni Flash or Kling for motion, xAI for narration and MiniMax for music, with ffmpeg assembling the film.",
+    "You approve the beat map and pick a style from a side-by-side comparison before the costly video step. The result is an MP4 with burned-in captions and a watermark that reads Made with Atlas Cloud unless you change the text. Every image, clip and voice call is billed to your Atlas Cloud account; the author lists about 8 US cents per poster and about 13 cents per second of animation. If you do not use Atlas Cloud, it can give you the beat map and prompts to paste into other generators instead."
+  ],
+  "capabilities": [
+    "Writes a beat map with narration, headlines and two shots per beat, using story arcs such as timeline or how it works.",
+    "Renders the same beat in three or four themes so you can choose the look by eye.",
+    "Generates collage posters with headline text in English or Chinese, then animates them with an AI video model.",
+    "Restyles a talking-head video as collage while keeping the speaker's real face, lip movement and gestures.",
+    "Places your own photo or product shot into each collage without redrawing the face or label.",
+    "Adds one consistent narrator from about 70 voices, optional cloning of a voice sample, and instrumental music.",
+    "Assembles the film with ffmpeg in 16:9, 9:16, 1:1 or 3:4, with clean white or paper-style captions."
+  ],
+  "useCases": [
+    "You run a history channel and want a 60-second vertical explainer on the history of money in a collage style.",
+    "Your brand is launching a perfume and you want a short collage ad built around your real product photo.",
+    "You recorded yourself talking to camera and want it turned into an eye-catching collage video with your lip-sync intact.",
+    "You want a scrapbook-style tribute video for a team milestone, narrated in your own cloned voice."
+  ],
+  "howItWorks": [
+    "Checks for an Atlas Cloud API key, ffmpeg and Pillow, and stops if the key is missing.",
+    "Picks a narrative arc and writes a project plan with narration, headlines and shots, then waits for your approval.",
+    "Runs a style comparison across three or four theme presets and waits for you to choose.",
+    "Generates one collage poster per shot and animates each with an AI video model, asking you to confirm if your aspect ratio needs adjusting.",
+    "Creates narration and background music, then uses ffmpeg to join the clips, lower the music under the voice, and burn in captions and the watermark.",
+    "Pulls still frames from the finished video to check the result."
+  ],
+  "requirements": [
+    "An Atlas Cloud account and API key (ATLASCLOUD_API_KEY); all image, video, voice and music generation is billed per use",
+    "FFmpeg and FFprobe",
+    "Python 3 with Pillow",
+    "An agent that can run commands, such as Claude Code or Codex"
+  ],
+  "examplePrompts": [
+    "Make me a Vox-style collage video introducing Mexican street food, in English, 16:9, 15 seconds.",
+    "Turn the history of money into a 60-second vertical paper-collage explainer.",
+    "Turn this product shot into a 30-second collage ad with narration and music.",
+    "Here's my talking-head clip. Turn it into a motion collage video and keep my lip-sync."
+  ],
+  "tags": ["video", "collage", "explainer", "ads", "animation"]
+}

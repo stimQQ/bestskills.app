@@ -1,0 +1,40 @@
+{
+  "tagline": "Designs, diagnoses or dissects a business model from an idea, a website or a company name, with competitors, revenue formulas and an HTML report.",
+  "overview": [
+    "Yao Business Skill is a business-model analyst for founders, product managers, consultants and students. You give it one of three things: a new idea, an existing product or website, or a mature company you want to learn from. For an idea it proposes three to five ways to make money; for a product it audits how it earns today and how it could earn more; for a company it explains where the profits come from and which lessons you can actually reuse. Reports are bilingual and default to Chinese.",
+    "What sets it apart is discipline about evidence and context. Every claim is labelled as a fact, estimate, hypothesis or recommendation, sources are ranked from audited filings down to analyst guesses, and every revenue line needs a formula, a low, base and high range and a confidence score. Before giving advice it profiles the market environment, for example a Chinese company selling overseas versus a foreign one entering China, and scores channel, payment, compliance, trust, service and competition fit. It also asks whether AI cuts costs, sets the product apart or becomes something to charge for.",
+    "For product and company analysis it aims for at least ten direct competitors and ten cross-industry analogues, and explains the gap when it cannot find them. You end up with a short narrative, a structured JSON file and an HTML report with around ten charts, such as an environment radar, competitor rankings and an impact-versus-effort matrix. It will not invent private-company numbers or treat sales volume as revenue, keeps grey or illegal schemes inside the risk section, and does not give legal, tax or valuation advice."
+  ],
+  "capabilities": [
+    "Generates three to five business-model options for a new idea, including lower-friction, higher-margin and higher-barrier paths.",
+    "Maps an existing product's pricing, payers, revenue lines and missing ways to earn, with confidence ranges.",
+    "Benchmarks against at least ten direct competitors and ten cross-industry analogues when possible.",
+    "Scores fit with the target market's channels, payments, compliance, trust, service and competition.",
+    "Separates a mature company's reusable patterns from advantages that depend on its home market.",
+    "Assesses AI as a cost driver, a differentiator or a new billable unit, and how to price it.",
+    "Outputs a narrative summary, a JSON data file and a bilingual HTML report with charts."
+  ],
+  "useCases": [
+    "You have an idea for an AI tool for clinics and want several realistic ways to charge for it, with 30, 60 and 90-day tests.",
+    "Your SaaS website has a free tier and one paid plan, and you want to know what competitors charge and what to add.",
+    "You are studying HubSpot to see which parts of its model would work for a Chinese company going overseas.",
+    "An investor asked how your product makes money and you want a structured, sourced answer."
+  ],
+  "howItWorks": [
+    "Chooses the branch (new idea, existing product diagnosis or company case study) and asks only for missing details that change the answer.",
+    "Builds a market-environment profile covering where the business comes from, where it sells, who buys and local operating conditions.",
+    "Gathers evidence, ranks each source by reliability, and marks what is confirmed, estimated, assumed or unknown.",
+    "Analyzes revenue lines, competitors, analogues and the role of AI, with formulas and ranges for every estimate.",
+    "Assembles a JSON report and runs bundled Python scripts to score it, check it against quality rules and render the HTML report."
+  ],
+  "requirements": [
+    "Python 3 to run the bundled scoring and report-rendering scripts (standard library only)."
+  ],
+  "examplePrompts": [
+    "Design business model options for my idea: an AI meal planner for busy parents in the US.",
+    "Diagnose the business model of notion.so and compare it with its competitors.",
+    "Do a business model case study of Costco and tell me what I can borrow for my own store.",
+    "How does this website make money, and how could it make more? Give me the HTML report."
+  ],
+  "tags": ["business model", "strategy", "competitor analysis", "monetization", "reports"]
+}

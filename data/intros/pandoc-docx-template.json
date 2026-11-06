@@ -1,0 +1,40 @@
+{
+  "tagline": "Converts your Markdown notes into neatly formatted Word documents using Chinese layout templates, and turns Word files back into Markdown.",
+  "overview": [
+    "Pandoc DOCX Template helps people who write in Markdown, for example in Obsidian, Typora or SiYuan, hand in proper Word files. It uses Pandoc, a free document converter, together with seven ready-made Word templates designed around Chinese layout habits. It suits students, researchers and office workers who draft in plain text but have to submit .docx files, including SCI-style journal manuscripts. It also works in reverse, turning Word documents into Markdown.",
+    "Pandoc's default Word output looks plain and ignores Chinese typesetting conventions. This skill brings templates with or without numbered headings, with wrapped list lines either indented or flush left, one without first-line paragraph indents, and two SCI paper templates with double line spacing and line numbers. It converts Markdown to HTML first and then to Word, which keeps subscripts, superscripts and image tags intact, and adds small filters that turn image titles into figure captions, keep colored text and style inline code.",
+    "You end up with a .docx that already has the template's fonts, spacing and heading styles, or a Markdown file with its images saved in a folder. The templates were tested mainly with Microsoft Word on Windows and may look different in WPS or Word for Mac. Template names and most of the documentation are in Chinese."
+  ],
+  "capabilities": [
+    "Exports Markdown to Word with one of seven Chinese layout templates, including two for SCI journal papers.",
+    "Lets you choose numbered or unnumbered headings and whether wrapped list lines are indented.",
+    "Keeps HTML inside Markdown, such as subscripts, superscripts and image tags, by converting through HTML first.",
+    "Turns image titles into Word figure captions, with optional numbering, and keeps colored text.",
+    "Gives inline code its own Word style, separate from code blocks.",
+    "Converts Word files back into Markdown and saves embedded images to a folder."
+  ],
+  "useCases": [
+    "You wrote a thesis chapter in Obsidian and your supervisor wants a Word file with proper Chinese formatting.",
+    "You are submitting a manuscript to an SCI journal that asks for double spacing and line numbers.",
+    "Your weekly report lives in Typora, but your office only accepts .docx files.",
+    "Someone sent you a Word document and you want it as Markdown, images included, for your notes."
+  ],
+  "howItWorks": [
+    "Checks that Pandoc is installed on your computer.",
+    "Confirms the direction, Markdown to Word or Word to Markdown, and picks a template, defaulting to unnumbered headings with flush-left list lines.",
+    "Runs its bundled Python script, which converts the Markdown to HTML and then to Word using the chosen template and filters.",
+    "For Word to Markdown, runs a second script that writes GitHub-style Markdown and extracts the images.",
+    "Confirms the output file exists and reports any Pandoc errors; if the scripts cannot run, it calls Pandoc directly."
+  ],
+  "requirements": [
+    "Pandoc, the free document converter, installed and available from the command line",
+    "Python 3 to run the bundled conversion scripts"
+  ],
+  "examplePrompts": [
+    "Convert report.md to Word using the numbered-headings template.",
+    "Turn my Obsidian note into a .docx with Chinese formatting.",
+    "Export this manuscript to Word with the SCI paper template.",
+    "Convert this Word document to Markdown and save the images in an assets folder."
+  ],
+  "tags": ["word", "markdown", "pandoc", "chinese", "documents"]
+}

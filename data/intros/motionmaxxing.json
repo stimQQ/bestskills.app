@@ -1,0 +1,48 @@
+{
+  "tagline": "Plans, animates and renders brand promo videos and launch films from a website link, then checks the result with scripts instead of praising itself.",
+  "overview": [
+    "Motionmaxxing directs and builds short motion-graphics films: launch videos, product promos, feature reveals, brand stings, kinetic-type pieces and social ads. It is for founders, marketers and creators who want a promo that looks designed rather than like a moving slide deck. Give it a website address and it captures the brand's colours, fonts, official logo, copy and screenshots, then plans the film and renders an MP4 on your computer from an HTML page in Chrome.",
+    "It works like a motion director with strict rules. Before animating, the agent lists what is unique to the brand, writes at least three different ideas, and storyboards every beat with what it should make the viewer believe. Timing comes from about 4,300 moves the author measured frame by frame in 53 professional pieces. A list of banned habits, such as corner labels, stat slides, slogan copy and long end cards, is backed by scripts that check the render for blank frames, length and on-screen clutter.",
+    "You receive the final MP4, the editable HTML source, a storyboard and a NOTE.md file that quotes the check results and says what is real and what is generated. With an ElevenLabs key it also writes and records a voice-over, adds sound effects and music, and mixes them to the picture; without one the film is silent. It is an early release, 3D scenes render slowly, and it ships with the author's own taste notes."
+  ],
+  "capabilities": [
+    "Captures a brand from its website: colours, fonts, official logo, copy, screenshots and media.",
+    "Writes several different film ideas and a storyboard stating what each beat must show.",
+    "Animates with timing and easing curves measured from 53 professional motion-design pieces.",
+    "Builds 3D hero objects, phone and notification mockups, and kinetic typography inside an HTML film.",
+    "Renders MP4 drafts and finals in Chrome, then checks for blank frames, length, long end cards and page clutter.",
+    "Writes and voices a script, adds sound effects and music, and mixes the audio when an ElevenLabs key is set.",
+    "Rates and repairs an existing motion video and its source, explaining which checks fail."
+  ],
+  "useCases": [
+    "You are launching an app next week and want a 20-second launch film built from your own website.",
+    "You need a 6-second kinetic-type sting of your tagline for social media.",
+    "An AI-made promo you have looks like a moving slide deck, and you want it diagnosed and fixed.",
+    "You want a voiced product video with music and sound effects cut to the picture."
+  ],
+  "howItWorks": [
+    "Checks your computer for Chrome, ffmpeg, Node.js, an ElevenLabs key and optional Codex image generation.",
+    "Captures the brand from your link with Node scripts and fetches the official logo.",
+    "Writes a brief, several ideas and a beat-by-beat storyboard, then builds the hardest moment first in HTML with a GSAP animation runtime.",
+    "Renders stills and drafts in Chrome and runs its look.py and lint.mjs check scripts on the result.",
+    "Adds voice, effects and music through ElevenLabs if available, mixes them, and renders the final MP4 with NOTE.md."
+  ],
+  "requirements": [
+    "Node.js 22 or newer, Python 3, ffmpeg and Google Chrome",
+    "Optional: an ElevenLabs API key (ELEVENLABS_API_KEY) for voice-over, sound effects and music; usage is billed by ElevenLabs",
+    "Optional: the Codex CLI with its image generation feature turned on, for generated background surfaces"
+  ],
+  "examplePrompts": [
+    "Make a 20-second launch film for https://example.com and show me the storyboard before building.",
+    "Create a 6-second kinetic-type sting for our tagline 'Ship it' with a 3D logo.",
+    "Here is draft.mp4 and its index.html. Rate it, run the checks and fix what fails.",
+    "Make a voiced 30-second product promo for my app with music."
+  ],
+  "tags": [
+    "motion graphics",
+    "video",
+    "promo video",
+    "animation",
+    "branding"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "tagline": "Digs into an unfamiliar field by following citations, links and authors, and saves the original sources unsummarised with exact line references.",
+  "overview": [
+    "Imozuru is for anyone catching up on a field they know nothing about, from a research method to how skilled people mix vocal covers, who wants the original sources rather than an AI summary. The name comes from a Japanese idiom for sweet potatoes coming up one after another on a single vine. Its instructions, script messages and report labels are in Japanese. It lists English triggers too, but the author has only tested it with Japanese requests.",
+    "Instead of reading the top few search results, it first maps the field: two search subagents with different approaches, such as English and Japanese, collect the field's terms, central people and venues into a map file. It then follows references, citing works and authors, using the free OpenAlex database for papers and the links inside articles for blogs and videos. Sources are saved as PDF, text or Markdown, including YouTube captions, without summaries, and each research point gets a file, a line number and a short quote.",
+    "It stops when every point has a source, when new searches mostly return what it already has, after four rounds, or when only paywalled or login-only pages remain, and says which. Then it builds an extract page of verbatim passages and a report explained at three reader levels, both checked by script against the saved text. A watch mode lists new posts from the venues it found, such as Qiita, Zenn, note, YouTube, blogs and arXiv, through RSS. It never logs in, pays or uses pirate sites."
+  ],
+  "capabilities": [
+    "Maps an unfamiliar field's terms, key people and venues with two parallel search subagents.",
+    "Follows citations and authors through OpenAlex, and links inside blog posts and videos, round by round.",
+    "Saves original papers, articles and YouTube captions locally without summarising, with OCR for scanned PDFs.",
+    "Points each research question to a file, line number and short verbatim quote.",
+    "Builds an extract page and a three-level explainer report, both checked against the saved sources by script.",
+    "Watches the venues it found for new posts through RSS and lists them with their opening lines.",
+    "Keeps a dashboard page of all your past investigations and why each one stopped."
+  ],
+  "useCases": [
+    "You keep hearing about Gaussian Splatting but don't know the terms, so you can't even search for it properly.",
+    "You want to learn how skilled mixers order their processing for vocal covers, from their own posts and videos.",
+    "You need the canonical papers behind a technique, not a blog summary of it.",
+    "You researched a topic last month and now want a weekly list of new posts from the blogs and tags you found."
+  ],
+  "howItWorks": [
+    "Writes your question and the three to six points it must answer into a map file under ~/research/<topic>/.",
+    "Sends two search subagents out with different approaches to collect terms, people, venues and key sources.",
+    "Follows leads each round, saving sources with its fetch script and tracing references and authors with its citation script.",
+    "Stops based on evidence, such as every point having a source or new results mostly repeating known ones, and logs why.",
+    "Writes the extract page and report, verifies every quote against the sources and asks whether the result matched your sense of the field."
+  ],
+  "requirements": [
+    "Python 3.10 or newer.",
+    "An agent with web search and network access; one that can start subagents works best.",
+    "Optional: poppler (pdftotext) or pdfminer.six for PDFs, tesseract for scanned PDFs, yt-dlp for YouTube captions, and ax for cleaner web page conversion."
+  ],
+  "examplePrompts": [
+    "Dig into this field: state management in React",
+    "I keep hearing about Gaussian Splatting but have no idea what it is. Dig through the papers and explainers.",
+    "Find the canonical papers on information foraging",
+    "What's new in React this week?"
+  ],
+  "tags": [
+    "research",
+    "literature search",
+    "original sources",
+    "japanese"
+  ]
+}

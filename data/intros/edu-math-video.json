@@ -1,0 +1,44 @@
+{
+  "tagline": "Turns a math problem into a narrated explainer video with Chinese voice-over, shown as a browser preview first and an MP4 if you want one.",
+  "overview": [
+    "A video-making skill for teachers, tutors and education creators who want a worked-solution video for a math problem, starting from a screenshot or typed text. It produces a 1920 by 1080 widescreen lesson with Chinese narration and subtitles in one of five looks: four board styles (chalkboard, a dark geometry lab, a whiteboard and a squared notebook), where 3D figures rotate on their own, or a hand-drawn canvas animation with Chinese and English subtitles. It handles geometry, algebra, functions and motion problems. The workflow, voices and on-screen text are Chinese, so it suits Chinese-language teaching.",
+    "Before anything else it settles the voice engine and checks that its API key works, so a video is never half-built when narration fails. It then solves and double-checks the problem itself, asking you if the answer is unclear. Board-style videos are written as a structured lesson script that its engine lays out automatically, erasing boards, working out hidden edges on 3D figures and turning the camera. A free silent preview flags overflowing text, overlapping labels and characters whose pronunciation is not yet fixed, before any paid voice is generated. Formulas must be written in LaTeX, a math notation, so they display properly.",
+    "You get a preview page you can play, scrub and switch between board styles, plus a subtitle file. The preview only plays on the computer that made it; an MP4 is offered afterwards and takes two to three times the video's length to render. Voices come from paid Zhipu GLM, Doubao or MiniMax services, or the free edge-tts and macOS say voices, which sound more mechanical. Setup is technical and needs Node.js, Python and ffmpeg."
+  ],
+  "capabilities": [
+    "Makes 1920 by 1080 explainer videos with Chinese narration and word-by-word highlighted subtitles.",
+    "Offers chalkboard, geometry lab, whiteboard and notebook styles, switchable in the preview without rebuilding.",
+    "Animates hand-drawn solutions with moving points, sliding shapes and unfolding solids, with Chinese and English subtitles.",
+    "Rotates 3D figures automatically and works out which edges should be drawn dashed.",
+    "Builds a free silent preview to catch text overflow, overlapping labels and unfixed pronunciations.",
+    "Voices narration with Zhipu GLM-TTS, Doubao, MiniMax, edge-tts or macOS say, caching each line.",
+    "Exports an MP4 and a cover image only when you ask for them."
+  ],
+  "useCases": [
+    "You run a math tutoring account and want a short solution video for a high-school solid geometry question.",
+    "A student sent you a screenshot of a tricky motion problem and you want to explain it with animation.",
+    "You teach primary school and want a friendly notebook-style video for a word problem.",
+    "You want to try the format for free with the system voice before paying for a better one."
+  ],
+  "howItWorks": [
+    "Picks the voice engine and confirms its API key, pausing for you to add a key to a .env settings file if needed.",
+    "Reads the problem, solves and verifies it, then picks a board style by grade level, or the hand-drawn template for motion-heavy problems.",
+    "Writes a lesson script of spoken lines and board actions, or a narration script and animation code for the hand-drawn style.",
+    "Builds a silent preview with Node.js, checks layout warnings and contact sheets of screenshots, and fixes any problems.",
+    "Generates the real voice-over, opens the browser preview and asks whether you want an MP4.",
+    "If you do, renders the video in a background Chrome browser with ffmpeg and checks its length and resolution."
+  ],
+  "requirements": [
+    "Node.js, plus about 100 MB of packages including Playwright and a Chromium browser (installed after asking you)",
+    "Python 3 with the numpy, requests and pypinyin packages",
+    "ffmpeg for exporting MP4 files",
+    "A voice engine: an API key for Zhipu GLM-TTS, Doubao (Volcano Engine) or MiniMax, all paid services, or the free edge-tts or macOS say voices"
+  ],
+  "examplePrompts": [
+    "Make an explainer video for this math problem with Chinese voice-over.",
+    "Turn this geometry question into a chalkboard-style solution video.",
+    "Create a hand-drawn animation explaining this motion problem, with English subtitles.",
+    "Make a micro-lesson video for this function problem and export it as an MP4."
+  ],
+  "tags": ["math", "explainer video", "teaching", "voice-over", "chinese"]
+}

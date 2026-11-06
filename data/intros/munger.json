@@ -1,0 +1,37 @@
+{
+  "tagline": "Tests an investment or big decision with Charlie Munger's mental models: invert it, check the incentives, and act only when the answer is obvious.",
+  "overview": [
+    "Munger is a decision-review skill for individual investors, founders and anyone about to commit serious money to one choice. It applies the habits Charlie Munger was known for: start by asking how things could go wrong, look hard at who benefits from what, and stay inside what you truly understand. It covers stocks, private businesses, funds and major capital decisions, and is meant to be used before you act, not to confirm something you have already decided.",
+    "The agent works through a set order rather than offering a general opinion. It inverts the problem by listing the main ways the decision could fail badly, and rejects anything outside your circle of competence. It examines the incentives of management, customers, competitors, regulators, sellers, promoters and you. It then applies several mental models, such as competition, scale, habit, psychology, leverage, regulation and opportunity cost, and looks for 'lollapalooza effects', where several forces push the same way. Reference cases include See's Candies, Costco and BYD.",
+    "The result is a short review with a verdict of Act, Wait, Pass or Too Hard, followed by sections on inversion, incentives, the models applied, a quality filter, opportunity cost, the biggest ways it could fail and missing data. It prefers rejecting weak ideas quickly over building elaborate cases, and treats doing nothing as an acceptable outcome. It needs enough information to understand the business and the incentives, and it is not for short-term trades or chart signals."
+  ],
+  "capabilities": [
+    "Runs an inversion, or pre-mortem, that lists the most likely and most severe ways a decision could fail.",
+    "Maps the incentives of management, customers, competitors, regulators, promoters and your own.",
+    "Applies several mental models, including scale, habit, psychology, leverage, regulation and opportunity cost.",
+    "Spots lollapalooza effects, where several forces reinforce each other to create an unusually strong outcome.",
+    "Checks whether the decision sits inside your circle of competence and rejects it if not.",
+    "Compares the opportunity with your alternatives before it will support a concentrated bet."
+  ],
+  "useCases": [
+    "You are about to put a large share of your savings into one stock and want someone to argue against it first.",
+    "Your company is weighing an acquisition and you want to know whose incentives are really driving the deal.",
+    "A friend is pitching you a stake in a private business that sounds great but feels complicated.",
+    "You hold several positions and want to know which one deserves more money and which to drop."
+  ],
+  "howItWorks": [
+    "Gathers the decision context: the business model, its economics, each party's incentives, known risks and the current price or alternatives.",
+    "Inverts the decision by listing the top failure modes, and passes if any is both likely and severe.",
+    "Checks the circle of competence and whether incentives line up, treating excessive complexity as a reason to reject.",
+    "Applies multiple mental models and looks for forces that reinforce each other.",
+    "Weighs quality and opportunity cost, then writes the review with an Act, Wait, Pass or Too Hard verdict and the missing data."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Apply Munger's inversion to my plan to buy more Tesla shares.",
+    "Use mental models to review whether we should acquire this competitor.",
+    "What incentives are at play in this company's management? Do a Munger-style check.",
+    "Is this investment inside my circle of competence? Here's what the business does."
+  ],
+  "tags": ["investing", "mental models", "decision making", "charlie munger", "inversion"]
+}

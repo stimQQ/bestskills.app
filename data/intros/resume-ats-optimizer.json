@@ -1,0 +1,38 @@
+{
+  "tagline": "Checks your resume against a job ad for missing keywords and layouts that trip up screening software, then shows exactly what to change.",
+  "overview": [
+    "Resume ATS Optimizer is for job seekers who keep sending applications and hearing nothing back. Many employers run resumes through an Applicant Tracking System (ATS), software that reads, filters and ranks applications before a recruiter sees them. You give the agent your resume and the job description, and it reports what that software is likely to misread and which of the employer's own terms are missing. The advice covers any field, with extra notes for tech, business and finance, healthcare and marketing resumes.",
+    "The skill brings a fixed checklist and a scoring method. It checks file type (Word or a text-based PDF, not a scan), standard fonts and sizes, single-column layout without tables, text boxes, images, headers or footers, and plain section names such as Work Experience instead of My Journey. It then sorts the job ad's terms into hard skills, soft skills and industry words, looks for exact matches and close variants in your resume, and divides matched by required terms to get a match score, aiming for 80 percent or more.",
+    "You get a compatibility report with an overall score, a formatting checklist, found and missing keywords with counts, before-and-after wording, and an estimated score once the changes are made. It suggests where each keyword belongs, summary first, then skills, then bullets, and warns against stuffing. The scores are the agent's own count from the text, not a test in a real ATS, and suggested lines should be checked against what you actually did."
+  ],
+  "capabilities": [
+    "Flags layouts that screening software struggles with: tables, columns, text boxes, headers, footers, images and unusual fonts.",
+    "Sorts a job ad's keywords into hard skills, soft skills and industry terms, then checks which appear in your resume.",
+    "Calculates a match score as matched keywords divided by required keywords, with 80 percent as the target.",
+    "Spots near misses, such as 'risk mitigation' where the ad says 'risk management', and suggests the exact wording.",
+    "Recommends where each keyword should go and how often, so critical terms appear two to four times without stuffing.",
+    "Replaces creative section headings like 'What I Bring to the Table' with standard ones such as Skills.",
+    "Adjusts its advice for career changers, recent graduates, senior roles and gaps in employment."
+  ],
+  "useCases": [
+    "You have sent thirty applications this month without a single reply and want to know whether software is filtering you out.",
+    "Your designer-made resume uses two columns and skill bars, and you need a version that screening software can actually read.",
+    "A project manager ad mentions stakeholder management five times and you are not sure your resume covers it.",
+    "You are moving from teaching into corporate training and need your resume to use the new industry's vocabulary."
+  ],
+  "howItWorks": [
+    "Reads your resume and the job description you paste in or attach.",
+    "Works through its compatibility checklist: file type, fonts, layout, section headings and where your contact details sit.",
+    "Pulls the important terms from the job ad and checks each one against your resume for exact matches, variants, frequency and location.",
+    "Calculates the match score and lists missing keywords with suggested placements and before-and-after wording.",
+    "Delivers a structured report with an overall score, formatting fixes and an estimated new match score after the changes."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Will my resume get past applicant tracking systems? Here's my resume and the job posting.",
+    "Compare my resume to this job description and tell me which keywords I'm missing.",
+    "I'm not getting any interviews. Check my resume for ATS formatting problems.",
+    "Give me a keyword match score for my resume against this data analyst job."
+  ],
+  "tags": ["resume", "ats", "job search", "keywords", "career"]
+}

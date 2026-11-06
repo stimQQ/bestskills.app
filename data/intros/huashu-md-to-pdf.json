@@ -1,0 +1,40 @@
+{
+  "tagline": "Turns a Markdown document into a clean A4 PDF white paper with a cover page, a clickable contents page and page numbers.",
+  "overview": [
+    "A converter for people who write in Markdown, the plain-text format with # headings that many note apps and AI chats use, and need a polished PDF to hand out: a white paper, a guide, a tutorial or a report. The look borrows from Apple's design style, with clean sans-serif type, roomy line spacing, light gray details and one blue accent color. The author is Chinese, so the contents page is headed in Chinese and the document language is set to Chinese, though English text works too.",
+    "Instead of having the AI format a document by hand, it runs a bundled Python script built on markdown2, which reads Markdown, and WeasyPrint, which turns styled web pages into PDF. The script uses your first main heading as the cover title, builds a two-column contents page from numbered chapter headings, and starts every chapter on a new page. It tries to keep code blocks, tables, quotes and images from splitting across pages, avoids stranded single lines, and warns you about images it cannot find instead of silently leaving them out.",
+    "You get one PDF saved next to your Markdown file, or under a name you choose, with an optional custom title, subtitle and author. The contents page only fills in if chapters are numbered like 1. Introduction and sections like 1.1 Background, so plain headings leave it empty. Emojis are removed, and changing colors or fonts means editing the script. The author also notes an unsolved problem: on some Macs the Preview app shows garbled Chinese text even though browsers display the same PDF correctly."
+  ],
+  "capabilities": [
+    "Builds a cover page from your document's main title, with an optional subtitle and author name.",
+    "Creates a two-column contents page from numbered headings, where each entry links to its chapter.",
+    "Adds a header with the document title and page number to every body page.",
+    "Lays out code blocks, tables, quotes, lists, checklists and strikethrough text cleanly on A4 pages.",
+    "Starts each main chapter on a new page and keeps headings from sitting alone at a page bottom.",
+    "Includes images from your Markdown, found relative to the file's folder, and lists any that are missing.",
+    "Converts every Markdown file in a folder one after another when you ask."
+  ],
+  "useCases": [
+    "You drafted a product white paper in Markdown and want a PDF with a proper cover and contents page to send to clients.",
+    "Your team's how-to guide lives in a Markdown file and needs to become a printable A4 handbook.",
+    "You asked an AI to write a long research summary in Markdown and want to share it as a tidy PDF rather than a chat transcript.",
+    "You have a folder of tutorial chapters saved as .md files and want each one turned into its own PDF."
+  ],
+  "howItWorks": [
+    "Makes sure Python and the two libraries it relies on, markdown2 and WeasyPrint, are installed, which is a one-time step.",
+    "Reads your Markdown file, takes the first main heading as the cover title and collects the numbered chapters and sections for the contents page.",
+    "Converts the text into a styled web page using its built-in Apple-style layout, then renders that page to an A4 PDF with WeasyPrint.",
+    "Warns about any images it could not find, saves the PDF next to the original file or under your chosen name, and reports the file size."
+  ],
+  "requirements": [
+    "Python 3 with the markdown2 and WeasyPrint packages, installed with pip.",
+    "If WeasyPrint will not install: on a Mac, the Pango text library from Homebrew; on Linux, the Pango system packages."
+  ],
+  "examplePrompts": [
+    "Turn whitepaper.md into a PDF white paper.",
+    "Convert tech-guide.md to PDF and name the file Technical Guide.pdf.",
+    "Make a PDF of report.md with the title Annual Report 2025 and the author Marketing Team.",
+    "Convert every Markdown file in this folder to PDF."
+  ],
+  "tags": ["pdf", "markdown", "white paper", "documents", "typesetting"]
+}

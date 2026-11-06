@@ -1,0 +1,49 @@
+{
+  "tagline": "Designs a logo the way a brand designer would: a brief, three tested SVG concepts to choose from, then a full kit with colors, icons and guidelines.",
+  "overview": [
+    "Logo Design turns your AI agent into a careful identity designer for anyone naming and branding a new business, product, app or side project. It can design a new logo, critique or modernise an existing one, build brand guidelines, or make favicons and app icons from a mark you already have. It replies in your language and keeps the process light: a few questions, real files and clear choices.",
+    "It follows a designer's process instead of drawing the first idea. It writes a short brief, lists your category's cliches to avoid, writes 8 to 12 one-sentence concepts and builds only the three strongest, in black first, as clean SVG (a vector format that scales to any size). It includes a searchable library of over 1,400 real logos classified by type, technique and industry, used to study construction and avoid look-alikes, never to copy. Python scripts check each SVG, test it at 16 pixels, in one color, reversed and beside competitors, and render it so the AI can look at what it drew.",
+    "It then stops and shows you one overview image of three greyscale concepts with a recommendation. Only after you pick a direction does it build the kit: palette, lockups, a small-size version, favicon and app-icon set, a presentation board with mockups for your industry, and a one-page usage guide. It cannot check trademarks and says so, and it works best with an AI model that can view images."
+  ],
+  "capabilities": [
+    "Writes a design brief from a short interview, or states its assumptions and goes straight to concepts if you are in a hurry.",
+    "Searches a library of 1,400+ real SVG logos by industry, technique or subject to map conventions and avoid look-alikes.",
+    "Builds three distinct concepts as clean SVG files, drawing letters as shapes rather than relying on fonts.",
+    "Tests marks at 16 px, in one color, reversed, mirrored, blurred and beside competitors on a test sheet.",
+    "Produces a concept overview image showing true small sizes and a recommendation, then waits for your choice.",
+    "Exports black, white and one-color versions, favicons, app icons and a web icon set with the code to add them.",
+    "Creates a client-style presentation board with industry mockups and a compact brand guidelines page."
+  ],
+  "useCases": [
+    "You are launching a small coffee roastery and need a logo that works on bags, cups and an Instagram avatar.",
+    "Your app's logo looks dated and you want a refresh that keeps what people already recognise.",
+    "You have a logo but no favicon, app icon or one-color version for your website.",
+    "A freelancer sent you three logo options and you want a structured critique before deciding."
+  ],
+  "howItWorks": [
+    "It picks a mode (new design, critique, redesign, identity system or icon files) and asks a few questions about your name, audience, brand adjectives and competitors.",
+    "It researches your category in the logo library, lists cliches to avoid, and writes 8 to 12 concept sentences before choosing three.",
+    "It draws the three in SVG, renders them to PNG to look at them, and runs its audit and test-sheet scripts, refining at least twice.",
+    "It shows you a greyscale concept sheet with a recommendation and stops until you choose a direction.",
+    "After your yes, it builds the colors, lockups, icon files, presentation board and usage guide with its export scripts."
+  ],
+  "requirements": [
+    "Python 3 to run the skill's scripts (they need no extra packages).",
+    "A way to turn SVG into PNG: Google Chrome or another Chromium browser, Inkscape, rsvg-convert or the cairosvg package, with macOS Quick Look as a last resort.",
+    "Chrome or another Chromium browser to export the HTML test sheets and presentation board as images.",
+    "For best results, an AI model that can view images, since it checks its own drawings."
+  ],
+  "examplePrompts": [
+    "Design a logo for my sourdough bakery, Loafwright",
+    "Critique our current logo and tell me what to fix",
+    "I need a favicon and app icon set from this SVG logo",
+    "We're launching a budgeting app for freelancers. Can you help with the branding?"
+  ],
+  "tags": [
+    "logo",
+    "branding",
+    "svg",
+    "design",
+    "icons"
+  ]
+}

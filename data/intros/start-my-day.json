@@ -1,0 +1,48 @@
+{
+  "tagline": "Writes a daily Obsidian note of the ten new AI papers from arXiv and Semantic Scholar that best match your research interests.",
+  "overview": [
+    "Start My Day is a morning paper briefing for students and researchers in AI and related computer science fields. Type start my day and it searches recent arXiv papers plus highly cited papers from the past year, picks the ten that best match your research interests, and writes a dated recommendation note into your Obsidian vault, the Markdown note-taking app. The instructions are partly in Chinese, notes are Chinese by default, and one setting switches them to English.",
+    "A Python script does the searching and scoring, so the list comes from real search results rather than the AI's memory. It reads your research domains and keywords from a settings file in your vault and searches arXiv's AI, machine learning, language, vision, multimedia, multi-agent and robotics categories. Each paper is scored on relevance (40 percent), recency (20 percent), popularity (30 percent) and quality judged from the abstract (10 percent). The note opens with trends, hot topics and a suggested reading order.",
+    "The top three papers get a figure and a full analysis note, and terms in the note are turned into links to papers already in your vault. That deep-analysis step relies on two companion skills from the same repository; without them you still get the daily list. You need to write the research interests file yourself before the first run, and the searched categories are fixed to computer science and AI."
+  ],
+  "capabilities": [
+    "Searches up to 200 recent arXiv papers in AI-related categories, plus highly cited papers from Semantic Scholar.",
+    "Scores papers on relevance, recency, popularity and quality using your own keywords and research domains.",
+    "Writes a dated note with a daily overview, research hot spots and a suggested reading order.",
+    "Generates recommendations for a specific date when you give one, not just today.",
+    "Checks your vault so papers you already have notes on are referenced instead of rewritten.",
+    "Turns terms such as model names into links to your existing notes, skipping code blocks and existing links."
+  ],
+  "useCases": [
+    "You are a PhD student in multimodal learning and want a ranked shortlist of new papers waiting for you each morning.",
+    "You keep falling behind on arXiv and want ten relevant papers a day instead of scrolling hundreds of titles.",
+    "You were away last week and want the recommendations for a particular date.",
+    "You keep a research vault in Obsidian and want new papers linked automatically to notes you already wrote."
+  ],
+  "howItWorks": [
+    "It reads your language and research interests from 99_System/Config/research_interests.yaml inside your vault.",
+    "A script scans your existing paper notes and builds an index of titles and tags for linking.",
+    "A search script queries arXiv and Semantic Scholar, scores the results and keeps the top ten.",
+    "It writes the recommendation note to the 10_Daily folder, ordered by score, with an overview at the top.",
+    "For the top three it adds the first figure and a detailed analysis note, then a linking script turns known terms into links."
+  ],
+  "requirements": [
+    "Python 3 with PyYAML, plus an internet connection to reach arXiv and Semantic Scholar.",
+    "An Obsidian vault with its path in the OBSIDIAN_VAULT_PATH environment variable and a research_interests.yaml file you write in its 99_System/Config folder.",
+    "The paper-analyze and extract-paper-images skills from the same GitHub repository, for the top-three figures and detailed notes.",
+    "Optional: a free Semantic Scholar API key to reduce rate-limit errors."
+  ],
+  "examplePrompts": [
+    "start my day",
+    "/start-my-day 2026-02-27",
+    "Create today's paper brief for my research interests",
+    "Generate paper recommendations for yesterday"
+  ],
+  "tags": [
+    "research papers",
+    "arxiv",
+    "obsidian",
+    "daily digest",
+    "chinese"
+  ]
+}

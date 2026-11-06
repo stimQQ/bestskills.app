@@ -1,0 +1,40 @@
+{
+  "tagline": "Coaches you on X (Twitter): choosing topics, writing posts and threads, diagnosing your account and planning growth from your own numbers.",
+  "overview": [
+    "X Mastery Mentor is a coaching method for creators and professionals who post on X, formerly Twitter. It is written in Chinese and by default assumes a Chinese-language account writing about hands-on AI work, though your own request and saved strategy take priority. Its author, the Chinese creator Huashu, built it from the methods of Nicolas Cole, Dickie Bush, Sahil Bloom, Justin Welsh, Dan Koe and Alex Hormozi, X platform materials, and a public review of lessons by indie maker Tibo.",
+    "Its central rule is to check your own account's numbers before copying anyone's viral formula. It drops rigid rules such as forcing posts under 130 characters or deleting a post that flops after 30 minutes, and instead has you record results at 24 and 72 hours and change one thing at a time. For writing, it offers three different openings to pick from, then builds the post on real evidence, your actual costs and failures, and something readers can reuse. It will not invent experiences or income figures and never promises follower growth.",
+    "For account analysis it reads your X analytics through a browser where you are logged in, or from an export file you provide, aiming for at least 100 posts over 14 days. It reports medians, sample sizes and gaps, then proposes a four-week experiment. It keeps a profile and strategy file for each account so later sessions build on earlier ones. Its sample writing style belongs to the author and is used only when you ask for it."
+  ],
+  "capabilities": [
+    "Suggests three to four topic directions drawn from your own work, results, failures and reusable methods.",
+    "Drafts short posts, long posts, native X Articles and threads, starting from three opening options.",
+    "Reviews a draft for whether the opening promise is delivered, the facts are real and readers can act.",
+    "Separates discovery, follows, product use and sales when diagnosing why an account is not growing.",
+    "Analyzes your posts by medians and sample sizes rather than judging by a single viral hit.",
+    "Writes weekly plans with time budgets and testable guesses instead of growth promises.",
+    "Saves account profiles and strategy notes, marking anything older than 30 days as out of date."
+  ],
+  "useCases": [
+    "You build AI tools and want to post an 800-word project recap on X that people actually read to the end.",
+    "A post got little attention after 30 minutes and you are tempted to delete it and post it again.",
+    "You have posted for three months with slow follower growth and want a data-based diagnosis and next month's plan.",
+    "You have no idea what to post this week beyond product updates."
+  ],
+  "howItWorks": [
+    "Checks for a saved profile and strategy for your account and reads its core principles before starting.",
+    "Works out whether you want a post written, topic ideas, a draft review, a growth plan or an account report.",
+    "For writing, confirms the reader, the problem and the real facts available, then offers three openings to choose from.",
+    "For analysis, gathers posts and analytics through a logged-in browser or your export, separating originals, replies and reposts.",
+    "Delivers findings with evidence, specific actions, metrics to watch and a review date, then updates your strategy notes."
+  ],
+  "requirements": [
+    "An X account; for account analysis, a browser the agent can use while you are logged in to X, or an exported analytics file."
+  ],
+  "examplePrompts": [
+    "Help me write an X thread about my side project's first month.",
+    "Analyze my X account and tell me what to post next month.",
+    "Give me tweet topic ideas for this week based on what I'm building.",
+    "Review this tweet draft before I post it."
+  ],
+  "tags": ["x", "twitter", "social media", "chinese", "audience growth"]
+}

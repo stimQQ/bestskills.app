@@ -1,0 +1,37 @@
+{
+  "tagline": "Edits AI-assisted papers and NSF or NIH grant proposals into clear, precise prose in your own voice, without touching numbers or citations.",
+  "overview": [
+    "Academic Humanizer is an editing pass for researchers who used AI to help draft a paper section, thesis chapter, rebuttal or funding proposal and now find the text generic, wordy and unlike their own writing. It was built by a research team that compared AI drafts with its own accepted papers and funded proposals. It is meant for academic prose only, not blogs or marketing, and its authors stress that it is not for evading AI detection and does not remove your duty to disclose AI use.",
+    "General humanizers make text casual, which damages scholarly writing. This skill removes AI tells such as 'paves the way', 'extensive experiments', 'In recent years...', 'delve' and em dashes, splits clause-stacked sentences, and enforces a rule that no verb is stronger than its evidence, so 'prove' may become 'show' and 'a large improvement' becomes an attributed range. It deliberately keeps evidence-based hedging, passive voice where the actor does not matter, 'we', definitions and symbols. Given your earlier papers, it matches your rhythm, hedging and phrasing, and the target venue's register.",
+    "For grant proposals it switches modes: it keeps the ambitious vision reviewers expect, puts most effort into the first pages they score, follows the NSF Project Summary and NIH Specific Aims structures, and checks that each aim has credible support, flagging gaps rather than inventing preliminary data. It lists every problem before rewriting. You get cleaned text covering everything the original did, plus a short change report confirming that no number, equation or citation was altered."
+  ],
+  "capabilities": [
+    "Removes generic AI phrasing, formulaic openers, empty intensifiers, novelty padding and citation dumps from academic drafts.",
+    "Matches each claim to its evidence, downgrading verbs like 'prove' and turning vague magnitudes into attributed ranges.",
+    "Preserves scholarly conventions: calibrated hedging, passive voice, 'we', equations, symbols and every citation key.",
+    "Matches your voice from earlier papers and the register of venues such as ICLR, NeurIPS, Nature or PNAS.",
+    "Restructures NSF Project Summaries and NIH Specific Aims pages around the hook, gap, central idea, aims and payoff.",
+    "Flags weak proposal moves such as aims that only name a technique, aims that collapse if one fails, and boilerplate broader impacts."
+  ],
+  "useCases": [
+    "Your AI-assisted introduction opens with 'In recent years, X has attracted increasing attention' and promises extensive experiments.",
+    "You are submitting to NeurIPS and want the draft to sound like your previous accepted papers rather than a chatbot.",
+    "Your NIH Specific Aims page has a hedged central hypothesis, and Aim 2 depends entirely on Aim 1 succeeding.",
+    "A co-author worries the abstract overclaims and you want each verb checked against the tables."
+  ],
+  "howItWorks": [
+    "Reads the manuscript and any writing sample you provide, and notes whether it is a paper or a proposal and the target venue or agency.",
+    "Audits the text before editing, listing each AI pattern with its location and proposed fix, and the evidence status of each claim.",
+    "Rewrites with the same structure and content, removing tells, matching claims to evidence and keeping legitimate hedging.",
+    "In proposal mode, edits the opening pages hardest and checks each ambitious claim against the preliminary data, prior work or collaborators you supplied.",
+    "Returns the cleaned text and a short change report, confirming that no number, equation or citation was changed."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Clean up the AI phrasing in this paper section but keep every number and citation.",
+    "Edit my NSF Project Summary so the intellectual merit and broader impacts are sharper.",
+    "Match my voice from this earlier paper and revise the related work section for ICLR.",
+    "Check whether the claims in this abstract are stronger than my results support."
+  ],
+  "tags": ["academic writing", "grant proposals", "editing", "ai writing", "research papers"]
+}

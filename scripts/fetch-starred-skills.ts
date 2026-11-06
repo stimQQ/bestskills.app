@@ -12,6 +12,9 @@
  *     example skills and copies, then write .cache/skills-pipeline/pool.json plus
  *     review-input.tsv: the candidates that still need an audience review.
  *
+ *   pnpm fetch-skills review-input [--review-min-stars=2000] [--review-per-repo=10]
+ *     Rewrite review-input.tsv from the existing pool, e.g. to review the next star tranche.
+ *
  *   pnpm fetch-skills select [--limit=100] [--per-repo=3]
  *     Read data/skill-review.json (audience + category per candidate), keep the
  *     "general" audience skills, cap each repo, rank by stars and write
@@ -43,6 +46,8 @@ const MIN_STARS = Number(argValue('min-stars') ?? 100);
 const POOL_REPOS = Number(argValue('repos') ?? 800);
 /** Max candidates per repo sent to the audience review (README order). */
 const REVIEW_PER_REPO = Number(argValue('review-per-repo') ?? 10);
+/** Only queue candidates from repos with at least this many stars for review (review in tranches). */
+const REVIEW_MIN_STARS = Number(argValue('review-min-stars') ?? 0);
 const LIMIT = Number(argValue('limit') ?? 100);
 const PER_REPO = Number(argValue('per-repo') ?? 3);
 const REFRESH = argv.includes('--refresh');
@@ -95,7 +100,7 @@ const SKIP_DIR_SEGMENTS = new Set([
  * inside an app for its own runtime, not standalone skills.
  */
 const NON_SKILL_SEGMENT =
-  /^(examples?|samples?|sample[-_]skills|example[-_]skills|tests?|__tests__|fixtures?|templates?|cookbook|demos?|docs?|test-?data|tutorials?|benchmarks?|prototypes?|bundled|builtin|_?default[-_]skills|agent-harness|backend)$/i;
+  /^(examples?|samples?|sample[-_]skills|example[-_]skills|tests?|__tests__|fixtures?|templates?|cookbook|demos?|docs?|test-?data|tutorials?|benchmarks?|prototypes?|bundled|builtin|builtin[-_]skills|internal[-_]skills|_?default[-_]skills|agent-harness|backend|archived?|deps|vendor(ed)?|third[-_]party|references?)$/i;
 
 /**
  * The catalog is for independent creators' skills. Skills published by large companies
@@ -110,12 +115,102 @@ const EXCLUDED_SOURCES = new Set(
     'awslabs', 'meta', 'facebookresearch', 'huggingface', 'nvidia', 'apple', 'stripe',
     'bytedance', 'larksuite', 'alibaba', 'antvis', 'agentscope-ai', 'tencent', 'baidu',
     'minimax-ai', 'genspark-ai', 'heygen-com', 'opendatalab', 'cherryhq', 'firecrawl',
-    'chromedevtools', 'langgenius', 'lobehub', 'paperclipai',
+    'chromedevtools', 'langgenius', 'lobehub', 'paperclipai', 'iflytek', 'opensensenova', 'fireredteam',
+    'google-deepmind',
     // tutorial repos whose skills are teaching examples
     'luongnv89/claude-howto', 'shanraisshan/claude-code-best-practice', 'eigent-ai/eigent',
+    'zebbern/claude-code-guide', 'xianyu110/awesome-openclaw-tutorial', 'jjyaoao/helloagents',
+    'lhfer/claude-howto-zh-cn', 'tinyfish-io/tinyfish-cookbook',
+    'forceinjection/ai-fundamentals',
     // skills that only work inside one app's runtime
     'calesthio/openmontage', 'zhayujie/cowagent', 'leon-ai/leon', 'danielmiessler/lifeos',
-    'spinabot/brigade', 'neilsonnn/image-blaster', 'nexmoe/vidbee',
+    'spinabot/brigade', 'neilsonnn/image-blaster', 'nexmoe/vidbee', 'thinkinaixyz/deepchat',
+    'nightly-labs/openbot', 'shareai-lab/kode-cli', 'marker-inc-korea/autorag', 'breferrari/obsidian-mind',
+    'wendy7756/ai-video-transcriber', 'taylorwilsdon/google_workspace_mcp', 'nexu-io/nexu',
+    'blazickjp/arxiv-mcp-server',
+    // skills whose main job is driving one product's own app, CLI or paid API
+    'laofeng-mouse/flyingmouse-format', 'ginobefun/bestblogs', 'scrapecreators', 'dingtalk-real-ai',
+    // collections of sample agents, and coding harnesses with bundled helper skills
+    'mergisi/awesome-openclaw-agents', 'parcadei/continuous-claude-v3',
+    // skill sources a plugin generates into your notes vault, not standalone skills
+    'agenticnotetaking/arscontexta',
+    // health advice delivered as a practitioner persona
+    'jangviktor-web/nihaixia', 'juneyaooo/nihaisha-nishi-tcm',
+    // entry points or parts of a larger suite that do not work when installed alone
+    'zenstory-ai/drama-skills', 'gnekt/my-brain-is-full-crew', 'imraywang/wewrite', 'ar9av/obsidian-wiki',
+    'aipoch/open-science',
+    // repackaged copies: Anthropic's artifact formats, and Yuan1z0825/nature-skills
+    'jimliu/baoyu-design', 'galaxy-dawn/claude-scholar',
+    // need a paid account or API that the skill description leaves out
+    'nowork-studio/notfair-plugin', 'geekjourneyx/md2wechat-skill', 'davidondrej/skills', 'feitangyuan/onetake',
+    // thin one-page prompts that mainly promote the author's connector
+    'irinabuht12-oss/marketing-skills',
+    // hard-coded to the author's own machine, or heavy installers aimed at technical users
+    'mitsuhiko/agent-stuff', 'joeseesun/qiaomu-anything-to-notebooklm', 'jordan-gibbs/hyperresearch',
+    'wubing2023/paperspine', '0xnyk/council-of-high-intelligence',
+    // licence forbids the work use the skill is built for
+    'gordensun/gordenpptskill',
+    // rules written for software documentation
+    'aminblg/simpleenglish',
+    // companions to one product's app, CLI, MCP server or hosted service
+    'agentchengfeng/chengfeng-videocut-skills', 'narratorai-studio/narrator-ai-cli-skill', 'public-clis/twitter-cli',
+    'openags/paper-search-mcp', '0xsline/openchatcut', 'alphagbm/skills', 'digitalinnovationone/dio-agent',
+    'badlogic/pi-skills', 'pinvou/pinvou-agent', 'heshengtao/super-agent-party',
+    'supreme-gg-gg/instagram-cli', 'leanmcp/gateway-skills', 'zhuyansen/new-term-radar',
+    'scenario-labs',
+    // translations or collections of other authors' skills
+    'xu-xiang/everything-claude-code-zh', 'prat011/awesome-llm-skills', 'kiterlin/anti-defensive-writing',
+    'momozi1996/awesome-ai-persona-skills',
+    // a fork of bradautomates/claude-video's watch, which is listed; an EasyRead app companion
+    'taoufik123-collab/claude-watch', 'edwardxlai/easyread',
+    // skills bundled inside an app, a company framework or a product playground
+    'openakita/openakita', 'freestylefly/wechatbridge', 'trpc-group', 'actionbook/actionbook',
+    // personal agent configuration repos, and companions to a code library
+    'pedrohcgs/claude-code-my-workflow', 'feiskyer/claude-code-settings', 'kennethreitz/pytheory',
+    'fcakyon/claude-codex-settings', 'openlair/dr-claw', 'mateaix/mateclaw',
+    'huangserva/skill-prompt-generator', 'coderwanfeng/python-office', 'prismer-ai/prismercloud',
+    'openraiser/nanoresearch', 'https-deeplearning-ai/sc-agent-skills-files',
+    // need the rest of their suite, the author's own assets, or Windows PowerPoint to run
+    'mromidev/claude-animated-shorts', 'huang-sir1/radiology-skills', 'huangkiki/dailypaper-skills',
+    'andyhuo520/digital-human-koubo', 'gabberflast/academic-pptx-skill', 'lixiaoxiao9888-create/manju-laoli-skill',
+    'ziguishian/xhs-visual-director-skill', 'crazyykhllc-bit/cyberppt', 'echris6/motion-video-kit',
+    'undefined-ui/second-brain-os', 'nomadamas/slides-grab', 'chubbyguan/chubbyskills', 'iamzifei/show-me-the-money',
+    'pengjunchi0/codex-visio-paper-figure-skill', 'spark-to-paper-skills/paperjury', 'rohunvora/x-research-skill',
+    'adithya-s-k/manim_skill', 'renezander030/capcut-cli', 'shang-zhu/violin', 'jackwener',
+    // half of it is a copy of blader/humanizer, which is listed
+    'mikiarlo3/ai-copywriter',
+    // no longer maintained
+    'vibe-motion/skills',
+    // political leader persona
+    'leezythu/maoxuan-skill',
+    // fake-looking customer photos, bot-like account automation, scraping logged-in pages
+    'liangdabiao/ecom-details-image', 'autoclaw-cc/xiaohongshu-skills', 'jesseovo/last30days-skill-cn',
+    // writes whole competition papers
+    'xiaomacoltai/math-modeling-skill',
+    // developer workflow plugins and tool chains
+    'rohitg00/pro-workflow', 'aldegad/sprite-gen', 'softaworks/agent-toolkit', 'yctimlin/mcp_excalidraw',
+    // pickup-style dating advice persona
+    'hotcoffeeshake/tong-jincheng-skill',
+    // suites whose skills need the rest of the repo or plugin installed to work
+    'agricidaniel/claude-blog', 'aaron-he-zhu/aaron-marketing-skills', 'romainsimon/paperasse',
+    // repo no longer available on GitHub
+    'cbrock84/headcount',
+    // includes steps for getting past a platform's content moderation
+    'liangdabiao/seedance2-storyboard-generator',
+    // Python function lists that return raw data, aimed at developers
+    'rkiding/awesome-finance-skills',
+    // a third Seedance 2.0 prompt guide; two are already listed
+    'songguoxs/seedance-prompt-skill',
+    // an edit kit that bundles other authors' skills (HeyGen's hyperframes, ConardLi's motion-showreel)
+    'nateherkai/herk-edit-kit',
+    // only runs through OpenClaw's built-in browser, or through the author's own toolkit repo
+    'xiangyu-cas/xiaohongshu-ops-skill', 'digitalsamba/claude-code-video-toolkit',
+    'gnipbao/story-to-handdrawn-video', 'weizhena/deep-research-skills', 'getkimchi/kimchi',
+    'ginlix-ai/langalpha', 'hao0321/video-autopilot-kit',
+    // pins a model id that does not exist
+    'op7418/youtube-clipper-skill',
+    // a company's own booking service, and sample skills of an agent platform
+    'tourmind-com', 'francyjglisboa/agent-skills-platform',
     // command-line wrappers that need a separate per-app harness installed first
     'hkuds/cli-anything',
     // a skill generator whose books/ folder holds showcase output, not maintained skills
@@ -126,6 +221,80 @@ const EXCLUDED_SOURCES = new Set(
     'guillaumemeyer/watermarks-remover',
   ].map((s) => s.toLowerCase()),
 );
+
+/**
+ * Single skills left out of an otherwise listed repo, by pool key (`owner/repo:path`):
+ * sub-commands of a skill that is already listed, routers and shims, and second-language
+ * copies of the same skill.
+ */
+const EXCLUDED_SKILLS = new Set([
+  // entry shim and re-run command of humanize-korean
+  'epoko77-ai/im-not-ai:skills/humanize',
+  'epoko77-ai/im-not-ai:skills/humanize-redo',
+  // Chinese versions of skills listed in English from the same repo
+  'dexhunter/seedance2-skill:zh',
+  'Adkid-Zephyr/anti-defensive-writing-Skill:skills/anti-defensive-writing',
+  // need another skill from the same suite to work, or depend on the author's own setup
+  'charlie947/social-media-skills:skills/newsletter-voice',
+  'Jakeschincariol/instagram-agent-skill:skills/ig-viral',
+  'mcncarl/yichen-skills:yichen-asr',
+  // need paid API keys the description leaves out, or mostly developer features
+  'ericosiu/ai-marketing-skills:podcast-ops',
+  'ericosiu/ai-marketing-skills:finance-ops',
+  'steipete/agent-scripts:skills/openai-image-gen',
+  // overlap with skills already listed (portfolio-case-study, json-canvas, canvas)
+  'Owl-Listener/designer-skills:designer-toolkit/skills/case-study',
+  'axtonliu/axton-obsidian-visual-skills:obsidian-canvas-creator',
+  // the same author's copies of skills already listed (lieflat-less-ai-tone, ig-human), and a third Excalidraw skill
+  'larashero3-dotcom/writing-dna-skill:skills/lieflat-less-ai-tone',
+  'Jakeschincariol/linkedin-agent-skill:skills/li-human',
+  'xstongxue/best-skills:skills/excalidraw-diagram',
+  'alchaincyf/huashu-skills:huashu-design',
+  'alchaincyf/huashu-skills:huashu-proofreading',
+  'alchaincyf/huashu-skills:huashu-slides',
+  'mcncarl/yichen-skills:yichen-web-research',
+  'Unclecheng-li/AI_Animation:skills/lemo-opuscar',
+  'FANzR-arch/Numerologist_skills:bazi',
+  'wy51ai/edulab:skills/edu-analytic-geometry',
+  'steipete/agent-scripts:skills/nano-banana-pro',
+  'ReScienceLab/opc-skills:skills/logo-creator',
+  'ReScienceLab/opc-skills:skills/banner-creator',
+  'lishix520/academic-paper-skills:composer',
+  'juliye2025/evil-read-arxiv:conf-papers',
+  'enesozturk/dimensional-drawing:skills/dimensional-drawing-motion',
+  'SpaceZephyr/creator-buddy:',
+  'eternityspring/reelbench-skills:skills/video-scrub',
+  'juliye2025/evil-read-arxiv:extract-paper-images',
+  'juliye2025/evil-read-arxiv:paper-search',
+  // the reference files it depends on are missing from the repo
+  'star23/Day1Global-Skills:tech-earnings-deepdive',
+  // a router to ~30 sibling skills, and the planning half of a two-step video pipeline
+  'kostja94/marketing-skills:skills/strategies/structure/seo',
+  'feicaiclub/video-spec-builder:',
+  // rewrites text to beat AI-detection scores in theses
+  'xstongxue/best-skills:skills/paper-write',
+  // bundled scripts need an undisclosed paid API key, or don't do what the description says
+  'ericosiu/ai-marketing-skills:autoresearch',
+  'ericosiu/ai-marketing-skills:deck-generator',
+]);
+
+/**
+ * Repos whose skills are stages, modes or sub-commands of one tool (a status board, a
+ * router, an onboarding step...). Only the first skill in README order is listed.
+ */
+const SINGLE_SKILL_REPOS = new Set(
+  [
+    'XBuilderLAB/cheat-on-content', 'epoko77-ai/im-not-ai', 'conorbronsdon/avoid-ai-writing',
+    'Nanako0129/sepia',
+    'sergebulaev/linkedin-skills', 'Norman-bury/research-writing-skill', 'LigphiDonk/academic-figure-generator',
+    'Jakeschincariol/founder-skill', 'alchaincyf/huashu-skills',
+    'Agents365-ai/video-podcast-maker',
+  ].map((s) => s.toLowerCase()),
+);
+
+/** Descriptions of Anthropic's own document skills; other repos often bundle copies of them. */
+const ANTHROPIC_COPY =
+  /^(comprehensive (document creation|pdf manipulation|spreadsheet creation)|presentation creation, editing, and analysis|use this skill (whenever|any ?time) the user wants to (create, read, edit, or manipulate word|do anything with pdf|use or create a \.?pptx|.*spreadsheet)|use this skill any ?time a (\.pptx|spreadsheet file)|create, edit, analyze, or convert excel spreadsheets)/i;
 
 function isExcludedSource(source: string): boolean {
   const lower = source.toLowerCase();
@@ -533,11 +702,24 @@ async function parseCandidate(candidate: Candidate): Promise<ParsedSkill | null>
 // ---------------------------------------------------------------------------
 
 /**
- * Within one repo, prefer the main copy (shallowest path) over ports like skills-codex/x.
- * Across repos, prefer Anthropic's own repo, then the oldest repo (likely the original
- * author), then the most stars.
+ * Skills already in data/skills-catalog.json, by pool key, with their ids. A rebuilt pool
+ * keeps these as the winning copy and keeps their ids, so published URLs never change.
+ */
+const LISTED_IDS: Map<string, string> = new Map(
+  (readJson<{ skills: Array<{ id: string; source: string; path: string }> }>(CATALOG_FILE)?.skills ?? []).map(
+    (s) => [`${s.source}:${s.path}`, s.id],
+  ),
+);
+const poolKey = (s: Candidate) => `${s.repo.full_name}:${s.dir}`;
+
+/**
+ * A skill that is already listed always wins. Otherwise, within one repo, prefer the main
+ * copy (shallowest path) over ports like skills-codex/x. Across repos, prefer Anthropic's
+ * own repo, then the oldest repo (likely the original author), then the most stars.
  */
 function preferred(a: ParsedSkill, b: ParsedSkill): ParsedSkill {
+  const listed = (s: ParsedSkill) => LISTED_IDS.has(poolKey(s));
+  if (listed(a) !== listed(b)) return listed(a) ? a : b;
   if (a.repo.full_name === b.repo.full_name) {
     const segments = (s: ParsedSkill) => (s.dir ? s.dir.split('/') : []);
     // 1. the repo root or a skills/ folder, 2. not a hidden folder, 3. shallowest, 4. shortest
@@ -588,7 +770,17 @@ function dedupe(skills: ParsedSkill[]): ParsedSkill[] {
 function assignIds(skills: ParsedSkill[]): Map<ParsedSkill, string> {
   const ids = new Map<ParsedSkill, string>();
   const taken = new Set<string>();
-  const ordered = [...skills].sort((a, b) => b.repo.stars - a.repo.stars || a.name.localeCompare(b.name));
+  // Listed skills keep the id they were published under.
+  for (const skill of skills) {
+    const id = LISTED_IDS.get(poolKey(skill));
+    if (id) {
+      ids.set(skill, id);
+      taken.add(id);
+    }
+  }
+  const ordered = [...skills]
+    .filter((skill) => !ids.has(skill))
+    .sort((a, b) => b.repo.stars - a.repo.stars || a.name.localeCompare(b.name));
 
   for (const skill of ordered) {
     const [owner, repoName] = skill.repo.full_name.split('/');
@@ -752,15 +944,28 @@ async function buildPool() {
 
   fs.writeFileSync(POOL_FILE, JSON.stringify(pool, null, 1));
 
-  // Candidates that still need an audience decision (not yet in data/skill-review.json).
+  console.log(`\nWrote ${pool.length} candidates to ${path.relative(ROOT, POOL_FILE)}`);
+  console.log(`  ${pool.filter((p) => !p.needsReview).length} are clearly developer skills (skipped)`);
+  writeReviewInput(pool);
+}
+
+/**
+ * Write review-input.tsv: candidates that still need an audience decision (not yet in
+ * data/skill-review.json), at most REVIEW_PER_REPO per repo in README order. Skills from
+ * excluded sources or non-skill folders are left out, since select drops them anyway.
+ */
+function writeReviewInput(pool: PoolEntry[]) {
   const reviewed = readJson<Record<string, ReviewDecision>>(REVIEW_FILE) ?? {};
   const reviewByRepo = new Map<string, PoolEntry[]>();
-  for (const entry of pool.filter((p) => p.needsReview)) {
+  const queue = pool.filter(
+    (p) => p.needsReview && !isExcludedSource(p.source) && !isNonSkillPath(p.path) && !EXCLUDED_SKILLS.has(p.key),
+  );
+  for (const entry of queue) {
     reviewByRepo.set(entry.source, [...(reviewByRepo.get(entry.source) ?? []), entry]);
   }
   const toReview = [...reviewByRepo.values()]
     .flatMap((entries) => entries.sort((a, b) => a.readmeRank - b.readmeRank).slice(0, REVIEW_PER_REPO))
-    .filter((p) => !reviewed[p.key])
+    .filter((p) => !reviewed[p.key] && p.stars >= REVIEW_MIN_STARS)
     .sort((a, b) => b.stars - a.stars);
   const clean = (s: string) => s.replace(/[\t\n]/g, ' ');
   fs.writeFileSync(
@@ -769,10 +974,8 @@ async function buildPool() {
       .concat(toReview.map((p) => [p.key, p.name, p.stars, clean(p.description.slice(0, 400)), clean(p.repoDescription.slice(0, 150))].join('\t')))
       .join('\n'),
   );
-
-  console.log(`\nWrote ${pool.length} candidates to ${path.relative(ROOT, POOL_FILE)}`);
-  console.log(`  ${pool.filter((p) => !p.needsReview).length} are clearly developer skills (skipped)`);
-  console.log(`  ${toReview.length} need an audience review → ${path.relative(ROOT, REVIEW_INPUT_FILE)}`);
+  const repos = new Set(toReview.map((p) => p.source)).size;
+  console.log(`  ${toReview.length} candidates from ${repos} repos need an audience review → ${path.relative(ROOT, REVIEW_INPUT_FILE)}`);
 }
 
 // ---------------------------------------------------------------------------
@@ -785,7 +988,13 @@ function selectCatalog() {
   const review = readJson<Record<string, ReviewDecision>>(REVIEW_FILE) ?? {};
 
   const reviewedGeneral = pool.filter((p) => review[p.key]?.audience === 'general');
-  const general = reviewedGeneral.filter((p) => !isExcludedSource(p.source) && !isNonSkillPath(p.path));
+  const general = reviewedGeneral.filter(
+    (p) =>
+      !isExcludedSource(p.source) &&
+      !isNonSkillPath(p.path) &&
+      !EXCLUDED_SKILLS.has(p.key) &&
+      !ANTHROPIC_COPY.test(p.description.trim()),
+  );
   console.log(
     `${reviewedGeneral.length} of ${pool.length} candidates are reviewed as everyday-user skills; ` +
       `${general.length} remain after excluding company, tutorial and bundled skills`,
@@ -804,7 +1013,7 @@ function selectCatalog() {
         seenNames.add(name);
         return true;
       })
-      .slice(0, PER_REPO);
+      .slice(0, SINGLE_SKILL_REPOS.has(entries[0].source.toLowerCase()) ? 1 : PER_REPO);
   });
 
   const selected = capped
@@ -905,9 +1114,10 @@ function mergeReview() {
 async function main() {
   ensureDir(CACHE_DIR);
   if (MODE === 'pool') await buildPool();
+  else if (MODE === 'review-input') writeReviewInput(readJson<PoolEntry[]>(POOL_FILE) ?? []);
   else if (MODE === 'merge-review') mergeReview();
   else if (MODE === 'select') selectCatalog();
-  else throw new Error(`Unknown mode "${MODE}". Use "pool", "merge-review" or "select".`);
+  else throw new Error(`Unknown mode "${MODE}". Use "pool", "review-input", "merge-review" or "select".`);
 }
 
 main().catch((error) => {

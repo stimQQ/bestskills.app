@@ -1,0 +1,45 @@
+{
+  "tagline": "Turns a topic or script into a finished explainer video, presented by an AI digital human or acted out in one of twelve animated styles.",
+  "overview": [
+    "Lanshu Create AI Presenter Video, by the creator Lanshu (岚叔), guides an AI coding agent through making a complete explainer video from a topic or a finished script. There are two routes. On the presenter route, a digital human made from one photo of an adult you have rights to speaks to camera, with captions and keyword graphics. On the styled route there is no presenter: each narrated phrase is acted out on screen. It suits educators and explainer creators, and the style names, voice defaults and examples are mostly Chinese.",
+    "It brings a strict production process. The full narration is recorded and checked with speech recognition first, and then sets the timing for lip movement, captions and cuts. Each job moves through eight stages, from intake to verified, and a checker script only lets it advance when the files exist. The nine visual styles include editorial paper, tech dashboard, notebook, pop-up book, pop comic, 3D one-take, drafting sheet, chalkboard and clay town; the three narrative styles are derivation, casefile and life-scene sitcom. Before any paid call it states the expected cost and runs a short pilot.",
+    "You get a master video, a smaller share copy, captions, a sheet of sample frames and quality reports, after loudness and decode checks pass. Setup is technical: it needs command-line tools, and the presenter route needs voice, video and lip-sync services that you choose and usually pay for. The styled route is 16:9 only and uses MiniMax for the voice unless you bring your own recording. It makes explainers, not ads or promo films."
+  ],
+  "capabilities": [
+    "Writes a 45 to 75 second script from a topic, or polishes your script without changing its facts.",
+    "Generates narration with a stock voice, and clones a real voice only from an authorized sample.",
+    "Creates a talking digital human from one authorized adult photo, with a lip-sync repair step when timing fails.",
+    "Acts out each line in one of twelve explainer styles, from chalkboard to clay town, at 16:9.",
+    "Adds word-timed captions, keyword callouts, chapter labels, a closing line and a one-frame recap.",
+    "States uploads, duration and known cost before paid generation, and stops after three rejected attempts.",
+    "Exports a loudness-normalized master and share copy, checked for black or frozen frames."
+  ],
+  "useCases": [
+    "You want a one-minute vertical video for Douyin or Xiaohongshu that explains a tech concept, presented by a digital version of yourself.",
+    "You need a faceless 16:9 explainer in a chalkboard or hand-drawn notebook style, with no presenter at all.",
+    "You already recorded the narration and want it turned into an animated explainer without paying for a new voice.",
+    "An earlier video needs new captions, a lip-sync fix or a re-export at a different loudness."
+  ],
+  "howItWorks": [
+    "Picks the presenter or styled route from your request, or asks once and shows the style gallery.",
+    "Creates a job folder with a Python script, confirms image rights, adult status and voice permission, and locks the script.",
+    "Records the full narration, checks it with speech recognition, and uses its timing as the master clock.",
+    "Generates the presenter video in segments after a low-cost pilot, or builds the styled film with HyperFrames, a video-rendering tool.",
+    "Places captions and graphics on the timeline, renders, and finishes with FFmpeg loudness and decode checks.",
+    "Runs a state checker that marks the job verified only when every required file and report exists."
+  ],
+  "requirements": [
+    "An agent that can run shell commands, such as Claude Code or Codex",
+    "Python 3.9 or later, FFmpeg with ffprobe, Bash and jq",
+    "For the presenter route: an authorized photo of one adult, plus voice, presenter-video and lip-sync services of your choice (usually paid cloud APIs, though local models also work)",
+    "For the styled route: Node.js, rsync and Python with numpy",
+    "For the styled route voice: a MiniMax API key, unless you supply your own recorded narration"
+  ],
+  "examplePrompts": [
+    "Make a one-minute digital human explainer about context engineering using my photo.",
+    "Create a chalkboard-style explainer video about how KV cache works.",
+    "What explainer video styles do you have?",
+    "Fix the lip sync in my last presenter video and export it again."
+  ],
+  "tags": ["explainer video", "digital human", "ai video", "animation", "chinese"]
+}

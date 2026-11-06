@@ -1,0 +1,43 @@
+{
+  "tagline": "Draws illustrations, animated loops, scored films, explainers and interactive web art entirely in code, in 32 hand-made art styles.",
+  "overview": [
+    "A creative studio for people who want pictures and short films without stock assets or image generators. Every frame is drawn by code, so the same project renders the same pixels and the same sound on any machine and at any size. It makes stills such as covers and posters, looping stickers and animated logos, story films of any length, 3D motion graphics, explainers, product launch videos, art that reacts to a web page, and step-by-step drawing lessons. Styles range from watercolour, woodcut and sumi-e to pixel art, risograph and toy bricks.",
+    "What the skill adds is craft and process. It starts by asking one question at a time about what you are making, the style, the shape, the length, the sound and the characters. It proves the look on one still before building anything, and for films writes the story in three sentences, then gets your approval on one sample frame and one eight-second music sample before building the rest. Music is composed as notes in code, sound effects are timed to frames, a fresh reviewer agent critiques the work, and checking tools test for frozen moments, cut-off text, sync and loudness.",
+    "You get PNG stills, GIF, MP4, WebM or APNG files and a single offline HTML player. Narration can use macOS voices for drafts, the free local Kokoro voice, your own recordings, or paid Google, OpenAI or ElevenLabs voices, which it asks about first. An optional 373 MB download adds recorded piano, harp and other instruments. The author is clear that the AI cannot hear the music or watch the film, so a person must listen and watch before anything ships."
+  ],
+  "capabilities": [
+    "Renders stills, loops and films in 32 styles, each with its own way of making marks, not just a colour swap.",
+    "Films any picture drawing itself, in the order an artist in that medium would work.",
+    "Composes an original score in one of 21 music styles and checks key, loudness and balance.",
+    "Adds narration with word-timed subtitles and checks every spoken word against the script.",
+    "Builds launch videos from a template using your product's own screens, fonts, colours and logo.",
+    "Keeps a character identical across shots and styles, and can match a style from an image you supply.",
+    "Makes interactive web art, such as a mascot that follows the cursor or reacts to a form."
+  ],
+  "useCases": [
+    "You need a hand-drawn-looking hero image and matching spot illustrations for your blog.",
+    "You want a 30-second animated explainer with music and voice-over for a product page.",
+    "You want a timelapse of a woodblock-style picture being made, for a social post.",
+    "You are learning to draw and want a lesson that shows how to build up a figure step by step."
+  ],
+  "howItWorks": [
+    "Asks one question at a time about the piece, style, shape, length, sound and characters, and writes a short brief.",
+    "Sets up a project folder with Node.js and a headless Chromium browser, then draws one look-defining still for your approval.",
+    "For films, writes the story and a beat grid, gets your approval on a music sample, then builds the whole piece.",
+    "Runs its checking tools for repeatability, frozen frames, readable text, audio sync and loudness, plus a fresh reviewer agent.",
+    "Renders the final files at every requested size and tells you what it verified and what only a person can judge."
+  ],
+  "requirements": [
+    "Node.js 20 or newer; project setup installs a headless Chromium browser through Playwright",
+    "ffmpeg for anything that moves (loops, films and video exports)",
+    "For narration: a voice source (macOS voices for drafts, free local Kokoro, your own recordings, or a paid Google Gemini, OpenAI or ElevenLabs API key) plus whisper.cpp to check the words",
+    "Optional: about 373 MB of disk space for the recorded-instrument sound pack"
+  ],
+  "examplePrompts": [
+    "Draw a woodcut-style illustration of a fox in the snow for my book cover.",
+    "Make a looping pixel-art animation of a cat chasing fireflies.",
+    "Create a 60-second vertical launch video for my app with music and narration.",
+    "Teach me how to draw a heron, step by step."
+  ],
+  "tags": ["animation", "illustration", "video", "motion graphics", "music"]
+}

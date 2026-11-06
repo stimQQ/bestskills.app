@@ -1,0 +1,39 @@
+{
+  "tagline": "Prepares you for salary talks, price disputes and tough deals with Chris Voss's tactical empathy methods, ready phrases and a scored plan.",
+  "overview": [
+    "Negotiation is a coaching framework based on Never Split the Difference, the book by former FBI hostage negotiator Chris Voss. It is for anyone facing a conversation where something is at stake: asking for a raise, pushing back on a supplier's price, settling contract terms or calming a tense client. You describe the situation and the other side, and the agent helps you plan what to say and how to respond when the talk gets difficult. It is written in English and needs nothing extra.",
+    "Rather than general advice, it applies specific techniques from the book: mirroring the other person's last few words, labelling their feelings with phrases like 'It sounds like', open 'How' and 'What' questions instead of 'Why', an accusation audit that names their objections before they do, and the Ackerman sequence of offers at 65, 85, 95 and 100 percent of your target. It also helps you set your walk-away point, read the other side's style and look for hidden facts that change the deal.",
+    "It scores your preparation out of 10 against a six-question checklist plus points for execution, and tells you exactly what is missing. Many of its examples come from sales and business settings, but the same methods apply to personal conversations. It gives you a plan and wording, not a guaranteed outcome, and it follows one school of negotiation rather than surveying them all."
+  ],
+  "capabilities": [
+    "Drafts an accusation audit listing every negative thing the other side may think, for you to say up front.",
+    "Writes three to five calibrated 'How' and 'What' questions tailored to your situation.",
+    "Builds an Ackerman offer plan with shrinking steps, a precise final number and a non-money extra.",
+    "Suggests mirrors and labels for what the other person is likely to say.",
+    "Helps you define your BATNA, your best alternative if no deal is reached, before you start.",
+    "Gives scripts for tricky moments, such as an extreme first offer or a counterpart who goes silent.",
+    "Scores your preparation out of 10 and lists the gaps you still need to close."
+  ],
+  "useCases": [
+    "Your annual review is next week and you want to ask for a raise from $95,000 to $110,000.",
+    "A supplier raised prices by 15 percent and says they will not budge.",
+    "A client keeps adding work without paying more, and you need a calm way to push back.",
+    "You received a job offer and want to negotiate salary and extra time off without souring the relationship.",
+    "A deal has stalled and the other side has stopped replying to your emails."
+  ],
+  "howItWorks": [
+    "Asks about the situation, what you want, your walk-away point and what you know about the other side.",
+    "Identifies the counterpart's likely style, such as analyst, accommodator or assertive, and the pressures they face.",
+    "Prepares an accusation audit, calibrated questions, labels and, for money talks, an Ackerman offer sequence.",
+    "Flags common mistakes such as splitting the difference, chasing a quick yes or asking 'Why?'.",
+    "Scores the plan out of 10 and tells you which preparation steps are still missing."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Help me prepare to ask my manager for a raise.",
+    "The vendor won't budge on price. How should I negotiate?",
+    "Write an accusation audit for my meeting with an unhappy client.",
+    "I want $120K for this job offer. Plan my counter-offers."
+  ],
+  "tags": ["negotiation", "salary", "difficult conversations", "deals"]
+}

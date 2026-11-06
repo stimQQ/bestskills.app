@@ -1,0 +1,38 @@
+{
+  "tagline": "Shows why your product, idea or content is not being shared and how to fix it, using Jonah Berger's six STEPPS drivers of word of mouth.",
+  "overview": [
+    "Contagious is a marketing framework based on the book Contagious: Why Things Catch On by Wharton professor Jonah Berger. It is for marketers, founders, creators and anyone launching something who wants people to talk about it without relying only on paid ads. You describe your product, campaign or piece of content, and the agent explains how shareable it is and what to change. It works in English and needs no extra tools.",
+    "Instead of vague 'make it go viral' tips, it checks your idea against six drivers of sharing, called STEPPS: Social Currency (does sharing it make people look good), Triggers (what everyday cue reminds people of it), Emotion (does it spark high-energy feelings like awe or amusement), Public (can others see it being used), Practical Value (is it useful enough to pass on) and Stories (is the brand built into a story people retell). It scores each driver and suggests concrete fixes, drawing on cases like Kit Kat, Blendtec and Hotmail.",
+    "You get a score out of 10, the drivers to strengthen next, and ideas such as copy lines, launch plans or shareable features. It reminds you that most word of mouth happens offline, not on social media, and it sets ethical limits: no false scarcity, invented stories or outrage for clicks. It is a thinking framework, so it cannot promise that anything will spread."
+  ],
+  "capabilities": [
+    "Scores your idea on each of the six STEPPS drivers and converts the total to a mark out of 10.",
+    "Finds the remarkable angle in an ordinary product so people have a reason to mention it.",
+    "Suggests everyday cues, such as coffee breaks or payday, that keep your product top of mind.",
+    "Reframes content toward high-energy emotions like awe, excitement or amusement that make people share.",
+    "Applies the Trojan Horse test to check your brand is essential to the story people retell.",
+    "Plans which drivers to combine at each launch stage, from pre-launch to sustained growth.",
+    "Frames discounts with the Rule of 100: percentages under $100, dollar amounts above it."
+  ],
+  "useCases": [
+    "You launched a newsletter three months ago and readers like it, but almost nobody forwards it.",
+    "You are planning a product launch and want built-in reasons for people to talk about it.",
+    "You set up a referral program, but very few customers use it.",
+    "Your brand video got plenty of views, but nobody remembers which company made it."
+  ],
+  "howItWorks": [
+    "Asks what you want to spread, who it is for and where people come across it.",
+    "Runs the six-question STEPPS check, rating each driver as absent, weak or strong.",
+    "Opens deeper reference notes on individual drivers when needed, such as trigger worksheets or story templates.",
+    "Suggests specific fixes, copy patterns and feature ideas for the weakest drivers.",
+    "Reports the raw score, the mark out of 10 and which drivers to raise next."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Why is nobody sharing my newsletter?",
+    "Use STEPPS to make our product launch more shareable.",
+    "How can I get more word of mouth for my bakery?",
+    "Score this campaign idea for shareability and tell me what to fix."
+  ],
+  "tags": ["word of mouth", "marketing", "virality", "content strategy"]
+}

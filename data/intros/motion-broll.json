@@ -1,0 +1,45 @@
+{
+  "tagline": "Turns your talking-head video and its transcript into animated B-roll clips, with every change timed to a word you say on camera.",
+  "overview": [
+    "Motion B-roll is for creators who talk to camera and want motion graphics that illustrate what they are saying. You give the agent your video and, ideally, a transcript with timestamps, such as an SRT subtitle file from your editor, Descript or YouTube. It plans, animates and renders short clips that you drop into your own video editor. Every clip follows one look: a single shape that never cuts, but grows, reshapes and changes colour from state to state while an on-screen cursor clicks and drags to drive each change on a spoken word.",
+    "The skill brings its own animation engine, rules and process. It first inspects your footage, then shows a plan with one row per clip and waits for your approval. For each line it chooses a full-frame cutaway, a transparent panel in empty space beside a picture-in-picture shot of you, or nothing, and says why. It avoids cutting away during the opening hook or on personal and emotional lines, and keeps about two seconds of your face between cutaways. It never makes up numbers, quotes or results, using relative bars and placeholder text unless you give it real figures.",
+    "You end up with the clips, named by where they go on your timeline, a timing sheet, a preview of your video with the clips cut in, and two web pages for stepping through clips and comparing before and after. The preview is only for review; final placement, transitions and audio mixing happen in your own editor. The animated elements are app-like, such as buttons, sliders, charts, terminals and file cards, so it fits tech, product and explainer topics most naturally. Rendering is slower than real time."
+  ],
+  "capabilities": [
+    "Offers light, medium or heavy coverage, from two to four clips per minute up to most lines covered.",
+    "Detects whether you fill the frame, sit in a picture-in-picture box or the screen is black, and warns if the box moves.",
+    "Places full-frame cutaways of 3 to 10 seconds, or transparent panels beside you that can run 15 seconds or longer.",
+    "Animates buttons, progress bars, sliders, tabs, charts, search, file drag-and-drop and terminal typing, all morphing from one shape.",
+    "Uses a default warm gray, black, white and orange look, or your brand colours, logo and font.",
+    "Renders with motion blur at your video's frame rate: MP4 for cutaways, transparent ProRes 4444 MOV files for panels.",
+    "Builds a preview video plus a comparison page showing original and edited versions side by side, stacked or as a wipe."
+  ],
+  "useCases": [
+    "You recorded a video walking through a new app and want animated cutaways that show each step as you describe it.",
+    "Your edit puts you in a small box in the corner, and you want something moving in the empty space while you talk.",
+    "You have an SRT file from Descript and want B-roll that lands on your words without animating it by hand.",
+    "You want motion graphics in your brand colours for a product video, recreating screens from screenshots you provide."
+  ],
+  "howItWorks": [
+    "On first run, a setup script checks for Node.js, Python 3 and ffmpeg, and installs Playwright and the Chromium browser into a local motion folder.",
+    "Asks one round of questions: your video, transcript, how dense the graphics should be, the look, and anything to avoid or show.",
+    "Inspects the video with ffmpeg, makes a sheet of stills, turns the transcript into word timings, and presents a clip-by-clip plan for approval.",
+    "Writes each clip as a small web page on its animation engine, then captures stills at key words and fixes anything cramped, unreadable or mistimed.",
+    "Renders each clip frame by frame in a hidden Chromium browser, blending four sub-frames per frame with ffmpeg to create motion blur.",
+    "Assembles the preview video, a timing sheet listing what is illustrative, and the viewer and comparison pages in the motion/out folder."
+  ],
+  "requirements": [
+    "Node.js 18 or newer.",
+    "Python 3; the setup script installs the numpy package if it is missing.",
+    "ffmpeg installed on your computer, with the ProRes encoder (standard in Homebrew builds) for transparent panel clips.",
+    "Playwright and its Chromium browser, which the skill installs with npm on first run.",
+    "Optional: the faster-whisper Python package, to get word timings from the audio when you only have a plain-text transcript."
+  ],
+  "examplePrompts": [
+    "Make motion-graphic B-roll for my video at ~/Videos/launch.mp4, here is the SRT.",
+    "Add animated cutaways to this talking-head clip, timed to what I say.",
+    "I'm in a corner box for most of this video. Animate something in the empty space using my brand colours.",
+    "Create light B-roll overlays for only the strongest moments in this video."
+  ],
+  "tags": ["b-roll", "motion graphics", "talking-head video", "video editing"]
+}

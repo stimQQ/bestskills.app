@@ -1,0 +1,44 @@
+{
+  "tagline": "Cuts defensive disclaimers, stacked hedges and 'we tried our best' narration from proposals, articles and captions, while keeping limits that matter.",
+  "overview": [
+    "Stop That Shit Slop (STSS) is an editing skill for writing meant for readers: proposals, articles, case studies, captions and introductions. It targets one problem, defensive writing. That means sentences written for an imaginary critic, such as 'this is not intended to prove...', 'we may perhaps potentially...' or a paragraph about how carefully the sources were checked. It comes from a larger toolkit aimed at coding agents, but this part is about prose and can be installed on its own.",
+    "Rather than a banned-word list, it gives each defensive sentence a three-question test: who will use this sentence, what understanding or decision does it change, and what becomes misleading without it. Each sentence is then dropped, trimmed to one precise qualifier, moved next to the claim it limits, or kept. Before editing, the agent privately notes the facts, numbers, sources and stated uncertainty, then checks afterwards that nothing was lost or added and that no guess became a certainty. Legal, safety, financial and scope limits stay in.",
+    "In rewrite mode, the default, you get back only the tightened text, or your original unchanged if it was already direct. In audit mode you get a list of flagged sentences, the action for each and the smallest fix. It deliberately does not score text, guess whether it was AI-written or do general style clean-up."
+  ],
+  "capabilities": [
+    "Removes sentences that only narrate effort, anticipate criticism, apologise or list what the document does not attempt.",
+    "Collapses stacked hedges like 'may perhaps potentially' into one qualifier that matches the evidence.",
+    "Rewrites negative scope ('this is not a full redesign') as positive scope ('this covers intake and routing').",
+    "Keeps limits that change meaning or decisions, including legal, safety, financial, contractual and method-related ones.",
+    "Checks that no fact, number, source or person was dropped or invented, and that correlation did not become cause.",
+    "Offers an audit mode that lists each flagged sentence, the action and the smallest replacement.",
+    "Applies the same checks to text it drafts for you, including captions and its own introductory notes."
+  ],
+  "useCases": [
+    "Your project proposal opens with three sentences on what it does not cover before saying what it does.",
+    "An AI-drafted case study keeps saying the results 'may potentially suggest' something, and you want one clear qualifier.",
+    "You want a reviewer-style list of defensive sentences in a report without having the whole thing rewritten.",
+    "You need a caption for a design image without a note about how the image was verified."
+  ],
+  "howItWorks": [
+    "It picks rewrite or audit mode from your request, defaulting to rewrite when you just paste text.",
+    "It privately lists the facts, numbers, sources, strength of evidence and stated uncertainty in your material.",
+    "It tests each defensive sentence by who uses it and what it changes, then decides to drop, trim, move or keep it.",
+    "It rewrites to lead with the main point, state scope positively and place needed limits beside their claims.",
+    "It checks the result against its list of claims and returns only the requested text, or the audit findings."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "/stss rewrite -- Make this proposal direct.",
+    "/stss audit -- Find defensive padding in this report.",
+    "Cut the hedging and disclaimers from this pilot summary, but keep the real limits",
+    "Draft a short caption for this homepage mockup without any filler disclaimers"
+  ],
+  "tags": [
+    "editing",
+    "writing",
+    "proposals",
+    "hedging",
+    "clarity"
+  ]
+}

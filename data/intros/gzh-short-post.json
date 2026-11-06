@@ -1,0 +1,38 @@
+{
+  "tagline": "Writes punchy, text-only WeChat Official Account posts under 1,000 Chinese characters in a first-person voice without AI filler.",
+  "overview": [
+    "Short Post is a Chinese writing skill for people who run a WeChat Official Account (公众号) and want to publish quick, text-only pieces: one observation, one hands-on test, one opinion. It writes from scratch or condenses a long article or a pile of notes into a post of up to 1,000 characters with no images. Its instructions and output are in Chinese. It also knows the platform's limits, such as the 300-character cap on plain-text broadcast messages, and switches to that when asked.",
+    "Its value is a strict house style. Posts are first person and never lecture: 你 (you) appears at most once, in the closing call to action. It deletes AI-sounding phrases such as 本质上 (essentially) and 说白了 (put simply), limits 'not X but Y' sentences and dashes, and breaks paragraphs over about 70 characters for phone screens. It uses one of two structures, numbered points joined by a linking paragraph or a single idea developed step by step, and prefers the second. Openings start with a concrete detail; endings land on a specific scene.",
+    "You get a finished post plus the results of a 12-point checklist covering length, uses of 你, banned phrases, quote marks, dashes, paragraph length and a single call to action. When compressing a long piece, it picks the sharpest point and rewrites rather than excerpting. It will not invent data, cases or experiences you did not provide, and if your material holds more than four ideas it suggests cutting down or writing a longer article."
+  ],
+  "capabilities": [
+    "Writes WeChat Official Account posts of up to 1,000 Chinese characters with no images.",
+    "Condenses long articles or raw notes into one sharp point instead of summarizing every section.",
+    "Removes a blacklist of AI-sounding Chinese phrases and limits dashes and 'not X but Y' sentences.",
+    "Keeps a first-person, non-preachy voice, using 你 at most once.",
+    "Chooses between a numbered-points structure and a single-idea structure.",
+    "Switches to the 300-character limit for plain-text broadcast messages when asked.",
+    "Attaches a filled-in checklist showing each style rule was checked."
+  ],
+  "useCases": [
+    "You tested a new AI tool last night and want a quick 600-character post about what surprised you.",
+    "You wrote a 4,000-character article and want a short version for a busy day's push.",
+    "You have a sharp opinion about a trending product but no time for a long, illustrated article.",
+    "Your drafts keep sounding machine-written, full of 本质上 and 换句话说, and you want them to sound like a person."
+  ],
+  "howItWorks": [
+    "Settles the one sentence the reader should remember; if there isn't one yet, it does not start writing.",
+    "Picks a structure, numbered points or a single developing idea, defaulting to the single idea.",
+    "Writes an opening with a concrete scene or number, short paragraphs, and an ending on a specific image.",
+    "Adds exactly one call to action, such as inviting comments.",
+    "Runs its checklist on length, uses of 你, banned phrases, quote marks, dashes and paragraph length, and reports the results with the draft."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Write a short WeChat Official Account post, under 1,000 characters, about my test of a new AI agent.",
+    "Compress this long article into a short WeChat post with no images.",
+    "Write a quick text-only post about why I stopped using note-taking apps.",
+    "Write a plain-text broadcast message under 300 characters announcing my new series."
+  ],
+  "tags": ["wechat", "chinese writing", "short posts", "copywriting"]
+}

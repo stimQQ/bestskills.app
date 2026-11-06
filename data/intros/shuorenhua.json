@@ -1,0 +1,44 @@
+{
+  "tagline": "Strips filler, stock phrases and stiff wording from Chinese or English text while keeping your facts, numbers, commitments and voice intact.",
+  "overview": [
+    "Shuorenhua (Chinese for 'talk like a person') is an editing skill that cleans up the stiff, padded tone common in AI-assisted writing. It is written in Chinese and works best on Chinese text, though it also edits English. It suits anyone sending work updates, articles, product copy or replies who wants the text to read naturally. It does not judge whether a text was written by AI, give an AI score, or promise to get past AI detectors.",
+    "Its rules focus on what not to break. By default it only removes empty greetings, thanks and announcements, signposts like 'it is worth noting that', exact repetition, and roundabout wording such as 'completed the adjustment work on'. Numbers, dates, versions, conditions, hedges such as 'may', promises, who is responsible for what, quotes, technical terms and code blocks stay as they are. Toning down hype and cutting slogans happens only when you ask for plain wording. You can also set the scope: free restructuring, keep the structure, or edit only within each sentence.",
+    "By default you get back the full edited text with no scores or explanations, and if nothing needs changing it returns the original. You can ask it to only point out problems instead, and it will quote each issue and say what to fix. Claims that lean on unnamed sources, such as 'studies show', are kept with a note that a source is missing rather than turned into bare fact. Chinese public articles of about 1,000 characters or more keep their paragraph structure."
+  ],
+  "capabilities": [
+    "Removes empty greetings, previews, thanks, signposting phrases and exact repetition from Chinese or English text.",
+    "Simplifies roundabout noun phrases and stiff word order without swapping in new synonyms.",
+    "Preserves numbers, dates, conditions, hedges, promises, responsibilities, quotes, terms and code blocks.",
+    "Tones down hype words and drops empty slogans only when you ask for plain, non-promotional wording.",
+    "Works at three scopes: free restructuring, keep the structure, or edit within sentences only.",
+    "Offers an annotate-only mode that flags problems and suggests fixes without rewriting.",
+    "Notes claims attributed to unnamed studies or experts instead of deleting them or inventing sources."
+  ],
+  "useCases": [
+    "Your weekly update opens with 'Hello everyone, let me report in detail on this week's progress' and ends with thanks, and you want just the facts.",
+    "You drafted a Xiaohongshu or WeChat post with AI help and it reads like a press release.",
+    "Your launch copy is full of 'ultimate experience' and 'perfect fusion', and your manager wants it plainer without losing the real claims.",
+    "An editor asked you to mark the problems in a draft rather than rewrite it."
+  ],
+  "howItWorks": [
+    "You paste the text and say what you want, for example remove filler, keep the structure, write plainly, or only flag problems.",
+    "The agent marks off code blocks and any parts you excluded, which it keeps word for word.",
+    "It reads the whole passage, then edits in place using only the allowed removals and simplifications.",
+    "It checks each change sentence by sentence and restores any fact, condition or judgment that was lost.",
+    "It returns the edited text, with any missing-source notes or suggested deletions listed after it."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Remove the filler from this paragraph but keep my information and tone",
+    "Edit this only within sentences: don't delete, merge or reorder anything",
+    "Make this product description plain, no hype",
+    "Just flag the problems in this draft, don't rewrite it"
+  ],
+  "tags": [
+    "editing",
+    "ai writing",
+    "chinese",
+    "rewriting",
+    "plain language"
+  ]
+}

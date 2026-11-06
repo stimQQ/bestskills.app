@@ -1,0 +1,45 @@
+{
+  "tagline": "Turns articles, notes and outlines into sets of finished Chinese hand-drawn explainer images: 21:9 covers and 16:9 slide-style pages.",
+  "overview": [
+    "Ian Handdrawn PPT turns written material, such as articles, Markdown, PDFs, Word files, course notes, scripts or rough ideas, into a series of finished images that look like hand-drawn Chinese slides. It suits Chinese writers, teachers and course makers who need a cover and body illustrations for an article, or a set of courseware pages. Despite the name, it does not produce editable PowerPoint files: every page is a PNG image with the Chinese text drawn into it.",
+    "The skill plans before it draws. The agent picks a deck type, such as teaching, persuasive, report, product explanation or knowledge cards, gives each page one main point, and matches it to one of about a dozen layouts, for example left-right contrast, process flow, feedback loop, matrix or takeaway. It then locks one visual style for every page: near-white paper, fine hand-drawn lines, soft pastel marks, plenty of empty space and very short, exact Chinese labels, guided by a bundled reference image.",
+    "You get the PNG pages, a contact sheet showing them all together and a short page-by-page plan, or only the plan if you ask to design first. It was written for Codex and relies on the agent's built-in image generator; the author recommends ChatGPT Image 2.0. AI images can still get Chinese characters wrong, so the author suggests generating each page a few times and keeping the best one."
+  ],
+  "capabilities": [
+    "Reads articles, Markdown, PDFs, Word documents, existing slide decks, notes or outlines as source material.",
+    "Plans a deck page by page, giving each page one point, a layout and the exact visible text.",
+    "Chooses from about twelve page layouts, including contrasts, processes, loops, branching maps, matrices and takeaways.",
+    "Keeps one hand-drawn style across all pages using shared style rules and a reference image.",
+    "Generates 21:9 article covers and 16:9 body pages as finished PNG images with Chinese text.",
+    "Makes a contact sheet of all pages and checks text accuracy, consistency and image sizes."
+  ],
+  "useCases": [
+    "You wrote a Chinese tech article and need one wide cover image and three illustrations to go inside it.",
+    "You are preparing an 8-page lesson and want each core concept explained in a clean hand-drawn style.",
+    "You have a rough outline and want a page-by-page plan to review before any images are made.",
+    "You want to turn a long post into a short series of knowledge-card images with one consistent look."
+  ],
+  "howItWorks": [
+    "Reads your file or text and asks up to three questions only if something important is missing.",
+    "Classifies the deck, writes a page-by-page outline and matches each page to a layout.",
+    "Writes one shared style lock and a separate image prompt per page listing exactly which Chinese text appears.",
+    "Generates each page with the agent's built-in image model, attaching the bundled reference image when the tool allows.",
+    "Saves the pages, makes a contact sheet, checks text and sizes, and regenerates pages or overlays exact text if needed."
+  ],
+  "requirements": [
+    "An agent with a built-in image generation tool, such as Codex; the author recommends the ChatGPT Image 2.0 model"
+  ],
+  "examplePrompts": [
+    "Turn this article into one 21:9 Chinese cover image and three 16:9 hand-drawn illustrations.",
+    "Make an 8-page hand-drawn courseware deck in Chinese from this course outline.",
+    "Plan a 10-page hand-drawn deck from these notes, but don't generate images yet.",
+    "Create Chinese hand-drawn explainer images for this blog post about automation."
+  ],
+  "tags": [
+    "slides",
+    "illustrations",
+    "chinese",
+    "hand-drawn",
+    "courseware"
+  ]
+}

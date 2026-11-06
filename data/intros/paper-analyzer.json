@@ -1,0 +1,45 @@
+{
+  "tagline": "Turns an academic paper into a long, shareable HTML article that explains its method, formulas, results and released code in plain language.",
+  "overview": [
+    "For students, researchers and tech writers who want to understand or explain a paper in depth without reading it line by line. You give it an arXiv link, a PDF or pasted text, and it writes a complete web page about the paper in the style you choose. The instructions are written in Chinese and the article template is set up for Chinese text, so it suits Chinese readers best.",
+    "It follows a fixed six-round process it is told never to skip: get the full paper, search for and clone the official code, work out the innovations, results and weaknesses, ask you for a style, write the HTML, then audit the draft against a checklist. When code exists, it links at least two parts of the method to real source files with file paths and line numbers. Each style has hard minimums, such as at least five rendered formulas and two data tables for the academic style.",
+    "The storytelling style reads like a popular WeChat article, with a hook, analogies and a memorable closing line, at 3,000 characters or more. The academic style is a rigorous breakdown of at least 4,000 characters. The concise style is a 1,200-character briefing with a summary box and a Mermaid diagram, a chart written as text. You get one HTML file to open or share. Formulas and diagrams load from online libraries, so viewing needs internet, and checking claims against the paper is still up to you."
+  ],
+  "capabilities": [
+    "Reads the full paper from an arXiv link, PDF or pasted text, using both the abstract page and the full HTML version.",
+    "Finds the paper's code on GitHub, clones it and quotes matching source code with file paths and line numbers.",
+    "Writes in three styles, storytelling, academic or concise, each with minimum length and content rules.",
+    "Renders formulas with KaTeX and draws architecture or comparison charts with Mermaid.",
+    "Points out at least two limitations, one admitted by the authors and one from its own judgement.",
+    "Reviews the draft against a checklist, including a ban on stock AI phrases."
+  ],
+  "useCases": [
+    "Your supervisor asked you to present a new arXiv paper and you want a clear written breakdown first.",
+    "You write a tech column and want a readable long-form explainer of a paper everyone is talking about.",
+    "You want to see how a paper's method maps onto the code its authors released.",
+    "You need a short, dense summary of a paper with one diagram to share with your team."
+  ],
+  "howItWorks": [
+    "You give it an arXiv URL, a PDF path or pasted text.",
+    "It reads the whole paper, then looks for the code repository and reads its README and core files.",
+    "It works out the core innovations, method, key experiments, weaknesses and code links without showing this step.",
+    "It asks which style you want, and uses academic if you do not answer.",
+    "It writes the HTML page from its template and revises it until every self-review check passes."
+  ],
+  "requirements": [
+    "Git, so it can download the paper's code repository for the source-code sections."
+  ],
+  "examplePrompts": [
+    "Analyze this paper in depth: https://arxiv.org/abs/2605.07363",
+    "Write a storytelling-style article explaining this PDF",
+    "Give me a concise breakdown of this paper with a diagram",
+    "Explain this paper and show where the method appears in its code"
+  ],
+  "tags": [
+    "research papers",
+    "paper summary",
+    "html",
+    "long-form",
+    "chinese"
+  ]
+}

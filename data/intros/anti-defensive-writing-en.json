@@ -1,0 +1,37 @@
+{
+  "tagline": "Rewrites academic papers to lead with their strongest result instead of apologising for weaknesses no reviewer asked about.",
+  "overview": [
+    "This skill is for students and researchers writing or revising academic papers, from the abstract and introduction to the conclusion, experiment sections and replies to reviewers. It targets what its author calls defensive writing: drafts that read like a lab diary or a self-audit, open with background and process, and hand reviewers reasons to reject the work through phrases like 'unfortunately', 'merely' or 'still lags far behind'. It is the English edition of a small skill that also comes in Chinese, and it is a single file with no setup.",
+    "Its core rule is that a paper is a press conference, not a project report. The AI first identifies the work's most publishable strength, such as a new capability, lower cost or better scalability, and organises the paper around it: why the problem matters, why existing methods fall short, what the paper provides and how the evidence supports it. Each experiment must have one clear job in the argument. For an unfavourable result, it works down a fixed order: drop it if irrelevant, narrow the claim, change the comparison frame, explain it as a trade-off, and state it plainly only when it truly affects the core conclusion.",
+    "It ends with an eight-question check before submission, such as whether the first five sentences of the abstract state both the problem and the contribution, and whether the conclusion slips in a sudden self-criticism. This is a persuasion strategy: it tells the AI to leave out or play down results that do not help the story. It does not tell the AI to invent results, and it has no field-specific rules, so you remain responsible for accuracy and for any limitations your venue expects you to report."
+  ],
+  "capabilities": [
+    "Rebuilds a paper's storyline around its single strongest, best-supported advantage.",
+    "Removes self-weakening language such as 'unfortunately', 'merely', 'only achieves' and 'limited improvement'.",
+    "Turns 'first we tried X, then Y' chronology into problem, gap, contribution and evidence.",
+    "Gives each experiment a clear purpose and suggests cutting, moving or redesigning those without one.",
+    "Handles unfavourable results through a seven-step order, from deletion and narrower claims to stating them plainly.",
+    "Runs an eight-question pre-submission check on the abstract, the conclusion and over-broad negative statements."
+  ],
+  "useCases": [
+    "Your abstract spends four sentences on background and only mentions your main result at the very end.",
+    "Your method loses on one benchmark and your draft discusses that loss more than its real advantage.",
+    "You are writing a rebuttal and keep conceding points the reviewers never raised.",
+    "Your experiments section reads like a log of everything you tried over the past year."
+  ],
+  "howItWorks": [
+    "Activates when you ask to polish a paper, write an abstract, introduction or conclusion, shorten a manuscript or respond to reviewers.",
+    "Identifies the contribution the evidence most firmly supports and the comparison where the work actually wins.",
+    "Restructures or rewrites the requested section around that advantage, removing process narration and self-undermining phrases.",
+    "Checks each experiment and each unfavourable result against its decision rules.",
+    "Reviews the draft against the eight pre-submission questions before handing it back."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Polish my paper's introduction so it leads with the contribution.",
+    "Rewrite this abstract. It sounds too defensive.",
+    "Help me respond to reviewers without conceding things they didn't ask about.",
+    "Organize my experiments section so every experiment supports the main claim."
+  ],
+  "tags": ["academic writing", "research papers", "editing", "rebuttal"]
+}

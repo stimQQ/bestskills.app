@@ -1,0 +1,50 @@
+{
+  "tagline": "Researches your family history across the former USSR and Russian Empire, tracing every claim to archive records in a sourced HTML report.",
+  "overview": [
+    "Ex-USSR Kinship Research turns your agent into a careful genealogy researcher for families from the Russian Empire, the Soviet Union and all 15 former Soviet republics. It is for anyone trying to trace parents, grandparents or lost branches through church books, civil registration, military files, deportation and repression records, and unindexed archive scans. Its instructions are written in Russian, but it replies in your language and searches in the languages of the records.",
+    "What sets it apart is strict evidence handling. Every find is logged in spreadsheets of people, sources, claims and relationships, alongside a full search log. Copies of one record never count as independent proof, namesakes stay separate until something tells them apart, and each link gets a plain status such as single-source or corroborated. The agent works out which province, parish or registry applied on the event's date, builds name-variant lists, and follows regional guides, for example for Galicia, Bessarabia or the 1944 Chechen deportation.",
+    "It can work for hours on its own, handing you only the steps that need you, such as log-ins or CAPTCHAs, and it can draft letters to archives and send them with your permission. You receive an HTML report with a family tree, sources, contradictions and next steps, plus a GEDCOM file or PDF on request. It will not track living people or look up their addresses, and a missing record is never treated as proof."
+  ],
+  "capabilities": [
+    "Keeps CSV registers of people, sources, claims and relationships, plus a log of every search made.",
+    "Grades each claim from hypothesis to strongly corroborated, never counting copies of one record twice.",
+    "Maps events to the historical province, parish or registry and builds Russian, Polish, Yiddish and other name variants.",
+    "Reads scans and photos of documents, marking illegible parts instead of guessing.",
+    "Searches FamilySearch, First World War records and memorial sites, and looks for historical photos.",
+    "Drafts requests to archives, libraries and museums, and sends them only with your permission.",
+    "Produces an HTML report with a family tree, plus GEDCOM or PDF exports when you ask."
+  ],
+  "useCases": [
+    "Your great-grandfather was exiled to Kazakhstan in the 1930s and you want to find his parents in church records.",
+    "You have scans of a marriage certificate and a soldier's card and want to know if they are the same man.",
+    "You need the right parish and FamilySearch film for a village in Podolia in the 1890s.",
+    "Family stories and documents disagree about where your grandmother was born, and you want the evidence sorted out."
+  ],
+  "howItWorks": [
+    "Records your question, known facts, who may still be alive and any limits, then asks once what materials you already have.",
+    "Creates a case folder outside the skill with a Python script and fills the registers as it works.",
+    "Builds a model of historical borders, archives and name spellings, then plans searches backwards from the latest known event.",
+    "Searches online catalogues, databases and scans with your agent's browser or web search, logging each attempt.",
+    "Weighs each record, keeps rival candidates apart and runs an audit script to check the evidence chain.",
+    "Writes the HTML report and, if requested, exports a GEDCOM family tree or a PDF."
+  ],
+  "requirements": [
+    "Python 3 for the case, checksum and audit scripts",
+    "An agent with a browser or web search, for online archives and databases",
+    "Optional: the Pillow package for the scan-montage helper, and Chrome, Chromium or Edge for PDF export",
+    "Optional: your own FamilySearch login, entered by you, for its record images and indexes"
+  ],
+  "examplePrompts": [
+    "My great-grandfather was deported to Kazakhstan in the 1930s. Help me find his parents.",
+    "Here are scans of a 1902 marriage record and a soldier card. Are they the same person?",
+    "Find the parish for a village in Podolia in the 1890s and read the births for the surname Kovalenko.",
+    "Export my researched family tree as a GEDCOM file."
+  ],
+  "tags": [
+    "genealogy",
+    "family history",
+    "archives",
+    "ussr",
+    "family tree"
+  ]
+}

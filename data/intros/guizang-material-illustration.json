@@ -1,0 +1,45 @@
+{
+  "tagline": "Turns articles, reports, lessons and chart data into clean 3D-style explainer illustrations with short Chinese labels, for posts, slides and docs.",
+  "overview": [
+    "Guizang Material Illustration is for Chinese content creators, office workers and teachers who need the central picture that explains an idea: a process, a feedback loop, a system, a before-and-after change, a science mechanism or a chart. It follows the visual style of Guizang (歸藏), a Chinese AI creator: soft 3D objects on an off-white background, black outlines and one bright accent colour. Labels inside the images are in simplified Chinese by default, while the instructions themselves are in English.",
+    "Instead of a vague \"make me a picture\" request, it reads your material, picks the concepts worth drawing and chooses a structure for each, such as a cycle, pipeline, hub, layer stack, data scene or scientific diagram. It cuts each idea down to three to five labels of two to five Chinese characters. For chart screenshots it keeps only the data, axes and units and redraws them in its own style. For unfamiliar brands, objects or historical topics it looks up references first so the drawing is correct.",
+    "It writes one detailed prompt per image with exact labels, aspect ratio and safe margins, then generates the image if your agent has an image tool such as GPT-Image. It checks each result for wrong or unreadable labels, wrong data and cropping, and regenerates when needed. Prompts and image paths are saved in a task folder. It makes the illustration only: full Xiaohongshu card or slide layouts are left to other tools, and it is not meant for photo editing or strict publication-grade scientific charts."
+  ],
+  "capabilities": [
+    "Picks the concepts in an article worth illustrating and chooses a diagram structure for each.",
+    "Draws processes, loops, hierarchies, comparisons, scientific mechanisms and literary or historical scenes in one consistent style.",
+    "Redraws chart screenshots or raw data as styled charts while keeping values, axes and units exact.",
+    "Looks up reference information for unfamiliar concepts, brands, devices or historical objects before drawing.",
+    "Uses one accent colour per set, from IKB blue (the default), safety orange, lemon green, lemon yellow or signal red.",
+    "Checks generated images for wrong labels, wrong data, cropping and stray logos, and regenerates failures."
+  ],
+  "useCases": [
+    "You wrote a WeChat article about an AI workflow and need one image that shows its steps with Chinese labels.",
+    "Your weekly report covers progress, risks, decisions and next steps, and you want a single visual summary for the meeting.",
+    "A primary-school science lesson covers levers and you need a diagram marking the fulcrum, effort and load.",
+    "A benchmark chart looks cluttered and you want it redrawn for a Xiaohongshu post without changing the numbers."
+  ],
+  "howItWorks": [
+    "It reads your text, screenshot or data and decides which concepts or charts need an illustration.",
+    "It looks up references when the subject is unfamiliar or must be drawn accurately.",
+    "It condenses each idea into one plain explanation and a few short labels, and picks a layout and aspect ratio.",
+    "It writes a prompt from its style guide and prompt templates, then generates the image with the agent's image tool.",
+    "It inspects each image against a checklist, regenerates failures, and saves prompts and image paths in a task folder."
+  ],
+  "requirements": [
+    "An image generation tool your agent can use, such as GPT-Image or a built-in image generator; without one you only get the prompts"
+  ],
+  "examplePrompts": [
+    "Make an illustration with Chinese labels explaining this product workflow",
+    "Pick three key ideas from this article and make an explainer image for each",
+    "Redraw this bar chart in the material style without changing the data",
+    "Make a diagram for this primary-school lesson on levers, labelling the fulcrum and forces"
+  ],
+  "tags": [
+    "illustration",
+    "diagrams",
+    "charts",
+    "image generation",
+    "chinese"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "tagline": "Finds the few genuinely different news stories inside one company update, each shaped for a specific kind of reporter, with the proof it needs.",
+  "overview": [
+    "Angle Generator is a PR strategist for founders, marketers and small agencies who have company news, such as a funding round, launch, hire, partnership or customer milestone, but no story a journalist would want to write. You share the facts, and it returns three to seven distinct story angles when that many honestly exist, written in English for someone deciding which story to chase. It does not write the press release or the pitch itself.",
+    "It runs your fact through a set of newsroom lenses: whose story it is (founder, customer, investor, competitor, regulator), how zoomed in or out it is, which news values it hits, what a data reporter would pull from a number, what common belief it contradicts, and what current news it connects to. Each candidate must answer 'so what, and why now?' Two angles from the same lens with the same protagonist count as one. Press-release wording, invented facts and guesses at named journalists are refused.",
+    "Each kept angle comes with a journalist-style headline, a story type, the kind of reporter and outlet it suits and who should not get it, an honest time hook, how fast it goes stale, the proof you still need and the facts it rests on. You also see the ideas it rejected and why, plus hard questions to answer before pitching. A thin update may produce one angle or none, along with a request for a customer, a metric or a news hook."
+  ],
+  "capabilities": [
+    "Generates three to seven structurally different story angles from one company update, only when they honestly exist.",
+    "Describes the right reporter for each angle by sub-beat and outlet type, without naming real journalists.",
+    "Tags every angle with how quickly it goes stale, from 30 minutes to evergreen.",
+    "Lists the exact proof each angle needs, such as a named customer, an on-record quote or a data source.",
+    "Shows rejected angles with reasons like duplicate, marketing fluff or invented fact.",
+    "Ends with uncomfortable questions and a single suggested next step."
+  ],
+  "useCases": [
+    "You just closed a seed round and want something more interesting to pitch than 'startup raises money'.",
+    "Your product now integrates with a big platform and your boss wants seven press angles by tomorrow.",
+    "You have a striking customer statistic and want to know which kinds of reporters would care.",
+    "Your pitches keep getting ignored and you suspect they read like press releases."
+  ],
+  "howItWorks": [
+    "Checks that the facts go beyond 'we launched' or 'we raised', and that it knows today's date.",
+    "Passes the fact through each newsroom lens and drafts more candidate angles than it will keep.",
+    "Applies the 'so what, why now?' test and culls duplicates, fluff, unsupported claims and angles with no clear reporter.",
+    "Writes each surviving angle in full, then compares them side by side and drops any that collapse into one story.",
+    "Returns the angle list, the refused ideas, the open questions and a recommended next step."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "We raised a $5M seed round for our bookkeeping app. What story angles do we have?",
+    "Find press angles in our new partnership announcement.",
+    "Turn this customer milestone into story ideas for different kinds of journalists.",
+    "Is there a real news story in our product launch, or is it just an announcement?"
+  ],
+  "tags": ["pr", "press pitches", "story angles", "media relations", "startups"]
+}

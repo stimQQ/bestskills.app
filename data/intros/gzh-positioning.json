@@ -1,0 +1,37 @@
+{
+  "tagline": "Pins down your WeChat Official Account's one-line positioning, then writes the bio, welcome reply and menu within WeChat's limits.",
+  "overview": [
+    "Gzh Positioning helps people who run a WeChat Official Account (gongzhonghao) set up the three things new followers see first: the account bio, the automatic reply sent after someone follows, and the custom menu at the bottom of the chat. It suits brand-new accounts, accounts that are not gaining followers, and anyone rewriting a vague introduction. It works in Chinese and is written around the real WeChat admin backend and its rules.",
+    "The skill treats the three items as one positioning expressed three ways, so it first settles a single sentence: for whom, offering what, because of which credential. If you already publish, it reads your recent articles and compares what you say you write with what you actually write, which is often the most useful finding. Otherwise it asks just three questions, then follows up only on gaps. Bios follow three structures, the welcome reply delivers something useful immediately, and the three menu slots map to reader intents: learn about you, take something useful, and get in touch.",
+    "Every version comes with its character count checked against WeChat's limits: 4 to 120 characters for the bio, 600 for the reply, up to three top-level menu items of four Chinese characters, and up to five sub-items of eight. Anything over the limit is fixed before you see it. You also get a consistency self-score and a list of things you must supply yourself, such as links, files or a group QR code, because it will not invent your background, results or promises."
+  ],
+  "capabilities": [
+    "Infers your real positioning from your published articles and flags gaps between your stated and actual focus.",
+    "Runs a short interview, three core questions first, to define your audience, offer and credibility.",
+    "Writes two or three account bio versions in identity, reader-benefit or stance structures, with character counts.",
+    "Drafts a 200 to 400 character welcome auto-reply that gives new followers something useful right away.",
+    "Designs a custom menu of up to three by five items with verb-first names that fit WeChat's limits.",
+    "Avoids absolute claims like 'the best' that can fail WeChat review, and never invents credentials or update promises."
+  ],
+  "useCases": [
+    "You just opened a WeChat Official Account and have no idea what to put in the bio or menu.",
+    "Your account has 15 articles but few followers, and the introduction says something generic like 'sharing quality content'.",
+    "Your welcome message is a long thank-you note, and you want it to hand new followers your three best articles instead.",
+    "Your menu names keep going over the four-character limit and you want names that fit and still make sense."
+  ],
+  "howItWorks": [
+    "Looks for existing material first, such as your recent articles or drafts, and shares what it notices before asking anything.",
+    "Asks three core questions about audience, offer and credibility, then follows up only on gaps such as your business goal.",
+    "Writes a one-sentence positioning and waits for you to confirm it before going further.",
+    "Produces two or three bio versions, one or two welcome replies and a menu tree, each marked with character counts.",
+    "Scores the set for consistency and lists the links, files and contact details you need to fill in yourself."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Help me write the bio for my new WeChat Official Account about AI tools for non-programmers.",
+    "Here are my last 10 article titles. What is my account actually about?",
+    "Rewrite my WeChat welcome auto-reply so new followers get something useful.",
+    "Design a custom menu for my account that fits WeChat's limits."
+  ],
+  "tags": ["wechat", "account setup", "positioning", "copywriting"]
+}

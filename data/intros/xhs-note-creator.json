@@ -1,0 +1,46 @@
+{
+  "tagline": "Writes a Xiaohongshu (RED) post and renders it as a cover plus swipeable image cards in eight themes, with optional publishing to your account.",
+  "overview": [
+    "XHS Note Creator is for creators and small brands who post on Xiaohongshu, also known as RED or Little Red Book, the Chinese lifestyle platform where posts are image carousels with a caption. The skill is written in Chinese and aimed at Chinese-language posts. From your topic or source material, it writes the note's title and caption, turns the content into a set of styled image cards ready to upload, and can optionally post them for you.",
+    "It follows Xiaohongshu habits: titles of 20 characters or fewer, short paragraphs with one or two emojis each, and 5 to 10 hashtags at the end. It then writes a separate version of the content for the cards, with a cover title and subtitle, and renders it with a Python script that lays out the pages in a hidden browser. You can choose from eight themes, including hand-drawn sketch, Memphis-style geometric, neo-brutalist, botanical, business, retro and terminal, and four ways to split content into cards, such as at manual breaks or automatically by length.",
+    "You get a cover.png and numbered card images at 1080 by 1440 pixels, the 3:4 ratio Xiaohongshu recommends. Publishing is optional and uses the login cookie copied from your browser session on the Xiaohongshu creator site rather than an official API, and posts go out as private until you confirm. The project asks users to read Xiaohongshu's announcement on cracking down on AI-run accounts first, so automated posting may put your account at risk."
+  ],
+  "capabilities": [
+    "Writes Xiaohongshu-style titles of 20 characters or fewer, short emoji-dotted paragraphs and 5 to 10 hashtags.",
+    "Renders a cover image and content cards at 1080 by 1440 pixels from Markdown.",
+    "Offers eight visual themes, from hand-drawn sketch to a dark terminal look.",
+    "Splits content into cards at manual breaks, by rendered height, by shrinking to fit, or with variable card heights.",
+    "Publishes the images and caption to your account, privately by default, with optional scheduling, topics and location.",
+    "Runs a dry-run check of a post without actually publishing it."
+  ],
+  "useCases": [
+    "You wrote a blog post about five productivity apps and want it turned into a Xiaohongshu carousel tonight.",
+    "Your cafe wants a weekly Xiaohongshu note with consistent, polished cards but has no designer.",
+    "You have long notes that don't fit neatly on cards and want them split across images automatically.",
+    "You want to schedule a post for 10am tomorrow and preview it privately first."
+  ],
+  "howItWorks": [
+    "The agent writes the note's title and caption from your request and materials.",
+    "It writes a separate Markdown document for the cards, with an emoji, cover title, subtitle and page breaks where needed.",
+    "It runs a Python script that renders the cover and cards in the chosen theme using Playwright, a browser automation tool.",
+    "If you want to publish, a second script uploads the images with your title and caption using your Xiaohongshu creator cookie, privately unless you ask for public."
+  ],
+  "requirements": [
+    "Python 3 with the packages in requirements.txt, plus Playwright and its Chromium browser for rendering",
+    "For publishing only: Node.js 18 or later and the project's npm packages, used to sign requests",
+    "For publishing only: a Xiaohongshu creator account, with its login cookie saved in a .env file"
+  ],
+  "examplePrompts": [
+    "Create a Xiaohongshu note about my weekend trip to Hangzhou, with cover and cards in the botanical theme",
+    "Turn this article into a RED carousel and split the cards automatically",
+    "Write a Xiaohongshu post recommending five productivity apps, in the sketch style",
+    "Publish these cards to Xiaohongshu as private so I can check them first"
+  ],
+  "tags": [
+    "xiaohongshu",
+    "social media",
+    "image cards",
+    "chinese",
+    "carousel"
+  ]
+}

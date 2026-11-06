@@ -1,0 +1,37 @@
+{
+  "tagline": "Judges a company the way Warren Buffett would: moat, owner earnings, management and margin of safety, then a Buy, Watchlist, Pass or Too Hard verdict.",
+  "overview": [
+    "Buffett is an investment-analysis skill for people who buy individual stocks to hold for years and want a disciplined second opinion first. Name a company or ticker and the agent judges it as if you were buying the whole business, using principles drawn from Warren Buffett's shareholder letters, Berkshire Hathaway annual meetings and Benjamin Graham's idea of a margin of safety. It suits long-term investors checking a new idea or a stock they already own, not traders looking for a short-term entry.",
+    "Instead of a loose opinion, the agent follows a fixed checklist. It first asks whether the business is simple enough to understand, and says Too Hard if it is not. It then weighs the moat (brand, switching costs, network effects, cost advantages), owner earnings, meaning the real cash left for owners after upkeep spending, return on capital, debt, and how honestly management allocates money. Value is estimated as a conservative, base and optimistic range, a buy needs a clear discount, with about 30 percent preferred, and heavy debt disqualifies a company.",
+    "You get a short memo with a verdict, a one-line thesis, business quality, management, the value range, margin of safety, main risks, the events that would break the thesis and a list of missing data. Reference cases include American Express in 1964, GEICO in 1976 and Coca-Cola in 1988. The skill brings no live market data, so the memo is only as good as the filings and figures you or the agent provide. It was written for the Questflow fund platform but works as plain instructions in any agent."
+  ],
+  "capabilities": [
+    "Decides whether a business is simple enough to judge, and labels it Too Hard when it is not.",
+    "Assesses moat durability, pricing power, return on capital and how long profits can be reinvested.",
+    "Reviews management honesty, incentives, buybacks, acquisitions, debt use and share dilution.",
+    "Estimates intrinsic value as a conservative, base and optimistic range from owner earnings or free cash flow.",
+    "Requires a margin of safety before any Buy verdict, with about a 30 percent discount preferred.",
+    "Lists thesis-breaking triggers and the numbers to watch each quarter, such as owner earnings, return on capital and debt."
+  ],
+  "useCases": [
+    "A consumer brand you like has dropped 25 percent after a bad quarter and you want to know whether the business changed or just the price.",
+    "You have held a stock for years and want a yearly check on whether your original reasons still hold.",
+    "A friend recommends a company that looks cheap on its price-to-earnings ratio and you want to see whether it is actually a good business.",
+    "You are building a watchlist of quality companies and need one consistent way to compare them."
+  ],
+  "howItWorks": [
+    "Collects the business description, annual and quarterly report figures, cash flow, debt, share count, current price and management history, from you or from filings the agent can look up.",
+    "Checks whether the business is understandable and inside a reasonable circle of competence, and stops at Too Hard if not.",
+    "Scores business quality and management against Buffett-style filters, treating heavy debt as a disqualifier.",
+    "Builds a conservative intrinsic value range and compares it with the current price to measure the margin of safety.",
+    "Writes the memo with a Buy, Watchlist, Pass or Too Hard verdict, risks, invalidation triggers and missing data."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Do a Buffett-style review of Coca-Cola. Is there a margin of safety at today's price?",
+    "Is Apple a durable compounder? Check the moat and owner earnings.",
+    "I've held Nike for five years. Review my position the way Buffett would.",
+    "Estimate a conservative intrinsic value range for this company from its latest 10-K."
+  ],
+  "tags": ["investing", "stocks", "value investing", "warren buffett", "financial analysis"]
+}

@@ -1,0 +1,45 @@
+{
+  "tagline": "Edits English drafts that read as AI-written, using a pattern checker, a rewrite for the real reader and a second opinion from a rival AI model.",
+  "overview": [
+    "SlopMonster is for anyone who writes English copy with AI help, such as READMEs, landing pages, emails and video scripts, and wants it to stop sounding machine-made. You give it a draft and, ideally, a note on who will read it. The agent works out what that reader needs and edits the text for them. The aim is clear writing for a real reader, not fooling AI detectors, and it says plainly that its edits do not prove human authorship.",
+    "It comes with a Python checker that scores a draft out of five across five areas: overused words such as delve or leverage, stock sentence patterns like \"not just X, but Y\", heavy dash or semicolon use, formulaic three-item lists, and numbers that look like unproven claims. The agent then rewrites in order: structure first, then meaning and evidence, then wording and rhythm. Next, a script sends the draft to a different AI family for a second edit, such as Codex when Claude wrote it, and the checker runs again.",
+    "You get the revised copy plus up to five notes on what changed, whether the second pass ran, and any findings left. It never invents customer numbers, testimonials or results; missing facts become placeholders such as [needs number] for you to fill in. The checker's rules are English only and can flag good writing, and a perfect score does not mean the text is clear. The second pass needs another AI command-line tool; without one, you paste its prompt into that model's chat yourself."
+  ],
+  "capabilities": [
+    "Scores English text, Markdown files or HTML pages against five groups of common AI writing patterns.",
+    "Rewrites for the intended reader, answering their first question early and cutting duplicate hooks.",
+    "Removes empty contrasts, repeated metaphors and vague wording while keeping facts, commands and the author's position.",
+    "Sends the draft to a different AI model family for a second editing pass using a fixed prompt.",
+    "Flags numbers and claims that lack evidence, using placeholders instead of invented proof.",
+    "Compares the final edit with the original to catch changed facts, lost links or dropped context."
+  ],
+  "useCases": [
+    "You drafted a product landing page with ChatGPT and every section sounds like the same template.",
+    "Your open-source project's README is full of buzzwords and never explains how to install the tool.",
+    "You wrote a cold email with Claude and want it to sound like a person before you send it.",
+    "Your team wants an automatic check that fails when published copy is full of AI clichés."
+  ],
+  "howItWorks": [
+    "It identifies the reader, format and purpose, asking a question only if missing context would change the edit.",
+    "It runs the deslop.py checker on the draft and reads its reference lists of editing principles and AI writing signs.",
+    "It rewrites the draft, working from structure to meaning to wording.",
+    "It runs cleanse.sh, which passes the draft to the Codex or Claude command-line tool for a second edit.",
+    "It reruns the checker, compares the result with the original, and reports the changes and remaining findings."
+  ],
+  "requirements": [
+    "Python 3 (the checker uses only the standard library)",
+    "For the second pass: the OpenAI Codex CLI or the Claude Code CLI installed and signed in, whichever family did not write the draft; otherwise you paste the prompt into that model's chat"
+  ],
+  "examplePrompts": [
+    "/slopmonster this landing page copy",
+    "Does this sound like AI? Fix it",
+    "De-slop my README before I publish it",
+    "Humanize this email to a potential client"
+  ],
+  "tags": [
+    "writing",
+    "editing",
+    "ai writing",
+    "copywriting"
+  ]
+}

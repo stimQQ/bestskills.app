@@ -1,0 +1,41 @@
+{
+  "tagline": "Turns a scientific paper PDF into a 10 to 30 slide journal club deck built on the paper's argument, using panels cropped from its figures.",
+  "overview": [
+    "Journal Club PPT is for graduate students, postdocs and researchers who have to present someone else's paper at a lab meeting or journal club. You give it the paper as a PDF and it builds a PowerPoint deck. Slides are in Chinese by default, with key technical terms kept in English, but you can ask for another language. It comes from Wisp Science, an open-source research desktop app, and uses that app's tools when they are available.",
+    "Rather than summarizing section by section, it first reconstructs the paper's logic: the problem, the gap, the hypothesis, the design and the chain of evidence from result to result. Only then does it propose an outline, which you approve before it fills the slides. It always includes slides on the authors and the background. It uses only figure panels cropped from the main text, never supplementary figures, web images or AI art, and chooses panels for what they prove, keeping axes, legends and scale bars readable.",
+    "You get a .pptx of 10 to 30 slides, a slide-by-slide outline, a spreadsheet of every figure panel considered and why it was used or skipped, and a folder of cropped images. Each result slide has a claim as its title, a short note on how to read the figure, and speaker notes. The deck ends with specific strengths, limitations and two to four discussion questions. The layout is plain and restrained, and author details may be limited to what the PDF says."
+  ],
+  "capabilities": [
+    "Reconstructs a paper's central question, knowledge gap, hypothesis, methods and evidence chain before planning any slides.",
+    "Builds author and background slides that explain the field, the open gap and why this team suited the work.",
+    "Renders PDF pages at high resolution and crops only the figure panels that support the argument.",
+    "Keeps a ledger of every main-text panel with its page, the claim it supports and a reason to include or skip it.",
+    "Writes claim-style slide titles, short bullets, panel labels like Fig. 2c and detailed speaker notes.",
+    "Ends with paper-specific strengths, limitations and discussion questions for the group.",
+    "Checks that the deck has 10 to 30 slides and contains no supplementary, web or AI-generated images."
+  ],
+  "useCases": [
+    "It is your turn at Friday's journal club and you have a 12-page paper with seven dense multi-panel figures.",
+    "Your supervisor wants a group meeting presentation in Chinese on a single-cell atlas paper by next week.",
+    "You are new to a field and need background slides that explain why the paper matters before showing results.",
+    "You want your critique slides to name specific missing controls rather than generic limitations."
+  ],
+  "howItWorks": [
+    "Extracts the paper's text, captions and author details, optionally checking author facts on PubMed, ORCID or lab pages, and looks at rendered pages to understand each figure.",
+    "Writes an internal summary of the paper's logic and lists every main-text figure panel with an include or exclude decision.",
+    "Proposes an evidence-driven slide outline with planned panels and waits for your approval, unless you asked for a fully automatic deck.",
+    "Uses Python to render the PDF at 200 to 300 DPI, crop the chosen panels and assemble the PowerPoint file.",
+    "Runs a self-check on slide count, image sources and readability, then reports the file path, slide count and panels used."
+  ],
+  "requirements": [
+    "Python on your computer, with libraries the agent can use to render PDF pages as images and write PowerPoint (.pptx) files.",
+    "An AI model that can view images, so it can read the figures and decide where to crop."
+  ],
+  "examplePrompts": [
+    "Make journal club slides from this paper PDF.",
+    "Turn this paper into a 15-slide group meeting presentation in Chinese.",
+    "Build an English lab meeting deck for this article using only main-text figures.",
+    "I need to present this paper on Friday. Make a PPT with strengths and limitations."
+  ],
+  "tags": ["journal club", "slides", "powerpoint", "research papers", "academic"]
+}

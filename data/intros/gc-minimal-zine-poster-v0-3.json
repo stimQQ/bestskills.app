@@ -1,0 +1,39 @@
+{
+  "tagline": "Turns a theme, sentence, article or photo into a quiet paper-texture zine poster with lots of empty space, one small focal image and one bold color.",
+  "overview": [
+    "GC Minimal Zine Poster is for creators, designers and writers who want posters in one specific look: a tall sheet of aged paper, 70 to 90 percent empty space, one small image or visual moment, restrained typography and a single bright color accent, with risograph, photocopy or halftone print textures. Think of a quiet Japanese or Korean indie zine rather than an advert. It was written for Codex and relies on the agent's built-in image generator; its replies use Chinese section headings.",
+    "Rather than illustrating your whole topic, the agent reduces it to one visual metaphor, such as a torn clipping, a specimen object or a cropped photo. It then picks a recipe from a menu of layout families, focal-element forms, typography styles, textures, decorative marks and accent colors, so a batch changes in structure rather than just moving things around. It writes a four-paragraph image prompt, generates the poster, checks it against a quality list and regenerates once if it drifts from the style.",
+    "When you supply a photo, it decides whether the photo must appear (and how faithfully a person, pet or product has to be kept), only lends its style, or contributes one element. It can also study a folder of reference posters and write reusable style rules without copying their text. You get the image, the final prompt and the recipe used. If your agent cannot generate images, you get the prompts and analysis only."
+  ],
+  "capabilities": [
+    "Distills a theme, sentence or article into one visual metaphor and a poster built around it.",
+    "Varies layout, focal element, typography, texture and accent color across a batch while keeping one visual family.",
+    "Turns your photo into a poster while keeping a person's identity, a pet's markings or a product's shape recognizable.",
+    "Analyzes a set of reference images into fixed rules, variable rules and a reusable prompt template.",
+    "Writes a ready-to-use four-paragraph image prompt when you only want the prompt.",
+    "Checks each result at full size and thumbnail size and regenerates once if it breaks the style."
+  ],
+  "useCases": [
+    "You run a small blog and want a calm, artful poster for each essay instead of stock photos.",
+    "You have a portrait of a friend and want a zine-style poster that still clearly looks like them.",
+    "You collected a folder of posters you love and want their style written down as rules you can reuse.",
+    "You need six posters for an exhibition that feel related without looking identical."
+  ],
+  "howItWorks": [
+    "It picks the mode: generate, photo input, reference analysis, prompt only, or analysis followed by generation.",
+    "It reads the style system, prompt compiler, variation menu and quality checklist that come with the skill.",
+    "For photos, it inspects each image, gives it a role and a preservation level, and lists what must stay recognizable.",
+    "It chooses one metaphor and one recipe, then writes a prompt stating the focal element's position, size and exact accent color.",
+    "It generates the image with the agent's built-in image tool, inspects it, regenerates once if needed, and returns the image, prompt and recipe."
+  ],
+  "requirements": [
+    "An agent with built-in image generation and image viewing, such as Codex; without image generation you only get prompts and style analysis"
+  ],
+  "examplePrompts": [
+    "Make a minimal zine poster about a rainy secondhand bookstore.",
+    "Turn this essay into one visual metaphor and generate a poster for it.",
+    "Use this portrait to make a poster. Keep the person and their clothing, change only the layout and paper.",
+    "Analyze the posters in this folder and give me reusable style rules and a prompt template."
+  ],
+  "tags": ["posters", "zine", "image prompts", "editorial design", "image generation"]
+}

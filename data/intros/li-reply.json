@@ -1,0 +1,39 @@
+{
+  "tagline": "Sorts the comments under your LinkedIn post into leads, substance, peers, support and noise, then drafts a reply for each one worth answering.",
+  "overview": [
+    "Li Reply handles the comment thread under your own LinkedIn posts. It is for people who post regularly, such as founders, consultants and creators, and want to answer comments well in the first hour without spending all of it in the app. You paste the comments, ideally with names and roles, or a screenshot, and it returns copy-ready replies in English. It is part of a free LinkedIn pack by Jake Schincariol, and nothing is posted until you say yes and paste the replies yourself.",
+    "The difference is that it sorts before it writes. Every comment goes into one of five groups: a lead describing a problem you solve, a substantive comment that adds data or disagrees, a peer worth being seen with, simple support, or noise such as pitches and spam. It counts each group, writes in that order and stops when the value runs out. Its rules cover tone: answer the real question in public, match the commenter's length, concede the true part of a criticism first, and ignore pitches.",
+    "You get one block grouped by type, with a full reply for each comment worth answering and a few words of thanks for the supportive ones. Replies are meant to pass through a companion humanizer from the same pack. It will not read the thread for you through a browser, so you need to copy the comments in yourself."
+  ],
+  "capabilities": [
+    "Sorts every comment into lead, substance, peer, support or noise and reports how many fall in each.",
+    "Writes the most thoughtful replies for comments that add data, disagree or extend your point.",
+    "Answers leads fully in public and ends with one sentence offering help, not a pitch.",
+    "Replies to critics by conceding the true part first, then holding the line on the rest.",
+    "Keeps replies to supportive comments to a few words and recommends ignoring pitches and spam.",
+    "Matches each reply's length to the comment and uses the person's name once."
+  ],
+  "useCases": [
+    "Your post got 17 comments overnight and you have ten minutes before your first meeting.",
+    "A potential client described exactly the problem you solve under your post, and you want to answer without sounding salesy.",
+    "Someone pushed back hard on your post and you want to respond without getting defensive.",
+    "An agency dropped a sales pitch in your comments and you are not sure whether to respond."
+  ],
+  "howItWorks": [
+    "You paste the comments from your post, with names and roles if you have them, or share a screenshot.",
+    "It sorts each comment into one of five groups and tells you how many fall in each.",
+    "It drafts replies group by group, starting with leads and substantive comments, following its tone rules.",
+    "It cleans the drafts with the companion humanizer and returns one copy-ready block grouped by type.",
+    "It waits for your approval, and you paste the replies into LinkedIn yourself."
+  ],
+  "requirements": [
+    "The companion li-human humanizer from the same LinkedIn pack for the cleanup pass, which runs two Python 3 scripts"
+  ],
+  "examplePrompts": [
+    "Reply to these comments on my LinkedIn post.",
+    "Someone said my posting advice is wrong in the comments. How do I respond?",
+    "Handle my comments. Here's a screenshot of the thread.",
+    "A prospect commented on my post about proposals. Help me reply."
+  ],
+  "tags": ["linkedin", "replies", "comments", "engagement"]
+}

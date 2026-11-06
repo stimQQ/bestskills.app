@@ -1,0 +1,38 @@
+{
+  "tagline": "Builds a scene and prop art bible for an AI short drama, with English prompts designed to keep locations and objects looking the same.",
+  "overview": [
+    "Novel Art is for creators producing a short drama with AI-generated images and video. It writes the art bible for locations and story props. Each scene gets its design intent, three to five visual anchors that make it recognisable, lighting variants for the times of day the episodes need, and an English prompt for an empty background plate. Each key prop gets its story role, its states (a suitcase closed and open), a size reference and a white-background prompt. Its instructions and default report are in Chinese, with an English report available.",
+    "The method assumes everything will be generated dozens of times and has to match. Anchors must be concrete things you can draw and check, not mood words. Scene prompts must contain no people, prop prompts must include a size phrase and exclude hands, and similar locations are built as variants of a parent scene. Ten checks run as a script rather than as a checklist for the model, and the agent keeps fixing until all pass. Given an outline file from the same collection, it carries over the scene list, episode appearances and props instead of re-inventing them.",
+    "You end up with an art.json file, a Markdown version and a single-page HTML report with copy buttons for every prompt and an export button. It does not generate images. Once you make them elsewhere and place them in an images folder, rerunning the report embeds them. It covers only story props, usually three to eight, not every object in a room."
+  ],
+  "capabilities": [
+    "Writes design intent and three to five checkable visual anchors for every location.",
+    "Creates full lighting or time-of-day variant prompts only for the states the episodes actually use.",
+    "Writes English prompts for empty scene plates with no people in them.",
+    "Designs story props with states, a size reference and white-background, no-hands prompts.",
+    "Treats similar locations as variants of one parent scene to keep them consistent.",
+    "Validates everything with ten scripted checks and renders a Chinese or English HTML report."
+  ],
+  "useCases": [
+    "Your AI short drama keeps drawing the same riverside inn differently in every episode.",
+    "A key prop, an old suitcase, changes size and shape between shots and you need one reference to hold it steady.",
+    "You have an approved episode outline and need background plates ready before storyboarding starts.",
+    "You want a reviewable art document to send to your director and image team."
+  ],
+  "howItWorks": [
+    "The agent takes the best input you have: an outline.json file, the novel itself, or your own list of scenes.",
+    "With an outline file, a Node.js script copies over scene names, episode appearances and props so they are not guessed again.",
+    "The agent fills in each scene and prop following the bundled guides, in parallel where possible, keeping different locations distinct.",
+    "The script runs ten checks, such as anchor count, no people, English-only prompts and pure white prop backgrounds, and the agent fixes any failures.",
+    "It renders the Markdown file and HTML report and reports the number of scenes, variants, props and anchors."
+  ],
+  "requirements": [
+    "Node.js 18 or newer (the bundled scripts need no extra packages and no API key)"
+  ],
+  "examplePrompts": [
+    "Make a scene and prop art bible for my short drama from this outline.",
+    "Create consistent scene settings for the locations in this novel, for AI video production.",
+    "Write white-background prop prompts for the key objects in this story."
+  ],
+  "tags": ["art-direction", "short-drama", "scene-design", "props", "prompts"]
+}

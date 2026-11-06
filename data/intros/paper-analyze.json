@@ -1,0 +1,48 @@
+{
+  "tagline": "Turns an arXiv paper, PDF, research page or blog post into a structured, evidence-backed study note saved in your Obsidian vault.",
+  "overview": [
+    "Paper Analyze is for students, researchers and anyone who keeps reading notes in Obsidian, the Markdown note-taking app. You hand it an arXiv ID or link, a public PDF link, a PDF on your computer, a research project page, a technical blog post or an ordinary web page, and it writes one detailed note into your vault. Its instructions are written in Chinese and notes are in Chinese by default, but a language setting switches them to English.",
+    "Before writing, a script works out what kind of source you gave it, so a blog post is never dressed up as an arXiv paper with invented details. Papers and PDFs get a research template covering the problem, method, key formulas, experiments, strengths, limitations, related work and a score out of 10. Blogs and web pages get a different template: core claims, structure, evidence, credibility and practical takeaways, keeping the author's claims apart from the AI's own inferences.",
+    "It searches your vault for an existing note on the same source and only adds to it, keeping anything you wrote by hand, and it records each source in a simple knowledge graph file. Unknown authors, dates or numbers are marked with two dashes instead of guessed. If the full text cannot be reached, it analyses only what is visible and says what is missing. Paper figures need a companion skill from the same repository; without it you get the note but no figures."
+  ],
+  "capabilities": [
+    "Recognises arXiv IDs, PDF links, local PDFs, project pages, blogs and web pages, and picks the matching note template.",
+    "Writes paper notes covering problem, method, formulas, experiments, strengths, limitations, related work and a 0-10 score.",
+    "Writes source notes for blogs and web pages that separate the author's claims, cited evidence and the AI's inferences.",
+    "Finds the Paper or PDF link on a research project page and analyses the page and the paper together.",
+    "Checks your vault for an existing note on the same source and extends it without overwriting your edits.",
+    "Adds each analysed source to a knowledge graph file inside your vault.",
+    "Uses Obsidian image embeds, wiki links and LaTeX formulas so notes display properly in the app."
+  ],
+  "useCases": [
+    "Your supervisor sends an arXiv link before Thursday's group meeting and you want a structured summary with the key formulas and limitations.",
+    "A company research page announces a new model and you want the page and its linked paper captured in one note.",
+    "You downloaded a PDF from a conference site and want it filed in your vault with the method and results sections filled in.",
+    "A long technical blog post is going around and you want to separate what the author claims from what is actually shown."
+  ],
+  "howItWorks": [
+    "You give it a link, an arXiv ID, a file path or a title, and it finds your vault through the OBSIDIAN_VAULT_PATH setting or asks for the path.",
+    "A Python script identifies the source type and downloads any PDF to a temporary folder, not into your vault.",
+    "It searches the vault for an existing note on the same source so it can extend it rather than create a duplicate.",
+    "It reads the full text, creates a note from the paper or web-page template with a second script, and fills in every section.",
+    "A third script adds the source to the vault's knowledge graph; figures are inserted when the image-extraction companion is installed."
+  ],
+  "requirements": [
+    "An Obsidian vault (a folder of Markdown notes) that contains a 20_Research/Papers folder, with its path in the OBSIDIAN_VAULT_PATH environment variable or given when asked.",
+    "Python 3 with the requests library.",
+    "Optional: the extract-paper-images skill from the same GitHub repository, installed next to this one, to put paper figures into notes."
+  ],
+  "examplePrompts": [
+    "Analyze arXiv 2502.12345 and save it to my vault",
+    "Make a deep-dive note on this PDF: https://example.com/paper.pdf",
+    "Summarize this research blog post into my Obsidian notes",
+    "Analyze the paper on this project page and add it to my research notes"
+  ],
+  "tags": [
+    "research papers",
+    "obsidian",
+    "arxiv",
+    "note-taking",
+    "chinese"
+  ]
+}

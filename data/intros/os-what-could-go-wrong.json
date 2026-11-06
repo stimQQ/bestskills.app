@@ -1,0 +1,42 @@
+{
+  "tagline": "Stress-tests a decision before you commit by assuming it already failed, then gives one clear verdict and the fixes to make first.",
+  "overview": [
+    "What Could Go Wrong is for anyone about to agree to something hard to undo: signing a lease or contract, making a big purchase, launching a product, changing prices, reorganising a team or moving a database. It runs a premortem: it assumes the decision was carried out and failed, then works backwards to find the most believable reasons why, while there is still time to change course. It writes in the language you use and is aimed at people who are not specialists in the field.",
+    "The key difference is who does the attacking. An agent that helped you shape a plan tends to defend it, so this skill writes a neutral decision brief, covering the goal, money, people, dates, what cannot be undone, known facts and labelled assumptions, and hands it to a fresh agent with no memory of your discussion. That agent checks how decisions of this kind usually fail, sweeps nine areas from money and legal rules to misuse and competitor reactions, and keeps only risks with a clear chain of cause and effect.",
+    "The report opens with one of five verdicts: go ahead, go but fix these first, try it small first, think again, or do not do this. It then lists the top risks, the belief nobody is questioning, a fix-before-you-commit list, risk cards with likelihood, severity and early warning signs, the cheapest test that could prove you wrong, and stop conditions. Every area is accounted for, even empty ones. If your agent cannot start a fresh agent, it runs the analysis itself and says so."
+  ],
+  "capabilities": [
+    "Writes a neutral decision brief and marks every unverified fact as an assumption.",
+    "Hands the brief to a fresh agent that had no part in making the decision.",
+    "Sweeps nine failure areas, including money, day-to-day running, suppliers, legal rules, misuse and competitor reactions.",
+    "Rates each risk separately on how likely, how damaging and how visible in advance it is.",
+    "Gives early-warning signals with the value to watch, when to check and what to do.",
+    "Ends on one clear verdict, from go ahead to do not do this."
+  ],
+  "useCases": [
+    "Your small company is about to sign a three-year office lease with a personal guarantee and a three-week deadline.",
+    "You plan to raise prices for existing customers next month and want to know what could backfire.",
+    "Your team is about to move a clinic's live database and wants to know what might go wrong first.",
+    "You are about to sign with a new supplier and want someone to poke holes in the deal."
+  ],
+  "howItWorks": [
+    "Identifies the decision and fills in a brief, looking up facts itself and asking at most three questions that would change the verdict.",
+    "Chooses a full or quick review depending on how hard the decision is to reverse, and tells you which.",
+    "Starts a fresh agent and sends it only the analysis instructions, the depth, your language and the brief.",
+    "The fresh agent compares the plan with how similar decisions usually fail, sweeps the nine areas and writes the report.",
+    "Shows you the report in full, then offers to turn the fixes into plan edits, tasks with owners or reminders."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "We're about to sign a three-year lease on a new office. What could go wrong?",
+    "Run a premortem on our plan to raise prices for existing customers",
+    "Poke holes in this vendor contract before I sign it",
+    "What are we missing in this launch plan?"
+  ],
+  "tags": [
+    "decision making",
+    "premortem",
+    "risk",
+    "planning"
+  ]
+}

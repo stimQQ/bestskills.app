@@ -1,0 +1,47 @@
+{
+  "tagline": "Turns a raw idea into a ready-to-shoot Instagram Reel: three scored hooks, a spoken script, on-screen text cards and a timed beat sheet.",
+  "overview": [
+    "Ig Reel is a scriptwriting skill for Instagram creators, coaches and small business owners who post short videos. You give it one idea, such as a result you got or a lesson you learned, and it writes the Reel around it: hook options, the words you say on camera, the text that appears on screen, and how long each part takes. It writes in your own voice, from a voice profile saved on your computer or from three of your past Reels, because you will have to say every line out loud.",
+    "Instead of guessing, it brings a library of 26 hook formulas, each with a template, a filled example and a note on how it gets ruined, plus two small Python tools. One scores hook lines on length, concrete detail, stakes, putting the payoff first and who they speak to, then ranks them. The other estimates speaking time line by line and flags hooks over three seconds, beats over four seconds, stretches with nothing concrete and endings that do not loop back. Firm rules apply: one idea per Reel, numbers over adjectives, no intro, a single ask, and no invented results.",
+    "You end up with the script, a timed list of on-screen cards kept clear of the areas Instagram's buttons and caption cover, and a summary of the hook score and length. Nothing is posted; you shoot and publish it yourself. The author says the hook scorer is good at catching weak openings but cannot tell which of two decent hooks will perform better, so the real retention numbers still win."
+  ],
+  "capabilities": [
+    "Writes three hook options from different formulas in a library of 26, each with a spoken line and an on-screen line.",
+    "Scores and ranks hooks with a local script, and tells you the idea needs rethinking if the best one scores under 50.",
+    "Writes the spoken script in short, plain lines that match how you talk on camera.",
+    "Builds a timed beat sheet and flags hooks over 3 seconds, beats over 4 seconds and endings that do not loop.",
+    "Writes on-screen text separately, six words or fewer per card, placed clear of the caption and button areas.",
+    "Leaves a marked placeholder instead of inventing numbers, clients or results you have not given it.",
+    "Logs each approved Reel with the date, hook formula and first line, building a history of what you posted."
+  ],
+  "useCases": [
+    "You cut proposal time from five hours to twenty minutes and want to turn that into a 30-second Reel before the idea goes stale.",
+    "You are about to hit record and still do not have a first line that will stop people scrolling.",
+    "You have three hook ideas and want to know which is strongest before wasting takes on the weak ones.",
+    "Your scripts keep running long and you want to see where viewers are likely to drop off before you film."
+  ],
+  "howItWorks": [
+    "It reads your voice profile, or asks for three of your own Reels and writes one, then loads the 26 hook formulas and any swipe file of formulas currently working in your niche.",
+    "If the idea is thin, it asks one batched question: what happened, to whom, and what it cost or returned.",
+    "It writes three hooks from different formulas and runs the hook-scoring Python script to rank them.",
+    "It writes the script on the winning hook, then runs the timing script and fixes every flag until the beat sheet is clean.",
+    "It passes the script through the pack's humanizer step, shows you the script, timed on-screen cards and a summary, and logs it only after you say yes."
+  ],
+  "requirements": [
+    "Python 3 on your computer to run the hook-scoring and timing scripts (no extra packages needed). Without it you lose the scoring, which is most of the point.",
+    "Optional: the humanizer skill from the same Instagram pack, which this skill asks the agent to run on the script before showing it."
+  ],
+  "examplePrompts": [
+    "/ig-reel we cut proposal time from 5 hours to 20 minutes with one template",
+    "Make a reel about the biggest mistake I made pricing my first client",
+    "I'm about to record a video on meal prep. What should my first line be?",
+    "Write me a 30-second Reel script with on-screen text about why I quit my agency job"
+  ],
+  "tags": [
+    "instagram",
+    "reels",
+    "video scripts",
+    "hooks",
+    "short-form video"
+  ]
+}

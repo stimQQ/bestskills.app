@@ -1,0 +1,39 @@
+{
+  "tagline": "Puts a hard decision before five AI advisors with clashing viewpoints, has them review each other blind, and returns one clear verdict and first step.",
+  "overview": [
+    "LLM Council is for decisions where getting it wrong is costly: pricing an offer, choosing between positioning ideas, deciding whether to pivot, or judging a piece of sales copy. It is adapted from Andrej Karpathy's LLM Council, which sends a question to several AI models and has them review each other. This version runs inside one agent and gives each advisor a different way of thinking instead of using different models.",
+    "The five advisors are the Contrarian, who hunts for fatal flaws; the First Principles Thinker, who asks whether you are solving the right problem; the Expansionist, who looks for bigger upside; the Outsider, who has no context and catches jargon; and the Executor, who asks what you would do on Monday morning. Each answers separately. Their answers are then shuffled and labeled A to E so five reviewers judge them without knowing who wrote what.",
+    "A final chairman combines everything into a verdict in the chat: where the advisors agree, where they clash, blind spots found in review, a direct recommendation and the one thing to do first. Before starting, the agent spends a short time reading your project notes for context. It is not meant for factual questions or writing tasks, and since one question runs eleven separate agents, it takes longer and uses more of your plan than a normal reply."
+  ],
+  "capabilities": [
+    "Frames your question neutrally, adding context from your project notes and asking one clarifying question if needed.",
+    "Runs five advisors with deliberately opposed thinking styles in parallel, each giving a 150 to 300 word take.",
+    "Anonymizes and shuffles their answers for a blind peer review of strengths, blind spots and gaps.",
+    "Produces a verdict covering agreement, disagreement, blind spots, a recommendation and a single first step.",
+    "Lets the chairman side with a lone dissenter when that advisor's reasoning is strongest.",
+    "Saves a full transcript of the session to a file when you ask."
+  ],
+  "useCases": [
+    "You cannot decide between launching a 97 dollar workshop or a 497 dollar course.",
+    "You have three positioning angles for your newsletter and want to know which is strongest.",
+    "You are thinking of switching your freelance business to a new niche and want the case against it.",
+    "You wrote landing page copy and want it pressure-tested from several angles before launch."
+  ],
+  "howItWorks": [
+    "You say something like council this, or describe a real decision you are torn on.",
+    "The agent briefly scans your workspace for notes, memory files and anything you referenced, then writes a neutral brief for the advisors.",
+    "It starts five sub-agents at once, one per advisor, each answering only from its own angle.",
+    "It shuffles and labels the answers A to E, and five new sub-agents each pick the strongest, the weakest and what all of them missed.",
+    "A chairman agent reads everything and writes the verdict, which appears directly in the chat."
+  ],
+  "requirements": [
+    "An agent that can run several sub-agents in parallel, such as Claude Code or Claude Cowork"
+  ],
+  "examplePrompts": [
+    "Council this: should I launch a $97 workshop or a $497 course?",
+    "Pressure-test my plan to quit my job and freelance full time.",
+    "Which of these three names for my podcast is strongest? Run the council.",
+    "I'm torn between hiring an assistant and automating my inbox first. War room this."
+  ],
+  "tags": ["decision making", "feedback", "strategy", "multiple perspectives"]
+}

@@ -1,0 +1,43 @@
+{
+  "tagline": "Turns a technical topic or your study material into a one-page HTML note styled like a handwritten notebook or a leather journal.",
+  "overview": [
+    "Scholar Notes (学霸笔记, roughly 'top student's notes') is for students, self-learners and people who write up technical topics such as security vulnerabilities, network protocols or course summaries and want them to look like a carefully kept notebook. You give it your content, or just a question such as how the TCP handshake works, and it produces a single HTML file you open in a browser. The skill's instructions are written in Chinese, and its fonts include a Chinese brush-style typeface.",
+    "Rather than designing a page from scratch, it copies one of two ready-made templates and fills it in. Style A is cream lined paper with spiral binding holes, tape, coffee stains and paper clips, scrolling as one page with a 'writing-in' entrance animation. Style B is a leather-covered journal with metal rings that you page through with the arrow keys or by clicking. Content is placed using a layout library (18 layouts for A, 10 for B) and components such as highlights, flow boxes, comparison boxes, attack chains, code blocks, sticky notes and warning boxes.",
+    "Two rules are strict: no emoji as icons (it uses the Lucide and Remix Icon libraries instead), and journal pages must not grow taller than the cover, so long material gets trimmed. It checks the result against a quality checklist before handing it over. All styles and scripts sit inside the one file, but the fonts and icons load from the internet, so the page needs a connection to look right."
+  ],
+  "capabilities": [
+    "Produces a single self-contained HTML note that opens directly in any modern browser.",
+    "Offers two looks: a lined-paper student notebook or a page-turning leather journal with a cover.",
+    "Builds pages from ready layouts such as cover openers, standard sections, flow diagrams and comparisons.",
+    "Marks key terms, warnings and code with colour-coded highlights, badges and code blocks.",
+    "Adds handwritten fonts, tape, coffee stains, paper clips and staggered write-in animations.",
+    "Uses flat icon libraries instead of emoji and trims content that would overflow the page.",
+    "Checks the finished file against a checklist covering fonts, animations, page turning and layout."
+  ],
+  "useCases": [
+    "You just learned how TCP's three-way handshake works and want a good-looking one-page note to keep or share.",
+    "You wrote up a security vulnerability and want it shown as a step-by-step attack chain in a journal-style note.",
+    "You teach or make videos and want a notebook-style visual to show on screen during a lesson.",
+    "You have scattered class notes on one topic and want them turned into a tidy, highlighted summary page."
+  ],
+  "howItWorks": [
+    "If you have not said, it asks for the title, which of the two styles you want, the outline, terms to highlight and any diagrams needed.",
+    "Copies the matching HTML template into a project folder and sets the page title.",
+    "Reads the template's styles, picks layouts and components from its reference files and fills in your content.",
+    "Adds icons from Lucide or Remix Icon, sets the animation timing and trims anything that would not fit.",
+    "Checks the file against its checklist, then you open it in a browser and ask for changes."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Make a scholar notes page explaining how TCP's three-way handshake works",
+    "Turn this vulnerability write-up into a leather journal style note with an attack chain",
+    "Create a handwritten notebook-style HTML note summarising these lecture notes",
+    "Make a study note on how HTTPS encryption works in the notebook style"
+  ],
+  "tags": [
+    "study notes",
+    "html",
+    "handwritten style",
+    "chinese"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "tagline": "Paints your character and builds a shimmering 3D holographic foil card or two-picture flip card you can tilt and turn in the browser.",
+  "overview": [
+    "A card maker for anyone who wants a collectible foil card of a character, a pet, a colleague or a game hero. Describe the subject or upload a reference image, and the agent paints the artwork, builds a 3D card in Blender, the free 3D program, and gives you a web page where the card tilts, flips and shimmers under your mouse or finger. There are two kinds: a holographic foil card with rainbow sheen and sparkle, and a lenticular flip card that switches between two complete pictures as you turn it, such as a serene and a demonic version of one character.",
+    "The skill brings a fixed art direction and a build pipeline. Unless you ask for another style, artwork is full-color Japanese ukiyo-e with colored ink-wash anime linework. For foil cards it prepares four aligned layers, background, cut-out subject, line art and text, so the subject pops forward and the background sinks back. For flip cards it paints picture A, then edits A into B while locking the face, proportions, costume and framing so both read as one character. Card titles and edition numbers are typeset with a real font rather than drawn by the image model.",
+    "You receive the source images, an editable card.blend file with adjustable foil, sparkle and depth settings, front and angled renders, a 3D web viewer on a plain white page, and a validation report. The agent opens the page in a real browser to test dragging, flipping and the sliders. The skill was written for Codex and relies on the agent having a built-in image generator, so in agents without one the artwork step will not work. The web shimmer imitates the Blender render rather than matching it exactly."
+  ],
+  "capabilities": [
+    "Paints full-color ukiyo-e style artwork with ink-wash anime linework, or any style you ask for, from a description or reference.",
+    "Splits a foil card into background, cut-out subject, line art and text layers for a 3D depth effect.",
+    "Makes two-state flip cards by editing picture A into B while keeping the same face, proportions and framing.",
+    "Typesets the title, subtitle, move name, collection and edition number from a simple config file.",
+    "Builds an editable Blender scene with card thickness, rainbow foil, sparkle and glowing outlines, and renders front and angled views.",
+    "Exports a web viewer where the card tilts with mouse or touch, flips over, and has sliders for foil and depth."
+  ],
+  "useCases": [
+    "You want a legendary-rarity card of your cat, with its name and an edition number, to send to friends as a link.",
+    "You are designing an indie card game and need a matching set of character cards whose names and card text are easy to edit.",
+    "You want a good-and-evil flip card, known in Chinese as 一念神魔, where a character turns from serene to demonic as the card tilts.",
+    "Your team is celebrating an anniversary and you want each colleague turned into a card they can flip in the browser.",
+    "You are a designer curious how foil cards shimmer and want an editable Blender file to study and adjust."
+  ],
+  "howItWorks": [
+    "Picks the route: a foil card for one artwork, or a flip card when you ask for lenticular, two-state or 一念神魔.",
+    "Generates the artwork with the agent's built-in image tool; for flip cards it edits A into B with the character's identity locked.",
+    "Sets up a project folder with the layer images and a card config, and creates the text layer from your card details.",
+    "Runs a Python pipeline that checks the images, finds or downloads Blender 4.5, builds card.blend, renders previews and exports a 3D model for the web.",
+    "Starts a small local web server, opens the viewer in a real browser and tests tilting, flipping, sliders and narrow screens.",
+    "Delivers the images, Blender file, renders, web viewer and a validation report, all kept in your own project folder."
+  ],
+  "requirements": [
+    "An agent with a built-in image-generation tool, such as Codex; the skill was written for Codex and expects that tool to paint the artwork.",
+    "Python 3 with the Pillow image library.",
+    "Node.js and npm for the web viewer, which uses the Three.js 3D library.",
+    "Blender 4.5; if it is not installed, the pipeline downloads the official portable version into your project and checks its checksum.",
+    "A font that covers your card text; common Chinese fonts on Windows, macOS and Linux are found automatically, otherwise you set one in the config."
+  ],
+  "examplePrompts": [
+    "Make a holo card of a cyberpunk mecha cat on a neon rainy night, edition No.007.",
+    "Use this photo of my cat to make a legendary foil card named Pudding with a gold border.",
+    "Make a 一念神魔 flip card of a fox spirit that turns from serene to demonic when tilted.",
+    "Create a lenticular two-state card from this character reference, keeping the face identical in both states."
+  ],
+  "tags": ["holographic card", "trading card", "blender", "3d", "illustration"]
+}

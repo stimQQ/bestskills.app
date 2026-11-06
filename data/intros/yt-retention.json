@@ -1,0 +1,41 @@
+{
+  "tagline": "Reads your YouTube Studio retention export and names the one spot where viewers leave most, plus the single change that fixes it.",
+  "overview": [
+    "Yt Retention is part of a free YouTube toolkit for Claude. It reads the audience-retention data you download from YouTube Studio, the graph of how many viewers are still watching at each moment, and tells you where people actually leave and what to change. It is for YouTubers who see weak watch time but can't tell whether the problem is the opening, one particular moment or the overall pacing of the video.",
+    "A bundled Python script splits the drop-off into three different problems. Hook leak is how much of the audience is gone after the first 30 seconds; under 25 percent counts as healthy, and a leak is always traced to the first fifteen seconds of the script, not the edit. Cliffs are sudden steep drops at specific moments, such as an unsignposted topic change or a sponsor read. Slide is the steady loss across the middle, which points to pacing and calls for cutting rather than rewriting. Give it a transcript too and it prints what you were saying at each cliff.",
+    "Instead of a long list of tips, you get the single biggest leak and one change for it, with the rest only if you ask. If the opening is healthy and the middle holds steady, it tells you the video itself is fine and the real problem is the title and thumbnail. It only writes advice and never changes anything on your channel."
+  ],
+  "capabilities": [
+    "Measures hook leak, the share of viewers lost in the first 30 seconds, and rates it healthy, leaking or severe.",
+    "Finds up to five cliffs, the steepest single drops, with the moment each one happens.",
+    "Calculates the slide, the steady rate at which viewers leave across the middle of the video.",
+    "Shows what you were saying at each cliff when given an SRT, VTT or Whisper transcript.",
+    "Converts a percentage-based chart into real seconds when you give it the video length.",
+    "Recommends one change for the biggest leak instead of a long checklist."
+  ],
+  "useCases": [
+    "Your latest video got plenty of clicks but its average view duration is poor, and you want to know exactly when people left.",
+    "Viewers keep dropping off around the two-minute mark and you suspect a weak transition.",
+    "You want to know whether to tighten a video's pacing or rethink how your next video opens.",
+    "Your retention looks fine and you need to know whether the real problem is your title and thumbnail."
+  ],
+  "howItWorks": [
+    "You download the audience-retention file from YouTube Studio (the video's Analytics, then the Engagement tab and the download icon on the retention chart).",
+    "The agent runs the bundled retention.py script on the CSV, adding the video length and a transcript if you have them.",
+    "The script reports the hook leak, the steepest cliffs and the slide rate, plus the words spoken at each cliff when a transcript is supplied.",
+    "The agent picks the single biggest problem and names one specific change, or says the video holds viewers and the packaging needs work.",
+    "It ends with a block you can copy and asks whether to ship it or change it."
+  ],
+  "requirements": [
+    "Python 3, with no extra packages, to run the analysis script",
+    "Access to YouTube Studio for your channel, to download the audience-retention CSV",
+    "Optional: a timestamped transcript (SRT, VTT or Whisper JSON); matching it to the drops reuses code from another tool in the same pack, so install the whole youtube-agent-skill pack"
+  ],
+  "examplePrompts": [
+    "Why do people stop watching my videos? Here's my retention CSV.",
+    "My retention is bad on this one. Can you find where viewers leave?",
+    "Read this audience retention export and the transcript and tell me what to fix.",
+    "Fix my pacing. Here's the retention data for a 10-minute video."
+  ],
+  "tags": ["youtube", "audience retention", "analytics", "video pacing"]
+}

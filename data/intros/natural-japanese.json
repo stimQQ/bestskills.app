@@ -1,0 +1,42 @@
+{
+  "tagline": "Writes and edits Japanese work documents so they read naturally and clearly, removing AI-sounding habits without adding anything you did not say.",
+  "overview": [
+    "Natural Japanese is for anyone writing work documents in Japanese with AI help: meeting minutes, research and client reports, internal guides, proposals, emails, slide outlines, technical articles, and blog or note posts. The skill itself is written in Japanese and works on Japanese text. You can ask it to write something new, fix a draft that sounds stiff, translated or AI-generated, turn a transcript into minutes, or just score how AI-like a document reads without changing it.",
+    "Its first rule is never to add content: no new facts, numbers, names, dates or opinions, and no change in how certain a statement is, so 'we will discuss it next time' never becomes 'we agreed'. A checker script that analyzes Japanese grammar flags banned phrases, translation-style wording, overused 'not X but Y' patterns, monotonous sentence lengths and repeated vocabulary, and the agent decides case by case whether to fix each one. It also follows twelve writing principles, such as conclusion first, headings that state the point and cause and effect written as prose rather than bullets.",
+    "Quick mode suits everyday documents and takes about 30 seconds for a meeting memo; full mode adds structure and terminology checks for high-stakes or very long documents. Score mode returns a naturalness score from 0 to 100 with a breakdown. It can also learn your writing style from three to five past pieces. Its author notes that it still misses about half of word-for-word English calques and works best at a high effort setting."
+  ],
+  "capabilities": [
+    "Writes new Japanese documents from your material and tells you what is missing instead of guessing.",
+    "Rewrites drafts to remove AI-like, stiff or translated-sounding phrasing without changing facts or certainty.",
+    "Runs a checker that flags banned phrases, translationese and monotonous rhythm, then decides on each flag in context.",
+    "Compares the edited text with the original and lists any numbers or names that newly appeared.",
+    "Scores a document from 0 to 100 for naturalness without rewriting it, showing how the score was reached.",
+    "Builds a personal style profile from three to five of your past pieces.",
+    "Uses separate guides for minutes, reports, internal guides, memos and slide outlines."
+  ],
+  "useCases": [
+    "An AI drafted your client report in Japanese and it is full of bold text and phrases like 'it can be said that'.",
+    "You have a meeting transcript and need clean minutes that do not overstate what was decided.",
+    "Your manager says your internal guide reads like a translation from English.",
+    "You want to know how AI-like your note article sounds before publishing, without having it rewritten."
+  ],
+  "howItWorks": [
+    "Works out whether you want new writing, an edit or a score only, and picks quick or full mode.",
+    "Reads the guide for your document type and settles the reader, purpose and main message.",
+    "Writes or edits, then runs a Python checker and records for every flag whether it was fixed or kept, and why.",
+    "Re-runs the checker until nothing new appears, then reviews headings and the opening sentence of each paragraph.",
+    "Compares the result with the original to catch any added fact, number or name before handing it back.",
+    "Where its scripts cannot run, for example in Claude.ai, it follows a manual checklist covering the same points."
+  ],
+  "requirements": [
+    "The uv tool for running its Python checking scripts; without it the agent falls back to a manual checklist.",
+    "Optional: about 1 GB of disk space for an experimental model used only in the deepest scoring mode."
+  ],
+  "examplePrompts": [
+    "Make this Japanese report read more naturally.",
+    "Turn this meeting transcript into Japanese minutes.",
+    "Does this Japanese blog post sound AI-written? Score it but don't change it.",
+    "Rewrite this email in natural business Japanese with the conclusion first."
+  ],
+  "tags": ["japanese", "business writing", "editing", "minutes", "humanize"]
+}

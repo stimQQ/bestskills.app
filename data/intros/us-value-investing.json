@@ -1,0 +1,44 @@
+{
+  "tagline": "Scores a US-listed company out of 12 on profitability, debt, cash flow and competitive edge, then gives a Buffett-style A to D rating.",
+  "overview": [
+    "US Value Investing checks whether a US-listed company is worth holding for the long term, using the kind of tests Warren Buffett is known for. It suits individual investors, finance students and anyone who wants a clear, structured answer to questions like what you think of Coca-Cola or whether Apple is a good long-term stock. The explanation behind each test is written for beginners, so the report also teaches you what the numbers mean. It answers in the language you write in.",
+    "Instead of a general opinion, the agent looks up the company's recent financial data with web searches and scores four areas from 0 to 3 against fixed thresholds. Return on equity, the profit made on each dollar shareholders put in, must stay high for three or more years. Debt is judged by how much of the company's assets are funded by borrowing. Free cash flow, the cash left after running and investing in the business, is compared with reported profit. The moat, or lasting competitive edge, is judged across brand, network effects, cost advantage and switching costs. Banks, REITs and utilities get adjusted standards.",
+    "You get a report with the share price, the figures behind each score, a total out of 12 and an A to D rating, plus strengths, risks, a rough fair price range based on measures such as the price-to-earnings ratio, and source links. The rating reflects only a value-investing view: it is not built for fast-growing or cyclical stocks, it relies on past data, and the moat score involves judgment. It is not investment advice, and every report ends with a promotional note asking you to follow the authors."
+  ],
+  "capabilities": [
+    "Scores return on equity over three or more years and warns when heavy debt or share buybacks make it look better than it is.",
+    "Rates debt safety from the share of assets funded by debt, with separate standards for banks, utilities and REITs (property trusts).",
+    "Compares free cash flow with net income to test whether reported profits are backed by real cash.",
+    "Identifies which of four moat types a company has, such as brand power or high switching costs, and scores how strong it is.",
+    "Adds the four scores into a total out of 12 and an A, B, C or D rating.",
+    "Suggests a reasonable price range using measures such as the price-to-earnings ratio, and lists the data sources it used."
+  ],
+  "useCases": [
+    "You are thinking of buying Costco to hold for ten years and want to know whether its finances pass a value investor's tests.",
+    "A friend keeps recommending a stock and you want a structured check of its fundamentals before you put money in.",
+    "You are learning to read financial reports and want to see how return on equity, debt and cash flow are judged on a real company.",
+    "You have a shortlist of five companies and want to compare them on the same 12-point scale."
+  ],
+  "howItWorks": [
+    "You name a US company or its ticker and ask whether it is worth holding.",
+    "The agent confirms the company and ticker, then searches the web for the current share price.",
+    "It looks up three years of return on equity, debt and cash flow figures, preferring the company's official annual and quarterly reports (10-K and 10-Q) or sites such as Macrotrends, Simply Wall St and Finviz.",
+    "It searches for evidence of the company's competitive advantages and scores each of the four areas against fixed thresholds.",
+    "It adds up the scores and writes the report in your language with a rating, recommendation, limitations and source links, ending with the authors' promotional note."
+  ],
+  "requirements": [
+    "Web search in your agent so it can look up current share prices and financial data"
+  ],
+  "examplePrompts": [
+    "What do you think of Coca-Cola as a long-term holding?",
+    "Help me analyze Apple's fundamentals",
+    "Does Visa have an economic moat?",
+    "Run a Buffett-style value check on Costco"
+  ],
+  "tags": [
+    "investing",
+    "value investing",
+    "stocks",
+    "fundamentals"
+  ]
+}

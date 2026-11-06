@@ -1,0 +1,37 @@
+{
+  "tagline": "Turns vague words like 'premium', 'Eastern' or 'not too tacky' into a clear color brief with starting traditional Chinese colors.",
+  "overview": [
+    "Color Brief is for designers, and for anyone briefing a designer, who keep hearing soft words from clients or bosses: 高级 (premium), 东方 (Eastern), 年轻 (young), 克制 (restrained), 不要太俗 (not too tacky). It works before any palette is chosen, turning those adjectives, references, dislikes and audience notes into a short brief a designer can defend in a meeting and reuse later. It draws on a bundled list of 742 named Chinese traditional colors, so its suggestions come with real names and HEX codes.",
+    "Instead of jumping straight to swatches, it first names the job behind the words: brand, interface, poster, chart, content series, packaging, or a fix to existing work. It then translates each adjective into concrete settings for temperature, lightness, saturation, cultural signal and risk, and points out conflicts. For example, 'young but classical' becomes a modern neutral base with one traditional accent, not an all-antique palette. It proposes three to five starting colors, each with the role it might play, and a list of things to avoid.",
+    "You get a brief name, a two-to-four-sentence direction written in plain Chinese, a table matching each mood word to a color constraint and the risk if it is misread, starting colors with HEX codes, two to four concrete exclusions, and a suggested next step. It deliberately stops short of a full palette unless you ask for one. If you give only a mood word without saying where the colors will be used, it notes what is missing and gives a provisional brief."
+  ],
+  "capabilities": [
+    "Translates mood words, client feedback and references into temperature, lightness, saturation and cultural-signal constraints.",
+    "Spots contradictions in a brief, such as 'young yet classical', and proposes how to resolve them.",
+    "Suggests three to five starting colors from 742 named Chinese traditional colors, each with a role.",
+    "Writes a concrete avoid list of color families, contrast levels or usage patterns.",
+    "Maps outside HEX codes to the nearest traditional color and labels them as mappings.",
+    "Gives a provisional brief even when you only have a mood word and no design surface yet."
+  ],
+  "useCases": [
+    "A client says the new packaging should feel premium and Eastern but not old-fashioned, and you have nothing concrete to work from.",
+    "Your team keeps arguing about colors because nobody agreed on what 'restrained' actually means.",
+    "You are briefing a freelance designer and want specific color directions instead of a list of adjectives.",
+    "You have a moodboard of references and need to turn it into rules before anyone picks a palette."
+  ],
+  "howItWorks": [
+    "Identifies what the colors are for: brand, interface, poster, chart, content series, packaging or an audit of existing work.",
+    "Breaks each adjective into observable settings, such as warm or cool, pale or deep, muted or vivid, and the risk if misread.",
+    "Checks the words against each other and resolves conflicts, often with a neutral base plus one traditional accent.",
+    "Chooses three to five starting colors from its bundled 742-color list, with name, HEX code and reason.",
+    "Writes the brief with an avoid list and one recommended next step, without building a full palette unless asked."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "My client wants the brand to feel premium and Eastern but not tacky. Turn that into a color brief.",
+    "Write a color brief for a tea shop app that should feel young but classical.",
+    "We want our annual report to look restrained and premium. Which traditional colors should we start from?",
+    "Here is the client feedback on our last poster. Turn it into color constraints before we redo it."
+  ],
+  "tags": ["color brief", "chinese traditional colors", "design", "branding"]
+}

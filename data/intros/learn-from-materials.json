@@ -1,0 +1,43 @@
+{
+  "tagline": "Turns books, PDFs, slides and web pages into an offline study page and knowledge base where every key point links back to its source.",
+  "overview": [
+    "A study skill for students, professionals and lifelong learners who want to properly understand a book, report, paper or slide deck. You give it the material and choose a quick overview or a systematic study, and it builds a traceable knowledge base, an interactive learning page that works offline, and matching Markdown notes, in English or Chinese. It reads PDF, EPUB, Kindle formats, Word, PowerPoint, HTML, Markdown, plain text and RTF files, as well as sets of several files. It is an extended version of the open-source book-to-skill project.",
+    "What sets it apart is how strictly it tracks sources. Python scripts extract the text and record page, slide or chapter locations, while the AI reads the material to the end, writes each unit, rereads the original to check it, and then reviews the whole result for errors and omissions. It labels what comes from the material, what is the model's own inference and what was checked elsewhere. It also pulls reusable methods into a method library that you can search, compare across materials and apply to a problem of your own.",
+    "The learning page has six modules: core frameworks with a relationship map, guided content with source hints, a glossary, action rules, self-test quizzes and personal notes. Notes, wrong answers and your learner profile stay in your browser only. You also get a ZIP of everything and a standalone methodology file. Long books work best with a strong long-context model, and scanned PDFs need OCR tools or an AI that can read images."
+  ],
+  "capabilities": [
+    "Extracts text from PDF, EPUB, MOBI, DOCX, PPTX, HTML, Markdown, TXT and RTF, keeping page or slide locations.",
+    "Offers a quick overview of the core argument or a systematic study that reads everything.",
+    "Builds an offline learning page with frameworks, guided content, glossary, action rules, quizzes and notes.",
+    "Draws relationship maps between frameworks, with search, zoom and source details on hover.",
+    "Saves reusable methods to a library you can search, compare and apply to a real problem.",
+    "Quizzes you one question at a time, grades answers against the material and exports a wrong-answer record.",
+    "Labels material facts, model inferences and outside checks separately."
+  ],
+  "useCases": [
+    "You bought a 400-page business book and want a structured study guide you can trust.",
+    "You have a 60-page market outlook PDF and need its key frameworks with page references.",
+    "You are reading a research paper and want a quick overview plus a quiz to check your understanding.",
+    "You have studied several management books and want to compare their methods and apply one to a decision at work."
+  ],
+  "howItWorks": [
+    "Asks once whether you want a quick overview or a systematic study, unless you already said.",
+    "Runs a preflight check of the files and available tools, then extracts the material with its Python scripts without installing anything.",
+    "Reads the material unit by unit, writes source-linked records and rereads the original to check each one.",
+    "Assembles frameworks, relationships, action rules and methods, then reviews the whole result for errors and gaps.",
+    "Renders the offline HTML page, Markdown notes and knowledge base from shared templates and verifies them.",
+    "Delivers the HTML page, a complete ZIP and a standalone methodology file."
+  ],
+  "requirements": [
+    "An agent that can read files and run Python commands on your computer, such as Claude Code or Codex",
+    "Python 3.10 or later",
+    "Optional: Node.js and Playwright for browser checks, Calibre for Kindle formats, and OCR tools such as OCRmyPDF for scanned PDFs"
+  ],
+  "examplePrompts": [
+    "Systematically study this PDF and build a knowledge base and learning page.",
+    "Give me a quick overview of this book with the core arguments and sources.",
+    "Quiz me on chapter 3 of the material we studied.",
+    "Apply the methods from this book to my problem: should we expand into a new market?"
+  ],
+  "tags": ["study", "knowledge base", "pdf", "learning", "quizzes"]
+}

@@ -1,0 +1,48 @@
+{
+  "tagline": "Breaks a finished video into a shot-by-shot table with exact durations, shot sizes and camera moves, plus an interactive offline report.",
+  "overview": [
+    "Video Shots is for filmmakers, editors, short-video creators and film students who study how a film or ad is put together, a practice Chinese editors call 拉片. Give it one video file and it produces a table of every shot: when it starts and ends, how long it lasts, the shot size (wide, medium, close-up), the job the shot does, the camera move and a short description of the picture. Its instructions are written in Chinese, but labels and reports can be switched to English.",
+    "Its key rule is that timing is measured by code, not guessed by the AI. A Node.js script uses ffmpeg scene detection to find the cuts and measures how much each shot's pixels change. The AI only judges what needs eyes: shot size, category, camera move, description and an optional rhythm role such as hook, build, turn or payoff. It reviews contact sheets showing the first and last frame of around two dozen shots at once. Fifteen automatic checks then reject errors, such as claiming a camera push on a shot that barely moves.",
+    "You get a JSON data file, a Markdown shot table and a single HTML report that opens offline, with an embedded player that highlights the current shot, a pace strip, and a searchable, filterable shot list with keyframes. It does not transcribe speech, so dialogue comes only from subtitles burned into the picture. It does not recognise faces or judge quality, and scene detection misses dissolves, so some cuts must be added with its recut command. Long films are best split into sections."
+  ],
+  "capabilities": [
+    "Detects every cut with ffmpeg and records start, end and duration to two decimal places.",
+    "Measures how much each shot moves and blocks camera-move labels that the measurement contradicts.",
+    "Builds contact sheets of first and last frames so many shots can be reviewed on one screen.",
+    "Labels shot size, category, camera move, transition and an optional storytelling rhythm role from fixed vocabularies.",
+    "Adds missed cuts or merges false ones with a recut command that renumbers shots and recalculates timings.",
+    "Runs 15 scripted checks covering timeline gaps, vague descriptions, missing dialogue evidence and missing keyframes.",
+    "Renders an offline HTML report with a synced player, pace strip, filters, statistics and JSON export."
+  ],
+  "useCases": [
+    "You want to copy the pacing of a popular short drama and need to know exactly how long each shot holds.",
+    "Your film class assignment asks for a full shot list of a three-minute short, with shot sizes and camera moves.",
+    "You run ad campaigns and want to count how many product shots and text cards a competitor's ad uses.",
+    "You made an AI-generated short film and want an honest breakdown of its rhythm before re-editing it."
+  ],
+  "howItWorks": [
+    "You give it a video file and say whether you want the whole film or one section, and what the breakdown is for.",
+    "A Node.js script detects cuts with ffmpeg, measures motion and writes a draft shot file with the timings filled in.",
+    "It extracts two keyframes per shot and tiles them into contact sheets that the AI reviews in batches.",
+    "The AI fills in shot size, category, camera move and description from the skill's reference vocabulary, fixing wrong cuts with recut.",
+    "A validation script runs 15 checks, and the AI fixes every failure and reruns until they all pass.",
+    "It renders the Markdown table and HTML report, then summarises shot count, average shot length and cuts per minute."
+  ],
+  "requirements": [
+    "Node.js 18 or newer",
+    "ffmpeg and ffprobe installed on your computer"
+  ],
+  "examplePrompts": [
+    "Do a shot breakdown of this video: ~/Movies/ad.mp4",
+    "Break this short film down shot by shot and give me the shot table",
+    "Analyse the shot sizes and camera moves in this clip, in English",
+    "Make a shot list of the first 60 seconds of this trailer"
+  ],
+  "tags": [
+    "shot list",
+    "film analysis",
+    "video editing",
+    "ffmpeg",
+    "chinese"
+  ]
+}

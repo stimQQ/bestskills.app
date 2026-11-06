@@ -1,0 +1,42 @@
+{
+  "tagline": "Turns a research idea into a detailed, reviewer-tested paper outline, backed by a literature review, gap analysis and originality check.",
+  "overview": [
+    "A planning skill for researchers and graduate students writing philosophy or interdisciplinary papers for preprint servers such as PhilArchive, arXiv and PhilSci-Archive. You describe your idea, and it helps choose a platform, studies how papers there are written, searches the literature, finds research gaps and designs an outline down to third-level headings, with a word count for every section. It stops at the outline, so writing the paper is a separate step. It is calibrated for philosophy and may need adjusting for empirical sciences or formal logic.",
+    "Instead of a single brainstorm, it runs three phases, each with a pass mark. It gathers 8 to 10 sample papers from the target platform, balanced by age and author, and extracts their structure and style. It then searches in three rounds for 35 to 50 papers, documents 3 to 5 gaps each backed by at least three citations, and estimates how similar your idea is to existing work. Finally it scores the outline as a reviewer would on seven criteria and revises until it reaches 28 out of 35. It pauses at three points for your decisions.",
+    "You end up with seven Markdown documents: a platform style guide, a sample paper evaluation, a literature review, a gap analysis, an originality report, a reviewer assessment and the final outline. The author estimates two to four hours. The scores are the AI grading its own work and the small Python helpers only total them, so you still need to verify citations and judge the gaps yourself. The literature search depends on Exa and Tavily search tools being connected."
+  ],
+  "capabilities": [
+    "Compares preprint platforms such as PhilArchive, arXiv, PsyArXiv and SocArXiv, and recommends one for your topic.",
+    "Extracts structure, voice, citation habits and typical length from 8 to 10 sample papers.",
+    "Runs three rounds of literature search: direct matches, adjacent fields and highly cited classics.",
+    "Identifies 3 to 5 research gaps, each with evidence, significance and feasibility notes.",
+    "Estimates your idea's similarity to existing work and which kinds of innovation it offers.",
+    "Scores the outline on seven reviewer criteria and lists fixes in order of priority.",
+    "Produces a full outline to third-level headings with word counts and key citations."
+  ],
+  "useCases": [
+    "You have a thesis about personal identity during sleep and want to know whether it is original before you start writing.",
+    "You are a graduate student unsure whether your paper belongs on PhilArchive or arXiv.",
+    "You need a literature review and gap analysis to justify a paper idea to your supervisor.",
+    "You have a rough idea and want a section-by-section outline with word counts."
+  ],
+  "howItWorks": [
+    "Asks for your idea, field and target platform, recommends a platform if needed and waits for your choice.",
+    "Searches for sample papers with Exa and Tavily, scores them for relevance and writes a writing standards guide.",
+    "Collects 35 to 50 papers, maps concepts against methods to find gaps, and checks the evidence for each gap.",
+    "Proposes three to five core concepts for the paper and asks you to confirm or adjust them.",
+    "Drafts an outline, reviews it on seven dimensions and asks which recommended fixes to apply.",
+    "Revises until the outline passes, then saves the final detailed outline."
+  ],
+  "requirements": [
+    "Exa and Tavily search tools connected to your agent, each with its own account and API key",
+    "Python 3 for the optional checking scripts (the sample checker also uses the python-dateutil package)"
+  ],
+  "examplePrompts": [
+    "Plan a paper on narrative identity and sleep for PhilArchive.",
+    "Help me design a paper about the moral status of AI systems.",
+    "Identify research gaps in the philosophy of predictive processing.",
+    "Is this idea original? I want to argue that boredom is an epistemic emotion."
+  ],
+  "tags": ["academic writing", "research", "literature review", "philosophy", "outline"]
+}

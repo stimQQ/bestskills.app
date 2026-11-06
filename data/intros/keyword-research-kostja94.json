@@ -1,0 +1,41 @@
+{
+  "tagline": "Finds the search terms your customers actually type, sorts them by intent and difficulty, and maps each one to a page on your site.",
+  "overview": [
+    "Keyword Research guides your AI agent through finding the words people type into Google when they are looking for something like your product, article or service. It suits bloggers, shop owners, freelancers and small teams planning website content. It comes from an open-source marketing library by kostja94 and works with or without paid SEO tools: if you have exports from Ahrefs, SEMrush or Google Search Console, it reads them, and if not, it leans on free methods.",
+    "Its main free method is the alphabet method: typing your topic followed by each letter and number into Google and recording the autocomplete suggestions, which only appear for queries real people search. It adds question words, People Also Ask boxes, competitor page titles and forums like Reddit and Quora. Each term is labelled by intent (learning, comparing, buying or looking for a brand), screened by volume, difficulty and cost per click, and grouped into clusters where a broad pillar page links to focused subtopic pages.",
+    "You end up with a keyword report: a summary of the top three priorities, a keyword list with volume, difficulty and intent, a map of which keyword belongs on which page, content gaps where competitors rank and you do not, and an action plan. It has no search data of its own, so volumes and difficulty scores must come from a tool you use or a spreadsheet you supply. Without them it can still gather and group ideas, but not give reliable numbers."
+  ],
+  "capabilities": [
+    "Collects long-tail keyword ideas with the Google autocomplete alphabet method, question words and prefix or suffix variations.",
+    "Labels each keyword as informational, navigational, commercial or transactional, using modifier words and what Google shows.",
+    "Screens keywords by search volume, difficulty, cost per click and answer boxes that reduce clicks.",
+    "Groups keywords into clusters and a topical map of pillar pages and supporting subtopic pages.",
+    "Reads keyword exports in Excel or CSV and turns them into a report with priorities and an action plan.",
+    "Tests whether your product is easy to search for, using patterns like 'image converter' or 'text to speech'.",
+    "Recommends researching again in each target language instead of translating an English keyword list."
+  ],
+  "useCases": [
+    "You run a recipe blog and want to know which 'how to' questions are worth writing about next.",
+    "You exported 2,000 keywords from SEMrush and need them sorted, grouped and turned into a page plan.",
+    "You are launching a tool and are unsure whether people search for 'PDF merger', 'combine PDF' or 'merge PDF files'.",
+    "A competitor's blog outranks you and you want to see which topics they cover that you do not.",
+    "You are expanding your site into Spanish and need the keywords Spanish speakers actually use."
+  ],
+  "howItWorks": [
+    "Establishes what you offer, who your audience is, your goals and which keyword tools you can use, reading a project context file if you keep one.",
+    "Gathers candidate keywords from your customers' own language, Google autocomplete, People Also Ask, competitor pages and forums.",
+    "Labels each keyword by intent and checks the Google results page to see what kind of content ranks for it.",
+    "Removes irrelevant and very low-volume terms, weighs how achievable each one is, and favours terms close to a purchase.",
+    "Groups the remaining keywords into clusters, assigns each to a page, and writes a report with priorities and next actions."
+  ],
+  "requirements": [
+    "Optional: data from a keyword tool such as Google Keyword Planner, Ahrefs or SEMrush (the last two are paid), or your Google Search Console, for real search volumes and difficulty scores."
+  ],
+  "examplePrompts": [
+    "Find low-competition keywords for my handmade candle shop.",
+    "Do keyword research for a blog about budget travel in Japan.",
+    "Turn this keyword CSV into a prioritized report with a topical map.",
+    "Use the alphabet method to find long-tail keywords for 'meal prep'."
+  ],
+  "tags": ["seo", "keyword research", "search intent", "blogging", "marketing"]
+}

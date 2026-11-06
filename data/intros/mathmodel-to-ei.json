@@ -1,0 +1,41 @@
+{
+  "tagline": "Rewrites a finished math modeling competition paper as an English IEEE-format conference paper, with LaTeX source, a compiled PDF and an evidence log.",
+  "overview": [
+    "Mathmodel to EI is for students who wrote a complete paper for a mathematical modeling competition and want to rework it into an English research paper for an EI conference (EI is the Engineering Index, a database that indexes engineering journals and conferences). It comes from the MathModelAgent project, and its instructions and working notes are in Chinese. You give it the full paper as a PDF, Word file or LaTeX project; a title, abstract or outline alone is not enough, because it will not invent research.",
+    "The point is turning a contest answer into a research paper, not translating it or pouring it into a template. The agent picks the research question your evidence supports best, merges or drops the contest's sub-questions, and reorganizes the work into introduction, related work, problem formulation, method, experiments and conclusion. It keeps a change log recording where each section went, where every key number came from and whether it was checked, and why each figure was kept, merged or redrawn. Unsupported claims are softened or removed, never padded with made-up numbers or references.",
+    "It sets up a separate project from a bundled IEEE conference LaTeX template, leaving your original untouched, and compiles a PDF when a LaTeX compiler is available, checking every page. You get the LaTeX source, the PDF, the change log and a zip that compiles on its own. It does not promise acceptance or EI indexing and does not submit anything. If your target conference has its own template, it uses that instead."
+  ],
+  "capabilities": [
+    "Restructures a contest paper into a standard conference paper built around one clear research question and contribution.",
+    "Writes the paper in English while keeping the definitions, constraints, parameters and settings needed to reproduce the work.",
+    "Keeps an evidence log tracing every key number to its source and its verification status.",
+    "Rechecks or recomputes the main results from your code and data when you provide them.",
+    "Decides which figures to keep, merge or redraw, using real data and plotting code, never AI-generated images.",
+    "Builds the paper on a bundled IEEE conference LaTeX template, or on your target conference's own template.",
+    "Compiles and checks the PDF page by page and packages a self-contained source zip."
+  ],
+  "useCases": [
+    "Your team finished a modeling competition paper in Chinese and your advisor suggests turning it into an English conference paper.",
+    "You have the competition paper plus your Python code and data, and want the key numbers rechecked as part of the rewrite.",
+    "You already have a rough conference draft and want it revised against the evidence in your original paper.",
+    "You found a target conference with its own LaTeX template and page limit and want the paper to fit it."
+  ],
+  "howItWorks": [
+    "It reads the whole paper and any code, data and figures, identifies the real research field and chooses the best-supported research question.",
+    "It starts a change log covering the section mapping, the evidence for each key claim and what happened to every figure and table.",
+    "It runs a bundled Python script that copies the IEEE conference template into a new conference_ieee folder next to your paper.",
+    "It rewrites the paper in English inside that template, replacing all sample text, authors, references and figures.",
+    "It compiles with latexmk if available, checks references, numbers and every page of the PDF, and packages the source as a zip."
+  ],
+  "requirements": [
+    "Python 3 to run the template setup script",
+    "A LaTeX distribution with latexmk, such as TeX Live or MacTeX, to produce the PDF; without one you get the source files only"
+  ],
+  "examplePrompts": [
+    "Turn my modeling competition paper (paper.pdf) into an English EI conference paper.",
+    "Rewrite this contest paper for an IEEE conference; the code and data are in the src folder.",
+    "Use this conference's LaTeX template and keep the paper within 6 pages.",
+    "Revise my existing conference draft against the original competition paper."
+  ],
+  "tags": ["academic writing", "latex", "math modeling", "conference paper", "students"]
+}

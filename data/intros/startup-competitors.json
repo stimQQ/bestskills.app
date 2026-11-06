@@ -1,0 +1,40 @@
+{
+  "tagline": "Researches who you are really up against and turns it into battle cards, a feature matrix and a pricing map for your market.",
+  "overview": [
+    "A competitor research skill for founders, product people and small business owners who need to know who else is in their market and how to win against them. You describe your product in a sentence or two and name any rivals you already know. It then researches five to eight direct competitors plus two or three adjacent options, such as broader platforms, tools from neighbouring categories or doing the job by hand. If earlier research files for the same project are in the folder, it starts from them and skips most of the questions.",
+    "The research runs in three rounds of web searches. The first profiles each competitor and takes its pricing apart: what it charges for, how the tiers differ, which pricing tactics it uses and how hard it is to switch away. The second mines reviews on G2, Capterra, TrustRadius, Product Hunt and app stores, plus Reddit, Indie Hackers, Hacker News and Quora, for praise, complaints, the exact words customers use and why they leave. The third looks at sales channels, content, funding and hiring patterns. A separate check then hunts for contradictions and unsupported claims.",
+    "You get a main report with a market overview, opportunities, risks, a moat assessment and a section on data gaps, plus a feature comparison table, a pricing landscape and one battle card per competitor with talking points and an honest note on when they beat you. Claims are tagged as data, estimate, assumption or opinion, and data older than 12 months is flagged. The author estimates 15 to 25 minutes in Claude Code. Without web search, results come from the AI's own knowledge and are marked as needing verification."
+  ],
+  "capabilities": [
+    "Profiles five to eight direct competitors and a few adjacent alternatives, checking reviews, job posts and funding, not just marketing pages.",
+    "Breaks down each rival's pricing: what it charges for, tier differences, pricing tactics and switching costs.",
+    "Mines review sites and forums for complaints, feature requests, verbatim quotes and reasons customers leave.",
+    "Maps competitors' sales channels, content topics, funding and hiring to show where there is open ground.",
+    "Writes one-page battle cards with talking points, answers to objections and when the competitor wins.",
+    "Builds a feature matrix rating each product strong, adequate, weak or missing, with gaps no one serves well.",
+    "Runs a verification pass for contradictions, stale data and unlabelled claims before handing over."
+  ],
+  "useCases": [
+    "You are launching a note-taking app and want to know which competitors matter and where their users are unhappy.",
+    "You need to set a price and want to see how every rival structures its plans.",
+    "Your sales calls keep running into the same competitor and you want a one-page card on how to respond.",
+    "An investor asked who else is in this space and you want a sourced answer instead of a guess."
+  ],
+  "howItWorks": [
+    "Asks one or two short rounds of questions about your product, market and known competitors, or reads earlier research files it finds in the folder.",
+    "Scores the market's complexity and suggests a light, standard or deep research level for you to accept or change.",
+    "Runs three rounds of web research, using parallel helper agents when your agent supports them, and saves the raw findings.",
+    "Shows you a short summary and asks whether to add or drop any competitors.",
+    "Writes the report, matrix, pricing landscape and battle cards, then runs a separate verification check and raises any serious problems with you."
+  ],
+  "requirements": [
+    "Web search in your agent for live data; without it, findings come from the AI's own knowledge and are marked to verify independently"
+  ],
+  "examplePrompts": [
+    "Who are my competitors? I'm building an AI tool that drafts replies to customer emails.",
+    "Do a competitive analysis of online booking tools for hair salons.",
+    "Make battle cards for the top competitors of my project management app.",
+    "Compare competitor pricing for meal-kit delivery services in the UK."
+  ],
+  "tags": ["competitors", "market research", "pricing", "battle cards", "startup"]
+}

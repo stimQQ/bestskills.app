@@ -1,0 +1,39 @@
+{
+  "tagline": "Reimagines a photo you supply as an original illustrated zine poster that expresses its feeling, with none of the photo's actual pixels left in.",
+  "overview": [
+    "Scene Distillation Zine (影像蒸馏) is an art-direction skill by the creator Zeejay0 for people who want an expressive artwork from a photo rather than an edited version of it. The photo is treated only as evidence of a subject, a relationship and a feeling. The result is a flat, paper-style poster made entirely of new illustration, paper texture, strong color and free-form typography, in 3:5 portrait or 5:3 landscape to match your photo. The author built it for Codex, and it relies on an image-generation tool that can work from your photo.",
+    "Before drawing anything, the agent works out what the image is about: the emotion left once the facts are removed, one central tension such as intimacy versus distance, and one visual metaphor taken from the scene. It keeps only two to four elements from the photo, drops most detail, and may rescale, rearrange or invent supporting forms when they serve the idea. It picks one edge treatment, from torn paper fiber to a clean cut-out outline, and one accent color. Typing the exact phrase 单色块模式 switches to a mode with one solid color field and everything else in neutral ink.",
+    "You get the image, an explanation of the creative idea in Chinese, and brief art-direction notes. By design the agent delivers the first result without reviewing or regenerating it, so ask for a revision if it misses. Expect interpretation rather than likeness: faces are generalized unless you ask otherwise. After the first few images, replies add a credit line and a note promoting the author's website, and the repository's license allows personal, non-commercial use only."
+  ],
+  "capabilities": [
+    "Distills a photo into one artistic idea, a central emotional tension and a single visual metaphor.",
+    "Produces a fully illustrated poster with no photographic regions, tracing or copied composition.",
+    "Matches orientation automatically: 3:5 for portrait photos and 5:3 for landscape ones.",
+    "Chooses among five edge treatments, including torn fiber, stippled dissolve and clean isolated outlines.",
+    "Uses one saturated accent color, or a single solid color field when you type 单色块模式.",
+    "Adds text in any language, length or arrangement, or none at all, depending on what the artwork needs."
+  ],
+  "useCases": [
+    "You have a photo of your child playing in the snow and want an artwork about the feeling of that day, not a copy of the picture.",
+    "You need an editorial illustration for an essay about distance or memory, and you have a photo that carries the mood.",
+    "You want a series of minimal art posters from your travel photos, each built around its own idea.",
+    "You like bold graphic design and want a poster organized around a single block of strong color."
+  ],
+  "howItWorks": [
+    "Studies the photo for its core subject, gesture, spatial cue, palette, weather and the feeling it leaves.",
+    "Writes one internal statement of the idea, picks a central tension and a visual metaphor, and decides what stays open to interpretation.",
+    "Chooses the composition, illustration style, edge treatment, color mode and any text.",
+    "Compiles a five-part prompt that forbids photographic material and generates the poster with your photo as a reference for meaning only.",
+    "Returns the image with a Chinese explanation and art-direction notes, revising only if you ask."
+  ],
+  "requirements": [
+    "An AI agent with an image-generation tool that can use your photo as a reference, such as Codex's built-in image generation (the author built the skill for Codex)"
+  ],
+  "examplePrompts": [
+    "Use scene-distillation-zine-v1-3 to reinterpret this photo. Don't keep the photo itself; express 'approaching and missing'.",
+    "Turn this picture of my grandmother's kitchen into an abstract zine poster about memory.",
+    "Process this photo with scene-distillation-zine-v1-3 in 单色块模式.",
+    "Make an editorial illustration from this rainy street photo, with no photographic parts."
+  ],
+  "tags": ["posters", "illustration", "zine", "editorial art", "image generation"]
+}

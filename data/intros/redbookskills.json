@@ -1,0 +1,43 @@
+{
+  "tagline": "Publishes image and video notes to Xiaohongshu from your computer, and lets the agent search notes, reply to comments and pull your content stats.",
+  "overview": [
+    "RedBookSkills lets an AI agent work on Xiaohongshu (小红书, also called RED), the Chinese lifestyle and recommendations platform, through a dedicated Chrome window. It is for creators and small teams who post there often and want the agent to handle uploading and routine interaction. The instructions and the platform are Chinese, and the author has only tested it on Windows. Automating Xiaohongshu can get an account throttled or banned, and the skill itself advises trying a test account first.",
+    "The skill gives the agent a fixed set of Python commands that drive Chrome through its remote debugging connection. Before publishing, the agent must show you the final title, text and pictures or video and get your go-ahead. It will not post an image note without images or mix images and video, and it keeps titles within the platform's length limit. Hashtags on the last line of your text are entered as real topic tags. If you are not logged in, it opens a visible window so you can scan the QR code.",
+    "Beyond posting, it can read the home feed, search notes with filters, open a note's details and comments, post comments and replies, like and bookmark, view a user's profile and notes, read your comment and mention notifications, and export your notes' performance table to CSV. Several accounts can be kept with separate logins. Publishing clicks the button automatically unless you ask for preview mode, and the script may need fixing when Xiaohongshu redesigns its site."
+  ],
+  "capabilities": [
+    "Publishes image notes from local files or image links, with title, body text and hashtags.",
+    "Publishes video notes from a local video file or a video link, waiting for processing to finish.",
+    "Fills in everything but stops before publishing in preview mode, so you can check it yourself.",
+    "Searches notes by keyword with sort and type filters, and reads a note's details and comments.",
+    "Posts comments, replies to specific comments, and likes or bookmarks notes.",
+    "Pulls your notes' views, likes, saves, new followers and other stats, with optional CSV export.",
+    "Manages several Xiaohongshu accounts, each with its own saved login."
+  ],
+  "useCases": [
+    "You make recipe photo posts and want the agent to publish each one with its caption and hashtags.",
+    "You want to see which notes show up for a keyword like 春招 before writing your own.",
+    "You manage a work account and a personal account and need each post to go to the right one.",
+    "You want a weekly spreadsheet of how your notes performed."
+  ],
+  "howItWorks": [
+    "It starts a dedicated Chrome window and checks whether you are logged in to Xiaohongshu, showing a QR code to scan if not.",
+    "It gathers the title, text and images or video you gave it, or drafts them from a web page you point to, and asks you to confirm.",
+    "It writes the title and text to files and runs the publish script, which fills in the creator center page and clicks publish.",
+    "For searching, comments, likes or stats, it runs the matching command and returns structured results with links.",
+    "If a step fails, it suggests scanning the login again, switching to local files, or updating the page selectors in the script."
+  ],
+  "requirements": [
+    "Python 3.10 or later with the requests and websockets packages",
+    "Google Chrome",
+    "Windows, the only system the author has tested",
+    "A Xiaohongshu account, and a phone with the Xiaohongshu app to scan the login QR code"
+  ],
+  "examplePrompts": [
+    "Publish these three photos to Xiaohongshu with this title and caption.",
+    "Post my_video.mp4 to Xiaohongshu, but stop at the preview so I can check it.",
+    "Search Xiaohongshu for notes about 春招, newest first.",
+    "Get my Xiaohongshu content data and save it as a CSV."
+  ],
+  "tags": ["xiaohongshu", "social media", "publishing", "automation", "comments"]
+}

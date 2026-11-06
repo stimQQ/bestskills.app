@@ -1,0 +1,41 @@
+{
+  "tagline": "Builds an interactive 3D simulator of a real machine that you can take apart in your browser, then records its guided tour as a video with sound.",
+  "overview": [
+    "Teardown is for curious learners, teachers, engineering students and creators who want to show how a machine works rather than describe it. Ask about an engine, a landing gear, a pump, a gearbox or a walking linkage, and the agent builds it as a single web page that works offline. The machine runs in the middle, panels around it show live readings, buttons open each subsystem, and when nobody touches it the page gives itself a guided tour with a moving cursor.",
+    "Every moving part and every gauge comes from one set of real measurements, such as bore, stroke, tooth count or link lengths, so the numbers on screen always match the motion. The agent is told to start from a photo, manual drawing or video of the real machine, never from imagination. Three complete examples come with it to copy from: a V8 engine with see-through cylinders, the landing gear of a Cessna 337 aircraft and Theo Jansen's 20-legged Strandbeest, along with tools for cutaways, camera views and sound made in code.",
+    "Besides the web page, which is kept under about 1 MB so it previews well when shared, it can record the tour frame by frame as a 60 fps video with a synchronized soundtrack. The agent checks sheets of still frames against a checklist before calling the work done. It is a code-heavy process built on three.js, a 3D graphics library, so a new machine usually takes several rounds of building and fixing."
+  ],
+  "capabilities": [
+    "Builds a moving 3D model from real dimensions, with every part driven by one input such as crank angle.",
+    "Adds a button per subsystem plus cutaway, see-through and isolated views of the part doing the work.",
+    "Shows live gauges and charts calculated by the same model that moves the parts.",
+    "Runs an automatic tour that hands control to the visitor on any click and resumes after 25 seconds of quiet.",
+    "Records the tour as a 1080p, 60 fps MP4 with a procedural soundtrack at standard streaming loudness.",
+    "Produces sheets of still frames for checking collisions, labels and composition."
+  ],
+  "useCases": [
+    "You teach an engineering class and want students to explore how a four-stroke engine fires, cylinder by cylinder.",
+    "You run a science channel and need a 20-second video of a hydraulic excavator arm in motion.",
+    "You wonder how a mechanical watch keeps time and want something you can click through.",
+    "You wrote an article about aircraft and want an interactive landing gear model readers can open offline."
+  ],
+  "howItWorks": [
+    "Gathers a reference image or video and the real dimensions of the machine before building anything.",
+    "Writes the math that poses every part from one input, then the 3D shapes, lighting and control panels.",
+    "Bundles everything into one offline HTML file with a build script, starting from the closest bundled example.",
+    "Uses Playwright and a headless Chromium browser to capture frames and still sheets, then reviews and fixes them.",
+    "Generates the soundtrack in Python from the same timeline and joins picture and sound with FFmpeg."
+  ],
+  "requirements": [
+    "Node.js 20 or newer, plus a one-time npm install and Playwright's Chromium browser download in the skill folder.",
+    "FFmpeg, to turn the recorded frames into a video.",
+    "Python 3, to generate the soundtrack."
+  ],
+  "examplePrompts": [
+    "Build a 3D simulator of a motorcycle engine I can take apart.",
+    "How does a mechanical watch keep time? Show me as an interactive simulator.",
+    "Make a cutaway of a hydraulic pump and record a 20-second video of it.",
+    "Create an exploded view of a car gearbox I can click through."
+  ],
+  "tags": ["3d", "simulation", "engineering", "explainer", "interactive"]
+}

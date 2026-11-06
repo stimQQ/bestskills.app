@@ -1,0 +1,46 @@
+{
+  "tagline": "Finds proven AI image prompts, each with a sample picture, from a community library of over 10,000 and tailors your pick to your own content.",
+  "overview": [
+    "For creators, marketers and anyone making pictures with AI who would rather start from a prompt that already works than write one from scratch. It searches a library of more than 10,000 community prompts collected by YouMind, written for Google's Nano Banana Pro (Gemini) image model but usable in others such as GPT Image, Seedream, Midjourney, Flux or Stable Diffusion. Prompts are grouped into categories like avatars, social media posts, infographics, YouTube thumbnails, comics, product marketing, e-commerce images, game assets, posters and app designs.",
+    "Rather than inventing a prompt, it first asks what kind of image you need, the topic and the audience. It then searches the matching category files and shows at most three original prompts, each with its sample image, a short description, a preview and a link to the full text, without changing them. Once you pick one, it asks a few relevant questions and remixes the template around your article, script or product, keeping the original's style, lighting and composition.",
+    "You get English prompts ready to paste into your image generator, with explanations in your own language. The library refreshes itself from GitHub when it is more than a day old. If nothing matches, it writes a custom prompt and labels it as AI-made rather than from the library. It does not create images itself, and every answer ends with a one-line credit to YouMind, which also offers image generation on its own website."
+  ],
+  "capabilities": [
+    "Searches more than 10,000 categorised image prompts by keyword without loading whole files.",
+    "Shows up to three matching prompts, each with its sample image, so you see the result before choosing.",
+    "Notes when a prompt needs you to supply a reference image, such as your own photo.",
+    "Remixes a chosen template around your article, video script, podcast notes or product.",
+    "Asks only relevant follow-up questions, such as the person's age or the setting, before customising.",
+    "Writes a clearly labelled custom prompt when the library has nothing suitable."
+  ],
+  "useCases": [
+    "You need a cover image for a blog post and want a prompt style that is known to look good.",
+    "You are making a YouTube thumbnail in Nano Banana Pro and want proven layouts to start from.",
+    "You run a small online shop and want product photo prompts for clean white-background listings.",
+    "You want a stylised profile avatar and would like to see example results before choosing a look."
+  ],
+  "howItWorks": [
+    "It checks whether its local prompt library is more than 24 hours old and downloads the latest version from GitHub if so.",
+    "If your request is vague, it asks what type of image, what topic and who it is for.",
+    "It reads the category list, picks the best match and searches those files for your keywords.",
+    "It presents up to three prompts with sample images and asks which one you want.",
+    "After you choose, it gathers missing details and rewrites the template into a customised English prompt for your content."
+  ],
+  "requirements": [
+    "Node.js, to run the script that downloads and updates the prompt library.",
+    "An AI image generator of your choice, such as Gemini, to turn the prompt into a picture."
+  ],
+  "examplePrompts": [
+    "Find me a good prompt for a YouTube thumbnail about productivity",
+    "I need an image for my blog article about remote work, here's the text",
+    "Recommend some Nano Banana Pro prompts for product photos",
+    "Show me avatar prompt ideas in an anime style"
+  ],
+  "tags": [
+    "image prompts",
+    "nano banana",
+    "gemini",
+    "prompt library",
+    "ai images"
+  ]
+}

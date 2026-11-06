@@ -1,0 +1,45 @@
+{
+  "tagline": "Checks Chinese drafts for research-backed signs of AI writing, explains each hit with examples, then makes minimal edits only after you approve.",
+  "overview": [
+    "This is a Chinese-language editing skill for writers who use AI to draft articles, posts or reports in Chinese and want the finished piece to stop reading like a machine wrote it. Its instructions, reports and rules are all in Chinese, and it is meant for clean-up after the writing is done, not for drafting. The rules come from the author's own two rounds of testing: 629 AI and human articles compared, then 270 pairs written on the same topic from the same facts.",
+    "It works in three layers. A Python script counts measurable patterns, such as the 'not A but B' contrast, colons that announce a conclusion, stiff translated sentence shapes, packed lists, and dash and semicolon density, and grades each hit. The AI then judges four meaning-based patterns against fixed criteria, including one concept renamed with shifting synonyms and three sentences built on the same frame. Judging metaphors is left to you. Rules the second round disproved, such as numbered headings and 'this means' restatements, are listed so they are never changed.",
+    "First you get a readable report: what was measured, how many hits, example sentences with their locations and a suggested fix for each, plus what it is leaving alone and why. Then it stops. Once you reply, for example 'go with the suggestions', it rewrites only those spots, keeping facts, qualifiers and structure, re-runs the check and produces a before-and-after report in Markdown or HTML. It does not claim to prove a text was written by AI."
+  ],
+  "capabilities": [
+    "Runs a detection script that sorts hits into automatic fixes, suggested fixes, report-only items and patterns it will never change.",
+    "Judges meaning-level patterns a script cannot count, such as one idea renamed with shifting synonyms.",
+    "Writes a pre-edit report with metrics, research reference figures, located example sentences and specific fixes.",
+    "Waits for your reply before changing anything, and accepts a one-line change to the scope.",
+    "Makes minimal edits that keep every fact, number, quote and hedge, and leaves headings, lists and order untouched.",
+    "Re-tests the edited text and produces a before-and-after report with deletions and insertions marked.",
+    "Follows your own style guide if one sits in the same folder, so your habits are not treated as AI tells."
+  ],
+  "useCases": [
+    "You wrote a WeChat article with AI help and readers say it reads like AI, but you cannot pinpoint why.",
+    "Your Chinese report is full of 'not X but Y' lines and announcing colons, and you want them fixed without a full rewrite.",
+    "You tried a de-AI prompt before and it chopped up your sentences and deleted headings you wanted to keep.",
+    "You edit other people's Chinese drafts and want a report you can show them, with examples and reasons."
+  ],
+  "howItWorks": [
+    "It runs its detection script on your file or folder and saves the results for the final comparison.",
+    "It pulls out candidate sentences for four meaning-based patterns and has the AI label each one against fixed criteria.",
+    "It sends you a pre-edit report with metrics, examples, fixes and exclusions, then stops and waits.",
+    "When you reply, it rewrites only the approved items, logging each change with the rule behind it.",
+    "It runs the detection again and generates a before-and-after report, in Markdown by default or as a web page on request."
+  ],
+  "requirements": [
+    "Python 3 to run the detection and report scripts (no extra packages needed)."
+  ],
+  "examplePrompts": [
+    "Remove the AI tone from this Chinese WeChat article",
+    "Check my Chinese draft for AI writing patterns and show me the report first",
+    "Run the de-AI check on report.md, then rewrite it once I approve",
+    "Why does this Chinese post read like AI? Give me examples and fixes"
+  ],
+  "tags": [
+    "chinese",
+    "editing",
+    "ai writing",
+    "rewriting"
+  ]
+}

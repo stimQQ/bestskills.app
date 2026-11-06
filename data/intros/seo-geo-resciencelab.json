@@ -1,0 +1,48 @@
+{
+  "tagline": "Checks your website's search setup and suggests fixes so Google and AI assistants like ChatGPT and Perplexity are more likely to find and cite it.",
+  "overview": [
+    "SEO GEO is a website optimisation guide for people who run their own site, such as a blog, a small business page or a product landing page. It covers classic SEO, which means ranking in Google and Bing, and GEO, short for generative engine optimisation: getting your pages quoted as a source when someone asks ChatGPT, Perplexity, Gemini, Copilot or Claude a question. You give it a web address and it works out what to fix.",
+    "Instead of general advice, the agent follows a fixed routine. It runs a small audit script that checks your page title, description, main heading, robots.txt, sitemap and load time, and whether AI crawlers are allowed in. It researches keywords through web search, then applies nine content methods from a Princeton study on GEO, such as citing sources and adding statistics, while avoiding keyword stuffing. It also writes ready-to-paste meta tags, social sharing tags and JSON-LD, a structured data format that search engines read.",
+    "You end up with a short report showing what passes and fails, a prioritised list of fixes and code snippets for your pages. You still need to add those changes to your site, or let the agent edit the site's files if it has access. The visibility gains it quotes come from published research, not guarantees, and keyword figures come from web searches unless you set up the optional paid DataForSEO scripts."
+  ],
+  "capabilities": [
+    "Runs a quick technical audit of a page: title, description, main heading, structured data, robots.txt, sitemap and load time.",
+    "Checks whether robots.txt lets in Googlebot, Bingbot, PerplexityBot, GPTBot, ClaudeBot and other AI crawlers.",
+    "Researches keyword volume, difficulty and competitor terms through web search, and flags words that mean something else abroad.",
+    "Reworks content with nine GEO methods, such as answer-first structure, cited sources, statistics and expert quotes.",
+    "Generates meta tags, Open Graph and Twitter card tags, and JSON-LD for FAQ, article, product and organisation pages.",
+    "Gives separate tips for ChatGPT, Perplexity, Google AI Overviews, Copilot and Claude, which each choose sources differently.",
+    "Points you to Google's Rich Results Test and the Schema.org validator to confirm the markup works."
+  ],
+  "useCases": [
+    "You launched a small business site months ago and it still does not show up when people search for what you sell.",
+    "You want your blog posts to be quoted when someone asks ChatGPT or Perplexity a question in your niche.",
+    "You need proper page titles, descriptions and link-preview tags but do not know the right format.",
+    "You suspect your robots.txt is blocking AI search crawlers and want it checked."
+  ],
+  "howItWorks": [
+    "Asks for your website address and runs a Python audit script that needs no account or API key.",
+    "Fetches your robots.txt and sitemap to see what search engines and AI crawlers can reach.",
+    "Uses web search to research keywords and see how competitors cover the same topics.",
+    "Applies the GEO content methods and drafts meta tags and JSON-LD structured data for your pages.",
+    "Points you to validators for the markup and indexing checks, then writes a report with prioritised fixes."
+  ],
+  "requirements": [
+    "Python 3 to run the audit script",
+    "An agent with web search, for keyword and competitor research",
+    "Optional: a DataForSEO login for the extra keyword, backlink and competitor scripts, which is a pay-per-use service"
+  ],
+  "examplePrompts": [
+    "Audit the SEO of https://mybakery.com and tell me what to fix first.",
+    "Help my blog get cited by ChatGPT and Perplexity.",
+    "Write meta tags and FAQ schema for my pricing page.",
+    "Check whether my robots.txt blocks AI search bots."
+  ],
+  "tags": [
+    "seo",
+    "geo",
+    "ai search",
+    "website",
+    "keywords"
+  ]
+}

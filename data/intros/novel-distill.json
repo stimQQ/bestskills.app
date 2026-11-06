@@ -1,0 +1,37 @@
+{
+  "tagline": "Picks one short-video-ready event from your novel chapters, checks it against the text, and turns it into a storyboard and production brief.",
+  "overview": [
+    "Novel Distill is a Chinese-language planning aid for people who turn web novels and other fiction into short videos: highlight clips, character promos and novel trailers. You give it chapters, character notes and a target length (about 30 seconds by default), and it finds one event that a viewer who has never read the book can follow. The result is a written plan, not a video. It does not generate footage, upload anything or predict views.",
+    "Instead of summarising the plot, it indexes complete events, each with its chapter source, the hero's goal, the obstacle, the key choice and what changes afterwards. It scores up to three candidates from 0 to 2 on six points, such as whether the conflict makes sense in one sentence and whether the scene is practical to produce. Every shot is then labelled as a fact from the novel (F), a sound or visual suggestion (P) or an added change (A), so invented powers or reordered events never pass as the original.",
+    "You end up with a one-sentence cause-and-effect summary, the rules from the book that must not change, a storyboard of roughly six to eight shots with timings and continuity notes, and a brief you can paste into the video tool of your choice. Without the novel text it will not claim to have extracted the plot, and if no passage fits it says so rather than forcing candidates. The scores only rank options for editing; they do not measure quality or promise popularity."
+  ],
+  "capabilities": [
+    "Breaks chapters into event cards with sources, goals, obstacles, choices and outcomes, working through long novels in batches.",
+    "Scores up to three candidate events on six criteria, including clarity of conflict and ease of production.",
+    "Condenses the chosen event to one goal, one line of cause and effect and one turning point.",
+    "Labels each shot as source fact, sound or visual suggestion, or adaptation, and marks anything still unchecked.",
+    "Drafts a timed storyboard with continuity notes on costume, props, which hand holds a weapon and attack direction.",
+    "Writes a production brief you can paste into any video tool, keeping the tool you already chose."
+  ],
+  "useCases": [
+    "You run a novel-promo account and need a 30-second highlight from chapters 120 to 135 that new viewers can follow.",
+    "You are making a character trailer and want the big fight scene to keep the original cause and effect.",
+    "You only have a plot synopsis and want a first shortlist of events, clearly marked as based on the synopsis.",
+    "Your storyboard feels off and you want to check whether any shot quietly changes what happened in the book."
+  ],
+  "howItWorks": [
+    "Notes what material you supplied, what is missing and which assumptions it will use, asking only about gaps that would change the choice.",
+    "Builds event cards from the chapters, citing chapter numbers and a few key lines from the original.",
+    "Compares candidates on the six-point score, explains its pick and lists what to keep and what to cut.",
+    "Turns phrases like 'an overwhelming aura' into visible changes on screen, labelling each as fact, suggestion or adaptation.",
+    "Drafts the shot list and brief, then rechecks every completed action against the order of events and who did what in the text."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Use novel-distill on these chapters and find a 30-second trailer moment for people who haven't read the book.",
+    "Pick the best short-video scene from this web novel excerpt and write a storyboard.",
+    "Turn this chapter into a production brief for a character promo video without changing the original events.",
+    "Check whether my storyboard changes anything that happens in the novel."
+  ],
+  "tags": ["web novels", "short video", "storyboard", "trailers", "chinese"]
+}

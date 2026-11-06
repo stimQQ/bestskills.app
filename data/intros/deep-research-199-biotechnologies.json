@@ -1,0 +1,48 @@
+{
+  "tagline": "Researches a question across many web sources and writes a long, cited report in Markdown, HTML and PDF, checking each claim against saved evidence.",
+  "overview": [
+    "Deep Research is for people who need a thorough written answer to a big question: comparing tools or vendors, reviewing the state of a field, or analysing a market or trend. It is not meant for quick lookups. You ask a question and the agent works on its own, stating the assumptions it made, and produces a structured report with an executive summary, four to eight detailed findings, limitations, recommendations, a full bibliography and a methods appendix. It is written for Claude Code.",
+    "It follows a staged process: scope the question, plan, search, cross-check sources, refine the outline, write, critique and refine. You can pick quick, standard, deep or ultradeep mode, taking from a few minutes to about 45. It checks today's date before searching, runs several searches at once and sends helper agents to dig into sub-topics. Sources get credibility scores, quotes are saved to evidence files on disk, and every factual claim must be backed by saved evidence. Deeper modes add a critical review from several sceptical viewpoints.",
+    "The report is saved in a dated folder inside your Documents folder, as Markdown, an HTML version styled like a consulting report and a PDF, alongside records of sources, evidence and claims. Scripts check the structure and citations, looking for broken links and invented references, and the agent fixes problems for up to three rounds. Searching uses the agent's own web search unless you add the author's search-cli tool with your own search API keys. Reports can be very long, and the deepest mode takes a while."
+  ],
+  "capabilities": [
+    "Offers four depth modes, from a quick scan of a few minutes to a full review of up to 45 minutes.",
+    "Runs parallel searches and helper agents that return claims with exact quotes and source links.",
+    "Scores each source's credibility by domain, recency and expertise, and leans on stronger sources for key claims.",
+    "Saves sources, quotes and claims to files on disk so citations survive long sessions.",
+    "Writes a report with summary, findings, limitations, recommendations, bibliography and methodology.",
+    "Exports HTML and PDF versions alongside the Markdown original and opens them.",
+    "Checks the report structure and citations with scripts, flagging unsupported claims and suspicious references."
+  ],
+  "useCases": [
+    "Your team must choose between two database services and you need a balanced, sourced comparison by Friday.",
+    "You are starting a thesis and want an overview of recent research in your area with a full bibliography.",
+    "Your manager wants a market analysis of a new product category and wants to see where each number came from.",
+    "You keep hearing claims about a health trend and want a report that separates well-supported findings from weak ones."
+  ],
+  "howItWorks": [
+    "It decides whether the question needs deep research and picks a mode, using standard by default.",
+    "It checks today's date, plans sub-questions and runs many searches at once, using search-cli if installed or the agent's web search otherwise.",
+    "Helper agents dig into sub-topics and return structured evidence, which Python scripts save to evidence files.",
+    "It cross-checks sources, refines the outline, writes each section with numbered citations and, in deeper modes, critiques and revises it.",
+    "Scripts validate the report and its citations; it fixes issues, converts the report to HTML and PDF, and opens them."
+  ],
+  "requirements": [
+    "Python 3.9 or newer",
+    "An agent with web search and helper agents, such as Claude Code",
+    "Optional: the WeasyPrint Python package for PDF output",
+    "Optional: the search-cli tool, installed with Homebrew, plus an API key for at least one search service such as Brave, Serper, Exa, Jina or Firecrawl"
+  ],
+  "examplePrompts": [
+    "Deep research on the current state of quantum computing",
+    "Write a research report comparing Notion and Obsidian for team knowledge bases",
+    "Deep research in ultradeep mode: analyze trends in plant-based meat over the last two years",
+    "Quick deep research: what is the state of the art in speech recognition?"
+  ],
+  "tags": [
+    "research",
+    "reports",
+    "citations",
+    "analysis"
+  ]
+}

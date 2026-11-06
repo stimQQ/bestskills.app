@@ -1,0 +1,46 @@
+{
+  "tagline": "Turns notes or an article into a hand-drawn style Excalidraw diagram, saved as an Obsidian note, a standard Excalidraw file or an animated one.",
+  "overview": [
+    "Excalidraw is a free whiteboard tool whose diagrams look sketched by hand, and it also runs inside Obsidian, the note-taking app, through a plugin. This skill has the AI turn text you give it, such as notes, an article or a process description, into an Excalidraw diagram and save it as a file. It is for note-takers, writers, teachers and students who want a quick visual. Its instructions are partly in Chinese and it handles Chinese text well, but it works just as well in English.",
+    "The skill chooses between eight diagram types: flowchart, mind map, hierarchy, relationship map, comparison, timeline, two-axis matrix and freeform. It gives the AI strict drawing rules: a handwriting font, minimum font sizes so labels stay readable, a formula for centering text, spacing to avoid overlaps, a color palette where each color has a meaning (blue for inputs, green for outputs, red for warnings), readable contrast and no emoji. It also writes the exact file structure each destination expects, which is where hand-made diagram files usually fail to open.",
+    "Depending on the words you use, you get one of three files in your current folder: a note that opens in Obsidian (the default), a .excalidraw file for excalidraw.com, or a version with drawing order added that you can load into the free excalidraw-animate site to export an SVG or WebM animation. The author calls the pack experimental, so results vary with the AI model and the input."
+  ],
+  "capabilities": [
+    "Chooses among eight diagram types, from flowcharts and mind maps to timelines and priority matrices, based on your content.",
+    "Saves Obsidian-ready notes for the Excalidraw plugin, or plain .excalidraw files for excalidraw.com.",
+    "Adds a drawing order to each element so the diagram can be played back as an animation.",
+    "Applies a color palette with fixed meanings and readable font sizes, and keeps emoji out.",
+    "Names files by topic and diagram type, and tells you how to open them.",
+    "Handles Chinese text, swapping quotation marks and brackets that would otherwise break the file."
+  ],
+  "useCases": [
+    "You wrote a long note about a business model and want a relationship diagram next to it in your Obsidian vault.",
+    "You need a sketch-style flowchart of a workflow to drop into a slide or share on excalidraw.com.",
+    "You want a diagram that draws itself step by step for a video or tutorial.",
+    "You are studying a topic and want a timeline of its key events."
+  ],
+  "howItWorks": [
+    "It picks the output mode from your wording: 'Excalidraw' or 'diagram' gives an Obsidian note, 'standard Excalidraw' a plain file, and 'animate' an animated one.",
+    "It reads your content to find the main ideas, how they relate and any order or hierarchy, then chooses the best diagram type.",
+    "It writes the diagram as Excalidraw data following its layout, font and color rules, adding animation order in animated mode.",
+    "It saves the file in your current folder with a descriptive name.",
+    "It tells you where the file is, how to open it and why it chose that diagram type, and offers to adjust it."
+  ],
+  "requirements": [
+    "For the default mode: Obsidian with the Excalidraw plugin installed.",
+    "For the other modes: a web browser to open excalidraw.com or the excalidraw-animate site (both free)."
+  ],
+  "examplePrompts": [
+    "Draw an Excalidraw diagram of how our customer onboarding works",
+    "Turn this article into a mind map with Excalidraw",
+    "Make a standard Excalidraw file comparing these two pricing plans",
+    "Create an animated Excalidraw diagram of the water cycle"
+  ],
+  "tags": [
+    "diagrams",
+    "excalidraw",
+    "obsidian",
+    "mind maps",
+    "flowcharts"
+  ]
+}

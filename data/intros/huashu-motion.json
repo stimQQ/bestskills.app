@@ -1,0 +1,45 @@
+{
+  "tagline": "Makes launch films, explainers and motion graphics as editable code, writes its own music, and lets you click any frame to ask for a change.",
+  "overview": [
+    "A motion design studio for people who need a short product video: a launch film, a data explainer, a social clip or a looping GIF. You can start with one line, such as make a 30-second launch video for my app. The AI acts as director: it collects your product's real screenshots, logo, colors and fonts, then proposes three visual directions as key frames before building anything. Each film is a single web page animated with GSAP, a JavaScript animation library, and rendered frame by frame in your own Chrome.",
+    "Its value is the method plus the tools. It ships a director's guide based on measuring real launch films, 20 motion styles, 12 starter templates, 23 sound effects and 27 bundled fonts. It plans the rhythm with a hook in the first three seconds, composes its own music as a text score played by sampled piano, strings and drums, and can add narration from a script or your recording with word-timed subtitles. Built-in checks catch cut-off text, single-frame glitches and stretches where nothing moves.",
+    "When a draft is ready it opens a local studio in your browser. Click a spot on the frame and type a note, and the agent changes only that spot; every version can be undone. Titles, numbers, colors and timings become fields you can edit yourself. Exports are MP4, transparent MOV, WebM or GIF. Everything is drawn in code, so real people or live footage must come from you. Films of four seconds or more end with a small Made with huashu-motion line unless you ask to remove it."
+  ],
+  "capabilities": [
+    "Gathers your product's real screenshots, logo, colors and fonts from its website or project folder.",
+    "Proposes three distinct directions as real key frames with palettes, one of them a 3D depth style.",
+    "Builds the film in code, from kinetic type and cursor demos to 3D product scenes.",
+    "Composes an original score and places sound effects on the moments where motion lands.",
+    "Adds narration from a script or your own recording, with word-aligned subtitles and music that drops under the voice.",
+    "Opens a browser studio where you click a frame to request a precise change, with full undo.",
+    "Exports MP4, transparent MOV, WebM or GIF, plus a small sharing GIF and draft post text."
+  ],
+  "useCases": [
+    "You are launching an app next week and need a 30-second film for X and a 15-second vertical cut for Douyin or Xiaohongshu.",
+    "You have a spreadsheet showing sign-ups doubled and want a short animated explainer of why.",
+    "You recorded a talking-head video and want name tags, number cards and keyword pop-ups to drop into your editing app.",
+    "Your GitHub project needs a looping GIF for the top of its README."
+  ],
+  "howItWorks": [
+    "Reads your saved preferences, studies the product and sends one message of key questions with its defaults filled in.",
+    "Collects real material with its grab command and shows three direction key frames for you to choose from.",
+    "Writes a treatment with the rhythm plan and four key stills, then builds the hardest shot first.",
+    "Checks frames with its own tools, writes the music and effects, and renders through your installed Chrome and FFmpeg.",
+    "Starts the local studio, waits for your comments, edits exactly what you pointed at and re-renders.",
+    "Records what you liked and disliked in a local file so the next film starts closer to your taste."
+  ],
+  "requirements": [
+    "Node.js 22 or newer.",
+    "Google Chrome, Chromium or Microsoft Edge installed, used for previews, checks and rendering.",
+    "FFmpeg for exporting video and mixing sound.",
+    "Optional: a free 55 MB instrument sample pack, and for narration either macOS system voices or Kokoro (needs uv, Python 3.12 and a 325 MB model).",
+    "A Mac is the safe choice; the author has only tested it on macOS."
+  ],
+  "examplePrompts": [
+    "Make a 30-second launch video for my app. The website is example.com.",
+    "Turn data/funnel.csv into a 30-second explainer about why our sign-up rate doubled.",
+    "Make a launch film with narration, using my own recording voice.m4a.",
+    "Make a vertical 9:16 version and export it as a GIF."
+  ],
+  "tags": ["motion graphics", "launch video", "animation", "explainer", "video"]
+}

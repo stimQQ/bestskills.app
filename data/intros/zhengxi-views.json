@@ -1,0 +1,41 @@
+{
+  "tagline": "Quotes E Fund manager Zheng Xi's public views, applies his investing method to new topics, and checks his words against his funds' holdings.",
+  "overview": [
+    "Zhengxi Views is a Chinese-language research tool built around Zheng Xi, a fund manager at E Fund, one of China's largest mutual fund companies. It holds his public statements from 2012 to 2026, including fund reports, manager notes and media interviews, plus real data on all eight funds he has managed. It is for investors and finance students who want to know what he actually said about sectors such as AI computing, optical communications or semiconductors, and how he thinks. It is a study aid, not investment advice.",
+    "Answers come from the sources, not the AI's memory. A search script finds his original passages and the agent quotes them exactly, naming the source in plain words, such as the month and outlet of an interview. His method is summarized in a framework where each point is backed by his own words. When he never discussed a topic, the answer opens by saying so clearly, then reasons from his framework and marks uncertain facts. Quarterly top-ten holdings let it compare what he said with what he bought, using only the quarters he actually managed each fund.",
+    "It also includes a list of about 27,000 Chinese mutual funds. It can look up any fund by name, pinyin or code, fetch its holdings, returns, drawdowns and size from public Tiantian Fund data, and compare it with Zheng Xi's funds. A scoring script rates how closely a fund matches his style on six dimensions, which measures fit with his approach, not fund quality. Fetched data are quarterly snapshots, not live prices, and it will not predict prices or give buy or sell calls."
+  ],
+  "capabilities": [
+    "Finds and quotes Zheng Xi's exact words on a sector or theme, with the year and source.",
+    "Explains his investing framework, each point backed by his own quotes.",
+    "Applies his method to topics he never discussed, clearly labeled as inference.",
+    "Writes market commentary in the style of his quarterly reports, marked as a simulation.",
+    "Checks his stated views against quarterly top-ten holdings, performance and fund size.",
+    "Looks up and compares any of about 27,000 Chinese mutual funds using public data.",
+    "Scores a fund on six dimensions for how closely it fits his investing style."
+  ],
+  "useCases": [
+    "You hold one of Zheng Xi's funds and want to know when he started favoring optical communication stocks.",
+    "You wonder how his framework would view innovative drugs, a topic he has not discussed publicly.",
+    "You want to check whether his holdings actually matched what he said in interviews last year.",
+    "You are comparing a technology fund with his and want both side by side on returns, drawdowns and holdings."
+  ],
+  "howItWorks": [
+    "Searches his collection of reports, notes and interviews with a local script and returns the matching passages.",
+    "Reads his method summary and fund data snapshots when a question needs his framework, holdings or performance.",
+    "For other funds, finds the fund code in the built-in list and fetches its latest public data from Tiantian Fund.",
+    "For scoring, runs a script that gathers evidence and calculates indicators, then rates the fund on a six-part scorecard.",
+    "Answers conversationally, keeping his quotes, inferences and unverified facts clearly separate."
+  ],
+  "requirements": [
+    "Python 3 to run the search and data scripts",
+    "The requests, beautifulsoup4 and lxml Python packages, plus an internet connection, for fetching fund data"
+  ],
+  "examplePrompts": [
+    "What does Zheng Xi think about AI computing power? Quote him.",
+    "Explain Zheng Xi's stock selection method.",
+    "Did his fund holdings match what he said about optical communications?",
+    "Score this tech fund by Zheng Xi's standards and compare it with his funds."
+  ],
+  "tags": ["investing", "mutual funds", "china", "finance research", "fund analysis"]
+}

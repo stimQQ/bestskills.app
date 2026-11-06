@@ -1,0 +1,39 @@
+{
+  "tagline": "Turns a vague idea, scattered notes or a stuck draft into a finished long WeChat article, checked for phone readability and AI tone.",
+  "overview": [
+    "Gzh Longform Writer is a writing partner for long WeChat Official Account articles of roughly 1,500 to 4,000 Chinese characters, such as opinion pieces, tutorials, reviews and personal retrospectives. It is for writers who have something to say but get stuck turning it into a finished piece. It works in Chinese and deliberately leaves titles, layout and illustrations to other tools, focusing only on the body text.",
+    "Rather than asking what you want to write about, it first asks what you already have, then picks one of six methods: an interview that draws out your experience one question at a time, an outline with word budgets for each section, a diagnosis of why a half-written draft stalled, merging scattered material around one main argument, finding a fresh angle on a crowded topic, or targeted fixes to a finished draft you dislike. Every outline must include a section on where the argument stops holding.",
+    "It also applies rules specific to WeChat: the opening must stand on its own because it appears in the feed preview, paragraphs over about 90 characters are split for phone screens, longer pieces get scannable subheadings, and the ending asks for exactly one action. Before delivery it checks for your own judgments, invented examples, missing limits and banned AI phrases. You get the article in Markdown, a quality report and a list of facts it would not invent. An optional 'my style' mode relies on a voice profile of the original author stored outside this folder."
+  ],
+  "capabilities": [
+    "Works out what you have and chooses one of six writing methods, from interview to full rewrite.",
+    "Interviews you one question at a time for 8 to 10 rounds, keeping your vivid original phrasing.",
+    "Builds outlines with word budgets per section, always including where the argument stops applying.",
+    "Explains why a half-finished draft stalled and says honestly when a topic will not hold up.",
+    "Offers five to eight distinct angles on a crowded topic, judged by whether only you could write them.",
+    "Formats for phone reading: standalone opening, short paragraphs, clear subheadings and a single closing call to action.",
+    "Runs a final check for AI-sounding phrases, invented examples and missing personal judgment."
+  ],
+  "useCases": [
+    "You finished a six-month side project and want to write a retrospective, but every draft comes out flat.",
+    "You have saved twenty links and chat notes about a new AI product and need one coherent article from them.",
+    "You are 1,500 characters into an article and cannot work out what comes next.",
+    "Everyone in your niche is covering the same launch and you need an angle nobody else has.",
+    "Your finished draft reads like AI wrote it and you want specific fixes, not a general polish."
+  ],
+  "howItWorks": [
+    "Asks one question first: do you have an idea, a pile of material, a half draft, an outline or a finished draft you dislike.",
+    "Chooses the matching method and follows its process, such as interviewing you or diagnosing your draft.",
+    "Shows you an outline or a list of problems to confirm before writing the full text.",
+    "Writes the article in Markdown with section headings, following WeChat's mobile reading rules.",
+    "Delivers a quality report on paragraph length and personal judgments, plus a list of facts, links and screenshots you need to add."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Help me write a WeChat article about my first year freelancing. I only have a rough idea.",
+    "I have a pile of notes about this product launch. Turn them into one long WeChat post.",
+    "This draft feels flat and too AI. Diagnose it and fix it.",
+    "Give me some angles for an article about the new AI model everyone is talking about."
+  ],
+  "tags": ["wechat", "long-form writing", "articles", "chinese writing"]
+}

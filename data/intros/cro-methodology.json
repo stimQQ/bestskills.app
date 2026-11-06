@@ -1,0 +1,38 @@
+{
+  "tagline": "Audits your landing page or checkout for the reasons visitors leave, then plans evidence-based fixes and A/B tests instead of guesswork.",
+  "overview": [
+    "CRO Methodology helps you work out why visitors to a website, landing page or online shop do not sign up or buy. CRO stands for conversion rate optimization: getting more of the people who already visit to take the action you want. It is for small business owners, marketers, founders and freelancers who build pages for clients. It is based on the book Making Websites Win by Karl Blanks and Ben Jesson of Conversion Rate Experts, and works in English with no extra tools.",
+    "Its main rule is to discover rather than guess. Instead of tweaking button colours, it leads you to find real objections in exit surveys, chat logs, support tickets and reviews, grouped into five common ones: trust, price, fit, timing and effort. It then builds an objection and counter-objection table that places proof, such as testimonials, guarantees or specific numbers, exactly where each worry arises on the page. Test ideas are written as clear hypotheses and ranked by impact, confidence and ease.",
+    "You get a score out of 10 against a seven-question checklist, the specific failing points, an objection table, survey questions and a ranked list of tests with advice on sample size and test length. It works from what you give it: the page, your numbers and customer feedback. It also warns against fake testimonials and against stopping a test early because the numbers look good."
+  ],
+  "capabilities": [
+    "Scores a landing page, funnel or checkout out of 10 against seven diagnostic questions.",
+    "Builds an objection and counter-objection table and shows where on the page each answer belongs.",
+    "Writes exit-survey and post-purchase questions that reveal why people leave or almost did not buy.",
+    "Audits your proof, such as testimonials, awards, guarantees and data, and lists what to collect.",
+    "Maps your funnel to find busy steps that underperform or stages that are missing.",
+    "Writes test hypotheses and ranks them by impact, confidence and ease.",
+    "Advises on sample size, test length and honest reporting so you avoid false wins."
+  ],
+  "useCases": [
+    "Your landing page gets 3,000 visitors a month but only 20 sign up, and you do not know why.",
+    "Shoppers add items to the cart but abandon at checkout.",
+    "Your team wants to test a new button colour and you suspect there are bigger problems.",
+    "You are rebuilding a client's sales page and want proof placed exactly where buyers hesitate."
+  ],
+  "howItWorks": [
+    "Asks for the page, the one action you want visitors to take, and any traffic numbers or customer feedback.",
+    "Runs the seven-question diagnostic and reports a score with the specific failing points.",
+    "Helps gather and sort objections from surveys, chats, tickets and reviews, using its deeper reference guides.",
+    "Builds the objection table and suggests proof and copy for each point of friction.",
+    "Turns the findings into ranked test hypotheses, with metrics, sample size and duration set in advance."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "My landing page isn't converting. Can you audit it?",
+    "People add to cart but don't buy. What's going wrong?",
+    "Help me design an A/B test for our pricing page.",
+    "Write an exit survey to find out why visitors leave our signup page."
+  ],
+  "tags": ["landing pages", "conversion", "a/b testing", "marketing"]
+}

@@ -1,0 +1,38 @@
+{
+  "tagline": "Breaks down a job posting, scores how well you match it, flags gaps and warning signs, and tells you whether and how to apply.",
+  "overview": [
+    "Job Description Analyzer is for job seekers who want to decide whether a role is worth the effort before tailoring a resume for it. You give the agent a posting and your resume or a summary of your experience. It separates must-have requirements from nice-to-haves, compares them with your background and gives a clear recommendation. Its stance is that ten to fifteen well-chosen applications, aimed at roles you match by roughly 70 to 90 percent, beat fifty sent blindly.",
+    "The skill supplies a scoring method rather than a gut feeling. Required skills count for 70 percent of the match and preferred skills for 30 percent, and the result falls into bands: overqualified, excellent fit, good fit, stretch role or under-qualified. Wording and repetition decide what counts as required. Each gap is graded critical, major or minor, and true dealbreakers, such as a required license you lack, are separated from gaps worth applying through. It also flags phrases like 'wear many hats', 'like a family' or a 'competitive salary' with no range.",
+    "You get a report with the match score and verdict, a requirement-by-requirement breakdown, your top selling points, a strategy for each gap, a resume reordering and keyword plan, cover letter opening lines, a red-flag review, an application timeline and a list of company checks to do yourself, such as Glassdoor reviews and salary data. The score is an estimate built from the posting and what you share, not a prediction of the outcome."
+  ],
+  "capabilities": [
+    "Splits a posting into required, preferred and soft-skill requirements, using phrasing and repetition to tell them apart.",
+    "Calculates a weighted match score, 70 percent required and 30 percent preferred skills, with a plain-language verdict.",
+    "Grades each missing requirement as critical, major or minor and suggests how to handle it.",
+    "Flags warning phrases about workload, culture and pay, along with positive signs such as named tools or hybrid work.",
+    "Plans resume changes: which role to list first, which exact phrases from the posting to add and where.",
+    "Drafts cover letter opening hooks and talking points tied to the posting's requirements.",
+    "Separates dealbreakers, like a missing required license, from gaps such as slightly fewer years of experience."
+  ],
+  "useCases": [
+    "You found a senior product manager role and want to know whether you qualify before spending an evening on the application.",
+    "A startup posting says 'fast-paced', 'rockstar' and 'competitive salary', and you want a second opinion on what that signals.",
+    "The job asks for five years of experience, you have three, and you are unsure whether to apply.",
+    "You have five postings bookmarked but only time to tailor your resume for two of them."
+  ],
+  "howItWorks": [
+    "Reads the job posting and your resume or summary of experience.",
+    "Sorts the requirements into must-have, nice-to-have and soft skills, and pulls out hard skills, soft skills and industry terms.",
+    "Checks each requirement against your background, calculates the weighted match score and grades every gap.",
+    "Scans the posting's wording for red flags and positive signals.",
+    "Writes a report with a recommendation, resume tailoring plan, cover letter talking points, company research checklist and application timeline."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Should I apply to this job? Here's the posting and my resume.",
+    "Analyze this job description and give me a match score.",
+    "Am I qualified for this role, and what are my biggest gaps?",
+    "Check this posting for red flags and tell me what to emphasize in my application."
+  ],
+  "tags": ["job search", "job applications", "resume", "cover letter", "career"]
+}

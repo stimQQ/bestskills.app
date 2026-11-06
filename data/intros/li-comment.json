@@ -1,0 +1,39 @@
+{
+  "tagline": "Writes two specific, human-sounding comment options for any LinkedIn post you paste, so you add something instead of saying 'Great post'.",
+  "overview": [
+    "Li Comment helps you comment on other people's LinkedIn posts in a way that reads as a real person with an opinion. It is for professionals, founders and creators who comment to get noticed but end up writing filler like 'Love this' or 'So true'. You paste the post text or a screenshot, and it gives you two short comment options in English. It is part of a free LinkedIn pack by Jake Schincariol and never posts anything for you.",
+    "Instead of one generic reply, it chooses from nine comment types based on what the post actually is: add a data point, add the missing case, respectfully disagree, extend one line, ask the real question, share your own result, correct an error, reframe it, or a short one-liner. Each comment is two to four sentences with a single idea. It bans stock openers, emoji openers and restating the post, and says which option it would post and why.",
+    "For an engagement round you can paste five to ten posts at once and get one comment for each. It keeps a local note of who you have commented on this week, so you do not keep showing up under the same three people. Drafts are meant to pass through a companion humanizer from the same pack. It will not open links, scrape your feed or post through a browser, because LinkedIn's terms forbid that."
+  ],
+  "capabilities": [
+    "Picks from nine comment types, such as add a datum, respectful disagree or the receipt, to fit the post.",
+    "Gives two labelled options of different types, with a one-line reason for the one to post.",
+    "Keeps each comment to two to four sentences and one idea, with no stock or emoji openers.",
+    "Reads pasted post text or a screenshot, and asks for the text when a link cannot be opened.",
+    "Writes a batch of comments for five to ten posts in one go for a daily engagement round.",
+    "Tracks who you commented on this week in a local log, so your engagement does not look repetitive."
+  ],
+  "useCases": [
+    "A well-known person in your industry posted about hiring, and you want to add your own experience without sounding like a fan.",
+    "You disagree with a popular post and want to say so respectfully and specifically.",
+    "You spend 20 minutes each morning commenting on eight posts and want a draft for each one.",
+    "Someone shared a claim with a factual error, and you want a brief, kind correction."
+  ],
+  "howItWorks": [
+    "You paste the post text, ideally with the author's name and role, or share a screenshot of it.",
+    "It works out what kind of post it is and picks the two comment types that fit best.",
+    "It drafts both options within its length and phrasing rules, then cleans them with the companion humanizer.",
+    "It shows the two labelled options and recommends one with a short reason.",
+    "In batch mode it returns one comment per post and updates its local note of who you engaged with."
+  ],
+  "requirements": [
+    "The companion li-human humanizer from the same LinkedIn pack for the cleanup pass, which runs two Python 3 scripts"
+  ],
+  "examplePrompts": [
+    "Here's a post from a VP of Sales about cold email. What should I comment?",
+    "Write a comment on this LinkedIn post that respectfully disagrees.",
+    "I have eight posts for my engagement round today. Write one comment for each.",
+    "What do I say under this post? Screenshot attached."
+  ],
+  "tags": ["linkedin", "comments", "engagement", "networking"]
+}

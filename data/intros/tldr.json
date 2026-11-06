@@ -1,0 +1,43 @@
+{
+  "tagline": "Compresses a document, thread, transcript or pasted text into a one-line TL;DR, key points and action items you can read in seconds.",
+  "overview": [
+    "A short summarising command for anyone buried in long emails, meeting transcripts, reports or chat threads. You point it at a pasted block, a file, a link, a thread, a transcript or the current selection, and it returns a briefing you can take in at a glance. It comes from a set of plain-English, attention-friendly output styles designed with ADHD readers in mind. You start it yourself by typing /tldr, because the agent will not run it on its own.",
+    "What sets it apart from simply asking for a summary is a fixed shape and strict faithfulness rules. It opens with one line that carries the whole thing, putting any decision, deadline or request there. Then come three to seven key points, each starting with a bold subject and a short clause, keeping every number, name, date and condition exactly as written. Action items appear only when the source contains them, and genuinely unclear points are flagged instead of guessed.",
+    "It adds nothing that is not in the source, keeps caveats and risks, credits disputed claims to whoever made them, and matches length to the source, so a short note gets a short summary and a thin source is called thin. It summarises someone else's content and does not change how the agent writes its own answers. If you forget to say what to summarise, it asks one question and waits."
+  ],
+  "capabilities": [
+    "Writes a one-line TL;DR that carries any decision, deadline or request in the source.",
+    "Lists three to seven key points, keeping numbers, names, dates and conditions exactly as written.",
+    "Pulls out action items with owner and due date, but only when the source actually contains them.",
+    "Flags ambiguous parts as open questions instead of guessing what they mean.",
+    "Attributes two-sided or disputed claims to the people who made them.",
+    "Scales the summary to the length of the source rather than padding it to a template."
+  ],
+  "useCases": [
+    "You missed a one-hour meeting and have the transcript, but only five minutes before the next one.",
+    "A 60-message email thread landed in your inbox and you need to know what is being asked of you.",
+    "Your manager sent a long policy document and you want the deadlines and conditions without the filler.",
+    "A colleague missed a long chat discussion and you want to send them a quick, accurate digest."
+  ],
+  "howItWorks": [
+    "You type /tldr and paste the text, or point it at a file, link, thread or transcript.",
+    "If you did not say what to compress, it asks one question about which item and stops there.",
+    "It reads the content and writes a single TL;DR line with the overall gist and outcome.",
+    "It adds the key points, then action items and open questions only where the source supports them.",
+    "It outputs the briefing directly, with no introduction and no added opinions."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "/tldr this meeting transcript",
+    "/tldr the attached quarterly report",
+    "/tldr here's the email thread from the supplier",
+    "/tldr this chat thread so I can catch up"
+  ],
+  "tags": [
+    "summaries",
+    "tldr",
+    "meetings",
+    "reading",
+    "productivity"
+  ]
+}

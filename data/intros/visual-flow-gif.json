@@ -1,0 +1,39 @@
+{
+  "tagline": "Turns an article, process note or workflow description into a clean flow diagram, saved as a still PNG image and an animated GIF.",
+  "overview": [
+    "Visual Flow GIF is for writers, newsletter authors, teachers and anyone who explains how something works and wants a diagram to go with it. You give the agent an article, meeting notes, a process description or a rough sketch, and it draws the system as a flow chart with boxes, decision diamonds, notes and arrows. Besides a still image, you get a short looping GIF in which glowing dots travel along the arrows and the key steps pulse.",
+    "Rather than asking an image model for a picture, the agent writes a JSON spec, a small text file listing every box, label, position and arrow path, and a bundled Python script draws it. Labels come out crisp, nothing is added that is not in your source, and the diagram can be edited later. It follows a set style: light theme by default with a dark option, rounded arrows, short labels, the hand-drawn Excalifont typeface when installed, and colors by role, such as blue for core steps, green for tools and loops, and red for risks.",
+    "You end up with a PNG, a GIF and the spec file. The script confirms that both images exist, that their size and frame count match the spec and that the animation actually moves, and the agent then looks at the images for clipped text, overlaps or wrong arrow directions. Labels are in English unless you ask for another language. It is built for process and system diagrams rather than data charts or illustrations."
+  ],
+  "capabilities": [
+    "Pulls the steps, people, tools, decision points and feedback loops out of your source text.",
+    "Draws boxes, decision diamonds, notes and labels connected by rounded, routed arrows.",
+    "Animates glowing dots along chosen arrows and pulsing highlights on the most important steps.",
+    "Uses a light theme by default and produces a dark version on request.",
+    "Keeps the editable spec file so the diagram can be adjusted and redrawn later.",
+    "Checks that the GIF really animates and that its size and frame count are correct."
+  ],
+  "useCases": [
+    "You wrote a blog post about your content workflow and want an animated diagram at the top.",
+    "Your team's onboarding document describes a five-step approval process that nobody reads.",
+    "You are writing a newsletter on how an AI agent uses tools and memory and want a looping visual to share.",
+    "You sketched a process on paper and want a clean version for a slide."
+  ],
+  "howItWorks": [
+    "Reads your material and lists the inputs, outputs, steps, decisions and arrow directions it actually contains.",
+    "Writes a JSON spec starting from a bundled light or dark template, with exact positions for every box.",
+    "Runs a Python script that uses the Pillow imaging library to draw the PNG and the animated GIF.",
+    "Runs built-in checks that the files exist, the sizes and frame counts match and the frames show motion.",
+    "Inspects both images for clipped text, overlaps and wrong arrow directions before handing them over."
+  ],
+  "requirements": [
+    "Python 3.10 or newer with the Pillow image library, version 10 or later, which the agent can install for you."
+  ],
+  "examplePrompts": [
+    "Turn this article into an animated flow diagram GIF.",
+    "Make a diagram of our approval process from these notes, plus a dark version.",
+    "Draw this agent workflow as a PNG and a looping GIF.",
+    "Visualize the steps in this onboarding document as a flowchart."
+  ],
+  "tags": ["diagrams", "gif", "flowchart", "visual explainer"]
+}

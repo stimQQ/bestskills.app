@@ -1,0 +1,42 @@
+{
+  "tagline": "Solves a solid geometry problem and turns it into a web page with step-by-step working beside a 3D model you can rotate.",
+  "overview": [
+    "A math teaching skill for students, parents, teachers and tutors working on high-school solid geometry. You give it a problem as text or a photo, or ask for a random one, and it produces a single web page: the problem, answer and numbered solution steps on the left, and a rotatable 3D model of the shape on the right. It covers cubes, cuboids, pyramids, prisms, cylinders and cones, with questions on line-plane angles, dihedral angles, angles between skew lines, point-to-plane distance and volume. It is built for Chinese classrooms, but the page follows your language, so an English prompt gives an English page.",
+    "The difference from asking an AI directly is that the math is calculated, not guessed. Every problem is solved the same way, by placing the shape on coordinate axes and using vectors, and a bundled Python script built on SymPy, a math library, works out exact coordinates, vectors and the final answer. The step values, the model's corner positions and the answer card all come from that one calculation, and the skill checks that they match. Each step highlights the relevant points and edges in 3D and moves the camera to a useful angle. Problems read from a photo are shown back to you to confirm first.",
+    "You end up with one HTML file saved in your current folder, which opens in any browser. The page loads its 3D and formula libraries from the internet, so it needs a connection to display. Question types beyond the built-in solving recipes need new solver code, and the whole process assumes an agent that can run Python on your computer."
+  ],
+  "capabilities": [
+    "Solves line-plane angles, dihedral angles, skew-line angles, point-to-plane distances and volumes.",
+    "Reads a problem from a photo or screenshot and asks you to confirm it before solving.",
+    "Generates random practice problems, re-rolling until the answer comes out as a clean value.",
+    "Builds a rotatable, zoomable 3D model that highlights the relevant points and lines at each step.",
+    "Labels given edge lengths on the model during the step that lists the known conditions.",
+    "Typesets formulas with MathJax, a math display library, in Chinese or English to match your prompt.",
+    "Checks that the answer card, final step and model coordinates all agree with the exact calculation."
+  ],
+  "useCases": [
+    "Your child is stuck on a dihedral angle homework problem and you want a walkthrough they can turn around and look at.",
+    "You teach high-school math and want an interactive solution page to show on the classroom screen.",
+    "You are revising for an exam and want random solid geometry problems with complete worked solutions.",
+    "You have a photo of a pyramid problem from a workbook and want to check your own answer."
+  ],
+  "howItWorks": [
+    "Turns your text, photo or random request into a structured problem: the shape, its sizes, the given points and what is being asked.",
+    "Checks that Python with the SymPy library is available, and asks before installing anything that is missing.",
+    "Runs its geometry script to get exact coordinates, vectors and the answer, instead of doing the arithmetic in its head.",
+    "Writes the explanation for each step, chooses what to highlight and where the camera points, and fills the bundled page template.",
+    "Opens the page on a temporary local server to check formulas and highlights, then shuts the server down.",
+    "Saves the finished HTML file in your current folder and tells you where it is."
+  ],
+  "requirements": [
+    "Python 3 with the SymPy package (the agent asks before installing it)",
+    "An internet connection when opening the page, which loads Three.js, MathJax and Tailwind online"
+  ],
+  "examplePrompts": [
+    "Solve this and make an interactive page: in the regular square pyramid P-ABCD, find the angle between line BE and plane PAC.",
+    "Give me a random solid geometry problem with a 3D solution page.",
+    "Here's a photo of a dihedral angle question. Can you solve it with a 3D model?",
+    "In cube ABCD-A1B1C1D1 with edge length 2, find the distance from A to plane A1BD."
+  ],
+  "tags": ["math", "geometry", "3d", "homework help", "chinese"]
+}

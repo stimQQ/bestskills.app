@@ -1,0 +1,44 @@
+{
+  "tagline": "Converts Markdown files into Word, PowerPoint, Excel, PDF, HTML, images, data tables, and standalone code files from one command.",
+  "overview": [
+    "Markdown Exporter helps writers, analysts, students, and developers turn plain Markdown documents into polished office, web, and data deliverables without manually reformatting content across apps. Whether your Markdown file holds long-form prose, structured comparison tables, slide outlines, or fenced code snippets, the agent routes each file directly to the matching export tool.",
+    "Instead of relying on generic text rewriting, the skill runs the md-exporter command-line package, which provides 16 specialized converters. It supports custom Word and PowerPoint templates, Pandoc-style slide layouts with speaker notes and multi-column sections, multi-sheet Excel workbooks from Markdown tables, JSON/JSONL/XML/CSV/LaTeX data exports, Jupyter notebooks, Jira wiki markup, and single-page or paginated PNG, SVG, and PDF rendering with Chinese and Japanese character support.",
+    "You get ready-to-share files saved to your chosen output path, or extracted code files grouped by language or bundled into a ZIP archive. All commands require saved file paths as input, automatically number multi-page image or multi-table outputs, and offer a wrapper-stripping flag when Markdown is nested inside outer code fences."
+  ],
+  "capabilities": [
+    "Converts Markdown files to Word (.docx) and PowerPoint (.pptx) with optional custom styling templates.",
+    "Renders Markdown documents into PDF, single-long or multi-page PNG images, and per-page SVG vector graphics.",
+    "Exports Markdown tables into multi-sheet Excel (.xlsx), CSV, JSON, JSONL, XML, and LaTeX files.",
+    "Transforms Markdown text and fenced code into Jupyter notebooks (.ipynb), HTML files, or Jira wiki markup.",
+    "Extracts fenced code blocks into standalone Python, Bash, or JavaScript files or a single ZIP archive.",
+    "Supports Chinese, Japanese, and other non-Latin scripts in PDF, PNG, and SVG exports."
+  ],
+  "useCases": [
+    "You drafted a project report in Markdown with several comparison tables and need both a Word document and a multi-sheet Excel workbook.",
+    "You wrote a lecture outline in Pandoc slide syntax with speaker notes and want a formatted PowerPoint deck.",
+    "You want to share a long bilingual Markdown guide on chat or social platforms as clean A4-paginated PNG images.",
+    "You have a technical tutorial filled with Python, Bash, and JavaScript snippets and want to extract every code block into runnable files."
+  ],
+  "howItWorks": [
+    "You point the agent to your input Markdown file path and specify the target format and output destination.",
+    "If needed, the agent strips outer code-block wrappers or points to a custom Word or PowerPoint template you provide.",
+    "It invokes the matching markdown-exporter subcommand (such as md_to_docx, md_to_xlsx, md_to_pdf, or md_to_codeblock).",
+    "The tool writes the converted file, numbered page images, or extracted code directory and reports the output paths."
+  ],
+  "requirements": [
+    "Python with the md-exporter package installed via pip or uv (providing the markdown-exporter command-line tool)."
+  ],
+  "examplePrompts": [
+    "Convert notes/q3-report.md into a Word document using templates/corporate.docx as the template.",
+    "Export all tables in data/pricing.md to an Excel workbook at output/pricing.xlsx.",
+    "Render docs/guide.md into multi-page PNG images so I can share each page clearly.",
+    "Extract all the Python and Bash code blocks from tutorial.md into a ZIP file."
+  ],
+  "tags": [
+    "markdown",
+    "converter",
+    "office",
+    "pdf",
+    "tables"
+  ]
+}

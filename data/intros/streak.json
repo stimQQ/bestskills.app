@@ -1,0 +1,41 @@
+{
+  "tagline": "Tracks personal learning, fitness, creative, and building challenges with flexible check-ins, streak badges, and cross-goal insights.",
+  "overview": [
+    "Streak is a personal challenge tracker for anyone working toward consistent progress in learning, building projects, fitness, creative work, daily habits, or custom goals. Instead of forcing every goal into a rigid daily habit box, it supports daily, weekly, or every-N-days cadences and stores all logs, ideas, and preferences in one local .streak folder as plain Markdown files.",
+    "During each check-in, the agent adapts its questions to your challenge type, runs a pre-session planning step based on your current energy and backlog, and wraps up afterward by logging what you accomplished and what you learned. Keeping all challenges in one folder lets the tracker detect cross-challenge patterns—such as morning workouts lining up with more productive coding sessions—and award streak, milestone, and comeback badges.",
+    "You get structured session notes, statistics on best days and longest streaks, pause/archive/resume workflows, and optional calendar reminder files (.ics) compatible with Google, Apple, and Outlook calendars. Local challenge tracking needs no extra software or accounts, though optional Telegram push reminders and the interactive Dockerized Telegram bot require extra configuration."
+  ],
+  "capabilities": [
+    "Creates and manages multiple challenges across learning, building, fitness, creative, habit, and custom templates.",
+    "Supports daily, weekly, or custom N-day check-in schedules with priority sorting and streak tracking.",
+    "Guides pre-session planning from an idea backlog and logs post-session takeaways and achievements.",
+    "Analyzes all tracked challenges together to surface cross-domain patterns and skill transfer.",
+    "Exports 30-day check-in reminders as .ics calendar files for Google, Apple, and Outlook.",
+    "Pauses, archives, resets, or resumes challenges without losing historical logs or streak progress.",
+    "Deploys optional Telegram check-in reminders or an interactive Docker-based Telegram bot."
+  ],
+  "useCases": [
+    "You want to track a 100-day sketching habit alongside a Rust learning goal and see how your energy carries across both.",
+    "You sit down to work on a side project after a tiring day and want low-energy task suggestions from your saved backlog.",
+    "You need to pause a fitness challenge for two weeks while traveling and pick your streak back up when you return.",
+    "You want daily Telegram pings whenever a scheduled check-in is due or overdue."
+  ],
+  "howItWorks": [
+    "Initializes a local .streak directory and asks for your challenge type, goal, cadence, and type-specific preferences.",
+    "Reads your active challenge configuration, recent log, and backlog at check-in time to summarize your streak and suggest session ideas.",
+    "Captures post-session notes after you finish, updates logs and achievement badges, and checks for patterns across your other challenges.",
+    "Exports .ics calendar files, updates challenge statuses when pausing or archiving, or configures optional Telegram scripts on request."
+  ],
+  "requirements": [
+    "A Telegram account and bot token from @BotFather (optional, only if you enable Telegram reminders or the interactive bot)",
+    "Python 3.11+ with cron or GitHub Actions (optional, only for running the scheduled Telegram notification script)",
+    "Docker and Docker Compose (optional, only for deploying the interactive Telegram bot)"
+  ],
+  "examplePrompts": [
+    "Start a new building challenge to ship one small tool every two days.",
+    "Check in for today's study session and suggest something light from my backlog.",
+    "Show my challenge stats and any patterns across my fitness and coding streaks.",
+    "Export a 30-day calendar reminder file for my active challenge."
+  ],
+  "tags": ["habits", "goals", "tracking", "productivity", "streaks"]
+}

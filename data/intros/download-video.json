@@ -1,0 +1,46 @@
+{
+  "tagline": "Extracts hidden embed URLs from web pages and downloads private or public videos straight to your computer.",
+  "overview": [
+    "Many talks, webinars, course lessons, and event replays live inside web pages using private or unlisted video players where copying the page link fails. This tool is built for researchers, students, and creators who want a local video or audio copy of an embedded presentation without digging through browser developer tools.",
+    "Instead of guessing a direct download link that returns a 404 or permission error, the assistant reads the page source to locate player frames, video tags, and structured metadata. It converts public-facing host links—especially private Vimeo links—into the underlying player embed URLs and passes the original page's referer and origin headers so the host allows the download.",
+    "Using yt-dlp, a command-line media downloader, it saves the video at your preferred resolution or extracts an MP3 audio track directly to your Downloads or working folder. It also walks through fixes for common 400, 403, and 404 errors, though geo-blocked or login-gated streams still require a proxy or your browser cookies."
+  ],
+  "capabilities": [
+    "Inspects web page HTML to locate embedded video frames, tags, and metadata",
+    "Supports Vimeo, YouTube, Wistia, Brightcove, and Loom video players",
+    "Converts private Vimeo links into working player embed URLs automatically",
+    "Passes referer and origin headers to bypass embed-only playback restrictions",
+    "Downloads best quality video, caps resolution such as 1080p, or extracts MP3 audio",
+    "Troubleshoots common 400, 403, and 404 download errors step by step"
+  ],
+  "useCases": [
+    "You attended an online conference or forum replay and want to save the embedded Vimeo talk for offline viewing on a flight.",
+    "You have a link to a course lesson hosted on Wistia or Vimeo that only plays inside the course page and need an MP3 audio track.",
+    "You tried downloading a webinar URL directly and hit a 404 or 403 forbidden error because the video requires a page referer header.",
+    "You want to archive a public YouTube or Loom walkthrough at 1080p into your Downloads folder."
+  ],
+  "howItWorks": [
+    "Fetches the target web page and scans iframes, video tags, Schema.org metadata, and page scripts to identify the video host and ID.",
+    "Resolves the true embed or player URL, keeping any privacy hash parameters needed for unlisted videos.",
+    "Runs yt-dlp starting with the embed URL, adding the source page's referer and origin headers if the server blocks direct requests.",
+    "Applies any resolution cap, audio-only conversion, or custom output folder you requested and saves the finished file locally."
+  ],
+  "requirements": [
+    "macOS or Linux with yt-dlp installed (for example via Homebrew)",
+    "Python package curl_cffi for browser impersonation on hosts like Vimeo",
+    "An active internet connection (plus browser cookies or a proxy for login-gated or region-locked videos)"
+  ],
+  "examplePrompts": [
+    "Download the embedded video from this event replay page into my Downloads folder.",
+    "Save the video on this webpage as a 1080p MP4 file.",
+    "Grab the audio from this embedded talk as an MP3.",
+    "I tried downloading this Vimeo link and got a 404 error—can you pull the video from the page it's embedded on?"
+  ],
+  "tags": [
+    "video",
+    "download",
+    "yt-dlp",
+    "vimeo",
+    "webinars"
+  ]
+}

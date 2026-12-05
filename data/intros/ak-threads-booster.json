@@ -1,0 +1,45 @@
+{
+  "tagline": "Turns your own Threads post history into topic ideas, voice-matched drafts, pre-post diagnoses, and performance reviews.",
+  "overview": [
+    "Ak Threads Booster (named AK體 in its documentation) is built for Meta Threads creators who want a data-backed system for deciding what to post next rather than guessing or generating generic AI text. Its documentation and triggers mix English and Traditional Chinese, and it operates as a multi-module operating system grounded strictly in your own posting archive and engagement history.",
+    "Instead of relying on one-size-fits-all viral templates, the skill routes each request to a dedicated sub-module: setup for importing your history, refresh for updating metrics, voice for building a personal voice fingerprint, topics for mining fresh angles without repeating recent clusters, draft for writing in your voice, analyze for diagnosing an existing draft without rewriting it, predict for estimating 24-hour performance, review for logging actual outcomes, and panel for opening a zero-token local dashboard. It enforces shared red-line checks, freshness logs, and a compiled memory cache so daily runs stay fast and consistent.",
+    "You get tailored topic recommendations, pre-publication diagnostics, and drafts that preserve your real beliefs and phrasing, plus a self-updating tracker that improves future suggestions from your wins and misses. It explicitly promises better decision odds rather than guaranteed viral posts, and works best once your historical Threads data is imported."
+  ],
+  "capabilities": [
+    "Imports and compiles your Threads post history, metrics, and comments into a searchable local tracker.",
+    "Extracts a personal voice fingerprint and belief profile used exclusively during drafting.",
+    "Mines next topic ideas by balancing past post performance, reader comments, and topic freshness.",
+    "Diagnoses your finished drafts against algorithm signals and red lines without rewriting your format.",
+    "Predicts likely 24-hour performance ranges and logs real outcomes to refine future recommendations.",
+    "Launches a local visual dashboard with Python to inspect account trends and next-move queues offline."
+  ],
+  "useCases": [
+    "You post regularly on Threads and want to import your Meta export or API history so topic suggestions reflect what actually works for your account.",
+    "You already wrote a Threads draft in Chinese or English and want a sharp pre-post diagnosis without the AI rewriting your voice.",
+    "You keep running out of fresh angles and want to see which topic clusters you have overused recently and which bottlenecks to target next.",
+    "You want to compare predicted versus actual 24-hour post performance so your content strategy improves week by week."
+  ],
+  "howItWorks": [
+    "Classifies your request and routes it to the matching sub-module—such as setup, voice, topics, draft, analyze, predict, review, or panel.",
+    "Reads your local Threads tracker and compiled memory files, falling back safely or starting setup if no history is imported yet.",
+    "Applies shared red-line filters and signal rules to mine topics, diagnose your text, or compose a draft in your documented voice.",
+    "Updates tracker files with atomic backups and logs post outcomes so the review and optimize loops sharpen future decisions."
+  ],
+  "requirements": [
+    "Your own Threads post history via a Threads Developer API token, a Meta data export ZIP, an authenticated browser session, or existing JSON, Markdown, or CSV archives.",
+    "Python 3 to run the local visual dashboard server and compiled-memory helper scripts."
+  ],
+  "examplePrompts": [
+    "Set up AK Threads Booster using my Meta Threads export ZIP and build my brand voice profile.",
+    "Analyze this Threads post I wrote and tell me where it might lose readers, without rewriting it.",
+    "Suggest three fresh Threads topic angles based on my past top posts and recent comment questions.",
+    "Draft a Threads post on this topic using my brand voice and check it against our red lines."
+  ],
+  "tags": [
+    "threads",
+    "social media",
+    "content strategy",
+    "traditional chinese",
+    "analytics"
+  ]
+}

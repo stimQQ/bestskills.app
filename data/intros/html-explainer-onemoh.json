@@ -1,0 +1,47 @@
+{
+  "tagline": "Turns any topic into a frame-accurate MP4 explainer video and multi-ratio covers using HTML templates, voiceover, and word-synced subtitles.",
+  "overview": [
+    "Written in Chinese for creators, educators, and marketers, this video-production skill turns articles or topics into motion-graphics explainer and promo MP4 videos without needing Remotion or React. It combines HTML, CSS, and built-in GSAP animations with voiceover narration, word-level burned-in subtitles, a global progress bar, and ready-to-upload cover images for platforms such as Douyin, WeChat Channels, and Xiaohongshu.",
+    "To prevent audio-visual drift, it uses deterministic frame-by-frame headless browser rendering paired with a beat-anchoring system that ties screen animations directly to spoken word timestamps from Edge TTS or Volcano Engine TTS 2.0. You get 23 visual templates across 8 categories, a 40-plus motion vocabulary library, automated theme coloring, a topic-aware style director, and pre-render checks for broken timing hooks, text collisions, or content encroaching on subtitle zones.",
+    "Six mandatory confirmation gates stop the pipeline so you approve color palettes, templates, voiceover providers, narration scripts, aspect ratios, and render channels (such as lossless PNG-fast or JPEG q95 for photo-heavy 4K scenes) before expensive rendering starts. It outputs 1080p, 2K, or 4K MP4 videos at 30 or 60 fps—with optional shutter motion blur—plus SRT/VTT captions and independently laid-out 16:9, 3:4, and 9:16 covers."
+  ],
+  "capabilities": [
+    "Generates narration with free Edge TTS or Volcano Engine TTS 2.0 and extracts word-level timestamps.",
+    "Anchors HTML and GSAP scene animations directly to spoken word beats so script edits never break sync.",
+    "Offers 23 built-in visual templates across 8 categories plus a 40-plus motion library and automated style selection.",
+    "Checks beat references, contract rules, and geometric text overlap or subtitle-zone collisions before rendering.",
+    "Renders 1080p, 2K, or 4K MP4s at 30 or 60 fps with optional motion blur and multi-process speedup.",
+    "Builds separately composed 16:9, 3:4, and 9:16 cover images checked for safe margins and text overlap."
+  ],
+  "useCases": [
+    "You want to turn a technical article or knowledge topic into a narrated, Chinese-subtitled explainer video without learning After Effects or Remotion.",
+    "You are publishing across both horizontal video players and vertical Chinese feeds like Douyin or Xiaohongshu and need matching 16:9, 3:4, and 9:16 covers.",
+    "You want fast preview renders and single-scene visual debugging at exact timestamps before committing to a full 4K export."
+  ],
+  "howItWorks": [
+    "Initializes a project folder, asks you to choose a color theme, style candidates, aspect ratio, and cover formats, and records your approvals.",
+    "Prepares the narration script, confirms your choice of Edge TTS or Volcano Engine TTS 2.0, synthesizes audio, and builds word-level subtitle and beat timelines.",
+    "Builds each HTML scene using selected templates or custom layouts anchored to spoken beat markers, then runs static lint and geometric layout checks.",
+    "Renders a short preview for your review, asks you to confirm the render channel and motion-blur scope, exports the full MP4 via ffmpeg, and verifies audio-visual sync and cover layouts."
+  ],
+  "requirements": [
+    "Python 3.9 or newer (with edge-tts 7.3.1, numpy, pillow, and imageio-ffmpeg, installable via setup_env.sh)",
+    "Node.js 18 or newer with playwright-core",
+    "Google Chrome, Microsoft Edge, or Playwright Chromium for headless frame rendering",
+    "ffmpeg installed on PATH (or automatically provided via imageio-ffmpeg)",
+    "Optional: A Volcano Engine Speech Synthesis 2.0 API key if choosing Volcano voiceover instead of free Edge TTS"
+  ],
+  "examplePrompts": [
+    "Turn this article about how transformer attention works into a 1080p Chinese explainer video with 16:9 and 3:4 covers.",
+    "Create a 9:16 vertical product promo video using your visual templates, Edge TTS narration, and burned-in subtitles.",
+    "Render a 30-second draft preview first so I can check the pacing, colors, and subtitle legibility before full export.",
+    "Inspect what happens at 1:23 in my video project, fix the overlapping chart label, and re-render that scene."
+  ],
+  "tags": [
+    "video-production",
+    "explainer-video",
+    "html-animation",
+    "subtitles",
+    "chinese"
+  ]
+}

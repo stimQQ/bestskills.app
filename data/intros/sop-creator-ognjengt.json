@@ -1,0 +1,41 @@
+{
+  "tagline": "Turns messy process notes into plain-language Standard Operating Procedures written at a 5th-grade reading level with quality checks.",
+  "overview": [
+    "Built for startup founders, operations leads, and team managers documenting repeatable workflows, this skill turns unstructured process descriptions into clear, step-by-step Standard Operating Procedures. It writes deliberately at a fifth-grade reading level with short 10-to-15-word sentences so any new hire or contractor with zero background can follow the instructions reliably on their first try.",
+    "If a business context file exists in your project root, the skill reads it first to pull in your company name, tools, and voice. Next, it checks your description for gaps and asks up to five focused clarifying questions—covering exact scope, who performs the task, required tools and permissions, what finished looks like, and any safety or compliance warnings. Every step is forced into one action per line starting with an active verb, paired with expected visual outcomes and caution boxes before risky moves.",
+    "You receive a structured Markdown document containing nine standard sections: purpose, owner, tools and access, starting checklist, numbered steps, measurable quality checks, a troubleshooting table for common mistakes, documented assumptions, and version history. Because it never invents steps you did not confirm, sparse inputs simply trigger a few quick questions or clearly listed assumptions."
+  ],
+  "capabilities": [
+    "Reads an optional local business context file to personalize company details, tools, and terminology.",
+    "Asks at most five targeted questions only when critical scope, permission, or outcome details are missing.",
+    "Enforces one action per step, active opening verbs, and short sentences at a fifth-grade reading level.",
+    "Adds expected-result callouts after key steps and explicit warnings before risky or irreversible actions.",
+    "Builds a nine-section SOP including starting prerequisites, measurable quality checks, troubleshooting fixes, and version history.",
+    "Runs a built-in self-check against clarity and completeness rules before delivering the final document."
+  ],
+  "useCases": [
+    "You do weekly customer refunds by hand and need a clear guide so a new support teammate can handle them without asking you.",
+    "You have scattered bullet notes for onboarding a client and want them turned into a versioned procedure with login prerequisites and quality checks.",
+    "Your team keeps making mistakes during monthly invoice reconciliation and you need explicit warnings and a troubleshooting table for common errors.",
+    "You are delegating content publishing to a virtual assistant and want simple, one-action steps showing exactly what should appear on screen."
+  ],
+  "howItWorks": [
+    "The agent checks your workspace root for a business context file to learn your company details, tools, and audience.",
+    "It scans your process notes for who does the work, what software is used, what success looks like, and any compliance risks.",
+    "If key details are missing, it asks up to five quick clarifying questions in batches of two or three.",
+    "It drafts the nine-section SOP using short sentences, one action per step, expected results, warnings, and a problem-fix table, then verifies every rule on its checklist."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Create an SOP for how our support team processes Stripe refunds and notifies customers in Slack.",
+    "Turn these rough notes on onboarding a new podcast guest into a step-by-step SOP for my assistant.",
+    "Document our weekly database backup verification process with clear warnings and a quality checklist.",
+    "Write a beginner-friendly SOP for publishing our blog posts in Webflow and checking all links."
+  ],
+  "tags": [
+    "sop",
+    "operations",
+    "documentation",
+    "workflows"
+  ]
+}

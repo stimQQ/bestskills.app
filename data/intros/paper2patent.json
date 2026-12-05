@@ -1,0 +1,47 @@
+{
+  "tagline": "Turns an academic paper into a formatted Chinese invention patent draft with black-and-white drawings and attorney notes.",
+  "overview": [
+    "A patent drafting skill for researchers, engineers and tech-transfer teams who want to turn an academic paper—PDF, LaTeX, thesis chapter or pasted text—into a Chinese invention patent application draft. It generates the five standard application sections in Simplified Chinese patent register along with black-and-white drawings and a separate drafting-notes document for patent attorneys.",
+    "Instead of copying the paper's prose, the skill builds an internal fact sheet tied to specific sections, equations and figures, then plans a claim tree separating essential Claim 1 features from dependent fallback positions and carrier claims. It checks public disclosure dates for novelty risks, audits whether the detailed description enables reproduction and inserts explicit placeholders wherever details are missing rather than inventing modules or numbers.",
+    "Using bundled Python scripts, it checks formal patent rules—such as single-period claims, banned vague terms and 300-character abstracts—renders numbered SVG and PNG patent diagrams including decision loops, and exports clean Word and PDF files alongside a separate handover checklist. It is explicitly a technical draft, not legal advice, and still requires review and prior-art searching by a licensed patent attorney."
+  ],
+  "capabilities": [
+    "Converts PDFs, LaTeX files, thesis chapters or pasted text into the five standard Chinese invention patent sections.",
+    "Plans independent, dependent and carrier claims while moving specific hyperparameters and optional modules out of Claim 1.",
+    "Evaluates public disclosure dates from preprints, talks or repositories to flag novelty risks before filing.",
+    "Audits technical sufficiency against every claim and inserts explicit placeholders wherever the paper lacks implementation details.",
+    "Generates black-and-white patent drawings with reference numerals and exports Word (.docx) and PDF drafts plus attorney handover notes.",
+    "Runs an automated checker for formal Chinese patent defects such as vague wording, numbering errors and abstract length."
+  ],
+  "useCases": [
+    "You just finished a machine learning paper and want a Chinese patent application draft ready for your patent attorney to review.",
+    "You want to identify core invention points and review a claim plan before drafting the full specification.",
+    "Your paper is already on arXiv or presented at a conference and you want to check disclosure timing risks before filing.",
+    "You already have a Chinese patent draft and want it audited for formal rules and fidelity against the source paper."
+  ],
+  "howItWorks": [
+    "Reads the entire paper including figures, equations and appendices, confirms disclosure dates and chooses full draft, claims-only, interactive or review mode.",
+    "Builds a source fact sheet mapping every method step, prior-art baseline and experimental result to its exact paper location.",
+    "Identifies distinguishing features over the closest prior art, structures the claim tree and drafts all five patent sections in formal Chinese register.",
+    "Audits every claim feature for reproducibility gaps and records missing parameters, support mappings and disclosure notes separately.",
+    "Runs bundled Python scripts to check formal compliance, draw black-and-white SVG/PNG diagrams, and export the Word application, PDF preview and drafting notes."
+  ],
+  "requirements": [
+    "Python 3.9 or higher",
+    "Pillow (Python imaging library) and a Chinese font installed on your system (or set via PATENT_CJK_FONT) for generating drawings",
+    "LibreOffice installed if you want to export the generated Word draft to PDF and page preview images"
+  ],
+  "examplePrompts": [
+    "Turn this attached research paper PDF into a complete Chinese invention patent draft with drawings.",
+    "Map out the invention points and claim hierarchy for my paper before writing the full patent text.",
+    "Our paper was posted on arXiv last month; check the disclosure risk and draft a patent application.",
+    "Review this Chinese patent draft against the original paper and check for formal claim errors."
+  ],
+  "tags": [
+    "patent drafting",
+    "academic papers",
+    "chinese patent",
+    "docx",
+    "research"
+  ]
+}

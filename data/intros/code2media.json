@@ -1,0 +1,46 @@
+{
+  "tagline": "Renders custom HTML and Tailwind snippets offline into pixel-exact PNGs, JPEGs, WebPs, vector SVGs, multi-page PDFs, and animations.",
+  "overview": [
+    "Code2media is a universal, template-free visual rendering tool for developers, analysts, and creators who need custom images, data cards, multi-page PDF reports, vector badges, or short animations generated straight from HTML code. Powered by the Takumi rendering engine rather than a headless browser or AI image generator, it produces identical pixel-accurate results in milliseconds with no fixed layout constraints.",
+    "Unlike AI image models that warp text or struggle with tables, Code2media renders HTML snippets styled with Tailwind v4 utility classes (written inside a tw attribute) directly into PNG, JPEG, WebP, SVG, paginated PDF, or animated WebP, GIF, and APNG files. It includes starter templates for KPI metric cards, certificates, weekly reports with pure CSS bar charts, badges, and pulsing animations, plus automatic table header repetition across PDF pages.",
+    "You can also loop through CSV or JSON datasets to batch-render hundreds of certificates, cards, or reports in seconds with guaranteed deterministic layout. Note that it is built for structured graphics and documents rather than photorealistic artwork or live website screenshots, and requires Node.js 20.19 or newer plus a one-time internet download to install its renderer packages."
+  ],
+  "capabilities": [
+    "Renders custom HTML and Tailwind v4 snippets into exact PNG, JPEG, WebP, or vector SVG files at any pixel dimensions.",
+    "Generates multi-page A4, Letter, or custom-size PDFs with automatic page breaks, headers, footers, bookmarks, and repeating table headers.",
+    "Samples CSS keyframe animations into WebP, GIF, or APNG motion graphics with configurable frame rate and duration.",
+    "Ships starter templates for KPI metric cards, certificates, weekly reports, SVG badges, and animated logos.",
+    "Supports deterministic batch rendering from CSV or JSON data at tens of milliseconds per image.",
+    "Runs completely offline after initial package installation, with custom local font support and syntax warnings."
+  ],
+  "useCases": [
+    "You want to turn weekly analytics numbers into a sharp 1600x900 KPI summary image or an A4 PDF report with bar charts.",
+    "You need to batch-generate 200 personalized completion certificates from a CSV spreadsheet with identical typography and borders.",
+    "You want a lightweight animated WebP or GIF badge for documentation or social media using pure CSS keyframes.",
+    "You need an exact custom-sized graphic or vector SVG badge where every number, label, and border must match your HTML."
+  ],
+  "howItWorks": [
+    "Picks a starter template (or writes a fresh HTML fragment from scratch) using Tailwind v4 classes in the tw attribute.",
+    "Fills in your data, dimensions, colors, and any PDF pagination or animation keyframe settings.",
+    "Runs the Node.js rendering script (render.mjs) to compile the HTML via the Takumi engine into PNG, SVG, PDF, or animated output.",
+    "Checks the script output for any font or attribute warnings, adjusts styling if needed, and delivers the final file path."
+  ],
+  "requirements": [
+    "Node.js 20.19 or newer",
+    "Internet access on first run so npm can install the takumi-js and takumi-pdf packages (offline thereafter)",
+    "Optional: CJK fonts (such as fonts-noto-cjk on Linux) when rendering Chinese, Japanese, or Korean text, and internet access if templates use Twemoji icons"
+  ],
+  "examplePrompts": [
+    "Render a 1200x630 dark-mode KPI metrics card PNG from these quarterly sales numbers.",
+    "Convert this weekly operations summary into a paginated A4 PDF with page numbers in the footer.",
+    "Create a 480x480 pulsing brand badge animation exported as a 30fps WebP file.",
+    "Batch-generate 50 completion certificates as PNGs from this CSV list of participant names."
+  ],
+  "tags": [
+    "html to image",
+    "pdf",
+    "svg",
+    "animations",
+    "data cards"
+  ]
+}

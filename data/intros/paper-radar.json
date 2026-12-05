@@ -1,0 +1,44 @@
+{
+  "tagline": "Scans arXiv for recent AI papers from 28 major tech companies and labs, distinguishing lead authors from collaborators and interns.",
+  "overview": [
+    "Paper Radar helps AI researchers, analysts, and curious readers answer a deceptively tricky question: what papers have major tech labs actually released on arXiv in the past few days or weeks. Rather than trusting company blog feeds that omit dates or lag behind, it queries arXiv directly by submission date.",
+    "Because arXiv metadata rarely includes author affiliations, the skill runs a custom standard-library Python pipeline that fetches the opening HTML block of each paper, cuts strictly before the abstract to prevent false keyword hits, scans superscripts right-to-left, and matches institutions across email domains, 98 official ROR name variants including Chinese names, and lab aliases.",
+    "It also pulls supplementary feeds from Apple RSS, Microsoft Research, and arXiv team bylines such as Kimi Team or Xiaomi MiMo Team, and clearly separates papers a company led from papers where it only participated or employed an intern. Around 12% of arXiv submissions are PDF-only and remain invisible to HTML scraping, which the report notes openly."
+  ],
+  "capabilities": [
+    "Queries arXiv categories over any date window you specify, defaulting to the past 3 or 14 days.",
+    "Extracts author affiliations directly from arXiv HTML headers without leaking false matches from paper abstracts.",
+    "Identifies 28 major tech labs using email domains, 98 ROR variants including Chinese names, and team aliases.",
+    "Separates lead-authored papers from participating co-authors and intern-authored papers in the final table.",
+    "Supplements HTML scraping with Apple RSS, Microsoft Research feeds, and arXiv team names for higher recall."
+  ],
+  "useCases": [
+    "You want a clean weekly digest of AI papers led by OpenAI, Google DeepMind, Anthropic, Meta, or Qwen over the last 14 days.",
+    "You are fact-checking whether a specific company has published research on an AI topic during a given month.",
+    "A research analyst wants to compare how many recent papers a lab actually led as first author versus co-authored.",
+    "You want to save a dated Markdown inventory of recent computer vision or robotics preprints to a project folder."
+  ],
+  "howItWorks": [
+    "You ask what big tech labs published recently or specify a date range, arXiv categories, or company to check.",
+    "The agent runs paper_radar.py, which fetches matching arXiv listings and downloads the opening HTML header of each paper.",
+    "An affiliation resolver parses author superscripts right-to-left, matches companies and intern markers, and merges official feeds.",
+    "It prints or saves a single stateless Markdown report showing total hits, lead counts, and matching evidence."
+  ],
+  "requirements": [
+    "Python 3 (uses only the Python standard library; no third-party packages required).",
+    "Internet access to query the arXiv API, arXiv HTML paper pages, and supplementary RSS/JSON feeds."
+  ],
+  "examplePrompts": [
+    "Run paper radar for the last 14 days across cs.AI, cs.CL, and cs.LG",
+    "What AI papers did major tech companies lead over the last 3 days?",
+    "Check whether Xiaomi or Kimi published any new arXiv papers in the past two weeks",
+    "Generate a Markdown report of big-tech computer vision papers from July 20 to August 4"
+  ],
+  "tags": [
+    "arxiv",
+    "ai research",
+    "paper tracking",
+    "big tech",
+    "python"
+  ]
+}

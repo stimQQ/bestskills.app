@@ -1,0 +1,44 @@
+{
+  "tagline": "Designs, critiques, and scores logos that merge two brand ideas into one shared shape, with strict monochrome and small-size verification.",
+  "overview": [
+    "Logo Semantic Fusion is built for brand designers and founders tackling a specific visual challenge: combining two or more brand meanings into one unified contour, stroke, negative space, or letterform skeleton. It supports four focused modes—design or redesign, critique, side-by-side candidate comparison, and prompt-only direction—and explicitly tells you when a simpler wordmark or single symbol would serve the brand better.",
+    "Rather than jumping straight to polished color mockups, the skill enforces a disciplined studio workflow. It screens out forced fusions, maps up to three brand signals to concrete geometry, runs a bounded prior-art check, and requires at least six thumbnails across three distinct structural families before scoring candidates across six criteria including distinctiveness, one-color reproducibility, and small-size legibility.",
+    "Selected concepts are rendered in black and white first, tested in reverse, grayscale, silhouette, and tiny sizes, and paired with clear-space, minimum-size, lockup, and responsive micro-mark specifications. In prompt-only mode it explicitly flags visual verification as unrun, and its similarity screening checks design direction only without replacing formal trademark clearance."
+  ],
+  "capabilities": [
+    "Evaluates whether semantic fusion genuinely fits the brand before concepting begins",
+    "Generates at least six concept thumbnails across three distinct structural families and fusion methods",
+    "Scores logo candidates from 1 to 5 on fit, fusion integrity, legibility, and one-color safety",
+    "Critiques or compares existing logo drafts against hard-gate rules with minimal revision steps",
+    "Verifies rendered marks in black and white, reverse, grayscale, silhouette, and minimum sizes",
+    "Produces clean production prompts with acceptance tests when no visual artifact is generated"
+  ],
+  "useCases": [
+    "You are designing a monogram or app icon that needs to encode two brand concepts in one negative-space mark.",
+    "You have three AI-generated or agency logo drafts and want an objective scorecard before picking one to vectorize.",
+    "You want a grounded critique explaining why a fused symbol breaks down at favicon size and how to simplify it."
+  ],
+  "howItWorks": [
+    "The agent selects the right mode—design, critique, compare, or prompt-only—and checks whether semantic fusion fits your brief.",
+    "It maps two or three core brand signals to shared geometric moves and records provisional category clichés to avoid.",
+    "In design mode, it explores at least three distinct structural families, scores them against strict thresholds, and locks the winning geometry.",
+    "It tests monochrome rendering before adding color, inspects any generated visual at small sizes and in silhouette, and delivers proportionate handoff notes."
+  ],
+  "requirements": [
+    "Image-generation or vector tools if generating visual concept sheets (not required for critique, compare, or prompt-only work)",
+    "A fluent or native reviewer before treating any unfamiliar script or letterform design as production-ready"
+  ],
+  "examplePrompts": [
+    "Design a semantic-fusion app icon combining a compass and an open book, starting with three structural families.",
+    "Critique these two logo drafts for small-size legibility, one-color reproduction, and forced fusion.",
+    "Compare four monogram candidates against our brief and tell me if any pass or if we should reject all.",
+    "Write a production-ready logo prompt with negative constraints and acceptance tests for our coffee-and-vinyl brand."
+  ],
+  "tags": [
+    "logo-design",
+    "brand-identity",
+    "semantic-fusion",
+    "design-critique",
+    "monogram"
+  ]
+}

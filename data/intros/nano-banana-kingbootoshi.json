@@ -1,0 +1,46 @@
+{
+  "tagline": "Generates, edits, and keys out transparent AI images from the terminal using Google Gemini Flash or Pro models with cost tracking.",
+  "overview": [
+    "Nano Banana gives designers, indie game developers, and product builders a fast command-line tool for generating and editing images with Google's Gemini image models. It uses Gemini 3.1 Flash by default for quick, low-cost iterations and lets you easily switch to Gemini 3 Pro whenever higher visual detail is needed.",
+    "Rather than just running one-off prompts, the CLI adds practical asset-production controls: four resolution tiers from 512 to 4K, ten aspect ratios, multi-image reference blending for style transfer or background edits, an exact-dimension trick using a blank target-sized reference image, and automatic per-image cost logging in a local JSON file.",
+    "It also includes a transparent asset flag that prompts the model to render on a green screen and then strips the background and green edge spill with FFmpeg. That turns plain text descriptions directly into usable game sprites, app icons, UI mockups, and mascot cutouts without any manual masking needed."
+  ],
+  "capabilities": [
+    "Generates images with Gemini 3.1 Flash or Gemini 3 Pro across 512, 1K, 2K, and 4K sizes.",
+    "Supports ten aspect ratios including 1:1, 16:9, 9:16, 4:5, and 21:9.",
+    "Edits existing images and blends multiple reference images for consistent style transfer.",
+    "Creates transparent PNG sprites, icons, and mascots automatically via green-screen generation and FFmpeg color keying.",
+    "Tracks estimated generation spend per image in a local JSON cost log."
+  ],
+  "useCases": [
+    "You are building a landing page and want dark-mode UI mockups and hero graphics in 16:9 at 2K resolution.",
+    "You need a set of game sprites or app icons with clean transparent backgrounds and no manual masking.",
+    "You want to recolor an existing UI screenshot or combine two reference aesthetics into a new marketing visual.",
+    "You need an asset rendered at exact pixel dimensions, such as a 256x256 character sprite."
+  ],
+  "howItWorks": [
+    "During first-time setup, the agent installs the CLI via Bun and links your Google Gemini API key.",
+    "When you describe an image, edit, or transparent asset, the agent builds a nano-banana command with your chosen model, size, aspect ratio, and reference files.",
+    "If transparency is requested, the tool generates the subject on a green screen and runs FFmpeg colorkey and despill filters to strip the background.",
+    "It saves the image to your chosen directory and records the run cost locally for later review."
+  ],
+  "requirements": [
+    "Bun JavaScript runtime to install dependencies, link, and run the nano-banana CLI.",
+    "A Google Gemini API key from Google AI Studio (stored in GEMINI_API_KEY or ~/.nano-banana/.env).",
+    "FFmpeg and ImageMagick installed when using the transparent background removal flag (-t).",
+    "Git and internet access to clone the tool repository and call the Gemini API."
+  ],
+  "examplePrompts": [
+    "Set up nano-banana on my machine and help me configure my Gemini API key.",
+    "Generate a 2K 16:9 dark-mode SaaS analytics dashboard hero image using the Pro model.",
+    "Create a pixel-art treasure chest sprite with a transparent background.",
+    "Edit this UI screenshot to have a pure white background and save it as light-ui."
+  ],
+  "tags": [
+    "gemini",
+    "image-generation",
+    "sprites",
+    "cli",
+    "transparency"
+  ]
+}

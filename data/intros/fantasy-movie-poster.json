@@ -1,0 +1,44 @@
+{
+  "tagline": "Designs original vertical Chinese movie posters from story briefs, layering custom backgrounds and AI-rendered typography.",
+  "overview": [
+    "Written in Chinese, Fantasy Movie Poster helps filmmakers, designers, and storytellers turn a movie title, plot brief, genre keywords, or visual references into an original 9:16 vertical Chinese-language movie poster concept or layered artwork. Rather than slapping a title onto a generic still, it analyzes genre conventions, emotional temperature, character dynamics, and core conflict before committing to a layout.",
+    "For each poster, the workflow selects one primary composition model from ten archetypes—such as giant typography, calligraphy, single-object metaphor, extreme cropping, negative-space figures, or surveillance framing—and builds a matching color and type hierarchy. When you supply reference posters or film stills, it extracts abstract visual cues like lighting and density while strictly avoiding copying the original layout.",
+    "By default, it follows a layered workflow that separates a text-free background layer, an image-generated typography layer, and a 9:16 grid composite with saved configuration files so you can reuse the title treatment. All fictional credits use the built-in studio name, excluding real studio logos, festival laurels, and award badges, and actual image output depends on your environment's image tools."
+  ],
+  "capabilities": [
+    "Analyzes film genre, core conflict, emotional mood, and character dynamics before proposing a poster concept.",
+    "Selects from ten distinct composition models and genre presets spanning romance, crime, sci-fi, war, and Eastern ink styles.",
+    "Extracts abstract lighting, color, and density cues from reference images without copying existing poster layouts.",
+    "Generates separate 9:16 text-free backgrounds, custom AI typography layers, and grid-aligned composite posters.",
+    "Validates titles, negative constraints, and unified fictional credits while splitting numbered lists into separate posters."
+  ],
+  "useCases": [
+    "You have a short-film plot summary and Chinese title and need a cinematic 9:16 poster concept and prompt.",
+    "You have film stills or a triptych reference image and want a cropped background paired with a reusable custom title layer.",
+    "You are pitching three concept films and want three distinct posters tailored to each genre instead of a generic collage."
+  ],
+  "howItWorks": [
+    "Identifies whether you want a design plan, prompts, or direct image generation and extracts the film's genre, mood, and visual motif.",
+    "Chooses one primary composition model, color palette, texture, and Chinese-first typography hierarchy.",
+    "Prepares or generates a clean 9:16 base image without text, cropping existing stills when they already fit the framing.",
+    "Generates a standalone typography layer with the Chinese title, tagline, English subtitle, release note, and unified credits.",
+    "Composites both layers using a 9:16 safe-area grid, checks readability and constraints, and saves all reusable files."
+  ],
+  "requirements": [
+    "An AI image generation or editing tool in your agent environment if creating poster artwork directly (concepts and prompts work without one)",
+    "Python 3 (optional, for running the included prompt-building and poster-text validation scripts)"
+  ],
+  "examplePrompts": [
+    "Design a 9:16 Chinese movie poster for a winter road-trip drama about two estranged brothers driving across Qinghai.",
+    "Give me a poster concept, color system, and Chinese image prompt for an Eastern ink mystery film titled Broken Chess.",
+    "Turn these three film stills into separate layered vertical posters with reusable custom title layers.",
+    "Create a playful concept-film poster where bold Chinese typography physically interacts with a single prop on a clean background."
+  ],
+  "tags": [
+    "movie-poster",
+    "design",
+    "typography",
+    "chinese",
+    "visual-direction"
+  ]
+}

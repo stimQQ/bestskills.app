@@ -1,0 +1,39 @@
+{
+  "tagline": "Crafts film-grade video prompts for Seedance 2.0 on Higgsfield with camera moves, lighting ratios, color grades, and synced audio.",
+  "overview": [
+    "A cinematography prompt-engineering guide for AI filmmakers, content creators, and marketers using Seedance 2.0 on the Higgsfield platform. Whenever you describe a scene that should look like a real movie—from noir detective moments and epic aerial reveals to intimate dialogue or fast chases—it turns rough ideas into structured prompts built around Seedance 2.0's 4-to-15-second 720p video and synchronized audio capabilities.",
+    "Instead of writing vague phrases like 'cinematic sunset', the skill pulls from a structured library: twelve 2-second opening hooks designed to stop mobile viewers from scrolling, 20+ camera movements with exact speeds in feet per second, 15 lighting setups with Kelvin color temperatures and key-to-fill ratios, 10 color-grading presets, and multi-layer sound design. It also formats references to uploaded images, video clips, and audio tracks using Higgsfield's @material syntax.",
+    "You receive a structured master prompt broken down by timestamped beats—from the 0-to-2-second hook through climax and resolution—along with alternative creative variations and platform tuning for TikTok, YouTube Shorts, Instagram Reels, or LinkedIn. It generates ready-to-paste text prompts rather than rendering video files directly, so you run them inside Higgsfield."
+  ],
+  "capabilities": [
+    "Builds timestamped prompts structured for 4, 8, 10, or 15-second Seedance 2.0 video clips.",
+    "Applies 12 two-second visual and audio hook techniques to capture viewer attention immediately.",
+    "Specifies real cinematography terms, including lens focal lengths, aperture depth of field, and camera speeds.",
+    "Selects from 15 lighting setups with Kelvin temperatures and 10 color grades like teal-and-orange or bleach bypass.",
+    "Synchronizes ambient sound, foley, dialogue, and music peaks with visual cuts and @material asset tags.",
+    "Adapts aspect ratios, pacing, and safe zones for TikTok, YouTube Shorts, Instagram Reels, and LinkedIn."
+  ],
+  "useCases": [
+    "You want to generate an 8-second film-noir trailer clip on Higgsfield and need precise lighting and camera instructions.",
+    "You uploaded mood-board photos and a music track to Seedance 2.0 and need a prompt that syncs cuts to the beat.",
+    "Your previous AI video prompts looked flat and static, and you want dynamic dolly, rack-focus, and parallax motion.",
+    "You are producing a 9:16 vertical brand spot for Instagram Reels and want polished color grading and safe-zone framing."
+  ],
+  "howItWorks": [
+    "Identifies your story genre, emotional arc, clip length, target social platform, and any uploaded image, video, or audio assets.",
+    "Selects a 2-second opening hook, camera movements, lighting ratios, depth of field, and color grade from its reference libraries.",
+    "Maps the action, sound layers, and @material references into a timestamped Seedance 2.0 prompt template.",
+    "Delivers the finished prompt alongside alternative variations and targeted refinement suggestions if you want tweaks."
+  ],
+  "requirements": [
+    "A Higgsfield account with access to Seedance 2.0 to generate video from the prompts",
+    "Optional: up to 9 reference images, 3 video clips, or 3 audio files (12 items maximum) to upload and reference in prompts"
+  ],
+  "examplePrompts": [
+    "Write a 10-second Seedance 2.0 cinematic prompt for a rainy cyberpunk street chase with neon lighting.",
+    "Turn my 3 mood-board images and background music track into a 15-second epic mountain reveal prompt for Higgsfield.",
+    "Create an 8-second intimate coffee-shop farewell scene with shallow depth of field and warm tungsten lighting.",
+    "Adapt this cinematic product teaser prompt into a fast-paced 9:16 TikTok version with a 1-second hook."
+  ],
+  "tags": ["seedance", "higgsfield", "ai video", "cinematography", "prompts"]
+}

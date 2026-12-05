@@ -1,0 +1,44 @@
+{
+  "tagline": "Turns text, articles, or web links into styled HTML and PNG cards across 14 editorial and Chinese social media formats.",
+  "overview": [
+    "Created for Chinese-language content creators, newsletter authors, and marketers who want cohesive, publication-ready visual cards for social platforms and long-form reading. Written in Chinese, it generates shareable PNG graphics and HTML pages tailored specifically to WeChat Official Accounts, WeChat Channels, Xiaohongshu, Bilibili, YouTube, Douyin, square social feeds, and editorial articles.",
+    "Instead of applying generic pastel templates, the skill enforces Anthropic's warm Parchment, Ivory, and Terracotta color palette with Georgia serif headings and ring-style borders across 14 structured formats. Before generating anything, it analyzes your text or fetches a web URL via Jina Reader, recommends one primary format plus two alternatives, and distills the content into conclusion-driven headlines, up to six key points, optional inline SVG (a vector image format) ornaments or charts, and an optional scannable QR code.",
+    "You receive a self-contained HTML file with an embedded one-click save button and a pixel-accurate PNG screenshot rendered via Playwright and Chromium. Because the bundled templates rely on local Chinese serif font files and a Bun-based Playwright screenshot script, you need Bun and Chromium installed to export PNG images automatically."
+  ],
+  "capabilities": [
+    "Covers 14 formats across platform covers, Xiaohongshu carousels, square social cards, and long-form articles.",
+    "Fetches and distills text from pasted copy, web URLs, arXiv links, WeChat articles, or X posts.",
+    "Recommends one primary format and two alternatives before generating HTML so layout fits the platform.",
+    "Applies a strict warm palette, serif typography, and safe-zone rules for Douyin and social overlays.",
+    "Adds minimalist SVG ornaments, editorial illustrations, data charts, or QR codes pointing to source URLs.",
+    "Captures fixed-size or full-page PNG screenshots directly from self-contained HTML using Playwright."
+  ],
+  "useCases": [
+    "You wrote a long WeChat or blog post and need a crisp horizontal cover banner plus a square quote card to share.",
+    "You want to turn a technical article URL into a multi-slide Xiaohongshu carousel with a scannable QR code at the bottom.",
+    "You have a column essay or research digest and want a newspaper-style broadsheet or reader image exported as a tall PNG."
+  ],
+  "howItWorks": [
+    "You paste text or share a link, and the agent extracts key claims, numbers, and one memorable quote while detecting any URL for a QR code.",
+    "It suggests one best-fit format and two alternatives from its 14-format catalog and asks up to three quick questions on platform and style.",
+    "After confirmation, it writes a self-contained HTML file with inline styles, local fonts, and purposeful SVG graphics.",
+    "Once you approve the browser preview, a Bun and Playwright script captures the final PNG image at exact pixel dimensions."
+  ],
+  "requirements": [
+    "Bun runtime (1.0 or newer) to execute the bundled TypeScript screenshot script",
+    "Playwright (1.59 or newer) with Chromium installed to capture HTML cards as PNG images",
+    "Bundled or local font files (such as TsangerJinKai02 and NotoSerifSC) if you want the exact Chinese serif styling"
+  ],
+  "examplePrompts": [
+    "Turn this article URL into a Xiaohongshu carousel card with a QR code linking back to the original post.",
+    "Create a 900 by 383 WeChat Official Account cover banner summarizing these three product takeaways.",
+    "Format this long essay as a Broadsheet editorial page and export a full-page PNG screenshot."
+  ],
+  "tags": [
+    "design-cards",
+    "xiaohongshu",
+    "wechat",
+    "html-to-png",
+    "chinese"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "tagline": "Surveys live South Korean government grants, R&D calls, and startup spaces, sorting matches into actionable tiers.",
+  "overview": [
+    "Ir Search is built exclusively for founders, startups, and project teams seeking South Korean government and public-agency support programs, including commercialization grants, incubation space, R&D calls, vouchers, and competitions. Instead of relying on narrow keyword searches that miss cross-industry funding, it collects all currently open announcements across major Korean portals and matches them against your working project.",
+    "Using bundled Python crawlers and an optional official K-Startup open API, it scans K-Startup, Bizinfo, NIPA, KOCCA, and SMTECH, inspects original announcement pages and attachments for eligibility and regional restrictions, and remembers your startup profile locally. On repeat runs every few weeks, a diff mode compares results against your last survey so you only review new, updated, or recently closed calls.",
+    "Each run produces a structured Korean markdown report saved in your Documents folder, alongside raw data files and verified announcement texts. Programs are sorted into three tiers—apply now, unlocked by a milestone like incorporation, or eligible if you reframe your pitch—with direct links, cutoff times, and honest flags wherever details are missing."
+  ],
+  "capabilities": [
+    "Builds and saves a local project profile covering founding stage, region, founder traits, and funding needs.",
+    "Plans crawl scope offline across presets before fetching any portal pages.",
+    "Collects all active announcements from K-Startup, Bizinfo, NIPA, KOCCA, and SMTECH.",
+    "Verifies applicant eligibility, regional rules, and attached PDF or HWP documents from original pages.",
+    "Sorts programs into immediate matches, milestone roadmaps, and reframed pitch opportunities.",
+    "Runs incremental diff surveys to highlight only new, modified, or expired announcements since the last check."
+  ],
+  "useCases": [
+    "You are a pre-founder in South Korea looking for commercialization grants, office space, or R&D support that fit your project stage and region.",
+    "You run an AI or content startup and keep missing relevant NIPA or KOCCA grants because they do not show up under basic keyword searches.",
+    "You surveyed government programs last month and want a quick update showing only newly opened calls, extended deadlines, and closed opportunities."
+  ],
+  "howItWorks": [
+    "Reads project files in your workspace to build or confirm an ir-search-profile.md summary of your stage, location, and needs.",
+    "Runs a zero-network Python scope planner to lock in which Korean portals to check and estimate run coverage.",
+    "Executes Python crawlers (using the K-Startup open API when a key is configured, or public web crawling otherwise) to gather open listings.",
+    "Reviews every collected title rather than filtering by keyword, then fetches detailed pages and supported attachments to verify hard requirements.",
+    "Saves a dated survey folder in your Documents directory containing raw records and a three-tier prioritized action report with original URLs."
+  ],
+  "requirements": [
+    "Python 3 with the curl_cffi package (version 0.15 or newer) installed",
+    "South Korean startup or project context (supports Korean government portals and Korean-language announcements only)",
+    "A data.go.kr Open API service key (optional, for faster K-Startup lookups before falling back to web crawling)"
+  ],
+  "examplePrompts": [
+    "Survey all open Korean government startup grants and incubation spaces that fit the project in this folder.",
+    "Run an incremental ir-search update to see what new K-Startup or Bizinfo programs opened since our last survey.",
+    "Check NIPA and KOCCA announcements for programs we could apply to by reframing our AI audio product.",
+    "Do a quick K-Startup check for pre-founder commercialization funds in Seoul."
+  ],
+  "tags": [
+    "korea",
+    "grants",
+    "startups",
+    "government-funding",
+    "research"
+  ]
+}

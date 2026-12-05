@@ -1,0 +1,40 @@
+{
+  "tagline": "Turns raw product photos into complete e-commerce image suites, listing copy, and detail HTML for Chinese and global storefronts.",
+  "overview": [
+    "Built in Chinese for merchants selling on Taobao, Tmall, JD, Pinduoduo, Douyin, Xiaohongshu, Amazon, and independent Shopify storefronts, Ecommerce Image Suite converts one to three raw product photos into a coordinated listing asset set. Starting from flat-lay, hanging, or model shots, it produces up to eight image types—including white-background main photos, selling-point callouts, fabric close-ups, lifestyle scenes, model lookbooks, multi-scene collages, three-angle views, and detail infographics—sized and written in Simplified Chinese or English for each platform.",
+    "Rather than writing ad-hoc prompts, its Python scripts verify your image provider first, extract structured product features and visual lock rules, and guide you through choosing layout styles, visual themes, and a model from a built-in 45-person library or AI generation. For apparel and footwear, it locks the chosen model reference across lookbook and lifestyle images so the same person appears consistently.",
+    "Once images are ready, the agent can write platform-tailored copy, assemble an inline-CSS detail page HTML file, and optionally generate a 4-to-15-second product video via ByteDance Seedance. Image and video generation require Python 3.8+ and paid API keys (Alibaba DashScope, ByteDance Ark, OpenAI, Gemini, or Stability AI), and Stability AI or default DALL-E 3 cannot lock original product appearances from reference photos."
+  ],
+  "capabilities": [
+    "Extracts visual features, materials, and structured selling points from one to three flat-lay, hanging, or model photos.",
+    "Generates up to eight listing image types plus automatic three-angle collages when only one photo is supplied.",
+    "Adapts image dimensions and embedded Simplified Chinese or English text for Taobao, JD, Pinduoduo, Douyin, Amazon, and Shopify.",
+    "Applies six visual templates including commercial studio, lifestyle magazine, minimalist luxury, high-energy, dark mood, and asymmetric layouts.",
+    "Locks model identity across lookbook and lifestyle shots using a 45-model library or confirmed AI generation.",
+    "Generates platform-specific listing copy, standalone detail-page HTML, and optional 4-to-15-second Seedance product videos."
+  ],
+  "useCases": [
+    "You have front and back flat-lay photos of a dress and need a full Taobao and Xiaohongshu image set in Simplified Chinese.",
+    "You are launching a gadget on Amazon and want 2000x2000 English feature callouts, parameter tables, and multi-scene images.",
+    "You want to turn generated apparel photos into a short vertical product video for Douyin without rebuilding prompts manually."
+  ],
+  "howItWorks": [
+    "Runs check_providers.py to confirm at least one image-generation API key is configured, then creates a numbered output folder.",
+    "Analyzes your product photos (using built-in vision or analyze.py) to build a structured selling-point JSON and confirms it with you.",
+    "Asks for your target platforms, embedded text language, visual template, callout layout, scenes, and optional model selection.",
+    "Calls generate.py to render the image suite in batches or one by one, then optionally outputs listing copy, HTML, and Seedance video."
+  ],
+  "requirements": [
+    "Python 3.8 or newer",
+    "At least one image-generation API key: DASHSCOPE_API_KEY (Alibaba Tongyi), ARK_API_KEY (ByteDance Doubao), OPENAI_API_KEY, GEMINI_API_KEY, or STABILITY_API_KEY",
+    "ByteDance ARK_API_KEY for optional Seedance product video generation",
+    "Optional Pillow Python package for automatic compression of large images during video generation"
+  ],
+  "examplePrompts": [
+    "Generate a full Taobao e-commerce image suite from these front and back photos of my shirt.",
+    "Create Amazon 2000x2000 listing images with English callouts and a minimalist layout for this product.",
+    "Write Douyin product copy and build a detail HTML page using the generated images.",
+    "Turn three of these generated product photos into a 5-second vertical product video with audio."
+  ],
+  "tags": ["ecommerce", "product photos", "taobao", "amazon", "image generation"]
+}

@@ -1,0 +1,46 @@
+{
+  "tagline": "Researches target roles, tailors your resume without fabricating history and builds round-by-round interview prep.",
+  "overview": [
+    "A full-cycle job search and interview preparation skill aimed at students, career switchers and job seekers targeting internships, campus recruiting or full-time roles—primarily built for Chinese job markets (such as Nowcoder, Maimai, BOSS Zhipin and Xiaohongshu) while also supporting US and international job boards. It guides you from researching a specific company and role to rewriting your resume and preparing spoken interview answers.",
+    "Rather than inventing experience or stuffing buzzwords, the skill connects three dependent stages under strict honesty rules. First it uses web search to research the job description, product line, competitors and interview stages, grading sources from A to D. Next it translates your real background into the target role's language, audits every metric for proof and locks background-check facts like schools, dates and titles. Finally it generates per-round interview files and drills every single bullet point on your final resume.",
+    "You receive a role research dossier, a formatted Word (.docx) resume generated from JSON via a Python script, and an interview-prep folder containing an overview, bullet-by-bullet follow-up defenses, spoken self-introductions, confirmed round guides and a post-interview review bank. An optional quality-check script scans deliverables before handoff, and generating the Word resume requires Python 3 with the python-docx package."
+  ],
+  "capabilities": [
+    "Researches companies, job descriptions, competitors and interview rounds using ranked local sources across Chinese and international job sites.",
+    "Rewrites resumes to match role requirements by translating real transferable experience without inventing projects or altering verified dates.",
+    "Exports formatted one-page A4 Word (.docx) resumes from structured JSON using a bundled Python generator.",
+    "Audits every strong claim or metric for supporting evidence and softens unverified numbers rather than fabricating figures.",
+    "Builds round-specific interview prep folders with bullet-by-bullet follow-up defenses, project scripts, self-introductions and review checklists.",
+    "Runs pre-delivery coverage matrices and a Python quality checker to catch missing bullet prep or leaked internal labels."
+  ],
+  "useCases": [
+    "You are a non-traditional applicant applying for an AI product internship and need to frame past campus projects in product terms.",
+    "You have not submitted your application yet and want company research, a tailored Word resume and matching interview prep.",
+    "You already submitted your resume and got an interview invite, so you want to skip editing and drill likely follow-up questions.",
+    "You worry an interviewer will press you on resume numbers and want honest fallback wording prepared in advance."
+  ],
+  "howItWorks": [
+    "Checks your inputs first—target role, region, job description, resume text and current interview stage—and searches online to fill gaps.",
+    "Researches the company's products, competitors, hiring criteria and confirmed interview rounds using A-to-D ranked sources.",
+    "Maps your verified experience to the role's key requirements, rewrites resume bullets with your confirmation and builds a Word resume.",
+    "Audits every claim on the final resume and creates bullet-by-bullet Q&A, spoken project walkthroughs and self-introduction cards.",
+    "Generates interview files only for confirmed or high-confidence rounds and verifies coverage with a quality-check script."
+  ],
+  "requirements": [
+    "Web search capability enabled in your agent to research job descriptions, companies and interview reports",
+    "Python 3 with the python-docx package installed to generate the formatted .docx resume and run the quality-check script"
+  ],
+  "examplePrompts": [
+    "Help me research this AI product manager internship, tailor my resume and prepare for interviews.",
+    "I already submitted my resume and got a first-round invite; help me drill every bullet point.",
+    "Translate my non-technical background into a clear operations intern resume for this job description.",
+    "Audit my resume claims for weak evidence and build a spoken self-introduction with a follow-up question bank."
+  ],
+  "tags": [
+    "job search",
+    "resume",
+    "interview prep",
+    "career",
+    "chinese market"
+  ]
+}

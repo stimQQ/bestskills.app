@@ -1,0 +1,40 @@
+{
+  "tagline": "Turns articles, notes, files, or URLs into a two-host MP3 podcast you can play locally or via RSS.",
+  "overview": [
+    "Podcast converts pasted text, local documents, web articles, or raw topics into conversational audio episodes for commuters, learners, and creators. Instead of reading a static text summary on screen, you hear two AI hosts—by default Alex, who asks curious questions, and Sam, who offers analytical takes—discussing your material like friends over coffee.",
+    "Unlike fixed hosted tools, you control the script prompt, show format, tone, and voices. You can ask for a debate, an interview, a solo walkthrough, a tweet roundup, or even have the hosts reflect on your resume or journal entries. The skill handles creating a Python environment, saving dated scripts, synthesizing speech per speaker with Fish Audio, and stitching the audio into an MP3.",
+    "Each episode opens directly in your media player as soon as generation finishes. If you want new episodes delivered automatically to Apple Podcasts, Overcast, Pocket Casts, Castro, Snipd, or Spotify, the agent can also set up a personal RSS feed hosted on GitHub Pages. Note that free Fish Audio accounts carry monthly limits."
+  ],
+  "capabilities": [
+    "Reads pasted text, local PDFs or markdown files, and web URLs to build a natural spoken episode script.",
+    "Supports custom show formats including debates, interviews, solo narration, news roundups, and self-reflection episodes.",
+    "Generates distinct multi-speaker voice tracks using Fish Audio's library of over two million voices and stitches pacing cleanly.",
+    "Opens and plays the finished MP3 file automatically once generation finishes.",
+    "Sets up and publishes to a personal RSS feed via GitHub Pages for Apple Podcasts, Overcast, Pocket Casts, and Spotify."
+  ],
+  "useCases": [
+    "You saved a long research paper or newsletter and want to listen to two hosts break it down while walking or commuting.",
+    "You want to feed in your meeting transcripts or resume and hear two outside perspectives reflect on your patterns.",
+    "You run a reading group and want to turn weekly notes into a private RSS podcast feed for friends.",
+    "You want to hear two opposing viewpoints debate a controversial article before writing your own response."
+  ],
+  "howItWorks": [
+    "On first run, creates a local data folder and Python virtual environment, checks for ffmpeg, copies default voice settings, and prompts you to paste a Fish Audio API key into a local file.",
+    "Reads your provided text, local files, or URLs and writes a structured dialogue script tailored to any custom format you asked for.",
+    "Calls a Python script that sends each line to Fish Audio text-to-speech, stitches the clips together with ffmpeg, and plays the finished MP3.",
+    "If you ask for podcast app delivery, creates a public GitHub Pages repository, generates an RSS feed, and publishes new episodes there."
+  ],
+  "requirements": [
+    "Python 3.10 or newer (used to set up a local virtual environment with httpx, pydub, pyyaml, python-dotenv, jinja2, and audioop-lts)",
+    "ffmpeg installed on your machine (for example via Homebrew on macOS or apt on Linux)",
+    "A Fish Audio account and API key saved in ~/.personalized-podcast/.env (free tier available with monthly limits)",
+    "Optional: a GitHub account with the GitHub CLI (gh) authenticated if you want to publish episodes to an RSS feed"
+  ],
+  "examplePrompts": [
+    "Turn this article URL into a 5-minute two-host podcast episode I can listen to on my walk.",
+    "Read my meeting notes file and make a podcast debate between an optimist and a skeptic.",
+    "Have the two podcast hosts read my resume and discuss my career trajectory.",
+    "Set up an RSS feed for my generated podcast episodes so I can subscribe in Apple Podcasts."
+  ],
+  "tags": ["podcast", "text-to-speech", "audio", "rss", "summarizer"]
+}

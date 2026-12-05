@@ -1,0 +1,39 @@
+{
+  "tagline": "Calculates a traditional Chinese Zi Wei Dou Shu birth chart and turns it into an interactive HTML report with theme switching and palm cross-checks.",
+  "overview": [
+    "Mingli Master is a Chinese-language Zi Wei Dou Shu (Purple Star Astrology) chart reader for anyone curious about traditional Chinese destiny analysis. It works in Chinese and combines three classical approaches: Sanhe star-group reading, Zhongzhou transformation analysis, and optional palm reading cross-checks. Rather than guessing star placements in conversation, it runs a Python calculation script from your solar or lunar birth date, birth hour, and gender.",
+    "After calculating the twelve palaces, the skill writes a conversational reading covering innate temperament, career, wealth, relationships, the current ten-year cycle, and recent yearly trends. It automatically attaches a pattern-scoring dashboard that rates risk tolerance, resilience, and decisiveness from one to five, marks empty palaces that borrow stars from opposite houses with reduced energy weights, and builds a yearly clash-pressure table highlighting stressful palaces.",
+    "You finish with a self-contained HTML chart report that opens in any browser and switches between a classic black-and-gold layout and a glowing cyber theme. If you upload a palm photo or describe your palm lines, it compares them against the chart and resolves contradictions. It also asks three to five calibration questions about past life events to refine accuracy, while avoiding fatalistic claims or predictions of death."
+  ],
+  "capabilities": [
+    "Computes twelve-palace Zi Wei Dou Shu charts from solar or lunar birth dates and two-hour Chinese time blocks.",
+    "Generates a quantitative pattern dashboard scoring risk tolerance, volatility resilience, and decision aggressiveness from one to five.",
+    "Marks empty palaces with borrowed opposite-palace stars and energy reduction factors of 0.5, 0.7, or 1.0.",
+    "Scans yearly, decadal, and natal transformation clashes for any target year in a color-coded pressure table.",
+    "Cross-checks optional palm photos or descriptions of life, head, and heart lines against the astrological chart.",
+    "Produces a standalone HTML report with two switchable visual themes and calibration questions to refine the reading."
+  ],
+  "useCases": [
+    "You know your solar or lunar birthday and birth hour and want an accurate Zi Wei Dou Shu chart instead of manual lookup tables.",
+    "You want to inspect which areas of life face extra pressure in an upcoming year like 2027 before making career or financial plans.",
+    "You have a photo of your palm and want to see where palmistry traits align or conflict with your birth chart.",
+    "You prefer a clean, browsable visual chart and plain-language explanation rather than dense classical astrology jargon."
+  ],
+  "howItWorks": [
+    "Asks naturally for your solar or lunar birth date, birth hour, gender, and optionally your birthplace and palm photo or line description.",
+    "Runs a local Python script powered by the iztro-py library to calculate the twelve palaces, star placements, pattern scores, and yearly clash pressure.",
+    "Interprets the chart in a conversational Chinese style alongside classical star and transformation reference guides.",
+    "Optionally compares your palm features against the chart and includes three to five calibration questions to verify life events.",
+    "Assembles everything into a single interactive HTML file you can open in any web browser and toggle between two themes."
+  ],
+  "requirements": [
+    "Python 3 with the iztro-py package (version 0.5.0 or newer) installed via pip"
+  ],
+  "examplePrompts": [
+    "Read my Zi Wei Dou Shu chart: I was born on August 15, 1991, between 1 and 3 AM, male.",
+    "Calculate my destiny chart from my lunar birthday and check what 2027 looks like for career and finances.",
+    "Here is a photo of my palm along with my birth details. Can you cross-check them in a visual chart?",
+    "Generate an HTML Zi Wei Dou Shu report for my personality, relationships, and current ten-year cycle."
+  ],
+  "tags": ["astrology", "ziwei", "chinese", "html-report"]
+}

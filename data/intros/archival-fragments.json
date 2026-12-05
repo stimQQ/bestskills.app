@@ -1,0 +1,44 @@
+{
+  "tagline": "Produces full 4:3 archival-collage explainer videos from an idea or script using Seedream keyframes, MiniMax H3, Fish Audio, and ffmpeg.",
+  "overview": [
+    "Archival Fragments guides creators through producing complete short-form explainer videos—from a rough idea, news item, or draft script to a final edited MP4—in a distinctive archival paper-collage aesthetic: full-bleed ivory paper texture, monochrome print-style black-and-white illustrations, and a single dark brick-red accent, rendered in 4:3 2K resolution with a complete 67-second reference production included.",
+    "To prevent repetitive AI slideshows, it enforces three hard production rules: every shot must be visually unique (N shots require N+1 distinct keyframes linked end-to-start so shot one's ending frame becomes shot two's opening frame), visuals must use concrete everyday metaphors like maps, scales, or physical objects rather than abstract boxes, and a full shot-by-shot table must be approved before bulk generation begins.",
+    "The workflow spans six staged phases with three mandatory pause points for your review: verifying local tools and credentials, approving the narration and shot table, and checking two to four sample clips. It generates clips serially at five seconds per shot, synthesizes Fish Audio voiceover, time-stretches clips to exact narration lengths, and mixes the final video with ffmpeg."
+  ],
+  "capabilities": [
+    "Verifies ffmpeg, LibTV CLI login, AI model permissions, and Fish Audio voice synthesis before starting production.",
+    "Turns a rough idea or draft script into timed Chinese narration segments and a shot-by-shot visual breakdown table.",
+    "Designs N+1 unique, concrete keyframe prompts chained end-to-start so adjacent shots transition smoothly.",
+    "Generates 2K keyframes with Seedream 5.0 Pro and animates 5-second first-to-last-frame clips serially with MiniMax Hailuo H3.",
+    "Synthesizes voiceover via Fish Audio and uses ffmpeg to match each video clip's speed to its exact spoken duration."
+  ],
+  "useCases": [
+    "You have a news story or essay idea and want a finished paper-collage explainer video with synchronized Chinese voiceover.",
+    "You want strict shot-by-shot pacing and visual continuity control before spending generation credits on a full video.",
+    "You already wrote a narration script and need someone to plan concrete visual metaphors, generate linked clips, and assemble the final cut."
+  ],
+  "howItWorks": [
+    "The agent first checks your local ffmpeg installation, LibTV CLI session and model access, and Fish Audio credentials via a test synthesis.",
+    "Once verified, you provide a topic or script; the agent writes narration segments and a complete shot table, then pauses for your approval.",
+    "It generates N+1 linked keyframes and runs two to four sample video clips with MiniMax Hailuo H3 so you can confirm the look and pacing.",
+    "After your sign-off, it generates the remaining clips sequentially, synthesizes all voiceover lines, time-stretches clips to audio durations, and mixes the final video with ffmpeg."
+  ],
+  "requirements": [
+    "ffmpeg and ffprobe installed locally.",
+    "LibTV CLI installed and logged in with an account authorized for MiniMax-Hailuo-H3 and doubao-seedream-5-0-pro.",
+    "A Fish Audio API key and voice reference ID stored in a local .env file."
+  ],
+  "examplePrompts": [
+    "Check my environment and help me turn this 300-word tech news summary into an archival-collage explainer video.",
+    "Break down this essay about semiconductor supply chains into a shot table and linked keyframe prompts first.",
+    "Run three sample clips from our approved shot plan before generating the rest of the video.",
+    "Assemble the generated clips and Fish Audio voiceover tracks into the final 4:3 video."
+  ],
+  "tags": [
+    "video production",
+    "explainer video",
+    "ffmpeg",
+    "minimax",
+    "collage"
+  ]
+}

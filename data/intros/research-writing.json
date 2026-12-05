@@ -1,0 +1,43 @@
+{
+  "tagline": "Guides academic authors through 30 structured prompts covering literature review, drafting, polishing, and rebuttal.",
+  "overview": [
+    "Researchers, graduate students, and grant applicants writing in Chinese or English can tackle every phase of academic publishing with one structured toolkit. It covers literature synthesis, gap analysis, outlining, section drafting, translation, tone refinement, figure captions, and reviewer responses, while explicitly steering clear of creative writing, blogs, or marketing copy.",
+    "Instead of relying on ad-hoc prompts, it organizes 30 dedicated templates into modular files linked to five practical workflows: writing a new paper, revising an existing draft, answering peer reviewers, preparing grant proposals, and quick bilingual polishing. It also includes optional Python helpers to escape special LaTeX characters and normalize title capitalization.",
+    "You get stage-specific drafts, critical logic checks, simulated peer reviews, and cleaner Chinese or English academic prose aligned with top-journal conventions. It works equally well for drafting new papers from scratch or revising submitted manuscripts. All experiments, statistics, and scientific claims must come from your own genuine research, as the toolkit assists expression and structure rather than inventing data."
+  ],
+  "capabilities": [
+    "Summarize, compare, and synthesize academic papers to pinpoint research gaps",
+    "Generate paper outlines and draft abstracts, introductions, and method sections",
+    "Translate between Chinese and English while polishing prose to journal standards",
+    "Reduce generic AI phrasing and audit paragraph logic and abbreviation usage",
+    "Recommend experimental chart types, architecture diagrams, and figure or table captions",
+    "Draft point-by-point reviewer rebuttals, cover letters, grant proposals, and talk slides"
+  ],
+  "useCases": [
+    "You are starting a new paper and want to move systematically from literature comparison and gap finding to an outline and abstract.",
+    "You translated a Chinese draft into English and need to polish the prose, remove robotic phrasing, and check logic gaps.",
+    "You received tough peer-review comments and want to organize a simulated critique, point-by-point rebuttal, and cover letter."
+  ],
+  "howItWorks": [
+    "Matches your request—such as literature review, drafting, de-AI polishing, or rebuttal—to one of five decision-tree workflows.",
+    "Loads only the relevant prompt templates from the 30-file library rather than crowding the conversation.",
+    "Chains steps sequentially when needed, such as generating an outline before expanding sections or polishing before checking abbreviations.",
+    "Optionally runs included Python scripts to escape special LaTeX symbols or format academic titles consistently."
+  ],
+  "requirements": [
+    "Python 3 if running the optional LaTeX character-escaping and title-case formatting scripts"
+  ],
+  "examplePrompts": [
+    "Compare these five related papers, summarize their methods in a table, and help me identify the research gap.",
+    "Translate this Chinese methods section into English and polish it to top-journal academic standards.",
+    "Act as a strict peer reviewer on my draft introduction and flag any logical gaps or unsupported claims.",
+    "Help me draft a point-by-point rebuttal and cover letter responding to these reviewer comments."
+  ],
+  "tags": [
+    "academic-writing",
+    "research",
+    "latex",
+    "rebuttal",
+    "chinese"
+  ]
+}

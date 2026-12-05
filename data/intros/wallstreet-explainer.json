@@ -1,0 +1,42 @@
+{
+  "tagline": "Turns a topic or talking-head clip into a polished Chinese finance explainer video in landscape or vertical format.",
+  "overview": [
+    "Wallstreet Explainer helps creators, educators, and analysts produce 1-to-3-minute finance and technology explainer videos in Chinese, modeled on the visual style of the creator XiaoLinShuo. It supports both 16:9 widescreen videos for Bilibili or YouTube and 9:16 vertical videos for Xiaohongshu, Douyin, and WeChat Channels. All instructions and default scripts are written in Chinese.",
+    "Depending on whether you supply a single-camera talking-head video (real person or digital avatar) or only a topic, the agent picks host mode or hostless motion-graphics mode. Instead of generic AI stock clips, it builds scenes from real news screenshots with highlighted text, real footage cutouts, and charts on a dark blue twill backdrop using 33 horizontal scenes, 29 vertical scenes, 20 vertical pro components, or custom hand-coded shots.",
+    "You receive a checked 720p draft first and a loudness-normalized 1080p MP4 once approved. The workflow pauses at seven checkpoints for your sign-off on topic, script, shot list, source assets, opening hooks, draft cut, and final mix, and you must supply your own font files and verify third-party clip citations."
+  ],
+  "capabilities": [
+    "Adapts automatically between talking-head presenter mode and hostless cutout mode across 16:9 and 9:16 layouts.",
+    "Searches, downloads, and extracts video clips into frame sequences for clean shot selection and background removal.",
+    "Captures ad-free news or report screenshots and calculates exact keyword bounding boxes for animated highlighting.",
+    "Aligns scenes to spoken words using edge-tts draft audio or faster-whisper transcription of your presenter video.",
+    "Runs pre-render checks on shot tables, generates three-frame-per-shot contact sheets, and measures camera motion.",
+    "Synthesizes subtle transition sound effects and mixes narration, clips, and music to -14 LUFS loudness."
+  ],
+  "useCases": [
+    "You have a single-camera talking-head video and want news screenshots, cutouts, and charts layered behind you.",
+    "You want to turn a complex business story into a 9:16 vertical explainer for Douyin or Xiaohongshu without editing software.",
+    "You run a Chinese tech or finance channel and need a 16:9 video backed by real source clips and highlighted filings.",
+    "You have a finished voiceover recording and want scenes timed automatically to every key phrase you speak."
+  ],
+  "howItWorks": [
+    "Helps you pick a topic, write a spoken-style Chinese script with source links, and plan each shot in a director table.",
+    "Gathers real footage, captures news pages, removes backgrounds around subjects, and extracts an accent color if needed.",
+    "Generates temporary voiceover audio or transcribes your presenter clip word by word so every cue attaches to spoken words.",
+    "Assembles the shot list from built-in scene kits or custom 2.5D web code and renders three opening hooks to choose from.",
+    "Runs automated shot-table and motion checks, builds contact sheets and a 720p review cut, then mixes and exports 1080p MP4."
+  ],
+  "requirements": [
+    "Python 3.10 or newer with edge-tts, numpy, opencv-python, and Pillow (plus optional faster-whisper, rembg, and onnxruntime)",
+    "Node.js 18 or newer with Playwright and Chromium for headless browser frame rendering and news screenshots",
+    "ffmpeg and yt-dlp installed on your system path for downloading clips, extracting frames, and mixing audio",
+    "Font files downloaded separately (Bebas Neue, Alimama ShuHeiTi, MiSans, Montserrat, Noto Sans SC) and linked in local settings"
+  ],
+  "examplePrompts": [
+    "Make a 1-minute Chinese explainer video about how much AI companies spend on compute.",
+    "Package my talking-head MP4 into a vertical 9:16 finance video for Xiaohongshu about gold prices.",
+    "Build a 16:9 explainer on why tech giants are building custom chips, starting with three hook options.",
+    "Create a hostless vertical finance video using real news screenshots and chart animations."
+  ],
+  "tags": ["explainer video", "finance", "vertical video", "xiaohongshu", "chinese"]
+}

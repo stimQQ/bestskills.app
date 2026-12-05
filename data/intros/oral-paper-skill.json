@@ -1,0 +1,41 @@
+{
+  "tagline": "Improves machine learning manuscripts and research framing using evidence-backed patterns from 883 conference abstracts.",
+  "overview": [
+    "Machine learning researchers and graduate students preparing conference papers or reflecting on research design can use this advisor to sharpen their claims, comparisons, and storytelling. Built around semantic extractions from 883 official ICLR, ICML, and NeurIPS paper abstracts, it supports two focused modes: comparing and revising your manuscript, or learning and practicing a specific research-writing technique.",
+    "Rather than suggesting vague prose polish, it applies seven structured practices: pinpointing the research tension, naming the exact contribution delta, matching claims to measured evidence, designing fair baselines, and keeping experimental conditions beside conclusions. Every recommendation separates what a cited abstract states, why the pattern helps, and what is proposed for your manuscript.",
+    "You receive up to three prioritized, high-impact improvements—such as revised paragraphs, figure plans, or decisive validation experiments—or a focused learning exercise tailored to your current draft. Its knowledge base covers abstract-level evidence rather than full-text papers, and it intentionally avoids acceptance predictions, superficial rewrites, or routine grammar and citation formatting."
+  ],
+  "capabilities": [
+    "Connect manuscript sections to relevant examples from 883 curated conference abstracts",
+    "Sharpen research tension and state exact contribution deltas without hollow claims",
+    "Align reported claims strictly with measured properties, proxies, and conditions",
+    "Design decisive comparison experiments tracking resource units and controlled variables",
+    "Deliver up to three prioritized revisions, figure plans, or focused learning exercises",
+    "Keep observed findings, inferences, and unverified plans clearly separated"
+  ],
+  "useCases": [
+    "You have a draft abstract and introduction for an ML paper and want to tighten your contribution framing against strong prior examples.",
+    "You need a fair comparison experiment plan that separates active parameters, latency, and token cost clearly.",
+    "You want to practice writing clearer scientific claims using one sourced conference example and a short exercise on your own paragraph."
+  ],
+  "howItWorks": [
+    "Identifies your paper's stage, contribution archetype (theory, empirical, systems, resource, method, or position), and whether you want revision or guided learning.",
+    "Selects relevant abstract-backed practices and exemplar papers matching your problem and resource constraints.",
+    "Maps up to three high-impact gaps in your draft to specific source practices, proposed edits or experiments, and explicit scope limits.",
+    "Delivers revised text, figure plans, or a targeted practice exercise while keeping source facts and draft proposals strictly distinct."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Compare my paper's introduction against relevant ICLR or NeurIPS examples and suggest the top three framing improvements.",
+    "Help me rewrite this abstract so my contribution delta and experimental conditions are stated clearly without overclaiming.",
+    "Design a clean comparison experiment and figure plan to isolate whether our gains come from the new mechanism or extra compute.",
+    "Teach me how exemplary conference papers frame an empirical tension, then give me a short exercise on my own paragraph."
+  ],
+  "tags": [
+    "academic-writing",
+    "machine-learning",
+    "research",
+    "paper-review",
+    "mentoring"
+  ]
+}

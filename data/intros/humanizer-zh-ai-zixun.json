@@ -1,0 +1,35 @@
+{
+  "tagline": "Rewrites stiff, translated-sounding Chinese drafts into natural prose written like a native Chinese author.",
+  "overview": [
+    "Humanizer ZH is an editorial pass for writers, editors, and product teams working on Chinese blog posts, essays, newsletters, nonfiction chapters, and long-form commentary. It takes drafts that read like they were pieced together by a language model or translated word-for-word from English and reshapes them into idiomatic Chinese prose while preserving the original facts and viewpoint.",
+    "Rather than applying vague polish, the skill targets specific mechanical habits: translated sentence templates, empty buzzwords, repetitive three-part parallels, excessive connectors like first-second-last, missing sentence subjects, dense colons, and overused long em dashes. It also enforces consistent Chinese-English spacing, quotation marks, date formats, and calibrated claims, and can load optional style profiles modeled after eight well-known Chinese authors when asked.",
+    "You get the rewritten Chinese text directly, with optional explanations of the top three to six issues fixed or side-by-side light-edit and full-rewrite versions when you want to keep more original phrasing. It respects project-specific style guides and sample writing if present, keeps technical or factual documents restrained rather than chatty, and performs a final check for flow and consistent punctuation."
+  ],
+  "capabilities": [
+    "Removes English-style translation phrasing and splits stiff, over-nested Chinese clauses into natural sentences.",
+    "Replaces empty hype terms and grand closing clichés with concrete actions, causes, costs, or outcomes.",
+    "Breaks up robotic listicles, repetitive parallel sentences, and overused transition markers into varied rhythm.",
+    "Standardizes Chinese quotation marks, removes unnecessary em dashes and colons, and formats dates and English terms cleanly.",
+    "Follows existing project style rules and can optionally adopt one of eight Chinese writer voice profiles."
+  ],
+  "useCases": [
+    "Your Chinese product essay sounds like a translated English press release full of words like empower and reshape.",
+    "A long-form newsletter draft repeats the same three-part sentence pattern in every paragraph and ends with a hollow slogan.",
+    "You want a Chinese draft edited lightly for punctuation and spacing while keeping your original sentence structure intact.",
+    "You are writing a Chinese opinion column and want to try rewriting it in a punchier, conversational author voice."
+  ],
+  "howItWorks": [
+    "Checks the document type, existing project style guidelines, and the main argument thread from opening to ending.",
+    "Scans for translationese, hollow buzzwords, formulaic rhythm, missing subjects, and inconsistent punctuation or terminology.",
+    "Chooses light polishing or deep restructuring while keeping every original fact, nuance, and evidence boundary intact.",
+    "Optionally loads a requested Chinese author voice profile if you ask for a specific tone, then checks flow by reading rhythm."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Rewrite this Chinese blog post so it sounds like a native Chinese writer instead of translated AI prose.",
+    "Do a light edit on this Chinese product analysis to fix punctuation, English spacing, and stiff transitions without changing my structure.",
+    "Point out the top five AI-sounding patterns in this Chinese draft and show a rewritten version.",
+    "Polish this Chinese essay and rewrite it in a sharper, book-like column tone."
+  ],
+  "tags": ["chinese", "editing", "rewriting", "writing", "style"]
+}

@@ -1,0 +1,41 @@
+{
+  "tagline": "Explains complex topics as picture-first HTML pages packed with custom inline SVG diagrams and concise captions, then opens them in your browser.",
+  "overview": [
+    "Whatis is made for anyone—students, developers, or curious readers—who learns faster from clear diagrams than from walls of text. Triggered when you ask what something is or how it works, it turns a concept into a clean, print-magazine-style visual explainer page where someone reading only the diagrams and captions still gets the full story.",
+    "Instead of squeezing text into rigid templates, the agent gathers real context first so every box and arrow is backed by evidence, then draws custom SVG (a vector image format) diagrams suited to the topic—such as flowcharts, sequence diagrams, block diagrams, timelines, or treemaps. Each graphic uses a two-layer hierarchy with a bold main path and quieter supporting annotations on a warm paper-toned layout.",
+    "It writes a single self-contained HTML file with no external dependencies to a temporary folder and opens it automatically in your browser. Explanations match your language while keeping API names, CLI commands, and exact error strings in English. Because it relies on a local temp folder and the shell open command, it assumes a desktop environment where a browser can launch local files."
+  ],
+  "capabilities": [
+    "Research or inspect available context first so every node and arrow in a diagram reflects verified facts.",
+    "Draw responsive, custom inline SVG diagrams—from flowcharts and sequence diagrams to timelines and treemaps—rather than relying on plain tables.",
+    "Structure each graphic into a clear main visual path paired with smaller, quieter detail annotations.",
+    "Generate a self-contained HTML page with warm paper styling, minimal prose, and no external scripts or stylesheets.",
+    "Write explanations in your language while preserving technical terms, commands, and exact error strings in English."
+  ],
+  "useCases": [
+    "You are onboarding to an unfamiliar codebase and want a visual architecture and request-flow page instead of reading ten files.",
+    "You want a beginner-friendly visual explanation of how TLS handshakes or Git rebasing work under the hood.",
+    "You are studying a system concept in Chinese or Korean and want diagrams explained in your language with exact English CLI commands intact."
+  ],
+  "howItWorks": [
+    "Gather enough context from your workspace or topic background so every diagram element is factual rather than invented.",
+    "Choose the clearest diagram shapes for the concept—such as flowcharts, swimlanes, state machines, or before-and-after comparisons—one point per diagram.",
+    "Author a self-contained HTML file with inline CSS and responsive SVG graphics in a warm print-inspired palette and wide reading column.",
+    "Save the HTML page to a temporary folder and launch it directly in your browser using the shell open command."
+  ],
+  "requirements": [
+    "A desktop environment with a web browser and a working shell open command to display the generated local HTML file"
+  ],
+  "examplePrompts": [
+    "Explain how DNS resolution works as a picture-first HTML page for someone new to networking.",
+    "Show me how authentication middleware flows through this Express codebase using visual diagrams.",
+    "Break down how Git rebase differs from Git merge with side-by-side diagrams."
+  ],
+  "tags": [
+    "diagrams",
+    "svg",
+    "explainer",
+    "learning",
+    "html"
+  ]
+}

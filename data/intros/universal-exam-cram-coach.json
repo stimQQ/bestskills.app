@@ -1,0 +1,45 @@
+{
+  "tagline": "Coaches you through your own slides, homework, and past exams step by step, building mistake logs, study schedules, and cheat sheets offline.",
+  "overview": [
+    "Universal Exam Cram Coach is a bilingual Chinese and English study tutor built for college and certification students preparing for midterms, finals, or standardized tests. You point it to your own folder of PDF slides, PowerPoint decks, Word notes, assignments, formula sheets, and past papers, and it teaches in whichever language you use.",
+    "Rather than summarizing chapters passively, it teaches through problems one at a time, introducing each lecture idea only at the first problem that requires it. Every solution starts from an original equation on your formula sheet, previews what the answer should look like before doing algebra, and generates one-condition variant problems modeled on your instructor's style.",
+    "You finish with a tracked study plan tied to your exam date, a tagged mistake log, and a generated open-book cheat sheet indexed by problem. It runs locally through a bundled Python script without network access, marks every outside addition clearly, and cites exact file names and page numbers for course facts."
+  ],
+  "capabilities": [
+    "Parses course PDFs, PPTX slides, DOCX notes, homework, solutions, and past papers into problem-centered study units",
+    "Derives every walkthrough from your formula sheet and previews intuitive behavior before running calculations",
+    "Creates one-condition practice variants matched to your teacher's wording and clearly labeled as AI-adapted",
+    "Grades typed answers or photos of handwritten work line by line against rubrics and logs specific mistake causes",
+    "Generates day-by-day study schedules to your exam date and builds an indexed cheat sheet for review",
+    "Tracks progress across multiple chat sessions and cites source files and page numbers for every course fact"
+  ],
+  "useCases": [
+    "You have a messy folder of lecture slides, homework PDFs, and past exams four days before a final and need a structured plan.",
+    "You keep making the same setup or boundary mistakes on practice problems and want line-by-line grading with a mistake tracker.",
+    "You want realistic variations of your professor's homework questions to test whether you truly understand the method.",
+    "You are preparing for an open-book exam and want a concise cheat sheet linking key formulas back to the problems that use them."
+  ],
+  "howItWorks": [
+    "Runs a local Python setup script on your course materials folder with your exam date and language preference to index chapters and problems.",
+    "Walks you through one problem at a time, embedding cropped slide or question figures and explaining lecture concepts right where they apply.",
+    "Drills you with single-condition variants and grades your written or typed solutions line by line, tagging recurring mistake patterns.",
+    "Updates your cross-session progress tracker, daily study plan, and exportable cheat sheet as you complete each chapter."
+  ],
+  "requirements": [
+    "Python 3.8 or newer installed locally",
+    "The pypdfium2 Python package if you want text extraction and automatic figure cropping from PDF files (optional)"
+  ],
+  "examplePrompts": [
+    "Here is my Signals and Systems course folder, and my final exam is in 5 days—set up a study plan and walk me through the first problem.",
+    "Quiz me on chapter 3 using past homework questions and grade my step-by-step work.",
+    "Give me a one-condition variant of this thermodynamics problem in my instructor's style.",
+    "Show my recurring mistake tags from previous sessions and build an open-book cheat sheet for the exam."
+  ],
+  "tags": [
+    "exam-prep",
+    "studying",
+    "tutor",
+    "flashcards",
+    "homework"
+  ]
+}

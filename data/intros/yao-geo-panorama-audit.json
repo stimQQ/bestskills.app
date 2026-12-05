@@ -1,0 +1,45 @@
+{
+  "tagline": "Audits your brand website and public sources to map Generative Engine Optimization gaps and action priorities.",
+  "overview": [
+    "Yao GEO Panorama Audit is a Chinese-language diagnostic skill built for brand leads, growth teams, and Generative Engine Optimization (GEO) consultants starting a project, running a quarterly review, or assessing readiness before ad spend. It evaluates how well AI answer engines can understand, verify, and cite a brand based on its public web presence.",
+    "Instead of guessing from one landing page or equating SEO traffic with AI visibility, the skill crawls your official website sections—including product, pricing, case studies, documentation, help center, and sitemaps—builds a unified brand entity profile, and cross-checks factual claims against media reports, encyclopedias, industry studies, and community posts. It scores 12 diagnostic domains across eight GEO quality criteria, maps nine types of buyer questions, and flags unverified claims rather than inventing evidence.",
+    "The audit outputs a structured Simplified Chinese report with on-site fixes and off-site authority recommendations across four synchronized formats: Word (.docx), PDF rendered from HTML, HTML with a sticky navigation bar, and Markdown. Keep its scope in mind: it is built for full brand baselines rather than single-page audits, article writing, answer-engine rank tracking, or attribution dashboards."
+  ],
+  "capabilities": [
+    "Crawls official site entry points from home and pricing pages to docs, case studies, and sitemaps.",
+    "Builds a unified brand entity profile covering aliases, product lines, pricing, channels, and boundaries.",
+    "Cross-checks website claims against secondary public sources and marks unconfirmed statements clearly.",
+    "Maps nine buyer-intent question categories—such as comparisons, pricing, risks, and tutorials—against existing pages.",
+    "Scores eight GEO quality dimensions plus completeness across 12 diagnostic domains.",
+    "Delivers synchronized Word, PDF, sticky-menu HTML, and Markdown reports splitting on-site and off-site P0/P1 actions."
+  ],
+  "useCases": [
+    "You are launching a GEO initiative for a B2B software brand and need a baseline audit before creating new content.",
+    "Your marketing team wants a quarterly review showing where competitors hold stronger third-party citations and product proof.",
+    "You are preparing a major product campaign and want to verify whether your pricing, FAQ, and case-study pages are clear enough for AI citation.",
+    "You need an executive-ready diagnostic package in Word, PDF, and HTML to align content, PR, and technical teams."
+  ],
+  "howItWorks": [
+    "You provide your brand name, official URL, product lines, target audience, known competitors, and any optional analytics or sales materials.",
+    "The agent crawls your official website pages and gathers external public references to verify entities, features, pricing, and customer proof.",
+    "It evaluates technical crawlability, structured data, question coverage, and eight GEO quality dimensions across 12 domains.",
+    "It compiles a prioritized on-site and off-site opportunity map and formats the final report across Markdown, HTML, PDF, and Word."
+  ],
+  "requirements": [
+    "Web browsing or search tools in your agent environment to crawl the official site and cross-check public external sources",
+    "Document conversion tools (such as Python, HTML-to-PDF rendering, and Word export utilities) to build the synchronized four-format report package"
+  ],
+  "examplePrompts": [
+    "Run a full GEO panorama audit for our SaaS brand website before our Q3 campaign launch.",
+    "Compare our official product and pricing pages against our top three competitors and map our on-site and off-site GEO gaps.",
+    "Audit our company's public citations, structured data, and buyer-question coverage and deliver Word, PDF, HTML, and Markdown reports.",
+    "Build a baseline GEO diagnostic for our brand using our website, help center, and attached sales deck."
+  ],
+  "tags": [
+    "geo",
+    "seo",
+    "audit",
+    "chinese",
+    "marketing"
+  ]
+}

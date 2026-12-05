@@ -1,0 +1,37 @@
+{
+  "tagline": "Transforms brief ideas or editing requests into structured, model-tuned prompts for Alibaba Qwen-Image-2.1 generation and editing.",
+  "overview": [
+    "Qwen Image 2 1 Prompter is designed for designers, illustrators, and developers using Alibaba's Qwen-Image-2.1 diffusion model (also known as Tongyi or Wanx image generation). Whether you start from a short Chinese request or a rough English idea, it turns vague instructions into detailed prompts built specifically around how Qwen-Image-2.1 handles typography, layout, lighting, and multi-image compositing.",
+    "The skill automatically splits tasks into two distinct rule sets. For text-to-image requests, it writes one rich English descriptive paragraph of roughly 400 to 500 words without hype buzzwords like 8K or masterpiece, maps scene positions carefully, keeps quoted on-image text in its original script, and separates the aspect ratio cleanly. For image editing or compositing, it inspects input images when vision is available, locks untargeted details against unintended repainting, tags multiple inputs cleanly, and follows your instruction language.",
+    "In everyday chat, it gives you a concise design breakdown covering the concept, aspect ratio, lighting, and materials, followed by a clean prompt block ready to copy into DashScope, WebUI, or ComfyUI, plus two or three tweak ideas. If you are automating a workflow or script, you can ask for strict single-line JSON output with no extra explanations."
+  ],
+  "capabilities": [
+    "Rewrites short prompts into structured 400 to 500 word English scene descriptions tuned for Qwen-Image-2.1.",
+    "Preserves rendered in-image text inside double quotes in its original Chinese or English script.",
+    "Separates aspect ratio parameters from descriptive prose so dimensions never leak into the image prompt.",
+    "Handles single-image edits and multi-image compositing using explicit image tags while protecting unchanged areas.",
+    "Switches between copy-ready interactive output and strict single-line JSON for automated API pipelines."
+  ],
+  "useCases": [
+    "You have a short Chinese poster idea with custom headline text and want a detailed Qwen-Image-2.1 prompt that renders typography cleanly.",
+    "You want to swap a product background or combine two reference photos without altering the subject's face or clothing.",
+    "You are tired of generic AI quality buzzwords hurting composition and want concrete spatial layout and lighting descriptions.",
+    "You are building a script against the DashScope API and need strict single-line JSON prompt payloads."
+  ],
+  "howItWorks": [
+    "Detects whether your request is creating a new image from text or editing and combining existing reference images.",
+    "Loads the matching Qwen-Image-2.1 formatting rules, and inspects attached images with vision tools when editing.",
+    "Drafts the scene description with spatial anchors, materials, and lighting while separating aspect ratio fields and stripping hype tags.",
+    "Delivers either a three-part interactive response with a copyable prompt block or a single-line JSON payload for pipelines."
+  ],
+  "requirements": [
+    "Access to Qwen-Image-2.1 through Alibaba Cloud DashScope, Tongyi/Wanx, WebUI, or ComfyUI to run the generated prompts"
+  ],
+  "examplePrompts": [
+    "Optimize this rough idea into a Qwen-Image-2.1 prompt for a minimalist coffee poster with Chinese text.",
+    "Write a Qwen editing prompt to place the jacket from image one onto the model in image two without changing the background.",
+    "Rewrite this Tongyi Wanx prompt in strict single-line JSON API format with a 3:2 aspect ratio.",
+    "Help me restyle this product photo with warm afternoon window lighting while keeping the label text untouched."
+  ],
+  "tags": ["image generation", "prompting", "qwen", "image editing", "alibaba"]
+}

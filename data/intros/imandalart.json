@@ -1,0 +1,44 @@
+{
+  "tagline": "Compresses any note, article, or weekly plan into a compact 3x3 Chinese pure-text Mandala index card.",
+  "overview": [
+    "Imandalart turns articles, study notes, JSON data, or weekly plans into strict iMandalArt 2.2 pure-text 3x3 index cards in Chinese. Built for thinkers and note-takers who use tools like TheBrain, Cerebro, Discord, or plain clipboards, it distills sprawling material into a square visual grid that stays readable without tables, borders, or HTML.",
+    "Rather than outputting a loose summary, the skill enforces an exact 11-line layout with hard line breaks and full-width Chinese spaces between columns. A five-character core insight sits inside a marked center axis surrounded by eight non-overlapping angles labeled A through H—each carrying a four-character index title and two crisp five-character plain-language lines. It also supports spatial weekly-plan, spiral, and compass-gate layouts.",
+    "Every card passes an orthogonality and formatting check before delivery so no two surrounding cells answer the same question or repeat synonyms. While plain hard-line text is the default, the skill includes a legacy Python script if you explicitly request bordered text, boxed previews, or HTML cards for older workflows."
+  ],
+  "capabilities": [
+    "Distill articles, notes, or files into a strict 11-line, nine-cell Chinese Mandala card",
+    "Enforce orthogonal eight-angle breakdowns so surrounding cells cover distinct questions without overlap",
+    "Format titles with circled labels A through H and concise five-Han-character plain-language lines",
+    "Support spiral, Chinese-city compass, and eight-domain weekly-plan spatial layouts",
+    "Output raw hard-line text for TheBrain and clipboards or fenced text blocks for AI chats",
+    "Optionally render legacy bordered or HTML previews using the included Python script"
+  ],
+  "useCases": [
+    "You want to summarize a dense book chapter into a single square Chinese index card you can paste straight into TheBrain.",
+    "You are mapping out your weekly priorities across health, work, finance, family, community, inner life, learning, and leisure.",
+    "You need an eight-angle concept grid arranged in spiral or compass order rather than top-to-bottom reading order.",
+    "You have rough notes full of English acronyms and want them compressed into clean, modern five-character Chinese phrases."
+  ],
+  "howItWorks": [
+    "Reads your source text, file, or weekly plan and identifies the core idea to compress into a five-character center line.",
+    "Splits the topic into eight non-overlapping angles and runs an orthogonality check to eliminate duplicate ideas.",
+    "Formats each surrounding cell as a circled-letter four-character title followed by two five-character plain-Chinese lines, separated by full-width spaces.",
+    "Validates the exact 11-line structure, blank separator rows, and center axis markers, wrapping in a text block for chat or raw text for clipboards."
+  ],
+  "requirements": [
+    "Optional Python 3 only if you explicitly request legacy bordered or HTML card rendering via the included script"
+  ],
+  "examplePrompts": [
+    "Turn this article into a standard iMandalArt 2.2 pure-text 3x3 card for pasting into TheBrain.",
+    "Create a weekly plan iMandalArt card in Chinese covering my eight life domains for this week.",
+    "Convert these meeting notes into an iMandalArt card using the spiral spatial ordering.",
+    "Compress my podcast transcript into a compass-ordered 3x3 index card with raw hard-line text and no code fence."
+  ],
+  "tags": [
+    "mandala-chart",
+    "note-taking",
+    "chinese",
+    "knowledge-management",
+    "summarization"
+  ]
+}

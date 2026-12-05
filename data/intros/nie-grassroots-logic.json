@@ -1,0 +1,42 @@
+{
+  "tagline": "Applies economist Nie Huihua's grassroots governance frameworks to analyze local Chinese politics and guide personal life decisions.",
+  "overview": [
+    "Nie Grassroots Logic turns economist Nie Huihua's book on how local government works in China into a structured analytical toolkit for students, researchers, civil service applicants, investors, and founders. Written in Chinese, it draws on organizational economics, political economy, and field research to explain how power, incentives, and accountability actually operate from central ministries down to counties, townships, and villages.",
+    "Rather than giving generic commentary, the skill routes each question through a three-layer map covering national institutional setups, official power boundaries, and local governance pressures. It uses named frameworks from the book—such as matrix vs. territorial authority, resource allocation by administrative rank, the three pressures on county party secretaries, the land-finance loop, and government-business quadrants—to trace clear cause-and-effect chains.",
+    "Beyond explaining local news or policy bottlenecks, it connects those institutional mechanics to five practical personal choices: picking a city for university, selecting a civil service post, evaluating property or regional investment risk, choosing where to retire, and navigating local government relationships when starting a business. It explicitly relies on the book's frameworks and flags when current regulations should be verified against newer official rules."
+  ],
+  "capabilities": [
+    "Maps questions across three layers: national institutional background, official power structures, and county or township governance.",
+    "Explains authority disputes using named frameworks including dual equilibrium, matrix-versus-territorial rule, and principal-agent dynamics.",
+    "Breaks down county-level incentives around stability maintenance, investment attraction, local debt, and performance metrics.",
+    "Evaluates regional business environments and government-enterprise relationships across four strategic quadrants.",
+    "Guides five life decisions covering college city selection, civil service posts, property investment, retirement, and startups.",
+    "Assesses village-level governance fit, administrative rezoning impacts on households, and bottom-up project approval paths."
+  ],
+  "useCases": [
+    "You are preparing for the Chinese civil service exam and want to compare the real authority and workload of different county or municipal posts.",
+    "You are deciding whether to buy property or open a factory in a specific Chinese city and want to assess local debt and business climate risks.",
+    "Your home county is being rezoned into an urban district and you want to understand how housing, schools, and local opportunities may shift.",
+    "You are reading local policy news about formalism or investment drives and want a clear political-economy explanation of why officials act that way."
+  ],
+  "howItWorks": [
+    "Classifies your question by whether you need an institutional explanation or a personal decision, and identifies the relevant government tier.",
+    "Selects the matching reference guides from fourteen topic files covering governance frameworks, rezoning, projects, and life scenarios.",
+    "Applies the book's named causal frameworks to trace who holds authority, what incentives drive behavior, and where power and responsibility diverge.",
+    "Delivers a structured analysis with practical judgment options and flags any institutional details that require checking against current official documents."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Analyze how county-level land finance and local debt affect the risk of buying an apartment in a third-tier Chinese city.",
+    "Compare these two civil service positions using the three-factor framework for official authority and career ceilings.",
+    "Why do grassroots officials often struggle with formalism and overlapping inspections from higher departments?",
+    "Our county is planning to merge into the city as a new urban district—how might that affect local schools, housing, and businesses?"
+  ],
+  "tags": [
+    "political economy",
+    "china governance",
+    "decision making",
+    "public policy",
+    "chinese"
+  ]
+}

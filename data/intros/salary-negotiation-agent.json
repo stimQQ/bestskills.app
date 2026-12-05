@@ -1,0 +1,44 @@
+{
+  "tagline": "Guides tech job candidates through salary negotiation with market ranges, tailored scripts, HR role-play practice, and offer evaluation.",
+  "overview": [
+    "Salary Negotiation Agent is a Chinese-language career coaching skill built for internet and technology professionals who have received a job offer and want to negotiate better compensation. It covers both campus recruits and experienced hires across roles like engineering, product management, and design, with salary reference data tailored to major Chinese tech firms such as ByteDance, Tencent, Alibaba, Pinduoduo, and Meituan.",
+    "Rather than giving generic tips, the skill walks you through a structured five-stage workflow: gathering your background and competing offers, building a leverage and pay-band strategy, practicing against five high-pressure HR scenarios through role-play, evaluating the final package, and planning post-offer follow-up. It pairs a 2026 compensation reference sheet and a Python calculator script with concrete scripts for counter-questioning, STAR value statements, and signing bonus or equity trade-offs.",
+    "Every response tags your current negotiation stage, highlights the core strategy used, lists two or three concrete next actions, and flags potential risks such as accepting below your target and lowering your baseline for future job switches. The skill also enforces strict ethical boundaries and refuses to help fabricate experience, invent fake offers, violate non-compete terms, or threaten recruiters."
+  ],
+  "capabilities": [
+    "Collect candidate experience, level, skills, and competing offers through natural conversation",
+    "Estimate target base and total package ranges using 2026 tech company data and a Python calculator",
+    "Generate leverage analysis and recommended opening figures 10% to 15% above your target ceiling",
+    "Provide ready-to-use Chinese scripts for counter-questioning, STAR pitches, and signing bonuses",
+    "Simulate five tough HR pushback scenarios with critiques and safer counter-responses",
+    "Evaluate final offers by comparing market benchmarks, platform growth, and long-term pay impact"
+  ],
+  "useCases": [
+    "You just received a verbal offer from a major tech company and want to know a realistic opening number before HR asks your expectations.",
+    "HR claims your offer is already at the top of the salary band, and you want to practice negotiating signing bonuses or faster stock vesting.",
+    "You have two competing offers with different base salaries and equity structures and need help weighing long-term career impact before signing."
+  ],
+  "howItWorks": [
+    "The agent asks up to three focused questions at a time to learn your target company, role, years of experience, education, and any competing offers.",
+    "It checks the bundled 2026 tech salary reference data and optionally runs a Python calculator script to estimate pay bands and your negotiation leverage.",
+    "You receive a tailored strategy with STAR project framing, alternative compensation angles, and word-for-word scripts for your specific HR conversation.",
+    "When you want practice, the agent role-plays as HR across five pressure scenarios, critiques your reply, and suggests stronger responses.",
+    "Once numbers are final, it scores the offer against market data and long-term compensation impact to help you accept, push once more, or walk away."
+  ],
+  "requirements": [
+    "Python 3 if you want the agent to run the included salary-range calculator script"
+  ],
+  "examplePrompts": [
+    "I just got an offer from Pinduoduo for a senior designer role and need help planning my salary negotiation.",
+    "Calculate a realistic base and total package range for 7 years of experience with a competing Google China offer.",
+    "Role-play as HR telling me the budget is capped and critique how I respond.",
+    "HR offered 71k base, which is near the bottom of my range—should I accept, negotiate once more, or decline?"
+  ],
+  "tags": [
+    "salary",
+    "negotiation",
+    "career",
+    "offers",
+    "chinese"
+  ]
+}

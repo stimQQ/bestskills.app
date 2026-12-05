@@ -1,0 +1,40 @@
+{
+  "tagline": "Generates, filters, and scores platform-tailored headlines and cover captions for WeChat, X, LinkedIn, and Xiaohongshu from any finished article.",
+  "overview": [
+    "Jayce Snail is a Chinese-first headline and cover-caption strategist built for writers, newsletter authors, and social media editors who have finished a long-form article and need stronger packaging before publishing. It tailors titles and cover lines across five targets: WeChat Official Accounts, X Articles (Chinese), X Articles (English), LinkedIn, and Xiaohongshu.",
+    "Rather than summarizing your draft, it treats a headline as an entry ticket and runs a structured six-stage workflow. It extracts your article's core argument, audience pain points, and emotional peak, then pairs nine viral headline patterns (numbers, contrast, hot keywords, counterintuitive questions, dialogue, curiosity gaps, idioms, movie lines, and top comments) with philosophical framing lenses (such as Foucault, Byung-Chul Han, Nietzsche, and Lacan) and psychological triggers. Each English or LinkedIn title is composed natively rather than translated word-for-word.",
+    "For every chosen platform, it produces 10 to 15 candidates sized to avoid mobile truncation, narrows them to five via six pass/fail tests, ranks them on a weighted five-dimension scorecard, and highlights one top recommendation with complementary cover text. If you do not specify platforms, it defaults to WeChat Official Accounts and Chinese X."
+  ],
+  "capabilities": [
+    "Extracts core thesis, reader persona, emotional tone, and key conflicts from any Chinese or English long-form draft.",
+    "Combines nine viral headline templates with philosophical framing concepts and six psychological triggers.",
+    "Enforces platform-specific character or word budgets, emoji limits, and tone rules for WeChat, X, LinkedIn, and Xiaohongshu.",
+    "Generates 10 to 15 candidates per platform and filters them down to a top five through six pass/fail checks.",
+    "Scores finalists across click appeal, emotional accuracy, identity fit, platform fit, and headline-caption synergy."
+  ],
+  "useCases": [
+    "You finished a long Chinese essay for WeChat Official Accounts and need punchy 15-to-22-character titles plus separate cover captions.",
+    "You want to cross-post one article to Xiaohongshu, Chinese X, and LinkedIn without using the exact same clickbait style everywhere.",
+    "You want your headline candidates scored transparently against truncation rules and emotional accuracy before picking a winner."
+  ],
+  "howItWorks": [
+    "You paste your completed article (in Chinese or English) and name your target platforms, or let it default to WeChat and Chinese X.",
+    "The agent reads the full piece internally to map its main argument, reader identity, emotional trigger, and contrast points.",
+    "It generates 10 to 15 headline-plus-cover pairs per platform using viral templates and philosophical lenses calibrated to each platform's length rules.",
+    "It filters to five finalists, runs a weighted 10-point scorecard, checks for truncation or clickbait mismatch, and highlights the best option per platform."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Generate WeChat Official Account and Xiaohongshu headlines plus cover captions for this finished article.",
+    "Give me 20 headline candidates per platform for this essay, targeting Chinese X and English X.",
+    "Write warm, hopeful headlines—no anger or anxiety framing—for this career reflection across WeChat and LinkedIn.",
+    "Score and pick the best headline and cover text combination for this draft before I publish on Xiaohongshu."
+  ],
+  "tags": [
+    "headlines",
+    "copywriting",
+    "wechat",
+    "xiaohongshu",
+    "chinese"
+  ]
+}

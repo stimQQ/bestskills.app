@@ -1,0 +1,43 @@
+{
+  "tagline": "Analyzes Chinese WeChat Official Account articles to craft, score, and select evidence-backed titles across five reader angles.",
+  "overview": [
+    "Built for Chinese writers, editors, and WeChat Official Account (Gongzhonghao) operators, this skill diagnoses finished drafts and creates titles grounded in what the article actually proves. It works across tutorials, industry analyses, personal reflections, and historical post-mortems, matching each account's natural voice instead of forcing generic viral templates or surface-level wording swaps.",
+    "Rather than spinning out minor word variations, it reads the full manuscript first to extract the target reader's problem, core conclusion, strongest factual evidence, deliverables, and key entities. It then builds genuinely distinct title groups—steady/accurate, conversational click-oriented, authoritative, data-keyword-backed, and evergreen—scores the top five from 1 to 5 across five criteria, and flags clickbait, jargon overload, or unsupported claims.",
+    "You receive a concise article diagnosis, grouped title candidates, a top-five scorecard, one primary recommendation with two backups, and risk notes. It refuses to invent numbers, add unverified superlatives like 'first' or 'best', claim historical keywords trigger recommendation pools, or guess live WeChat search trends without historical data you supply."
+  ],
+  "capabilities": [
+    "Diagnose a WeChat article's audience, core takeaway, factual evidence, and key technical entities.",
+    "Generate distinct title sets across steady, conversational, authoritative, keyword-driven, and evergreen styles.",
+    "Score the top five title options from 1 to 5 on appeal, accuracy, fit, uniqueness, and longevity.",
+    "Recommend one primary title and two backups with clear reasons and reader scenarios.",
+    "Flag unsupported claims, buzzword stuffing, excessive punctuation, and time-sensitive risks.",
+    "Review past article titles alongside reading metrics without confusing topic timing for title quality."
+  ],
+  "useCases": [
+    "You finished a Chinese technical or tutorial post for WeChat and want several non-clickbait title angles.",
+    "Your last few WeChat Official Account articles underperformed and you want to separate title issues from topic timing.",
+    "You have a complex industry analysis in Word or PDF and need a punchy title that keeps key entities visible before truncation.",
+    "You want a structured scoring comparison to pick between a safe informative title and a curiosity-driven one."
+  ],
+  "howItWorks": [
+    "Reads your complete Chinese draft (including extracted Word or PDF text when provided).",
+    "Profiles the content type, target reader problem, main conclusion, strongest evidence, and deliverables.",
+    "Generates structurally different title candidates grouped by reader motivation and click intent.",
+    "Scores the top five candidates across five dimensions and checks for exaggeration or missing facts.",
+    "Delivers one recommended main title, two backups, usage rationale, and risk notes."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Read this Chinese WeChat article draft and generate 15 title options with a top-five scorecard.",
+    "Compare these three WeChat Official Account titles and tell me which fits our tutorial audience best.",
+    "Review my past ten WeChat post titles and reading numbers to see which phrasing patterns actually worked.",
+    "Give me a primary title and two backups for this article without adding hype or unverified claims."
+  ],
+  "tags": [
+    "wechat",
+    "headlines",
+    "copywriting",
+    "chinese",
+    "content-strategy"
+  ]
+}

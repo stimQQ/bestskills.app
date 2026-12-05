@@ -1,0 +1,45 @@
+{
+  "tagline": "Turns personal anecdotes into coherent single-page diary comics for your recurring character, with locked dialogue, page pacing, and visual QA.",
+  "overview": [
+    "Recurring Character Diary Comic helps comic creators extend an established original or authorized character series by turning everyday anecdotes, conversations, or dreams into complete single-page comics. It treats the whole page as one unified composition—panel rhythm, scale, props, palette, and negative space—rather than stitching together isolated panel cards, and refuses unauthorized copyrighted characters or living-artist imitation.",
+    "To prevent continuity errors and garbled speech bubbles, the skill locks character invariants, story beats, exact dialogue spelling, and physical evidence (such as proving who is reading a screen or holding a prop) before any artwork is generated. It compares three structurally different page layouts at working size and 25% thumbnail scale before choosing one.",
+    "Every rendered page undergoes two-axis inspection at full resolution and 25% scale for both contract accuracy and editorial layout, with bounded local edits preferred for isolated fixes. If model-rendered dialogue fails after bounded attempts, it falls back to generating an unlettered full-canvas page and adding deterministic speech bubbles via a bundled Python script."
+  ],
+  "capabilities": [
+    "Normalizes recurring character profiles into fixed identity invariants, episode variables, and forbidden drift",
+    "Breaks anecdotes into four to eight story beats with locked dialogue, speaker tags, and reading order",
+    "Compares three structurally distinct page skeletons at full size and 25% scale before drawing",
+    "Generates complete page-native comics or repairs isolated defects with bounded local edits",
+    "Falls back to unlettered whole-page art plus deterministic Python speech-bubble lettering when text fails",
+    "Audits finished pages at original resolution for anatomy, prop continuity, directional gaze, and layout rhythm"
+  ],
+  "useCases": [
+    "You have an established comic mascot and want to turn yesterday's funny coffee-shop encounter into a four-to-six-beat diary page.",
+    "An AI-generated comic page nailed the art but misspelled two speech bubbles, and you want clean deterministic lettering without breaking the layout.",
+    "You need a strict continuity audit on an existing episode to catch flipped props, missing character marks, or unclear reading order."
+  ],
+  "howItWorks": [
+    "The agent verifies your rights to the character and normalizes its reference sheet into fixed traits and episode variables.",
+    "It shapes your anecdote into four to eight beats, locks every dialogue string and physical prop relation, and compares three distinct page skeletons.",
+    "Using your connected image-generation tool, it generates one complete page-native comic (or an unlettered page lettered deterministically with compose_panels.py).",
+    "It inspects the final image at full resolution and 25% scale for both visual continuity and editorial layout before marking it ready or applying a bounded repair."
+  ],
+  "requirements": [
+    "An existing authorized character profile or reference sheet for your recurring character",
+    "An image-generation and editing tool (or paired image skill) capable of full-page output and pixel inspection",
+    "Python to run the bundled compose_panels.py script if deterministic speech-bubble lettering is needed"
+  ],
+  "examplePrompts": [
+    "Turn this dream I had last night into a single-page diary comic starring my authorized cat character.",
+    "Audit this finished comic page against my character profile for continuity errors, prop flips, or unreadable bubbles.",
+    "Repair only the misspelled speech bubble in panel three without altering the rest of the comic page.",
+    "Propose three structurally different page layouts for this five-beat conversation before we generate art."
+  ],
+  "tags": [
+    "comics",
+    "diary-comic",
+    "storyboarding",
+    "character-continuity",
+    "visual-qa"
+  ]
+}

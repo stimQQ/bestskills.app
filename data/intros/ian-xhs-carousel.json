@@ -1,0 +1,47 @@
+{
+  "tagline": "Turns articles, notes, or case studies into 1080x1440 Xiaohongshu carousel PNGs using a clean zinc-gray and orange software UI style.",
+  "overview": [
+    "Ian XHS Carousel turns an article, project breakdown, or rough set of notes into a multi-page 3:4 image carousel (1080 by 1440 pixels) ready for Xiaohongshu (Little Red Book). It targets Chinese creators, indie developers, and product builders who want technical or educational posts to look like crisp software interface cards rather than generic templates, with both light and dark modes.",
+    "The skill follows a strict six-step workflow that pauses once after presenting a slide-by-slide storyboard so you can confirm what stays and what gets cut. It pairs 20 fixed HTML/CSS layouts—zinc-gray frames, layered shadows, browser windows, and a single orange accent per slide—with conversational Chinese copywriting limits, real user screenshots, and custom charts or diagrams drawn in code via SVG or Canvas.",
+    "A Python rendering script converts the HTML slides into numbered PNG pages plus an overview contact sheet while automatically checking for text overflow, off-palette orange accents, wrong font sizes, and leftover placeholders. Note that this skill only produces the carousel images and on-image copy; it does not write the Xiaohongshu post title, caption body, or hashtags."
+  ],
+  "capabilities": [
+    "Distills long articles or notes into a concise storyboard first, stripping filler and flagging where real screenshots from you are needed.",
+    "Applies 20 structured software-UI layouts with layered card shadows, window frames, zinc-gray surfaces, and one orange accent per slide.",
+    "Generates custom diagrams, flowcharts, and data visuals in exact gray-and-orange geometry using SVG or Canvas code instead of clipart.",
+    "Exports both light-mode and dark-mode 1080x1440 PNG slides plus a combined overview image from a single HTML file.",
+    "Automatically checks rendered pages for text clipping, canvas overflow, invalid font sizes, excess accent colors, and unreplaced placeholders."
+  ],
+  "useCases": [
+    "You built a small app or AI tool and want to turn its workflow and screenshots into a 5-page Xiaohongshu product breakdown.",
+    "You have a detailed technical blog post in Chinese and need clean, readable 3:4 carousel slides without opening Figma.",
+    "You want matching light and dark versions of an educational slide series with code-drawn process diagrams.",
+    "You want to avoid fake AI-generated UI screenshots by having the workflow clearly ask you for real product images where needed."
+  ],
+  "howItWorks": [
+    "Reads your source notes or article, identifies the core takeaway, and lists any real screenshots or photos you need to supply.",
+    "Presents a compact slide-by-slide storyboard (typically around 5 pages) and waits for your confirmation before designing.",
+    "Generates any missing conceptual diagrams or data charts using SVG or Canvas code and places your screenshots inside UI window frames.",
+    "Populates an HTML file from the 20 built-in layouts using concise, conversational Chinese copy that fits strict per-line character limits.",
+    "Runs the Playwright-based Python renderer to export numbered 1080x1440 PNGs and an overview sheet, fixes any flagged layout errors, and delivers the images."
+  ],
+  "requirements": [
+    "Python 3 with Playwright (plus Chromium installed via playwright install chromium) and Pillow",
+    "Internet access to load Inter and Geist Mono fonts from Google Fonts",
+    "PingFang SC (built in on macOS) or Noto Sans SC installed locally for Chinese typography",
+    "Designed specifically for Chinese-language Xiaohongshu 3:4 image carousels"
+  ],
+  "examplePrompts": [
+    "Turn these product notes into a 5-page Xiaohongshu 3:4 carousel in light mode.",
+    "Make a dark-mode Xiaohongshu image series explaining how my receipt-scanning tool works.",
+    "Draft a storyboard first to turn this Chinese case study into Xiaohongshu carousel slides.",
+    "Lay out these app screenshots into software-style Xiaohongshu cards with a matching overview sheet."
+  ],
+  "tags": [
+    "xiaohongshu",
+    "carousel",
+    "social media",
+    "design",
+    "chinese"
+  ]
+}

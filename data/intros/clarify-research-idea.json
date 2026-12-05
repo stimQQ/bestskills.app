@@ -1,0 +1,42 @@
+{
+  "tagline": "Turns vague AI and engineering research directions into falsifiable, paper-ready idea briefs with anchor papers and method figures.",
+  "overview": [
+    "Clarify Research Idea is built for graduate students, AI engineers, and academic researchers who have a rough technical hunch but have not yet pinned down a concrete problem formulation, defensible research gap, or paper structure. It focuses on AI, computer science, data-driven science, and engineering-method papers, and supports both English and Chinese research prompts.",
+    "Rather than jumping straight into brainstorming buzzwords or drafting manuscript prose, the skill runs an interactive, evidence-tracked workflow with three confirmation checkpoints. It begins by formalizing your exact inference-time inputs, outputs, objectives, constraints, and evaluation metrics into a Task Contract, then positions your idea against three to five role-specific anchor papers, stress-tests novelty against simpler baselines and failure modes, and maps every challenge to a concrete method component.",
+    "You end up with one unified Research Idea Brief containing a claim-evidence matrix, contribution cards, falsification tests, a readiness diagnostic score, and an editable Mermaid architecture diagram specification. It enforces strict scientific integrity rules—never fabricating papers, identifiers, datasets, metrics, or novelty—and intentionally stops before running experiments, doing exhaustive systematic reviews, or writing full paper sections."
+  ],
+  "capabilities": [
+    "Runs a guided one-question-at-a-time loop or a fast one-pass synthesis mode with explicit assumption labels.",
+    "Formalizes inference-time inputs, outputs, constraints, baselines, and metrics into a strict Task Contract.",
+    "Selects and compares three to five anchor papers by role, including closest competitors and experiment baselines.",
+    "Stress-tests novelty against the simplest plausible baseline, alternative explanations, and negative failure cases.",
+    "Designs a causal method framework specification and Mermaid diagram mapping challenges directly to components.",
+    "Compiles a unified Research Idea Brief with a claim-evidence matrix, falsification plan, and readiness diagnostic."
+  ],
+  "useCases": [
+    "You have a broad interest in an AI topic and need one focused question per turn to narrow it into a testable task definition.",
+    "You have a proposed model module and several reference papers, and want to verify whether your claimed gap holds up against simpler baselines.",
+    "You want to prepare a structured idea brief and core method figure specification before committing weeks to coding experiments.",
+    "You already have notes and drafts in Chinese or English and want a one-pass audit of claims, risks, and unresolved gaps."
+  ],
+  "howItWorks": [
+    "Assesses your idea's maturity and chooses either interactive guided questioning with three checkpoints or single-pass synthesis.",
+    "Tags every claim with provenance labels (provided, verified, inferred, provisional, or unknown) so unverified assumptions stay visible.",
+    "Builds the Task Contract, motivation chain, anchor-paper comparison table, and novelty attack to isolate two or three falsifiable contributions.",
+    "Translates each technical challenge into a causal method diagram in text and Mermaid format, then compiles the audited Research Idea Brief."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Help me clarify my rough research idea on test-time adaptation for medical imaging using guided mode.",
+    "Audit my draft research proposal, formal task definition, and three anchor papers to stress-test the novelty claims.",
+    "Turn these experiment notes into a Research Idea Brief with a claim-evidence matrix and a Mermaid method diagram.",
+    "I have a computer vision method idea in Chinese—walk me through the checkpoints to define contributions and falsification tests."
+  ],
+  "tags": [
+    "research",
+    "academic",
+    "ai papers",
+    "study design",
+    "mermaid"
+  ]
+}

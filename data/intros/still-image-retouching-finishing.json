@@ -1,0 +1,43 @@
+{
+  "tagline": "Plans and reviews color-managed photo retouching, ICC proofing, metadata, and ethical finishing for print, web, and archives.",
+  "overview": [
+    "Still Image Retouching Finishing gives photographers, retouchers, studios, and production coordinators a disciplined post-production workflow for existing photographs, scans, renders, and composites. It is tool-agnostic across software like Lightroom, Photoshop, Capture One, Darktable, Affinity Photo, or GIMP, focusing on repeatable craft and delivery reliability rather than prompt-based image generation or video grading.",
+    "Instead of jumping straight into sliders, the skill sets a clear intake and truth boundary based on genre: strict integrity for documentary news, measured color accuracy for ecommerce products, consent-aware cleanup for beauty portraits, and ICC soft proofing for fine-art prints. It enforces a nondestructive order of operations from RAW development and defect cleanup through local masking, sharpening at 100% zoom, and late color-space conversion.",
+    "It also treats provenance and file metadata as first-class finishing steps, covering Exif privacy stripping such as GPS removal, IPTC rights and accessibility descriptions, XMP sidecar workflows, and explicit disclosure or Content Credentials whenever generative repair is used, ensuring final masters and web exports pass checks in independent viewers before handoff."
+  ],
+  "capabilities": [
+    "Triage RAW, scanned, layered, or rendered files and define genre-specific truth boundaries",
+    "Sequence nondestructive RAW development, lens fixes, white balance, tone, and separate repair layers",
+    "Plan ICC soft proofing, rendering intents, and conversions for sRGB web, print labs, or CMYK press",
+    "Enforce ethical retouching limits for documentary news, beauty portraits, products, and real estate",
+    "Manage Exif, IPTC rights and alt text, XMP sidecars, GPS privacy stripping, and C2PA provenance",
+    "Run final export quality checks across zoom detail, gamut clipping, crops, and embedded profiles"
+  ],
+  "useCases": [
+    "You need to prepare a city council protest RAW photo for same-day news publication without altering scene context or leaking GPS metadata.",
+    "Your online store gets returns because a sage-green mug looks too blue, so you want a reference-anchored color finishing workflow.",
+    "You are retouching a beauty campaign portrait and need clear rules to clean stray hairs and blemishes while preserving skin texture and identity.",
+    "You want to prepare both a matte cotton-rag fine-art print TIFF and a matching web JPEG without darkening the print."
+  ],
+  "howItWorks": [
+    "The agent checks your source format, bit depth, color profile, intended use, permissions, and what edits are permitted or forbidden.",
+    "It preserves the original file and sequences broad corrections first, fixing sensor dust, lens distortion, white balance, and global tone before local masks and layer repairs.",
+    "For print or color-critical output, it uses proof copies and ICC destination profiles with an explicit rendering intent rather than editing blindly for a bright screen.",
+    "It specifies destination-appropriate crop variants, output sharpening checked at 100% zoom, and metadata retention, privacy stripping, or generative disclosure.",
+    "Finally, it runs a pre-delivery checklist verifying embedded profiles, highlight and shadow detail, retouch artifacts, and independent viewer playback."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Create a finishing checklist for a RAW news protest photo that keeps documentary integrity and strips GPS before web export.",
+    "Plan a color-critical retouching workflow for ceramic mug product photos shot with a gray card so the sRGB thumbnails stay accurate.",
+    "Outline a beauty portrait retouching pass that cleans temporary blemishes and flyaways while preserving pores and natural skin tone.",
+    "Walk me through soft proofing a landscape RAW file for a 24x36 matte cotton-rag print alongside a 2200px web JPEG."
+  ],
+  "tags": [
+    "photo-retouching",
+    "color-management",
+    "post-production",
+    "print",
+    "metadata"
+  ]
+}

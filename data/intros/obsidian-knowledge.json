@@ -1,0 +1,39 @@
+{
+  "tagline": "Captures links, files, and full courses into your Obsidian vault as structured teaching notes that adapt to your conventions.",
+  "overview": [
+    "Obsidian Knowledge is built for students, researchers, and knowledge workers who manage notes in an Obsidian vault. Whether you want to file a single bookmark, tidy a messy Inbox, or turn dense source material—PDFs, Word documents, slide decks, syllabi, research papers, transcripts, or URL lists—into linked Markdown notes, it shapes the output to match your vault rather than dumping generic summaries.",
+    "The skill scales its effort to the input using three levels: a quick capture note, a small collection with a light index, or a full structured build with concept notes, LaTeX math, Mermaid diagrams, runnable code examples, and an Obsidian canvas map. Before working, it reads your vault layout and recalls past rules stored locally; afterward, it writes a reflection entry and proposes rule updates for your approval.",
+    "Because it remembers your corrections across sessions in local Markdown files, the workflow adapts to your naming habits, metadata headers, and folder boundaries without model training. It also validates every wikilink before finishing, keeps machine metadata out of visible note prose, and never deletes files, empties your Inbox, or modifies your Obsidian settings folder without explicit approval."
+  ],
+  "capabilities": [
+    "Files quick captures, organizes messy Inbox items, or turns full courses and papers into linked vault notes.",
+    "Matches your vault's existing folder architecture, metadata headers, tagging style, and wikilink conventions.",
+    "Enriches deep study notes with LaTeX equations, Mermaid diagrams, runnable code snippets, and concept-graph canvases.",
+    "Wires previous and next navigation across multi-note series and validates every wikilink before completion.",
+    "Recalls past lessons before each run and logs reflections afterward to propose durable rule improvements."
+  ],
+  "useCases": [
+    "You have a course syllabus and lecture PDFs sitting in your Obsidian Inbox and want them organized into linked topic notes.",
+    "You want to save an article link quickly using your vault's exact tags and metadata layout instead of a plain scratch file.",
+    "You corrected how the agent names paper notes once and want that preference remembered automatically next time.",
+    "You are studying machine learning or quantitative topics and want notes that combine clear explanations, equations, and diagrams."
+  ],
+  "howItWorks": [
+    "Recalls any learned conventions, examples, and playbooks saved inside your vault's local learned rules folder.",
+    "Assesses the input size and chooses the lightest appropriate scope: single capture, small collection, or full build.",
+    "Extracts a structural map and writes source, concept, and navigation notes following your vault's formatting rules.",
+    "Runs a wikilink validation script (or inline link check) and reviews the notes against teaching-quality standards.",
+    "Appends a reflection log entry and shows proposed rule updates as diffs for your approval before committing."
+  ],
+  "requirements": [
+    "An Obsidian vault directory for storing and linking Markdown notes",
+    "Python 3 if running the bundled wikilink validation script (an inline check works otherwise)"
+  ],
+  "examplePrompts": [
+    "Save this article link to my Obsidian vault and link it to my existing notes on attention mechanisms.",
+    "Organize everything currently sitting in my vault's Inbox folder and match my existing folder and tag conventions.",
+    "Turn this course syllabus and PDF into a structured set of teaching notes with a concept-graph canvas.",
+    "Remember that I prefer paper notes named with Author-Year-Title and update our vault rules accordingly."
+  ],
+  "tags": ["obsidian", "note taking", "knowledge base", "markdown", "studying"]
+}

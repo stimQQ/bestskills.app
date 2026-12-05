@@ -1,0 +1,46 @@
+{
+  "tagline": "Manages Chinese long-form novel writing up to millions of words with knowledge graphs, pacing quotas and multi-pass review.",
+  "overview": [
+    "A long-form Simplified Chinese fiction writing system built for web-novel and genre authors planning serialized stories from an initial spark up to three million Chinese characters. It supports brainstorming from scratch, style extraction from sample chapters, continuing existing manuscripts and revising outlines mid-book across platforms like Qidian, Tomato Novel or traditional publishing.",
+    "Instead of writing chapters from raw prompts that drift over time, the system enforces a mandatory pre-book setup covering target readers, style, forbidden tropes, automation level and word-count targets. Every chapter moves through a strict pipeline: retrieving relevant past scenes, planning beats against outline anchors and pacing quotas that allow at most one major plot, relationship or secret advance per chapter, then passing memory sync, consistency checks, pacing review, style alignment, two-pass AI-tone cleanup and a scripted gate check before the next chapter unlocks.",
+    "You get an organized project workspace containing your outline, knowledge graph, character tracker, chapter drafts and review logs, plus an optional multi-agent editorial team mode separating planning, prose drafting, AI cleanup and continuity checks. Writing and pacing checks work directly inside your AI client with bundled Python scripts; full multi-LLM or web-research helpers require extra configuration."
+  ],
+  "capabilities": [
+    "Guides pre-book setup across target readers, genre style, hard taboos, automation level and total word-count goals.",
+    "Tracks characters, timelines, world rules and foreshadowing in a versioned knowledge graph with two-stage scene retrieval.",
+    "Enforces outline anchors and slow-medium-fast pacing quotas so major plot twists cannot pile up in one chapter.",
+    "Runs a mandatory post-chapter loop covering memory sync, continuity checks, pacing review, style calibration and two-pass AI-tone removal.",
+    "Recalculates outline anchors, flags affected graph nodes and rebuilds search indexes when you revise the plot mid-story.",
+    "Coordinates separate planning, drafting, editing and continuity-checking agents to keep notes and meta commentary out of prose."
+  ],
+  "useCases": [
+    "You have a rough premise for a serialized historical or fantasy web novel and want a structured multi-volume plan before writing Chapter 1.",
+    "You are dozens of chapters into a long Chinese novel and keep losing track of character locations, timelines and open plot threads.",
+    "You want to change a major mid-book plot arc and automatically update downstream outline anchors and story memory.",
+    "Your drafted chapters sound repetitive or machine-written and need pacing checks plus two-pass humanizing before publishing."
+  ],
+  "howItWorks": [
+    "Walks you through five pre-book decisions on audience, style, taboos, automation mode and length, saving them to an idea seed file.",
+    "Initializes the project outline, knowledge graph and outline anchors, optionally extracting style patterns from sample chapters.",
+    "Before each chapter, retrieves relevant past scenes, runs a pacing pre-check and drafts the chapter from a scene beat sheet.",
+    "After drafting, updates story memory, verifies character and timeline continuity, checks pacing quotas, polishes prose and runs the gate script.",
+    "Only unlocks the next chapter once the gate check passes, or generates a repair plan if a chapter fails."
+  ],
+  "requirements": [
+    "Python 3 to run the bundled workflow, RAG retrieval, knowledge graph, humanizer and chapter gate scripts",
+    "An AI client with subagent support if you use the multi-agent editorial team workflow"
+  ],
+  "examplePrompts": [
+    "Start a new Chinese historical web novel project and walk me through the pre-book setup.",
+    "Continue writing the next chapter using the outline anchor, scene retrieval and full quality gate.",
+    "Revise my main outline from Chapter 30 onward and cascade the updates to the knowledge graph.",
+    "Run the editorial team workflow on Chapter 12 to check character continuity and polish the prose."
+  ],
+  "tags": [
+    "novel writing",
+    "chinese fiction",
+    "storytelling",
+    "worldbuilding",
+    "long-form"
+  ]
+}

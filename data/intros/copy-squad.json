@@ -1,0 +1,41 @@
+{
+  "tagline": "Routes your sales copy, ads, emails, and landing pages to 22 legendary direct-response copywriters led by a creative chief.",
+  "overview": [
+    "Copy Squad is built for marketers, founders, and copywriters producing direct-response campaigns, sales letters, video sales letters, email sequences, ad copy, landing pages, and offer architectures. Part of the Xquads collection, its instructions and default conversation language are written in Brazilian Portuguese, though it can write copy in other languages when you ask.",
+    "Instead of giving you one generic AI voice, the skill starts with a Copy Chief persona who reads your media channel, market awareness level, and campaign goal from a routing catalog, then delegates the work to one of 22 classic and modern copywriter personas—including Gary Halbert, Eugene Schwartz, David Ogilvy, Dan Kennedy, Joe Sugarman, Stefan Georgi, Todd Brown, and Russell Brunson. It also bundles 13 structured tasks, two multi-agent workflows, copy frameworks, and an output quality checklist.",
+    "You get finished drafts, headline variations, bullet lists, funnel sequences, or line-by-line critiques grounded in each specialist's method and checked against quality criteria. Tasks marked for elicitation pause to gather concrete product, offer, and audience facts before drafting rather than guessing, and only one specialist persona operates at a time until you switch specialists or exit."
+  ],
+  "capabilities": [
+    "Diagnoses your channel, market awareness stage, and goal before routing to the right specialist.",
+    "Emulates 22 distinct copywriting personas such as Halbert, Ogilvy, Schwartz, Kennedy, and Sugarman.",
+    "Executes 13 guided tasks covering headlines, bullets, ads, landing pages, emails, VSLs, and sales letters.",
+    "Runs two multi-agent workflows for end-to-end copywriting projects and structured copy review cycles.",
+    "Audits, critiques, and diagnoses existing sales pages or funnels against an output quality checklist."
+  ],
+  "useCases": [
+    "You need a long-form sales letter or VSL script and want the Copy Chief to match you with a specialist suited to cold or warm traffic.",
+    "Your landing page converts poorly and you want a structured diagnostic and rewrite of the headline, offer, and bullet points.",
+    "You are launching an email sequence or paid ad campaign in Portuguese and want consistent direct-response structure across assets.",
+    "You want to run a multi-step copy review workflow before publishing a new product offer."
+  ],
+  "howItWorks": [
+    "Loads the Copy Chief persona and internal routing catalog, greets you in Brazilian Portuguese, and asks about your offer and goal.",
+    "Selects the best-fitting specialist persona from the 22 bundled copywriters based on your media type, awareness level, and objective.",
+    "Follows the chosen task playbook step by step, pausing to ask clarifying questions whenever a task requires your input.",
+    "Checks the finished copy against the squad's quality checklist before delivering, and lets you switch specialists or exit with asterisk commands."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Activate Copy Squad and help me write a landing page and offer structure for an online course.",
+    "Have the Copy Chief diagnose my existing sales letter and route it to the right specialist for a rewrite.",
+    "Write a five-part email sequence for a warm audience in English using one of your email copywriting specialists.",
+    "Run a copy critique on these Meta ad headlines and bullets and suggest stronger angles."
+  ],
+  "tags": [
+    "copywriting",
+    "direct response",
+    "sales pages",
+    "portuguese",
+    "marketing"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "tagline": "Adapts technical articles and announcements into platform-native posts tailored to the culture of seven major online communities.",
+  "overview": [
+    "Built for developers, technical founders, and content creators, this skill rewrites technical writing so it fits naturally on WeChat, Hacker News, Reddit, Medium, Twitter/X, Dev.to, or LinkedIn. Rather than lightly tweaking one draft for every channel, it treats each platform as a distinct community with its own values, humor, reading habits, and instant turn-offs.",
+    "When you specify a destination platform, the agent loads only that community's dedicated guide instead of mixing generic social-media advice. It identifies what earns upvotes, shares, or thoughtful replies in that specific space and strips out common deal-breakers like corporate press-release phrasing on Reddit, shallow clickbait headlines, or academic-style walls of text on WeChat.",
+    "You receive a ready-to-publish post shaped around the right opening ten-second hook, community tone, and native formatting—such as a TL;DR summary for Reddit, a thread structure for Twitter/X, or discussion-friendly framing for Hacker News—without needing any external scripts, accounts, or API keys. Just pick a target platform and supply your source material."
+  ],
+  "capabilities": [
+    "Adapts one technical topic for seven platforms: WeChat, Hacker News, Reddit, Medium, Twitter/X, Dev.to, and LinkedIn.",
+    "Loads platform-specific cultural guides so advice never bleeds across incompatible communities.",
+    "Replaces generic promotional copy with authentic community-native hooks, tone, and framing.",
+    "Applies native formatting conventions such as Reddit TL;DR summaries and Twitter/X thread structures.",
+    "Avoids universal rejection triggers including clickbait gaps, tone-deaf jargon, and self-promotion without value."
+  ],
+  "useCases": [
+    "You wrote an engineering blog post and want to share it on Hacker News without sounding like a marketing pitch.",
+    "You launched an open-source tool and need separate, natural-sounding posts for a relevant subreddit and a Twitter/X thread.",
+    "You have a dry technical announcement and want a thoughtful LinkedIn post plus a beginner-friendly Dev.to walkthrough.",
+    "You want to adapt an English developer story into an engaging WeChat Official Account article."
+  ],
+  "howItWorks": [
+    "Identifies your chosen target platform from your prompt (such as Reddit, Hacker News, LinkedIn, or WeChat).",
+    "Loads only the corresponding platform reference guide covering that community's expectations, status norms, and taboos.",
+    "Reframes your technical points around a strong 10-second hook and the reading context of that audience.",
+    "Outputs the finished draft with platform-appropriate structure, tone, and native formatting conventions."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Adapt this engineering postmortem for Hacker News so it invites technical discussion instead of sounding promotional.",
+    "Turn this release note for our new CLI tool into a punchy Twitter/X thread.",
+    "Rewrite this technical deep dive for Reddit's r/programming with a clear TL;DR and zero marketing fluff.",
+    "Convert this product architecture write-up into a story-driven post suitable for Medium or Dev.to."
+  ],
+  "tags": [
+    "social media",
+    "content adaptation",
+    "developer marketing",
+    "copywriting",
+    "community"
+  ]
+}

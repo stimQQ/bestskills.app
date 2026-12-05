@@ -1,0 +1,38 @@
+{
+  "tagline": "Scans folders of Chinese receipts and invoices, deduplicates entries, verifies totals in Python, and exports reports.",
+  "overview": [
+    "Wlzh Invoice Scanner is built for office workers and finance teams handling Chinese business travel and expense reimbursements. Given one or more local folders or ZIP archives containing JPG, PNG, or PDF invoices, it reads each document, sorts expenses into standard Chinese reimbursement categories, and builds structured, ready-to-submit expense reports.",
+    "Unlike asking an AI to add up receipts by eye, this skill follows strict accounting safeguards. It deletes leftover XML and OFD clutter, unpacks nested ZIP files, deduplicates repeated invoice numbers or auxiliary hotel folios and ride itineraries, and forces all railway e-tickets into long-distance transit. Most importantly, it runs an independent Python calculation check so totals never suffer from AI arithmetic mistakes.",
+    "You get a Markdown report named after each folder, a clean copy-paste line of invoice numbers, comma-free yuan amounts, a terminal summary card, and a packaged ZIP archive. It also supports a client entertainment mode that lists each receipt separately without summing totals, multi-folder batch runs, and optional prepending to a master reimbursement log, though it is designed strictly for Chinese invoice formats."
+  ],
+  "capabilities": [
+    "Unpacks ZIP archives and cleans out leftover XML and OFD files before scanning JPG, PNG, and PDF invoices.",
+    "Classifies expenses into local transit, long-distance transit, lodging, ticket refund fees, and other categories.",
+    "Deduplicates repeated invoice numbers and excludes auxiliary ride itineraries or hotel checkout slips from totals.",
+    "Verifies every sum using an independent Python script and formats yuan amounts without commas or trailing zeros.",
+    "Switches to client entertainment mode to list individual hospitality invoices separately when triggered by path or prompt keywords.",
+    "Processes multiple trip folders in one batch, packs final ZIPs, and optionally prepends summaries to a master log."
+  ],
+  "useCases": [
+    "You returned from a business trip with 20 mixed PDF train tickets, hotel bills, and taxi receipts in one folder.",
+    "You need a clean slash-separated list of invoice numbers and verified category totals to paste into a Chinese reimbursement system.",
+    "You are processing three trip folders at once, including one client dining folder that must be itemized separately."
+  ],
+  "howItWorks": [
+    "Checks your input paths for batch processing and detects whether any folder triggers client entertainment mode.",
+    "Deletes XML and OFD files, extracts any ZIP archives, and scans all remaining images and PDFs from scratch.",
+    "Reads each receipt, extracts invoice numbers, dates, merchants, and amounts, removes duplicates, and verifies totals with Python.",
+    "Writes the folder-named Markdown report, packs a final ZIP, prints a summary card, and updates a master log if configured."
+  ],
+  "requirements": [
+    "Python 3 for independent arithmetic verification of invoice totals",
+    "Standard Unix command-line tools (find, unzip, and zip) for folder scanning, archive extraction, and packaging"
+  ],
+  "examplePrompts": [
+    "Scan this business trip invoice folder, deduplicate the receipts, and generate the reimbursement report and ZIP.",
+    "Process these three folders in batch: ./May-Trip, ./June-Trip, and ./Client-Dining.",
+    "Extract all PDFs inside receipts.zip, verify the category totals, and format the yuan amounts for copy-pasting.",
+    "Scan this hospitality receipt folder in client entertainment mode without summing category totals."
+  ],
+  "tags": ["invoices", "expenses", "reimbursement", "finance", "chinese"]
+}

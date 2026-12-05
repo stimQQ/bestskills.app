@@ -1,0 +1,36 @@
+{
+  "tagline": "Turns peer-review comments into a prioritized, evidence-based academic rebuttal with an Area Chair summary and calm responses.",
+  "overview": [
+    "Rebuttal Response is built for researchers, PhD students, and grant applicants responding to conference, journal, workshop, or grant peer reviews. Instead of reacting defensively line by line, it treats a rebuttal as a decision document designed to help Area Chairs and reviewers confirm that major concerns have been resolved or weakened.",
+    "Rather than simply polishing your draft, the skill runs a structured triage workflow across six modes: review triage, rebuttal strategy, experiment planning, drafting, tone repair, and a final audit. It classifies each comment by severity and decision impact, prioritizes shared concerns and low-score blockers, and formats replies into issue-centered blocks paired with an Area Chair executive summary.",
+    "You get a triage table, a realistic action plan for new experiments or text edits, and polite, firm replies that cite exact manuscript locations without inventing results. Where you have not supplied new numbers yet, it inserts explicit placeholders for you to fill in before submission, ensuring your final claims stay honest and verifiable."
+  ],
+  "capabilities": [
+    "Builds a triage table classifying every reviewer comment by type, severity, factual basis, and required evidence.",
+    "Prioritizes shared criticisms, lowest-score blockers, and Area Chair concerns over minor cosmetic notes.",
+    "Drafts a concise Area Chair executive summary highlighting core concerns and the evidence addressing them.",
+    "Structures issue-centered response blocks traceable to individual reviewer questions across public or per-reviewer threads.",
+    "Rewrites defensive, apologetic, or vague sentences into calm, factual responses without conceding false technical faults.",
+    "Verifies coverage, claim boundaries, manuscript citations, and camera-ready promises against an eight-point checklist."
+  ],
+  "useCases": [
+    "You received mixed conference reviews with one low score and need to decide which extra experiments matter most before the deadline.",
+    "A reviewer misread a table in your manuscript and you want to correct the factual error clearly without sounding hostile.",
+    "You need an Area Chair summary and unified response blocks that map cleanly across three overlapping review threads.",
+    "You drafted an angry or overly apologetic rebuttal late at night and want a calm, evidence-first rewrite."
+  ],
+  "howItWorks": [
+    "Collects your venue rules, page or word limits, reviewer scores, paper claims, and all positive and negative review comments.",
+    "Maps every concern into a compact triage table sorted by decision impact and labels what evidence or text edits each item needs.",
+    "Selects the best structure—an executive summary plus issue-centered blocks or per-reviewer threads—and drafts replies using a five-part evidence formula.",
+    "Applies tone rules and an eight-point final checklist, marking missing experimental numbers with clear placeholders instead of fabricating data."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Triage these four conference reviews and tell me which extra experiments can actually change the decision.",
+    "Draft an Area Chair executive summary and issue-centered rebuttal for these reviewer comments within a 5,000-character limit.",
+    "Rewrite my rebuttal to Reviewer 2 so it corrects their misunderstanding about our baseline without sounding defensive.",
+    "Run a final checklist on this draft rebuttal to make sure every major concern has concrete evidence and exact section citations."
+  ],
+  "tags": ["peer review", "rebuttal", "academic writing", "research", "publishing"]
+}

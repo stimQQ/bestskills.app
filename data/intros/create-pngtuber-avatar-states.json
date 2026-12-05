@@ -1,0 +1,44 @@
+{
+  "tagline": "Generates and validates four aligned PNGTuber avatar states—mouth open/closed and eyes open/closed—without pose or style drift.",
+  "overview": [
+    "Made for VTubers, streamers, and AI avatar builders, this skill creates the four matching PNG images needed for classic lip-sync and blinking setups: mouth closed or open paired with eyes open or closed. Instead of generating four separate portraits that subtly shift posture, hair, or clothing, it freezes one base character image and edits only the eyes and mouth.",
+    "Beyond prompt guidance, the skill ships with pure-Python helper scripts that handle the finicky cleanup required by streaming apps. They can slice a 2x2 character sheet into four named files, flood-fill away plain backgrounds while protecting pale hair or outfits, align transparent character bounding boxes to stop frame jitter, and verify identical dimensions and alpha channels.",
+    "Keep in mind that generating or editing new character artwork requires an agent runtime with image generation and editing (such as Codex with ImageGen). If you invoke this skill in an environment without image generation, such as Claude Code, it explicitly limits itself to splitting, background removal, alignment, and validation on images you already have."
+  ],
+  "capabilities": [
+    "Derives four lip-sync and blinking PNG states from one locked anchor portrait to prevent pose or hair drift.",
+    "Splits 2x2 generated avatar sheets into the four standard state filenames automatically.",
+    "Removes flat edge-connected backgrounds into transparency while preserving scene backdrops or pale character details when needed.",
+    "Aligns transparent character bounding boxes across all four images so switching states does not jitter.",
+    "Validates final image dimensions, file naming, alpha channels, and silhouette consistency with a quality checklist."
+  ],
+  "useCases": [
+    "You have a character illustration and need four matching PNG states for a PNGTuber app with blinking and talking animations.",
+    "An image model generated a 2x2 grid of expressions and you need it sliced, cleaned up, and checked for alignment.",
+    "Your avatar subtly jumps a few pixels whenever it blinks or talks, and you want to align its transparent frames.",
+    "You want to strip a solid white backdrop off four avatar PNGs without accidentally erasing white hair or clothes."
+  ],
+  "howItWorks": [
+    "Checks your app's file requirements and selects or generates the closed-mouth, eyes-open anchor portrait first.",
+    "Uses localized image editing (when an image-generation tool is available) or a 2x2 sheet to create the three remaining eye and mouth states.",
+    "Runs bundled Python scripts to split 2x2 sheets and optionally convert flat outer backgrounds into alpha transparency.",
+    "Aligns transparent states to the anchor bounding box to prevent jitter and runs automated validation checks on all four PNGs."
+  ],
+  "requirements": [
+    "An AI environment with image generation and editing (such as Codex with ImageGen) to create or modify character artwork; without it, only post-processing scripts on existing images are supported",
+    "Python 3 (or uv) to run the bundled splitting, background-removal, alignment, and validation scripts"
+  ],
+  "examplePrompts": [
+    "Turn this character portrait into four matching PNGTuber avatar states for talking and blinking.",
+    "Split this 2x2 avatar sheet into the four standard state PNGs, remove the plain white background, and align them.",
+    "Check this folder of four PNGTuber images to verify matching dimensions, transparency, and zero pose drift.",
+    "Fix the pixel jitter between my mouth_open and mouth_close transparent avatar PNGs."
+  ],
+  "tags": [
+    "pngtuber",
+    "vtuber",
+    "avatars",
+    "sprites",
+    "image processing"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "tagline": "Checks Estonian Elron train schedules, ticket prices, live delays, map locations, and Ühiskaart card balances.",
+  "overview": [
+    "Built for commuters, travelers, and residents in Estonia, this tool answers everyday questions about Elron passenger trains—including cross-border service to Latvian stations such as Riga—and checks Ühiskaart transit card balances. Instead of opening timetables or clicking through separate live maps, you can ask in plain English when the next train leaves, how late it is, or how much money remains on your card.",
+    "Under the hood, a bundled Python script queries the public Ridango timetable API and Elron's live map feed without requiring any login. It remembers your usual home station and farecard numbers in a private user config file, tolerates missing Estonian accents when matching station names (so typing polva finds Põlva), and handles multi-leg journeys with one connection when direct trains have stopped for the day.",
+    "You get short, direct answers with departure times, live delay updates for trains already on the move, and optional self-contained HTML maps showing train positions color-coded by punctuality. Note that live tracking only covers trains currently in service, and ticket prices reflect full single fares rather than discounts, period passes, or first-class seats."
+  ],
+  "capabilities": [
+    "Finds direct and one-connection Elron train trips between Estonian and Latvian stations.",
+    "Remembers your home station and Ühiskaart card numbers privately across sessions.",
+    "Matches partial or accent-free station names automatically, including Estonian and Latvian stops.",
+    "Reports live train delays, speeds, and last passed stops for trains currently running.",
+    "Estimates which running trains will pass through a station without stopping.",
+    "Generates an offline-friendly HTML map plotting live trains by delay status.",
+    "Checks Ühiskaart farecard balances without exposing full card numbers in answers."
+  ],
+  "useCases": [
+    "You are heading to the station and want to know the next train from your saved home stop to Tartu and whether it is delayed.",
+    "You want to check if you can still make a trip tonight using a one-change connection after the last direct train leaves.",
+    "You heard a train pass through Kehra without stopping and want to check which line it was or when the next through train arrives.",
+    "You want to check the remaining euro balance on your Ühiskaart transit card before boarding."
+  ],
+  "howItWorks": [
+    "When you ask about a route or card without specifying your home stop or card number, the agent checks your saved settings and asks once if needed.",
+    "It runs the bundled Python script (elron.py) against the public Ridango API and Elron's live map data feed.",
+    "For trip queries, the script filters out trains that have already departed today in Estonian time unless you ask for the whole day or a future date.",
+    "For live map requests, it creates a standalone HTML file (or an OpenFreeMap street-tile map for your local browser) with green, orange, and red train markers."
+  ],
+  "requirements": [
+    "Python 3.9 or newer",
+    "Network access to api.ridango.com and elron.ee (may require domain allowlisting in sandboxed chat environments)"
+  ],
+  "examplePrompts": [
+    "When is the next train from Tallinn to Tartu, and is it on time?",
+    "Check the balance on my Ühiskaart card.",
+    "Show me all live Elron trains running right now on a map.",
+    "What is the last train back from Põlva tomorrow, including connections?"
+  ],
+  "tags": [
+    "trains",
+    "estonia",
+    "transit",
+    "commute",
+    "maps"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "tagline": "Produces structured Chinese PEST macro-environment reports showing how policy, economic, social, and tech shifts affect an industry.",
+  "overview": [
+    "Built for Chinese-language industry analysts, strategy teams, and business researchers, this specialized module evaluates the external macro environment of a target sector across Political and Policy, Economic, Social, and Technological dimensions. It can run either independently when you request a macro or PEST study, or as a sub-module inside the broader Hehe industry research suite.",
+    "Rather than padding all four letters equally with generic news, the method screens candidate factors into an evidence table, drops weak or purely internal company issues, and lets you analyze a full PEST, a single dimension, or a targeted combination. For every key factor, it traces a concrete causal chain from external change to affected value-chain links, distinguishing which business types gain or lose instead of labeling an entire industry positively or negatively.",
+    "When researching overseas expansion, it shifts the PEST lens to the destination country or region while examining bilateral relations, trade rules, and geopolitical risks. Every completed Chinese report explicitly separates stated policy goals or technical milestones from realized market outcomes, logs evidence gaps or contradictions, and closes with concrete signals to monitor."
+  ],
+  "capabilities": [
+    "Supports full four-dimension PEST studies, single-dimension deep dives, or custom multi-dimension combinations.",
+    "Maps company-level requests back to the underlying industry or sub-sector instead of drifting into a company profile.",
+    "Applies specialized analytical guides for policy enforcement, economic drivers, demographic shifts, and technology adoption.",
+    "Traces causal transmission paths showing which company types benefit or suffer and over what timeframe.",
+    "Evaluates destination-market macro conditions alongside cross-border trade rules and geopolitical risks for overseas expansion.",
+    "Documents evidence status, conflicting sources, and future indicator signals rather than giving false precision."
+  ],
+  "useCases": [
+    "You need a Chinese PEST report on China's humanoid robotics or energy storage sector for an investment memo.",
+    "You are evaluating overseas market entry in Southeast Asia and want local policy, economic, and cross-border risk analysis.",
+    "You only want a focused policy and technology environment assessment for an upcoming industry strategy review."
+  ],
+  "howItWorks": [
+    "Confirms the target industry or segment, geographic scope, observation timeframe, research question, and any source materials you already have.",
+    "Reads dimension-specific methodology guides for Policy, Economic, Social, or Technological factors based on your requested scope.",
+    "Gathers external evidence using available web search, databases, or user-provided documents and screens candidates in a structured factor table.",
+    "Analyzes causal impacts across industry segments, checks multi-factor interactions, and delivers a standardized Chinese PEST report with verification checks."
+  ],
+  "requirements": [
+    "Web search, browsing, or connected research tools if you want the agent to gather live policy, economic, and industry data (not required when analyzing only local documents you supply)."
+  ],
+  "examplePrompts": [
+    "Write a full Chinese PEST analysis of the commercial drone industry in China over the past two years.",
+    "Analyze only the political, regulatory, and technological environment affecting cross-border e-commerce sellers expanding into Europe.",
+    "Assess how current macroeconomic and demographic trends are reshaping senior care services in China.",
+    "Run a PEST macro-environment analysis for this medical device company's core industry using the attached reports."
+  ],
+  "tags": [
+    "pest analysis",
+    "industry research",
+    "chinese",
+    "macro strategy",
+    "market report"
+  ]
+}

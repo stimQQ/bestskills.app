@@ -1,0 +1,42 @@
+{
+  "tagline": "Writes, polishes, proofreads, and structures Chinese research and consulting reports into clean text or slide-ready page scripts.",
+  "overview": [
+    "Created for Chinese market researchers, consultants, and business analysts, this skill turns existing notes, tables, interview findings, or rough drafts into polished research proposals, industry reports, company profiles, user studies, and executive summaries. It focuses purely on clear commercial writing and document structure rather than running web searches, doing raw math, or drawing slide layouts.",
+    "What sets it apart from generic rewriting prompts is strict editorial discipline built for consulting deliverables. It preserves every number's time frame, region, denominator, and growth baseline, distinguishes verified facts from inferences and items needing verification, strips out defensive hedging and empty AI-sounding filler via a sentence deletion test, and bans exaggerated marketing buzzwords.",
+    "Depending on what you ask for, it runs in one of four focused modes—polishing, standalone writing, consistency auditing, or page-by-page script arrangement—and outputs either continuous prose or a structured Markdown script ready for presentation layout. It keeps internal production notes separate from client-ready copy, and does not require installing external tools or companion packages."
+  ],
+  "capabilities": [
+    "Operates in four tailored modes: polishing, standalone report writing, factual consistency auditing, and page-by-page scripting.",
+    "Preserves data scopes, units, denominators, growth baselines, and cross-references to source tables or attachments.",
+    "Flags unsupported claims as needing verification instead of inventing statistics or smoothing over data gaps.",
+    "Applies a deletion test to cut defensive disclaimers, repetitive summaries, and stiff AI-generated phrasing.",
+    "Organizes continuous reports into slide-ready page scripts with distinct main titles, storyline subtitles, and visual briefs."
+  ],
+  "useCases": [
+    "You finished industry research notes and need a tightly argued Chinese consulting report with clear executive takeaways.",
+    "A client proposal sounds vague and AI-written, and you want sharper commercial phrasing without losing technical precision.",
+    "You need to check whether the numbers, scope, and promises in a 30-page report match across all chapters.",
+    "You want to convert a full text report into a page-by-page Markdown script specifying chart needs for a designer."
+  ],
+  "howItWorks": [
+    "Confirms your target audience, deliverable format, and whether you need polishing, writing, auditing, or page scripting.",
+    "Locks in mandatory numbers, conclusions, scopes, and existing section identifiers so key evidence stays intact during edits.",
+    "Rewrites or structures paragraphs around clear claims, evidence, and implications using declarative business prose.",
+    "Runs a sentence-level cleanup and ten-point quality check to eliminate unsupported absolutes, contradictions, and filler.",
+    "Delivers the revised draft or modular page script alongside a brief list of any items that still need verification."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Polish this Chinese industry research draft to sound more concise and commercial without changing any data.",
+    "Check this consulting proposal for inconsistencies between the client's goals, research methods, and deliverables.",
+    "Turn these user-research findings and chart notes into a page-by-page PPT script with storyline subtitles.",
+    "Write a short Chinese executive summary from these confirmed company analysis sections and flag missing data."
+  ],
+  "tags": [
+    "chinese",
+    "report writing",
+    "consulting",
+    "editing",
+    "slide scripts"
+  ]
+}

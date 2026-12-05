@@ -1,0 +1,41 @@
+{
+  "tagline": "Master new subjects through structured Chinese tutoring, hands-on mini-projects, mastery checks, and saved Markdown study logs.",
+  "overview": [
+    "This Chinese-language tutor and project coach teaches almost any subject—from programming, SQL, and probability to reading classic books or practicing spoken English—using mastery learning and real project practice. It is built for students, self-learners, and career switchers who want structured, guided progress and verifiable mastery instead of passive chat explanations.",
+    "Instead of dumping a textbook summary, the skill follows a nine-step teaching flow. It clarifies your goal, checks your baseline, repairs missing prerequisites first, breaks the target into two to five testable skills, explains one idea at a time with minimal examples, and assigns a concrete mini-deliverable—code demos for engineering or short briefs, talks, or study maps for non-coding topics. Rather than asking if you understand, it checks mastery through recall, debugging, and variation exercises.",
+    "When local file writing is available, it saves and updates reusable Markdown files inside a local study folder—covering plans, notes, session reviews, project briefs, mastery checks, and mistake logs—using built-in templates and grading rubrics. Instruction defaults to Chinese while preserving essential English technical terms, original titles, formulas, and code names."
+  ],
+  "capabilities": [
+    "Adapts across concept lessons, study roadmaps, project coaching, guided reading, and error reviews",
+    "Detects missing prerequisites and teaches one clear skill at a time without skipping steps",
+    "Turns abstract topics into small real-world deliverables, both coding and non-coding",
+    "Verifies real mastery via recall, error-fixing, and transfer tasks instead of passive reading",
+    "Maintains persistent Markdown study plans, notes, session reviews, and mistake logs"
+  ],
+  "useCases": [
+    "You want to learn calculus or SQL from scratch over four weeks with weekly milestones and practice tasks.",
+    "You are reading a dense book or research paper and want guided explanations paired with structured study notes.",
+    "You keep making the same mistakes on practice problems and want a root-cause review plus an ongoing error log.",
+    "You want to prove you actually grasp a topic through a mini-project and a formal mastery check."
+  ],
+  "howItWorks": [
+    "Classifies your request into one of six learning modes and asks up to three quick questions if your goal, background, or timeline is unclear.",
+    "Identifies your starting level, bridges any prerequisite gaps, and breaks the goal into two to five concrete capabilities.",
+    "Explains the core principle with tailored analogies, shows a minimal working example or case, and sets a small hands-on deliverable.",
+    "Runs two or more verification checks—such as explaining in your own words or solving a variation—before advancing and logging everything to Markdown files in a study directory."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Help me learn SQL from zero and build a four-week study plan with a small project brief.",
+    "Walk me through this research paper step by step and save structured reading notes as we go.",
+    "Test my mastery of probability basics with variation problems and point out my weak spots.",
+    "Review why I keep getting stuck on recursion exercises and start a mistake log for me."
+  ],
+  "tags": [
+    "learning",
+    "tutoring",
+    "study-plan",
+    "mastery",
+    "chinese"
+  ]
+}

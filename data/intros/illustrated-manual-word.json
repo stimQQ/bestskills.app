@@ -1,0 +1,48 @@
+{
+  "tagline": "Builds editable Chinese Word manuals with consistent technical diagrams, verified sources, and page-by-page layout checks.",
+  "overview": [
+    "Built for technical writers, educators, and product teams, this skill produces illustrated, editable Word (.docx) manuals explaining devices, mechanical principles, or software concepts. By default it writes in Chinese on portrait A4 pages for general adult readers, pairing native Word prose, step lists, tables, and captions with embedded PNG illustrations and traceable source records.",
+    "Instead of dumping unverified text and mismatched images into a document, it enforces a disciplined pipeline through local Python scripts. It grounds claims in authoritative manuals, picks the right visual method per figure (licensed photos, deterministic SVG vector drawings, or disclosed illustrations), checks geometry and part consistency across overview, cutaway, and step views, compiles the `.docx` from JSON, renders pages via LibreOffice, and strips hidden metadata before distribution.",
+    "You receive an editable Word manual starting with a small sample chapter before scaling to full production, plus rendered page previews and traceable verification logs. The workflow is verified on macOS (other systems require local testing) and is not meant for certified repair guides, manufacturing tolerances, or medical and hazardous procedures."
+  ],
+  "capabilities": [
+    "Draft structured, source-traceable manuals from product docs, repositories, or technical references.",
+    "Match each figure to licensed photos, deterministic SVG diagrams, or disclosed generated visuals.",
+    "Keep parts, coordinates, and states consistent across overview, cutaway, exploded, and step figures.",
+    "Rasterize self-contained SVG diagrams into high-resolution PNG images for Word embedding.",
+    "Build clean, editable Word documents from structured JSON without leaking personal metadata.",
+    "Render every Word page via LibreOffice and check for orphans, clipping, and caption breaks."
+  ],
+  "useCases": [
+    "You need an illustrated Chinese user guide explaining how a consumer appliance works for non-technical buyers.",
+    "You want to turn a complex mechanical or scientific mechanism into step-by-step cutaway diagrams in Word.",
+    "You are documenting a software system for general readers using conceptual diagrams inside an editable manual.",
+    "You want to produce and visually proof a sample chapter before committing to a full-length handbook."
+  ],
+  "howItWorks": [
+    "Runs a preflight check on Python dependencies, SVG rasterizers, and LibreOffice, then records scope and audience.",
+    "Verifies facts against authoritative sources and plans each figure's purpose, labels, and visual method.",
+    "Draws consistent SVG technical figures, checks geometry and state alignment, and rasterizes them to PNG.",
+    "Compiles native Word text, tables, captions, and embedded figures from JSON into a clean .docx file.",
+    "Renders the Word file into page images for visual inspection and runs packaging checks before delivery."
+  ],
+  "requirements": [
+    "Python with python-docx, Pillow, and PyMuPDF installed in a project virtual environment",
+    "LibreOffice installed to render Word pages for visual layout verification",
+    "Node.js or Python plus an SVG rasterizer (rsvg-convert, CairoSVG, or Chrome) to convert diagrams to PNG",
+    "macOS recommended (verified host OS; Linux and Windows require local testing)"
+  ],
+  "examplePrompts": [
+    "Create an illustrated Chinese Word manual explaining how a mechanical piston pump works.",
+    "Build a sample chapter in Word with cutaway and step diagrams for our smart coffee grinder.",
+    "Turn these product engineering notes into a beginner-friendly Chinese Word guide with SVG figures.",
+    "Run layout and metadata checks on our generated Word manual before we distribute it."
+  ],
+  "tags": [
+    "word",
+    "manual",
+    "technical-illustration",
+    "svg",
+    "chinese"
+  ]
+}

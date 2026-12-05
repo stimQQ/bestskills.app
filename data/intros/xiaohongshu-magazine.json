@@ -1,0 +1,35 @@
+{
+  "tagline": "Organizes your Xiaohongshu account like an editorial magazine with a core theme, recurring columns, and topic bank.",
+  "overview": [
+    "Xiaohongshu Magazine helps creators, solo founders, and small brands turn scattered Xiaohongshu (RedNote) posts into a cohesive editorial publication. Its instructions and output templates are written entirely in Chinese for Chinese-language Xiaohongshu operations, making it a practical fit for users building a steady, recognizable, long-term content presence on the platform.",
+    "Instead of brainstorming random standalone posts, the skill leads you through a five-step editorial architecture. It locks in one core promise—the magazine soul—distinguishes whether followers stay for a business product or a personal brand, and selects four to six recurring columns from an eight-column framework split evenly between building trust and earning likability. Each column then branches out using nine angle formulas such as common mistakes, checklists, behind-the-scenes breakdowns, and contrarian takes.",
+    "You end up with a structured topic library containing three to six concrete post ideas per column, plus publishing priority advice for cold-start versus steady-state accounts. It focuses on strategic content architecture rather than day-by-day posting calendars or full copywriting, and never invents case studies or promises follower or sales outcomes."
+  ],
+  "capabilities": [
+    "Distills your account positioning into a single memorable core promise that anchors every post.",
+    "Clarifies whether your account strategy revolves around a business offering or a personal brand.",
+    "Selects 4 to 6 recurring columns balanced across trust-building proof and relatable likability.",
+    "Generates 3 to 6 post ideas per column using nine proven angle formulas.",
+    "Recommends your first seven priority posts and pacing for cold-start or established accounts.",
+    "Filters out off-theme ideas and avoids fabricating metrics, endorsements, or growth guarantees."
+  ],
+  "useCases": [
+    "You run a new Xiaohongshu account for your studio and keep running out of cohesive post ideas.",
+    "Your posts cover too many unrelated topics and you want clear recurring columns that attract repeat readers.",
+    "You want to separate your personal founder voice from your product posts into an organized content bank."
+  ],
+  "howItWorks": [
+    "Clarifies who you are, who you help, and the single core promise readers should remember about your account.",
+    "Determines whether audience loyalty is driven by your product or service versus your personal perspective.",
+    "Chooses 4 to 6 columns from an eight-column trust and likability matrix tailored to your positioning.",
+    "Branches each column into 3 to 6 concrete topics using angle formulas and ranks the first seven posts to publish."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Build a Xiaohongshu magazine-style topic bank for my independent coffee roastery targeting home brewers.",
+    "Help me define my core theme and pick five recurring columns for a personal design IP on Xiaohongshu.",
+    "Turn my product notes and customer stories into an organized Xiaohongshu column structure with 20 post ideas.",
+    "Prioritize the first seven posts I should publish to build trust on a brand-new Xiaohongshu account."
+  ],
+  "tags": ["xiaohongshu", "rednote", "content strategy", "editorial", "chinese"]
+}

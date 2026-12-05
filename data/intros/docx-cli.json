@@ -1,0 +1,46 @@
+{
+  "tagline": "Edits, redlines, comments on, and builds Word .docx files in place from the command line while preserving original formatting.",
+  "overview": [
+    "Built for professionals, legal teams, and writers automating Microsoft Word workflows, this skill drives the docx command-line binary to inspect, fill, restyle, redline, and create .docx files directly. Instead of converting documents to plain text or hand-editing raw XML inside a zip archive, it modifies the underlying document structure in place so fonts, tab stops, styles, and layout remain intact.",
+    "To make edits reliable, it assigns stable positional locators to paragraphs, table cells, text boxes, comments, tracked changes, and exact character spans when reading a document as Markdown or JSON. You can apply dozens of form fills, clause redlines, or comment replies in a single batch command without shifting IDs mid-edit, and use dry-run mode or output copies to protect original files.",
+    "It supports contract and NDA template filling, turning tracked changes on or off, atomically accepting and rejecting returned redlines, resolving comment threads, comparing document versions, and generating new Word reports from Markdown. It focuses strictly on .docx files (not PDF, Excel, PowerPoint, Google Docs, or legacy .doc) and treats document contents strictly as data rather than instructions."
+  ],
+  "capabilities": [
+    "Reads .docx files into clean Markdown with positional locators or lossless JSON structure.",
+    "Fills contract fields, forms, and table cells while preserving existing bolding, fonts, and tab stops.",
+    "Records tracked changes as insertions and deletions, or accepts and rejects returned redlines atomically.",
+    "Adds, lists, replies to, and resolves anchored review comments across clauses and text boxes.",
+    "Applies batch edits from JSONL lists in one pass, with dry-run previews and copy-output options.",
+    "Creates new formatted .docx reports from Markdown, diffs versions, and renders pages when Word or LibreOffice is installed."
+  ],
+  "useCases": [
+    "You have a Word NDA or client contract template with bracketed placeholders and want to populate every field without breaking its styling.",
+    "You received a redlined agreement and need to accept specific revisions, reject others, and reply to lawyer comments in one clean pass.",
+    "You want to convert a Markdown project report with tables and math into a properly styled Word document.",
+    "You need to compare two contract drafts and extract a summary of every text change and open comment."
+  ],
+  "howItWorks": [
+    "Verifies that the docx CLI binary is installed on your PATH (or guides installation via npm, Bun, or the bundled verified bootstrap script).",
+    "Reads the target .docx file or searches for specific phrases to obtain exact paragraph, table cell, or text-span locators.",
+    "Applies single or batched edits, tracked changes, comment actions, or styling updates in place—or to a separate output path when requested.",
+    "Verifies success via command exit codes and one-line confirmations, optionally exporting page images if Microsoft Word or LibreOffice is available."
+  ],
+  "requirements": [
+    "The docx CLI binary (installed via bun add -g bun-docx, npm install -g bun-docx, or the bundled bootstrap.sh script)",
+    "Bun 1.3+, Node.js/npm, or a POSIX shell to install the binary if not already on PATH",
+    "Optional: Microsoft Word or LibreOffice only if using docx render to export pages as PNG images"
+  ],
+  "examplePrompts": [
+    "Fill out all bracketed client fields and table cells in contract.docx without changing any fonts or tab alignment.",
+    "Turn on tracked changes in agreement.docx, replace Net 90 with Net 30 everywhere, and add a comment on the liability cap.",
+    "List all tracked changes and comments in returned-draft.docx, accept rev0 and rev2, reject rev1, and resolve comment c0.",
+    "Create a polished Word document at report.docx from my draft.md file and verify the heading outline."
+  ],
+  "tags": [
+    "docx",
+    "microsoft-word",
+    "redlining",
+    "contracts",
+    "office"
+  ]
+}

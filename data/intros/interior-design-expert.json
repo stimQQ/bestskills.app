@@ -1,0 +1,45 @@
+{
+  "tagline": "Plan balanced room layouts, layered lighting, and tested color palettes backed by architectural standards and AI room renders.",
+  "overview": [
+    "Interior Design Expert brings structured spatial, lighting, and color principles to homeowners, renters, and interior stylists planning a thoughtful room makeover. Instead of offering generic decorating guesses, it treats every room like a practical design brief—checking walking paths, furniture clearances, and natural daylight direction before choosing paint colors, lighting fixtures, or decor.",
+    "The skill draws on established design frameworks: Munsell and NCS color notation systems to predict how paint shifts under different bulbs, Illuminating Engineering Society (IES) brightness and color-temperature targets for ambient, task, and accent lighting, and millimeter-based clearance rules for comfortable movement. When visualization tools are connected, it also builds detailed prompts for photorealistic room previews.",
+    "You get concrete room layout recommendations, layered lighting specs, material pairings, and image-generation prompts ready to test in your actual space. It focuses strictly on interior rooms and styling—structural wall modifications, building permits and codes, custom kitchen or bathroom cabinetry engineering, 3D modeling implementation, and exterior landscaping remain outside its scope."
+  ],
+  "capabilities": [
+    "Optimize room layouts using primary and secondary traffic path clearances in millimeters",
+    "Calculate layered ambient, task, and accent lighting with IES lux and Kelvin targets",
+    "Select harmonious interior paint palettes using Munsell Hue, Value, and Chroma",
+    "Evaluate furniture scale, rug proportions, and sofa-to-table spacing",
+    "Advise on cohesive styles including Scandinavian, Japandi, Mid-Century Modern, and Maximalist",
+    "Craft detailed photorealistic room render prompts with negative constraints for image generators"
+  ],
+  "useCases": [
+    "You are furnishing a small living room and want to make sure a sectional sofa and coffee table leave comfortable walking paths.",
+    "Your home office feels harsh at night and dim during the day, and you need a layered lighting plan with specific bulb temperatures.",
+    "You picked a wall paint online that looks muddy in your north-facing bedroom and want a Munsell-grounded palette with sample-testing guidance.",
+    "You want to preview how a Japandi or Mid-Century Modern redesign could look before buying new furniture."
+  ],
+  "howItWorks": [
+    "Collects your room dimensions, natural light direction, existing furniture, functional needs, and preferred aesthetic.",
+    "Maps primary and secondary circulation paths first so furniture placement never blocks natural movement through the room.",
+    "Applies IES lighting layers and color-temperature guidelines for morning, daytime, evening, and nighttime comfort.",
+    "Recommends Munsell-based color harmonies and proportion adjustments, reminding you to test paint samples under your own lighting.",
+    "Optionally sends structured prompts to connected Stability AI, Ideogram, or SketchUp tools to visualize the updated room."
+  ],
+  "requirements": [
+    "Optional Stability AI, Ideogram, or SketchUp MCP server integration if you want the agent to generate room images or 3D models directly"
+  ],
+  "examplePrompts": [
+    "Help me rearrange my 4m by 5m living room so the sofa, coffee table, and reading chair have proper walking clearance.",
+    "Design a layered lighting plan for my kitchen and dining area with recommended brightness levels and warm evening bulbs.",
+    "Suggest a calm Japandi color palette for a dim north-facing bedroom and explain how to test paint samples.",
+    "Write a photorealistic room render prompt for a Scandinavian living room with oak accents and soft morning light."
+  ],
+  "tags": [
+    "interior-design",
+    "space-planning",
+    "lighting",
+    "color-theory",
+    "home-decor"
+  ]
+}

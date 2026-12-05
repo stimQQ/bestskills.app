@@ -1,0 +1,43 @@
+{
+  "tagline": "Transforms fragmented cultural references into traced asset indexes, luxury poster concepts, and image prompts.",
+  "overview": [
+    "Built for brand designers, art directors, and creative teams working with cultural photography, traditional crafts, manuscripts, or heritage motifs, this design system turns scattered visual references into refined posters, luxury key visuals, exhibition graphics, and editorial covers. It explicitly avoids cliché tourist-souvenir collages and template borders in favor of restrained, modern compositions.",
+    "For folders or batches of 10 or more images, it first builds a structured asset index with system IDs, source classifications, and four cultural-safety risk tiers that isolate sacred texts, mantras, full deity paintings, and ritual objects from casual commercial use. It then extracts abstract visual genes—such as stitch rhythm, woodblock misregistration, architectural joinery, or three-color palettes—alongside bold typographic layout moves.",
+    "For single posters or brand campaigns, it skips heavy menus and distills your art direction into a compact 80-to-160-word English image-generation prompt, complete with traceable source notes. Because image generators handle complex scripts poorly, it also flags any Chinese, Tibetan, dates, or brand copy that should be re-typeset in Figma, Photoshop, or Illustrator."
+  ],
+  "capabilities": [
+    "Indexes batches of 10 or more cultural images with IDs, visual roles, weights, and source types",
+    "Isolates sacred texts, deities, and ritual objects under four cultural-safety risk levels",
+    "Translates traditional crafts into modern graphic genes like material texture, scale, and shadow",
+    "Applies bold editorial typography moves instead of generic centered title-over-image layouts",
+    "Extracts structural layout logic from reference posters without copying coordinates literally",
+    "Distills complex art direction into compact English prompts under 1,200 characters with source traces"
+  ],
+  "useCases": [
+    "You have a folder of 40 heritage craft photos and need them indexed, safety-screened, and turned into a luxury campaign direction.",
+    "You want a modern fragrance or fashion key visual inspired by traditional embroidery or woodblock prints without looking like a souvenir.",
+    "You liked an editorial poster layout and want to rebuild its proportions and typography hierarchy around your own cultural product."
+  ],
+  "howItWorks": [
+    "Routes your request based on scope—indexing batches of 10+ files first or jumping straight into art direction for 1-9 references.",
+    "Tags source types, isolates culturally sensitive elements, and extracts visual genes across composition, color, texture, and typography.",
+    "Selects a poster route and one intentional typographic or structural layout move suited to your brand or exhibition.",
+    "Delivers a compact English image-generation prompt, source trace table, and notes on which Chinese, Tibetan, or brand text to re-typeset manually."
+  ],
+  "requirements": [
+    "An external AI image generator to render the final image-generation prompts",
+    "A design editor such as Figma, Photoshop, or Illustrator if precise Chinese, Tibetan, or brand typography must be typeset manually"
+  ],
+  "examplePrompts": [
+    "Index this folder of 35 traditional textile and architecture photos and extract visual genes for a brand campaign.",
+    "Turn these three ceramic craft references into a minimal luxury 9:16 key visual prompt.",
+    "Adapt the split-page typography layout of this reference poster for a modern tea exhibition cover."
+  ],
+  "tags": [
+    "poster-design",
+    "art-direction",
+    "brand-visuals",
+    "cultural-heritage",
+    "image-prompts"
+  ]
+}

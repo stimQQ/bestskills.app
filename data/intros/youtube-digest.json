@@ -1,0 +1,37 @@
+{
+  "tagline": "Extracts YouTube transcripts, cleans up proper nouns, saves Korean summaries and translations, and quizzes you on what you watched.",
+  "overview": [
+    "YouTube Digest is a learning assistant designed mainly for Korean-speaking users who want to turn long YouTube videos into readable study notes and check their understanding afterward. Given any video URL, it uses bundled shell scripts to pull video metadata and subtitles directly rather than asking you to copy-paste transcripts by hand.",
+    "What sets it apart from a basic video summary is its cleanup and active-recall workflow. After extracting Korean or English subtitles with shell scripts, it runs web searches to fix garbled names and technical terms in auto-generated captions, writes a structured Markdown file with a summary, practical takeaways, and a full timestamped Korean translation, and saves it locally. It then runs a 9-question interactive quiz across basic, intermediate, and advanced tiers.",
+    "You end up with a local Markdown study note updated with your quiz score and wrong-answer explanations, plus options to take a fresh quiz or launch web-based deep research on follow-up topics. Its subtitle scripts prioritize Korean and English captions in order from manual to auto-generated, mark unclear audio honestly, and rely on a local command-line downloader."
+  ],
+  "capabilities": [
+    "Extracts video title, channel, upload date, duration, and tags from any YouTube URL.",
+    "Pulls manual or auto-generated Korean and English subtitles with priority ordering.",
+    "Searches the web to correct misrecognized proper nouns and brand names in auto-captions.",
+    "Saves a dated Markdown note containing a summary, key insights, takeaways, and timestamped Korean translation.",
+    "Tests comprehension with a 9-question interactive quiz across three difficulty levels and logs wrong-answer explanations.",
+    "Offers optional follow-up quizzes or web-based deep research after you finish the first test."
+  ],
+  "useCases": [
+    "You want to study an hour-long English tech talk and keep a clean Korean summary and translated transcript in your notes.",
+    "You watched a tutorial with messy auto-captions and want technical product names fixed before saving the transcript.",
+    "You want to test whether you actually retained the main ideas from a lecture video using tiered quiz questions."
+  ],
+  "howItWorks": [
+    "Shell scripts call yt-dlp to fetch the video's metadata and download Korean or English subtitles.",
+    "The agent runs web searches using the video title and speaker name to verify and fix misspelled proper nouns in the captions.",
+    "It writes a structured Markdown digest with summary, insights, and Korean transcript into your local readings folder.",
+    "It quizzes you three questions at a time across three difficulty tiers, explains misses, and appends your score to the file."
+  ],
+  "requirements": [
+    "yt-dlp installed on your computer so the metadata and subtitle extraction scripts can run.",
+    "Optional: Google Chrome logged into YouTube if you need to pull subtitles from member-only or restricted videos."
+  ],
+  "examplePrompts": [
+    "Summarize and translate this YouTube video into Korean study notes: https://www.youtube.com/watch?v=...",
+    "Give me a YouTube digest and comprehension quiz for this AI conference talk.",
+    "Extract and fix the transcript from this YouTube URL and save the takeaways."
+  ],
+  "tags": ["youtube", "korean", "transcripts", "study notes", "quiz"]
+}

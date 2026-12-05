@@ -1,0 +1,46 @@
+{
+  "tagline": "Captures, compiles, queries, and audits an interlinked Markdown Second Brain vault in Obsidian without modifying your personal folders.",
+  "overview": [
+    "Second Brain is for writers, researchers, and knowledge workers who keep personal notes in Obsidian or any folder of Markdown files. Following a three-layer architecture—raw sources, compiled topic pages, and generated outputs—it turns messy links, highlights, and braindumps into an organized wiki where concepts link to one another instead of piling up by source.",
+    "Rather than dumping notes into arbitrary folders, the workflow reads your vault's own schema document first and respects strict boundaries. Capture mode saves raw material with type prefixes and fetches readable text from URLs without deleting originals. Compile mode merges new takeaways into existing concept pages, updates the master index, and enforces cross-links. Query, lint, connect, and search modes answer questions strictly from your notes, flag contradictions or stale pages, and suggest missing links.",
+    "You end up with a clean, cross-linked Markdown knowledge base and saved research outputs in your vault, with optional PDF or HTML rendering via pandoc. It intentionally leaves personal folders like Daily, Projects, Inbox, and Tasks untouched, never deletes raw sources, and works best with a Markdown vault or git-synced repository."
+  ],
+  "capabilities": [
+    "Captures URLs, highlights, tweets, PDFs, or braindumps into a raw folder with type-prefixed filenames.",
+    "Fetches full readable article text for saved URLs instead of storing bare bookmarks.",
+    "Compiles unprocessed raw notes into concept-based wiki pages with mandatory wikilink connections and source citations.",
+    "Answers questions strictly from your internal wiki and raw corpus, surfacing contradictions and saving reports to outputs.",
+    "Lints the vault to uncover orphan pages, unprocessed sources, stale volatile topics, contradictions, and topic gaps.",
+    "Suggests missing wikilinks across related pages and searches raw and compiled notes with quick excerpts."
+  ],
+  "useCases": [
+    "You read articles and save highlights all week and want them turned into clean, linked concept pages.",
+    "You want to ask a question across months of personal research and get a cited summary built only from your notes.",
+    "Your Obsidian wiki has grown messy and you want to find orphan pages, contradictions, and unlinked topics.",
+    "You want cloud or scheduled agents to capture raw notes into a git-synced vault without causing merge conflicts."
+  ],
+  "howItWorks": [
+    "Reads its vault configuration and checks your vault's own schema instructions before touching any files.",
+    "Routes your request to one of six modes: capture, compile, query, lint, connect, or search.",
+    "Saves incoming material with date metadata into the raw folder, or compares raw files against wiki sources to find unprocessed items.",
+    "Merges extracted concepts into existing wiki pages or new topic pages, updates the master index, and adds connection links.",
+    "Saves query answers into the outputs folder and respects off-limits folders like Projects, Daily, Inbox, and Tasks."
+  ],
+  "requirements": [
+    "A local Markdown knowledge vault (such as Obsidian), defaulting to Documents/SecondBrain or the SECOND_BRAIN_VAULT path.",
+    "Optional git hosting and Obsidian's Git plugin if you want multiple devices or remote agents capturing into the vault."
+  ],
+  "examplePrompts": [
+    "Save this article URL and my highlights to my second brain.",
+    "Compile all unprocessed raw notes into my wiki and update the index.",
+    "Query my brain on what my notes say about sleep and caffeine.",
+    "Lint my wiki for orphan pages, stale topics, and missing connections."
+  ],
+  "tags": [
+    "second brain",
+    "obsidian",
+    "knowledge base",
+    "note taking",
+    "markdown"
+  ]
+}

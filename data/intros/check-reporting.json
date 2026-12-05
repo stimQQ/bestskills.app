@@ -1,0 +1,44 @@
+{
+  "tagline": "Audits medical and clinical manuscripts item by item against 49 reporting guidelines and risk-of-bias checklists before journal submission.",
+  "overview": [
+    "Check Reporting helps medical researchers, biostatisticians, and clinical authors verify that their study manuscripts meet official journal reporting standards before peer review. It covers 49 bundled reporting guidelines and risk-of-bias tools—including STROBE, CONSORT 2025, STARD-AI, TRIPOD+AI, TRIPOD-LLM, PRISMA 2020, QUADAS-3, RoB 2, CARE, and ARRIVE 2.0—spanning clinical trials, observational cohorts, diagnostic studies, and medical AI.",
+    "Instead of checking compliance loosely from memory, the agent matches your study design to the right vendored checklist, audits the entire paper—including tables, figures, supplements, and references—and grades every item as PRESENT, PARTIAL, MISSING, or N/A. It also runs Python verification scripts to catch mismatched PROSPERO registration dates, PRISMA flow-diagram math errors, and inconsistent AI framework naming.",
+    "It produces a detailed internal audit report and machine-readable JSON file clearly flagged as a working review rather than an official submission form, alongside an optional submission-checklist export. When an analysis involves an unbundled guideline or a vendored summary that paraphrases published wording, you are instructed to double-check exact item phrasing against the journal's official form."
+  ],
+  "capabilities": [
+    "Audits manuscripts against 49 vendored clinical reporting guidelines, AI extensions, and risk-of-bias instruments",
+    "Scores every checklist item as PRESENT, PARTIAL, MISSING, or N/A with exact manuscript locations and concrete fixes",
+    "Checks Results and Discussion section boundaries so interpretation and new data do not cross into the wrong section",
+    "Verifies PROSPERO registration ID format and timing consistency between protocol amendments and data extraction",
+    "Audits PRISMA flow-diagram arithmetic and round-by-round screening counts with bundled Python scripts",
+    "Flags missing non-waivable critical items and exports both an internal working audit and a clean submission checklist"
+  ],
+  "useCases": [
+    "You finished a randomized trial or observational cohort paper and want to catch missing CONSORT or STROBE details before submitting.",
+    "You built a clinical AI or large language model study and need to check compliance with STARD-AI, TRIPOD+AI, or TRIPOD-LLM.",
+    "You are submitting a systematic review and want automated verification that your PRISMA 2020 flow counts match your screening logs and text.",
+    "A journal editor requested a specific reporting checklist, and you want an item-by-item location table ready to verify."
+  ],
+  "howItWorks": [
+    "Detects your study design or uses the guideline you name, then runs a guard script to load the matching vendored checklist file.",
+    "Reads the full manuscript, tables, captions, and references to score each checklist item, check section boundaries, and verify critical items.",
+    "Runs Python audit scripts when applicable to verify checklist freshness, registration IDs, PRISMA flow arithmetic, and AI framework naming.",
+    "Writes an internal working Markdown audit and structured JSON report with prioritized action items, or exports a submission-ready checklist template."
+  ],
+  "requirements": [
+    "Python 3 to run the bundled checklist verification, PRISMA arithmetic, and framework-naming scripts"
+  ],
+  "examplePrompts": [
+    "Audit our observational cohort manuscript against the STROBE checklist and list any missing or partial items.",
+    "Check this systematic review draft against PRISMA 2020 and verify that our Figure 1 screening numbers add up.",
+    "Run a TRIPOD+AI and MI-CLEAR-LLM reporting check on our clinical machine learning paper.",
+    "Audit our clinical trial protocol against SPIRIT 2025 and flag any registration timing inconsistencies."
+  ],
+  "tags": [
+    "medical-research",
+    "prisma",
+    "consort",
+    "strobe",
+    "compliance"
+  ]
+}

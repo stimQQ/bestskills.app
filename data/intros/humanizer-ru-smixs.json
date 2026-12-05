@@ -1,0 +1,44 @@
+{
+  "tagline": "Edit Russian text to strip AI clichés and bureaucratic phrasing, or audit drafts for 38 machine-writing patterns without rewriting.",
+  "overview": [
+    "This Russian-language editing and AI-detection skill removes machine-generated clichés, corporate jargon (kantselyarit), and filler from Russian drafts while preserving every fact, number, example, and call to action. It is built for Russian writers, editors, marketers, and bloggers cleaning up AI-assisted drafts or checking whether a text reads like a chatbot.",
+    "What sets it apart is a strict three-phase workflow—audit, targeted edit, and verification—so editing never blurs detection. It checks drafts against 38 documented Russian AI-slop patterns, a five-paragraph outline test for robotic structure, and hard bans on traits like negative parallelisms, em dashes, math symbols in prose, rhetorical questions, and chatbot copy-paste artifacts. It also refuses hollow synonym swaps and injects natural voice tailored to surrounding paragraphs. A separate read-only detect mode scores a draft and flags over-corrected humanizer output without altering a word.",
+    "You receive the clean edited Russian text first, followed by an optional summary listing only real edits verified by an included Python linter script (or a manual checklist if Python is unavailable). It is explicitly not meant for writing text from scratch, translating, spelling checks, code, or legal and academic papers."
+  ],
+  "capabilities": [
+    "Audits Russian drafts against 38 documented AI-writing patterns and chatbot copy-paste artifacts",
+    "Applies hard bans on negative parallelisms, em dashes, math symbols in prose, and rhetorical questions",
+    "Preserves original facts, statistics, links, offers, and calls to action while cutting filler",
+    "Runs a structural outline test on long drafts to fix robotic paragraph flow before word edits",
+    "Verifies final output with a deterministic Python linter and optional blind second-pass check",
+    "Offers a read-only detect mode that scores AI likelihood and flags over-processed humanizer text"
+  ],
+  "useCases": [
+    "You drafted a Russian blog post or landing page with an AI assistant and need to strip robotic phrasing without losing the offer.",
+    "A colleague sent you an article in Russian and you want an evidence-backed audit of whether it was AI-generated before publishing.",
+    "Your Russian newsletter sounds dry and bureaucratic, and you want tighter sentences with a natural human rhythm.",
+    "You want to check a finished draft for hidden chatbot artifacts, banned dashes, or formulaic contrasts."
+  ],
+  "howItWorks": [
+    "Reads the pattern reference guide and any user correction history, then audits your Russian draft in a findings table without editing yet.",
+    "Deletes filler, replaces vague claims only with facts present in your original context, simplifies phrasing, and matches the surrounding voice.",
+    "Runs the local Python linter script on the clean draft until zero errors remain, checks a manual quality list, and optionally runs a blind review pass.",
+    "In detect mode, runs the linter and scores pattern clusters across vocabulary, structure, and tone to deliver a verdict without rewriting."
+  ],
+  "requirements": [
+    "Python 3 (optional) to run the included scripts/lint.py automated pattern checker; a manual checklist works if Python is unavailable"
+  ],
+  "examplePrompts": [
+    "Edit this Russian article draft to remove AI clichés and bureaucratic phrasing while keeping all numbers and links.",
+    "Check this Russian post for AI-writing patterns and give me a table of findings without rewriting it.",
+    "Clean up this Russian product landing page so it sounds natural and keeps the deadline and call to action intact.",
+    "Audit this five-paragraph Russian essay with the outline test and fix any robotic structure."
+  ],
+  "tags": [
+    "russian",
+    "editing",
+    "copywriting",
+    "ai-detection",
+    "writing"
+  ]
+}

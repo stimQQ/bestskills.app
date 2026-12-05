@@ -1,0 +1,33 @@
+{
+  "tagline": "Rewrites stiff AI-generated Hungarian text into natural native prose by fixing 26 Hungarian-specific and universal writing patterns.",
+  "overview": [
+    "Built in Hungarian for writers, editors, marketers, and communicators polishing Hungarian drafts, Hungarian Humanizer removes robotic AI phrasing without changing facts or oversimplifying ideas. It applies native Hungarian stylistic norms—direct phrasing, varied sentence length, natural word repetition, restrained tone, and expressive particles—so the text reads as if a Hungarian author wrote it.",
+    "Instead of applying generic English editing habits, it targets 26 documented patterns: 12 Hungarian-specific issues such as awkward passive circumlocutions, missing particles like hát or bizony, English word-order calques, and stacked possessives, plus 14 universal AI tells like inflated claims, flattering openers, and filler transitions. Drafts under 500 words are rewritten directly with a brief change summary, while longer drafts get a pattern audit first so you can clarify intentional style choices.",
+    "You receive the revised Hungarian text and an optional bulleted summary of edits explaining which patterns were changed, while code snippets, English technical terms, quotations, and English sections in bilingual texts remain untouched. It respects your original formal or informal register, flags already natural drafts without unnecessary edits, and avoids inventing new claims or examples."
+  ],
+  "capabilities": [
+    "Identifies and fixes 12 Hungarian-specific AI writing traps, including passive circumlocutions, missing particles, and stacked possessives.",
+    "Removes 14 universal AI habits such as exaggerated significance, sycophantic openers, and empty transition phrases.",
+    "Restores natural Hungarian topic-comment word order, varied sentence rhythm, and understated native tone.",
+    "Switches between direct editing for drafts under 500 words and audit-first review for longer texts.",
+    "Preserves original facts, formal or casual register, code blocks, technical terms, and English passages in mixed texts."
+  ],
+  "useCases": [
+    "You drafted a Hungarian blog post or newsletter with AI and want to strip out stiff translated-sounding phrasing.",
+    "You are editing a 1,200-word Hungarian article and want an audit of suspicious AI patterns before rewriting.",
+    "You have a bilingual Hungarian-English technical document and need only the Hungarian paragraphs naturalized."
+  ],
+  "howItWorks": [
+    "Reads your Hungarian draft and checks whether it is under or over 500 words and what register it uses.",
+    "For longer texts, lists detected AI patterns and asks about any borderline stylistic choices before editing.",
+    "Rewrites the Hungarian segments to restore natural word order, particles, and varied rhythm without altering facts or English terms.",
+    "Returns the polished Hungarian text alongside a short summary of the patterns fixed, unless you ask for text only."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Humanize this Hungarian product announcement so it sounds direct and natural without changing any facts.",
+    "Audit this 900-word Hungarian article for AI writing patterns first, then rewrite it after I confirm.",
+    "Clean up the Hungarian sections of this mixed Hungarian-English technical guide without touching code or English terms."
+  ],
+  "tags": ["hungarian", "editing", "writing", "humanizer", "localization"]
+}

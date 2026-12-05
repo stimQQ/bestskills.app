@@ -1,0 +1,44 @@
+{
+  "tagline": "Breaks down academic papers into a 13-part deep dive covering intuition, scratch math, experiments, and follow-up ideas.",
+  "overview": [
+    "Paper Reading turns dense academic papers—supplied as PDF files, arXiv or OpenReview links, paper titles, or web URLs—into clear, deeply reasoned English summaries. It is built for students, engineers, and researchers who want to understand how a paper works under the hood, rather than just skimming an abstract or copying highlights.",
+    "Rather than producing a generic bullet summary, it follows a strict 13-part guide: reconstructing how the authors likely arrived at the idea without hindsight bias, explaining the core intuition plainly, walking through a concrete input-to-output example, deriving math step by step from scratch for readers with lighter math backgrounds, mapping experiments as question-test-answer chains, and identifying the paper's weakest assumption, a one-week reproduction test, and a counterexample.",
+    "It also searches for follow-up papers, proposes a novel next-step research idea in a clear human voice, and strictly separates explicit paper claims, established literature facts, evidence-based inferences, and open speculation so guesses are never presented as facts. You need an agent capable of reading PDFs or searching web and arXiv sources."
+  ],
+  "capabilities": [
+    "Reconstructs the authors' probable motivation from prior failures without relying on hindsight.",
+    "Explains the core intuition and walks through the complete input-to-output pipeline with a concrete example.",
+    "Derives key mathematical formulas step by step from scratch using proper math notation.",
+    "Summarizes experiments as clear question, test, and answer chains rather than raw number tables.",
+    "Identifies the most vulnerable assumption, a one-week minimal reproduction plan, and a counterexample test.",
+    "Searches follow-up literature and proposes a non-incremental next-step research direction.",
+    "Separates explicit paper claims, prior facts, reasoned inferences, and uncertain speculation."
+  ],
+  "useCases": [
+    "You have an arXiv paper PDF with heavy math and need step-by-step derivations explained from basic principles.",
+    "You are preparing for a lab reading group and want the core intuition, experimental logic, and weakest assumption laid out clearly.",
+    "You want a one-week minimal reproduction plan and a counterexample idea to stress-test a new method.",
+    "You need to see what follow-up papers extended or challenged a paper before starting your own research."
+  ],
+  "howItWorks": [
+    "You provide a paper PDF, title, or arXiv/OpenReview URL.",
+    "The agent reads the paper and uses search tools to gather background context and follow-up research.",
+    "It writes a structured 13-section English breakdown covering motivation, intuition, concrete pipeline steps, scratch math, and experimental logic.",
+    "It finishes with critique sections—weakest assumption, reproduction plan, counterexample, follow-ups, and a novel idea—while labeling facts versus inferences."
+  ],
+  "requirements": [
+    "An AI agent with PDF reading and web or academic search tools enabled"
+  ],
+  "examplePrompts": [
+    "Read this arXiv link and give me a full 13-part deep dive, including step-by-step math derivations.",
+    "Summarize this OpenReview paper PDF, reconstruct the authors' intuition, and suggest a 1-week reproduction experiment.",
+    "Break down the experimental logic, weakest assumption, and follow-up research for this paper title."
+  ],
+  "tags": [
+    "research-papers",
+    "arxiv",
+    "academic-reading",
+    "math-intuition",
+    "summarization"
+  ]
+}

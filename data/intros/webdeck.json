@@ -1,0 +1,47 @@
+{
+  "tagline": "Builds single-file animated HTML slide decks and converts PowerPoint files onto a fixed 16:9 stage that works on any screen.",
+  "overview": [
+    "Designed for speakers, founders, educators, and teams who want shareable web presentations without using front-end build tools, this skill creates standalone HTML slide decks with inline styling, custom typography, and smooth motion. It handles creating new decks from rough notes, converting existing PowerPoint files, and upgrading existing HTML slide presentations.",
+    "Instead of making you describe visual taste in abstract terms, it generates three contrasting single-slide HTML previews first—mixing safe presets, bold templates, and custom designs—so you can pick a look visually. Every slide uses a locked 1920x1080 widescreen stage that scales proportionally across laptops and phones without breaking layouts, and separates sparse speaker-led talks from denser reading-first decks.",
+    "You receive one portable HTML file that opens directly in any modern browser with keyboard navigation and built-in inline text editing so you can tweak copy right on screen. When you want to share further, optional post-delivery workflows can export a multi-page PDF file or publish the deck to Vercel."
+  ],
+  "capabilities": [
+    "Generate three distinct single-slide HTML style previews so you can choose a direction visually",
+    "Lock every slide onto a fixed 1920x1080 stage that scales cleanly across desktop and phone screens",
+    "Adapt layout density between sparse presenter-led keynotes and structured reading-first decks",
+    "Convert PowerPoint (.pptx) files into animated web decks while preserving text, images, and speaker notes",
+    "Evaluate your uploaded photos or brand logos and weave them into the slide outline from the start",
+    "Support inline text editing directly in the browser by pressing E and saving with Ctrl+S",
+    "Export finished HTML slides to PDF or deploy them to a live Vercel link when requested"
+  ],
+  "useCases": [
+    "You have rough notes for a startup pitch or conference talk and want a polished, animated presentation in one HTML file.",
+    "You have an outdated PowerPoint deck and want to convert its slides and images into a modern web presentation.",
+    "You need a self-contained reading deck for async team review where tables and diagrams never overflow on smaller screens.",
+    "You want to visually compare three design directions on your own title slide before committing to a full 15-slide build."
+  ],
+  "howItWorks": [
+    "Detects whether you are starting from scratch, converting a PowerPoint file, or enhancing an existing HTML deck, then gathers key details like purpose, length, and density.",
+    "Evaluates any images or logos you provide (or runs the PowerPoint extraction script) and builds three standalone HTML title-slide previews for visual comparison.",
+    "Generates the complete single-file HTML deck using your chosen style, a locked 16:9 stage CSS base, Google or Fontshare typography, and matching animations.",
+    "Verifies desktop and mobile rendering for text overflow or overlapping panels, opens the deck in your browser, and offers optional PDF export or Vercel deployment."
+  ],
+  "requirements": [
+    "A modern web browser to open, present, and inline-edit the generated HTML slide deck",
+    "Python 3 with the python-pptx package only if converting an existing PowerPoint (.pptx) file",
+    "Playwright (auto-installed on demand) for PDF export, or Node.js with a Vercel account and CLI for optional live web deployment"
+  ],
+  "examplePrompts": [
+    "Turn these rough product launch notes into a 12-slide speaker-led HTML presentation.",
+    "Convert my quarterly-review.pptx file into a clean, animated web slide deck.",
+    "Show me three style previews for an internal engineering architecture talk before building the full deck.",
+    "Enhance my existing HTML presentation to add two more slides without breaking the 16:9 layout."
+  ],
+  "tags": [
+    "presentations",
+    "slides",
+    "html",
+    "pptx",
+    "design"
+  ]
+}

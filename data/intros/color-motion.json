@@ -1,0 +1,44 @@
+{
+  "tagline": "Builds cohesive OKLCH palettes, smooth animated gradients, filmic color grades, and gamma-accurate video exports.",
+  "overview": [
+    "Color Motion helps motion designers and front-end developers pick restrained color palettes, eliminate muddy gray midpoints in animated gradients, apply consistent mood grading, and stop After Effects video renders from looking washed out across browsers and media players. It bridges web animation CSS with video color management so colors hold up from preview to final delivery.",
+    "Rather than guessing hex codes in standard RGB, the method uses perceptually uniform OKLCH and Lab color spaces to balance brightness across hues and keep gradient midpoints vivid. It pairs one primary color, one accent, and hue-tinted neutrals, constructs multi-layered mesh gradients with subtle grain and slow drift, and follows a strict five-step grading sequence.",
+    "For web deliverables, it outputs a single self-contained HTML file with an inline time-freeze parameter so headless Playwright screenshots can verify start, middle, and end frames for banding or dull transitions. For video workflows, it covers explicit Rec.709 versus sRGB working spaces, color-tag verification with ffprobe, and avoiding QuickTime's gamma shift."
+  ],
+  "capabilities": [
+    "Builds balanced motion palettes using one primary hue, one accent, and subtly tinted neutrals in OKLCH.",
+    "Prevents muddy gray gradient midpoints by interpolating CSS gradients and transitions in OKLCH or Lab.",
+    "Creates multi-radial mesh backgrounds with subtle noise grain and slow 8-to-20-second drift animations.",
+    "Applies a five-step color grading order from exposure and white balance through subtle split-toning.",
+    "Diagnoses and fixes washed-out After Effects renders with proper Rec.709 color tags and browser verification."
+  ],
+  "useCases": [
+    "Your blue-to-yellow animated background turns dull gray in the middle and needs smooth perceptual interpolation.",
+    "You want a standalone HTML mesh-gradient hero background with a dark palette that honors reduced-motion settings.",
+    "Your After Effects render looks great in the preview window but turns bright and milky in QuickTime or Chrome.",
+    "You need a disciplined five-step color grade to keep several motion clips visually consistent."
+  ],
+  "howItWorks": [
+    "Identifies whether your task needs a palette, animated web gradient, color grade, or video color-management fix.",
+    "Selects balanced OKLCH and hex values or diagnoses gamma mismatches across working space, export tags, and playback apps.",
+    "Generates CSS, standalone HTML with a time-freezing screenshot harness, or step-by-step After Effects color settings.",
+    "Captures and inspects start, midpoint, and end frames—or verifies video metadata with ffprobe—until transitions look clean."
+  ],
+  "requirements": [
+    "Optional: Node.js and Playwright if running the automated browser screenshot verification loop for HTML gradients",
+    "Optional: ffprobe or ffmpeg if checking embedded color tags on exported video files"
+  ],
+  "examplePrompts": [
+    "Create a restrained dark-mode OKLCH palette with a confident blue primary and warm amber accent for a product video.",
+    "Build a standalone HTML file with a slowly drifting mesh gradient and fine grain that stays vivid between colors.",
+    "My After Effects render looks washed out in Chrome compared to my comp viewer—help me fix the color tags.",
+    "Give me CSS to smoothly animate a button color transition in OKLCH without jumping or turning muddy."
+  ],
+  "tags": [
+    "color",
+    "oklch",
+    "gradients",
+    "color-grading",
+    "motion-design"
+  ]
+}

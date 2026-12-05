@@ -1,0 +1,45 @@
+{
+  "tagline": "Generates and edits PNG images via OpenAI's GPT Image 1.5 model with quality, aspect ratio, transparency, and mask controls.",
+  "overview": [
+    "GPT Image 1.5 connects your AI agent to OpenAI's gpt-image-1.5 model for creating new illustrations, icons, and photos or modifying existing image files inside your project folder. Built for designers, content creators, and developers, it handles both text-to-image creation and image editing, saving timestamped PNG files without cluttering your chat or skill folder.",
+    "Instead of asking you to configure API endpoints manually, the agent runs a bundled Python script via uv that routes new image requests through OpenAI's Responses API and routes edits through the Image API. You can ask in plain words for fast drafts or high-resolution renders, square, portrait, or landscape aspect ratios, transparent backgrounds for logos or mascots, full-image style changes, or targeted inpainting using a transparent PNG mask.",
+    "The script preserves your creative prompt wording, chooses descriptive timestamped filenames automatically, and saves each PNG directly into your current working directory rather than the skill folder. To stay fast, the agent passes input image paths directly to the script instead of reading image files beforehand, and requires your own OpenAI API key to run."
+  ],
+  "capabilities": [
+    "Generates new images from text descriptions in low, medium, or high quality presets.",
+    "Supports square (1024x1024), portrait (1024x1536), landscape (1536x1024), and automatic aspect ratios.",
+    "Creates images with transparent backgrounds alongside opaque or automatic backgrounds.",
+    "Edits an entire existing image from natural-language instructions using an auto-generated transparent mask.",
+    "Performs precise regional inpainting when paired with a PNG mask whose alpha-zero pixels mark edit areas.",
+    "Saves timestamped, descriptively named PNG outputs directly in your current working directory."
+  ],
+  "useCases": [
+    "You need a transparent-background cartoon mascot PNG for a website header or slide deck.",
+    "You want to turn an existing landscape photo into a watercolor painting or swap a grey sky for dramatic storm clouds.",
+    "You prepared a mask PNG over part of a room photo and want to insert a specific object cleanly into that area."
+  ],
+  "howItWorks": [
+    "You describe the image you want to create or pass an existing image path (plus an optional mask PNG) with editing instructions.",
+    "The agent maps plain phrases like 'quick', 'high quality', 'portrait', or 'transparent' to the matching script flags and generates a timestamped filename.",
+    "It executes the bundled Python script from your current working directory using uv and your OpenAI API key.",
+    "The script saves the resulting PNG file on disk and prints the output path, which the agent shares with you."
+  ],
+  "requirements": [
+    "OpenAI API key provided via the OPENAI_API_KEY environment variable or passed directly",
+    "uv (Python package and script runner) with Python 3.10 or higher to auto-install openai and pillow",
+    "Paid OpenAI API access for the GPT Image 1.5 model"
+  ],
+  "examplePrompts": [
+    "Generate a high-quality landscape image of a serene Japanese garden with cherry blossoms.",
+    "Create a cute cartoon cat mascot on a transparent background.",
+    "Edit photo.jpg to make the sky look dramatic with storm clouds without changing the foreground.",
+    "Use lounge.png and mask.png to add a pink flamingo swimming inside the masked pool area."
+  ],
+  "tags": [
+    "image generation",
+    "image editing",
+    "openai",
+    "inpainting",
+    "png"
+  ]
+}

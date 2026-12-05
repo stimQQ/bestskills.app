@@ -1,0 +1,38 @@
+{
+  "tagline": "Applies proper Russian typography automatically and edits Russian articles, UX copy, and emails for clarity and clean style.",
+  "overview": [
+    "Ru Text is a Russian-language writing and editing guide for writers, editors, product teams, and anyone producing Russian prose. It quietly enforces Russian typographic standards on every Russian response—correct guillemets and nested quotes, em dashes with non-breaking spaces, en dashes for number ranges, decimal commas, grouped digits, and proper ruble and numero formatting—without requiring extra reminders.",
+    "When you ask for proofreading, rewriting, or quality scoring, it goes well beyond basic spellchecking. Drawing on specialized reference guides for Russian info-style, interface microcopy, business correspondence, punctuation, and grammar, it removes bureaucratic filler and AI clichés using a catalog of 92 stop-words, limits excessive dash usage, preserves third-party quotes untouched, and can score drafts from 0 to 10 across five dimensions alongside a clear list of changes."
+  ],
+  "capabilities": [
+    "Applies Russian typography rules silently on every Russian text output",
+    "Replaces bureaucratic filler and AI clichés using a 92-entry stop-word catalog",
+    "Reviews Russian punctuation, grammar, UX microcopy, articles, and business emails",
+    "Returns proofread text with a clear change list without overwriting files unasked",
+    "Scores Russian text quality from 0 to 10 across five dimensions"
+  ],
+  "useCases": [
+    "You are writing or translating Russian interface labels, error messages, and buttons and want natural, concise UX copy.",
+    "You drafted a Russian blog post or business email that sounds stiff or AI-generated and want bureaucratic stop-words cleaned up.",
+    "You need a thorough proofreading pass on a Russian article with proper guillemets, dashes, non-breaking spaces, and comma checks."
+  ],
+  "howItWorks": [
+    "Whenever you generate Russian text, the agent silently applies the core typography checklist for quotes, dashes, spaces, and numbers.",
+    "When you ask to proofread, edit, or polish text, it loads the relevant reference guide for info-style, UX writing, business emails, punctuation, or grammar.",
+    "It strips filler words and overused dashes while keeping quoted material, code blocks, and any style you explicitly requested intact.",
+    "For reviews, it returns the corrected version with a list of edits, or scores the text across five quality dimensions on request."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Proofread this Russian product announcement, fix all typography and punctuation, and list what you changed.",
+    "Clean up the AI-sounding bureaucratic phrasing in this Russian onboarding email while keeping a friendly tone.",
+    "Score this Russian landing page draft from 0 to 10 and rewrite the weak sections in clean info-style."
+  ],
+  "tags": [
+    "russian",
+    "copyediting",
+    "typography",
+    "ux-writing",
+    "proofreading"
+  ]
+}

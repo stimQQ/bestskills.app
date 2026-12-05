@@ -1,0 +1,47 @@
+{
+  "tagline": "Get a rigorous peer-review style audit, blocker triage, and revision roadmap for your LaTeX, Typst, or PDF manuscript before submitting.",
+  "overview": [
+    "Designed for researchers, graduate students, and co-authors who want an honest pre-submission stress test before sending a manuscript to a journal or conference. It works on English or Chinese academic papers written in LaTeX, Typst (a modern typesetting system), or exported PDF files, acting like a demanding reviewer rather than a line editor.",
+    "Rather than offering vague feedback, it pairs deterministic Python checks with structured review passes across editor, theory, literature, methodology, and logic perspectives. Every finding must be anchored to an exact quote or script result, separating mechanical checks—such as citation hygiene, abstract completeness, and repetitive phrasing—from deeper evaluations of overclaiming, contradictions, and experimental fairness.",
+    "Depending on the mode you choose, you get a fast readiness screen, a pass-or-fail submission gate, a full report with Markdown and HTML revision guides, or a comparison against a past review. It deliberately avoids rewriting your source files directly, and PDF audits skip source-only TeX checks when source files are absent."
+  ],
+  "capabilities": [
+    "Run a fast submission-readiness screen covering mechanical hygiene and potential blockers.",
+    "Simulate a multi-perspective peer review across editor, theory, literature, methodology, and logic roles.",
+    "Issue a calibrated pass-or-fail submission gate separating critical blockers from advisory notes.",
+    "Compare a revised draft against a previous audit to track fixes and spot regressions.",
+    "Flag overclaimed findings, internal contradictions, unfair baselines, and self-weakening phrasing.",
+    "Generate Markdown and HTML review reports alongside a prioritized revision roadmap."
+  ],
+  "useCases": [
+    "You are close to a conference deadline and want a fast gate check to catch anything that could trigger a desk rejection.",
+    "You finished a draft and want a critical, reviewer-style breakdown of your methodology, claims, and notation before co-authors read it.",
+    "You revised your manuscript after an earlier review and want to confirm all major issues were fixed without introducing new mechanical errors.",
+    "You only have a compiled PDF of a manuscript and need an evidence-backed list of logic gaps and unsupported claims."
+  ],
+  "howItWorks": [
+    "Locks in your manuscript path, output write-safety level, and audit mode—quick audit, deep review, gate, re-audit, or pre-polish check.",
+    "Runs local Python audit scripts to inspect citations, equations, abstract elements, concrete captions, and AI-tone phrasing frequencies.",
+    "Reviews the manuscript across five committee perspectives and section-level lanes, anchoring each issue to an exact passage from the paper.",
+    "Cross-checks quotes, merges duplicate complaints, and keeps automated script findings clearly separated from reviewer judgment.",
+    "Presents findings directly in chat or writes a structured review workspace with Markdown and HTML reports."
+  ],
+  "requirements": [
+    "Python 3 with the uv package runner to execute the audit and report scripts",
+    "PyMuPDF (and optionally pymupdf4llm) installed via pip when auditing PDF files",
+    "Optional API keys (such as Tavily, Firecrawl, or Semantic Scholar) only if you explicitly request online literature checks"
+  ],
+  "examplePrompts": [
+    "Run a quick audit on paper.tex and tell me what blocks submission.",
+    "Review this manuscript like a serious conference reviewer and list the biggest validity risks.",
+    "Gate this IEEE submission and separate critical blockers from minor recommendations.",
+    "Re-audit my revised draft against last week's review report and show what remains unresolved."
+  ],
+  "tags": [
+    "academic-writing",
+    "peer-review",
+    "audit",
+    "latex",
+    "research"
+  ]
+}

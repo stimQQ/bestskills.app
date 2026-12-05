@@ -1,0 +1,45 @@
+{
+  "tagline": "Turn YouTube, TikTok, Instagram, X, and local videos into Obsidian-ready Markdown notes with transcripts, frames, and timestamps.",
+  "overview": [
+    "Built for researchers, students, note-takers, and creators who want to capture what was said and shown in a video without rewatching the whole clip. It works with YouTube, Instagram, TikTok, X, Vimeo, Facebook, and local video or audio files, saving archival Markdown notes formatted for Obsidian or exporting plain text, JSON, SRT, and WebVTT subtitles.",
+    "Instead of downloading full video files every time, it routes requests through two Python scripts: for captioned YouTube videos, it grabs existing transcripts and metadata directly with no API key required; for other platforms, uncaptioned videos, or local recordings, it downloads media via yt-dlp, transcribes offline with Whisper, and generates an embedded frame contact sheet for clips up to three minutes.",
+    "You receive structured notes with clickable timestamps, creator provenance, and visual frames, or direct timestamped answers in chat when you only want a summary. It does not identify individual speakers, expand playlists, or bypass paywalls and private accounts, though it supports a browser fallback or explicit browser cookies when a site blocks anonymous downloads."
+  ],
+  "capabilities": [
+    "Fetch YouTube captions quickly without downloading video files or needing any API keys.",
+    "Download clips from TikTok, Instagram, X, Vimeo, and Facebook via yt-dlp for local transcription.",
+    "Transcribe local audio or video files offline with Whisper and custom term hints.",
+    "Build an embedded frame contact sheet for short videos to capture on-screen prompts and links.",
+    "Export archival Obsidian-ready Markdown notes, plain text, JSON, SRT, or WebVTT files.",
+    "Select preferred caption languages or request YouTube machine translation with clear source labels."
+  ],
+  "useCases": [
+    "You drop a YouTube talk link and want a clean, timestamped Markdown note saved straight into your Obsidian vault.",
+    "You need to summarize a short TikTok or Instagram tutorial whose key tool names and prompts appear only on screen.",
+    "You have a local recording of a product launch talk and want a Whisper transcript with accurate brand spelling.",
+    "You want to ask targeted questions about a long interview and jump straight to the matching timestamps."
+  ],
+  "howItWorks": [
+    "Checks whether you want a saved note, a summary answer, or a subtitle export, and chooses caption fetching or full media transcription.",
+    "Pulls captions and creator metadata directly for captioned YouTube links, switching to download and Whisper only when captions are unavailable.",
+    "Extracts an evenly spaced contact sheet of frames for short clips so on-screen text and visuals can be inspected alongside speech.",
+    "Writes the output file safely without overwriting existing notes unless authorized, recording language and source provenance."
+  ],
+  "requirements": [
+    "Python 3 with the youtube-transcript-api and requests packages for YouTube caption fetching",
+    "FFmpeg, ffprobe, yt-dlp, and a local Whisper CLI (mlx_whisper on Apple Silicon or whisper elsewhere) for non-YouTube sites, uncaptioned videos, or local files"
+  ],
+  "examplePrompts": [
+    "Save an Obsidian-ready Markdown note from this YouTube link into my notes folder.",
+    "Get the transcript and frame sheet from this TikTok video and tell me which tools are shown on screen.",
+    "Transcribe my local launch-talk.mp4 file with Whisper and expect the brand name HyperFrames.",
+    "Summarize this YouTube interview and include clickable timestamps for the main sections."
+  ],
+  "tags": [
+    "youtube",
+    "transcription",
+    "markdown",
+    "obsidian",
+    "video"
+  ]
+}

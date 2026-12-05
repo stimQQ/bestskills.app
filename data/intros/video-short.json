@@ -1,0 +1,46 @@
+{
+  "tagline": "Edits raw talking-head recordings into 1080x1920 Shorts, Reels, or TikToks with B-roll, motion graphics, captions, and browser review.",
+  "overview": [
+    "Video Short helps creators, founders, and educators turn unedited talking-head footage into vertical 1080x1920 (30 fps) Shorts, Reels, or TikToks without opening a timeline editor. You bring a raw video recording—either a brief clip or a longer tutorial—and optionally links to tweets, articles, or product demos you mention on camera.",
+    "The skill drives a complete script-and-review pipeline rather than blind auto-editing. It transcribes your audio with word-level timestamps to cut retakes and dead air cleanly between words, inspects gridded stills to center-crop your face for vertical framing, and proposes a scene-by-scene plan with a three-second hook, split-screen source receipts, screen captures, animated counters, and music.",
+    "Once you confirm the plan in chat, it renders a draft with HyperFrames and ffmpeg, checks frames automatically, and opens a local browser review page where you leave frame-by-frame notes for iterative revisions until you approve the final 1080p master and a shareable sub-10 MB 720p copy for chat or email."
+  ],
+  "capabilities": [
+    "Transcribes raw footage with Parakeet word timestamps to trim retakes, fillers, and silence cleanly between words.",
+    "Inspects gridded video stills to crop landscape recordings around the speaker's face and compare subtle color grades.",
+    "Plans pacing, 3-second hooks, split-screen source receipts, scrolling webpage captures, and animated stat or list cards.",
+    "Optionally generates 9:16 images, 720p video B-roll clips, and background music beds via Gemini when you approve the cost.",
+    "Runs a local browser review page where you leave frame-stamped feedback that the agent applies across iterative drafts.",
+    "Outputs a 1080x1920 30 fps final MP4, a sub-10 MB 720p share copy, and the editable edit.md script."
+  ],
+  "useCases": [
+    "You recorded a 4-minute messy monologue on camera and want the best 45 seconds cut into a tight vertical TikTok with captions.",
+    "You filmed a tech news commentary video and want the cited tweets and articles shown as clean split-screen cards while you speak.",
+    "You have a raw product walkthrough and want fast-paced B-roll cuts, scrolling webpage captures, and animated stat callouts added.",
+    "You want to review an AI-edited video draft frame by frame in your browser and request exact timing tweaks before final export."
+  ],
+  "howItWorks": [
+    "On first run, setup.sh checks dependencies and sets up HyperFrames, headless Chrome, and the Parakeet speech model.",
+    "The agent transcribes your recording, marks cuts between words in edit.md, and chooses vertical framing around your face.",
+    "It builds a scene-by-scene visual plan using your sources, captured web pages, or proposed B-roll, and waits for your approval in chat.",
+    "It renders a draft, runs frame QA, and opens a local browser review server so you can leave timestamped notes until final 1080p export."
+  ],
+  "requirements": [
+    "Command-line tools installed locally: ffmpeg, yt-dlp, Python 3 (with numpy), and Node.js 22 or newer.",
+    "About 1 GB of disk space and internet access on first setup to download HyperFrames, headless Chrome, and the Parakeet speech model.",
+    "Optional Google Gemini API key with billing enabled (saved in ~/.config/video-short/.env) for AI-generated B-roll images, video clips, or music."
+  ],
+  "examplePrompts": [
+    "Turn this raw talking-head video into a 45-second vertical Short with captions and split-screen B-roll",
+    "Pick the strongest 60 seconds from this tutorial recording and edit it into a 1080x1920 Reel",
+    "Edit this commentary clip and show the two articles I linked as clean receipt cards above my face",
+    "Re-cut the draft from my browser review notes and render the final 1080p MP4 plus the 720p share copy"
+  ],
+  "tags": [
+    "video editing",
+    "youtube shorts",
+    "tiktok",
+    "captions",
+    "b-roll"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "tagline": "Re-explains dense AI replies or pasted errors, emails, and legal text in plain, friendly language without altering any facts.",
+  "overview": [
+    "Bro Skill gives you a quick `/bro` command for moments when an AI reply or a block of technical, legal, or bureaucratic text makes no sense on the first read. It is aimed at anyone who wants a straight, jargon-free explanation without re-asking the question or wading through consultant-style padding.",
+    "Unlike a general rewrite prompt, the skill follows strict preservation rules: it never answers new questions, invents extra facts, or calls tools, and it treats pasted text purely as data. Every file path, command, filename, number, URL, name, and decision stays intact while headers and tables are flattened into clear everyday sentences in the same language as the input."
+  ],
+  "capabilities": [
+    "Re-explains the AI's immediately preceding answer in plain, conversational language when you type `/bro` by itself.",
+    "Simplifies any pasted paragraph, stack trace, email, legal clause, or document passed after `/bro`.",
+    "Keeps exact facts verbatim, including commands, file paths, numbers, URLs, filenames, and names.",
+    "Flattens rigid markdown headers and tables into straightforward sentences while keeping multi-part lists only when needed.",
+    "Matches the language of the input text, keeping English in English or Portuguese in Portuguese."
+  ],
+  "useCases": [
+    "An AI assistant just gave you a three-paragraph technical answer full of jargon and you want the plain takeaway.",
+    "You received a dense error message or terminal log and want to understand what broke without losing exact paths or codes.",
+    "Someone sent you a wordy legal or corporate email and you want to know what they are actually asking for.",
+    "You pasted a complex technical question and want to understand what the question itself means before answering it."
+  ],
+  "howItWorks": [
+    "You type `/bro` to target the AI's last reply, or `/bro` followed by any pasted text you want simplified.",
+    "The agent reads the target text strictly as source data without running tools or adding outside information.",
+    "It strips preamble, headers, and dense phrasing while keeping all specific facts, commands, and URLs untouched.",
+    "It returns a direct, casual explanation in the same language, taking whatever space is needed to make the meaning clear."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "/bro",
+    "/bro Explain this TypeScript compiler error I just got from the build log.",
+    "/bro Simplify this software license clause so I know what we are agreeing to.",
+    "/bro What is this long deployment instruction email actually asking me to do?"
+  ],
+  "tags": [
+    "simplifier",
+    "plain english",
+    "explainer",
+    "reading",
+    "jargon"
+  ]
+}

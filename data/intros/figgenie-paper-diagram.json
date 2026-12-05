@@ -1,0 +1,47 @@
+{
+  "tagline": "Draws print-ready SVG system architecture, mechanism, and AI-conference Figure 1 diagrams modeled on thousands of top papers.",
+  "overview": [
+    "Academic researchers writing for systems venues like OSDI, SOSP, NSDI, and ASPLOS or AI conferences like NeurIPS, ICML, and CVPR can turn rough paper notes into publication-grade diagrams. It produces clean SVG vector graphics—an editable image format that stays crisp at any zoom—sized accurately to match exact journal column widths.",
+    "Unlike generic chart generators, it draws from empirical measurements of over 4,000 rated paper figures, enforcing strict typography floors, restrained palettes, and domain-specific part libraries. The agent drafts a structured brief and specification first, searches visual exemplars from published papers, measures every label before drawing, and runs an automated lint-and-render loop to fix overlaps and crooked lines.",
+    "You finish with a standalone SVG file containing embedded open fonts and inlined bitmap samples, a print-ready PDF, a PNG preview, and a matching caption draft. It intentionally excludes statistical data plots or charts and lets you convert the final vector diagram into an editable PowerPoint slide deck on request."
+  ],
+  "capabilities": [
+    "Builds systems architecture, internal mechanism walkthroughs, and full-width AI Figure 1 teaser diagrams",
+    "Matches column widths and conventions for OSDI, NSDI, NeurIPS, ICML, ICLR, CVPR, ACL, and AAAI",
+    "Searches thousands of curated paper exemplars and reusable vector parts for transformers, agents, and systems",
+    "Measures text widths and renders vector TeX math formulas before placing boxes and arrows",
+    "Runs automated layout linting and visual PNG inspection to eliminate crossings, bleed, and misalignment",
+    "Exports self-contained SVGs, print PDFs, and optional editable PowerPoint decks with native shapes"
+  ],
+  "useCases": [
+    "You finished drafting a NeurIPS paper and need a clear Figure 1 overview combining a stage pipeline with sample model inputs.",
+    "Your systems paper has a messy slide-style sketch of a cache protocol that needs to be redrawn to fit a single-column OSDI layout.",
+    "You want to critique an existing architecture diagram against top-venue visual conventions before submitting camera-ready files.",
+    "Your co-author wants an editable PowerPoint version of your finished SVG paper figure for an upcoming conference talk."
+  ],
+  "howItWorks": [
+    "The agent reads your paper notes or draft, writes a structured brief confirming new versus existing components, and waits for your approval.",
+    "It generates a validated specification file and queries the bundled corpus for matching layout templates and published paper exemplars.",
+    "After measuring labels and optional TeX formulas with Python scripts, it authors the SVG element by element with structured IDs.",
+    "A check script renders a PNG preview and flags typography, contrast, and alignment issues so the agent can inspect and refine the drawing.",
+    "Once approved, export scripts embed fonts and local bitmaps into a final SVG, PDF, and optional PowerPoint file."
+  ],
+  "requirements": [
+    "Python 3 with lxml, Pillow, and Playwright with Chromium installed (fontTools optional)",
+    "Node.js 18 or later if rendering LaTeX math formulas inside figures",
+    "Python package python-pptx and Microsoft Office mathml2omml.xsl if exporting to editable PowerPoint"
+  ],
+  "examplePrompts": [
+    "Turn these paper sections on our distributed kv-cache into a double-column OSDI architecture SVG figure.",
+    "Help me design a NeurIPS Figure 1 pipeline diagram showing our multi-agent reasoning loop with sample prompts.",
+    "Critique and redraw this rough mechanism diagram to match top systems conference standards.",
+    "Export our approved final SVG diagram as a print-ready PDF and an editable PowerPoint slide."
+  ],
+  "tags": [
+    "diagrams",
+    "academic",
+    "svg",
+    "research",
+    "illustration"
+  ]
+}

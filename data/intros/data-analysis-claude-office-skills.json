@@ -1,0 +1,44 @@
+{
+  "tagline": "Turns Excel and CSV spreadsheets into structured statistical summaries, insight reports, chart recommendations, and ready-to-paste formulas.",
+  "overview": [
+    "Data Analysis helps office workers, analysts, and business owners make sense of spreadsheet files without writing code. You share an Excel (.xlsx or .xls) or CSV file and describe what you want to learn, whether that is exploring an unfamiliar table, checking sales or customer metrics, or spotting financial trends. It supports requests and reports in both English and Chinese.",
+    "Instead of giving loose commentary, the skill organizes its output into fixed templates: a dataset overview with row counts, column types, missing values, and duplicate checks; statistical summaries with mean, median, standard deviation, and range; executive insight reports; and ready-to-use Excel or Google Sheets formulas with plain explanations. It also maps your question to specific chart types, pivot table layouts, and cohort retention tables.",
+    "Because it works as an analysis and reporting guide rather than a standalone calculation engine, it notes that it cannot directly run code on your files, and large tables may require sampling. Complex statistical modeling or live data feeds still need dedicated analytics tools, though it can pair with an office MCP server if your setup has one."
+  ],
+  "capabilities": [
+    "Summarizes spreadsheet structure, column data types, missing values, and potential duplicate rows.",
+    "Produces statistical breakdowns including mean, median, standard deviation, minimum, and maximum values.",
+    "Builds executive insight reports covering key metrics, trends, and recommended next actions.",
+    "Writes Excel and Google Sheets formulas such as SUMIFS and VLOOKUP with step-by-step explanations.",
+    "Recommends chart types with axis and series mappings for trends, distributions, comparisons, or correlations.",
+    "Designs pivot table layouts and monthly customer cohort retention tables."
+  ],
+  "useCases": [
+    "You exported a 1,200-row sales CSV and need a quick overview of data quality issues and top-performing products.",
+    "You want to compare Q1 and Q2 revenue by region and get the exact Excel SUMIFS formula to calculate it yourself.",
+    "You need a clean summary of customer churn and lifetime value trends before a weekly team review.",
+    "You are unsure whether a scatter plot, histogram, or bar chart fits your survey numbers best."
+  ],
+  "howItWorks": [
+    "You share an Excel or CSV file along with your question or preferred output format.",
+    "The agent inspects the table structure, checks for missing values or duplicates, and groups columns by type.",
+    "Depending on your goal, it applies the matching template for exploratory statistics, sales, customer, or financial metrics.",
+    "It delivers a structured markdown report with key numbers, formula snippets, or chart and pivot table specifications."
+  ],
+  "requirements": [
+    "Optional: an office MCP server (such as office-mcp) if you want the agent to read Excel workbooks and build charts directly."
+  ],
+  "examplePrompts": [
+    "Give me an overview of this sales CSV and flag any missing values or duplicates.",
+    "Calculate profit margins by product from this Excel sheet and highlight the main trends.",
+    "Write an Excel formula to sum revenue by region starting from January 2025 and explain how it works.",
+    "What chart should I use to compare Q1 vs Q2 performance across customer segments?"
+  ],
+  "tags": [
+    "data analysis",
+    "spreadsheets",
+    "excel",
+    "reporting",
+    "formulas"
+  ]
+}

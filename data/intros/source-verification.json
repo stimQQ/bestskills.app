@@ -1,0 +1,41 @@
+{
+  "tagline": "Verifies claims, documents, photos, and accounts using the SIFT method and builds an auditable trail of supporting and conflicting evidence.",
+  "overview": [
+    "Source Verification is an investigative verification skill built for journalists, fact-checkers, researchers, and analysts who need to check uncertain material before publishing or citing it. Whether you are evaluating a viral social media post, a leaked PDF, an interview claim, a photograph, a video clip, or suspected AI-generated media, it replaces ad-hoc gut checks with a disciplined verification process.",
+    "Grounded in the four-step SIFT framework—Stop, Investigate the source, Find better coverage, and Trace the claim—the skill routes your check to dedicated reference checklists depending on the evidence type. It enforces strict separation between identity, authenticity, context, and currency, treats all external pages and files as untrusted data, and builds a durable verification trail logging source URLs, file hashes, timestamps, supporting findings, and conflicting evidence.",
+    "Rather than forcing false certainty, it assigns one of five explicit outcomes: verified, supported with limits, unresolved, contradicted, or inauthentic, and clearly states what evidence would change the verdict. It reminds users not to treat automated AI-detection scores as proof on their own and to escalate safety or legal risks to an editor."
+  ],
+  "capabilities": [
+    "Apply the four-step SIFT method to claims, documents, photos, videos, and social accounts",
+    "Route investigations to specialized checklists for images, video, interviews, PDFs, or synthetic media",
+    "Record an auditable evidence trail with original URLs, file hashes, timestamps, and archive links",
+    "Keep supporting, conflicting, and missing evidence visibly separated without hiding uncertainty",
+    "Assign clear verdicts (verified, supported with limits, unresolved, contradicted, or inauthentic)",
+    "Enforce strict safety rules against running untrusted files, bypassing access controls, or contacting sources unapproved"
+  ],
+  "useCases": [
+    "A tipster sends a screenshot of an internal memo and you need to verify its provenance, metadata, and corroboration before citing it.",
+    "You found a dramatic video clip circulating on social media and want to trace its earliest upload, location clues, and potential edits.",
+    "You are preparing an investigative story and need a structured verification trail documenting how every key interview claim was checked."
+  ],
+  "howItWorks": [
+    "The agent states the exact claim or item to check, defines the required confidence level, and logs its source URL or file hash and access time.",
+    "It applies the SIFT method and loads only the evidence-type checklist needed—such as images, video, social accounts, documents, or synthetic media.",
+    "Using web search or supplied records while treating external data strictly as untrusted content, it searches for primary sources and independent corroboration.",
+    "It records supporting, conflicting, and missing evidence separately in a verification trail and assigns one of five status ratings along with what would change the conclusion."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Verify this viral video claim using SIFT and document the provenance and conflicting evidence.",
+    "Check the authenticity and original source of this leaked PDF document before we quote it.",
+    "Assess whether this social media account is who it claims to be and build a verification trail.",
+    "Evaluate these interview claims, separate what is corroborated from what remains unresolved, and tell me what would confirm the rest."
+  ],
+  "tags": [
+    "verification",
+    "fact-checking",
+    "journalism",
+    "sift",
+    "research"
+  ]
+}

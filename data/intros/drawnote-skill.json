@@ -1,0 +1,45 @@
+{
+  "tagline": "Turns study notes, outlines, or topic keywords into styled HTML infographics and flowcharts, then captures ready-to-share PNG images.",
+  "overview": [
+    "Drawnote Skill is a Chinese-language visual note-taking and diagramming skill for students, writers, and professionals who want clean infographics or flowcharts from rough ideas or structured text. Given either detailed bullet points or just a topic keyword, it builds a styled web page layout and exports a high-resolution PNG image directly into your current working folder.",
+    "Instead of relying on external template reads that trigger extra permission prompts, all HTML structure guidelines and five visual themes are built directly into the skill. You can pick styles such as colorful handwritten study notes with ruled notebook lines and six highlighter colors, professional business cards, tech innovation dark themes, nature tones, or minimalist layouts, then render the page automatically using Playwright.",
+    "Because the output is saved as both an editable HTML file and a PNG screenshot, you can ask for quick layout, wording, or color tweaks and re-capture the image immediately. Generating notes from a bare keyword requires web search to gather facts first, and capturing screenshots requires a working Playwright Chromium installation."
+  ],
+  "capabilities": [
+    "Convert outlines, study notes, or topic keywords into structured visual infographics",
+    "Research background facts via web search when given only a short topic keyword",
+    "Apply five built-in themes including colorful handwritten notes, business, and tech styles",
+    "Render timelines, card grids, sticky-note callouts, and highlighter accents in HTML and CSS",
+    "Save both editable timestamped HTML files and 1920x1080 PNG screenshots in your working folder",
+    "Revise layout or styling in the HTML file and re-capture updated PNG previews on request"
+  ],
+  "useCases": [
+    "You finished reading a book or technical article and want a colorful handwritten-style summary card to save for review.",
+    "You only have a broad topic like quantum computing and want the agent to research key concepts and turn them into a clean timeline graphic.",
+    "You are preparing a presentation or blog post and need a crisp diagram explaining agile workflows in a business color palette."
+  ],
+  "howItWorks": [
+    "The agent checks your current working directory so all generated files are saved where you are working rather than inside the skill folder.",
+    "If you provide a keyword instead of full notes, it searches the web for key concepts, events, and structure.",
+    "Using its built-in layout templates and your chosen visual theme, it writes a responsive HTML infographic file with CSS cards, timelines, or sticky notes.",
+    "A bundled Node.js script launches Playwright with Chromium in silent mode to render the HTML and save a matching PNG screenshot."
+  ],
+  "requirements": [
+    "Node.js 18 or newer with the Playwright package installed",
+    "Playwright Chromium browser binary (installed via npx playwright install chromium)",
+    "Web search access when generating infographics from a topic keyword without source text"
+  ],
+  "examplePrompts": [
+    "Create a colorful handwritten-style visual study note summarizing these agile development principles.",
+    "Research the history of quantum computing and export a timeline infographic as an image in this folder.",
+    "Turn my project kickoff outline into a clean tech-themed flowchart PNG.",
+    "Adjust the spacing and highlight colors in the HTML note you just made and take a new screenshot."
+  ],
+  "tags": [
+    "infographics",
+    "notes",
+    "diagrams",
+    "flowcharts",
+    "playwright"
+  ]
+}

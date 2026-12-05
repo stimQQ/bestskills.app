@@ -1,0 +1,41 @@
+{
+  "tagline": "Helps managers prepare focused agendas, diagnose weak work reviews, give direct feedback, and fix low-value recurring meetings.",
+  "overview": [
+    "Designed for team leads, managers, and executives, this skill turns messy meeting notes, transcripts, and draft employee deliverables into practical leadership guidance. Its core focus is making synchronous meetings produce clear decisions, trustworthy information, and executable next steps rather than letting long discussions, high airtime, or status theater substitute for real progress.",
+    "Instead of offering generic meeting templates, it guides the agent to inspect raw transcripts and work artifacts directly—preferring raw transcripts over AI summaries when they conflict—and to separate confirmed facts from assumptions and proposals. It gives structured playbooks to decide if a meeting is even necessary, craft two to five questions that can change a decision, stop live rework early, and deliver direct feedback without shaming or taking over the employee's job.",
+    "You receive a concise, actionable briefing covering the core verdict, single meeting purpose, pre-read requirements, high-value agenda questions, exact feedback wording you can say aloud, and a clear close naming owners, deadlines, and acceptance criteria. It works completely from the notes and transcripts you share, with no external software or accounts required."
+  ],
+  "capabilities": [
+    "Audits raw transcripts and deliverables to trace manager expectations, weak evidence, and unresolved gaps.",
+    "Determines whether a topic needs a live meeting or should be handled through an asynchronous document.",
+    "Builds minimal agendas centered on one primary outcome and two to five decision-changing questions.",
+    "Drafts specific, non-humiliating feedback scripts that return ownership to the employee instead of doing their work.",
+    "Diagnoses recurring low-value meeting patterns such as live fact discovery, scope drift, or missing close owners."
+  ],
+  "useCases": [
+    "A weekly project review ran an hour over with no clear decision, and you want to see where the discussion broke down.",
+    "An employee submitted a cost estimate with shaky assumptions, and you need direct feedback wording before tomorrow's review.",
+    "You have a high-stakes decision meeting coming up and want a tight pre-read checklist and five sharp questions.",
+    "You suspect a recurring sync has turned into live rework and want the smallest change to fix the next session."
+  ],
+  "howItWorks": [
+    "Reads your goal along with any supplied meeting transcripts, AI minutes, or employee work documents.",
+    "Cross-checks what was expected against what was actually delivered, separating verified facts, inferences, and unknowns.",
+    "Identifies whether failures stem from missing work, unreliable evidence, poor communication, or unclear instructions.",
+    "Produces a compact plan covering the verdict, meeting purpose, pre-meeting requirement, focused questions, feedback script, and close conditions."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Read this transcript from yesterday's project review and tell me why we left without a decision.",
+    "Help me write direct, constructive feedback for this draft analysis whose numbers cannot be reproduced.",
+    "Design a 30-minute decision meeting agenda and pre-read checklist for choosing our new vendor.",
+    "Review the last three sprint syncs and point out the lowest-value habits we should drop next week."
+  ],
+  "tags": [
+    "meetings",
+    "management",
+    "leadership",
+    "feedback",
+    "workplace"
+  ]
+}

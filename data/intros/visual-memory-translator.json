@@ -1,0 +1,44 @@
+{
+  "tagline": "Transforms photos into high-whitespace artist-book memory pages or turns a single sentence into an editorial metaphor card.",
+  "overview": [
+    "Visual Memory Translator is a bilingual Chinese and English art-direction skill for photographers, designers, writers, and journalers who want to turn everyday travel, portrait, food, or architecture photos, or even a single sentence, into quiet, gallery-like visual pages. It rejects standard photo filters, literal portrait redraws, scrapbook clutter, and quote-over-photo templates.",
+    "When you upload a photo without naming a style, it analyzes the subject, emotion, and three to six core colors, then creates a numbered 6-panel style-preview grid (or 4 or 9 panels on request) before regenerating your chosen direction straight from the original photo. It also offers named templates like banknote specimen, central stamp, vinyl record in-situ, exhibition ticket, abstract color blocks, and layered white-border stickers.",
+    "If you share only a sentence or quote, it skips previews and distills the idea into one sparse visual metaphor on warm off-white paper. Around major Chinese, Japanese, or US holidays, it can add a subtle seasonal motif unless you opt out, and it relies on your agent's image tool to render the artwork."
+  ],
+  "capabilities": [
+    "Reinterprets photos into high-whitespace editorial memory pages keeping 15 to 30 percent visual detail.",
+    "Builds a numbered 4-, 6-, or 9-panel style-preview sheet before rendering the final full-resolution image.",
+    "Supports named templates including banknote specimen, central stamp, vinyl record, and exhibition ticket.",
+    "Converts standalone sentences or concepts into minimalist visual metaphor cards without asking for a photo.",
+    "Blends two preview directions together while preserving posture, clothing, and original scene truth.",
+    "Optionally adds a restrained seasonal touch within one day of major Chinese, Japanese, or US holidays."
+  ],
+  "useCases": [
+    "You took a travel or café photo and want it reimagined as an understated artist-book page rather than a filtered snapshot.",
+    "You have a single quote or reflection and want a quiet editorial metaphor card for a mobile story or journal.",
+    "You want to preview six distinct visual treatments of your photo first and blend two of them into a final print.",
+    "You want to turn a cherished portrait or architecture shot into a commemorative banknote or vinyl-record sleeve layout."
+  ],
+  "howItWorks": [
+    "Detects whether you provided a photo, a standalone sentence, or both, and checks if the current date falls near a major holiday.",
+    "For unnamed photo styles, generates a numbered 6-panel preview sheet and explains why each direction fits your image.",
+    "Once you pick a number, blend, or named template, builds a structured art-direction prompt that preserves key details without fabricating dates or people.",
+    "Generates the high-resolution page from your original photo (or renders the text metaphor card) and checks it against quality rules."
+  ],
+  "requirements": [
+    "An AI agent or connected image-generation and editing tool capable of reading reference photos and rendering images from prompts"
+  ],
+  "examplePrompts": [
+    "Turn this street photo into an editorial memory page and show me a 6-panel style preview first.",
+    "Use the vinyl record in-situ template on this album photo and skip any holiday motifs.",
+    "Translate this sentence into a minimalist metaphor card: work keeps adding weight, and life is the counterweight.",
+    "Blend direction 02 and direction 05 from the preview grid and regenerate the final image from my original photo."
+  ],
+  "tags": [
+    "image-generation",
+    "editorial-design",
+    "art-direction",
+    "photography",
+    "bilingual"
+  ]
+}

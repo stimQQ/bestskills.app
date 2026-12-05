@@ -1,0 +1,46 @@
+{
+  "tagline": "Builds or refines two-page Chinese and English resumes in live-editable HTML, print-ready PDF, and Word formats.",
+  "overview": [
+    "Resume Craft acts as a structured career advisor and resume designer for job seekers building a resume from scratch or polishing an existing PDF, Word, text, or Markdown draft. It supports both Chinese and English—including drafting a Chinese resume first and re-writing it into idiomatic English—and exports cleanly formatted layouts kept strictly within two A4 pages.",
+    "To prevent fabricated credentials, the skill enforces strict verbatim rules: personal details, schools, degrees, companies, job titles, dates, certificates, and awards are copied word for word from what you provide. During experience intake, a gentle interview loop asks at most two or three follow-up questions per role to uncover concrete metrics, strips empty filler words, and checks for duplicate entries before rendering.",
+    "You can choose among six HTML designs (Editorial, Minimal, Sidebar Navy, Sidebar Dark, Dark Header, and Elegant) with customizable accent colors, or seven Word templates tailored for Chinese and English applications. Every generated HTML resume includes a browser-based live edit mode for quick wording tweaks and a one-click PDF export bar alongside automated Python PDF rendering."
+  ],
+  "capabilities": [
+    "Interviews you step by step from scratch or optimizes existing PDF, DOCX, Markdown, or pasted resumes",
+    "Protects factual accuracy by copying names, schools, companies, titles, dates, and awards verbatim",
+    "Asks targeted follow-up questions to draw out measurable project outcomes without inventing skills or metrics",
+    "Generates six two-page A4 HTML themes with an interactive browser edit mode and PDF print button",
+    "Produces seven editable Word templates tailored for Chinese and English applications",
+    "Converts approved Chinese resumes into natural, action-verb English versions with matching visual styling"
+  ],
+  "useCases": [
+    "You are a new graduate or career switcher with no resume file and want an advisor to interview you and build a clean two-page layout.",
+    "You have a messy three-page resume and want it tightened for a specific job description without keyword stuffing or hollow buzzwords.",
+    "You finalized a Chinese resume and need an idiomatic English version formatted in the exact same template.",
+    "You want an HTML resume where you can tweak small wording directly in your browser before exporting a text-selectable PDF."
+  ],
+  "howItWorks": [
+    "Upload your current resume (and optional job description) or tell the assistant you want to start from scratch.",
+    "Pick your language, photo preference, HTML or Word output format, and one of the built-in template styles.",
+    "Through brief interview rounds, the assistant clarifies metrics and tailors bullet phrasing while verifying every fact and removing duplicates.",
+    "It generates your HTML resume (and optional PDF via Playwright, cropped photo via Pillow, or Word file via python-docx) for browser review and quick edits."
+  ],
+  "requirements": [
+    "Python 3 with Playwright and Chromium installed if you want automated HTML-to-PDF conversion (optional if printing from a browser)",
+    "Python Pillow package if you want to include and automatically crop a resume photo",
+    "Python python-docx package if you choose Word (.docx) output"
+  ],
+  "examplePrompts": [
+    "Build a new Chinese and English resume for me from scratch using the Minimal HTML template.",
+    "Optimize my attached PDF resume for this product manager job description and keep it under two A4 pages.",
+    "Format my Markdown resume into the Sidebar Navy HTML layout and export a print-ready PDF.",
+    "Convert my current resume into an editable Word file using the English Contempo template."
+  ],
+  "tags": [
+    "resume",
+    "career",
+    "job-search",
+    "pdf",
+    "bilingual"
+  ]
+}

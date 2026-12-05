@@ -1,0 +1,42 @@
+{
+  "tagline": "Synthesizes multiple papers, abstracts, or PDFs into a structured Chinese literature survey draft organized by method evolution and taxonomy.",
+  "overview": [
+    "Survey Writer helps Chinese-speaking researchers, students, and technical writers turn a topic and a collection of papers into a coherent Chinese literature review draft. It accepts full PDFs, links, abstracts, titles, or a curated related-work list and organizes them into either a quick short survey or a detailed long-form manuscript draft.",
+    "Rather than concatenating paper-by-paper summaries, the agent follows built-in templates, comparison matrices, and related-work writing patterns to group studies by problem definition, methodological lineage, and trade-offs. It aligns papers along comparable dimensions, clearly notes gaps when inputs vary in detail, and distinguishes observed benchmark results from inferred trends and open research questions.",
+    "When your input covers only a small or incomplete list of papers, it states upfront that the draft reflects only the supplied materials rather than the full field. It will not invent publication timelines, canonical status, benchmark datasets, evaluation metrics, or experimental numbers that are missing from your provided sources."
+  ],
+  "capabilities": [
+    "Organizes multiple papers by taxonomy, method evolution, and technical routes instead of paper-by-paper lists.",
+    "Offers both a short rapid-overview template and a long-form survey manuscript framework in Chinese.",
+    "Builds side-by-side comparison tables across core ideas, strengths, and limitations using shared dimensions.",
+    "Adapts gracefully when inputs mix full PDFs, abstracts, and bare paper titles by highlighting information gaps.",
+    "Separates evidence-backed observations from proposed future directions and refuses to fabricate benchmark numbers.",
+    "Includes explicit coverage disclaimers whenever the provided paper set is small or incomplete."
+  ],
+  "useCases": [
+    "You collected 15 papers on LLM agents and need a structured Chinese related-work section for your thesis or paper.",
+    "You have five abstracts and want a quick comparative overview showing how their technical approaches differ.",
+    "You only have a reading list of paper titles and need a structured survey outline plus suggestions on what to read next.",
+    "You want to turn scattered reading notes into a clear taxonomy of methods, open problems, and future directions."
+  ],
+  "howItWorks": [
+    "The agent checks your topic scope, paper count, and how much detail is available for each paper.",
+    "It chooses either the short survey template for small inputs or the long-form draft template for larger collections.",
+    "It applies reference comparison dimensions and related-work phrasing patterns to group methods and build comparison tables.",
+    "It writes the Chinese survey draft, marking coverage boundaries, unknown benchmark details, and inferred open questions."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Turn these eight paper abstracts on multi-agent reasoning into a short Chinese survey with a comparison table.",
+    "Write a long-form Chinese literature review draft on RAG evaluation using these PDFs and links.",
+    "I only have a list of 10 paper titles on tool-using LLMs; organize a survey framework and tell me where evidence is missing.",
+    "Draft a related-work subsection in Chinese comparing these three memory architectures and their open limitations."
+  ],
+  "tags": [
+    "literature review",
+    "survey",
+    "academic writing",
+    "chinese",
+    "research"
+  ]
+}

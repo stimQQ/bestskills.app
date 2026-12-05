@@ -1,0 +1,37 @@
+{
+  "tagline": "Interviews new Douyin and Xiaohongshu creators to define their niche, content boundaries, and launch kit.",
+  "overview": [
+    "Awesome Creator Positioning is a Chinese-language onboarding skill for beginner content creators on Douyin and Xiaohongshu who do not know what niche or angle to choose. It helps you figure out who you are speaking to and what makes your perspective worth following before you publish your very first post.",
+    "Instead of handing out generic niche lists from a resume, it conducts a four-round discovery interview covering background basics, concrete achievements, outsider perspectives, personal passion and persona, and target audience. It recommends answering via voice input for natural detail, summarizes your answers into a self-awareness report, and drafts two or three one-sentence positioning options with clear risks.",
+    "You walk away with a complete launch package: a chosen one-sentence positioning formula, what-to-post and what-to-skip boundaries, three to five starter content series, benchmark account profiles with search tactics, and ready-to-use account names, bio copy, and collection titles, with a reminder to revisit and refine your direction after publishing initial posts."
+  ],
+  "capabilities": [
+    "Runs a structured four-round interview uncovering real stories, cross-disciplinary angles, and sustainable passions.",
+    "Produces a personal self-awareness report highlighting core assets, unique viewpoints, fuel, and persona archetype.",
+    "Drafts two to three one-sentence positioning formulas with reasoning and potential competitive risks.",
+    "Defines three content layers (core, extended, and personal topics) alongside explicit topics to avoid.",
+    "Suggests three to five starter content series with concrete topic examples instead of one-off ideas.",
+    "Delivers benchmark account profiles, low-follower search methods, 5-10 account name ideas, bio copy, and collection names."
+  ],
+  "useCases": [
+    "You want to start a Xiaohongshu or Douyin account but feel stuck because your job skills seem too broad or ordinary.",
+    "You have two unrelated interests, such as psychology and investing, and want help turning that crossover into a distinct angle.",
+    "You have been posting random topics with weak engagement and want clear boundaries before relaunching your channel.",
+    "You have already picked a rough direction and need ready-to-paste bio copy, series names, and ways to find benchmark accounts."
+  ],
+  "howItWorks": [
+    "Collects basic background details such as education, work history, certifications, and personality traits.",
+    "Walks you through four focused interview rounds on achievements, how friends view you, lasting passions, and your specific target viewer.",
+    "Recaps your strongest clues for confirmation and generates a structured self-awareness report.",
+    "Proposes two to three positioning statements, content boundaries, starter series, and benchmark account profiles to study.",
+    "Packages 5-10 account name options, a 3-4 sentence bio, and series collection names ready for launch."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "I want to start a Xiaohongshu account from scratch, but I don't know what niche fits me. Interview me to find my positioning.",
+    "Help me figure out a Douyin creator angle by combining my background in HR and AI productivity tools.",
+    "Define my content boundaries, starter video series, and benchmark account profile before I launch my channel.",
+    "Draft 8 account name ideas, a bio, and series collection titles based on my creator positioning."
+  ],
+  "tags": ["creator economy", "xiaohongshu", "douyin", "positioning", "social media"]
+}

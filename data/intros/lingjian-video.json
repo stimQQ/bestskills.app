@@ -1,0 +1,50 @@
+{
+  "tagline": "Produces publish-ready Chinese short videos from text, links, or media through scripted approval gates.",
+  "overview": [
+    "Lingjian Video is a command-line-backed production workflow for creators and teams making vertical Chinese short videos for Douyin, Xiaohongshu, WeChat Channels, and YouTube. Starting from a brief, document, web link, or GitHub repository, the host AI agent handles environment checks, script drafting, audio timing, and assembly while keeping human sign-off at every major stage.",
+    "Unlike one-click generators that hide decisions inside a black box, the workflow enforces three pause-and-approve gates for script, voiceover, and visuals. It pairs a local localhost director board with dedicated scripts that measure real speech pauses via FFmpeg silencedetect, match sound effects to visual beats, restrict flashy transitions to key moments, and keep subtitles inside safe mobile margins.",
+    "You can run a zero-setup preview pass with placeholder audio and cards to check pacing, or configure release-grade tools for final MP4 output, loudness normalization, and platform export bundles. The skill explicitly avoids promising viral reach, blocks silent fallbacks to static images in strict release mode, and asks before invoking paid cloud voice or video generation."
+  ],
+  "capabilities": [
+    "Ingest plain text, Markdown, PDFs, Office files, web links, terminal output, or screen recordings as source material.",
+    "Enforce three human approval gates for script, voiceover direction, and shot-by-shot visual storyboards.",
+    "Open an interactive localhost director board to review energy curves and confirm individual shots.",
+    "Measure voice pauses and align sound effects, captions, and transitions to actual spoken timing.",
+    "Normalize final audio loudness and verify subtitle safety zones, frame motion, and manifest integrity via QA checks.",
+    "Export platform-oriented distribution packages including vertical MP4 video and optional YouTube metadata."
+  ],
+  "useCases": [
+    "You have a product launch note or README and want a 45-second vertical Douyin explainer where you approve every line and shot.",
+    "You already recorded your own Chinese voiceover and have product clips that need timed subtitles, background music, and loudness leveling.",
+    "You want to test a script and pacing structure locally using free preview voices before spending money on cloud narration or video generation.",
+    "You need a repeatable short-video pipeline for Xiaohongshu or WeChat Channels with auditable quality checks before publishing."
+  ],
+  "howItWorks": [
+    "Clarifies your target platform, aspect ratio, audience, source content, and whether you already have voice recordings or video clips.",
+    "Runs an environment check via the lj CLI to detect installed tools, credentials, and missing release dependencies.",
+    "Drafts a script and pauses at the script gate—and on the local director board—until you review and approve the lines.",
+    "Auditions available voices or imports your recording, presents a voiceover direction sheet, and measures exact speech pauses once generated.",
+    "Builds a shot-by-shot visual plan routed to your video files, HyperFrames, or Remotion, pausing for your storyboard approval before rendering.",
+    "Combines video, timed subtitles, fixed-level background music, and sound effects with FFmpeg, then runs quality checks and exports the final bundle."
+  ],
+  "requirements": [
+    "Python and uv to run the bundled lj command-line pipeline",
+    "FFmpeg and ffprobe (with drawtext, libfreetype, and AAC support required for release rendering)",
+    "User-recorded voiceover audio or a TTS API key such as VOLCENGINE_TTS_API_KEY (Volcengine Doubao TTS) or an OpenAI-compatible TTS endpoint for release voiceovers",
+    "Real per-shot video clips or a video generator such as Node.js with HyperFrames/Remotion (commercial license confirmation required for teams of more than three) or Volcengine Ark Seedance via VOLCENGINE_ARK_API_KEY",
+    "Optional Codex CLI for AI reference image generation and a modern browser for the local director board"
+  ],
+  "examplePrompts": [
+    "Turn this product summary into a 45-second vertical Douyin video and walk me through script, voice, and shot approvals.",
+    "Use my recorded narration file and these product clips to build a clean Xiaohongshu video with bottom-safe Chinese subtitles.",
+    "Check my machine setup for Lingjian Video and tell me what tools or keys I still need for a release-grade render.",
+    "Run a quick preview draft of a 9:16 tech explainer from this GitHub README before I record real audio."
+  ],
+  "tags": [
+    "short-video",
+    "douyin",
+    "xiaohongshu",
+    "video-editing",
+    "chinese"
+  ]
+}

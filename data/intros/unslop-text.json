@@ -1,0 +1,44 @@
+{
+  "tagline": "Strip obvious AI writing tics and replace bland default phrasing with a deliberate human voice backed by reader data.",
+  "overview": [
+    "Made for writers, marketers, founders, and everyday editors who want their prose to read like a real person wrote it. It applies to blog posts, work emails, essays, documentation, README files, and marketing copy, whether you are drafting a fresh piece or cleaning up text that feels stiff or overly polished.",
+    "Grounded in an analysis of nearly 90,000 posts across roughly 50 writing, AI, and software communities, it focuses on the specific cues readers actually spot rather than generic buzzword lists. Before writing, it locks in one of four registers—casual, conversational-professional, expository, or formal—plus a named speaker and claim, and during editing it runs a local scanner while guarding against fake casualness like forced typos or choppy fragments.",
+    "You get a prioritized audit with a slop-density score and line-by-line fixes, or cleaned-up prose that keeps your intended register intact without swapping one cliché for another. Because regex scanners only catch surface wording rather than rhythm or substance, you still finish with a human read-aloud check for sentence variety and argument flow."
+  ],
+  "capabilities": [
+    "Scan Markdown, plain text, reStructuredText, and HTML files for ranked AI writing tells.",
+    "Remove high-signal tics such as excessive em dashes, assistant boilerplate, and formulaic conclusions.",
+    "Lock in one of four registers, a concrete speaker, and a single clear claim before drafting.",
+    "Guard against over-correction into fake-casual prose, forced lowercase, or uniform short fragments.",
+    "Output machine-readable JSON scan results with exit codes for automated CI checks.",
+    "Respect intentional style choices via inline ignore tags and skip quoted lines."
+  ],
+  "useCases": [
+    "You drafted a product update or blog post with AI help and want to strip robotic phrasing before hitting publish.",
+    "Your team's documentation or README files sound generic, and you want an automated way to scan them for common AI clichés.",
+    "You are writing an essay from scratch and want the AI to commit to a specific voice instead of its flat default tone.",
+    "Earlier attempts to de-AI a draft made it sound artificially slangy, and you want a clean, natural edit."
+  ],
+  "howItWorks": [
+    "Determines whether you are building new text or auditing an existing draft, then picks the fitting register, speaker voice, and core claim.",
+    "Runs a local Python scanner on existing files to detect surface tells, weight them by density per thousand words, and rank fixes by priority.",
+    "Swaps cliché phrasing for plain verbs and ordinary punctuation while honoring formal registers and intentionally placed ignore markers.",
+    "Performs a structural pass by ear to vary sentence length, cut empty summary paragraphs, and keep the structure tied to the argument."
+  ],
+  "requirements": [
+    "Python 3 if you want to run the local text-scanning script for automated audits"
+  ],
+  "examplePrompts": [
+    "Does this blog post draft sound like AI? Audit it and list the top changes to make.",
+    "De-slop this team changelog so it reads like a direct, natural update from an engineer.",
+    "Draft a short essay on remote onboarding in a dry-funny expository voice with no generic AI framing.",
+    "Clean up the robotic phrasing in my README without making it sound artificially casual."
+  ],
+  "tags": [
+    "writing",
+    "editing",
+    "copywriting",
+    "audit",
+    "style"
+  ]
+}

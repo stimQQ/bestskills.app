@@ -1,0 +1,38 @@
+{
+  "tagline": "Converts Markdown files and multi-chapter books into Word documents formatted to Chinese publishing and legal typography standards.",
+  "overview": [
+    "Md2word helps lawyers, academics, authors, and office professionals working in Chinese turn plain Markdown drafts into properly typeset Microsoft Word (.docx) documents. It works equally well for single contracts, essays, and formal reports or for multi-chapter books combined into one complete file with a table of contents and running chapter headers.",
+    "Its Python conversion pipeline goes well beyond basic syntax translation. It ships with six built-in YAML style presets—legal, service-plan, minimal, academic, report, and book-publish—and lets you supply custom Word templates for headers, footers, and logos. The converter creates native Word footnotes or endnotes, sizes tables to stay inside page margins, protects underscores inside code and technical names from accidental italics, renders shaded callout boxes cleanly, and turns inline SVG graphics or Mermaid diagrams into embedded PNG images.",
+    "You receive a finished .docx file with automatic UTF-8 and GBK encoding detection, native paragraph-border horizontal rules, and optional page breaks before summary or exercise headings in book mode. By default it downloads external image URLs found in your Markdown over HTTP or HTTPS, so you should only convert trusted documents."
+  ],
+  "capabilities": [
+    "Applies six built-in Chinese typography presets for legal filings, service plans, academic papers, reports, minimal docs, and books.",
+    "Combines multiple chapter Markdown files into one book Word document with section breaks, headers, and a table of contents.",
+    "Converts footnotes and endnotes into native Word notes, including inside quote blocks and repeated references.",
+    "Keeps multi-column tables inside page margins, wraps long headers, and centers table captions cleanly.",
+    "Renders Mermaid diagrams and inline SVG blocks into PNG images and downloads remote images to embed locally."
+  ],
+  "useCases": [
+    "You drafted a legal brief or client service proposal in Markdown and need a polished Word file matching Chinese legal formatting.",
+    "You have twelve Markdown chapters for a Chinese book and want to merge them into one typeset .docx manuscript.",
+    "Your technical report includes Mermaid flowcharts, code blocks, and wide tables that break in standard Markdown-to-Word tools."
+  ],
+  "howItWorks": [
+    "Checks your Markdown files, chosen style preset or custom YAML config, and any .docx template for headers and logos.",
+    "Runs the md2word Python script to parse headings, footnotes, code spans, tables, and shaded callout quote blocks.",
+    "Renders any Mermaid diagrams or inline SVG blocks to PNG via installed converters and fetches remote image links.",
+    "Outputs the styled Word document—or merges chapters in book mode with localized image paths—ready to open in Microsoft Word."
+  ],
+  "requirements": [
+    "Python 3 with python-docx, Pillow, beautifulsoup4, and PyYAML installed",
+    "Optional @mermaid-js/mermaid-cli (mmdc) to render Mermaid code blocks into diagrams",
+    "Optional librsvg (rsvg-convert), cairosvg, or Node.js with Puppeteer to render inline SVG graphics as PNG images"
+  ],
+  "examplePrompts": [
+    "Convert this Chinese legal memo from Markdown to Word using the legal preset.",
+    "Merge chapters 1 through 5 into a single book.docx file using the book-publish preset.",
+    "Turn my academic paper Markdown into a Word document with endnotes instead of page footnotes.",
+    "Convert this report to Word using my custom company .docx template and YAML style configuration."
+  ],
+  "tags": ["markdown", "word", "docx", "chinese typography", "publishing"]
+}

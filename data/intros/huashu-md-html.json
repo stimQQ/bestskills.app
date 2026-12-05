@@ -1,0 +1,46 @@
+{
+  "tagline": "Converts documents, web pages, and Markdown into print-ready PDFs, EPUBs, Word manuscripts, and styled HTML.",
+  "overview": [
+    "Huashu Md HTML is a multi-format publishing pipeline authored in Chinese for writers, editors, researchers, and technical authors who treat Markdown as their single source of truth. It connects six conversion paths so you can ingest PDFs, Word files, slides, spreadsheets, audio, YouTube links, or web pages into clean Markdown, and then publish outward to web pages, Word documents, PDFs, or EPUB3 e-books.",
+    "Instead of producing generic exports, its bundled Python scripts pair Pandoc, MarkItDown, Trafilatura, python-docx, Playwright, and ebooklib with editorial typography presets for Chinese and English text. For HTML and PDF, you can choose between four self-contained themes—including Tufte-style essays, wide whitepapers, Medium-style reading pages, and collapsible long-form guides—or use an AI designer mode that proposes three custom visual directions.",
+    "Before starting, the agent confirms which workflow you need, your source path or URL, output location, theme choice, and whether images should stay linked or be embedded. Keep its limits in mind: it does not generate new illustrations, run OCR on scanned PDFs without an external vision model, or handle specialized WeChat Read table-screenshot formatting."
+  ],
+  "capabilities": [
+    "Converts PDFs, DOCX, PPTX, XLSX, EPUBs, audio files, YouTube URLs, and web pages into Markdown.",
+    "Extracts clean main article text from blog or news URLs while stripping ads and navigation.",
+    "Renders Markdown to self-contained HTML using four editorial themes or custom AI-assisted designs.",
+    "Builds publisher-ready Word manuscripts with covers, tables of contents, running headers, and A4 or book sizing.",
+    "Generates A4, A5, Letter, Legal, or 176x240mm book-format PDFs via Chromium rendering.",
+    "Packages single or multi-chapter Markdown files into EPUB3 e-books with covers and embedded images."
+  ],
+  "useCases": [
+    "You want to turn a multi-chapter Markdown book draft into a formatted Word file ready for a human editor to review.",
+    "You have a technical whitepaper in PDF and want to extract its content into Markdown and republish it as a clean report webpage.",
+    "You wrote a long essay in Chinese and need both a print-ready A5 PDF booklet and an EPUB file for Apple Books or Kindle.",
+    "You want to archive an online blog post or WeChat article as clean Markdown without sidebars or navigation clutter."
+  ],
+  "howItWorks": [
+    "You specify what you want to convert, the source file or URL, your desired output format, and preferences for themes or image embedding.",
+    "The agent selects the matching Python script—using MarkItDown for structured documents, Trafilatura for clean article extraction, or Pandoc-backed renderers for outputs.",
+    "If you request custom HTML or PDF styling via designer mode, the agent reads your draft first and proposes three tailored visual directions before coding.",
+    "It runs the conversion script, verifies required tools, and delivers the finished HTML, DOCX, PDF, EPUB, or Markdown file."
+  ],
+  "requirements": [
+    "Python 3 and Pandoc installed on your machine",
+    "Format-specific Python packages depending on workflow: markitdown, html-to-markdown, trafilatura, python-docx, Pillow, ebooklib, and playwright with Chromium",
+    "An OpenAI API key (OPENAI_API_KEY) only if you enable LLM-generated image descriptions when importing photos"
+  ],
+  "examplePrompts": [
+    "Convert this whitepaper PDF into Markdown and render it as a report-style HTML page with embedded images.",
+    "Combine my chapter Markdown files into a book-sized Word manuscript with a cover, title, and table of contents.",
+    "Extract the main article text from this blog URL into clean Markdown without navigation or sidebar clutter.",
+    "Turn my essay Markdown file into an A4 PDF using the Tufte-inspired article theme and an EPUB3 e-book."
+  ],
+  "tags": [
+    "markdown",
+    "publishing",
+    "pdf",
+    "epub",
+    "docx"
+  ]
+}

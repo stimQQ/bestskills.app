@@ -1,0 +1,35 @@
+{
+  "tagline": "Diagnoses your startup bottlenecks and delivers the three highest-impact marketing or sales moves with exact playbooks.",
+  "overview": [
+    "Strategic Planning acts as a focused growth advisor for startup founders, solo builders, and small teams who need clear priorities rather than long theoretical strategy decks. If you have a project file named FOUNDER_CONTEXT.md, it reads your company details automatically; otherwise, it asks only the essential diagnostic questions to understand your product, audience, revenue stage, and resources.",
+    "Instead of offering vague suggestions like running ads or improving your website, the skill enforces strict specificity rules. It isolates the single biggest bottleneck holding back growth, weighs quick wins against longer-term leverage, and outputs exactly three ranked moves tailored to your actual company name, ideal customer, budget, and team size.",
+    "Each move includes the core rationale, a step-by-step execution playbook, concrete metrics to track, expected 30-day outcomes, and one 30-to-60-minute task you can complete today, followed by a recommended sequence. It assumes early-stage resource constraints unless you specify otherwise and focuses purely on immediate marketing or sales traction rather than multi-year corporate planning."
+  ],
+  "capabilities": [
+    "Reads an existing FOUNDER_CONTEXT.md file or asks 3 to 10 targeted diagnostic questions when context is missing.",
+    "Pinpoints the primary growth bottleneck across product readiness, distribution, conversion, or retention.",
+    "Delivers exactly three ranked moves tailored to your stage, budget, and B2B or B2C business model.",
+    "Provides step-by-step playbooks naming specific channels, outreach scripts, metrics, and realistic 30-day targets.",
+    "Includes a concrete 30-to-60-minute action item for every move so you can start executing the same day.",
+    "Explains the exact order to tackle all three moves alongside measurable success criteria."
+  ],
+  "useCases": [
+    "You are a bootstrapped SaaS founder with 50 users and want three concrete ways to double signups this month.",
+    "Your B2B agency has hit a growth plateau and you are unsure whether to fix outbound messaging, demos, or positioning.",
+    "You have limited time and budget and need a prioritized 30-day sales playbook instead of generic marketing advice."
+  ],
+  "howItWorks": [
+    "Checks for a FOUNDER_CONTEXT.md file in your workspace or asks targeted questions about your product, customers, revenue, and bottlenecks.",
+    "Identifies the main constraint, underused assets, and channel mismatches based on whether you are early-stage, funded, B2B, or B2C.",
+    "Drafts three ranked strategies, filtering out generic tips and verifying every playbook fits your real resources.",
+    "Formats the final plan with step-by-step playbooks, tracking metrics, immediate tasks, execution order, and 30-day checkpoints."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "We have 50 users on our scheduling SaaS and struggle to convert demo clicks—give me our top three growth moves.",
+    "Read FOUNDER_CONTEXT.md and build a 30-day marketing and sales plan tailored to our two-person team.",
+    "Help me figure out the three highest-impact sales actions for my B2B consulting offer with a $500 monthly budget.",
+    "Diagnose why our self-serve signups stalled last quarter and map out three concrete experiments to run first."
+  ],
+  "tags": ["strategy", "founders", "growth", "marketing", "sales"]
+}

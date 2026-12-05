@@ -1,0 +1,47 @@
+{
+  "tagline": "Turns LaTeX, PDF, and Word research papers into structured, evidence-anchored peer reviews in English or Chinese.",
+  "overview": [
+    "AI Review Skill acts as a strict peer reviewer for academic manuscripts in machine learning and artificial intelligence. Built for researchers, PhD students, and authors preparing submissions for top conferences like NeurIPS, ICML, ICLR, or AAAI, it reads full papers in LaTeX, PDF, or Word format and produces detailed feedback before you submit.",
+    "Unlike a generic request to critique a draft, this skill enforces a three-pass reading method and a six-section conference review template. It withholds arbitrary numerical scores or accept/reject verdicts, focusing instead on constructive technical analysis. Every praise or criticism must cite an exact table, equation, figure, or section from your manuscript, or explicitly note when direct evidence is missing.",
+    "The skill automatically detects whether your paper is written mainly in English or Chinese and applies a matching review prompt in that language. It outputs a balanced summary, at least three detailed strengths, at least three weaknesses including a dedicated check of mathematical derivations and notation, and one-to-one actionable suggestions for improvement."
+  ],
+  "capabilities": [
+    "Reads multi-file LaTeX projects, PDF files, and Word manuscripts while preserving section order",
+    "Detects English or Chinese text automatically and writes the full review in that language",
+    "Anchors every claim to specific sections, figures, tables, equations, or page numbers",
+    "Evaluates mathematical formulas, notation consistency, experimental controls, and reproducibility",
+    "Maps every identified weakness directly to a concrete, verifiable improvement suggestion",
+    "Withholds numerical ratings and accept/reject verdicts to focus on actionable feedback"
+  ],
+  "useCases": [
+    "You finished drafting a NeurIPS or ICML manuscript in LaTeX and want a thorough pre-submission critique of your proofs and baselines.",
+    "You wrote a Chinese-language AI research paper in Word and need structured peer-review style feedback before sending it to co-authors.",
+    "You received a colleague's PDF draft and want an evidence-backed list of methodological gaps and missing ablations.",
+    "You want to verify that every claim in your paper's abstract and conclusion is directly supported by your experiments."
+  ],
+  "howItWorks": [
+    "You provide the path to a LaTeX, PDF, or Word manuscript and ask for a paper review.",
+    "The agent extracts the full text using file reading for LaTeX, pdftotext or Python PDF libraries for PDFs, or python-docx and mammoth for Word files.",
+    "It detects whether the paper is primarily in English or Chinese and selects the corresponding review workflow.",
+    "The agent performs three internal passes covering structure, experimental rigor, math derivations, and hidden assumptions while gathering exact page and section citations.",
+    "It writes a six-section review covering Synopsis, Summary, Strengths, Weaknesses, Suggestions for Improvement, and References."
+  ],
+  "requirements": [
+    "A manuscript file in .tex, .pdf, .docx, or .doc format",
+    "For PDF files: poppler-utils (pdftotext) or Python with PyMuPDF, pdfplumber, or pypdf",
+    "For Word files: Python with python-docx or mammoth (older .doc files may need conversion to .docx)"
+  ],
+  "examplePrompts": [
+    "Review my paper at papers/main.tex and give me strengths, weaknesses, and improvement suggestions.",
+    "Please review this PDF manuscript at drafts/attention_study.pdf and check the math derivations.",
+    "Read my Word draft thesis_chapter3.docx and give me a structured conference-style peer review.",
+    "Check whether all claims in my Chinese manuscript draft_cn.pdf are backed by the experiments."
+  ],
+  "tags": [
+    "academic",
+    "peer-review",
+    "latex",
+    "research",
+    "manuscript"
+  ]
+}

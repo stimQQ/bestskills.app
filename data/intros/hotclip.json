@@ -1,0 +1,46 @@
+{
+  "tagline": "Clips long videos, podcasts, and livestreams into 9:16 vertical shorts locally with transcription, highlight detection, captions, and QA.",
+  "overview": [
+    "Hotclip is a local, open-source (AGPL-3.0) video clipping pipeline and stdio MCP server for creators turning multi-hour livestream VODs, podcasts, or courses into vertical shorts for TikTok, YouTube Shorts, Douyin, Xiaohongshu, Bilibili, Kuaishou, or WeChat Channels. It accepts MP4, MKV, MOV, FLV, TS, or audio files, and footage never leaves your machine.",
+    "The pipeline runs word-level speech recognition on-device, sends only the text transcript to an OpenAI-compatible LLM (such as local Ollama or a cloud API) to score and pick highlight segments, and optionally models pacing after a reference viral clip. It then cuts on word-aligned timestamps, reframes to 9:16 with burned-in karaoke captions (or generates a waveform video for audio-only podcasts), and produces an MP4, cover image, and post copy per clip.",
+    "Each clip exports with a cover JPG, `.post.txt` caption copy, and a render-QA receipt in clips.json. Fixable issues like leading or trailing silence, black frames, and loudness drift are repaired automatically in one pass, while local linting flags platform-risk words in titles or captions so you can reword copy before posting."
+  ],
+  "capabilities": [
+    "Transcribes MP4, MKV, MOV, FLV, TS, or audio-only podcasts locally with cached word-level timestamps.",
+    "Scores highlight candidates with a local Ollama model or cloud OpenAI-compatible LLM before cutting so you can review picks first.",
+    "Measures pacing, shot frequency, and hook structure from a reference short clip to steer highlight selection.",
+    "Exports 9:16 vertical MP4s with karaoke captions, cover JPGs, and post copy, or waveform videos for audio podcasts.",
+    "Automatically trims edge silence and black frames, normalizes audio loudness, and surfaces remaining QA warnings in clips.json.",
+    "Checks titles, captions, and post copy locally for platform-risk words that could trigger throttling on Douyin, Xiaohongshu, or WeChat Channels."
+  ],
+  "useCases": [
+    "You have a three-hour livestream replay on disk and want five vertical highlight clips without uploading raw footage to a cloud editor.",
+    "You record an audio podcast and want automated short clips with animated waveforms and burned-in captions.",
+    "You have a viral reference short and want your long lecture clipped with similar duration, speech pace, and hook style.",
+    "You want to preview AI-scored highlight candidates and check for risky phrasing before posting to Chinese short-video platforms."
+  ],
+  "howItWorks": [
+    "The agent runs Hotclip's CLI or local MCP tools to transcribe your media file on-device using the downloaded local ASR model.",
+    "It sends only the transcript text to your configured LLM endpoint to detect and score highlight candidates (steering toward a reference clip if provided).",
+    "After you pick candidates or run a full clip pass, it cuts strictly on word-aligned timestamps, reframes to 9:16, burns in captions, and generates covers and post copy.",
+    "It inspects each clip for silence, black frames, loudness, mid-word cuts, and risky keywords, auto-repaired where safe, and reports any remaining warnings."
+  ],
+  "requirements": [
+    "A local clone of the xixihhhh/hotclip repository with pnpm install completed (includes bundled ffmpeg and ffprobe)",
+    "An OpenAI-compatible LLM endpoint configured via environment variables (such as local Ollama with qwen3:8b, or a cloud LLM API key)",
+    "Time and disk space on first run to auto-download the ~1 GB local speech recognition model"
+  ],
+  "examplePrompts": [
+    "Detect the top 5 highlight clips from this 2-hour livestream recording and show me the scores before cutting.",
+    "Clip this podcast audio file into 9:16 vertical shorts with captions using my local Ollama endpoint.",
+    "Cut highlights from lecture.mp4 with pacing similar to reference-viral.mp4 and check for any QA or platform-risk warnings.",
+    "Transcribe this long interview locally and export vertical shorts into a custom output folder."
+  ],
+  "tags": [
+    "video clipping",
+    "shorts",
+    "transcription",
+    "local ai",
+    "livestream"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "tagline": "Manages Chinese long-form fiction with persistent canon files, chapter control cards, style modules, and state updates after every chapter.",
+  "overview": [
+    "Novel Control Station is a writing and continuity system for Chinese long-form fiction, built for authors working on multi-plotline web serials, serialized genre books, or publication-oriented revisions. It is not intended for standalone poems, short jokes, or isolated scenes. Unless another language is explicitly requested, all planning documents, control cards, and story prose default to Simplified Chinese.",
+    "Instead of drafting from a single prompt, the skill initializes ten canonical project files—covering theme, worldbuilding, cast bible, relationship map, plotlines, foreshadowing ledger, chapter roadmap, dynamic state, and style guide—plus per-chapter manuscripts and control cards. It interviews you before writing, checks outline logic against genre benchmarks, routes among seven internal style modules such as suspense, humor, or romance, and runs a three-step authenticity pass to strip repetitive AI phrasing without flattening character voice.",
+    "When plotlines or casts grow dense, it builds a temporary recall view to catch forgotten characters and cold threads without overriding core files. Repeated draft failures trigger a three-step root-cause escalation instead of blind rewrites, and a generated PowerShell loop script supports unattended marathon continuation until the outline naturally concludes."
+  ],
+  "capabilities": [
+    "Interviews you on positioning, cast tension, scale, ending direction, and style balance before any outline is locked.",
+    "Maintains ten structured markdown canon files plus per-chapter manuscripts, control cards, and an audit writing log.",
+    "Enforces outline and cast-dossier handoffs with benchmark checks before allowing chapter drafting to begin.",
+    "Loads targeted style modules across humor, suspense, mystery, romance, horror, fantasy, and literary registers.",
+    "Tracks forgotten characters, cold plotlines, and overdue foreshadowing payoffs via an on-demand recall control view.",
+    "Applies paragraph-mode rules, chapter-title checks, and a three-part anti-AI cleanup pass that preserves genre tone.",
+    "Bootstraps a PowerShell continuation script for hands-off marathon drafting until the approved outline concludes."
+  ],
+  "useCases": [
+    "You are starting a multi-line Chinese web novel and want persistent cast, world, and foreshadowing files so details do not drift.",
+    "You have an existing serialized draft with broken character continuity or dropped subplots and need a structured repair.",
+    "You want to draft chapters with strict pacing and dialogue tension while keeping paragraph rhythm suited to web reading.",
+    "You already approved an outline and cast dossier and want the agent to continue drafting chapters sequentially in marathon mode."
+  ],
+  "howItWorks": [
+    "The agent asks focused setup questions one at a time until plot direction, cast tension, style boundaries, and ending shape are clear.",
+    "It generates the ten standard project files, verifies the outline against benchmark rules, and presents the full outline and cast dossier for sign-off.",
+    "For each chapter, it reads the current canon and dynamic state, writes a chapter control card and candidate titles, and drafts the scene.",
+    "It evaluates the draft, runs a three-stage authenticity pass to remove generic AI habits, verifies continuity and titles, and updates the dynamic state and log."
+  ],
+  "requirements": [
+    "PowerShell (optional, only required on Windows or locally if running the generated codex-continue-novel.ps1 marathon continuation loop script)"
+  ],
+  "examplePrompts": [
+    "Help me start a new Chinese suspense-mystery web novel using Novel Control Station.",
+    "Continue chapter 14 from my existing project files and update the foreshadowing ledger afterward.",
+    "Repair character drift and cold plotlines in my current novel workspace before drafting the next arc.",
+    "Prepare this approved novel project for marathon auto-continuation mode."
+  ],
+  "tags": [
+    "fiction",
+    "novel",
+    "chinese",
+    "continuity",
+    "writing"
+  ]
+}

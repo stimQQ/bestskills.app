@@ -1,0 +1,44 @@
+{
+  "tagline": "Runs parallel independent analyses from up to 10 founder and thinker frameworks, then synthesizes consensus and disagreements.",
+  "overview": [
+    "Multi Perspective Analysis puts up to 10 independent advisor perspectives to work on your business strategy, career decision, product plan, or quarterly review in Chinese. Instead of having one chat thread imitate ten people superficially, it launches separate sub-agents in parallel so every viewpoint evaluates your material in complete isolation.",
+    "Built-in lenses include Dan Sullivan, Elon Musk, Zhang Xiaolong, MrBeast, Charlie Munger, Peter Thiel, Steve Jobs, Jeff Bezos, Zhang Yiming, and Ren Zhengfei—or you can pick three to five lenses or define custom thinkers. Each sub-agent reads its own dedicated reference file of quotes, cases, and mental models, writes a blunt first-person critique ending with one hard truth, and saves its own report.",
+    "After every sub-agent finishes, the main agent reads all saved files and writes a structured synthesis showing where multiple frameworks agree, where sharp disagreements expose blind spots, what unique points one lens caught, and what three to five actions come next. Your agent host must support parallel sub-agents and local file writing."
+  ],
+  "capabilities": [
+    "Clarifies your analysis target, core questions, and preferred subset of 10 built-in or custom thinker lenses.",
+    "Summarizes long input documents over 5,000 Chinese characters into clean analysis briefs before delegation.",
+    "Launches isolated sub-agents in parallel so no perspective sees or copies another's conclusions.",
+    "Grounds each advisor report in dedicated reference quotes, mental models, and one blunt closing diagnosis.",
+    "Cross-checks all individual reports to surface multi-lens consensus, sharp conflicts, and unique blind spots.",
+    "Saves each perspective and a master synthesis report as organized Markdown files in a topic folder."
+  ],
+  "useCases": [
+    "You are weighing a major career or startup pivot and want harsh, independent pressure-testing before committing.",
+    "You have a quarterly product review or content growth slump and want product, growth, and strategy viewpoints compared side by side.",
+    "You want to spot hidden assumptions in a business plan by seeing where different mental models clash.",
+    "You prefer archived Markdown reports from each advisor plus an executive summary of next steps."
+  ],
+  "howItWorks": [
+    "In Stage 1, the agent clarifies what you are analyzing, your core question, and which of the 10 built-in or custom perspectives to use.",
+    "In Stage 2, it reads your files or notes and prepares a concise analysis brief if the source material is long.",
+    "In Stage 3, it creates an output folder and launches parallel sub-agents, each reading only its own reference file and saving an independent Chinese report.",
+    "In Stages 4 and 5, the main agent reads every saved report and writes a master summary highlighting consensus, disagreements, hard truths, and 3 to 5 prioritized actions."
+  ],
+  "requirements": [
+    "An AI agent host that supports launching parallel sub-agents and reading/writing local files",
+    "Web search access if you ask for custom thinker frameworks outside the 10 built-in references"
+  ],
+  "examplePrompts": [
+    "Analyze my SaaS product strategy from product, growth, and long-term moat perspectives using 4 built-in lenses.",
+    "Run a full 10-perspective review of my last quarter's creator analytics and save the reports.",
+    "Compare how Munger, Thiel, and Bezos would evaluate this expansion plan and show where they disagree."
+  ],
+  "tags": [
+    "decision-making",
+    "strategy",
+    "multi-agent",
+    "mental-models",
+    "chinese"
+  ]
+}

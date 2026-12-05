@@ -1,0 +1,45 @@
+{
+  "tagline": "Builds a persistent creator dossier to guide positioning, topic selection, short-video scripts, growth reviews, and monetization.",
+  "overview": [
+    "Ip Strategist acts as a personal brand and short-video strategy coach for solo creators, founders, and educators—written primarily in Chinese and designed around Chinese content platforms as well as general creator workflows. It focuses strictly on strategic judgment, positioning, spoken-word scripts, and on-camera delivery intent, leaving video editing, ad buying, and live-stream operations to you.",
+    "Unlike stateless AI prompts that forget your context every session, it requires building a six-module private dossier saved locally in your working directory before offering formal advice. On every follow-up task, Python helper scripts check and summarize relevant history, past evidence, and active content contracts so the agent re-evaluates whether your complaint is a root cause, a symptom, or an untested hypothesis.",
+    "Once your profile is confirmed, it routes each request to one focused workflow—positioning, topic evaluation, 60-second script writing, account growth diagnosis, data review, or monetization—and uses publish-and-review contracts to track outcomes across sessions. It can also analyze local comment evidence without saving cookies or auto-replying, and commercial use requires separate permission beyond personal learning."
+  ],
+  "capabilities": [
+    "Interviews you step by step to create a six-module private creator dossier saved locally.",
+    "Re-evaluates problems against your 90-day goals and evidence ledger to separate root causes from symptoms.",
+    "Evaluates and refines video topic ideas into clear do, revise, or skip decisions.",
+    "Writes spoken-word short-video scripts paired with on-camera delivery and pacing intent.",
+    "Tracks published posts through review contracts and cross-platform comment evidence without storing cookies.",
+    "Maps content-to-business monetization paths across consulting, courses, and products."
+  ],
+  "useCases": [
+    "Your videos cover too many unrelated topics and you need a clear positioning statement, target audience, and content pillars.",
+    "A video got high views but very few profile visits or new followers, and you want a single-variable test for the next batch.",
+    "You have a rough idea and want a 60-second spoken script complete with camera expression cues.",
+    "You keep losing context between AI chats and want a persistent record of what content angles worked or failed."
+  ],
+  "howItWorks": [
+    "Runs local Python validation scripts (ip-check.py and ip-context.py) against your workspace to inspect your dossier state.",
+    "On first use, guides you through six onboarding modules one question at a time until you confirm the draft profile.",
+    "Re-diagnoses your request against existing goals and historical evidence, then loads only the matching task guide.",
+    "Delivers the positioning judgment, script, or review plan, and records publish contracts for future follow-up."
+  ],
+  "requirements": [
+    "Python 3 installed to run the workspace dossier check, context summary, and update scripts.",
+    "A local working directory with read and write access to store your private dossier and contract files."
+  ],
+  "examplePrompts": [
+    "This is my first time using ip-strategist—help me set up my private creator dossier.",
+    "Evaluate these three short-video topic ideas against my 90-day positioning goal.",
+    "Turn this rough topic into a 60-second spoken script with camera delivery notes.",
+    "My latest six posts got strong saves but few inquiries; review what to adjust next."
+  ],
+  "tags": [
+    "personal brand",
+    "short video",
+    "content strategy",
+    "scriptwriting",
+    "monetization"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "tagline": "Turns messy meeting notes into a brief summary, an owner-tracked action table, and ready-to-review follow-up emails.",
+  "overview": [
+    "Meeting Notes To Actions helps team leads, project managers, and busy professionals convert pasted meeting notes, saved files, or raw call transcripts into clear next steps right after a meeting. It removes the manual chore of reading back through scattered bullets to figure out what was decided, who promised what, and which deadlines were agreed on.",
+    "Rather than guessing missing details, it enforces strict grounding: every decision and task must trace directly to a line in your notes. If attendee names are ambiguous, it asks you to clarify who is who before assigning tasks, and any missing owner or due date is explicitly flagged as UNASSIGNED or NO DATE so nothing slips through quietly.",
+    "You get three cleanly ordered outputs: a three-to-five-sentence summary ready to forward, an action-item table listing owner, task, deadline, and context, and a short follow-up email draft under 120 words per person. If your notes contain fewer than three concrete items, it skips the full template and offers a two-line summary instead."
+  ],
+  "capabilities": [
+    "Extracts decisions made along with the exact supporting sentence from your notes.",
+    "Builds an action-item table with owner, task, deadline, and one-line context.",
+    "Flags missing owners or due dates as UNASSIGNED or NO DATE instead of guessing.",
+    "Captures unresolved open questions discussed during the meeting.",
+    "Drafts concise follow-up emails under 120 words tailored to each owner's tasks."
+  ],
+  "useCases": [
+    "You just stepped out of a chaotic cross-functional sync with rough bullet notes and need to send action items to the team.",
+    "You have a long call transcript and want to verify which decisions were actually agreed on versus left open.",
+    "You need individual follow-up emails for four teammates covering only their assigned tasks and deadlines."
+  ],
+  "howItWorks": [
+    "Takes your pasted meeting notes, file path, or transcript and checks for ambiguous initials or shared first names.",
+    "Extracts decisions, tasks, owners, deadlines, and open questions strictly from what the notes state.",
+    "Outputs a short shareable summary, a structured action-item table, and separate email drafts per owner.",
+    "Cross-checks every row against the source notes and asks you to fill in any UNASSIGNED or NO DATE gaps before you send anything yourself."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Process my meeting notes from this morning's product sync and extract all action items.",
+    "Who owns what from these call notes? Build an action table and flag any missing deadlines.",
+    "Turn this transcript into a short summary and draft follow-up emails for each owner.",
+    "Clean up these messy notes from our client kickoff and list the open questions we still need to answer."
+  ],
+  "tags": [
+    "meetings",
+    "action-items",
+    "follow-up",
+    "productivity",
+    "email"
+  ]
+}

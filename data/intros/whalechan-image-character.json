@@ -1,0 +1,45 @@
+{
+  "tagline": "Plans, confirms, and generates consistent DeepSeek Whale-chan character illustrations with automated proportion and visual quality checks.",
+  "overview": [
+    "Whalechan Image Character is an illustration pipeline built specifically for creating portraits and themed artwork of DeepSeek's mascot, Whale-chan. It locks in the character's permanent visual identity while letting you customize outfits, poses, art styles, backgrounds, aspect ratios, exact text lettering, and head-to-body proportions across single images or multi-scene batches.",
+    "Rather than sending a prompt straight to an image model, the workflow enforces two explicit approval gates before any generation begins. First, it proposes distinct creative directions and lets you pick which ones to pursue; second, it locks down exact quantities, candidate retry budgets, reference roles, and visual settings before launching workers or calling paid image APIs.",
+    "Every generated candidate undergoes automated resolution and head-proportion measurements plus a visual quality review before promotion, and finished runs export to a browsable offline HTML preview gallery. Note that this tool is dedicated strictly to Whale-chan artwork and relies on an external image generation tool or API such as Codex ImageGen, OpenAI Images, Nano Banana, or Seedream."
+  ],
+  "capabilities": [
+    "Proposes up to five distinct illustration concepts for open themes and pauses for your selection.",
+    "Preserves Whale-chan's canonical identity while customizing outfits, poses, backgrounds, text lettering, and art styles.",
+    "Confirms exact image counts, aspect ratios, reference image roles, and candidate retry budgets before spending API credits.",
+    "Routes generation across Codex ImageGen, OpenAI Images, Nano Banana, and Seedream based on format and transparency needs.",
+    "Runs automated proportion and resolution checks alongside visual review, retrying defects without cropping or resizing outputs.",
+    "Exports completed batches into an offline HTML preview gallery showing proposals, attempts, and final images."
+  ],
+  "useCases": [
+    "You want a set of themed DeepSeek Whale-chan stickers or avatars in consistent semi-chibi proportions.",
+    "You need a transparent-background Whale-chan PNG with exact pixel dimensions for a web page or slide deck.",
+    "You want to brainstorm several illustration directions from a screenshot or story idea before generating final artwork."
+  ],
+  "howItWorks": [
+    "You describe the Whale-chan scene or upload reference images, and the agent detects your preferred language.",
+    "At Gate 1, it presents distinct creative directions in a structured table and waits for you to choose.",
+    "At Gate 2, it summarizes locked settings, image counts, sub-agent parallelism, and retry budgets for final approval.",
+    "Python management scripts validate the frozen configuration and route image requests to Codex ImageGen or fallback APIs.",
+    "Each candidate passes automated checks and visual QA before final images are exported to an offline HTML gallery."
+  ],
+  "requirements": [
+    "Python 3 installed locally to run assignment validation, request building, and gallery export scripts",
+    "At least one supported image generator: Codex CLI logged in with ImageGen, or an API key for OpenAI Images (OPENAI_API_KEY), Nano Banana (GEMINI_API_KEY or GOOGLE_API_KEY), or Seedream (ARK_API_KEY)"
+  ],
+  "examplePrompts": [
+    "Propose five themed Whale-chan illustration ideas for a winter holiday poster",
+    "Create two 1:1 Whale-chan portraits in her classic maid outfit on a warm ivory background",
+    "Generate a transparent PNG of Whale-chan holding a coffee cup at exact 1024x1024 resolution",
+    "Turn this chat screenshot into a Whale-chan reaction illustration with matching Chinese text"
+  ],
+  "tags": [
+    "character illustration",
+    "image generation",
+    "whale-chan",
+    "quality checks",
+    "batches"
+  ]
+}

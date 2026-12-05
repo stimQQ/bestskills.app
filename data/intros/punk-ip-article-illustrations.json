@@ -1,0 +1,44 @@
+{
+  "tagline": "Builds a reusable illustrated persona from your photo and generates matching comic-style scene illustrations for your articles.",
+  "overview": [
+    "Punk Ip Article Illustrations is a Chinese-language personal branding workflow for writers, newsletter creators, and social media authors who want a consistent character mascot illustrating their articles. You can build a custom character directly from a real personal photo or activate the built-in Punk character preset to begin illustrating right away.",
+    "It enforces a strict step-by-step pipeline across two mutually exclusive visual styles: retro flat 3D or loose line-and-watercolor. Before generating any article images, the agent creates a multi-angle character turnaround sheet, a clean full-body reference image, and a written visual spec, then pauses until you explicitly confirm the character design.",
+    "Once confirmed, the agent reads your full article, webpage, or post, picks distinct conceptual anchors, and generates separate illustrations using either process breakdowns or single-action scenes. If your AI client lacks a built-in image generator, it outputs ready-to-use prompts, reference image paths, and file saving plans instead of failing silently."
+  ],
+  "capabilities": [
+    "Guides you to choose between retro flat 3D and loose line-and-watercolor illustration styles.",
+    "Turns a personal photo into a multi-view character sheet, clean reference image, and written visual spec.",
+    "Includes a ready-to-use built-in Punk character preset in the retro flat 3D style.",
+    "Tracks draft and confirmed character versions locally with a Python character registry script.",
+    "Reads full articles, webpages, or notes to create separate process or action illustrations per key point.",
+    "Keeps original photos out of public repos and avoids overwriting prior character versions."
+  ],
+  "useCases": [
+    "You write a WeChat or blog column and want a cartoon version of yourself appearing consistently across every post.",
+    "You want to turn a long opinion piece into four clear explanatory illustrations without copying a multi-panel character sheet.",
+    "You want to update your character's outfit or switch from 3D flat art to watercolor while keeping previous versions saved."
+  ],
+  "howItWorks": [
+    "The agent checks your local character directory and asks you to pick either loose watercolor or retro flat 3D style.",
+    "You upload a clear portrait photo and give a character name, or ask to activate the built-in Punk character.",
+    "It extracts observable appearance details, generates a turnaround sheet and clean reference image, and waits for your approval or edits.",
+    "After you confirm the character, you share an article, post, link, or notes for illustration.",
+    "The agent reads the whole text, maps distinct visual anchors, and generates and saves each article illustration one by one."
+  ],
+  "requirements": [
+    "An AI agent or host environment with a built-in image generation and editing tool (otherwise it outputs prompts only)",
+    "Python 3 to run the local character registry script (optional, with manual fallback supported)"
+  ],
+  "examplePrompts": [
+    "Create my personal illustration character from this portrait photo in the loose watercolor style and name him Leo.",
+    "Use the built-in Punk character to illustrate my latest blog post on product management.",
+    "Revise my draft character's glasses, confirm the design, and generate three illustrations for this Markdown article."
+  ],
+  "tags": [
+    "character-design",
+    "article-illustration",
+    "personal-ip",
+    "watercolor",
+    "3d-illustration"
+  ]
+}

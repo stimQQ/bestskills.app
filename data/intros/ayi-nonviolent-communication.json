@@ -1,0 +1,41 @@
+{
+  "tagline": "Translates tense conversations and inner conflicts into clear observations, feelings, universal needs, and doable requests.",
+  "overview": [
+    "Written in Chinese, Ayi Nonviolent Communication is an actionable communication and self-coaching toolkit based on Marshall Rosenberg's Nonviolent Communication method. Designed for everyday conflicts, difficult workplace messages, family arguments, and emotional overwhelm, it goes beyond polite phrasing tricks to help you reconnect with the underlying human needs behind reactive words.",
+    "At its core, the workflow runs every message—yours or someone else's—through a four-part engine: concrete observations free of labels, honest feelings rather than disguised judgments, universal needs instead of blame, and positive, doable requests rather than demands. It routes your situation to focused reference guides for rewriting messages, empathetic listening, handling anger, mediating disputes, or expressing gratitude.",
+    "Rather than dumping abstract theory, it preserves Marshall Rosenberg's exact distinctions—such as stimulus versus cause, needs versus specific strategies, and protective versus punitive force—so you can separate what happened from your interpretation. You leave with grounded phrasing options, reflection prompts, or mediation steps you can use immediately in real conversations."
+  ],
+  "capabilities": [
+    "Rewrites sharp, defensive, or judgmental messages into clear four-part Nonviolent Communication phrasing.",
+    "Helps you listen empathetically by uncovering the feelings and universal needs behind another person's words.",
+    "Guides emotional self-reflection and difficult personal decisions by turning 'I have to' into conscious choices.",
+    "Supports conflict mediation and anger de-escalation by separating shared human needs from competing strategies.",
+    "Crafts genuine gratitude and feedback notes or educational writing in Marshall Rosenberg's conversational voice."
+  ],
+  "useCases": [
+    "You drafted an angry reply to a colleague or family member and want to rewrite it clearly without sounding accusatory.",
+    "Someone said something hurtful or defensive and you want help understanding what they feel and need before responding.",
+    "You feel trapped by guilt or obligation over a tough life decision and want to sort out your own needs first.",
+    "Two people are stuck arguing over opposing solutions and need help finding a plan that respects both sides."
+  ],
+  "howItWorks": [
+    "Identifies your intent—message rewriting, empathetic listening, self-reflection, anger handling, mediation, or gratitude—and loads the matching guide.",
+    "Spots blame, labels, disguised judgments, or hidden demands in the original message or situation.",
+    "Translates the situation into the four core parts: objective observation, genuine feeling, universal human need, and doable request.",
+    "Presents clear phrasing options, reflective questions, or mediation steps while keeping the focus on mutual understanding."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Rewrite this blunt text to my teammate so it clearly shares what I need without blaming them.",
+    "My partner just snapped at me about working late—help me hear what they are really feeling and respond calmly.",
+    "I feel guilty saying no to my manager's weekend request; help me work through my emotions and decide what to do.",
+    "Walk me through mediating a disagreement between two co-founders who cannot agree on a product deadline."
+  ],
+  "tags": [
+    "communication",
+    "conflict-resolution",
+    "empathy",
+    "nvc",
+    "self-reflection"
+  ]
+}

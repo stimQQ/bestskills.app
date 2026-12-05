@@ -1,0 +1,46 @@
+{
+  "tagline": "Directs hybrid travel films combining licensed real footage and AI shots for Seedance 2.0, Kling, and Midjourney.",
+  "overview": [
+    "Travel Skill acts as an AI travel-film director (authored primarily in Chinese) for creators and tourism teams blending licensed real-world footage with AI-generated character and transition shots. Instead of writing wish-list descriptions that cause AI models to hallucinate buildings or jump locations, it treats every prompt as grounded camera blocking anchored to the actual starting frame.",
+    "Before writing any camera move, the skill audits what already exists in the foreground, midground, and background of each first frame, restricts each clip to one main camera motion with natural lighting, and splits cross-location moves into separate clips. It supports Seedance 2.0, Kling, and Midjourney, includes a dedicated cultural-sensitivity guide for Tibet projects, and ships Python scripts to check prompts, timelines, and shot manifests.",
+    "You can run the skill for full eight-file production planning, single-shot repairs, or clip failure diagnosis—producing structured project briefs, asset registers, storyboards, generation logs, and eight-category quality reports. It explicitly flags licensing, portrait, religious, and cultural sensitivity risks for your team to verify rather than assuming clearance or inventing missing scenery."
+  ],
+  "capabilities": [
+    "Divide tourism films between real licensed scenery footage and AI character or transition shots",
+    "Audit every starting frame spatially before writing subject actions or camera paths",
+    "Write single-motion camera blocking and motivated lighting prompts for Seedance 2.0, Kling, and Midjourney",
+    "Run three-round prompt iterations to fix drifting shots without piling on adjectives",
+    "Validate prompts, timeline durations, and shot manifests with included Python checking scripts",
+    "Diagnose eight failure categories and flag portrait, licensing, and cultural or Tibet-specific risks"
+  ],
+  "useCases": [
+    "You are producing a scenic destination promo mixing real drone mountain footage with AI-generated traveler story shots in Kling or Seedance 2.0.",
+    "An image-to-video clip keeps spawning extra doors or warping trees, and you need a spatial audit and targeted prompt fix.",
+    "You need a complete eight-file production package—from project brief and asset register to storyboard and QC report—with review gates.",
+    "You are planning a cultural tourism film in Tibet and need compliance and sensitivity checks built into the storyboard."
+  ],
+  "howItWorks": [
+    "Chooses your working mode (plan, write prompts, localized edit, diagnose failure, or full production) and locks project constraints.",
+    "Splits material between real licensed clips for landmarks and wildlife, and AI generation for recurring character continuity.",
+    "Audits every starting frame for existing objects, entry paths, camera height, and physically achievable motion within the clip length.",
+    "Drafts timed shot descriptions, adapts wording for Seedance 2.0, Kling, or Midjourney, and checks outputs with Python validation scripts."
+  ],
+  "requirements": [
+    "Python 3 to run the included prompt, timeline, and shot-manifest checking scripts",
+    "Access to Seedance 2.0, Kling, or Midjourney to generate the resulting images and video clips",
+    "Real destination photos or licensed footage for starting frames and landscape shots"
+  ],
+  "examplePrompts": [
+    "Audit these five starting frames for a Yunnan travel promo and write Seedance 2.0 camera and action prompts in Chinese.",
+    "Diagnose why my 10-second Kling clip creates extra buildings mid-pan and rewrite just that shot without touching the rest of the storyboard.",
+    "Build a full hybrid real-footage and AI production plan for a 60-second coastal tourism film with review gates.",
+    "Adapt this character shot prompt for Midjourney keyframe generation first, then Seedance 2.0 motion."
+  ],
+  "tags": [
+    "travel-video",
+    "ai-filmmaking",
+    "seedance",
+    "kling",
+    "storyboarding"
+  ]
+}

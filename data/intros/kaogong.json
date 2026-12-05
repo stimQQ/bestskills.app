@@ -1,0 +1,42 @@
+{
+  "tagline": "Coaches you through Chinese civil service and public institution exams with targeted drills, essay grading, and error review.",
+  "overview": [
+    "Kaogong is a dedicated Chinese exam-prep tutor built for candidates taking national or provincial civil service exams (guokao and shengkao), selected graduate tracks, and public institution exams (shiyebian). It primarily operates in Chinese—or in English while preserving Chinese exam terms—and covers Administrative Aptitude Test (xingce), Essay Writing (shenlun), Occupational Aptitude (zhice), Comprehensive Application (zongying), Public Basics (gongji), Official Document knowledge, and structured interviews.",
+    "Rather than giving generic study tips or leaking answers early, it routes each request to exam-specific reference guides, distinguishes exam categories such as public institution A through E tracks, and enforces strict grading rules. Practice runs one question at a time without spoiling the answer, while essay feedback maps your writing line by line against source materials and explicit scoring rubrics.",
+    "You also get study schedules calibrated to your remaining days, mock interview prompts with one retry opportunity, registration eligibility checks against official notices, and exportable error-review cards. It strictly avoids fabricating real past exam questions, score cutoffs, or unverified policy changes, and is meant for exam prep rather than everyday office writing."
+  ],
+  "capabilities": [
+    "Generates original practice questions across xingce, zhice, and gongji with distractor explanations.",
+    "Grades shenlun and zongying written answers by mapping your points against source-material evidence.",
+    "Runs structured mock interviews with rubric-based feedback and a guided retry round.",
+    "Builds realistic study schedules from your exam date, daily hours, and diagnostic accuracy.",
+    "Evaluates job eligibility against official recruitment announcements without guessing cutoff scores.",
+    "Extracts wrong answers from your session into structured review cards for spaced repetition."
+  ],
+  "useCases": [
+    "You are preparing for the provincial civil service exam and need daily xingce logic drills with step-by-step explanations.",
+    "You wrote a practice shenlun policy essay and want line-by-line scoring against source material evidence.",
+    "You are comparing public institution job postings and want help checking degree and major eligibility conditions.",
+    "You finished a mock test and want to turn your mistakes into a focused review plan before exam week."
+  ],
+  "howItWorks": [
+    "Identifies your target exam type, region, category, and stage—skipping intake questions if you already pasted a prompt or track.",
+    "Loads only the relevant subject reference guide, such as xingce, shenlun, interview, or policy updates.",
+    "Delivers one practice question or essay prompt at a time, withholding answers until you respond.",
+    "Grades your answer against transparent criteria, explains errors, and optionally summarizes mistakes into reusable study cards."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Give me a medium-difficulty xingce data analysis question and explain the fastest solving method after I answer.",
+    "Grade my shenlun response below against the source passage and show which scoring points I missed.",
+    "Build a 60-day study plan for the Category B public institution exam with two hours available per day.",
+    "Review my wrong answers from today's gongji quiz and generate study cards for next week."
+  ],
+  "tags": [
+    "civil service",
+    "exam prep",
+    "chinese",
+    "study plan",
+    "interview"
+  ]
+}

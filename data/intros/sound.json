@@ -1,0 +1,46 @@
+{
+  "tagline": "Searches and downloads vetted Freesound effects for videos using download counts, ratings, descriptions, and license filters.",
+  "overview": [
+    "Sound helps video editors and creators quickly find and download reliable sound effects from Freesound without getting lost in noisy search results. Because an AI agent cannot listen to audio directly, the skill evaluates quality using measurable crowd signals—download volume, rating counts, microphone or recorder details in uploader notes, and license terms.",
+    "Rather than trusting the top search hit, the included Python tool pulls multiple Freesound relevance pages and re-ranks clips by downloads so off-topic hits do not dominate. It filters by Creative Commons Zero (CC0, free without attribution) or Attribution (BY, requires credit) licenses, avoids non-commercial tracks for client work, and prints preview links when you want to audition sounds yourself.",
+    "Once you pick candidates, it downloads preview MP3 files in parallel into your chosen project folder and prints required attribution credits automatically. It also recommends measuring exact clip duration and audio fade-out tails with ffmpeg before trusting a popular hit, and includes a proxy helper script for users routing traffic through ClashX Meta."
+  ],
+  "capabilities": [
+    "Search Freesound in English and re-rank relevance pages by real download counts",
+    "Filter sound effects by CC0 public-domain or Attribution Creative Commons licenses",
+    "Screen out low-quality recordings by checking uploader microphone and source descriptions",
+    "Generate preview URLs so you can listen to top sound candidates before downloading",
+    "Batch-download multiple selected Freesound clips in parallel into a chosen folder",
+    "Recommend measuring clip duration and energy tail with ffmpeg before placing sounds in edits"
+  ],
+  "useCases": [
+    "You are editing a product demo video and need three crisp, royalty-free UI click or whoosh sounds with CC0 licenses.",
+    "You want to audition five different wooden door creaks or footsteps via preview links before downloading the best match.",
+    "You need commercial-safe ambient rain audio with clear attribution credits printed alongside the downloaded files.",
+    "Your Freesound connection keeps timing out behind a ClashX Meta proxy and you need quick diagnostic routing."
+  ],
+  "howItWorks": [
+    "Runs the included Python script (sfx.py) to query Freesound using English search terms and optional license filters.",
+    "Inspects download counts, total rating votes, and recording descriptions to shortlist realistic clips that match your video cue.",
+    "Optionally outputs preview links for you to listen to, or checks audio duration and tail decay with ffmpeg.",
+    "Downloads your chosen clip IDs in a single parallel batch and outputs required attribution credits for Attribution-licensed files."
+  ],
+  "requirements": [
+    "Python 3 installed to run the included Freesound search and download script",
+    "Internet access to freesound.org (optional ClashX Meta proxy setup if Freesound times out on your network)",
+    "Optional ffmpeg command-line tool if you want the agent to measure exact audio duration and tail decay"
+  ],
+  "examplePrompts": [
+    "Find five CC0 wine-cork pop sound effects on Freesound with strong download counts and share preview links.",
+    "Search Freesound for commercial-safe soft paper page turns and download the top three matches into my audio folder.",
+    "Check which rain ambience clips on Freesound were recorded with a proper field recorder rather than a phone mic.",
+    "Download Freesound clips fs:12345 and fs:67890 into assets/sfx and print any required attribution credits."
+  ],
+  "tags": [
+    "sound-effects",
+    "freesound",
+    "audio",
+    "video-editing",
+    "creative-commons"
+  ]
+}

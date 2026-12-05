@@ -1,0 +1,42 @@
+{
+  "tagline": "Turns video scripts, titles, and key points into editable whiteboard-style covers for Xiaohongshu and Douyin.",
+  "overview": [
+    "Awesome Creator Cover helps Chinese short-video and social creators design clean, high-contrast covers without starting from a blank canvas. Built specifically for Xiaohongshu and Douyin, it turns your draft video script, article headline, or bullet points into a structured whiteboard-style layout sized properly for 3:4, 9:16, or 1:1 mobile feeds.",
+    "Instead of outputting a flat image you cannot tweak, the skill trims your copy to fit mobile thumbnails—keeping titles within 18 Chinese characters, optional subtitles under 28 characters, and at most three short bullet points—and runs a bundled Python script to generate an editable Excalidraw file in black, white, blue, and green accents.",
+    "You end up with a verified JSON-valid cover file ready to open, customize, and export in Excalidraw rather than a locked raster image. The skill focuses purely on the cover itself, so if you have not written a title, opening hook, or script body yet, you will need to prepare that message first."
+  ],
+  "capabilities": [
+    "Extracts the core headline and up to three key points directly from an existing script.",
+    "Rewrites long titles under 18 Chinese characters instead of awkwardly truncating them.",
+    "Generates platform-sized layouts for Xiaohongshu (3:4), Douyin (9:16), and square feeds (1:1).",
+    "Builds editable Excalidraw whiteboard diagrams with optional author or brand attribution.",
+    "Checks generated cover files for readability, five-line text limits, and valid JSON structure."
+  ],
+  "useCases": [
+    "You finished writing a Xiaohongshu post or script and need a 3:4 whiteboard cover that stays readable in a phone feed.",
+    "You have a dense Douyin talking-head script and want to distill it into one punchy headline plus two short bullets for a 9:16 cover.",
+    "You want an editable diagram cover you can tweak by hand in Excalidraw rather than regenerating an AI image from scratch."
+  ],
+  "howItWorks": [
+    "Collects your target platform (Xiaohongshu, Douyin, or square), core message, and optional brand or author signature from your prompt or pasted script.",
+    "Condenses the copy to mobile-friendly limits: a large main title under 18 Chinese characters, an optional subtitle, and up to three single-idea bullet points.",
+    "Runs the bundled Python script (make_cover.py) to produce an Excalidraw file at your specified output path and verifies that the file is valid JSON."
+  ],
+  "requirements": [
+    "Python 3 installed locally to run the bundled cover generation script.",
+    "Access to Excalidraw (such as excalidraw.com or a local Excalidraw viewer) to open, fine-tune, and export the generated cover."
+  ],
+  "examplePrompts": [
+    "Create a 3:4 Xiaohongshu whiteboard cover from this script about three habits that doubled my reading speed.",
+    "Turn this Douyin video outline into a 9:16 Excalidraw cover with my handle at the bottom.",
+    "Design a 1:1 square cover summarizing why small teams ship faster, keeping only two short bullet points.",
+    "Make a whiteboard cover for my post on avoiding common AI prompt mistakes and save it to ./cover.excalidraw."
+  ],
+  "tags": [
+    "covers",
+    "xiaohongshu",
+    "douyin",
+    "excalidraw",
+    "thumbnails"
+  ]
+}

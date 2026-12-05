@@ -1,0 +1,48 @@
+{
+  "tagline": "Guides economists from a raw intuition or empirical result through gated modeling stages to a verified LaTeX paper.",
+  "overview": [
+    "Built for theoretical and applied economists, this human-in-the-loop research pipeline turns a rough puzzle or finished empirical finding into formal propositions, proof sketches, and a compiled LaTeX working paper. It runs in two modes: open-ended theory development by default, or an empirical-companion mode that constructs the smallest coherent model to explain existing empirical results.",
+    "Unlike single-prompt paper drafting, it enforces 11 structured stages, a canonical model library, a five-persona critique council, and 10+ quality gates with objective failure triggers. Every mathematical claim is tracked in a verification ledger with independent re-derivations, executable counterexample searches, and hard human-approval stops before locking equilibrium concepts or compiling the manuscript. Every bibliography citation must be verified via web search before entering the paper.",
+    "The pipeline stays strict about evidence and provenance: unproved statements can only appear as labeled conjectures in remarks, optional Python numerical simulations require explicit plan approval before any code runs, and the final stage writes and compiles a complete LaTeX PDF file while logging any open caveats or unresolved obligations."
+  ],
+  "capabilities": [
+    "Refine an economic puzzle or lock the scope of finished empirical findings before modeling",
+    "Verify real-world institutional claims and every literature citation via web search",
+    "Match your mechanism against a built-in library of canonical IO, trade, labor, and matching models",
+    "Run a five-referee persona council and audit assumptions to prevent hidden model assumptions",
+    "Track claim proofs, independent derivations, and executable Python counterexample checks per proposition",
+    "Run optional user-approved Python numerical simulations with separate verification code",
+    "Generate, mathematically review, and compile a complete academic LaTeX manuscript into PDF"
+  ],
+  "useCases": [
+    "You have finished an empirical paper and need the smallest rigorous theoretical model that rationalizes your baseline, mechanism, and subgroup findings.",
+    "You have a new mechanism idea in labor, trade, or industrial organization and want structured referee-style challenges before writing proofs.",
+    "You want every proposition checked for edge-case counterexamples and every reference verified against real publications before drafting.",
+    "You paused a multi-stage modeling project earlier and want to resume cleanly from the saved workspace state."
+  ],
+  "howItWorks": [
+    "Creates a numbered project workspace and state tracker, then refines the research puzzle, positions it in web-verified literature, and checks institutional reality.",
+    "Runs a five-persona critique council and matches canonical model families before asking you to confirm the model primitives and equilibrium concept at a mandatory hard stop.",
+    "Audits assumptions, generates candidate propositions, writes independent derivations and proof sketches, and optionally runs user-approved numerical simulations.",
+    "Tests core claims with executable counterexample searches, interprets economic meaning, verifies all citations, audits the math, and compiles the LaTeX manuscript to PDF."
+  ],
+  "requirements": [
+    "A TeX distribution with pdflatex (such as TeX Live or MacTeX) to compile the final LaTeX manuscript into a PDF",
+    "Web search access to verify empirical facts and every academic citation before it enters the bibliography",
+    "Python 3 with scientific libraries if you opt into numerical simulations or executable counterexample scripts",
+    "Git (optional) to record the repository commit hash in the project state file"
+  ],
+  "examplePrompts": [
+    "Start a theory-development project on why wage transparency can compress top-end offers in matching markets.",
+    "Run in empirical-companion mode: formalize our difference-in-differences finding that minimum wage hikes raised training.",
+    "Resume my theoretical economics workspace at Exploration/Project_002_MatchingSearch.",
+    "Take this hypothesis file and run Stage 0 through literature positioning and empirical reality check."
+  ],
+  "tags": [
+    "economics",
+    "academic-research",
+    "latex",
+    "modeling",
+    "proofs"
+  ]
+}

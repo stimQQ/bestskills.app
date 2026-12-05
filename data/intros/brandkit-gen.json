@@ -1,0 +1,40 @@
+{
+  "tagline": "Builds studio-grade multi-panel brand identity boards with strict logo geometry, visual modes, and quality audits.",
+  "overview": [
+    "Brandkit Gen is an English-language creative direction skill for designers, founders, and brand strategists who want cohesive, studio-style brand presentation boards instead of scattered AI moodboards. Every run produces a single composed grid image—from a 2x2 concept board up to an 18-to-21-panel Mega System—showing the logo mark, geometric construction, color palette, typography specimen, and real-world applications together.",
+    "Rather than jumping straight to image prompts, the agent enforces an eight-phase pipeline with mandatory checkpoints. It starts by extracting eight visual DNA strands from any inspiration image you share (while blocking logo or palette cloning), commits to a brand metaphor and one of 14 visual modes, and restricts generated logos to three or fewer geometric primitives tested at 16px favicon scale. It writes a verbatim frozen geometry sentence into every panel prompt so the logo never morphs across mockups.",
+    "After rendering, the agent runs a visual diff, guides single-panel replacements in Figma or Photoshop if one or two tiles miss the mark, and performs a geometry-difference check against inspiration references. It generates imagery rather than code, and relies on an external AI image generator to render the final board."
+  ],
+  "capabilities": [
+    "Extracts layout, surface, color, and typography DNA from reference boards while blocking logo cloning.",
+    "Supports Asset mode to build a full multi-panel brand system around an existing user-supplied logo.",
+    "Commits to one of 14 visual modes and 6 board layouts from 2x2 concepts up to 21-panel Mega Systems.",
+    "Enforces a three-primitive logo cap, 16px favicon check, and frozen geometry text to prevent cross-panel morphing.",
+    "Audits generated boards against a 25-point pre-flight checklist and visual diff criteria.",
+    "Generates standalone replacement panel prompts for manual compositing in Figma or Photoshop."
+  ],
+  "useCases": [
+    "You are launching a developer tool and want a cohesive 3x3 dark-mode brand board showing logo construction, palette, type, and website hero.",
+    "You admired a studio case study on Behance and want a brand board at that visual standard without copying its mark or colors.",
+    "You already designed your company logo and want a complete presentation board with business cards, app icons, and packaging mockups.",
+    "A generated brand board has seven strong panels and two weak ones, and you want standalone replacement cards to composite in Figma."
+  ],
+  "howItWorks": [
+    "Asks for an optional visual reference image and determines whether to extract inspiration DNA or preserve your own logo in Asset mode.",
+    "Extracts brand strategy signals, commits to one visual mode, grid layout, canvas finish, logo method, typography pairing, and color system.",
+    "Assigns rhetorical panel roles (Anchor, System, Proof, World, Signal), enforces layout rhythm, and builds a structured prompt with a verbatim frozen logo description and anti-slop bans.",
+    "Verifies the 25-point checklist, renders the board image, audits visual consistency and logo originality, and offers single-panel surgery prompts if any tile needs repair."
+  ],
+  "requirements": [
+    "An AI image generation model or tool capable of rendering detailed multi-panel layouts",
+    "Raster PNG export of your logo if providing vector files (SVG, PDF, AI, or EPS) in Asset mode",
+    "Optional Figma, Photoshop, or Sketch if you need to composite single-panel replacements"
+  ],
+  "examplePrompts": [
+    "Create a 3x3 brand kit board for a calm AI research workspace using a warm editorial aesthetic.",
+    "Use this attached moodboard as visual inspiration to design an original brand system for our fintech app.",
+    "Here is our PNG logo—build a complete 6x3 Mega System brand board with packaging, merch, and social profile mockups.",
+    "Regenerate only the typography specimen and color system panels from this board so I can composite them in Figma."
+  ],
+  "tags": ["brand-identity", "logo-design", "brand-board", "visual-system", "image-prompts"]
+}

@@ -1,0 +1,41 @@
+{
+  "tagline": "Plans, drafts, and packages SEO-ready blog posts with keyword research, featured-snippet structure, FAQ sections, and schema markup.",
+  "overview": [
+    "Write Blog is a structured SEO article writer for content marketers, solo founders, and bloggers who want complete, readable long-form posts rather than thin AI filler. It builds around search intent, reader experience, and Google's E-E-A-T principles—experience, expertise, authoritativeness, and trustworthiness—to turn a topic or target keyword into a publish-ready package.",
+    "Before drafting, it checks your keyword, audience, and business goal, and can optionally pull live search volume, CPC, and competition metrics from SemRush or scan top-ranking pages via web search. It then constructs an outline with a 50-to-60-character title tag, 150-to-160-character meta description, scannable subheadings every 200 to 300 words, featured-snippet blocks, and a People-Also-Ask FAQ.",
+    "Along with the full article calibrated to your chosen format (from 800-word news updates to 3,000-plus-word ultimate guides), you receive image placement notes, an internal linking plan, Article or BlogPosting JSON-LD schema markup, and social sharing copy. It also avoids inventing statistics, flagging missing citations clearly rather than making numbers up."
+  ],
+  "capabilities": [
+    "Plans keyword strategy, search intent, and article depth, optionally pulling volume, CPC, and competition data from SemRush.",
+    "Builds SEO outlines with character-checked meta titles, meta descriptions, URL slugs, and internal link targets.",
+    "Drafts readable posts targeting Grade 7 to 9 readability, short paragraphs, active voice, and 0.5% to 1.5% keyword density.",
+    "Formats definition paragraphs, numbered lists, comparison tables, and 4-to-6-question FAQ sections for featured snippets.",
+    "Generates image suggestions with descriptive alt text and can fetch royalty-free featured photos with attribution via Unsplash.",
+    "Outputs Article or BlogPosting JSON-LD schema markup, Open Graph social previews, and promotion angles after the draft."
+  ],
+  "useCases": [
+    "You have a target keyword and want a 2,500-word how-to guide complete with meta tags, FAQ answers, and JSON-LD schema.",
+    "You are writing a product comparison post and need structured tables, balanced pros and cons, and snippet-ready headings.",
+    "You have a SemRush API key and want keyword difficulty and CPC data to shape the article's depth and commercial calls to action.",
+    "You need a publish-ready blog draft with royalty-free Unsplash hero photo options and social promotion ideas."
+  ],
+  "howItWorks": [
+    "You provide a topic, target keyword, audience, or article type, and optionally share SemRush or Unsplash credentials in your environment.",
+    "The agent gathers keyword context, queries SemRush or searches top-ranking pages if those tools are available, and builds a detailed outline.",
+    "It drafts the article following readability, E-E-A-T, and snippet formatting rules, inserting image placeholders and sourcing Unsplash photos if enabled.",
+    "It verifies SEO, readability, and accuracy checklists—flagging any unverified stats—and delivers the post alongside schema markup and promotion ideas."
+  ],
+  "requirements": [
+    "No extra tools required for standard outlining and drafting.",
+    "Optional: a SEMRUSH_API_KEY environment variable to fetch live keyword volume, CPC, and competition data.",
+    "Optional: an UNSPLASH_CLIENT_ID environment variable (plus curl and jq) to search and attribute featured photos from Unsplash.",
+    "Optional: web search access to analyze top-ranking competitor pages for your keyword."
+  ],
+  "examplePrompts": [
+    "Write a 2,000-word how-to blog post targeting the keyword remote team onboarding checklist.",
+    "Create an SEO comparison article on Notion vs Obsidian for engineering teams, including comparison tables and an FAQ.",
+    "Pull SemRush metrics for AI meeting notes and draft an ultimate guide outline with meta title and description.",
+    "Write a blog post about small-business cash flow forecasting and include JSON-LD schema and social promotion ideas."
+  ],
+  "tags": ["seo", "blogging", "content writing", "copywriting", "schema"]
+}

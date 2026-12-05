@@ -1,0 +1,41 @@
+{
+  "tagline": "Upgrades casual photos into cinematic portraits with locked identity, or generates original East Asian portraits free of plastic AI skin.",
+  "overview": [
+    "Written in Chinese, Fantasy Life Force Portrait Photography is built for photographers, social media creators, and visual designers who want candid portraits that feel like real captured moments rather than stiff studio ads. It works both for improving existing tourist or phone photos and for directing original portrait series from scratch.",
+    "It operates in three modes: Mode A upgrades casual snapshots while strictly locking the person's face, age, pose, and clothing; Mode C turns everyday spots like cafes, rooftops, or subways into atmospheric cinema shots by reshaping light direction, depth of field, and color temperature; and Mode B generates original portraits defaulting to Chinese and East Asian subjects in realistic settings. Its rules enforce an eight-step priority—real action, close lens distance, foreground framing, bold color, and hard sunlight before subtle optical touches—while banning plastic skin, greasy highlights, and uniform AI faces.",
+    "When analyzing reference photos, it extracts visual rules and requires changing at least five dimensions (such as age, setting, action, or color) so outputs never copy real people or original shots. Actual image rendering or photo editing relies on whatever image-generation or editing tool is connected in your agent environment."
+  ],
+  "capabilities": [
+    "Upgrade tourist photos and phone snapshots in Mode A without changing the subject's face, expression, pose, or outfit.",
+    "Transform ordinary daily scenes into atmospheric portraits in Mode C by reworking lighting contrast, color temperature, and background blur.",
+    "Generate original Mode B portraits defaulting to Chinese and East Asian subjects with natural matte skin texture and airy hair strands.",
+    "Enforce shot-variety matrices across batches—varying age, action, framing, angle, color palette, and single optical effects per image.",
+    "Extract lighting and composition rules from reference photos while altering at least five visual dimensions to prevent copying."
+  ],
+  "useCases": [
+    "You took a flat, cluttered phone photo at a cafe or rooftop and want cinematic lighting and depth without altering your face or clothes.",
+    "You want to generate a cohesive batch of five vertical 3:4 lifestyle portraits across different ages and locations with zero repetitive AI-face templates.",
+    "You have a reference portrait whose sunlight and foreground framing you admire and want to extract its visual approach for a completely new scene."
+  ],
+  "howItWorks": [
+    "Pick the matching workflow mode: snapshot upgrade (Mode A), atmospheric scene elevation (Mode C), or original portrait creation (Mode B).",
+    "Define the subject's concrete action, intimate camera angle, foreground layers, dominant-and-contrast color scheme, and sunlight direction before any lens effects.",
+    "When working from reference images, abstract only lighting, distance, and color rules while changing at least five scene and subject dimensions.",
+    "Run the built-in quality checklist covering natural matte skin, unblocked facial features, airy hair, clean shadows, and batch uniqueness before delivering prompts or images."
+  ],
+  "requirements": [
+    "An agent environment with an image generation or image editing tool to render actual photos (otherwise delivers detailed photography prompts and direction)"
+  ],
+  "examplePrompts": [
+    "Upgrade this casual rooftop phone photo into an atmospheric portrait with warm side lighting while keeping my exact face, outfit, and pose.",
+    "Generate five distinct 3:4 vertical life-force portraits across different ages and everyday Chinese scenes with bold colors and natural skin texture.",
+    "Analyze the lighting and lens distance of this reference portrait and design a completely new scene without copying the person or setting."
+  ],
+  "tags": [
+    "photography",
+    "portraits",
+    "image-editing",
+    "chinese",
+    "prompts"
+  ]
+}

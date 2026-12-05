@@ -1,0 +1,47 @@
+{
+  "tagline": "Creates publication-ready medical plots, CONSORT and PRISMA flow diagrams, and journal visual abstracts tailored to publisher AI-image rules.",
+  "overview": [
+    "Make Figures helps medical and clinical researchers produce submission-grade data plots, study flow diagrams, and graphical abstracts—including ROC curves, forest plots, Kaplan-Meier survival curves, calibration plots, confusion matrices, and JACC Central Illustrations. Before reading any CSV or spreadsheet, it checks for patient identifiers so protected health information is never processed unprotected.",
+    "Unlike generic chart prompting, it first checks the target journal's policy on AI-generated imagery, prohibiting generative tools for JACC, NEJM, or unknown targets and favoring reproducible Python scripts, R Graphviz flow diagrams, and licensed medical art from SMART Servier or BioArt. Built-in self-critique scripts also inspect DPI, colorblind-safe Wong palettes, OCR legibility, caption count consistency, and Mac PowerPoint compatibility.",
+    "You receive vector PDFs, high-resolution PNG or white-flattened LZW-compressed TIFF files, or editable PowerPoint visual abstracts alongside a structured figure manifest tracking critic scores and residual notes. All labels, legends, and annotations in generated figures are kept in English to match standard medical journal requirements, and unverified clinical citations or definitions are flagged for manual confirmation."
+  ],
+  "capabilities": [
+    "Enforces target journal AI-image policies before creating illustrations, visual abstracts, or Central Illustrations",
+    "Generates reproducible ROC, Kaplan-Meier, forest, Bland-Altman, calibration, waterfall, and confusion matrix plots in Python",
+    "Builds standardized CONSORT, STARD, PRISMA, and STROBE flow diagrams in R or official Office templates",
+    "Creates editable PowerPoint visual abstracts and JACC Central Illustrations with automated word and zone checks",
+    "Runs quantitative DPI, palette, OCR text-size, caption-count, and Mac PowerPoint compatibility checks",
+    "Exports publication files as vector PDF, 300+ DPI PNG, and white-flattened LZW TIFF under portal size caps"
+  ],
+  "useCases": [
+    "You finished your clinical trial statistics and need a clean Kaplan-Meier plot and CONSORT flow diagram formatted for a specific journal.",
+    "You are submitting to European Radiology or JACC and need a compliant graphical abstract or Central Illustration.",
+    "A submission portal rejected your figure because of transparent TIFF alpha channels or oversized files, and you need a clean export.",
+    "You want an automated review of your existing figure set to verify font sizes, colorblind safety, and matching participant counts."
+  ],
+  "howItWorks": [
+    "Checks whether input tables are de-identified, confirms the study type and target journal, and looks up the journal's dimension and AI-image rules.",
+    "Generates data plots with matplotlib and seaborn, flow diagrams with R or bundled official templates, and visual abstracts in PowerPoint.",
+    "Runs automated quantitative checks on resolution, colorblind-safe palettes, OCR text readability, caption count matching, and Mac PPTX safety, followed by a visual rubric review.",
+    "Exports final vector PDF, PNG, TIFF, or PPTX files to analysis/figures/ along with a tracking manifest."
+  ],
+  "requirements": [
+    "Python 3 with matplotlib and numpy (plus pytesseract if running OCR legibility checks)",
+    "R with DiagrammeR and rsvg packages for standardized CONSORT, STARD, PRISMA, and STROBE flow diagrams",
+    "LibreOffice if exporting PowerPoint visual abstracts to PNG from the command line (optional)",
+    "A GEMINI_API_KEY only if generating optional medical illustrations for journals whose policy permits AI images (optional)"
+  ],
+  "examplePrompts": [
+    "Generate a publication-ready PRISMA 2020 flow diagram and forest plot from our meta-analysis CSV for a Springer journal.",
+    "Create an editable PowerPoint visual abstract for our diagnostic accuracy study using our ROC curve figure.",
+    "Check our Figure 1 STROBE diagram and caption counts for mismatches and export a 600 DPI portal-ready TIFF.",
+    "Build a JACC-compliant Central Illustration that follows Fuster-Mann limits without using generative AI images."
+  ],
+  "tags": [
+    "medical-research",
+    "data-visualization",
+    "prisma",
+    "matplotlib",
+    "figures"
+  ]
+}

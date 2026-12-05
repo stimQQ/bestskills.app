@@ -1,0 +1,44 @@
+{
+  "tagline": "Transforms raw data analysis into interactive scroll-driven HTML data stories and Web-PPT decks with verified numbers and charts.",
+  "overview": [
+    "Built for data analysts, business teams, researchers, and journalists who want to turn raw spreadsheets and analytical findings into interactive web stories or browser-based slide decks. Documented in Chinese while supporting configurable output languages, it bridges raw numbers and clear decision-making for executive briefings, public data features, and analytical reports.",
+    "Rather than jumping straight to isolated charts, the skill separates narrative planning from rendering. It first analyzes your dataset to extract three to five ranked insights, saves reproducible values to a JSON dataset map, and checks whether your claims match the data. It then drafts a structured story plan using five narrative arcs and eight chapter patterns, such as step-by-step scrollytelling, baseline KPIs, timelines, and comparisons, before building interactive VChart, VTable, and GSAP pages.",
+    "You end up with a verified story plan and a shareable, self-contained HTML data story or interactive Web-PPT presentation. Note that the presentation mode outputs an HTML web deck rather than a .pptx file, and viewing the charts in a browser requires internet access to load scripts from the public unpkg CDN."
+  ],
+  "capabilities": [
+    "Analyzes datasets first to extract ranked insights and flags claims that the numbers do not support.",
+    "Stores derived metrics in a dataset map so narrative text never invents or drifts from real figures.",
+    "Structures chapters with five narrative arcs and eight patterns including scrollytelling, timelines, and comparisons.",
+    "Supports both restrained editorial briefing styles and visually bold feature-story styles.",
+    "Generates interactive VSeed, VChart, and VTable data visualizations paired with GSAP scroll choreography.",
+    "Builds either a continuous scrolling HTML data story or an interactive Web-PPT deck from one plan."
+  ],
+  "useCases": [
+    "You have quarterly business spreadsheets and want an interactive web report where charts highlight new trends as readers scroll.",
+    "You need a browser-based Web-PPT briefing for leadership where each key metric in the prose is verified against your underlying data.",
+    "You want to publish a long-form data journalism feature comparing regional trends with a clear narrative arc from conflict to action."
+  ],
+  "howItWorks": [
+    "You share your dataset, audience, core question, and preferred format (scrolling HTML story or Web-PPT).",
+    "The agent inspects data quality, computes exact key numbers into a JSON map, and drafts a structured story plan for your approval.",
+    "Bundled Python scripts validate the plan, assemble chart specifications, and bind visual assets into the project.",
+    "Finally, it composes the HTML story or Web-PPT using VChart, VTable, and GSAP animations, and runs JavaScript syntax checks."
+  ],
+  "requirements": [
+    "Python 3.10 or later to run the story-plan validation, spec assembly, and HTML/Web-PPT composition scripts",
+    "Node.js to run automated JavaScript validation checks on generated HTML outputs",
+    "Internet access in the browser to load VSeed, VChart, VTable, and GSAP scripts from the public unpkg CDN"
+  ],
+  "examplePrompts": [
+    "Analyze this quarterly sales CSV and build a scrolling HTML data story highlighting our top three trends.",
+    "Create an editorial Web-PPT briefing from these survey results and verify every number in the narrative.",
+    "Draft a scrollytelling story plan first so I can review the chapter flow before generating the HTML."
+  ],
+  "tags": [
+    "data-storytelling",
+    "charts",
+    "scrollytelling",
+    "web-ppt",
+    "html"
+  ]
+}

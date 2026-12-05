@@ -1,0 +1,43 @@
+{
+  "tagline": "Generates and edits 3:4 Xiaohongshu portrait covers in 18 built-in visual styles and learns custom templates from reference images.",
+  "overview": [
+    "XHS Cover helps Xiaohongshu (RedNote) creators, marketers, and personal brands turn a portrait photo and headline text into scroll-stopping vertical covers. Written primarily in Chinese for Chinese social feeds, it produces 3:4 covers by default (along with 1:1, 9:16, and 4:3 options) while keeping the person's facial identity, hair, and outfit recognizable.",
+    "Rather than guessing layouts from scratch, it includes 18 named cover styles—ranging from hand-drawn variety borders and Y2K neon contrast to clean workplace typography—and automatically recommends styles based on your title topic. When you ask to tweak a cover, it edits the previous cover directly instead of regenerating a new design, and its style-learning workflow analyzes uploaded examples to save reusable custom JSON templates.",
+    "When generating covers, it prioritizes native GPT Image 2 or Codex image editing first, and falls back to a local Node.js script connecting to Google AI Studio or an OpenAI-compatible third-party image API for command-line use. On first CLI setup, it walks you through configuring your API provider, saving credentials locally, and previews finished cover files directly in chat."
+  ],
+  "capabilities": [
+    "Generates vertical 3:4 Xiaohongshu covers combining your portrait photo, main title, and optional subtitle.",
+    "Offers 18 preset visual styles with automatic topic-based matching or website preview selection.",
+    "Applies targeted edits to an existing cover without losing layout, borders, or facial identity.",
+    "Analyzes one to five reference covers to extract colors, typography, and layout into custom reusable styles.",
+    "Supports GPT Image 2 generation first, with a Node.js Gemini or third-party API script fallback."
+  ],
+  "useCases": [
+    "You have a headshot and a tutorial title and want a bold Xiaohongshu cover ready for mobile feeds.",
+    "You generated a cover and want to adjust the subtitle wording or enlarge the portrait without starting over.",
+    "You found three reference covers with a warm aesthetic you love and want to save that layout as a reusable template."
+  ],
+  "howItWorks": [
+    "Detects whether you want to generate a new cover, edit a previous cover, or learn a custom style from reference images.",
+    "Collects your photo path, main title, optional subtitle, aspect ratio, and either auto-matches or lets you pick from 18 styles.",
+    "Generates or edits the image using GPT Image 2 or runs scripts/generate.mjs with your saved API credentials.",
+    "Displays the resulting cover files for review and iterates locally on wording or style tweaks as needed."
+  ],
+  "requirements": [
+    "Native GPT Image 2 / Codex image generation support, or Node.js 18+ with the sharp package installed for CLI fallback.",
+    "For the CLI fallback: a Google AI Studio API key (supporting Gemini image generation) or a compatible third-party API base URL and key."
+  ],
+  "examplePrompts": [
+    "Create a 3:4 Xiaohongshu cover from my portrait photo with the main title 'How I Learned Python in 3 Months'.",
+    "Edit the cover we just made to make the subtitle slightly smaller without changing the background style.",
+    "Extract the colors, layout, and typography from these three reference covers and save them as a custom style.",
+    "Recommend two Xiaohongshu cover styles for a career interview post and generate one draft."
+  ],
+  "tags": [
+    "xiaohongshu",
+    "cover design",
+    "social media",
+    "thumbnails",
+    "chinese"
+  ]
+}

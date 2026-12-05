@@ -1,0 +1,41 @@
+{
+  "tagline": "Turns any study topic into a Chinese Socratic tutoring folder with adaptive lesson articles, inline doubt notes, and mastery logs.",
+  "overview": [
+    "Bloom Tutor is a Chinese-language one-on-one AI tutoring system modeled on Benjamin Bloom's 2-Sigma tutoring research. Designed for self-learners who want structured, deep mastery rather than quick chat answers, it manages each study subject inside its own local folder where custom lesson articles and your written feedback drive the curriculum.",
+    "Instead of dumping an entire course at once, the agent creates a syllabus with verifiable mastery checkpoints (in light, standard, or deep depth) alongside only the first lesson article. As you read, you leave inline question marks and feedback directly in the document; before writing the next article, the agent reads every prior note, runs at most two focused Socratic follow-up questions if a major misconception appears, and adapts the pace and angle to your actual understanding.",
+    "When every syllabus item is checked off, it generates a review-only evaluation article with no new material, and then compiles a final course summary while logging milestones in a local JSONL learning log. All explanations, prompts, and generated files stay strictly in Chinese, and the tutor refuses to generate premature summaries or batch multiple future lessons at once."
+  ],
+  "capabilities": [
+    "Creates a dedicated topic folder containing a structured syllabus and an adaptive first lesson in Chinese.",
+    "Adjusts explanation depth and pace across three levels (light, standard, or deep) based on your feedback.",
+    "Reads inline question-mark annotations and end-of-article feedback before generating the next single lesson.",
+    "Guides you through tough concepts with short Socratic questioning rounds instead of giving away answers.",
+    "Unlocks a review-only evaluation lesson and automatic final summary once all syllabus items are mastered.",
+    "Appends and organizes study milestones in a persistent learning-log.jsonl file."
+  ],
+  "useCases": [
+    "You want to systematically learn a complex technical subject like operating systems or transformer math in Chinese at your own pace.",
+    "You read lesson 1, mark confusing paragraphs with inline question marks, and want lesson 2 tailored to clear up those exact gaps.",
+    "You want to review your past study sessions and track completed topics across multiple learning folders."
+  ],
+  "howItWorks": [
+    "When you ask to learn a topic, the agent creates a subject folder, generates a checklist-based syllabus, and writes the first lesson article (01.md) in Chinese.",
+    "You read the Markdown lesson, insert inline question marks where stuck, and fill out the feedback section at the bottom.",
+    "When you say you finished reading, the agent reads your notes, clears up serious gaps in up to two Socratic questions, updates the syllabus checkboxes, and writes only the next lesson.",
+    "Once every mastery item is checked off, it generates an evaluation article to test recall, then automatically compiles a final summary and updates your global learning log."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Create a new folder to teach me distributed consensus algorithms in Chinese at standard depth.",
+    "I finished reading lesson 01 and added my notes and question marks; please continue.",
+    "Ask me guiding questions about this concept instead of giving me the direct answer.",
+    "Show and organize my learning log across all active study folders."
+  ],
+  "tags": [
+    "tutoring",
+    "socratic",
+    "chinese",
+    "study",
+    "learning log"
+  ]
+}

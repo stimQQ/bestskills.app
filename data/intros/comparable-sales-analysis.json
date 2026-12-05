@@ -1,0 +1,44 @@
+{
+  "tagline": "Finds recent comparable home sales, applies appraisal-style price adjustments, and scores a property's value in a Markdown report.",
+  "overview": [
+    "Designed for homebuyers, real estate investors, and agents, this workflow estimates a property's fair market value and evaluates whether its asking price makes sense. Given a street address, it pulls listing details and county assessor records, searches for five to ten recent nearby comparable sales, and compiles a structured valuation report.",
+    "Instead of averaging raw sale prices, it follows an eight-step appraisal-inspired method. Ideal comparables fall within half a mile and three months with matching property type and similar square footage, expanding outward only when matches are scarce while flagging reduced confidence. Each comparable is adjusted up or down for differences in living area, bedrooms, bathrooms, age, lot size, garage, pool, condition, location, and market timing, capping individual tweaks at 10 percent and flagging comps above 25 percent net adjustment as weak.",
+    "Fair market value is triangulated across a quality-weighted average, median adjusted price, and median price per square foot, then paired with a 100-point Comps Score and three offer tiers. Output is saved as a local Markdown file for research and educational use only, and relies on public web listings rather than private MLS access."
+  ],
+  "capabilities": [
+    "Collects subject property specs from public listings and county assessor tax records via web search.",
+    "Selects five to ten comparable sales using tiered distance, recency, size, and property-type filters.",
+    "Applies itemized dollar adjustments for square footage, beds, baths, age, lot size, condition, and renovations.",
+    "Estimates fair market value by averaging weighted comps, median adjusted value, and price-per-square-foot calculations.",
+    "Scores value proposition from 0 to 100 across data quality, price alignment, relevance, market trend, and overall value.",
+    "Saves a formatted Markdown valuation report with low-to-high value ranges and aggressive, competitive, and stretch offer prices."
+  ],
+  "useCases": [
+    "You found a house on Zillow and want to check whether the list price is above or below fair market value before touring.",
+    "You are underwriting a residential investment or flip and need adjusted comparable sales with an estimated offer range.",
+    "You want a structured comps breakdown with confidence indicators to review alongside your licensed real estate agent."
+  ],
+  "howItWorks": [
+    "Searches the web for the subject property's listing details, county assessor records, and baseline specs.",
+    "Runs multiple local searches to find five to ten recent comparable sales, widening the radius or time window if fewer than five match.",
+    "Calculates dollar adjustments for feature differences on each comparable while enforcing the 10 percent single-item and 25 percent net limits.",
+    "Combines three valuation formulas to estimate fair market value, assesses over- or under-pricing, and computes the 100-point Comps Score.",
+    "Writes the full analysis, confidence rating, and suggested offer range to a PROPERTY-COMPS Markdown file."
+  ],
+  "requirements": [
+    "An AI agent environment with web search enabled to look up public property listings, county assessor records, and recent sales data."
+  ],
+  "examplePrompts": [
+    "Run a comparable sales analysis for 742 Evergreen Terrace, Austin, TX 78704.",
+    "Check whether this 3-bedroom condo listing is fairly priced based on recent sales in the last 6 months.",
+    "Estimate fair market value and suggest an offer range for 1450 Oak Street using nearby comps.",
+    "Score the value proposition of this property and flag any weak comparables in the neighborhood."
+  ],
+  "tags": [
+    "real estate",
+    "comparable sales",
+    "valuation",
+    "home buying",
+    "property research"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "tagline": "Turns real project experiences and verified results into 60-to-90-second Chinese spoken scripts for personal-brand videos.",
+  "overview": [
+    "Cs Personal Ip Script helps founders, builders, and solo creators turn real project work, failures, field observations, or measurable outcomes into credible 60-to-90-second Chinese talking-head scripts. It focuses on practical topics like AI startups, monetization case studies, and product building, producing scripts that sound like someone who actually did the work rather than generic motivational filler.",
+    "Instead of inventing dramatic backstories or repeating AI-style hook clichés, the skill anchors every line in facts you supply—asking only for the smallest missing detail when real evidence is thin. It structures scripts around a natural five-beat flow: an unexpected real moment, a sharp debatable judgment, cause-and-effect proof from your project, one practical takeaway with honest limits, and a restrained ending without forced sales pitches.",
+    "Every delivery includes four clean parts: a pure read-aloud script free of stage clutter, separate delivery notes with estimated timing, pauses, and camera cues, a list of any facts needing confirmation, and a quick self-check. When you want a full production package with shot-by-shot storyboards and image prompts, it hands off cleanly to a matching blueprint workflow."
+  ],
+  "capabilities": [
+    "Converts real project notes, failures, or observations into 60-to-90-second spoken Chinese video scripts.",
+    "Refuses to fabricate user experiences, numbers, or quotes, flagging only critical factual gaps for you to fill.",
+    "Structures scripts across five grounded beats from a concrete opening moment through proof to a bounded action.",
+    "Separates pure spoken lines from delivery notes covering estimated timing, pauses, emphasis, and camera cues.",
+    "Avoids cliché openings and forced calls to action unless tied naturally to your product or resource."
+  ],
+  "useCases": [
+    "You shipped an AI tool that flopped on launch week and want to turn the real post-mortem into a sharp 75-second video.",
+    "You have messy voice memos from a client project and need a spoken-word Chinese script ready for a teleprompter.",
+    "You want to share a monetization lesson without sounding like generic hustle advice or making exaggerated claims.",
+    "You need a clean talking-head script first, with the option to pass it straight into storyboard and image prompt planning."
+  ],
+  "howItWorks": [
+    "Extracts the real setting, actions taken, verified outcomes, and core takeaway from your notes, asking only for missing factual anchors.",
+    "Locks the core promise and evidence-backed ending, then shapes the script through a five-beat spoken progression.",
+    "Revises phrasing into crisp, conversational Chinese with concrete nouns, honest caveats, and zero recycled filler.",
+    "Delivers the clean read-aloud script, separate timing and camera annotations, facts to double-check, and a final self-check."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Turn these rough notes from our failed AI feature launch into an 80-second Chinese personal-brand spoken script.",
+    "Write a 60-second talking-head script in Chinese based on this client automation case study, with separate delivery cues.",
+    "Help me narrow this broad opinion about solo SaaS pricing into one real project story and a ready-to-record script.",
+    "Draft a 90-second Chinese founder script from my project log, and list any numbers or facts I still need to verify."
+  ],
+  "tags": ["video scripts", "personal branding", "chinese", "storytelling", "short video"]
+}

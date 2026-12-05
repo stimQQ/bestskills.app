@@ -1,0 +1,42 @@
+{
+  "tagline": "Remove deep structural patterns that make AI drafts read like machine writing even after word edits.",
+  "overview": [
+    "Structural Humanizer helps writers, educators, and marketers fix the deeper narrative habits that still give away AI-written essays, newsletters, LinkedIn posts, course lessons, emails, and blog posts after surface clichés have been edited out. It is designed specifically as a second pass after basic word-level cleanup rather than a standalone style rewrite.",
+    "Grounded in the 2026 StoryScope research study on discourse-level AI detection, this skill focuses on story architecture rather than synonym swaps. It extracts the outline of your draft and runs six targeted audits: cutting repeated moral-of-the-story takeaways, breaking overly tidy linear arcs, replacing performed body emotions like \"chest tightened\" with plain feelings, naming real books, brands, and prices instead of vague allusions, adding natural reader acknowledgment, and varying your structural shape across pieces.",
+    "You end up with a structurally revised draft that avoids typical model habits such as quiet wrap-up epilogues, plus an optional deterministic Python scan report highlighting leftover patterns. The skill does not guarantee undetectability, and transferring findings from long fiction to short nonfiction involves informed judgment, so it selects only one or two structural changes per piece."
+  ],
+  "capabilities": [
+    "Extracts a draft's structural skeleton before editing so hidden narrative patterns become obvious.",
+    "Audits six discourse-level tells including stated lessons, tidy endings, performed emotions, and vague references.",
+    "Applies one or two targeted structural shifts per piece, such as cold opens, delayed reveals, or open threads.",
+    "Targets model-specific habits like quiet wrap-up codas in Claude drafts or retrospective framing in GPT drafts.",
+    "Runs a Python scanner to catch remaining embodied-emotion clichés, takeaway markers, and uniform paragraph lengths."
+  ],
+  "useCases": [
+    "You already removed obvious AI buzzwords from a newsletter draft, yet it still feels flat and formulaic.",
+    "You want to revise a course lesson or LinkedIn post so it names concrete tools and avoids preachy wrap-up endings.",
+    "You publish multiple articles a week and want to vary your opening hooks and endings so every piece stops following the same arc."
+  ],
+  "howItWorks": [
+    "You provide a draft—ideally after surface-level word cleanup—and say what format it is for.",
+    "The agent outlines the piece's beats, emotional moments, references, and endings rather than reading sentence by sentence.",
+    "It checks the outline against six structural audits one at a time, calibrated to your genre.",
+    "It picks one or two deliberate structural changes—like cutting an epilogue or opening at the outcome—and rewrites the flow.",
+    "It runs an included Python scan script to catch any remaining pattern-matchable phrases or uniform paragraph pacing."
+  ],
+  "requirements": [
+    "Python 3 if running the optional structural pattern scanner script"
+  ],
+  "examplePrompts": [
+    "Do a structural humanizer pass on this blog draft and cut the preachy wrap-up ending.",
+    "Audit the outline of this newsletter for AI structure tells and suggest two ways to vary the arc.",
+    "Run the structural scan script on my lesson HTML file and rewrite the vague references with specifics."
+  ],
+  "tags": [
+    "writing",
+    "editing",
+    "humanizer",
+    "structure",
+    "storytelling"
+  ]
+}

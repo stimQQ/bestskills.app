@@ -1,0 +1,39 @@
+{
+  "tagline": "Organizes real experiences into verifiable resumes, job-match scores, and interview practice for Chinese job seekers.",
+  "overview": [
+    "Job Ok is a local job-search workspace designed for Chinese students, interns, and early-career job seekers, operating in Chinese by default. Instead of letting an AI rewrite your resume with exaggerated claims, it keeps all personal materials on your computer and turns your real projects, internships, part-time work, and coursework into traceable evidence.",
+    "The skill enforces a strict boundary: no fabricated metrics or experiences, no guaranteed offers, no scraping of hiring websites, and no automated submitting or messaging recruiters. Every identified strength follows an evidence-to-behavior-to-role-signal chain, unverified resume edits are flagged as needing proof, and low-scoring job matches are held in a watchlist instead of an apply list.",
+    "You end up with an organized local case folder containing a structured experience bank, target role hypotheses, normalized job posts, deterministic match scores, tailored resume review notes, an interview story bank, and an application tracker. Practice sessions focus on text or speech-transcript coaching rather than live voice or video calls."
+  ],
+  "capabilities": [
+    "Extracts text from local PDF, DOCX, Markdown, or plain-text resumes into a private case folder.",
+    "Maps real coursework, internships, and side projects into verifiable strength chains with confidence levels and missing proof.",
+    "Proposes 3 to 5 target role clusters with concrete 30-day gap-closing actions.",
+    "Normalizes user-provided job descriptions and scores matches to separate strong targets from watchlist roles.",
+    "Reviews resumes per target role while labeling any unsupported bullet points as needing proof.",
+    "Runs one-question-at-a-time text interview drills and maintains a local application and review tracker."
+  ],
+  "useCases": [
+    "You are a graduating student with class projects and one internship, and need to figure out which entry-level roles fit your evidence.",
+    "You copied five real job postings and want an honest match breakdown before spending hours tailoring your resume.",
+    "You want to improve weak resume bullets without inventing fake metrics or letting an AI hallucinate job duties.",
+    "You have an interview next week and want realistic follow-up questioning based strictly on what is on your resume."
+  ],
+  "howItWorks": [
+    "Asks intake questions about your target cities, roles, constraints, and background before suggesting jobs or editing your resume.",
+    "Extracts your resume with a local Python script and documents verified experiences and strengths inside a dated local case folder.",
+    "Normalizes the job descriptions you paste or supply and runs a scoring script to rank matches against your profile and constraints.",
+    "Produces role-specific resume revision notes, coaches interview answers one question at a time, and logs applications only after you confirm."
+  ],
+  "requirements": [
+    "Python 3 to run the local resume extraction, job normalization, and match scoring helper scripts",
+    "Optional Python packages from requirements-optional.txt if you want automatic text extraction from PDF or DOCX resume files"
+  ],
+  "examplePrompts": [
+    "I am a senior looking for product operations internships in Shenzhen. Here is my resume—start my job-search case folder.",
+    "Normalize these four pasted job descriptions and score how well they match my experience.",
+    "Review my resume against this AI product analyst job post and mark anything that needs stronger proof.",
+    "Quiz me on my self-introduction and internship project one follow-up question at a time."
+  ],
+  "tags": ["job search", "resume", "interview prep", "career", "chinese"]
+}

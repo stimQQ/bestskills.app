@@ -1,0 +1,45 @@
+{
+  "tagline": "Generates single or batch images with Gemini 3.1 Flash Image via OpenRouter using JSON prompt specs, layout presets, and optional Feishu upload.",
+  "overview": [
+    "Nano Banana Image is a Chinese-documented standalone image generator built for creators, designers, and operators who want to turn prompts directly into images using Google's Gemini 3.1 Flash Image (Nano Banana 2) model via OpenRouter. Unlike article-to-cover workflows that read long text first, it focuses purely on fast prompt-to-image generation.",
+    "By default, it enables a JSON Prompt Mode that parses your natural-language description, merges layout, color, and lighting defaults from built-in style templates—including WeChat official account covers, product hero shots, posters, and SaaS landing heroes—and sends a structured specification to the image model for more repeatable results across multi-image batches.",
+    "Its Python scripts run with zero third-party packages and support single images, bulk prompt lists zipped for easy download, organized multi-job workflow folders, custom aspect ratios, and optional automatic upload to Feishu Drive. A raw-prompt flag is also available whenever you prefer sending unformatted plain-text descriptions directly to the image model."
+  ],
+  "capabilities": [
+    "Generates single images, bulk batches with optional zip archiving, or organized multi-task workflow directories.",
+    "Converts plain prompts into structured JSON specs by default for consistent batch and series styling.",
+    "Includes built-in templates for WeChat covers, product hero renders, posters, and SaaS landing-page banners.",
+    "Supports custom aspect ratios including 1:1, 4:3, 16:9, 9:16, 3:4, and 21:9.",
+    "Offers a raw-prompt switch to bypass JSON structuring when you want direct natural-language input.",
+    "Optionally uploads generated images directly to Feishu Drive and returns a shareable link."
+  ],
+  "useCases": [
+    "You need a 16:9 dark-mode SaaS hero banner or WeChat article header image without running a full content-analysis pipeline.",
+    "You have a text file of 20 product-shot prompts and want to batch-generate them with consistent lighting and export a zip file.",
+    "You want generated marketing posters uploaded automatically to Feishu Drive so your team can review them immediately."
+  ],
+  "howItWorks": [
+    "You provide one prompt or a text file of prompts, along with an optional template name and aspect ratio.",
+    "Unless you request raw mode, the Python script parses your prompt and merges template defaults into a structured JSON image spec.",
+    "It calls the Gemini 3.1 Flash Image model through OpenRouter (using OPENROUTER_API_KEY) and verifies the returned image file format.",
+    "It saves the output images locally—or archives batch runs into a zip—and uploads them to Feishu Drive if requested."
+  ],
+  "requirements": [
+    "Python 3 (uses only the Python standard library, with no third-party dependencies)",
+    "An OpenRouter API key set in OPENROUTER_API_KEY (or an optional GEMINI_API_KEY)",
+    "Internet access and permission to run shell commands",
+    "Feishu credentials configured only if you use the optional Feishu Drive upload flag"
+  ],
+  "examplePrompts": [
+    "Generate a 16:9 dark teal SaaS landing hero image using the landing-hero template and save it to ./outputs/hero.png.",
+    "Run a batch image generation from examples/prompts.txt with the product-hero template and package the outputs into a zip file.",
+    "Create a futuristic AI control-center banner image and upload it directly to Feishu."
+  ],
+  "tags": [
+    "image-generation",
+    "openrouter",
+    "gemini",
+    "batch-images",
+    "feishu"
+  ]
+}

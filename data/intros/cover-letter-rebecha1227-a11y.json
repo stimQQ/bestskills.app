@@ -1,0 +1,41 @@
+{
+  "tagline": "Writes tailored Chinese or English cover letters and short recruiter greetings from your resume and target job description.",
+  "overview": [
+    "Cover Letter helps job seekers draft persuasive application emails and short recruiter outreach messages in Chinese or English. Rather than repeating your resume line by line, it focuses on telling a coherent story that connects your real achievements to what the hiring team needs, while keeping your tone natural and grounded.",
+    "It supports two distinct formats: full email cover letters (300 to 500 Chinese characters or 200 to 350 English words) structured around opening hook, core experience match, soft strengths, and closing; and concise 80 to 150 character greetings for Chinese hiring apps such as Boss Zhipin, Liepin, and Lagou. Bilingual requests are written natively for each language's business conventions rather than translated literally.",
+    "Strict honesty rules prevent fabricated experience, exaggerated skill levels, or generic flattery about companies you have not researched. If you do not have a resume ready, a guided interview gathers your career status and relevant projects first. When both languages are requested, it drafts the primary version before adapting the second, delivering plain-text copy directly in chat with no PDF or HTML files so you can copy and refine it quickly."
+  ],
+  "capabilities": [
+    "Adapts tone and length between formal email cover letters and brief Chinese job-app recruiter greetings.",
+    "Writes bilingual Chinese and English versions tailored to each language's business etiquette rather than literal translation.",
+    "Interviews candidates without a ready resume to extract career status, key projects, and standout strengths.",
+    "Enforces strict factual grounding by clarifying vague details before drafting and avoiding invented company praise.",
+    "Outputs clean, copy-ready plain text in chat and supports iterative revisions across multiple rounds."
+  ],
+  "useCases": [
+    "You found a promising role and want a tailored email cover letter that highlights two relevant projects from your resume.",
+    "You are messaging HR directly on Boss Zhipin or Liepin and need a punchy opening message with one clear metric.",
+    "You are switching careers and need help explaining why your past background translates well to the new role.",
+    "You are applying to an international team and need both Chinese and English versions that read naturally."
+  ],
+  "howItWorks": [
+    "You paste or upload the target job description along with your resume, or answer four short questions if you have no resume.",
+    "The agent asks whether you want a full email cover letter or a short hiring-app greeting, plus your preferred language and any points to emphasize.",
+    "It flags any ambiguous claims for confirmation so nothing is exaggerated or invented.",
+    "It drafts the message in plain text following the chosen format and refines the wording with you until it is ready to send."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Write a Chinese email cover letter for this product manager job description using my attached resume.",
+    "Draft a short Boss Zhipin greeting message to HR highlighting the growth project on my CV.",
+    "I am switching from teaching to instructional design and have no formal resume yet—help me write a cover letter for this posting.",
+    "Create both English and Chinese versions of a cover letter for this backend engineer role at a fintech startup."
+  ],
+  "tags": [
+    "cover letter",
+    "job search",
+    "bilingual",
+    "recruiting",
+    "career"
+  ]
+}

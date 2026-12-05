@@ -1,0 +1,40 @@
+{
+  "tagline": "Guides founders and community builders through a seven-specialist framework to turn an audience into an active movement.",
+  "overview": [
+    "Movement is built for community leaders, brand builders, educators, and social-impact organizers who want to unite people around a shared cause and build lasting collective identity rather than just collecting passive followers. Part of the Xquads collection, its instructions and default replies are written in Brazilian Portuguese unless you ask for another language.",
+    "Instead of offering generic community-engagement tips, the skill starts with a Movement Chief who routes your challenge to six focused specialists: a phenomenologist, an identity architect, a manifesto writer, a movement architect, a growth-cycle strategist, and an impact analyst. It supports them with seven step-by-step tasks, a movement-launch workflow, reference frameworks, and an output quality checklist.",
+    "You come away with sharper cultural diagnosis, shared symbols and identity traits, a written manifesto, a movement architecture, a growth-cycle plan, or metrics for tracking community mobilization. Tasks marked for elicitation wait for your input at each step rather than assuming answers, and only one specialist persona speaks at a time until you switch or exit."
+  ],
+  "capabilities": [
+    "Routes community and cause-building work through a Movement Chief to six specialized personas.",
+    "Analyzes the underlying cultural phenomenon and shared tension bringing your audience together.",
+    "Designs collective identity elements, rituals, and belonging signals for an active community.",
+    "Drafts manifestos, movement architecture, and multi-stage mobilization growth cycles.",
+    "Runs seven structured tasks and a coordinated movement-launch workflow backed by quality checklists."
+  ],
+  "useCases": [
+    "You have an online audience around a niche topic and want to define a clear shared cause, language, and manifesto.",
+    "You are launching a new community or advocacy initiative and need a step-by-step launch architecture from founding members to wider mobilization.",
+    "Your current community feels passive and you want to diagnose why belonging is weak and how to measure real impact."
+  ],
+  "howItWorks": [
+    "Adopts the Movement Chief persona and routing catalog, greets you in Brazilian Portuguese, and asks about your cause and audience.",
+    "Delegates your request to the matching specialist—such as the manifesto writer, identity designer, or cycle strategist.",
+    "Executes the selected task or launch workflow in order, asking clarifying questions at each required checkpoint.",
+    "Reviews deliverables against the squad's quality checklist and lets you switch specialists or exit using asterisk commands."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Activate Movement to help us diagnose the cultural tension behind our creator community and draft a manifesto.",
+    "Walk me through the movement launch workflow in English for a local sustainability initiative.",
+    "Define collective identity markers and membership rituals so our newsletter readers feel part of a shared tribe.",
+    "Help me design impact metrics to tell whether our community is actually mobilizing around our cause."
+  ],
+  "tags": [
+    "community",
+    "movement building",
+    "manifesto",
+    "brand identity",
+    "portuguese"
+  ]
+}

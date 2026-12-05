@@ -1,0 +1,43 @@
+{
+  "tagline": "Generates and edits PNG images up to 4K resolution using Google's Nano Banana 2 model directly from your terminal.",
+  "overview": [
+    "Nano Banana is a lightweight command-line wrapper around Google's Nano Banana 2 model (gemini-3.1-flash-image-preview) built for creators, bloggers, writers, and software developers who want fast text-to-image generation and targeted image edits—such as background swaps, object removal, or style changes—saved directly as clean PNG files right in their local working directory.",
+    "Rather than sending vague one-line prompts, it structures your request using dedicated generation and editing templates covering subject, style, framing, lighting, and background. When modifying an existing picture, it instructs the model to change only the requested detail while preserving framing, palette, and lighting, and automatically matches the input dimensions unless you pick another resolution.",
+    "It supports four output sizes—512, 1K, 2K, and 4K—mapped from plain requests like thumbnail or wallpaper, and skips extra setup by running through the uv tool, which installs dependencies automatically on first run. It is built strictly for still PNG images, not video, pixel-accurate UI mockups, or licensed stock photos."
+  ],
+  "capabilities": [
+    "Generates new PNG images from structured prompts covering subject, composition, lighting, and exclusions.",
+    "Edits existing images such as removing backgrounds, swapping styles, or removing people in a scene.",
+    "Supports four output resolution presets: 512, 1K, 2K, and 4K.",
+    "Automatically matches the input image's resolution during edits unless another size is requested.",
+    "Converts transparent PNG output onto a clean white RGB background without printing keys or binary data."
+  ],
+  "useCases": [
+    "You need a quick 1K illustration or thumbnail for a blog post, README, or presentation slide.",
+    "You have a portrait photo and want to remove a distracting crowd behind the subject at 2K resolution.",
+    "You want a 4K desktop wallpaper or print-ready artwork generated from a detailed scene description."
+  ],
+  "howItWorks": [
+    "The agent verifies that uv is installed and that either GEMINI_API_KEY or GOOGLE_API_KEY is set in your environment.",
+    "It translates your request into a structured generation or editing prompt and selects the matching resolution flag (512, 1K, 2K, or 4K).",
+    "It runs the bundled Python script via uv, which installs google-genai and pillow automatically if needed and calls Google's image model.",
+    "The script saves the resulting PNG file to your chosen path and reports any API or prompt issues cleanly."
+  ],
+  "requirements": [
+    "A Google Gemini API key set as GEMINI_API_KEY or GOOGLE_API_KEY",
+    "The uv Python package runner installed (or shell permission to install it)",
+    "Internet access and permission to run shell commands"
+  ],
+  "examplePrompts": [
+    "Generate a 16:9-style 2K illustration of a rainy Tokyo alley with neon reflections and save it as tokyo-alley.png.",
+    "Edit portrait.png to remove the crowd in the background while keeping the subject's lighting and framing identical.",
+    "Make a quick 512 thumbnail icon of a brass compass on a dark desk."
+  ],
+  "tags": [
+    "image-generation",
+    "image-editing",
+    "gemini",
+    "nano-banana",
+    "png"
+  ]
+}

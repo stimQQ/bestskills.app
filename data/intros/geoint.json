@@ -1,0 +1,47 @@
+{
+  "tagline": "Investigates photos, video frames, and audio clips using vision models, maps, street imagery, and sun geometry to pinpoint where they were taken.",
+  "overview": [
+    "Geoint is built for OSINT investigators, GeoGuessr players, journalists, and anyone trying to verify where—or when—a photo, screenshot, or video clip was captured. It pairs an AI agent's visual reading of road markings, utility poles, scripts, architecture, and vegetation with a comprehensive suite of local Python tools and web research.",
+    "To keep investigations honest, the skill requires logging an initial unaided guess with probabilities before running tools, then runs a parallel local reconnaissance pipeline covering EXIF metadata, edge crops, multi-language OCR, object crops, camera calibration, world-prior models (StreetCLIP and GeoCLIP), and Yandex or Baidu reverse image search ranked with MegaLoc.",
+    "Depending on whether you want a quick check or a pinpoint location, it can sweep street-level panoramas across entire candidate towns, match mountain skylines against terrain elevation, trace sun shadows and past weather, query OpenStreetMap house numbers, or even locate audio recordings via aircraft Doppler shifts and power-grid hum. Every check is archived with coordinates and evidence images."
+  ],
+  "capabilities": [
+    "Runs a single-command recon pass for metadata, OCR, object crops, horizon calibration, world-prior predictions, and reverse image search.",
+    "Tracks ranked candidate locations and falsification rules on an evidence board so guesses are never averaged into midpoints.",
+    "Queries OpenStreetMap, GeoNames, city open-data portals, and multi-provider street-level panoramas including full town sweeps.",
+    "Matches mountain skylines, sun azimuths, shadows, and historical satellite or weather archives to narrow down spot and date.",
+    "Analyzes video soundtracks with spectrograms, aircraft Doppler tracks against ADS-B flight data, thunder timing, and 50/60 Hz mains hum.",
+    "Archives originals, logs commands, and compiles a final report with DMS/decimal coordinates, confidence tiers, and comparison graphics."
+  ],
+  "useCases": [
+    "You have a vacation photo or family scan with no GPS metadata and want to pinpoint the exact street or café where it was shot.",
+    "An OSINT researcher needs to verify the location and approximate date of a social-media video using shadows, storefronts, and street imagery.",
+    "You want to analyze a GeoGuessr or Tuxun screenshot step by step with real Street View reference sheets and regional clues.",
+    "You have an outdoor video clip showing only sky and trees and want to test whether passing aircraft audio and ADS-B logs reveal the location."
+  ],
+  "howItWorks": [
+    "You provide an image, screenshot, video, or audio clip—the agent creates a timestamped session folder and records an initial visual gut call.",
+    "It runs recon.py to extract metadata, OCR text, object crops, world-prior rankings, and merged reverse-image-search matches.",
+    "It follows leads through web searches, OpenStreetMap queries, terrain or sun geometry, and street-level panorama sweeps while updating an evidence board.",
+    "After running falsification and red-team checks, it saves report.md and an evidence image, then returns the best location, coordinates, and confidence level."
+  ],
+  "requirements": [
+    "Python 3.10 or newer, uv, and curl (exiftool and ffmpeg are recommended for metadata and video/audio work).",
+    "Around 6.2 GB of local disk space for pre-downloading HuggingFace and PyTorch vision models (StreetCLIP, GeoCLIP, MegaLoc).",
+    "Internet access for reverse image search, OpenStreetMap, GeoNames, street-level panorama providers, and web searches.",
+    "Optional Google Gemini API key (GEMINI_API_KEY) for automated candidate image checks, plus a browser tool if using Google Lens."
+  ],
+  "examplePrompts": [
+    "Where was this photo taken? Pinpoint the exact street and show the matching evidence",
+    "Run a quick geolocation check on this Street View screenshot and tell me the country and region",
+    "Verify the location and likely date of this outdoor video clip using its shadows and background landmarks",
+    "Locate where this recording was filmed using both the video frames and the aircraft sound in the audio"
+  ],
+  "tags": [
+    "geolocation",
+    "osint",
+    "geoguessr",
+    "image analysis",
+    "maps"
+  ]
+}

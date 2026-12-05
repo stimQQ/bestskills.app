@@ -1,0 +1,43 @@
+{
+  "tagline": "Turns video ideas and reference clips into structured, timestamped prompts built for Jimeng Seedance 2.0.",
+  "overview": [
+    "Seedance Storyboard helps short-video creators, advertisers, and social media editors turn rough story ideas into production-ready prompts for Jimeng Seedance 2.0 (ByteDance's AI video generator, also connected to Jianying). Written in Chinese, it bridges the gap between a vague concept and the exact multimodal syntax the Seedance 2.0 interface expects.",
+    "Instead of outputting a single generic sentence, the workflow interviews you about your story, duration, visual style, camera moves, pacing, and sound design, then breaks the 4-to-15-second clip into a second-by-second timeline. It builds prompts using Seedance's specific @asset tagging convention so you can bind up to nine reference images, three reference videos, and three audio clips to control character consistency, camera motion, video extensions, or visual transitions.",
+    "You receive a summary of your story, a copy-paste-ready Chinese prompt structured into overall style, timed shots, sound cues, and asset bindings, plus recommendations on which materials to upload. It enforces Seedance 2.0 platform limits—such as the 12-file total cap, resolution bounds, and the block on realistic human face uploads—and only generates prompts rather than rendering video directly."
+  ],
+  "capabilities": [
+    "Interviews you on narrative arc, duration, aspect ratio, camera movement, and sound.",
+    "Breaks 4-to-15-second videos into clear second-by-second shot timelines.",
+    "Formats multimodal references with @image, @video, and @audio tags for Seedance 2.0.",
+    "Covers advanced workflows like video extension, character replacement, and multi-scene transitions.",
+    "Flags platform constraints including the 12-file limit and realistic face upload restrictions."
+  ],
+  "useCases": [
+    "You want to make a 15-second product ad in Jimeng Seedance 2.0 using six product photos and a reference commercial for pacing.",
+    "You already generated a short clip and want to extend it by five seconds while keeping the same character and lighting.",
+    "You have a story idea for a vertical short video and need explicit camera movements, lighting cues, and sound direction before generating."
+  ],
+  "howItWorks": [
+    "Asks for your core story idea, target length (4 to 15 seconds), and any reference images, videos, or audio files you plan to upload.",
+    "Refines visual style, aspect ratio, shot sizes, camera moves, action pacing, and music or dialogue cues.",
+    "Maps the narrative onto a second-by-second timeline and writes a structured Seedance 2.0 prompt with @asset references.",
+    "Adds upload advice and platform compliance reminders, such as removing realistic human face inputs and sizing extensions to the added segment."
+  ],
+  "requirements": [
+    "Access to Jimeng Seedance 2.0 (or Jianying AI video) to run the generated prompts",
+    "Optional reference images, videos, or audio files within Seedance's 12-file limit"
+  ],
+  "examplePrompts": [
+    "Write a 15-second Seedance 2.0 storyboard prompt for a sunset beach dance video in 16:9 widescreen.",
+    "Help me build a Seedance prompt that uses my character illustration as the first frame and copies the camera work from a reference clip.",
+    "Extend this 10-second animated commercial by 5 seconds with a mountain jump shot and brand slogan reveal.",
+    "Turn these four product photos into a fast-cut vertical e-commerce ad prompt for Jimeng Seedance 2.0."
+  ],
+  "tags": [
+    "seedance",
+    "storyboard",
+    "ai-video",
+    "prompts",
+    "chinese"
+  ]
+}

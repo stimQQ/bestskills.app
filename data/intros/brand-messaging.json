@@ -1,0 +1,42 @@
+{
+  "tagline": "Builds a seven-part brand messaging framework—from core anchor and taglines to channel guidelines and proof points—for consistent communication.",
+  "overview": [
+    "Brand Messaging is a strategy assistant for founders, marketers, product teams, and brand writers who need clear, consistent language before writing website copy, sales decks, or paid ads. Instead of jumping straight into catchy slogans, it builds the underlying messaging structure that keeps every team member and customer touchpoint saying the same core thing.",
+    "If a local brand context file exists, it reads that first and asks only for missing details: market positioning, primary and secondary audiences, core customer benefit, supporting proof points, and any current tagline. It then turns those inputs into a seven-part architecture—a one-sentence strategic anchor, value proposition, four to five categorized tagline options with a recommendation, a four-level messaging hierarchy, audience-specific adaptations, channel guidance, and phrases to avoid.",
+    "You finish with a complete messaging playbook organized by headline, supporting copy, and proof pillars ready to hand to copywriters, designers, or sales reps. Every claim is paired with concrete facts or product features, alongside a dedicated guardrail list of industry clichés, competitor-adjacent phrasing, and unsupported statements to leave out."
+  ],
+  "capabilities": [
+    "Reads an existing .agents/brand-context.md file first so you only supply missing details.",
+    "Distills your positioning into a single-sentence core message anchor and a concise value proposition.",
+    "Generates four to five tagline options across functional, emotional, aspirational, and witty styles with a recommendation.",
+    "Organizes copy into a four-level hierarchy linking headlines, key pillars, supporting copy, and proof facts.",
+    "Adapts messaging priorities for primary and secondary audiences such as buyers, investors, or partners.",
+    "Maps headline style, tone, and length across website heroes, social bios, emails, sales decks, and ads."
+  ],
+  "useCases": [
+    "Your website, sales deck, and paid ads all describe your product differently and you need one shared messaging framework.",
+    "You are launching a startup and want four or five vetted tagline options backed by clear reasoning.",
+    "You need to explain the same product differently to enterprise buyers and prospective partners without losing your core story.",
+    "You want to brief a freelance copywriter with ready-made key messages, proof points, and words to avoid."
+  ],
+  "howItWorks": [
+    "It checks for .agents/brand-context.md in your workspace and asks only for missing positioning, audience, benefit, and proof inputs.",
+    "It writes your one-sentence Core Message anchor and a two-to-three-sentence Value Proposition.",
+    "It proposes and evaluates tagline options, builds the four-level Messaging Hierarchy, and tailors angles for each audience.",
+    "It adds a channel adaptation table and a Things Not to Say checklist to guard against unsupported claims or clichés."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Build a brand messaging framework for our B2B payroll tool targeting small restaurant owners.",
+    "Our website and sales deck feel inconsistent; help us create a messaging hierarchy and value proposition.",
+    "Evaluate our current tagline and give five new options with rationales and a top recommendation.",
+    "Adapt our core brand message for both end customers and institutional investors, plus a channel table."
+  ],
+  "tags": [
+    "brand messaging",
+    "copywriting",
+    "marketing",
+    "value proposition",
+    "taglines"
+  ]
+}

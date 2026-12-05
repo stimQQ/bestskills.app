@@ -1,0 +1,44 @@
+{
+  "tagline": "Converts Markdown drafts into orange-and-black tech-styled HTML ready to paste into the WeChat Official Account editor or sync via CLI.",
+  "overview": [
+    "WeChat Publish Template converts Markdown articles or pasted drafts into formatted HTML built specifically for WeChat Official Account (微信公众号) publishing. Tailored for Chinese tech writers and personal bloggers, it applies a fixed orange-and-black cyberpunk visual system (#FF5722 orange, #0A0A0A black, and #F5F5F5 light gray) sized to WeChat's 677-pixel optimal reading width.",
+    "Because the WeChat Official Account editor strips style blocks, classes, JavaScript, pseudo-elements, and CSS transforms, the skill maps your Markdown elements—titles, lead paragraphs, numbered headings, quotes, key-takeaway callouts, line-numbered code blocks, 3-column step cards, checklists, summaries, and follow CTAs—into template blocks built entirely with inline styles. For images, it either leaves placeholders for manual upload in the WeChat editor or outputs a companion file with local image paths for the wechatsync CLI.",
+    "You get a standalone .wechat.html file you can open in a browser, select all, and paste straight into WeChat, or sync to your WeChat draft box over port 9527 using the Wechatsync Chrome extension. It strictly keeps its orange-and-black theme (not minimalist or Notion styles), warns that WeChat strips external links, and does not cover writing advice or reverse-converting WeChat posts to Markdown."
+  ],
+  "capabilities": [
+    "Converts Markdown files or pasted text into single-file HTML formatted to WeChat's 677-pixel width.",
+    "Uses 100% inline CSS without style tags, classes, JavaScript, or transforms so formatting survives WeChat's editor.",
+    "Maps headings, quotes, code blocks, checklists, and step lists into styled blocks with auto-numbered sections.",
+    "Highlights conclusion or takeaway paragraphs automatically as orange-and-black callout cards.",
+    "Generates a manual paste-ready HTML file or a companion version for automatic image upload via the wechatsync CLI."
+  ],
+  "useCases": [
+    "You wrote a technical tutorial in Markdown and want to paste it into your WeChat Official Account with clean dark code blocks.",
+    "You want consistent numbered headings, takeaway boxes, and a bottom follow banner across every WeChat tech post.",
+    "You use the Wechatsync Chrome extension and CLI and want your Markdown draft pushed straight to your WeChat draft box with local images.",
+    "You pasted plain Markdown into WeChat before and saw your formatting, spacing, and code blocks break."
+  ],
+  "howItWorks": [
+    "You provide a path to a Markdown file or paste your Markdown text directly.",
+    "The agent reads the WeChat HTML rules and template blocks, then maps each Markdown section to its matching styled block.",
+    "It assembles the inline-styled HTML file in your source folder (or current directory) with image upload reminders and external link notes.",
+    "You open the file in a browser to copy-paste into WeChat, or optionally run the wechatsync CLI with the Wechatsync Chrome extension to push it to drafts."
+  ],
+  "requirements": [
+    "A web browser and a WeChat Official Account to copy-paste and publish the formatted HTML.",
+    "Optional: the wechatsync CLI and the Wechatsync Chrome extension (logged into WeChat Official Account with sync bridge enabled) for automatic draft syncing and image upload."
+  ],
+  "examplePrompts": [
+    "Convert /path/to/article.md into a WeChat Official Account HTML file using the orange-and-black template.",
+    "Format this pasted Markdown draft for WeChat with numbered sections and dark code blocks.",
+    "Generate both the manual WeChat HTML and a wechatsync version so I can push local images to my draft box.",
+    "Turn my tutorial Markdown notes into a publish-ready WeChat tech post."
+  ],
+  "tags": [
+    "wechat",
+    "markdown",
+    "html",
+    "formatting",
+    "chinese"
+  ]
+}

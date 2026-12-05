@@ -1,0 +1,47 @@
+{
+  "tagline": "Investigates scholar credentials, publication records, and research integrity step by step to produce evidence-backed reports.",
+  "overview": [
+    "Academic Investigation is a structured due-diligence toolkit for students choosing graduate advisors, journalists, university committees, and researchers auditing academic claims. Built primarily in Chinese with dedicated tracks for domestic Chinese, international, and returnee scholars, it systematically verifies credentials, publication claims, institutional timelines, co-author networks, and potential signs of research misconduct.",
+    "Rather than relying on ad-hoc web searches, the system enforces a seven-step pipeline spanning basic profiling, output verification, six-dimensional paper scoring, relationship mapping, anomaly detection, multi-source review aggregation, and report generation. It bundles dedicated Python scripts for importing CNKI, Wanfang, Web of Science, OpenAlex, ORCID, and PubPeer records, checking statistical consistency, detecting predatory journals, and matching profiles against discipline baselines and historical misconduct patterns.",
+    "The workflow produces structured JSON dossiers, interactive D3.js relationship and citation graphs, and formatted Markdown or PDF reports complete with charts and confidence levels. Because human judgment remains central, users must still manually export records from paywalled Chinese databases like CNKI or collect missing paper PDFs, and automated image checks are limited to metadata extraction and visual review."
+  ],
+  "capabilities": [
+    "Routes investigations across domestic Chinese, international, and returnee scholar tracks.",
+    "Imports and deduplicates publication lists from CNKI, Wanfang, Web of Science, and OpenAlex.",
+    "Scores papers across six quality dimensions and compares authors against discipline baselines.",
+    "Verifies manuscript citations, statistical consistency, and image metadata for signs of fabrication.",
+    "Builds interactive D3.js network, timeline, and citation constellation visualizations.",
+    "Aggregates public student reviews from Chinese platforms like Yanxuewang and Xiaohongshu.",
+    "Compiles evidence chains into styled PDF reports with charts and zero-width watermarks."
+  ],
+  "useCases": [
+    "You are applying to graduate school and want to verify a prospective advisor's publication record, funding links, and student feedback before committing.",
+    "You need to audit a submitted manuscript or job applicant's CV for fabricated references, duplicate bilingual publications, or suspicious review timelines.",
+    "You are conducting an integrity review of a cross-border researcher and need to reconcile overlapping Chinese and overseas employment timelines."
+  ],
+  "howItWorks": [
+    "Registers a case directory and SQLite database, then selects the domestic, international, or cross-border workflow based on the scholar's background.",
+    "Imports exported records or automatically fetches public metadata from OpenAlex, ORCID, Semantic Scholar, PubPeer, and arXiv.",
+    "Runs Python analysis modules to score paper quality, map collaboration and grant networks, and flag statistical, citation, or journal anomalies.",
+    "Cross-checks quantitative findings against student review sources and matches 17 scholar features against historical case patterns.",
+    "Compiles an evidence chain and exports a formatted Markdown and PDF report with generated charts and optional tracking watermarks."
+  ],
+  "requirements": [
+    "Python 3 with packages listed in the repository's requirements file",
+    "Manual exports from paywalled databases such as CNKI, Wanfang, or Web of Science for domestic tracks",
+    "An LLM API key if running automated citation verification on Word or LaTeX manuscripts"
+  ],
+  "examplePrompts": [
+    "Investigate the academic background and publication quality of a prospective advisor using their OpenAlex and ORCID records.",
+    "Audit every reference in this Word manuscript to check whether each cited paper exists and actually supports the text.",
+    "Run a cross-border timeline and bilingual duplicate publication check for a researcher with both Chinese and overseas affiliations.",
+    "Generate a full PDF due-diligence report with collaboration network charts and anomaly flags from these scholar files."
+  ],
+  "tags": [
+    "research-integrity",
+    "academic",
+    "due-diligence",
+    "citations",
+    "chinese"
+  ]
+}

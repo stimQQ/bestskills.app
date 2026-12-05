@@ -1,0 +1,40 @@
+{
+  "tagline": "Rewrites stiff, AI-sounding French prose into natural, register-accurate French across 38 language, typography, and structure checks.",
+  "overview": [
+    "Built specifically for French-language writers, editors, and communicators, this skill removes the telltale patterns of AI-generated French prose while keeping your original meaning and voice intact. Rather than pushing every draft toward casual slang, it adapts across formal (soutenu), standard (courant), and informal (familier) registers—and is built only for French, not English text.",
+    "Unlike generic rewrite prompts, it checks 38 documented French AI tells, including overused words like 'crucial,' 'notamment,' and 'également,' English-influenced calques such as 'faire du sens' or 'adresser un problème,' stacked '-ant' clauses, excessive em dashes, mixed guillemets and apostrophes, and zero-width copy-paste characters. It also fixes structural habits like catalog-style sections, fake both-sides balance, and generic upbeat endings.",
+    "To avoid robotic over-correction, it follows an '80% rule' that leaves some natural imperfections, runs only a single pass, and performs a brief self-audit before presenting the final text and a change summary. It can incorporate authentic voice traits such as varied sentence lengths, common abbreviations, or appropriate regional French from France, Belgium, Quebec, or Switzerland, while noting that no rewrite can invent missing facts or lived details."
+  ],
+  "capabilities": [
+    "Confirms the target French register first so formal writing stays formal rather than becoming artificially casual.",
+    "Detects and replaces 38 French AI patterns, including anglicisms, inflated significance, and formulaic openings or closings.",
+    "Fixes French typography rules covering guillemets versus curly quotes, non-breaking spaces, number formatting, and stray Markdown.",
+    "Breaks monotonous sentence lengths by reintroducing short punchy lines alongside longer periodic French sentences.",
+    "Adds optional regional vocabulary and everyday abbreviations suited to France, Belgium, Quebec, or French-speaking Switzerland.",
+    "Runs a one-pass self-audit to catch remaining AI clues without flattening your voice across repeated rewrites."
+  ],
+  "useCases": [
+    "You drafted a French blog post, LinkedIn update, or client memo with an AI assistant and want to strip out robotic phrasing like 'dans le paysage actuel.'",
+    "You translated an English document into French and need to clean up hidden English sentence structures and anglicisms.",
+    "You have a formal French report or press piece that needs natural rhythm and proper typography without slipping into informal chat slang."
+  ],
+  "howItWorks": [
+    "Checks the intended medium and French register (formal, standard, or informal) before making edits.",
+    "Scans the draft for all 38 lexical, grammatical, typographic, and discourse-level AI patterns.",
+    "Rewrites flagged passages in one pass, keeping about 20% natural variation and adding rhythm, specificity, or voice where appropriate.",
+    "Audits its own draft by listing two or three remaining AI tells, revises them, and delivers the final French text with a brief summary of changes."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Humanize this French article draft in a standard professional register and remove all anglicisms and AI clichés.",
+    "Clean up this formal French executive memo without making the tone casual, and fix the guillemets and spacing.",
+    "Rewrite this French LinkedIn post so it sounds like a Quebec founder rather than a generic chatbot."
+  ],
+  "tags": [
+    "french",
+    "humanizer",
+    "editing",
+    "copywriting",
+    "style"
+  ]
+}

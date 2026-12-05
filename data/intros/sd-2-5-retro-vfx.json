@@ -1,0 +1,45 @@
+{
+  "tagline": "Crafts continuity-locked Seedance 2.5 prompts for 1990s retro-office VFX videos with tactile floating grading and CRT interfaces.",
+  "overview": [
+    "Sd 2 5 Retro Vfx is built for video creators and prompt engineers who want to recreate or adapt a signature 1990s post-production studio aesthetic for Seedance 2.5, a generative AI video model. In this visual style, a live-action creator sits in a warm, wood-toned office while floating grading curves, preview panels, and multi-arm compositing effects emerge physically from a bulky retro tube monitor (CRT).",
+    "Instead of writing loose descriptive paragraphs that cause faces, props, and cameras to morph between seconds, the skill builds around a canonical master template available in both English and Chinese. It enforces strict spatial continuity, physically motivated camera moves, layered foreground-to-background depth for floating interfaces, consistent retro lighting, and matching negative constraints.",
+    "You receive one copy-ready, eight-section prompt covering subject, visual style, gapless timeline, camera movement, studio lighting, visual effects, sound design, and protective safeguards—plus a short note whenever timing assumptions or reference uncertainties apply. By default it outputs the text prompt for you to review or run yourself rather than submitting video generation jobs automatically."
+  ],
+  "capabilities": [
+    "Build eight-part Seedance 2.5 prompts in English or Chinese from a master template",
+    "Support faithful 11-second reuse, full timeline adaptations, or targeted continuity repairs",
+    "Assign clear roles to supplied face, room, product, video, or audio references",
+    "Enforce three-dimensional interface depth, parallax, and occlusion instead of flat screen overlays",
+    "Keep camera moves physically motivated with gapless, non-overlapping shot timestamps",
+    "Adjust timing, spoken narration sync, and permitted on-screen text without breaking continuity"
+  ],
+  "useCases": [
+    "You want to swap yourself and your own desk gadget into the 11-second retro studio VFX template using reference photos.",
+    "You need a Chinese Seedance 2.5 prompt with warm 1990s amber lighting and a 15-second timeline for a camera gear showcase.",
+    "Your current AI video prompt produces floating UI panels that look pasted on and extra distorted hands, and you need a continuity fix.",
+    "You want to add short spoken narration and exact on-screen title copy while keeping the music ducked underneath."
+  ],
+  "howItWorks": [
+    "Reads the built-in English or Chinese master prompt reference and reviews any character, room, product, video, or audio references you provide.",
+    "Selects an edit depth—faithful 11-second reuse, concept adaptation, or targeted repair—and adjusts duration if your action needs more time.",
+    "Locks visual invariants including the single stable presenter, warm 1990s amber studio palette, and physically grounded 3D monitor interfaces.",
+    "Compiles all eight prompt sections with continuous timestamps, checks hand anatomy and transition triggers, and delivers one copyable prompt."
+  ],
+  "requirements": [
+    "Access to Seedance 2.5 (or a compatible AI video generator) to render the output prompt",
+    "Optional reference images, video clips, or audio files if you want to customize the presenter, room, or featured product"
+  ],
+  "examplePrompts": [
+    "Adapt the 11-second retro studio VFX prompt using my portrait photo for the creator and this vintage lens as the hero product.",
+    "Write a Chinese Seedance 2.5 prompt in the 1990s CRT post-production style, extended to 15 seconds with a spoken voiceover line.",
+    "Fix the timeline gaps and flat HUD descriptions in my existing retro editing studio video prompt.",
+    "Keep the warm amber room and fingertip grading-panel ripple, but replace the CRT screen emergence with a portable audio recorder."
+  ],
+  "tags": [
+    "seedance",
+    "video-prompts",
+    "vfx",
+    "retro-studio",
+    "post-production"
+  ]
+}

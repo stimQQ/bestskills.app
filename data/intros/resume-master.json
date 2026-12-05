@@ -1,0 +1,43 @@
+{
+  "tagline": "Interviews you step by step to write or tailor clean single-page HTML resumes and export them as print-ready A4 PDFs.",
+  "overview": [
+    "Resume Master is a Chinese-language resume coaching workflow for campus recruits, experienced job seekers, and graduate school applicants who want a sharp, single-page resume without fighting word-processor formatting. Instead of dumping a generic form, it interviews you gradually with multiple-choice prompts and writes clean, editable HTML directly from your answers.",
+    "It enforces strict content and layout discipline: achievements follow the STAR method with concrete numbers, key highlights sit near the top, and bold styling is restricted to project names, tech stacks, and measurable results rather than whole sentences. Five built-in visual styles—ranging from minimalist white to two-column layouts—keep fonts between 13.5px and 16px without gradients or flashy clutter.",
+    "When updating an existing resume for a specific job description, it first converts any PDF pages into images so the agent can visually inspect both layout and wording. Once you approve the HTML draft, a Python script exports a print-ready PDF and checks page counts so everything fits cleanly onto one page."
+  ],
+  "capabilities": [
+    "Gathers work and project details through bite-sized guided questions with options instead of overwhelming forms.",
+    "Creates resumes from scratch in editable HTML or tailors existing HTML, PDF, and DOCX resumes to a target job description.",
+    "Applies STAR-method phrasing, quantified outcomes, and selective keyword bolding for fast recruiter scanning.",
+    "Provides five clean reference templates with HTML, PDF, and image previews to choose from.",
+    "Converts existing PDF resumes to page images for visual inspection before editing.",
+    "Exports finished HTML resumes to A4 PDF via Python or guides browser print export when needed."
+  ],
+  "useCases": [
+    "You are applying for a software engineering role and want to tailor your existing PDF resume to match a new job description.",
+    "You are a graduating student building your first resume and need help turning class projects into quantified bullet points.",
+    "You already have an HTML resume file and just need to adjust spacing so it fits onto one clean A4 PDF page."
+  ],
+  "howItWorks": [
+    "You pick one of five visual templates or share an existing resume file and target job description.",
+    "If you upload a PDF, the agent runs a Python script to split pages into images and inspects them visually.",
+    "It interviews you in short rounds to uncover strong achievements, and writes an initial HTML draft as soon as one experience is ready.",
+    "After you review and refine the HTML layout and content, it compiles the PDF with a Python script using Google Chrome and checks the final page image."
+  ],
+  "requirements": [
+    "Python 3 to run the PDF rendering, page-counting, and PDF-to-image helper scripts",
+    "Google Chrome installed to render HTML to PDF automatically (otherwise you can print the HTML to PDF in any browser)"
+  ],
+  "examplePrompts": [
+    "Help me build a new backend engineer resume in HTML using the minimalist white template and export it as an A4 PDF.",
+    "Here is my old PDF resume and a product manager job description; tailor the highlights and keep it to one page.",
+    "Compile my resume.html file to an A4 PDF and check whether any text spills onto a second page."
+  ],
+  "tags": [
+    "resume",
+    "cv-builder",
+    "job-search",
+    "html-to-pdf",
+    "career"
+  ]
+}

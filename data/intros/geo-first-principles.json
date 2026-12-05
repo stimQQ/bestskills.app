@@ -1,0 +1,40 @@
+{
+  "tagline": "Evaluates whether a business should invest in Generative Engine Optimization and outputs a structured single-page Chinese HTML strategy report.",
+  "overview": [
+    "GEO First Principles is a Chinese-language strategic diagnostic for founders, marketing leads, and B2B or consumer service teams asking whether Generative Engine Optimization—improving how AI assistants describe and recommend a company—is worth pursuing. Rather than assuming every business needs GEO, it treats delaying or skipping GEO as a valid outcome.",
+    "Acting as Stage 0 of the open-source 10-ring GEO framework, the skill researches comparable competitors online and reasons backward from customer buying tasks, conversion funnels, and business economics. It refuses to fake AI answers or promise rankings, cites verifiable sources for every claim, and avoids recommending content production when the business case is weak.",
+    "It delivers a continuous-scroll HTML report featuring left-hand navigation, key chapter takeaways, six analysis sections, five copy-pasteable AI test prompts with step-by-step instructions for manual testing, a 10-step roadmap, a 30-day action plan requiring no software purchases, and a final decision summary so company leaders know exactly what to test next."
+  ],
+  "capabilities": [
+    "Evaluates industry competition, buyer decision roles, and conversion funnels before recommending any GEO spend.",
+    "Classifies whether to start, expand, improve, maintain, run limited checks, or pause based on concrete business conditions.",
+    "Generates five tailored, copy-ready customer questions with step-by-step instructions for testing AI platforms manually.",
+    "Builds a tailored 10-step GEO roadmap and a 30-day action table requiring no new software purchases.",
+    "Formats the full six-part executive analysis into a standalone, mobile-readable HTML page with source citations."
+  ],
+  "useCases": [
+    "You run a service or software company and want an honest assessment of whether buyers actually consult AI before choosing a vendor.",
+    "You want five realistic customer test prompts and a clear recording sheet to check what Chinese AI assistants currently say about your brand.",
+    "Your marketing team needs a concrete 30-day action plan with clear owners and pass criteria before buying any GEO tools."
+  ],
+  "howItWorks": [
+    "Collects basic company details, products, target customers, and prior GEO attempts, confirming entity identity if names are ambiguous.",
+    "Researches three to five comparable competitors online and maps how customers move through your acquisition and sales funnel.",
+    "Determines which buyer decisions AI can realistically influence, selects priority customer scenarios, and writes five manual test questions.",
+    "Compiles the six-part analysis, 10-step roadmap, 30-day action table, and sourced data log into a single-file HTML report."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Analyze whether our B2B software company should invest in GEO this quarter and generate an HTML strategy report.",
+    "Help our marketing team map our customer funnel and design five AI test questions to benchmark brand visibility.",
+    "Evaluate our competitors' public marketing footprint and build a 30-day GEO starter plan with no paid tools.",
+    "We tried some GEO articles with unclear results; diagnose what to fix first and give us a Stage 0 HTML report."
+  ],
+  "tags": [
+    "geo",
+    "strategy",
+    "chinese",
+    "marketing",
+    "html-report"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "tagline": "Turns a single photograph into a coordinated, printable two-sided 2:3 zine postcard with a hand-drawn motif and sampled color swatches.",
+  "overview": [
+    "Photographers, travelers, and zine makers can turn any personal photograph into a matching front-and-back postcard ready for printing at 100 by 150 mm. It preserves your original image untouched in the upper half—keeping its exact aspect ratio inside a thin frame—while composing a clean editorial layout on warm ivory paper below.",
+    "Instead of slapping on generic clip art or busy collages, it enforces a strict ten-step visual hierarchy. It scans your photo for the strongest color or silhouette—such as turquoise water, a sunlit ridge, or an ivy-covered window—and renders that single subject as a crisp watercolor, gouache, ink, or cut-paper illustration alongside three tiny sampled color swatches and sparse metadata.",
+    "You get detailed generation prompts for both the front and a matching functional back with a stamp box, divider, address lines, and plenty of blank writing space. It refuses to invent missing dates or locations and avoids rounded corners, muddy textures, or clutter so the art stays sharp enough for 4x upscaling."
+  ],
+  "capabilities": [
+    "Preserves your original photo's exact aspect ratio inside a thin frame with generous margins",
+    "Selects the most visually distinctive color feature or silhouette from the photo as a main motif",
+    "Renders natural and architectural motifs in restrained watercolor, ink, pencil, or cut-paper styles",
+    "Falls back to a softly integrated photo crop when exact fidelity is needed for faces or signage",
+    "Adds exactly three small color swatches and compact location, date, and index metadata",
+    "Designs a matching 2:3 postcard back with stamp box, divider, address lines, and open writing area"
+  ],
+  "useCases": [
+    "You took a striking photo of an alpine lake on vacation and want a collectible two-sided postcard to print for friends.",
+    "You are putting together a small photography zine and want consistent 2:3 editorial cards for each print.",
+    "You want an AI image generator to follow a disciplined minimalist layout without adding cheesy badges or random text."
+  ],
+  "howItWorks": [
+    "You supply a source photograph and any optional title, subtitle, location, date, or index number.",
+    "The agent identifies the strongest visual motif in the photo and decides between hand-drawn illustration or a clean crop fallback for faces or text.",
+    "It samples three colors from the image—a dominant hue, a dark structural tone, and a pale accent—while leaving unprovided metadata fields blank.",
+    "It produces coordinated front and back image-generation prompts following the fixed 2:3 layout, or generates the two images directly if an image tool is connected."
+  ],
+  "requirements": [
+    "A source photograph provided by the user",
+    "An image-generation tool if you want the agent to render the final front and back images directly rather than outputting prompts"
+  ],
+  "examplePrompts": [
+    "Turn this coastal cliff photo into a two-sided 2:3 zine postcard titled Big Sur, dated October 2025.",
+    "Create the front and back prompts for a minimalist postcard using this portrait photo, keeping the face as a soft crop fallback.",
+    "Design a printable 100 by 150 mm postcard from this misty mountain shot with three sampled swatches and no invented location text."
+  ],
+  "tags": [
+    "postcard",
+    "zine",
+    "photography",
+    "print",
+    "editorial"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "tagline": "Turns spoken-word video scripts into 1080x1920 two-ink Risograph informational B-roll clips locally.",
+  "overview": [
+    "This tool helps video creators and editors turn talking-head scripts into crisp, high-contrast vertical B-roll animations styled after two-color Risograph print posters. It is built primarily for Chinese spoken-word content—estimating speech timing at 4.5 characters per second when subtitles are missing—and bundles matching CJK and display fonts so typography renders consistently across macOS, Linux, and Windows.",
+    "Instead of sending prompts to unpredictable AI video generators, it picks visual moments from your transcript, trims text strictly from your exact spoken words, and populates 10 pre-built HTML and GSAP animation templates covering numbers, processes, comparisons, quotes, and chapter cards. A three-gate workflow pauses for your approval on the shot list and static end-frame contact sheets before rendering.",
+    "You receive silent 1080x1920 H.264 MP4 clips (or transparent-background ProRes 4444 overlays) along with a complete storyboard and automated visual QA audit plates. It renders locally using HTML, CSS, GSAP, Chrome, and ffmpeg without calling image-generation models, intentionally skips emotional monologues and screen recordings, and leaves sound effects and music to your editor."
+  ],
+  "capabilities": [
+    "Selects visualizable segments from spoken-word scripts or SRT files",
+    "Populates 10 Risograph animation templates for numbers, flows, and comparisons",
+    "Calculates clip durations from SRT timestamps or spoken character speed",
+    "Generates static end-frame posters and a contact sheet for layout review",
+    "Runs automated visual audits to catch text clipping and overlap errors",
+    "Renders 1080x1920 MP4 clips or transparent ProRes 4444 video overlays locally"
+  ],
+  "useCases": [
+    "You recorded a vertical talking-head explainer and want punchy animated stat cards and process diagrams to cut away to.",
+    "You have a finished podcast or monologue transcript with an SRT file and need clean, timed informational graphics without manual After Effects work.",
+    "You want transparent animated overlays that match a tactile magazine print aesthetic to layer directly over your camera footage."
+  ],
+  "howItWorks": [
+    "Reads your transcript or SRT subtitle file, selects segments suited for data or structural graphics, and proposes a shot table with exact on-screen wording.",
+    "Waits for your confirmation on the selected clips, color ink pairs, and durations calculated by its timing script.",
+    "Builds individual HTML compositions from the 10 templates, renders static preview frames plus a combined contact sheet via headless Chrome, and runs automated QA checks.",
+    "After you approve the static frames, renders the final silent 1080x1920 MP4 animations (or transparent ProRes files) using Chrome and ffmpeg alongside a finished storyboard."
+  ],
+  "requirements": [
+    "Node.js version 22 or newer",
+    "Google Chrome or Chromium installed locally",
+    "ffmpeg and ffprobe installed on your system",
+    "Written permission from the author for commercial use (free for personal non-commercial use)"
+  ],
+  "examplePrompts": [
+    "Turn this Chinese video transcript and SRT file into Risograph-style informational B-roll clips.",
+    "Pick the best moments from my spoken script for vertical number and comparison B-roll animations.",
+    "Create static preview plates for a Risograph B-roll sequence based on this short explainer script.",
+    "Render transparent-background Risograph B-roll overlays for the key stats in my podcast transcript."
+  ],
+  "tags": [
+    "b-roll",
+    "risograph",
+    "motion-graphics",
+    "vertical-video",
+    "storyboard"
+  ]
+}

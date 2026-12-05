@@ -1,0 +1,40 @@
+{
+  "tagline": "Drafts, revises, audits, and adapts prose using strict evidence anchors and checks against stiff AI writing patterns.",
+  "overview": [
+    "Writing is a comprehensive prose ruleset for writers, editors, marketers, and technical communicators working on articles, documentation, essays, criticism, emails, scripts, marketing copy, application materials, or UI text. It explicitly excludes code comments, commit messages, and private notes, focusing entirely on clear, accurate, reader-facing writing tuned to the actual audience and medium.",
+    "Rather than trying to fool detectors with fake typos or forced sentence wobble, it enforces editorial discipline. It locks your request into one of four distinct modes—Draft, Revise, Audit, or Transform—so an audit never silently rewrites your text and a polish never strips away conditions or caveats. Every claim-bearing paragraph must carry a concrete anchor such as a checkable name, metric, quote, or mechanism, while hollow keynote transitions, repetitive three-item lists, and routine em dashes are flagged and cleaned up.",
+    "Before delivery, it loads targeted reference guides for medium routing, editing integrity, and required checks, verifying that dates, qualifiers, attributions, citations, and original meaning stay intact. Optional diagnostics also help inspect longer pieces for mechanical pacing or formulaic phrasing, ensuring every paragraph earns its claims without performing for the reader."
+  ],
+  "capabilities": [
+    "Enforces strict separation between Drafting, Revising, Auditing, and Transforming text.",
+    "Requires concrete evidence anchors and explicit source attribution instead of vague claims.",
+    "Cuts formulaic AI habits such as keynote closings, false contrasts, and padded three-part lists.",
+    "Protects qualifiers, negations, quotes, numbers, and uncertainty during edits and shortening.",
+    "Adapts formatting and register to the medium using dedicated routing and integrity checklists."
+  ],
+  "useCases": [
+    "You have an AI-generated blog post or product announcement that sounds stiff and repetitive and want a sharp, concrete revision.",
+    "You want an editorial audit of a technical whitepaper or policy essay to catch unsupported claims without rewriting your voice.",
+    "You need to condense a long report into an executive email while keeping every legal condition, caveat, and metric intact."
+  ],
+  "howItWorks": [
+    "Identifies your task mode (Draft, Revise, Audit, or Transform), target medium, reader knowledge, and authorized edit depth.",
+    "Reads the entire source text first to inventory protected facts, quotes, qualifiers, numbers, and constraints.",
+    "Loads the mandatory medium-routing reference and drafts or edits according to core rules on specificity, plain verbs, and cohesion.",
+    "Runs the editing-integrity and required-check guides—plus optional long-form or formula watchlists—and repairs any issues before returning the text."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Audit this product launch blog post for unsupported claims, vague phrasing, and stiff transitions without rewriting it yet.",
+    "Revise this technical documentation page to use plainer verbs and concrete examples while keeping every caveat intact.",
+    "Draft a concise customer update email from these release notes—lead with the decision and avoid em dashes.",
+    "Shorten this 1,500-word essay to 700 words while preserving all quotes, dates, and uncertainty qualifiers."
+  ],
+  "tags": [
+    "writing",
+    "editing",
+    "copywriting",
+    "prose",
+    "documentation"
+  ]
+}

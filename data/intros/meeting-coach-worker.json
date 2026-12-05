@@ -1,0 +1,41 @@
+{
+  "tagline": "Turns meeting transcripts, manager feedback, and work notes into clear leader expectations, readiness verdicts, and next actions.",
+  "overview": [
+    "Built for employees, analysts, and individual contributors, this skill helps you turn confusing meetings and manager feedback into concrete execution. Whether you just walked out of a review, are mid-way through a project, or are preparing to present an update, it clarifies what your leader actually expects and what work still needs fixing.",
+    "Rather than grading drafts by length, formatting, or headings, the agent inspects raw transcripts and your actual deliverables together, preferring raw transcripts over AI minutes when they disagree. It tracks repeated manager questions across meetings to uncover unspoken standards, separates verified facts from guesses, and gives an honest readiness verdict—Ready, Ready with Gaps, or Not Ready—alongside plain-language explanations.",
+    "You get a practical breakdown showing what was decided, what remains missing or off track, up to seven prioritized next actions, a crisp narrative for your next check-in, and likely tough questions with truthful sample answers that never blame an AI tool. It relies purely on the transcripts, notes, and drafts you share."
+  ],
+  "capabilities": [
+    "Extracts decisions, changed scope, and repeated manager expectations directly from meeting transcripts and notes.",
+    "Evaluates work substance and assigns a clear Ready, Ready with Gaps, or Not Ready verdict.",
+    "Diagnoses whether past feedback resulted from missing evidence, wrong scope, flawed math, or unclear tasks.",
+    "Converts recurring mistakes into concrete bad-case and good-case comparisons to guide the next revision.",
+    "Drafts concise update reports and prepares truthful answers to likely follow-up challenges without relying on AI excuses."
+  ],
+  "useCases": [
+    "You just finished a tense review meeting and want to know what your manager actually wants changed before Friday.",
+    "You are halfway through a complex analysis and want to check if your evidence has drifted from the main decision.",
+    "You need to present findings tomorrow and want a tough readiness check plus answers to likely challenge questions.",
+    "You have received similar critiques across three meetings and want to spot the repeating pattern in how you present work."
+  ],
+  "howItWorks": [
+    "Reads your meeting transcripts, minutes, manager comments, and current draft work in full.",
+    "Maps repeated questions and corrections across meetings to identify your leader's real expectations and decision target.",
+    "Audits your current deliverable for reproducible numbers, clear assumptions, and uncovered gaps instead of surface polish.",
+    "Outputs a concise verdict, prioritized next steps, bad-to-good habit fixes, and a truthful narrative for your next check-in."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Here is the transcript from my review with my manager—what did they actually decide and what should I do next?",
+    "Check my draft proposal against these meeting notes and tell me honestly if it is ready to present.",
+    "Look across these three weekly sync notes and show me the recurring mistake I keep making in updates.",
+    "Help me turn these test results into a short update and prepare answers to the toughest questions my lead might ask."
+  ],
+  "tags": [
+    "meetings",
+    "productivity",
+    "workplace",
+    "career",
+    "reporting"
+  ]
+}

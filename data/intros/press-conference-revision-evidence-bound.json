@@ -1,0 +1,42 @@
+{
+  "tagline": "Trims defensive hedging from academic papers so core contributions lead without overclaiming.",
+  "overview": [
+    "Designed for academic researchers and manuscript editors—especially in qualitative, historical, or mixed-methods scholarship—this revision framework fixes manuscripts whose real arguments are buried under apologies, stacked caveats, work-log narration, or defensive replies to imagined reviewers. It helps an existing paper present its best-supported contribution clearly up front before introducing necessary qualifications.",
+    "Instead of inflating claims or polishing grammar blindly, it enforces strict evidentiary boundaries across every section. Before touching prose, it builds a contribution-and-scope contract, scans every paragraph into a candidate register using six dispositions—Keep, Tighten, Reframe, Relocate, Cut, or Query—and preserves real scope limits, source-status distinctions, rival explanations, contradictions, and negative findings.",
+    "You can run a read-only diagnostic audit or an authorized tracked-change revision pass that finishes with an independent whole-manuscript regression check. It works with English or Chinese academic cues, includes a helper script for DOCX cue scanning, and stops for author input rather than guessing meaning-dependent edits or adding new citations."
+  ],
+  "capabilities": [
+    "Builds a contribution-and-scope contract locking claim ceilings before any text is edited",
+    "Scans manuscripts to separate rhetorical defensiveness from load-bearing scholarly caution",
+    "Classifies every candidate passage as Keep, Tighten, Reframe, Relocate, Cut, or Query",
+    "Preserves distinctions between proposals, reported work, observations, outcomes, and causal claims",
+    "Outputs clean and tracked-change manuscript copies, change summaries, and regression reports",
+    "Flags ambiguous edits as author queries instead of altering research questions or citations"
+  ],
+  "useCases": [
+    "Your qualitative journal manuscript reads like a defensive work log and hides its main contribution until the discussion.",
+    "You want a read-only diagnostic table showing which caveats in your paper are essential limits versus redundant hedging.",
+    "You need a tracked-change revision pass before journal resubmission that tightens prose without strengthening claims beyond your data."
+  ],
+  "howItWorks": [
+    "Collects your manuscript, lock baseline, and journal guidance to write a six-field contribution-and-scope contract.",
+    "Optionally runs a Python cue-scanning script on a DOCX file and reviews every prose paragraph to build an auditable diagnostic register.",
+    "With your authorization, revises passages by section role—leading with supported contributions while keeping scope limits and rival explanations intact.",
+    "Performs an independent regression read across the revised manuscript to verify claim ceilings, terminology, and citations, then delivers clean/tracked files and unresolved queries."
+  ],
+  "requirements": [
+    "Python 3 (optional) if you want to run the included DOCX defensive-cue scanning script before paragraph review"
+  ],
+  "examplePrompts": [
+    "Run a read-only diagnostic audit on my manuscript DOCX to locate defensive writing without changing any claims.",
+    "Revise the introduction and discussion of this paper so the main contribution comes first while keeping all scope limits.",
+    "Check my revised draft against the original claim ceiling and flag any passages where certainty crept upward."
+  ],
+  "tags": [
+    "academic-writing",
+    "manuscript-editing",
+    "revision",
+    "research",
+    "peer-review"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "tagline": "Turns math or physics concepts into both a Manim-animated MP4 proof video and a matching interactive HTML webpage.",
+  "overview": [
+    "Math Explainer helps teachers, students, and science communicators turn a math or physics concept, theorem, or formula into two paired learning tools: a Manim-rendered explanation video and a self-contained interactive webpage. By default it builds both deliverables together in Chinese or English, so viewers can watch the step-by-step proof in the video and then drag sliders on the webpage to explore the exact same variables.",
+    "Rather than jumping straight into code, the skill requires a written storyboard first that defines a shared design spec—consistent notation, parameter ranges, and color palette—and enforces that at least half the video walks through why the result is true rather than just showing the final formula. It supplies layout-guardrail templates and automated text-based checks for overlapping elements, missing font glyphs, broken JavaScript, and unrendered math syntax.",
+    "Every project outputs an MP4 video, a standalone HTML page using KaTeX and an HTML canvas, the storyboard, and the Python source script inside one topic folder. Rendering videos requires Manim and FFmpeg (LaTeX is optional, as the skill can fall back to Unicode text), and narration voiceovers are an optional extra step rather than enabled by default."
+  ],
+  "capabilities": [
+    "Generates both a Manim-animated MP4 explanation video and a paired single-file interactive HTML explorer from one shared design spec.",
+    "Requires a storyboard focused on step-by-step mathematical reasoning and derivation before any animation or web code is written.",
+    "Prevents overlapping shapes, clipped equations, and missing font glyphs using SafeScene layout helpers and automated pre-render checks.",
+    "Builds interactive HTML pages with KaTeX math rendering, canvas graphics, and live parameter sliders matching the video's notation and colors.",
+    "Verifies webpage formulas, DOM element IDs, slider event bindings, and JavaScript syntax automatically before delivery.",
+    "Supports Chinese and English titles, captions, and optional Manim voiceover or GIF export workflows."
+  ],
+  "useCases": [
+    "You are teaching the Pythagorean theorem or Taylor series and want an animated proof video plus a slider-driven demo students can open in any browser.",
+    "You want to visualize how changing slope, sample size, or angle affects a curve in real time alongside a 90-second conceptual walkthrough.",
+    "You tried generating Manim animations with AI before and ran into overlapping labels, off-screen equations, or missing LaTeX errors.",
+    "You need a self-contained HTML math demonstration you can double-click and share offline without running a web server."
+  ],
+  "howItWorks": [
+    "Clarifies your topic, target audience, language, and visual style, then writes a storyboard defining shared symbols, parameter ranges, and a step-by-step derivation.",
+    "Runs environment setup and check scripts to verify Manim, FFmpeg, and whether LaTeX is installed (falling back to Unicode text if LaTeX is absent).",
+    "Builds the Manim scene from guardrail templates, runs font-glyph and single-frame layout checks until zero overlaps remain, and renders the MP4.",
+    "Creates the companion interactive HTML file from a KaTeX and canvas template using the same parameters, colors, and equations.",
+    "Runs the webpage validation script to verify formulas, sliders, and JavaScript syntax, then delivers the MP4, HTML page, and storyboard together."
+  ],
+  "requirements": [
+    "Python 3 and Manim Community v0.20 or newer (a setup script is included to create a virtual environment)",
+    "FFmpeg installed on your system for rendering MP4 video",
+    "Optional: a LaTeX installation for MathTex equations (otherwise the skill uses Unicode text formulas)",
+    "Optional: Node.js for JavaScript syntax checking during webpage validation"
+  ],
+  "examplePrompts": [
+    "Create an animated Manim video and interactive webpage explaining how the Pythagorean theorem proof works.",
+    "Visualize gradient descent with a 60-second explanation video and a browser demo where I can adjust the learning rate.",
+    "Make a Chinese math explainer video and interactive HTML page for high school students on sine wave transformations.",
+    "Build just the interactive HTML explorer for Bayes' theorem with sliders for prior probability and test sensitivity."
+  ],
+  "tags": [
+    "math",
+    "manim",
+    "video",
+    "interactive html",
+    "education"
+  ]
+}

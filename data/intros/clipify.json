@@ -1,0 +1,48 @@
+{
+  "tagline": "Turns long videos into social-ready vertical clips with automatic speaker framing, action cuts, and word-by-word captions.",
+  "overview": [
+    "Clipify turns raw podcasts, interviews, and action footage into short, polished clips ready for TikTok, Instagram Reels, and YouTube Shorts. It handles two distinct workflows: dialogue mode for spotting funny or quotable moments in speech, and action mode for cutting on repeated impact sounds like axe chops, hits, throws, punches, or drumbeats.",
+    "Rather than blindly slicing video by timestamps, the skill pairs Whisper word-level transcription or custom audio-impact detection with a mandatory visual frame check so you never cut to an off-camera speaker or an obstructed lens. When converting horizontal 16:9 interviews into vertical 9:16 video, it can measure mouth movement to hard-cut between faces or stack both speakers in an active-speaker split screen.",
+    "You receive finished MP4 clips saved right beside your source video in a dedicated output folder, complete with optional speed-ramped reveals that preserve audio pitch and burned-in animated captions in bold word-highlight, karaoke, or clean minimal styles. You can also supply your own reference image to match a custom subtitle style."
+  ],
+  "capabilities": [
+    "Transcribes dialogue with Whisper to spot punchlines, awkward pauses, and quotable one-liners",
+    "Detects sharp audio impacts in action footage to slice rhythmic montage beats automatically",
+    "Verifies sampled video frames before rendering so off-camera or blocked shots are skipped",
+    "Reframes 16:9 two-person interviews into 9:16 hard-cut speaker pans or stacked split screens",
+    "Speed-ramps slow scenic pans with pitch-preserved audio to tighten pacing without cutting the arc",
+    "Burns word-by-word bold highlight, karaoke, minimal, or custom-matched subtitles into clips"
+  ],
+  "useCases": [
+    "You recorded a 45-minute two-person podcast in 16:9 and want three vertical 9:16 clips that switch cleanly to whoever is speaking.",
+    "You filmed yourself chopping wood or playing drums from several angles and want a fast montage cut on every strike.",
+    "You have a long interview and want word-by-word animated captions burned into the funniest 20-second moments.",
+    "You want to speed up a slow 12-second scenic pan into a punchy 6-second reveal without making the audio sound distorted."
+  ],
+  "howItWorks": [
+    "You share a video file path and tell the agent whether you want dialogue highlights, action cuts, or both.",
+    "The agent extracts audio with ffmpeg and runs Whisper for speech transcripts or a Python spectral-flux script for impact hits.",
+    "It samples still frames at each candidate timestamp so you and the agent can confirm the subject is clearly visible in frame.",
+    "After you pick the clips, target aspect ratio, and framing style, the agent tracks speaker motion and renders the 9:16 pan or split-screen layout.",
+    "For dialogue clips, it generates timed subtitle files in your chosen style, burns them into the video, and saves the finished MP4s in a clipify_out folder."
+  ],
+  "requirements": [
+    "ffmpeg and ffprobe installed on your computer",
+    "Python 3 with numpy installed",
+    "whisper-ctranslate2 or openai-whisper installed (needed for dialogue mode and captions)",
+    "On Windows: Git Bash or MSYS2 shell (PowerShell is not supported for the filter commands)"
+  ],
+  "examplePrompts": [
+    "Find the three funniest moments in my podcast video at ~/Videos/episode12.mp4 and turn them into 9:16 clips.",
+    "Cut an action montage on every axe chop in ~/Videos/wood_chopping.mp4 and skip captions.",
+    "Reframe this two-person 16:9 interview clip into a 9:16 split-screen with word-by-word yellow highlight captions.",
+    "Speed up the slow intro pan in clip.mp4 to 2x while keeping the audio pitch natural."
+  ],
+  "tags": [
+    "video-editing",
+    "shorts",
+    "captions",
+    "ffmpeg",
+    "reels"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "tagline": "Spots and removes generic AI writing habits, bloated code patterns, and cookie-cutter design choices before you ship.",
+  "overview": [
+    "Anti Slop is a quality-review toolkit for writers, developers, and designers who want to strip away the telltale signs of generic AI output. Whether you are editing a draft blog post, cleaning up AI-assisted application code, or auditing a landing page, it helps replace hollow filler and template defaults with specific, direct work.",
+    "Rather than giving vague advice to sound more natural, the skill pairs domain-specific pattern guides for prose, code, and visual design with two Python scripts for English text. The detection script scores a document from 0 to 100 and flags exact line numbers for clichés like delve into, wordy phrasing, and corporate buzzwords, while the cleanup script previews edits and creates a backup before saving.",
+    "For programming and UX design, it walks you through manual audits to rename generic variables like data or temp, strip obvious comments, remove unnecessary abstractions, and ditch overused card grids or purple-cyan gradients. Its automated scripts handle English text files only, so code and design reviews remain guided manual checks."
+  ],
+  "capabilities": [
+    "Scores English text files from 0 to 100 for AI phrasing, filler, and buzzwords.",
+    "Previews automated text cleanups and creates a backup file before saving changes.",
+    "Offers both conservative and aggressive text-cleaning modes depending on sensitivity.",
+    "Flags generic variable names, redundant comments, and over-engineered code patterns.",
+    "Identifies cookie-cutter layouts, overused gradients, and hollow marketing copy in designs.",
+    "Applies context-aware judgment for academic, legal, and technical exceptions."
+  ],
+  "useCases": [
+    "You drafted a product announcement with an AI assistant and want to strip out robotic openers and buzzwords before publishing.",
+    "You inherited AI-written Python or JavaScript code full of generic names like handleData and temp, and want to make it readable.",
+    "Your new landing page feels like every other AI template with floating cards, neon gradients, and vague headlines.",
+    "You want to set a maximum slop-score threshold for your team's English documentation pipeline."
+  ],
+  "howItWorks": [
+    "Identifies whether you are reviewing English writing, source code, or a visual and UX design.",
+    "For English text files, runs the Python detection script to produce a 0-to-100 score, line-by-line findings, and recommendations.",
+    "Applies the Python cleanup script in preview or backup-protected save mode, or refactors code and design manually using the built-in pattern guides.",
+    "Reviews the result in context to preserve intended meaning and legitimate domain phrasing before finalizing."
+  ],
+  "requirements": [
+    "Python 3 if you want to run the automated English text detection and cleanup scripts (not needed for manual writing, code, or design reviews)"
+  ],
+  "examplePrompts": [
+    "Check this draft article for AI slop and clean up the generic phrases.",
+    "Review these source files for generic variable names, obvious comments, and unnecessary abstractions.",
+    "Audit our landing page layout and copy for cookie-cutter AI design habits.",
+    "Run the slop detector on our docs folder and show anything scoring above 30."
+  ],
+  "tags": [
+    "writing",
+    "editing",
+    "code-review",
+    "design-review",
+    "quality"
+  ]
+}

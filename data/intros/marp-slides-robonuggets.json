@@ -1,0 +1,40 @@
+{
+  "tagline": "Builds styled Markdown slide decks for Marp with custom SVG charts, dashboard cards, and export commands.",
+  "overview": [
+    "Marp Slides is an English-language presentation skill for writers, analysts, and teams who prefer authoring slide decks in clean Markdown rather than dragging boxes in PowerPoint. It targets Marp, an open-source Markdown slide tool that runs inside VS Code or from the command line to build HTML, PDF, and PowerPoint decks.",
+    "Instead of producing plain bullet slides, the agent consults 22 curated reference decks bundled with the skill—spanning data dashboards, editorial guides, product comparisons, and travel decks—to match spacing and visual density. It provides tested dark and light CSS themes, six Google Font pairings, interactive HTML widgets like collapsible panels and sliders, and hand-coded SVG charts.",
+    "You get a 16:9 Markdown deck ready to preview live in VS Code or export to PDF, PowerPoint, or interactive HTML, with custom portrait slide dimensions also supported. Note that CSS animations and collapsible controls only work in HTML exports and live previews, and local image paths must stay relative."
+  ],
+  "capabilities": [
+    "References 22 built-in example decks across dashboards, guides, editorials, comparisons, and showcase layouts.",
+    "Applies dark or light CSS themes with six curated Google Font pairings and strict heading contrast rules.",
+    "Builds inline SVG visualizations including line, area, pie, donut, gauge, sparkline, bar, and radar charts.",
+    "Adds dashboard metric cards, status dots, verdict tags, timelines, flowcharts, and terminal or browser mockups.",
+    "Includes HTML interactive elements such as collapsible details panels, tooltips, sliders, checkboxes, and progress bars.",
+    "Supports custom slide dimensions and per-slide overrides for backgrounds, headers, footers, and page numbers."
+  ],
+  "useCases": [
+    "You want to turn monthly marketing or fitness metrics into a dark-themed dashboard deck with donut and trend charts.",
+    "You need a clean product comparison or before-and-after pitch deck written in plain Markdown for version control.",
+    "You are preparing an interactive HTML guide or workshop deck with expandable FAQ boxes and visual timelines.",
+    "You want a vertical 540x720 portrait slide set rather than standard widescreen slides."
+  ],
+  "howItWorks": [
+    "Reads two or three matching decks from the skill's built-in examples folder to match composition, font pairing, and spacing.",
+    "Sets up the Marp YAML header and CSS theme variables (dark orange-accent or light blue-accent) with HTML rendering enabled.",
+    "Drafts one idea per slide using relative image paths, at most six rows per list, and SVG charts instead of plain numbers.",
+    "Previews the deck for overflow clipping and provides the Marp CLI command to export PDF, PowerPoint, or HTML."
+  ],
+  "requirements": [
+    "VS Code with the Marp for VS Code extension (with enableHtml and allowLocalFiles settings turned on), or Node.js to run @marp-team/marp-cli.",
+    "LibreOffice if you want to export editable PowerPoint (.pptx) decks via Marp CLI.",
+    "Internet access when using Google Fonts, Unsplash background URLs, or CDN icon links."
+  ],
+  "examplePrompts": [
+    "Create a dark-themed Marp presentation summarizing our Q1 ad campaign metrics with donut and bar charts.",
+    "Turn this product comparison into a light-theme Marp slide deck with a before-and-after layout.",
+    "Build an interactive HTML Marp deck for a coffee brewing guide with collapsible tips and a timeline.",
+    "Export my Marp slides to PDF and check that no slide text overflows."
+  ],
+  "tags": ["marp", "slides", "markdown", "presentations", "svg charts"]
+}

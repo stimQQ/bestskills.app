@@ -1,0 +1,45 @@
+{
+  "tagline": "Builds multi-email drip campaigns with subject lines, preview text, send schedules and optional Resend delivery.",
+  "overview": [
+    "An email marketing skill for founders, marketers and small teams who need structured drip campaigns rather than one-off blasts. It covers five common lifecycle flows—welcome series, abandoned cart, re-engagement, product launch and user onboarding—as well as custom sequences tailored to a specific product, audience segment, sender voice and email service provider.",
+    "Instead of writing generic drafts, the skill collects eight campaign details first and applies concrete copywriting constraints to every message. It sets character ranges for subject lines and preview text, limits each email to a single idea with short mobile-friendly paragraphs, checks for spam trigger phrases, and maps send timing to B2B, B2C, newsletter or triggered sales schedules.",
+    "You receive a text flow diagram, full drafts with two extra subject-line variants for testing, branching and segmentation rules, target metrics and a 30-day test plan. It can also build table-based HTML templates up to 600 pixels wide or send the finished messages directly through the Resend email API, though sending requires your own verified domain and API key."
+  ],
+  "capabilities": [
+    "Plans five pre-built drip flows: five-email welcome, three-email abandoned cart, four-email re-engagement, six-email launch and seven-email onboarding.",
+    "Writes complete email drafts with a primary subject line, two A/B test variants, custom preview text and a clear call to action.",
+    "Applies deliverability rules that avoid all-caps phrasing, excessive punctuation and common spam trigger words.",
+    "Defines entry and exit segmentation rules, send-day timing by audience type and open-or-click branching logic.",
+    "Produces mobile-ready HTML email layouts using inline styles and tables alongside plain-text fallback versions on request.",
+    "Sends single emails or batches directly through the Resend API when an API key is configured."
+  ],
+  "useCases": [
+    "You just launched a free guide and need a five-part welcome series that introduces your product and invites replies.",
+    "Shoppers are leaving items at checkout and you want a three-step recovery sequence that addresses objections before offering a discount.",
+    "A quarter of your mailing list has stopped opening emails and you want a polite win-back campaign before cleaning inactive contacts.",
+    "You are preparing a software launch and need six emails scheduled from two weeks before release through the closing deadline."
+  ],
+  "howItWorks": [
+    "Asks eight setup questions covering sequence type, product, target audience, goal, sender identity, tone, email platform and current benchmarks.",
+    "Maps the sequence structure, timing delays, audience segments and branch conditions into a text flow overview.",
+    "Drafts each email using hook formulas, short paragraphs, a single call to action, a postscript line and spam-checked subject lines.",
+    "Creates 600-pixel HTML table templates with inline styles and plain-text versions if you ask for formatted templates.",
+    "Optionally checks for a Resend API key and sends individual messages or batches using curl commands."
+  ],
+  "requirements": [
+    "Optional: a Resend account, verified sender domain and RESEND_API_KEY environment variable if you want the agent to send emails directly"
+  ],
+  "examplePrompts": [
+    "Create a five-email welcome sequence for new trial users of our invoicing app.",
+    "Write a three-part abandoned cart email flow for an online skincare store.",
+    "Build a re-engagement campaign for newsletter subscribers who have not opened in 90 days.",
+    "Draft a six-email product launch sequence with HTML templates and a 30-day A/B test plan."
+  ],
+  "tags": [
+    "email marketing",
+    "drip campaigns",
+    "copywriting",
+    "onboarding",
+    "resend"
+  ]
+}

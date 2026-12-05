@@ -1,0 +1,45 @@
+{
+  "tagline": "Turns a one-line description into an interactive 3D machine simulation with live physics and a shareable demo video.",
+  "overview": [
+    "Machine is an engineering visualization skill for educators, creators, engineers, and curious builders who want to see how hardware actually works. From a single line such as a turbofan jet engine, mechanical watch movement, or heart pump, it builds a self-contained interactive HTML page showing real-world dimensions, multi-material 3D parts, and moving mechanics.",
+    "Instead of animating fake loops, the skill researches the machine's real geometry and operating equations first, then writes a pure physics solver that computes every readout on screen—such as thrust, torque, rpm, flow rate, or temperature. Parts are constructed as closed solids so the interactive cutaway mode exposes solid cross-sections, alongside exploded views, X-ray casings, slow motion, live labels, and a failure button that computes what happens when a part breaks.",
+    "Before handing over the file, the assistant renders multiple review screenshots—full views, close-up joints, cutaways, and exploded states—to check for floating or clipping parts. You can open the finished HTML file locally in any modern web browser or run one included script to record a captioned 20-to-30-second MP4 demo video."
+  ],
+  "capabilities": [
+    "Builds a single self-contained HTML 3D simulation using Three.js with real metre-scale proportions and distinct metal, glass, and polymer materials.",
+    "Computes operating numbers like thrust, rpm, pressure, and heat glow from physical equations rather than static lookup tables.",
+    "Includes interactive controls for orbiting, dragging an input slider, exploding assemblies, X-raying shells, and slicing solid-capped cutaways.",
+    "Simulates a physically computed failure mode such as a shed fan blade or stalled pump with sparks and debris.",
+    "Inspects rendered screenshots across whole, cutaway, exploded, and close-up views to catch geometry gaps or intersections.",
+    "Records a 28-second story-paced MP4 video with assembly animations, live metrics, and optional royalty-free music."
+  ],
+  "useCases": [
+    "You are explaining how a turbofan engine or mechanical escapement works and want an interactive cutaway learners can drag and inspect.",
+    "You want a crisp 3D hardware demo video for a social post without spending days modeling parts in CAD software.",
+    "You are prototyping an instrument or pump mechanism and want to visualize part relationships, flows, and failure loads in a browser."
+  ],
+  "howItWorks": [
+    "Researches the machine's real dimensions, ordered parts list, governing equations, key operating readout, and primary failure scenario.",
+    "Copies the skill's HTML template, inlines the local 3D lab toolkit, and builds every component as closed solid geometry with measured materials.",
+    "Writes the physics solver to drive shaft rotation, fluid streaks, exhaust plumes, temperature glow, and the computed failure state.",
+    "Captures and reviews still renders to fix visual flaws, then delivers the standalone HTML page and optional video-recording command."
+  ],
+  "requirements": [
+    "A modern desktop or mobile browser with WebGL 2 support to view and interact with the generated HTML simulation.",
+    "Node.js 18 or higher to inline the template script and run the screenshot or video-recording tools.",
+    "Playwright with Chromium and ffmpeg installed if you want to capture automated review screenshots or export MP4 videos."
+  ],
+  "examplePrompts": [
+    "Build an interactive 3D simulation of a high-bypass turbofan jet engine with a throttle slider and blade-off failure mode.",
+    "Show me how a mechanical watch movement works with an interactive cutaway and ticking escapement.",
+    "Create a 3D simulation of a peristaltic medical pump with computed flow rate and tubing compression.",
+    "Record a 28-second vertical MP4 film of my rocket engine HTML simulation."
+  ],
+  "tags": [
+    "3d simulation",
+    "physics",
+    "engineering",
+    "threejs",
+    "video"
+  ]
+}

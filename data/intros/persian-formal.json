@@ -1,0 +1,43 @@
+{
+  "tagline": "Writes clear, human-sounding formal and administrative Persian for contracts, emails, proposals, and official letters.",
+  "overview": [
+    "Built for businesses, freelancers, legal teams, and communicators writing in formal Persian (Farsi), this skill covers proposals, contracts, invoices, company websites, terms of service, formal emails, and official administrative letters. It keeps writing crisp, polite, and full-form using 'shoma' without falling into stiff, outdated government-office jargon or empty ceremonial filler.",
+    "AI models often overcorrect formal Persian into overly bureaucratic prose filled with fossils like 'mibashad', 'gardid', and padded openers. This skill separates formal writing into two clear registers—formal-but-human for business and legal copy, and formal-administrative for ministries, banks, and universities—bans AI and bureaucratic tells, enforces active-subject contract clauses, applies standard invoice fields and Jalali dates with consistent Toman or Rial units, and enforces strict Persian orthography (ZWNJ half-spaces, Persian ی/ک letters, Persian digits, and proper ezafe).",
+    "You get clean, publication-ready formal Persian text backed by concrete claims rather than empty superlatives or generic closers. When facts such as counts, dates, or client names are missing from your brief, it leaves explicit placeholders instead of inventing details, and it is not meant for casual chat or social media copy."
+  ],
+  "capabilities": [
+    "Choose accurately between everyday formal business Persian and structured administrative letter formats.",
+    "Strip bureaucratic and AI-sounding Persian phrases, padded openers, triads, and em dashes.",
+    "Format official letters with proper Persian honorifics, subject lines, closings, and Jalali dates.",
+    "Draft clear invoices, contracts, and terms with consistent Toman/Rial units and active obligations.",
+    "Enforce Persian orthography including ZWNJ half-spaces, Persian ی/ک characters, Persian digits, and guillemets.",
+    "Keep claims grounded in your brief using explicit blanks whenever numbers or facts are missing."
+  ],
+  "useCases": [
+    "You need to write an official Persian letter to a bank, university, or government office with proper salutation structure.",
+    "You are drafting a client proposal, invoice, or contract in Persian and want clear, non-robotic business language.",
+    "Your Persian website About page or terms of service sounds stiff and translated and needs natural formal prose.",
+    "You want to reply to a client by formal Persian email with updated pricing, delivery dates, and clear next steps."
+  ],
+  "howItWorks": [
+    "Identifies whether your document calls for formal business Persian or a structured administrative letter.",
+    "Applies concise verb choices and replaces banned bureaucratic or AI-style phrases with plain statements.",
+    "Structures letter headers, invoice tables, contract clauses, or email greetings using standard Persian conventions.",
+    "Applies strict Persian typography rules for half-spaces, digits, punctuation, and ezafe spelling.",
+    "Verifies every claim against your brief and runs a final register and orthography check before returning the text."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Write a formal Persian email to a client attaching a revised website invoice and updated delivery date.",
+    "Draft an official administrative Persian letter requesting a signage permit from a municipality office.",
+    "Rewrite our Persian company About page so it sounds clear and concrete instead of bureaucratic.",
+    "Create a Persian service contract template with standard clauses, Jalali dates, and amounts in Toman."
+  ],
+  "tags": [
+    "persian",
+    "farsi",
+    "formal-writing",
+    "business",
+    "copywriting"
+  ]
+}

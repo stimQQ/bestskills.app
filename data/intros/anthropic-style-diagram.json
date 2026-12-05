@@ -1,0 +1,44 @@
+{
+  "tagline": "Builds Anthropic-palette SVG architecture and flow diagrams, audits their layout in a headless browser, and exports crisp PNGs.",
+  "overview": [
+    "Anthropic Style Diagram helps engineers, technical writers, and presenters create clean architecture diagrams, flowcharts, and conceptual visuals in the signature Claude and Anthropic color palette. It only triggers when you explicitly ask for that visual style, leaving standard charts, UI mockups, illustrations, Mermaid diagrams, and database entity-relationship diagrams to other tools.",
+    "Rather than guessing pixel colors or hand-coding messy layouts, the agent authors a clean semantic SVG—Scalable Vector Graphics, a vector image format—using strict layout rules and category-based color classes. A local Node.js rendering script then applies the design system, converts computed styles into portable attributes, crops the canvas to the actual ink bounds, and exports PNGs in light mode, dark mode, or both.",
+    "You end up with publication-ready PNGs (and optionally standalone flattened SVG files with no external CSS) in light mode, dark mode, or both, scaled for screens or print. Every output goes through both an automated geometry audit—checking for clipped labels, overlapping boxes, and crossed connectors—and a six-point visual inspection covering arrow direction, feedback loops, whitespace balance, and consistent color meaning."
+  ],
+  "capabilities": [
+    "Generates semantic SVG flowcharts, structural containment diagrams, and spatial illustrative visuals.",
+    "Applies nine built-in category color ramps automatically across light and dark themes.",
+    "Audits layouts mechanically for text overflow, overlapping nodes, and connectors crossing unrelated boxes.",
+    "Crops exported PNG images tightly to actual ink bounds with configurable padding and pixel scale.",
+    "Exports standalone flattened SVG files alongside PNGs for easy embedding and editing."
+  ],
+  "useCases": [
+    "You are writing a technical post about an AI agent loop and want an Anthropic-style diagram showing the feedback edge clearly.",
+    "You need both light-mode and dark-mode architecture PNGs for a slide deck without manually picking hex color codes.",
+    "Your current system diagram looks like a uniform spreadsheet grid and you want clearer visual hierarchy and grouping.",
+    "You already have an SVG using the skill's class system and want to audit collisions and re-export it at print resolution."
+  ],
+  "howItWorks": [
+    "It classifies your request as a flowchart, structural diagram, or illustrative visual and plans node categories and feedback loops.",
+    "It writes a semantic SVG using the skill's box, text, arrow, and category color classes without hardcoded hex colors or inline CSS.",
+    "It runs scripts/render.mjs via Node.js and Playwright to theme, crop, audit geometry, and export the PNG.",
+    "It fixes any layout warnings, inspects the rendered image against a six-point review checklist, and delivers the final image path."
+  ],
+  "requirements": [
+    "Node.js installed on your machine to run the SVG rendering and layout-auditing script.",
+    "Playwright (installed in the skill, project, or globally via npm) with a headless browser on the first run."
+  ],
+  "examplePrompts": [
+    "Draw an Anthropic style diagram of our RAG pipeline with a query-rewrite retry loop.",
+    "Create a Claude style flowchart for user onboarding and export both light and dark PNGs.",
+    "Make a structural Anthropic-palette diagram showing how our microservices and message queue are organized.",
+    "Re-render this existing SVG in dark mode at 3x scale and check for any label clipping."
+  ],
+  "tags": [
+    "diagrams",
+    "svg",
+    "architecture",
+    "flowchart",
+    "visualization"
+  ]
+}

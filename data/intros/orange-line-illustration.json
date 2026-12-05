@@ -1,0 +1,43 @@
+{
+  "tagline": "Crafts New Yorker-style black-and-white editorial illustrations with a single orange accent and illustrated HTML slide decks.",
+  "overview": [
+    "Orange Line Illustration helps writers, bloggers, and speakers create cohesive minimalist editorial artwork—thin black ink lines on pure white, vast empty space, and one warm orange accent (#F97316). Built with both English and Chinese publishing workflows in mind, it includes caption templates tailored for Chinese WeChat articles, ultra-wide 21:9 covers, and illustrated HTML slide decks.",
+    "Rather than writing literal scene descriptions, the skill trains the agent to find a single human action metaphor with dramatic scale contrast: an enormous object or wall next to a tiny figure (under a tenth of the frame). It includes Xiao Cheng, a recurring stick-figure character marked by a single orange chest dot, plus a four-candidate selection sheet if you want a custom figure style across a multi-image series.",
+    "Because image generation is fast while visual taste is subjective, it batches roughly five distinct metaphor concepts at once for covers and lets you pick your favorite instead of running slow automated self-critiques. Note that while free for open-source and personal use, closed-source commercial projects require a separate license under the project's terms."
+  ],
+  "capabilities": [
+    "Translates abstract principles or article themes into concrete human-action visual metaphors with exaggerated scale contrast.",
+    "Enforces thin black ink lines, pure white negative space, zero shading, and one warm orange (#F97316) accent.",
+    "Uses the built-in Xiao Cheng stick character or generates a four-option character sheet for multi-image consistency.",
+    "Formats prompts for 3:2 interior article graphics with quiet bottom-left captions and 21:9 ultra-wide cover banners.",
+    "Generates ~5 parallel metaphor candidates for covers so you can pick the strongest concept quickly.",
+    "Builds illustrated, self-contained HTML slide decks with keyboard navigation and a progress bar from an article."
+  ],
+  "useCases": [
+    "You are publishing a newsletter or WeChat article on six product principles and want matching minimalist black-and-orange illustrations.",
+    "You need five distinct cover concept sketches in a 21:9 banner ratio before committing to a final article header.",
+    "You want to turn an essay or talk outline into an illustrated HTML presentation featuring a consistent stick-figure character."
+  ],
+  "howItWorks": [
+    "Extracts the core tension in your text (such as chaos versus order) and designs a simple human action metaphor with a tiny figure and large object.",
+    "Selects either the default Xiao Cheng character or generates a 4-figure candidate image for you to pick a recurring style.",
+    "Fills in the prompt template with explicit scale, spatial layout, and optional Chinese or English caption rules, then runs your image tool in batches.",
+    "For slide decks, confirms the slide outline first, generates matching story illustrations, and packages them into one self-contained HTML file."
+  ],
+  "requirements": [
+    "An AI image generation tool that accepts text prompts (plus an optional character-sheet reference workflow for custom series)."
+  ],
+  "examplePrompts": [
+    "Design five orange-line cover illustration concepts for an article about editing AI drafts.",
+    "Create a 3:2 orange-line interior illustration featuring Xiao Cheng with the Chinese caption about keeping one clear button.",
+    "Generate a four-candidate character sheet in thin black ink so I can pick a recurring figure for my blog series.",
+    "Turn this keynote script into an illustrated HTML slide deck using the orange-line visual style."
+  ],
+  "tags": [
+    "editorial illustration",
+    "minimalist art",
+    "slide decks",
+    "wechat graphics",
+    "image prompts"
+  ]
+}

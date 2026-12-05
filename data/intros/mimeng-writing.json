@@ -1,0 +1,39 @@
+{
+  "tagline": "Applies structured viral Chinese article techniques—conflict headlines, 3-beat hooks, and punchy dialogue—to emotional essays.",
+  "overview": [
+    "Mimeng Writing is a Chinese-language editorial playbook for writers, content marketers, and social media editors crafting emotional storytelling and social commentary articles aimed at broad readership on platforms like WeChat. It organizes the high-engagement style associated with viral Chinese essays into concrete, repeatable writing formulas covering headlines, pacing, and endings.",
+    "Rather than producing flat informational summaries, the skill guides articles through seven headline templates scored across conflict, emotion, pain points, and shareability, followed by five three-paragraph opening hooks and an emotional arc with sensory details and short dialogue lines under 15 characters. It also structures quotable takeaways roughly every 300 characters and applies a three-pass edit to cut filler words and tighten pacing.",
+    "Because this style leans into sharp emotional conflict and colloquial dialogue, the skill explicitly warns against misleading clickbait mismatches, preachy endings, stiff academic prose, or unverified claims that carry legal and defamation risks. Everything runs directly in conversation as a Chinese writing guide with no extra software, scripts, or accounts needed."
+  ],
+  "capabilities": [
+    "Generates and scores 10 headline options using seven formulas built around contrast, second-person questions, and reversed expectations.",
+    "Drafts three-paragraph opening hooks that drop readers straight into a vivid scene, conflict, or surprising question.",
+    "Structures stories with alternating fast and slow sentence rhythms, five-sense details, and crisp dialogue under 15 characters.",
+    "Crafts shareable one-line takeaways every 300 characters using four contrast and paradox templates.",
+    "Runs a three-pass revision checklist to remove filler words, sharpen emotional beats, and balance story with rational takeaways."
+  ],
+  "useCases": [
+    "You have a real-life story about friendship, workplace boundaries, or marriage and want to turn it into an engaging WeChat article.",
+    "Your draft social commentary reads like a dry essay and needs sharper headlines, conversational dialogue, and clearer pacing.",
+    "You want ten tested headline variations and a stronger ending hook before publishing a personal narrative piece."
+  ],
+  "howItWorks": [
+    "Identifies a relatable pain point or social conflict and drafts multiple candidate headlines using the seven headline formulas.",
+    "Maps out a three-part structure—a three-paragraph hook, escalating story beats with sensory detail and chat-style evidence, and a concise takeaway.",
+    "Revises the draft in three passes to strip filler words, deepen dialogue conflict, and balance short punchy lines with reflective pauses."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Write a WeChat-style emotional story about a friend who refuses to pay back borrowed money, starting with ten headline options.",
+    "Rewrite this stiff workplace essay into conversational Chinese storytelling with sharper dialogue and memorable one-liners.",
+    "Audit my draft article for pacing issues, cut filler words, and suggest three punchier endings without sounding preachy.",
+    "Brainstorm five counter-intuitive headlines for a Qixi Festival relationship column."
+  ],
+  "tags": [
+    "chinese writing",
+    "wechat",
+    "storytelling",
+    "headlines",
+    "copywriting"
+  ]
+}

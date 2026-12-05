@@ -1,0 +1,46 @@
+{
+  "tagline": "Organizes job searching into a repeatable workflow with company research, tailored one-page resumes, guided form filling, and a local tracker.",
+  "overview": [
+    "Jobhuntbot is built for job seekers who want structured, truthful assistance instead of blind mass-applying. Available with English and Chinese documentation, it turns an AI coding assistant into a disciplined job-application operator that manages your candidate profile, screening rules, resume selection, company research, and submission history on your own machine.",
+    "Rather than guessing personal details or auto-submitting forms recklessly, it enforces strict verification rules. It searches official company portals first, compares multiple roles at the same employer, tailors one-page STAR-format resumes only from verified experiences, fills predictable application fields in batches, and pauses whenever a login, CAPTCHA, missing fact, or final submission approval is needed. After each confirmed application, it saves the exact job description verbatim for future interview prep.",
+    "You get starter templates for your profile and answer bank plus a local Node.js browser dashboard showing Applied, Pending, Rejected, Offer, and consolidated action views. You still need browser automation set up for form filling, and you keep final approval, security, and login control over every real job application submission."
+  ],
+  "capabilities": [
+    "Sets up reusable profile, screening rule, resume-routing, experience-bank, and answer-bank templates.",
+    "Researches official company career portals, checks cycle submission caps, and compares multiple matching openings.",
+    "Tailors one-page PDF resumes in reverse-chronological STAR format strictly from verified experience entries.",
+    "Batch-fills reachable application form fields while queuing CAPTCHAs, logins, and unknown questions for your review.",
+    "Saves verbatim job descriptions, resume versions, and answers after confirmed submissions for later interview prep.",
+    "Tracks leads, blockers, follow-ups, and offers in a local CSV-backed browser dashboard with integrity checks."
+  ],
+  "useCases": [
+    "You are applying to dozens of tech or internship roles and keep losing track of which resume and answers you sent.",
+    "You want an assistant to research a company's official career site and compare three open roles before picking one.",
+    "You want tedious Workday, Greenhouse, or Lever fields pre-filled from verified facts while you review before submitting.",
+    "You want a clean local tracker separating company research from actual applications, rejections, and interview dates."
+  ],
+  "howItWorks": [
+    "Initializes your local candidate profile, screening rules, resume-routing guide, answer bank, and CSV tracker from templates.",
+    "Searches official employer portals for open roles, screens them against your rules, and recommends the best role-and-resume pairing.",
+    "Optionally tailors a verified, one-page PDF resume and prepares role-specific answers grounded in your experience bank.",
+    "Fills reachable application sections in a browser, pauses for logins, CAPTCHAs, or missing facts, and asks permission before submitting.",
+    "Logs confirmed applications with the full job description, updates the local dashboard, and turns recurring blockers into new rules."
+  ],
+  "requirements": [
+    "Node.js installed on your computer to run the local tracker dashboard and CSV validation scripts.",
+    "Browser automation access (such as Playwright or a browser-controlling agent) if you want the agent to fill online application forms."
+  ],
+  "examplePrompts": [
+    "Set up my JobHuntBot candidate profile, screening rules, and local tracking dashboard.",
+    "Check Stripe's official careers page for backend roles matching my profile and recommend which resume to use.",
+    "Fill out this Greenhouse application using my confirmed profile facts and stop before submitting so I can review.",
+    "Update my job tracker with this interview invite and list any pending blockers across my open applications."
+  ],
+  "tags": [
+    "job search",
+    "resumes",
+    "applications",
+    "career",
+    "tracking"
+  ]
+}

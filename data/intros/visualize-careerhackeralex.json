@@ -1,0 +1,45 @@
+{
+  "tagline": "Converts conversations, notes, or raw data into self-contained single-file HTML dashboards, slides, and charts.",
+  "overview": [
+    "Visualize turns chat discussions, pasted CSV or JSON data, web articles, and rough ideas into polished, standalone HTML pages—including KPI dashboards, 16:9 slide decks, timelines, infographics, flowcharts, comparison tables, and 9:16 mobile posters. It is built for analysts, founders, educators, and anyone who wants to share interactive visual summaries as a single file.",
+    "Unlike asking an AI for generic HTML from scratch, the skill builds on a strict base skeleton with light and dark class-based themes, Inter typography (plus Noto Sans KR for Korean text), semantic landmarks, print styles, and mobile-safe layouts tested down to 375 pixels. It automatically brings in Chart.js, D3, Mermaid, Reveal.js, or Leaflet maps depending on your data.",
+    "Every visualization is saved to your Downloads folder (or a chosen path) and opened right away in your default browser, complete with a built-in menu to switch themes, print to PDF, or export a PNG image. Because interactive charts, fonts, and export buttons load libraries from public CDNs, viewing the file requires an active internet connection."
+  ],
+  "capabilities": [
+    "Build 20 visual formats including dashboards, slide decks, timelines, flowcharts, maps, and social carousel cards.",
+    "Turn pasted CSV, JSON, tables, or conversation summaries into interactive Chart.js, D3, Mermaid, or Leaflet visuals.",
+    "Include built-in light and dark theme switching, PNG download, and clean print-to-PDF stylesheets.",
+    "Add format-specific interactivity such as search filters, expandable accordions, swipeable cards, or slide navigation.",
+    "Support mobile viewports down to 375 pixels wide alongside dedicated Korean and Latin typography rules.",
+    "Save a single self-contained HTML file and open it automatically in your browser."
+  ],
+  "useCases": [
+    "You pasted quarterly CSV metrics into chat and want an interactive KPI dashboard with charts and dark mode in seconds.",
+    "You need a 16:9 presentation deck from meeting notes with keyboard navigation and printable speaker notes.",
+    "You want to turn a complex technical architecture or project timeline into an expandable diagram you can email as one HTML file.",
+    "You need a 9:16 mobile poster or 1080x1080 carousel cards ready to export as PNG images."
+  ],
+  "howItWorks": [
+    "Gathers context from your conversation, pasted data, or crawled URLs and selects the most effective visual format.",
+    "Copies its mandatory HTML skeleton containing theme toggles, accessibility landmarks, print styling, and the utility menu.",
+    "Adds tailored layout grids, CSS custom properties, typography hierarchy, and interactive charts or diagrams using CDN libraries.",
+    "Writes the single HTML file to your Downloads directory (or requested path) and runs your OS open command so it launches immediately in the browser."
+  ],
+  "requirements": [
+    "A modern web browser to open and interact with the generated HTML file",
+    "Internet access when viewing the HTML file so CDN-hosted libraries (Chart.js, Tailwind CSS, D3, Mermaid, Reveal.js, Leaflet, html-to-image, and Google Fonts) can load"
+  ],
+  "examplePrompts": [
+    "Visualize this quarterly revenue CSV as an interactive dashboard with light and dark mode.",
+    "Turn our architecture discussion into a clean flowchart HTML page with clickable node details.",
+    "Make an 8-slide 16:9 presentation deck summarizing these product research notes.",
+    "Build a 9:16 single-screen summary poster of these key stats that I can export as a PNG."
+  ],
+  "tags": [
+    "visualization",
+    "html",
+    "dashboards",
+    "charts",
+    "slides"
+  ]
+}

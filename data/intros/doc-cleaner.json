@@ -1,0 +1,42 @@
+{
+  "tagline": "Converts PDFs, Word files, spreadsheets, presentations, and text documents into clean Markdown with intact tables and CJK encoding support.",
+  "overview": [
+    "Doc Cleaner is built for researchers, analysts, and everyday office workers who need to extract readable text and structured data from messy files. It turns PDFs, Word documents, Excel spreadsheets, CSVs, and plain text files into tidy Markdown ready for notes, search, archival, or AI workflows without manual reformatting or cleanup.",
+    "Unlike generic text extractors that break spreadsheets or scramble Chinese characters, this skill preserves Word and Excel tables as clean Markdown pipe tables and automatically detects CJK encodings such as Big5, CP950, and UTF-16. It supports fully offline extraction with zero API calls, or optional AI-assisted cleanup through Gemini, Groq, or local Ollama for scanned PDFs. You end up with clean Markdown files and an optional JSON run summary, though scanned documents without AI enabled may yield limited text."
+  ],
+  "capabilities": [
+    "Converts native, scanned, and password-protected PDFs alongside DOCX, XLSX, XLS, CSV, TXT, and MD files.",
+    "Preserves Word and Excel tables accurately as formatted Markdown pipe tables.",
+    "Auto-detects Traditional and Simplified Chinese encodings including Big5, CP950, and UTF-16.",
+    "Runs completely offline with no API keys in pure-text mode, or uses Gemini, Groq, or Ollama for scanned documents.",
+    "Processes entire folders in batch and prints JSON status summaries or dry-run previews."
+  ],
+  "useCases": [
+    "You have bank statements or financial spreadsheets in PDF and Excel formats and want clean Markdown tables without losing numbers.",
+    "You received a password-protected or scanned Chinese PDF and need its contents extracted into structured text.",
+    "You want to batch-convert a folder of mixed office documents locally without uploading sensitive files to the cloud."
+  ],
+  "howItWorks": [
+    "Inspects your file or folder and selects pure local extraction or an AI backend such as Gemini, Groq, or Ollama.",
+    "Runs the Python cleaner script with options for PDF passwords, output directories, or dry-run previews.",
+    "Detects text encodings, extracts paragraphs and table grids, and formats the output as clean Markdown.",
+    "Writes the resulting files to the output folder and optionally prints a JSON summary of every processed file."
+  ],
+  "requirements": [
+    "Python 3.9 or higher (or the standalone Doc Cleaner desktop app for macOS or Windows)",
+    "Optional Gemini API key, Groq API key, or local Ollama installation if using AI structuring for scanned PDFs"
+  ],
+  "examplePrompts": [
+    "Convert this scanned PDF bank statement to clean Markdown using Gemini structuring.",
+    "Extract all DOCX and XLSX files in my reports folder into Markdown without using any cloud AI.",
+    "Preview what text and tables can be pulled from this password-protected PDF before saving.",
+    "Turn this Big5-encoded spreadsheet into Markdown tables and give me a summary of the run."
+  ],
+  "tags": [
+    "markdown",
+    "pdf",
+    "documents",
+    "tables",
+    "offline"
+  ]
+}

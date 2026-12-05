@@ -1,0 +1,42 @@
+{
+  "tagline": "Automates Chinese short-video editing from raw footage and Whisper transcripts to platform-ready exports for Xiaohongshu, Douyin, and WeChat.",
+  "overview": [
+    "Video Editing is a full production pipeline built for creators making talking-head videos, tutorials, interviews, podcasts, screen recordings, and voiceover shorts for Xiaohongshu (RED), Douyin, and WeChat Channels. It takes raw camera clips, multi-take recordings, or standalone audio files and carries them all the way through cleanup, rough cuts, enrichment, quality checks, multi-platform framing, covers, and publish packages.",
+    "Rather than re-encoding video repeatedly and losing sharpness, its Python and FFmpeg scripts follow a strict single-encode render path. The toolkit handles variable-frame-rate phone footage, multicam and external audio sync, chroma key, Whisper word-level transcription, jump-cut silence removal, J-cut and L-cut audio transitions, B-roll and chapter cards, Remotion motion-graphics videos for audio-only inputs, and over 80 platform compliance checks before rendering.",
+    "Before you publish, automated quality gates verify loudness, audio dropouts, flash safety, subtitle readability, missing font glyphs, lip-sync alignment, and platform safe zones. You finish with platform-tuned exports—such as 3:4 for Xiaohongshu, 9:16 for Douyin, and under-60-second cuts for WeChat Channels—plus timeline files for external editors, A/B cover previews, and ready-to-paste captions."
+  ],
+  "capabilities": [
+    "Cleans raw clips by fixing interlaced or variable-frame-rate footage, trimming black edges, and stabilizing shaky shots.",
+    "Transcribes speech with Whisper, aligns multiple takes, removes filler words, and restructures scripts around strong hooks.",
+    "Applies jump cuts, J-cut and L-cut transitions, loudness normalization, music ducking, LUT color grading, and picture-in-picture overlays.",
+    "Enriches videos with B-roll, chapter cards, stickers, AI-generated concept illustrations, or full Remotion motion graphics.",
+    "Runs automated quality gates for platform compliance, subtitle glyph coverage, safe zones, audio dropouts, and lip-sync proofs.",
+    "Exports Xiaohongshu, Douyin, and WeChat Channels aspect ratios plus covers, captions, and EDL, FCPXML, or OTIO timelines."
+  ],
+  "useCases": [
+    "You recorded a 20-minute Chinese tech tutorial with pauses and retakes and want a tight, captioned Xiaohongshu cut.",
+    "You have a podcast or voiceover recording with no video footage and need animated Remotion scenes with word-by-word captions.",
+    "You shoot multi-camera interviews with external microphone audio and need automatic syncing and speaker switching.",
+    "You want to repurpose one master edit into Xiaohongshu 3:4, Douyin 9:16, and WeChat Channels versions without UI elements covering subtitles."
+  ],
+  "howItWorks": [
+    "Imports raw media into an organized project folder and checks local FFmpeg, GPU encoders, and Whisper engines.",
+    "Conforms frame rates and audio sync, transcribes dialogue with word timestamps, and removes dead air, filler, and repeated takes.",
+    "Rewrites or aligns the story structure, checks script lines against platform rules, and plans B-roll, chapter cards, and framing.",
+    "Renders the master cut in a single FFmpeg pass (or via Remotion for audio-only projects) with normalized audio and heavy Chinese subtitles.",
+    "Runs visual, audio, and safe-area quality gates, then outputs multi-platform exports, cover variants, and publish copy."
+  ],
+  "requirements": [
+    "Python 3 and FFmpeg compiled with libass and libfreetype for rendering burned-in Chinese subtitles",
+    "A Whisper speech-to-text engine (mlx-whisper on Apple Silicon Macs, faster-whisper or openai-whisper on NVIDIA/CPU, or OpenVINO/whisper.cpp on Intel Arc), plus about 2.9 GB disk space for the large model",
+    "Node.js 18+ and npm if using the optional Remotion voiceover motion-graphics workflow",
+    "Optional AI image or video generation access (such as OpenAI gpt-image-2) if creating generated illustrations or storyboard clips"
+  ],
+  "examplePrompts": [
+    "Set up a project from this raw talking-head folder, transcribe it with Whisper, and trim filler pauses.",
+    "Turn this Chinese voiceover audio into a dynamic vertical video using Remotion with word-highlighted captions.",
+    "Sync these two camera angles with my external mic track and export cuts sized for Xiaohongshu, Douyin, and WeChat Channels.",
+    "Run pre-publish quality checks on this rendered video for safe zones, loudness, subtitle readability, and platform rule risks."
+  ],
+  "tags": ["video editing", "xiaohongshu", "douyin", "ffmpeg", "subtitles"]
+}

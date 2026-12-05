@@ -1,0 +1,36 @@
+{
+  "tagline": "Builds week-by-week classroom spaced-retrieval schedules with tailored review activities across any term timeline.",
+  "overview": [
+    "Spaced Practice Scheduler is an English-language planning skill for teachers, tutors, and instructional designers who want students to retain material across weeks instead of cramming and forgetting after one unit. Manually juggling review intervals for five or more topics while respecting prerequisite order and fixed weekly lesson counts is cognitively taxing, so this skill handles the scheduling math for you.",
+    "Grounded in memory research by Ebbinghaus, Cepeda et al., Carpenter et al., and Kornell & Bjork, it pairs new instruction with 10-to-15-minute active retrieval starters rather than passive re-teaching. It applies adaptable expanding review gaps as a starting heuristic, interleaves easily confused topics, gives extra slots to harder or poorly retained concepts, and avoids dumping all review into the final exam week.",
+    "You receive a lesson-by-lesson schedule table, a brief evidence-based spacing rationale, concrete retrieval prompts (such as blank diagrams, brain dumps, and error-correction tasks), and teacher guidance on handling student resistance and recall gaps. It assumes roughly even topic lengths across the unit and leaves calendar disruptions like assemblies or cancelled classes for you to shift."
+  ],
+  "capabilities": [
+    "Generates week-by-week timetables balancing new lesson content with 10-to-15-minute retrieval starters.",
+    "Allocates more frequent review slots to topics you flag as difficult or weakly retained in prior assessments.",
+    "Respects mandated prerequisite sequences and anchors consolidation before a known summative test date.",
+    "Interleaves related topics in mixed review quizzes to sharpen discrimination between similar concepts.",
+    "Provides specific retrieval activities—brain dumps, blank diagrams, and error spotting—instead of passive re-reading.",
+    "Includes teacher guidance for addressing class-wide recall gaps and explaining why spacing feels harder than cramming."
+  ],
+  "useCases": [
+    "You teach five biology topics over an eight-week term and want spaced 10-minute starters mapped to every lesson.",
+    "Your class has a final exam in six weeks and you need a geography revision schedule without last-week cramming.",
+    "Prior quiz data shows weak recall on two physics units, and you want extra interleaved review built into next month's plan.",
+    "You want concrete, low-stakes retrieval warmups instead of spending whole lessons re-teaching old chapters."
+  ],
+  "howItWorks": [
+    "Reads your topic list, available timeline, lessons per week, and optional exam date, difficulty ratings, or prior retention notes.",
+    "Orders new instruction according to your prerequisites while reserving 10-15 minutes per lesson for active recall of earlier topics.",
+    "Schedules adaptable initial, mid-term, and pre-assessment retrieval slots—weighting harder concepts and mixing related topics.",
+    "Outputs the full week-by-week table, spacing rationale, specific retrieval activity prompts, and classroom implementation tips."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Build a 6-week spaced practice schedule for these 5 geography topics with 5 lessons per week and a Week 6 exam.",
+    "Plan an 8-week biology retrieval timetable (3 lessons weekly) giving extra review slots to Enzymes and Cell transport.",
+    "Turn this 10-topic algebra sequence into a term schedule with 10-minute interleaved lesson starters.",
+    "Adjust this revision plan because students struggled on two earlier units in our last diagnostic quiz."
+  ],
+  "tags": ["teaching", "spaced-practice", "lesson-planning", "retrieval", "education"]
+}

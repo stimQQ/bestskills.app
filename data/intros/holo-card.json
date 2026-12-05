@@ -1,0 +1,45 @@
+{
+  "tagline": "Turns flat card artwork into interactive 3D holographic web viewers with parallax depth, contour glow, and touch or motion controls.",
+  "overview": [
+    "Holo Card helps illustrators, trading-card creators, and hobbyists transform a single flat card image into an interactive 3D holographic viewer for desktop browsers and mobile phones. Inspired by creator @乌托邦的香蕉 on Xiaohongshu and Bilibili, it adds realistic parallax depth, foil lighting, contour edge glow, and tap-to-flip front and back views.",
+    "Instead of applying a simple tilt shader to a flat picture, the skill enforces a four-layer preparation pipeline via its local native.py script. Using built-in image editing tools, it separates the card into a continuous foreground character with concealed areas repaired, a clean inpainted background plate with no leftover character silhouettes, a combined text-and-frame UI overlay, and a white-on-black structural contour mask for edge lighting. It also cleans checkerboard mattes locally into proper alpha masks rather than crudely thresholding colors.",
+    "Once every layer passes visual checks across depth values from -3 to +3, the script assembles four transparent RGBA assets, a self-contained HTML viewer with foil lighting, signed parallax, contour bloom, tap-to-flip, and optional phone tilt sensors, plus a downloadable ZIP archive. Mobile motion preview requires hosting the HTML over HTTPS, and an alternative API workflow requires a separately running Holo Card API server."
+  ],
+  "capabilities": [
+    "Separates one card image into foreground character, repaired background, text/frame UI, and structural contour layers.",
+    "Reconstructs scenery hidden behind characters and frames so parallax tilting never reveals doubled silhouettes.",
+    "Converts RGB checkerboard mattes into clean local alpha masks while preserving fine hair, dark clothing, and text.",
+    "Assembles a self-contained interactive HTML viewer with Depth (-3 to +3) and Contour glow sliders plus foil lighting.",
+    "Supports mouse hover, touch drag, tap-to-flip front and back views, and optional iOS/Android motion sensors.",
+    "Packages all RGBA assets, provenance records, and optional offline QR links when you supply an HTTPS preview URL."
+  ],
+  "useCases": [
+    "You illustrated an original character trading card and want an interactive web showcase where the character pops out in 3D when tilted.",
+    "You want to test how different foreground depth and contour glow levels look on a poster-style card before sharing it.",
+    "You already hosted the exported HTML on an HTTPS site and want to embed a scannable QR code for mobile gyro viewing."
+  ],
+  "howItWorks": [
+    "You supply a card image, and the agent inspects it and initializes a persistent job folder using native.py.",
+    "Using built-in image tools, it creates the character, inpainted background, combined text/frame UI, and contour layers on the same canvas.",
+    "It removes checkerboard backgrounds locally into aligned transparency masks, imports each layer, and checks alignment across depth settings.",
+    "It assembles the self-contained HTML viewer and ZIP bundle and serves a local browser preview for visual inspection."
+  ],
+  "requirements": [
+    "Python 3 with the Pillow library installed for local mask processing and HTML/ZIP assembly.",
+    "An agent with built-in image generation/editing tools for the default native workflow (or a separately configured Holo Card API server for API mode).",
+    "Optional: the qrcode Python package and an authorized HTTPS host if you want a mobile QR-code preview."
+  ],
+  "examplePrompts": [
+    "Turn assets/character-card.png into an interactive holographic card viewer and preview it in the browser.",
+    "Inspect the saved holo-card job in ./jobs/wizard-card and repair the checkerboard edge around the hair.",
+    "Re-assemble the holo card in ./jobs/wizard-card with a mobile QR code pointing to https://example.com/cards/wizard.",
+    "Check the layer alignment at depth -3, 0, and +3 with contour glow turned off."
+  ],
+  "tags": [
+    "holographic",
+    "parallax",
+    "cards",
+    "image-layers",
+    "interactive"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "tagline": "Diagnoses, polishes, anonymizes, and verifies Chinese LaTeX theses and reviewer rebuttals without breaking math or citations.",
+  "overview": [
+    "Chinese master's and doctoral candidates working on existing LaTeX thesis repositories—such as Tsinghua (thuthesis) or Peking University (pkuthss) templates—can diagnose build errors, formatting slips, and writing issues without risking broken equations or citations. It also converts returned Chinese thesis review reports into organized revision plans, tracking ledgers, and point-by-point replies.",
+    "Instead of making risky whole-file edits, it routes each task across 23 focused modules backed by Python inspection scripts and Chinese academic writing guides. Checks cover XeLaTeX or LuaLaTeX compilation, GB/T 7714 bibliography rules, bilingual captions, terminology consistency, logical coherence, overly defensive phrasing, AI-sounding prose, and specific university formatting checklists.",
+    "You receive LaTeX-friendly diagnostic reports, clearly separated rewrite proposals with meaning-preservation flags, anonymized blind-review copies leaving original files untouched, and verified rebuttal responses. Writing and formatting checks require an existing .tex thesis project rather than standalone Word or PDF drafts, though review-report intake works from PDF, TXT, or Markdown review files alone."
+  ],
+  "capabilities": [
+    "Diagnose XeLaTeX, LuaLaTeX, or latexmk build failures and identify university templates",
+    "Check GB/T 7714 references, broken cross-references, three-line tables, and formula breaks",
+    "Audit chapter logic, literature synthesis, terminology drift, and defensive hedging",
+    "Polish Chinese academic paragraphs and reduce AI writing traces while preserving citations",
+    "Generate anonymized blind-review copies in separate files without altering source files",
+    "Convert thesis review reports into tracked revision plans and checked point-by-point replies"
+  ],
+  "useCases": [
+    "Your Chinese PhD thesis fails to compile under XeLaTeX and you need to pinpoint the template, package, or formula issue quickly.",
+    "You are preparing for blind review and final formatting submission and want your thesis checked against university rules and anonymized safely.",
+    "Your pre-defense review reports arrived as PDFs and you need to organize every reviewer comment into a revision plan and response document."
+  ],
+  "howItWorks": [
+    "Detects the required modules from your request and runs them in sequence, starting from template and build checks before formatting or prose review.",
+    "Reads only the matching style or formatting reference guide and executes the corresponding Python script via uv on your main.tex project.",
+    "Reports line-referenced diagnostics separately from any suggested rewrites while keeping citations, labels, and math environments intact.",
+    "For review reports, extracts each reviewer point into a tracking ledger, drafts a revision plan for approval, and verifies final response coverage."
+  ],
+  "requirements": [
+    "An existing Chinese LaTeX (.tex) thesis project (optional if only organizing PDF, TXT, or Markdown review reports)",
+    "uv and Python 3 to run the diagnostic, formatting, and rebuttal-checking scripts",
+    "A TeX distribution (such as TeX Live with XeLaTeX, LuaLaTeX, or latexmk) for compilation checks"
+  ],
+  "examplePrompts": [
+    "Diagnose why my Chinese thesis main.tex fails to compile with XeLaTeX and detect which university template it uses.",
+    "Check my bibliography against GB/T 7714 rules and flag any broken cross-references or formula line-break issues.",
+    "Polish the introduction of my thesis to reduce AI-sounding phrasing and check for overly defensive wording without touching citations.",
+    "Create an anonymized blind-review copy of my thesis without modifying the original files, and organize these reviewer PDFs into a rebuttal plan."
+  ],
+  "tags": [
+    "latex",
+    "thesis",
+    "chinese",
+    "academic-writing",
+    "bibliography"
+  ]
+}

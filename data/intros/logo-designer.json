@@ -1,0 +1,45 @@
+{
+  "tagline": "Designs multiple SVG logo concepts, previews them in light and dark modes, and exports complete icon and PNG packs.",
+  "overview": [
+    "Starting a new app, open-source project, or brand often stalls when you need a clean logo that looks sharp everywhere from a 16-pixel browser favicon to a full website header. This assistant helps founders, developers, and creators brainstorm, refine, and export clean logos in SVG, a scalable vector image format.",
+    "Instead of outputting a single generic image, it first reads your project repository or asks focused questions about format, visual style, and brand colors. It then generates three to five distinct design concepts in parallel, builds an interactive HTML preview page with light/dark mode toggles and a 16px-to-64px favicon legibility strip, and iterates on your chosen direction until you are ready to export.",
+    "When you approve a final version, a bundled shell script exports clean vector files along with seven standard PNG sizes from 16 pixels up to 2048 pixels. For combination marks, it also extracts a standalone square icon file and can optionally commit updated favicons and app icons onto a new branch in your repository."
+  ],
+  "capabilities": [
+    "Reads existing project READMEs and stylesheets to match brand colors and tone",
+    "Produces 3 to 5 distinct SVG concepts in icon, wordmark, or combination mark layouts",
+    "Builds a browser preview page with light/dark background toggles for side-by-side review",
+    "Tests small-size legibility at 16px, 32px, and 64px in a dedicated favicon check strip",
+    "Exports final SVG files plus PNGs at 16, 32, 48, 192, 512, 1024, and 2048 pixels",
+    "Optionally swaps updated icons and favicons into your repository on a new branch"
+  ],
+  "useCases": [
+    "You built a new web app and want several geometric icon concepts that match your existing CSS color palette.",
+    "You need a combination mark logo where the horizontal text stays legible on banners while the icon works alone as a 16px favicon.",
+    "You already have a rough SVG logo concept and want to iterate through color palettes or stroke thicknesses side by side.",
+    "You approved a final logo and need all standard PNG sizes exported and committed to your project's public assets folder."
+  ],
+  "howItWorks": [
+    "Inspects your repo (if provided) and asks brief questions about logo format, style direction, and color preferences.",
+    "Generates three to five self-contained SVG concepts in parallel, keeping icon, wordmark, and tagline elements in separate named groups.",
+    "Builds an HTML preview grid so you can compare concepts in light and dark modes and inspect favicon clarity down to 16 pixels.",
+    "Refines your chosen concept through numbered iterations, then runs a shell script to export clean SVGs and seven standard PNG sizes."
+  ],
+  "requirements": [
+    "An SVG-to-PNG converter installed locally for PNG export (resvg, sharp for Node.js, Inkscape, or librsvg)",
+    "Optional ImageMagick (convert or magick) if you want a multi-size favicon.ico generated for repo integration"
+  ],
+  "examplePrompts": [
+    "Design a minimal geometric logo for my project using the colors in this repository.",
+    "Create 4 distinct combination mark logo concepts for a developer tool called Pulse.",
+    "Show me 3 cooler color palette variations of iteration 2 and check how the icon looks at 16px.",
+    "Export the final logo to PNGs and update the favicon and PWA icons in my repo."
+  ],
+  "tags": [
+    "logo",
+    "svg",
+    "branding",
+    "icons",
+    "design"
+  ]
+}

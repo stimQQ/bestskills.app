@@ -1,0 +1,42 @@
+{
+  "tagline": "Converts Markdown drafts into PowerPoint-compatible 16:9 SVG slide files with five visual themes and PDF or PPTX export.",
+  "overview": [
+    "Presenters, consultants, and educators who draft talks in Markdown can turn text outlines into polished 16:9 widescreen slides built in SVG, a scalable vector image format. Designed primarily in Chinese with cross-platform font support for Windows and Mac, each generated slide imports cleanly into PowerPoint and converts into editable native shapes.",
+    "Instead of cramming text onto generic templates, it guides you through structured slide commands—either one-click generation or step-by-step analysis, styling, and batch output. You can choose from five preset visual styles such as Minimalist, Business Consulting, Tech Dark, Swiss Graphic, or Brand Blue, supply a custom brand hex color, or let the agent search design trends online for per-slide styling.",
+    "You end up with numbered 1920 by 1080 SVG files saved in a dedicated output folder ready to import and convert into editable native shapes inside PowerPoint, plus an optional export command that uses Node.js tools to package your finished slides into a merged PDF document or editable PPTX deck."
+  ],
+  "capabilities": [
+    "Breaks Markdown manuscripts into slide-by-slide outlines with recommended layouts and information density ratings",
+    "Applies five preset design themes including Minimalist, Business Consulting, Tech Dark, Swiss Graphic, and Brand Blue",
+    "Generates complete color palettes from a single brand color or web-researched per-slide recommendations",
+    "Outputs 1920 by 1080 SVG slides tuned for PowerPoint shape conversion and Windows or Mac fonts",
+    "Exports generated SVG slide decks into merged PDF files or editable PPTX presentations"
+  ],
+  "useCases": [
+    "You finished writing a quarterly strategy memo in Markdown and need a 12-slide McKinsey-style consulting deck by tomorrow.",
+    "You want to turn a technical talk outline into dark-themed widescreen SVG slides you can tweak directly inside PowerPoint.",
+    "You need a custom-branded slide deck built around your company's primary hex color and exported as both PDF and PPTX."
+  ],
+  "howItWorks": [
+    "You run a one-shot quick command on your Markdown file or step through analysis, design, and generation separately.",
+    "The agent extracts key points, assigns slide types like cover, takeaway, chart, or flow, and lets you adjust the outline.",
+    "It applies your chosen preset, custom hex palette, or web-searched design plan and batch-writes PowerPoint-compatible SVG files.",
+    "Optionally, an export command uses Node.js scripts to render the SVG slides into a combined PDF document or PPTX deck."
+  ],
+  "requirements": [
+    "Node.js and npm packages (playwright, pdf-lib, pptxgenjs, plus Chromium) if exporting SVGs to PDF or PPTX"
+  ],
+  "examplePrompts": [
+    "Convert my report.md file into a Business Consulting style SVG slide deck.",
+    "Analyze meeting-notes.md first and show me a slide-by-slide outline with density ratings before designing.",
+    "Design custom slides using our brand primary color #FF6B00 on a dark background, then generate the SVGs.",
+    "Export all generated SVG slides in the output folder to both PDF and PPTX."
+  ],
+  "tags": [
+    "slides",
+    "svg",
+    "powerpoint",
+    "markdown",
+    "chinese"
+  ]
+}

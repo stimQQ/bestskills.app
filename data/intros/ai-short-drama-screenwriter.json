@@ -1,0 +1,41 @@
+{
+  "tagline": "Develops, formats, and reviews vertical and short-form drama scripts with tight pacing, visible action, and episode hooks.",
+  "overview": [
+    "AI Short Drama Screenwriter helps writers, producers, and indie creators develop scripts specifically built for vertical and short-form video platforms. Defaulting to Traditional Chinese while adapting to your requested language, it turns story premises into shootable scenes across full multi-episode projects or focused single deliverables like character sheets, scene breakdowns, dialogue rewrites, and episode endings.",
+    "Unlike generic story writing, the skill enforces strict dramatic discipline tailored to short runtimes. It routes full projects through a staged creative brief and workflow, switches to dedicated formatting standards when drafting scripts, and uses structured review checklists when critiquing existing drafts. Every scene is required to shift at least one concrete element—information, relationships, goals, stakes, or emotion.",
+    "You keep full control over episode count, target duration, platform, budget, and locations, while the assistant avoids padding your script with unrequested camera angles or AI video prompts unless you explicitly ask for a combined production handoff. Review tasks return prioritized diagnostics backed by exact script quotes and targeted fixes."
+  ],
+  "capabilities": [
+    "Builds full vertical or short-drama projects in stages, starting from a clear creative brief.",
+    "Delivers individual pieces on demand, including premises, episode structures, character profiles, scene outlines, and dialogue.",
+    "Prioritizes visible, playable present-tense action instead of relying on expository dialogue.",
+    "Enforces plot twists grounded in earlier clues and end-of-episode hooks that raise clear stakes or questions.",
+    "Formats scripts according to dedicated short-drama layout standards while honoring episode count and budget constraints.",
+    "Reviews existing drafts with impact-ranked diagnostics, line-level evidence, and actionable revision notes."
+  ],
+  "useCases": [
+    "You have a short-drama premise and want to turn it into a pilot episode script formatted for vertical mobile viewing.",
+    "Your draft episode feels slow in the middle and you need a line-by-line review to sharpen the conflict and cliffhanger hook.",
+    "You only need character bios and a ten-episode plot outline with reversals before committing to full dialogue."
+  ],
+  "howItWorks": [
+    "Identifies whether you are starting a full project, requesting a single story component, formatting a script, or reviewing a draft.",
+    "Loads the corresponding workflow, formatting rules, or review checklist and confirms only missing details that would materially change the outcome.",
+    "Drafts or revises the requested deliverable around visible dramatic action, shifting scene stakes, and foreshadowed reversals.",
+    "Outputs the formatted script or impact-ranked review notes without adding unwanted camera shots unless you ask for them."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Write a 3-minute pilot episode script in Traditional Chinese for a workplace revenge vertical short drama.",
+    "Review my episode 2 script for weak scene transitions and suggest a stronger ending hook.",
+    "Create a 12-episode outline with clear reversals and rising stakes based on this story premise.",
+    "Format this rough scene draft into a shootable short-drama script without adding camera directions."
+  ],
+  "tags": [
+    "screenwriting",
+    "short drama",
+    "vertical video",
+    "scriptwriting",
+    "chinese"
+  ]
+}

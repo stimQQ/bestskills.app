@@ -1,0 +1,39 @@
+{
+  "tagline": "Rewrites AI-sounding prose and audits documentation folders by removing 41 telltale patterns and statistical tells without inventing facts.",
+  "overview": [
+    "Humanize is for writers, editors, developers, and teams who want drafts, essays, and project documentation that read like a real person wrote them. It merges Wikipedia's Signs of AI Writing guide, structural anti-slop rules, and statistical text checks into one repeatable editing workflow for pasted text or existing repository files.",
+    "Unlike generic rewrite prompts that flatten voice or add fluff, it hunts down 41 specific habits—including inflated importance claims, overused AI vocabulary, copula avoidance, negative parallelisms, forced groups of three, em-dash clutter, and chatbot phrasing—while balancing sentence-length variation and paragraph rhythm. It strictly forbids inventing facts, can mirror a writing sample you provide, and runs a draft, self-audit, and final rewrite loop."
+  ],
+  "capabilities": [
+    "Detects and removes 41 AI writing patterns across content, vocabulary, style, filler, hedging, and rhetoric.",
+    "Balances statistical signals including sentence-length burstiness, vocabulary variety, trigram repetition, and paragraph length.",
+    "Calibrates to your personal writing sample so deliberate quirks and punctuation habits stay intact.",
+    "Enforces a strict no-fabrication rule that preserves source facts without adding invented stats or quotes.",
+    "Supports pasted text, safe in-place file edits, full documentation folder audits, and embedded writing tasks."
+  ],
+  "useCases": [
+    "You drafted a blog post or essay with an AI assistant and want to strip out em dashes, buzzwords, and stiff transitions.",
+    "You want to scan a project's docs folder to find which markdown pages sound most robotic and fix them one by one.",
+    "You have a sample of your own past writing and want an edited draft to match your natural cadence and tone."
+  ],
+  "howItWorks": [
+    "Reads your pasted text, target file, or documentation directory along with any optional personal writing sample.",
+    "Scans for the 41 AI tells and statistical patterns while adapting depth and tone to match the content type.",
+    "Produces a draft rewrite, audits it for remaining AI habits or fabricated claims, and delivers a final em-dash-free version.",
+    "Optionally runs the bundled sloplint tool or summarizes git diffs when editing files inside a repository."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Humanize this essay draft, remove all em dashes and AI buzzwords, and keep every fact strictly accurate.",
+    "Audit our docs folder for AI-sounding pages and rank the files that need rewriting most.",
+    "Rewrite this product announcement to match the casual voice in my attached writing sample.",
+    "Edit this technical README in place so it reads directly without filler or hedging."
+  ],
+  "tags": [
+    "writing",
+    "editing",
+    "humanize",
+    "anti-slop",
+    "documentation"
+  ]
+}

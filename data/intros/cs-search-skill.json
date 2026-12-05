@@ -1,0 +1,38 @@
+{
+  "tagline": "Delivers source-backed Chinese decision briefs comparing products, companies, technologies, or competitors from primary sources.",
+  "overview": [
+    "Cs Search Skill is a structured research workflow for analysts, founders, product managers, and knowledge workers who need a clear, defensible answer in Chinese before making a business or technical decision. Instead of padding out long histories for simple questions, it scopes comparisons strictly around the decision, timeframe, region, and real alternatives at hand.",
+    "Unlike quick web summaries that rely on search snippets or repeat unverified blog posts, the skill opens primary sources—official documentation, code repositories, research papers, pricing pages, and policy notices—and records titles, URLs, dates, and support scope for every key claim. It cross-checks high-stakes or disputed points across truly independent sources, resolves conflicts by checking versions and regions, and separates verified facts from inference and unknowns.",
+    "Each deliverable starts with the direct recommendation, followed by supporting evidence, targeted comparisons, risks, and concrete conditions that would change the conclusion. You can keep it as a concise Chinese decision brief, request a full report or formatted PDF when document tools are available, or hand the verified fact sheet straight into article drafting without repeating prompts."
+  ],
+  "capabilities": [
+    "Scopes comparisons strictly to viable alternatives and criteria that directly affect the user's stated decision.",
+    "Verifies technical specs, pricing, policies, and product status by opening primary official pages rather than snippets.",
+    "Cross-checks disputed or high-risk claims across independent sources while filtering out circular reposts.",
+    "Resolves conflicting information by comparing software versions, regions, definitions, and publication dates.",
+    "Presents conclusion-first Chinese briefs with inline source links, research cutoff dates, risks, and decision-flip conditions."
+  ],
+  "useCases": [
+    "You are choosing between two cloud APIs and need current pricing, rate limits, and regional availability verified from official docs.",
+    "Your team needs a source-cited Chinese competitor brief comparing only the three tools that actually fit your budget.",
+    "You read conflicting claims online about a vendor's policy change and want primary sources checked before committing.",
+    "You want to gather verified facts and statistics first so another writing step can turn them into an article."
+  ],
+  "howItWorks": [
+    "Extracts the target entities, decision criteria, timeframe, and region from your request, asking only if ambiguity blocks research.",
+    "Turns open questions into a verification list, searches recent public sources, and opens primary pages to verify details.",
+    "Cross-checks conflicting or high-impact claims across independent sources and separates verified facts, inferences, and unknowns.",
+    "Stops searching once the choice is adequately supported, then outputs a conclusion-first Chinese brief with inline citations and next steps."
+  ],
+  "requirements": [
+    "Web search and URL-reading tools in your AI agent to fetch and verify primary online sources",
+    "Document or PDF export tools if you ask for a formatted PDF report instead of a text brief"
+  ],
+  "examplePrompts": [
+    "Compare these two vector databases for a production Chinese RAG app using official docs and current pricing.",
+    "Write a source-backed Chinese decision brief on whether our team should adopt this open-source framework this quarter.",
+    "Verify the latest enterprise pricing and regional restrictions for these three AI video APIs and cite every source.",
+    "Research the market and competitor landscape for this SaaS niche so we have a verified fact sheet for an article."
+  ],
+  "tags": ["research", "competitive analysis", "chinese", "fact checking", "decision making"]
+}

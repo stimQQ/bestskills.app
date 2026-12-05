@@ -1,0 +1,46 @@
+{
+  "tagline": "Builds structured study plans, LaTeX-compiled daily lessons, error logs, and review maps from your materials.",
+  "overview": [
+    "Designed for Chinese-speaking students preparing for exams, academic competitions, or target scores, this structured study system turns your textbooks, syllabi, past papers, and available study hours into a complete learning track. It supports both general exam preparation and score-targeted planning, adapting between zero-foundation explanations and faster review pacing depending on your starting level.",
+    "Rather than dumping generic summaries, it separates your workspace into standalone knowledge checklists and study schedules, then generates self-contained daily lessons compiled through XeLaTeX or LuaLaTeX into two PDF editions: a compact reading layout and a spacious printable layout with room for handwritten work. Each method follows worked examples, step-completion drills, condition-changed variants, and mixed review.",
+    "As you submit real answers, it logs exact error steps, sources, and causes into a print-ready error notebook, adjusts upcoming lessons, and renders SVG (or optional PNG) summary mind maps linking learned concepts directly to your mistakes. Any simulated demo mistakes are clearly tagged so fake progress never pollutes your real study record."
+  ],
+  "capabilities": [
+    "Creates separate knowledge checklists and exam schedules with topic IDs and acceptance criteria",
+    "Adapts lesson depth between zero-foundation explanations and faster practice-heavy review",
+    "Compiles daily lessons into compact and spacious printable PDFs using XeLaTeX or LuaLaTeX",
+    "Structures core methods into worked examples, fill-in steps, condition variants, and mixed drills",
+    "Tracks real student answers and error causes in a clean, print-ready mistake log",
+    "Generates SVG or PNG daily review mind maps linking concepts directly to mistake patterns"
+  ],
+  "useCases": [
+    "You have a competition syllabus, textbook, and three hours a day, and need a complete study schedule and daily PDFs.",
+    "You are starting a subject from scratch and want printable worksheets with worked steps and space to write answers.",
+    "You want to submit your practice solutions so an error log is updated and tomorrow's plan adjusts to your weak spots."
+  ],
+  "howItWorks": [
+    "Collects your subject, syllabus, textbook, past papers, exam date, and daily study time, running a short diagnostic if targeting a specific score.",
+    "Builds standalone Markdown and LaTeX-compiled PDFs for the knowledge checklist and study plan, each opening with a tailored concept map.",
+    "Generates each day's self-contained lesson in both compact and spacious PDF formats only when you start that day's session.",
+    "Evaluates your submitted answers, records genuine mistakes, adjusts future lessons, and optionally renders an SVG or PNG summary mind map."
+  ],
+  "requirements": [
+    "Python 3.10 or newer to run the LaTeX and mind-map rendering scripts",
+    "XeLaTeX or LuaLaTeX with common packages (such as ctex, amsmath, and tikz) to compile study PDFs",
+    "Pillow (from requirements.txt) and Chinese system fonts if exporting summary mind maps as PNG images",
+    "Your own textbooks, syllabi, or past exam papers as source materials"
+  ],
+  "examplePrompts": [
+    "I have a math competition in eight weeks and three hours a day; build my knowledge checklist and study plan.",
+    "I am starting from zero foundation—generate today's compact and printable lesson PDFs.",
+    "Check my practice answers, update my error log, and adjust the upcoming study schedule.",
+    "Create an SVG and PNG summary mind map connecting today's concepts to the mistakes I made."
+  ],
+  "tags": [
+    "study-plan",
+    "exam-prep",
+    "latex",
+    "mind-map",
+    "chinese"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "tagline": "Drafts truthful launch posts, store blurbs, and landing-page headlines grounded in shipped changes without leaks or hype.",
+  "overview": [
+    "Marketing Copy helps product builders, indie developers, and launch teams write outbound promotional copy for audiences who have never used their product before. It covers launch announcements, release updates, store page descriptions, landing-page headlines, calls to action, press notes, and adapting a product name safely for another language or market.",
+    "Rather than polishing vague marketing slogans, the skill enforces two strict rules before drafting: disclosure hygiene and claim traceability. It blocks keys, invite codes, unlisted staging URLs, unshipped roadmap promises, and platform-violating details from ever entering a draft, and requires every concrete claim to trace back to actual changelogs, commits, or release notes without invented metrics or fake urgency.",
+    "It also guides structure for first-time readers by explaining what the product does in plain terms before describing why an update matters, ordering multiple calls to action cleanly by what the reader can do right away, and checking translated product names for pronunciation, unintended meanings, searchability, public stability, and category collisions."
+  ],
+  "capabilities": [
+    "Screen drafts to keep API keys, invite codes, unlisted URLs, and unshipped work out of public copy",
+    "Trace product claims directly to shipped changelogs, commits, or release notes",
+    "Replace empty buzzwords and fake urgency with concrete numbers, mechanisms, and before-and-after facts",
+    "Introduce what a product does clearly for readers with no prior context",
+    "Organize multiple calls to action such as wishlisting, community, and download without clutter",
+    "Evaluate localized product names for pronunciation, unintended meanings, and search collisions"
+  ],
+  "useCases": [
+    "You just shipped a release and need a social launch post that explains what the product does and highlights real changelog improvements.",
+    "You are writing a store description or landing-page hero headline and want concrete claims instead of generic buzzwords.",
+    "You have a press draft containing a staging link and an unannounced feature date and need a disclosure check before publishing.",
+    "You are bringing an app to a new language market and need to check whether a localized product name is easy to search and collision-free."
+  ],
+  "howItWorks": [
+    "The agent reviews your product notes, changelog, and target platform to identify any credentials, private URLs, unshipped features, or platform restrictions that must stay out.",
+    "If a requested detail violates disclosure or platform rules, it flags the specific item and asks how you want to handle it instead of quietly omitting or keeping it.",
+    "It opens with a plain description of what the product is, translates shipped changes into verifiable specifics, and orders calls to action for the reader.",
+    "When cross-market naming is involved, it checks candidate names for search uniqueness, category collisions, and stability across markets."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Draft a launch announcement from these v1.4 release notes without mentioning our private beta link or planned mobile app.",
+    "Rewrite our landing-page headline and call to action so newcomers immediately know what the tool does without hype words.",
+    "Check this store page blurb for unverified claims and replace vague adjectives with specifics from our changelog.",
+    "Help us choose a Japanese market name for our desktop utility that stays searchable and avoids collisions."
+  ],
+  "tags": [
+    "copywriting",
+    "marketing",
+    "product-launch",
+    "messaging",
+    "naming"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "tagline": "Transforms photos and artwork into deterministic black-background pixel animations with flowing particle strokes or crisp halftones.",
+  "overview": [
+    "Tephra turns existing images into high-contrast, pure-black pixel art stills and looping animations without relying on generative AI models. Built around an original deterministic Python renderer, it offers two visual modes matched to your subject: moving short brush particles for flowing elements like waves, smoke, or light beams, and static ordered halftone dots for portraits, sculptures, or animals where clear contours and tonal volume matter.",
+    "Because particle animations often turn solid subjects into blurry fur, the workflow enforces a seven-step preparation and verification sequence. It inspects source brightness and contrast, masks or adjusts lighting without altering geometry, assigns directional flow or 3D swirl fields per scene element, and optionally dissolves part of a figure into drifting ash, hard-edged combed shards, or branching filaments, delivering reproducible commands, PNGs, and looping GIF or MP4 clips."
+  ],
+  "capabilities": [
+    "Renders images in two modes: flowing particle strokes or static ordered halftone dots",
+    "Fractures subjects into drifting ash, directional combed shards, or branching filaments",
+    "Assigns independent flow angles, radial bursts, or 3D swirls to separate image regions",
+    "Anchors chosen objects in full color while surrounding elements dissolve on black",
+    "Produces byte-identical, seed-locked PNG stills and cleanly looping GIF or MP4 videos"
+  ],
+  "useCases": [
+    "You have a dramatic portrait or sculpture photo and want half of it to fracture into crisp pixel shards on a pure black background.",
+    "You want to turn a still photo of ocean waves, fire, or rising smoke into a cleanly looping pixel-stroke animation.",
+    "You need deterministic, script-driven motion graphics for an album cover or website without paying for cloud video APIs.",
+    "You want an animated monochrome scene where one glowing object stays solid and colored while everything around it drifts away."
+  ],
+  "howItWorks": [
+    "The agent overlays a coordinate grid on your source image and runs a local fitness script to check foreground-background separation.",
+    "If the subject blends into the background, it applies lighting preprocessing or texture-based masking without altering the image shape.",
+    "You and the agent choose between pure particle mode for flowing subjects or halftone mode for portraits and solid forms, plus a color palette.",
+    "The agent configures flow regions, swirl centers, dissolve angles, or color anchors and runs the Python renderer at native pixel scale.",
+    "It verifies motion direction and loop seamlessness with inspection scripts, upscales with nearest-neighbor pixels, and returns the files and exact command."
+  ],
+  "requirements": [
+    "Python 3 with NumPy and Pillow installed",
+    "ffmpeg installed on your system if exporting MP4 video files"
+  ],
+  "examplePrompts": [
+    "Turn this sculpture photo into a halftone pixel animation where the right side fractures into hard-edged shards on black.",
+    "Convert this crashing wave photo into a cleanly looping pure-particle pixel animation using the gold palette.",
+    "Animate this campfire photo with upward particle flow for the flames and keep the glowing logs anchored in color."
+  ],
+  "tags": [
+    "pixel-art",
+    "animation",
+    "dithering",
+    "particles",
+    "python"
+  ]
+}

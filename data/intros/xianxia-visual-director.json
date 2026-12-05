@@ -1,0 +1,45 @@
+{
+  "tagline": "Turns brief Chinese fantasy scene ideas into structured AI image prompts with measurable giant scale, five-layer depth, and luminous color control.",
+  "overview": [
+    "Xianxia Visual Director is built for concept artists, illustrators, and worldbuilders generating cinematic Eastern xianxia (Chinese immortal-fantasy) environments with AI image tools. You give it a short scene idea, an existing prompt, or a visual reference, and it outputs structured prompts—or triggers your connected image generator when explicitly asked—to depict single celestial landmarks, sprawling inhabited sky cities, or colossal palace thresholds. Its templates and parameter blocks target Chinese-language directing workflows across aspect ratios from 16:9 and 21:9 down to 4:5 and 9:16.",
+    "Rather than recycling generic white-jade corridors or relying on vague adjectives like epic, the skill enforces a unified architectural and spatial canon. Every prompt locks camera height, viewing distance, tilt, and focal length separately, builds five clear depth layers from foreground threshold to extreme horizon, keeps 40 to 60 percent of the frame as content-bearing breathing space, forbids railings on platforms and bridges, and proves scale through at least four concrete comparisons such as rear-facing figures at one to four percent height and receding palace districts.",
+    "You can use it in six modes: creating prompts from scratch, deriving style-consistent variations, optimizing weak prompts, diagnosing problems like gray haze or flat perspective, generating distinct multi-module variants, or directly generating an image. It supports both bright xianxia and restrained Eastern sky-megastructure styling alongside a stricter Celestial Grand Realm Canon route, though turning the resulting text prompts into pictures still requires an image generator."
+  ],
+  "capabilities": [
+    "Expands short Eastern fantasy concepts into complete prompts with parameter locks, director notes, negative constraints, and variants.",
+    "Enforces five depth layers, 40 to 60 percent content-bearing air, railing-free edges, and four measurable giant-scale proofs.",
+    "Supports single scenic landmarks, inhabited celestial cities, sky-megastructure framing, and the stricter Celestial Grand Realm Canon route.",
+    "Separates camera height, viewing distance, tilt, and focal length so distant shots do not silently turn into aerial views.",
+    "Diagnoses existing prompts for muddy fog, plastic materials, global orange-gold color casts, weak perspective, or missing scale.",
+    "Adapts composition across 16:9, 21:9, 4:3, 3:2, 4:5, and 9:16 without assuming nine-image grids for vertical ratios."
+  ],
+  "useCases": [
+    "You want to generate a celestial palace city above a cloud sea and keep getting flat, cluttered images swallowed by fog.",
+    "You have a single xianxia landmark idea and need three distinct prompt variants that vary architecture, lighting, and camera angle.",
+    "You are directing Chinese fantasy concept art and want consistent color separation, realistic textures, and strict negative constraints."
+  ],
+  "howItWorks": [
+    "Reads your scene idea, draft prompt, or visual reference and selects the mode: create, derive, optimize, diagnose, variants, or direct image.",
+    "Records explicit inputs and fills defaults for aspect ratio (16:9), scale intensity, saturation strategy, scene route, and visual-style route.",
+    "Maps the scene onto five spatial layers with 40–60% breathing air, four visible scale proofs, single-source light, and coherent immortal figures.",
+    "Audits the prompt against shared canon rules and route checklists before returning parameter locks, positive prompt, negative prompt, and variants.",
+    "Calls an available image-generation tool only if you explicitly ask for a rendered picture rather than prompt text."
+  ],
+  "requirements": [
+    "An AI image generator used separately to turn the prompts into images (unless an image tool is connected to your agent)",
+    "Ability to work with Chinese prompt templates and parameter labels"
+  ],
+  "examplePrompts": [
+    "Create a 16:9 xianxia visual prompt for a colossal celestial gate suspended above a sunlit cloud sea.",
+    "Diagnose why my heavenly palace prompt looks muddy and flat, and rewrite it with clear scale proofs.",
+    "Give me three variants of an inhabited sky city in Eastern megastructure style with low-angle framing.",
+    "Optimize this xianxia corridor prompt using selective high saturation and railing-free edges."
+  ],
+  "tags": [
+    "xianxia",
+    "image-prompts",
+    "chinese",
+    "worldbuilding",
+    "concept-art"
+  ]
+}

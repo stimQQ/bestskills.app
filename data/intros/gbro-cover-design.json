@@ -1,0 +1,38 @@
+{
+  "tagline": "Guides you through three quick choices to build 3:4 portrait prompts for WeChat and Xiaohongshu article covers.",
+  "overview": [
+    "Gbro Cover Design is a Chinese-language prompt builder tailored for WeChat Official Account and Xiaohongshu creators who want eye-catching 3:4 vertical covers featuring a real person. It pairs a consistent human portrait (Image 1) with optional UI screenshots or product photos (Image 2 and beyond) across ten proven social-feed composition styles.",
+    "After checking or saving a local configuration file for your default face reference and preferred image generator, the agent reads your article and runs a streamlined three-round interview. It recommends one or two fitting cover styles alongside short 4-to-8-character Chinese title candidates, gathers your reference images, and lets you pick expression, background tone, font style, and text color by number before filling a style-specific prompt template.",
+    "You end up with a structured, ready-to-paste Chinese image-generation prompt with explicit 3:4 framing, 10% edge safe zones, and concrete pose and foreground-background layering. Note that it generates prompts only—it does not call an image API itself, and you will need to paste the prompt into a multi-reference image generator and verify rendered Chinese characters for typos."
+  ],
+  "capabilities": [
+    "Recommends 1-2 fitting cover styles from 10 vertical layouts and extracts 4-8 character title options from your article.",
+    "Saves your default portrait path and preferred multi-reference generator locally so repeat runs skip setup.",
+    "Coordinates multi-image references using Image 1 for facial likeness and Image 2+ for UI or product screenshots.",
+    "Customizes pose, facial expression, palette, and 6 typography treatments including high-contrast yellow-tag short-video headers.",
+    "Enforces 3:4 portrait framing, 10% edge safety margins, and concrete spatial layering in every prompt."
+  ],
+  "useCases": [
+    "You finished a Xiaohongshu tutorial and want a clean 3:4 cover showing your face pointing toward an app screenshot.",
+    "You publish a WeChat article and need three punchy 4-to-8-character title ideas plus a dark-gradient hero cover prompt.",
+    "You want consistent portrait branding across posts by storing one front-facing photo locally as your permanent Image 1.",
+    "You have two before-and-after UI screenshots and want a comparison-card cover prompt without glowing sci-fi clichés."
+  ],
+  "howItWorks": [
+    "Checks for a local config file; on first use, explains that it outputs Chinese prompts only and asks for your default face photo option and multi-reference image model.",
+    "Reads your article, recommends 1-2 of the 10 cover styles with 4-8 character title candidates, and waits for your pick.",
+    "Confirms your Image 1 face photo and any Image 2+ product or UI screenshots, then collects numbered picks for expression, background tone, font style, and text color.",
+    "Loads the matching style template and worked examples to output a concrete, paste-ready Chinese prompt for your image generator."
+  ],
+  "requirements": [
+    "A separate AI image generator supporting multiple reference images (such as Jimeng/Seedream 4.0, Gemini image models, or GPT-Image) to render the prompt",
+    "A clear front-facing portrait photo if you want consistent real-person likeness across covers"
+  ],
+  "examplePrompts": [
+    "Read this Chinese WeChat article and suggest cover styles and short titles for a 3:4 Xiaohongshu thumbnail.",
+    "Build a product-hero cover prompt using my saved face photo as Image 1 and this dashboard screenshot as Image 2.",
+    "Create a comparison-card cover prompt for these two before-and-after UI screenshots using bold yellow-tag typography.",
+    "Generate a minimalist light-background portrait cover prompt with a thoughtful pose for this essay."
+  ],
+  "tags": ["xiaohongshu", "wechat", "cover-design", "image-prompts", "chinese-social"]
+}

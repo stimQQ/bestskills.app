@@ -1,0 +1,46 @@
+{
+  "tagline": "Turns system descriptions or articles into hand-drawn technical diagrams as PNGs, animated GIFs and MP4s, SVGs, and editable Excalidraw files.",
+  "overview": [
+    "Archscribe helps writers, engineers, and educators turn technical explanations or reference sketches into crisp, hand-drawn architecture and workflow diagrams. Available with both English and Chinese documentation, it supports three structured layouts—system panoramas, categorized swimlane comparisons, and free-form node graphs—and renders in either a dark neon theme or a warm light-paper style.",
+    "Instead of guessing pixel coordinates directly, the agent writes a structured JSON specification, validates it against capacity and text-length rules, and passes it to a local renderer built on Chromium and rough.js. It picks from over fifty animated semantic icons—such as pulsing brains, spinning gears, and scanning eyes—and applies one of six motion presets from continuous data flow to step-by-step failure recovery.",
+    "From one verified specification, it outputs static PNG and scalable SVG previews, animated GIF and MP4 loops for articles or social posts, editable Excalidraw source files, and a self-contained interactive HTML viewer where readers can click nodes to highlight full paths. Complex animations, SVG, and HTML require Playwright with Chromium, while a simpler Pillow fallback still handles PNG, GIF, and Excalidraw offline."
+  ],
+  "capabilities": [
+    "Builds panorama, swimlane comparison, and custom node-and-loop graph diagrams from one structured spec.",
+    "Renders diagrams in either a black-canvas neon style or a light paper theme with traveling dot animations.",
+    "Applies six animation presets including continuous flow, whiteboard drawing, relay, trace, chapter build-up, and failure recovery.",
+    "Includes over fifty animated duotone icons covering AI agents, databases, cloud clusters, security, and loop states.",
+    "Exports PNG, scalable SVG, animated GIF, MP4 video, editable Excalidraw JSON, and interactive HTML.",
+    "Validates layout density, text length, and visual clipping before emitting final publishing files."
+  ],
+  "useCases": [
+    "You wrote a technical blog post on AI agent loops and want an animated light-paper diagram to embed in your article.",
+    "You need a dark neon system overview graphic for a social media post, plus an editable Excalidraw file to tweak later.",
+    "You want to compare four workflow variants side by side in clean swimlanes with dashed retry loops underneath.",
+    "You have a dense system description and want an interactive HTML diagram readers can click through during a presentation."
+  ],
+  "howItWorks": [
+    "The agent checks your Python environment, Playwright browser setup, and FFmpeg availability using a built-in diagnostic script.",
+    "It chooses the panorama, swimlane, or graph layout and writes a diagram spec JSON with short labels, icons, and connections.",
+    "It runs a validation command to catch long labels, unknown icons, or layout overflow before rendering.",
+    "It renders a test PNG for visual inspection, adjusts spacing or copy if needed, and then exports your chosen GIF, MP4, SVG, Excalidraw, or HTML files."
+  ],
+  "requirements": [
+    "Python 3.9 or newer with Pillow and svg.path installed.",
+    "Playwright and a Chromium browser binary for full rough.js rendering, animated icons, standalone SVG, interactive HTML, and advanced animation presets.",
+    "FFmpeg installed if you want MP4 video exports."
+  ],
+  "examplePrompts": [
+    "Turn this article about RAG pipelines into a dark neon panorama diagram and export PNG, GIF, and Excalidraw files.",
+    "Draw a light-paper swimlane diagram comparing four types of AI agent loops with dashed feedback channels.",
+    "Visualize our CI/CD build, test, visual check, and retry loop as an animated graph diagram in MP4 and interactive HTML.",
+    "Recreate this reference architecture image in a cleaner hand-drawn style using the chapter animation preset."
+  ],
+  "tags": [
+    "diagrams",
+    "architecture",
+    "excalidraw",
+    "animation",
+    "technical writing"
+  ]
+}

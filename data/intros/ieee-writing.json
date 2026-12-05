@@ -1,0 +1,42 @@
+{
+  "tagline": "Routes IEEE manuscript drafting and Chinese-to-English paper revision through venue, section, language, and domain-specific rules.",
+  "overview": [
+    "Ieee Writing is an academic writing skill for researchers and engineers preparing manuscripts for IEEE Transactions, Journals, Letters, Conferences, or Magazines. It supports drafting from scratch, restructuring existing sections, creating section outlines, and translating or repairing Chinese-to-English engineering drafts across nine fields including AI and machine learning, communications, control, signal processing, power, circuits, robotics, embedded systems, and general engineering.",
+    "Instead of relying on generic academic phrasing from memory, the skill follows a declarative routing table in manifest.yaml. It detects four axes—venue type, target section, source language, and technical domain—states them briefly, and loads only matching rules in strict priority order: official IEEE constraints and engineering logic, venue expectations, section structure, domain gates, and language repair.",
+    "It refuses to invent datasets, baselines, metrics, or numerical gains, inserting explicit placeholders when evidence is missing. For section drafting, it returns the drafted text first followed by a compact Author checks note for unverified claims; for outlines, it returns claims, evidence, and reviewer-risk notes, loading deeper figure, table, experiment, or audit references only on demand."
+  ],
+  "capabilities": [
+    "Detects venue type, manuscript section, English or Chinese-to-English mode, and engineering domain before drafting.",
+    "Loads targeted IEEE formatting, structure, and engineering-logic rules from manifest.yaml rather than generic writing advice.",
+    "Drafts or restructures titles, abstracts, introductions, related work, methods, experiments, conclusions, and contribution statements.",
+    "Repairs Chinese-influenced phrasing and structural habits into standard IEEE technical English prose.",
+    "Flags missing metrics, unverified claims, and absent baselines with explicit placeholders and an Author checks summary.",
+    "Builds section-by-section manuscript outlines annotated with claims, required evidence, and reviewer-risk notes."
+  ],
+  "useCases": [
+    "You have Chinese notes or a rough Chinese draft for an IEEE Transactions paper and need an idiomatic IEEE English introduction and abstract.",
+    "You are condensing a full research study into a tight IEEE Letters manuscript and need venue-appropriate structure and tone.",
+    "You want to diagnose why a methods or experiments section feels weak before submitting to an IEEE conference.",
+    "You need a paper outline mapping each section's core claims to the exact experiments and baselines reviewers will expect."
+  ],
+  "howItWorks": [
+    "You provide your manuscript notes, Chinese draft, target IEEE venue, and the section(s) you want drafted, revised, or outlined.",
+    "The agent reads manifest.yaml and mandatory core guides, detects the four routing axes, and states them in a single line.",
+    "It loads only the rule fragments matching that venue, section, language direction, and engineering domain.",
+    "It returns the drafted text or annotated outline first, followed by an Author checks list if any metrics, citations, or experiments are missing."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Draft an IEEE Transactions abstract and introduction in robotics from these Chinese experiment notes.",
+    "Restructure this IEEE conference methods section in signal processing and highlight any missing baselines.",
+    "Translate and polish this Chinese-to-English related work draft for an IEEE Communications Letters submission.",
+    "Create an IEEE journal section outline for my power-electronics paper with claim, evidence, and reviewer-risk notes."
+  ],
+  "tags": [
+    "ieee",
+    "academic writing",
+    "research paper",
+    "engineering",
+    "chinese to english"
+  ]
+}

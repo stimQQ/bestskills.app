@@ -1,0 +1,43 @@
+{
+  "tagline": "Produces avatar explainers, AI UGC ads, motion collages, and captioned social videos end to end with FFmpeg.",
+  "overview": [
+    "Super Video Maker is an English-language AI video production skill for marketers, creators, and product teams making avatar explainers, paid-social UGC ads, motion collage shorts, SaaS launch videos, or repurposed podcast clips. It coordinates scripts, avatars, voiceovers, screen recordings, AI video b-roll, captions, music, and final exports in one pipeline.",
+    "Instead of firing off random video prompts, it follows a staged workflow with playbooks for plain-spoken voiceover copy, hook testing, and visual evidence. It prefers real product UI, browser proof recordings, and Whisper word-level timing over generic AI imagery, and asks you to approve planned providers and likely costs before making paid API calls.",
+    "You get finished MP4s normalized for YouTube, LinkedIn, TikTok, Reels, or X, along with job logs, caption files, character sheets, and variant matrices. Output quality and costs depend on the connected third-party services, and if voice credits run out, it can fall back to Seedance native audio or local screen-based b-roll."
+  ],
+  "capabilities": [
+    "Matches projects to built-in recipes such as avatar explainers, 9:16 UGC AI ads, motion collages, and living-canvas SaaS videos.",
+    "Generates presenter clips with HeyGen, trims duplicate renders, and discloses digital avatars directly in the script or corner badge.",
+    "Creates consistent fictional UGC creators using OpenAI image editing and Seedance 2.5 reference-to-video clips via fal.ai.",
+    "Captures agent-operated browser proof recordings and product walkthroughs instead of relying on passive page scrolling.",
+    "Syncs cuts, karaoke-style bottom captions, and picture-in-picture layouts to Whisper word-level timestamps.",
+    "Runs layout contact-sheet checks and FFmpeg audio loudness normalization before exporting final H.264 MP4 files."
+  ],
+  "useCases": [
+    "You want a 60-second LinkedIn explainer featuring your HeyGen avatar, live browser proof of an announcement, and synced captions.",
+    "You need three vertical TikTok or Reels ad variants with a consistent fictional creator, hook tests, and real app screen inserts.",
+    "You have a concept for a faceless documentary-style short and want a cutout collage animated with calm narration.",
+    "You want to turn a product launch flow into a single-canvas SaaS video with motion graphics, music, and sound effects."
+  ],
+  "howItWorks": [
+    "Matches your goal to a video recipe, collects target platform, aspect ratio, duration, and assets, and presents a production plan with cost drivers.",
+    "Writes a plain-language script, hook variants, and a shot-by-shot visual brief separating voice argument from on-screen proof.",
+    "Generates or records assets across HeyGen, OpenAI images, Seedance via fal.ai, ElevenLabs, and browser capture scripts.",
+    "Transcribes narration with OpenAI Whisper to lock every cut, b-roll swap, and karaoke caption to exact spoken words.",
+    "Composites timelines in Remotion, HyperFrames, or FFmpeg, runs layout contact-sheet and stream QC checks, and exports the final MP4s."
+  ],
+  "requirements": [
+    "Python 3 (with Pillow and fal-client), FFmpeg/ffprobe, and Node.js if using Remotion or HyperFrames.",
+    "HeyGen API key and avatar ID (HEYGEN_API_KEY, HEYGEN_AVATAR_ID) for digital presenter videos.",
+    "fal.ai API key (FALAI_API_KEY) for Seedance 2.5/2.0 video generation.",
+    "OpenAI API key (OPENAI_API_KEY) for gpt-image-2 stills, character sheets, and Whisper transcription.",
+    "ElevenLabs API key (ELEVENLABS_API_KEY) for voiceovers and music, with optional Replicate or Suno adapters."
+  ],
+  "examplePrompts": [
+    "Make a 60-second avatar explainer video about this product update with live browser proof and bottom karaoke captions.",
+    "Create three 9:16 UGC ad hook variants for our app using a fictional creator and real product screenshots.",
+    "Produce a faceless motion-collage explainer short explaining how vector search works.",
+    "Repurpose this podcast clip into a captioned vertical video with loudness normalization for YouTube Shorts."
+  ],
+  "tags": ["video production", "heygen", "ugc ads", "ffmpeg", "captions"]
+}

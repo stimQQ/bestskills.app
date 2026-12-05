@@ -1,0 +1,42 @@
+{
+  "tagline": "Interviews you about audience and style, then builds, renders, lints, and critiques editable PowerPoint decks until visually clean.",
+  "overview": [
+    "Slide Maker is a full presentation-production system for researchers, engineers, educators, and teams who need clean, editable PowerPoint (.pptx) decks. It supports any written language including English, Chinese, and bilingual formats, and works smoothly from raw papers, codebases, documents, existing templates, or even a simple topic with no source files.",
+    "Instead of guessing a layout and handing back raw slides, the skill runs a strict studio pipeline. It interviews you on audience, slide count, density, and template or brand style, pauses at content and design checkpoints, writes a Python build script using over 50 pre-built chart, diagram, and layout components, renders slide images via LibreOffice, and runs automated overlap, contrast, and accessibility checks plus an independent blind reader and critic loop.",
+    "You receive a self-contained folder containing the editable PowerPoint file, rendered slide images, the reproducible Python build script, and optional PDF or web-viewer exports. Note that rendering and visual review depend on local tools like LibreOffice and an SVG (vector image) converter, and it remembers style preferences only when you confirm them."
+  ],
+  "capabilities": [
+    "Interviews you on audience, delivery mode, slide count, density, and brand or template path before writing a slide.",
+    "Extracts colors and logos from brand files or matches an existing PowerPoint template without overwriting source data.",
+    "Builds editable native charts, comparison grids, timelines, isometric stacks, and math equations via a Python component library.",
+    "Renders slides to PNG images with LibreOffice and checks for text overflow, overlaps, low contrast, and CJK font traps.",
+    "Runs an independent blind read-back and critic review loop to verify hierarchy and visual clarity before delivery.",
+    "Supports standard 16:9 decks as well as 4:3, portrait social formats, Xiaohongshu cards, and A4 or poster layouts."
+  ],
+  "useCases": [
+    "You have a research paper or technical repository and need a 12-slide conference or lab presentation with real figures.",
+    "Your current PowerPoint deck feels overcrowded and you want an automated diagnosis followed by a cleaner redesign.",
+    "You need a client or executive deck matched to your company logo and brand colors, delivered as an editable file.",
+    "You want to turn a written report into a standalone read-ahead briefing with speaker notes or high-density data charts."
+  ],
+  "howItWorks": [
+    "Runs an environment preflight check, interviews you on goals, length, language, and template choice, and records your requirements.",
+    "Reads your source material and presents a content plan table for approval, followed by a visual design plan and direction preview.",
+    "Prototypes key anchor slides first, then generates the complete deck with a single Python build script using python-pptx.",
+    "Renders slide images through LibreOffice, runs automated layout and accessibility checks, and conducts blind read-back and critic reviews.",
+    "Saves the final PowerPoint deck, rendered images, and build script to your Downloads folder and exports optional PDF handouts."
+  ],
+  "requirements": [
+    "Python 3 with python-pptx, PyMuPDF, Pillow, matplotlib, and numpy (the skill's check script attempts to install missing packages automatically)",
+    "LibreOffice installed on your computer so the skill can render slides to images and PDFs for visual checking",
+    "An SVG (vector image) converter such as librsvg, cairosvg, or headless Chrome/Edge for rendering open-licensed icons",
+    "Optional: an AI image-generation tool for custom visual themes, or Node.js 22+ with Chrome to extract colors from a website"
+  ],
+  "examplePrompts": [
+    "Build a 12-slide presentation from this research paper for a lab meeting.",
+    "Redesign my existing PowerPoint deck so it is less crowded and visually consistent.",
+    "Create a 10-slide product overview matching our brand colors and logo.",
+    "Turn these engineering notes into a bilingual English and Chinese presentation."
+  ],
+  "tags": ["powerpoint", "presentations", "slides", "data visualization", "design"]
+}

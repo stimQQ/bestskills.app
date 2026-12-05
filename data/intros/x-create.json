@@ -1,0 +1,42 @@
+{
+  "tagline": "Drafts tweets, threads, and replies on X with a persona setup, A/B variants, and a de-AI rewrite pass.",
+  "overview": [
+    "Built for creators, founders, and commentators publishing on X (formerly Twitter), this writing workflow turns rough topics or news into short tweets (280 characters or less), 3-to-10-post threads, or trending replies. First-time users complete a short Chinese onboarding check to store their niche, audience language (Chinese, English, or bilingual), and tone profile.",
+    "Rather than spitting out generic social copy, it routes your goal into five distinct formats—high-value tutorials, sharp opinions, trending commentary, personal story insights, or technical breakdowns—and generates two contrasting drafts (Variant A with a punchier hook, Variant B with stronger structure and evidence). Every draft goes through a mandatory humanize pass that strips chatbot filler, vague authority claims, and repetitive formatting before self-scoring and rewriting weak drafts.",
+    "You receive both scored drafts, a recommended winner, suggested posting times and image ideas, plus structured JSON blocks for downstream publishing tools or local feedback logging. It handles copywriting and self-review only—actual posting to X is left to a separate publishing step—and relies on your initial profile setup to match your voice."
+  ],
+  "capabilities": [
+    "Stores your account niche, target audience language, and voice in a reusable profile",
+    "Routes topics across five post styles and three formats: short tweet, thread, or reply",
+    "Produces two contrasting A/B variants tailored to your saved examples or built-in patterns",
+    "Applies a mandatory humanize pass to strip robotic phrasing and rigid templates",
+    "Self-scores both drafts on a 10-point rubric and triggers a rewrite if scores fall short",
+    "Outputs structured JSON blocks and optional local state logging for liked or rejected topics"
+  ],
+  "useCases": [
+    "You want to turn technical release notes into a clear five-part X thread that sounds like you wrote it.",
+    "You spotted breaking industry news and need two quick-reaction reply options with different angles.",
+    "You are tired of AI-sounding social posts and want drafts automatically scrubbed of buzzwords and filler."
+  ],
+  "howItWorks": [
+    "Checks your saved user profile (asking three quick onboarding questions about niche, audience, and tone on your first run).",
+    "Identifies your intent and selects one of five post styles and formats, loading any custom templates you added or default post patterns.",
+    "Drafts two distinct options (Variant A and Variant B), runs the humanize pass to strip robotic phrasing and enforce tweet character limits, and scores each draft.",
+    "Rewrites once if both score under 7 out of 10, then presents both drafts, the selected pick, posting advice, and optional topic-feedback commands."
+  ],
+  "requirements": [
+    "Python 3 only if you use the optional local feedback-tracking script to log liked or rejected topics"
+  ],
+  "examplePrompts": [
+    "Write a 5-tweet X thread breaking down this new AI model release in a sharp technical voice.",
+    "Draft two short-tweet A/B variants sharing an actionable productivity tip for founders.",
+    "Create a thoughtful reply to this trending X post without sounding like a bot."
+  ],
+  "tags": [
+    "x-twitter",
+    "social-media",
+    "copywriting",
+    "threads",
+    "content-creation"
+  ]
+}

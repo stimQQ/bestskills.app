@@ -1,0 +1,40 @@
+{
+  "tagline": "Synthesizes scattered notes, emails, and task exports into a single-page weekly status report with clear blockers.",
+  "overview": [
+    "Weekly Status Report helps individual contributors, team leads, and managers pull together a week's worth of fragmented updates—emails, meeting notes, chat snippets, task-tracker exports, and prior status updates—into a crisp weekly summary. It saves hours of Friday afternoon formatting while keeping your reporting strictly factual, verifiable, and easy for busy stakeholders to scan.",
+    "Unlike a generic summary prompt, it checks your reporting period, role, and target audience first, then applies strict accuracy rules. Routine work is never inflated into a highlight without evidence of real impact, no metric appears unless it was in your source notes verbatim, and any omitted items are listed back to you so nothing disappears silently.",
+    "The result is a structured under-one-page report covering Highlights, Progress by workstream, a severity-rated Blockers & Risks table, and Next Week priorities. On request, it can also reframe the exact same facts into a three-bullet executive brief, a client-friendly update, or a detailed team version, while leaving final review and delivery entirely up to you."
+  ],
+  "capabilities": [
+    "Combines raw notes, forwarded emails, task exports, and prior reports into one update.",
+    "Separates evidence-backed Highlights from ongoing workstream Progress.",
+    "Builds a Blockers & Risks table with High, Medium, or Low severity and unblock actions.",
+    "Tracks carryover items from last week and flags metrics missing from your raw inputs.",
+    "Generates skip-level executive, client-toned, or team-detail variants from the same facts."
+  ],
+  "useCases": [
+    "You have a messy dump of Jira exports, Slack messages, and meeting notes and need a manager-ready weekly update in five minutes.",
+    "You want to turn your internal engineering status report into a client-safe weekly summary without adding unverified claims.",
+    "You had a quiet week with fewer than five updates and want a concise short-form check-in instead of a padded report."
+  ],
+  "howItWorks": [
+    "Collects your raw weekly materials along with last week's report if available, and asks for your role, period, audience, and template.",
+    "Classifies every input line into Highlights, Progress, Blockers & Risks, or Next Week priorities while keeping exact metrics verbatim.",
+    "Formats a single-page report and verifies that every claim traces back to your notes, listing any dropped items or carryover tasks.",
+    "Produces alternate framing for executives, clients, or teammates on request, leaving final review and sending to you."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Write my weekly status report for my engineering manager from these pasted notes and task exports.",
+    "Turn this raw dump of emails and meeting notes into a client-facing weekly update for Oct 12-16.",
+    "Summarize my week for leadership using last week's report to flag what carried over.",
+    "Create a three-bullet skip-level version of this weekly report without losing the high-severity blockers."
+  ],
+  "tags": [
+    "status-report",
+    "weekly-update",
+    "reporting",
+    "productivity",
+    "office"
+  ]
+}

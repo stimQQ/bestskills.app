@@ -1,0 +1,44 @@
+{
+  "tagline": "Builds single-file HTML motion graphics, promos, and explainers that move like cinema in a browser rather than fading like slides.",
+  "overview": [
+    "A motion-design rulebook and starter kit for creators, marketers, and developers who want promotional videos, kinetic typography, channel intros, or explainers rendered in a web browser. Its instructions are written in Indonesian, while the animations you build can use any language. Instead of producing a slide deck where titles and photos simply fade in and out, it enforces continuous camera movement, shared visual worlds, and deterministic timelines so every frame ties directly to timeline progress.",
+    "Before writing code, the agent must submit a style brief covering palette, expressive display fonts, background motion, and concept structure chosen from 19 non-template opener patterns or six explainer styles. It bans overused layouts like three side-by-side feature cards, checks code structurally for slide-like sections, and verifies key timestamps visually using automated screenshots or a built-in scrub bar. It can also build cartoon explainers directly inside Adobe After Effects via the Higgsfield MCP bridge.",
+    "By default, you receive a single self-contained HTML file that autoplays and loops on double-click without needing a local server. Optional Python and Node.js tools add a local dev server, contact-sheet frame snapshots, a browser-based voice-over pause detector, and frame-by-frame MP4 video export via FFmpeg. Internet access is needed at playback time for CDN-hosted animation libraries and web fonts."
+  ],
+  "capabilities": [
+    "Produces product promos, openers, bumpers, kinetic typography, and six explainer styles as one HTML file.",
+    "Enforces anti-slideshow rules and a custom brand style brief before generating animation code.",
+    "Drives every visual effect deterministically from timeline time so frame exports stay consistent.",
+    "Verifies layout and timing at key timestamps using contact-sheet snapshots or a scrub panel.",
+    "Synchronizes voice-over pauses using FFmpeg or an included browser-based Web Audio tool.",
+    "Exports frame-by-frame 60 fps PNG sequences into MP4 video when requested.",
+    "Builds rigged cartoon explainers directly inside Adobe After Effects through a Higgsfield MCP bridge."
+  ],
+  "useCases": [
+    "You are launching a SaaS product and want a 30-second animated promo video with live UI demos instead of static slides.",
+    "You need an illustrated 16:9 or 9:16 explainer video synchronized to a voice-over script.",
+    "You asked an AI for web motion graphics before and got a boring fade-in presentation you want rebuilt properly.",
+    "You want a looping 5-second channel intro or logo sting you can open locally or record as an MP4."
+  ],
+  "howItWorks": [
+    "Identifies the video format, gathers ratio, duration, and audio preferences, and drafts a brand-specific style brief.",
+    "Proposes three concept structures and a scene-by-scene timing rundown for your approval before coding.",
+    "Adapts one of the included opener or explainer starter templates with your brand colors, fonts, and camera rig.",
+    "Captures key frames at scene transitions using Puppeteer or manual scrubbing to fix clipping and pacing.",
+    "Packages everything into one autoplay HTML file and optionally renders a 60 fps MP4 with FFmpeg."
+  ],
+  "requirements": [
+    "A modern web browser with internet access to load GSAP, Three.js, and fonts from CDNs",
+    "Optional: Node.js and Puppeteer for automated frame snapshots and 60 fps PNG rendering",
+    "Optional: FFmpeg for detecting voice-over pauses and combining rendered frames into MP4 video",
+    "Optional: Python for running the no-cache local development server and After Effects helper scripts",
+    "Optional: Adobe After Effects with the Higgsfield MCP bridge for direct After Effects cartoon builds"
+  ],
+  "examplePrompts": [
+    "Create a 30-second product launch opener for my invoicing app using a bright editorial look.",
+    "Build a 9:16 kinetic typography promo video for an upcoming music festival.",
+    "Turn this 60-second voice-over script about how DNS works into a cartoon collage explainer.",
+    "Fix this animated landing video so it moves like a real camera instead of PowerPoint slides."
+  ],
+  "tags": ["motion graphics", "explainer", "html5", "gsap", "video"]
+}

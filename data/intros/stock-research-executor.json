@@ -1,0 +1,47 @@
+{
+  "tagline": "Runs an eight-stage investment due diligence workflow using parallel research agents to produce a cited multi-file stock report.",
+  "overview": [
+    "Stock Research Executor is a structured equity due diligence workflow designed for investors, analysts, and students studying publicly traded companies across mainland China A-shares, Hong Kong stocks, and US markets. Written with bilingual English and Chinese guidance, it turns a structured research brief into an organized dossier rather than a single high-level summary.",
+    "Instead of answering with an off-the-cuff stock overview, the agent follows an eight-phase framework covering business basics, industry cycles, segment economics, financial quality, corporate governance, bull-versus-bear market debates, valuation with moat scoring, and final synthesis. For the first seven phases, it launches multiple parallel subagents to search filings and news, cross-checks operating cash flow against net income, compares peers, and rates every source on an A-to-E reliability scale.",
+    "The output is a full folder of Markdown documents, including an executive summary with a green, yellow, or red signal rating, seven phase reports, financial and valuation tables, a risk-monitoring checklist, and a bibliography. It does not offer personalized financial advice or price targets, and thorough coverage depends on live web search tools and companion modules from the same repository for refining prompts and checking citations."
+  ],
+  "capabilities": [
+    "Breaks company due diligence into eight phases from business model to valuation and risk monitoring.",
+    "Deploys multiple parallel research agents to investigate products, competitors, financials, and governance simultaneously.",
+    "Cross-checks profit against operating cash flow over three to five years to spot earnings anomalies.",
+    "Evaluates competitive moat strength on a zero-to-five scale alongside relative and reverse DCF valuation.",
+    "Rates every cited filing, report, and article on an A-to-E source quality scale.",
+    "Builds balanced bull and bear cases with explicit triggers and a forward monitoring checklist.",
+    "Saves a standardized folder of executive summaries, phase reports, financial tables, and bibliographies."
+  ],
+  "useCases": [
+    "You want a thorough fundamental breakdown of an A-share, Hong Kong, or US company before deciding whether to study it further.",
+    "You need an organized comparison of a company's profit margins, cash flow quality, and valuation multiples against its industry peers.",
+    "You have an investment thesis and want an independent bear-case stress test with specific data points to watch over coming quarters.",
+    "You are preparing an investment memo and need every factual claim tied to annual reports or reputable filings."
+  ],
+  "howItWorks": [
+    "The agent checks your research brief for the ticker, market, investment style, holding period, and priority focus areas.",
+    "It drafts an execution plan listing which phases get deep coverage and waits for your go-ahead unless running unattended.",
+    "Across phases one through seven, it launches parallel search agents using web search and page-reading tools to gather filings and peer data.",
+    "It compiles each phase into a structured report, reconciles contradictions, and runs cash-flow, peer, and bear-case cross-checks.",
+    "It writes the final executive summary, supporting data folders, and bibliography, then runs citation checks to flag unsupported claims."
+  ],
+  "requirements": [
+    "An AI agent environment with web search, web page fetching, file read/write tools, and parallel subagent execution.",
+    "Companion modules from the same repository if you want automated prompt refinement and post-report citation validation."
+  ],
+  "examplePrompts": [
+    "Run a full eight-phase fundamental due diligence report on Kweichow Moutai (600519) for a long-term value investor.",
+    "Investigate Apple (AAPL) with deep focus on financial quality, governance, and valuation moat, and save the full report folder.",
+    "Analyze Tencent (0700.HK) for a medium-term growth perspective, including bull and bear cases and a peer valuation comparison.",
+    "Execute an investment research dossier on NVIDIA covering industry cycle, cash flow quality, and key downside risks."
+  ],
+  "tags": [
+    "stock research",
+    "due diligence",
+    "investing",
+    "financial analysis",
+    "equity"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "tagline": "Logs Chinese civil service exam practice, organizes mistake screenshots, runs spaced review quizzes, and exports Excel workbooks.",
+  "overview": [
+    "Built in Chinese for candidates preparing for China's national, provincial, and public-institution civil service exams (Guokao, Shengkao, and Shiyedanwei), this skill acts as a structured study tracker across Xingce and Shenlun subjects. You can report daily drill results in plain Chinese, paste tricky questions, or send screenshots of missed problems.",
+    "Every log, correction, and question goes through a local Node.js command-line tool that stores structured JSON files on your machine rather than letting the AI edit data loosely. The agent reads uploaded screenshots directly with its vision ability, extracts question text and diagrams, tags mistakes into four root causes (knowledge gap, carelessness, time shortage, or concept confusion), and distinguishes casual study chat from real practice records.",
+    "Over time, it tracks study streaks, estimates module accuracy, runs spaced-repetition review prompts where you reply whether you remember a problem, and exports a two-sheet Excel workbook containing your daily logs and wrong questions with embedded screenshots. Optional scripts also sync new mistakes to Feishu Docs or trigger scheduled evening summaries."
+  ],
+  "capabilities": [
+    "Parses natural Chinese check-ins for Xingce modules and Shenlun completion, including multi-set days and corrections.",
+    "Extracts wrong questions from screenshots or pasted text and classifies mistakes into four root-cause categories.",
+    "Tracks study streaks, total study days, and estimated accuracy by module to spot weak areas.",
+    "Runs spaced review quizzes from pending wrong questions and updates mastery status from simple replies.",
+    "Exports filtered Excel spreadsheets with daily records and a wrong-question sheet containing embedded images.",
+    "Optionally syncs unarchived wrong questions and screenshots to a configured Feishu or Lark cloud document."
+  ],
+  "useCases": [
+    "You finish a timed reasoning drill and message the agent how many questions you missed to log today's practice.",
+    "You snap screenshots of three confusing data-analysis questions and want them tagged by mistake type for later review.",
+    "Before exam month, you want to see which Xingce module has the lowest accuracy and review only unmastered items.",
+    "You want to export the past two weeks of pending wrong questions into an Excel workbook with pictures included."
+  ],
+  "howItWorks": [
+    "Receives your Chinese practice update, question screenshot, pasted problem text, or review reply.",
+    "Ignores casual chat about study tips, or calls the local Node.js CLI to log module scores and corrections into local JSON files.",
+    "For screenshots, uses the AI agent's vision capability to extract question text, visual descriptions, and mistake causes before saving.",
+    "Queries local statistics or schedules review prompts, updating each question's status when you confirm whether you remember it.",
+    "Runs a Python helper when exporting to Excel with embedded screenshots, or pushes unsynced items to Feishu Docs on request."
+  ],
+  "requirements": [
+    "Node.js 18 or higher to run the local tracking CLI scripts",
+    "Python 3 with openpyxl and Pillow installed to export Excel workbooks with embedded question screenshots",
+    "A vision-capable AI agent if you plan to send question screenshots instead of pasted text",
+    "Optional: a Feishu or Lark custom app (app ID, app secret, and authorized document URL) if using cloud document sync"
+  ],
+  "examplePrompts": [
+    "Log today's practice: I missed 8 logic reasoning questions and finished my Shenlun essay.",
+    "Archive this screenshot of a quantitative question—I got it wrong because I ran out of time.",
+    "Check my recent stats and tell me which exam module is currently my weakest.",
+    "Export my unmastered data-analysis wrong questions from the last 14 days to an Excel file."
+  ],
+  "tags": [
+    "study tracker",
+    "civil service exam",
+    "chinese",
+    "wrong questions",
+    "excel export"
+  ]
+}

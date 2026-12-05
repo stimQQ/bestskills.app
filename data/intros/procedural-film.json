@@ -1,0 +1,49 @@
+{
+  "tagline": "Turn any topic into a beat-synced 30-second animated short film or browser retro platformer game using pure JavaScript.",
+  "overview": [
+    "Built for creators, educators, storytellers, and indie makers who want stylized short animated films or playable retro games without relying on video-editing suites. You pick a topic and choose one of three film modes: hand-inked drawn explainers with zero external assets, square photo-doodle stories that animate drawings over real photographs, or 60-frames-per-second pixel art on a classic NES palette—plus a full track for browser platformer games.",
+    "Instead of generating unpredictable AI video clips, the pipeline builds a web project where every line, sprite, motion curve, and audio sample is computed in browser JavaScript on a strict musical beat grid. It walks through research, an art bible, a storyboard, scene modules, synthesized music, and frame-by-frame visual critic checks.",
+    "Automated Node.js quality gates verify deterministic rendering, mobile safe areas, frame cost, and audio headroom before final export. You end up with a self-contained interactive HTML player, high-definition and phone-ready MP4 videos, and a shot-by-shot caption guide, though photo-doodle mode requires you to source, clear, and license your own photographs."
+  ],
+  "capabilities": [
+    "Create vertical 30-second hand-drawn explainer films alternating paper and blueprint visual styles.",
+    "Build square photo-doodle stories by removing photo backgrounds and animating ink or chalk doodles.",
+    "Produce 60 fps NES-style pixel-art films with chiptune music and an optional old-TV CRT filter.",
+    "Build a playable side-scrolling retro browser platformer game with custom sprites, levels, and chip audio.",
+    "Compose synthesized scores and sound effects locked precisely to scene cuts on a beat grid.",
+    "Export a standalone interactive HTML player alongside master and phone-sized MP4 videos."
+  ],
+  "useCases": [
+    "You want a 30-second vertical animated explainer about a real-world process, such as how a coffee maker or butterfly life cycle works.",
+    "You have a few licensed photographs of everyday objects and want an animated story where hand-drawn doodles turn each object into a stage.",
+    "You want a nostalgic pixel-art short film or a playable NES-style platformer game to share on the web.",
+    "You need code-driven animations where you can tweak exact timing, colors, and captions deterministically."
+  ],
+  "howItWorks": [
+    "Confirms your subject, length, and mode—drawn, photo-doodle, retro film, or retro game—and copies the starter engine into a new project folder.",
+    "Researches subject details, writes an art bible and beat-synced storyboard, and prepares sprite sheets or local photo cutouts when needed.",
+    "Renders a rough stub film first to prove the timeline, then builds individual scenes and composes synthesized music aligned to every cut.",
+    "Snaps contact sheets of sample frames and runs automated Node.js gates to verify determinism, safe margins, and audio levels.",
+    "Encodes master and phone MP4 videos with FFmpeg and bundles a self-contained HTML player with a shot-by-shot caption guide."
+  ],
+  "requirements": [
+    "Node.js and npm to run the build tools, quality gates, and Playwright renderer",
+    "Chromium installed via Playwright for headless frame rendering",
+    "FFmpeg installed on your system path to encode MP4 videos and normalize loudness",
+    "Python 3.12 with rembg and Pillow (plus a ~180 MB model download) if using photo-doodle background removal",
+    "A signed-in Vercel CLI account only if you ask to deploy a retro game online"
+  ],
+  "examplePrompts": [
+    "Make a 30-second vertical drawn animated film explaining how sourdough bread rises.",
+    "Create a square photo-doodle film using these licensed photos of kitchen tools.",
+    "Build a 12-second retro pixel-art film on an NES palette about a deep-sea diver.",
+    "Make a playable retro platformer browser game about a cat escaping a clockwork tower."
+  ],
+  "tags": [
+    "animation",
+    "video",
+    "javascript",
+    "pixel-art",
+    "gamedev"
+  ]
+}

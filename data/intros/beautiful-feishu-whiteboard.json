@@ -1,0 +1,40 @@
+{
+  "tagline": "Builds editable Feishu and Lark whiteboards from SVG diagrams using 35 curated colour palettes and verified layout rules.",
+  "overview": [
+    "Beautiful Feishu Whiteboard helps teams and creators turn ideas, workflows, and explainers into polished whiteboards inside Feishu or Lark (known in Chinese as 飞书) documents. Rather than exporting a flat image, it generates a real, editable whiteboard canvas inside a document using a library of 35 curated colour palette styles suited to different moods and audiences.",
+    "Instead of relying on an automatic chart generator, the agent designs the layout directly in SVG (Scalable Vector Graphics, a vector image format) using native shapes such as rectangles, circles, ellipses, connectors, and text labels. It asks what you want on the board, agrees on a visual vibe, chooses one matching palette from its catalogue, renders the graphic to check for clipped text or overlapping boxes, and refines the SVG in place until the spacing is clean.",
+    "You receive both the link to the live Feishu document and a rendered image right in chat so you can preview the result immediately, and you can switch to another palette at any time. Because boards are written straight to your workspace, you must have Node.js 20 or newer, a Feishu or Lark account, and the official Lark command-line tool installed and signed in."
+  ],
+  "capabilities": [
+    "Selects from 35 curated colour palettes matched to your topic, audience, and preferred mood.",
+    "Composes custom whiteboards using native SVG rectangles, circles, connectors, and labels with no external fonts.",
+    "Inspects rendered board previews to catch and fix text overflow, tight margins, or overlapping shapes.",
+    "Writes the finished layout directly into a Feishu or Lark document as an editable whiteboard.",
+    "Delivers both the live document link and a preview image, and re-renders the board in another style on request."
+  ],
+  "useCases": [
+    "You want to explain a product architecture visually inside a Feishu doc so teammates can edit boxes afterward.",
+    "You have rough meeting notes and need a clean infographic or poster styled to match your team's brand mood.",
+    "You want to compare how a diagram looks across different colour palettes before sharing it with leadership."
+  ],
+  "howItWorks": [
+    "Checks that Node.js 20 or newer and an authenticated lark-cli session are available, stopping with setup steps if missing.",
+    "Clarifies the board's topic, audience, and desired visual vibe, or offers to pick an appropriate style for you.",
+    "Selects one matching palette from its 35-style catalogue and explains the choice in a single line.",
+    "Drafts an SVG layout using native shapes, renders it locally, inspects the image for spacing or clipping bugs, and edits it until clean.",
+    "Publishes the editable whiteboard to a Feishu doc via npx @larksuite/whiteboard-cli, verifies the live render, and shares the doc link and image."
+  ],
+  "requirements": [
+    "Node.js 20 or newer installed on your machine",
+    "A Feishu or Lark account with permission to create documents",
+    "The @larksuite/cli (lark-cli) command-line tool installed globally and authenticated",
+    "Internet access so npx can download @larksuite/whiteboard-cli automatically"
+  ],
+  "examplePrompts": [
+    "Turn this product onboarding flow into an editable Feishu whiteboard with a clean corporate look.",
+    "Create a playful infographic in Feishu explaining how our quarterly OKR review works.",
+    "Build a Lark whiteboard summarizing these architecture notes, and show me a preview image too.",
+    "Re-render that same Feishu whiteboard in a warmer editorial colour palette."
+  ],
+  "tags": ["feishu", "lark", "whiteboard", "svg", "infographics"]
+}

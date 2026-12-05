@@ -1,0 +1,38 @@
+{
+  "tagline": "Audits and minimally revises English or Chinese academic drafts to remove AI phrasing while protecting claims, citations, and tone.",
+  "overview": [
+    "Academic Humanizer is an editing, drafting, and diagnostic skill for English and Chinese scholarly writing, covering journal papers, abstracts, grant proposals, cover letters, and reviewer responses. Built for researchers who want to clean up formulaic or repetitive AI-assisted prose without turning it into casual blog copy, it routes automatically between English and Chinese rules based on the script ratio of your text.",
+    "Instead of guessing what sounds human, it enforces an eight-level priority order that puts semantic fidelity, locked spans (formulas, code, statistics, citation keys), manuscript-wide terminology consistency, and academic register ahead of local style fixes. For multi-sentence drafts, it builds internal claim and terminology ledgers plus a document-wide pattern map to spot clustered sentence openers, mechanical parallel triads, and unsupported rhetorical peaks.",
+    "You can ask it to detect defects without rewriting, revise pasted text, edit a file in place, or draft from supplied claims and data. Its authors state plainly that it does not add facts or citations, does not rewrite prose to evade detectors, and cannot guarantee how any reader or automated classifier will judge a manuscript."
+  ],
+  "capabilities": [
+    "Supports four modes: diagnosing defects without edits, minimal rewriting, editing a named file, and drafting from supplied facts.",
+    "Automatically selects English or Chinese scholarly editing rules based on the language balance of your editable prose.",
+    "Locks equations, statistical notation, code blocks, quotations, and citation keys so they remain byte-for-byte unchanged.",
+    "Tracks scientific concepts across abstracts, body text, captions, and tables to keep one canonical term per concept.",
+    "Maps repeated sentence starters, contrast scaffolds, and rhetorical patterns across sections before making minimal repairs.",
+    "Runs a final semantic gate to verify every claim maps to your source without inventing data, mechanisms, or limitations."
+  ],
+  "useCases": [
+    "Your draft introduction uses repetitive transitions and grand opening claims, and you want minimal cleanup without losing scholarly register.",
+    "A newly named method drifts between three slightly different spellings across the abstract, figures, and methods section.",
+    "You want a line-by-line audit of AI-like phrasing and unsupported claims in a manuscript before deciding what to edit yourself.",
+    "You are revising a Chinese or bilingual research paper and need technical English terms inside Chinese sentences left untouched."
+  ],
+  "howItWorks": [
+    "Reads the complete editable draft, separates process instructions from content, and routes to either the English or Chinese rule set.",
+    "Locks protected spans and builds internal ledgers mapping claims, evidence provenance, and canonical scientific terminology.",
+    "Audits local phrasing defects, false contrasts, and document-wide pattern clusters across paragraphs and sections.",
+    "Applies the smallest coherent edits, runs terminology, pattern, and semantic verification gates, and returns the clean text or diagnostic report."
+  ],
+  "requirements": [
+    "Optional: Python 3 to run the bundled text-metrics diagnostic script"
+  ],
+  "examplePrompts": [
+    "Rewrite this discussion section to remove repetitive AI phrasing while keeping every citation, number, and hedge intact.",
+    "Audit my abstract and introduction for formulaic phrasing and terminology drift, without editing the text yet.",
+    "Clean up the prose in manuscript.md in place and verify that all coined method names stay consistent.",
+    "Draft a concise reviewer response from these experiment notes and rebuttal points without adding new claims."
+  ],
+  "tags": ["academic-writing", "editing", "chinese", "research-papers", "humanizer"]
+}

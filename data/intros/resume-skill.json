@@ -1,0 +1,37 @@
+{
+  "tagline": "Builds or upgrades single-page HTML resumes from PDFs, LinkedIn profiles, or interviews across 12 print-ready templates.",
+  "overview": [
+    "Resume Skill helps job seekers turn rough career notes, outdated files, or LinkedIn profiles into clean, print-ready resumes. Its instructions are written in Chinese with bilingual Chinese and English resume support, and it enforces strict factual integrity: it never invents companies, metrics, or achievements, flagging unconfirmed numbers for you to verify.",
+    "Rather than writing unstructured text, the skill converts your background into a standardized data schema first, then renders it into any of 12 built-in HTML templates—covering applicant-tracking-system-friendly single-column, LaTeX-style engineering, sidebar, timeline, Swiss grid, executive, editorial, and photo layouts. You can enter through three paths: diagnosing and polishing an existing PDF, Word, or text resume; importing a LinkedIn profile (falling back to LinkedIn's PDF export or pasted text if a login wall blocks fetching); or answering a one-question-at-a-time interview from scratch.",
+    "Once your data is confirmed, it generates both a static single-file HTML resume and an in-browser editable HTML copy with a floating toolbar so you can tweak wording directly before saving to PDF via your browser's print dialog. Because your facts live in a structured intermediate format, switching templates later requires no re-interviewing."
+  ],
+  "capabilities": [
+    "Parses existing PDF, Word, or text resumes and flags weak bullets, formatting issues, and ATS risks.",
+    "Imports LinkedIn history via URL fetch, exported LinkedIn PDF, or pasted profile sections.",
+    "Guides you from scratch through a one-question-at-a-time career interview without fabricating numbers.",
+    "Renders your confirmed facts into 12 built-in HTML templates tailored to engineering, design, or executive roles.",
+    "Outputs both a static print-ready HTML file and a live browser-editable HTML version.",
+    "Switches between any of the 12 visual layouts instantly without re-entering your experience."
+  ],
+  "useCases": [
+    "You have an outdated PDF resume and want weak duty lists rewritten into quantified, ATS-safe bullets.",
+    "You are starting from zero and prefer answering simple interview questions instead of staring at a blank page.",
+    "You want to export one version for automated job portals and a visual editorial layout for direct referrals."
+  ],
+  "howItWorks": [
+    "Detects whether you want to polish an existing file, import a LinkedIn profile, or build a resume through conversation.",
+    "Extracts or interviews you for your contact details, target role, experience, metrics, education, and skills into a structured schema.",
+    "Lets you confirm every figure and pick one of 12 templates, defaulting to Classic ATS for online applications.",
+    "Generates both a clean HTML resume and a browser-editable HTML copy ready to save as a PDF via Print."
+  ],
+  "requirements": [
+    "A modern web browser (such as Chrome or Safari) to open the HTML resume and save it as a PDF via the print dialog"
+  ],
+  "examplePrompts": [
+    "Review my attached PDF resume, diagnose weak bullet points, and rebuild it using an ATS-friendly template.",
+    "I do not have a resume yet—interview me one question at a time to create one for a product manager role.",
+    "Turn my exported LinkedIn PDF into a clean one-page Ledger-style engineering resume.",
+    "Re-render my resume data using the Editorial template and give me the browser-editable HTML file."
+  ],
+  "tags": ["resume", "cv", "job search", "html", "templates"]
+}

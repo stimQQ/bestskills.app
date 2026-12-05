@@ -1,0 +1,44 @@
+{
+  "tagline": "Converts an academic paper PDF into a designed, visually inspected PowerPoint deck complete with cropped paper figures and speaker notes.",
+  "overview": [
+    "Built for researchers, students, and lab groups who need to turn an academic paper PDF into a presentation-ready PowerPoint deck quickly. Whether you are preparing a journal club talk, conference presentation, or group meeting summary, it manages the entire journey from extracting equations and figures to delivering an editable .pptx file.",
+    "Rather than summarizing an abstract into plain bullet slides, the skill runs a six-stage pipeline with interactive checkpoints. After asking your preferred deck length, color scheme, and visual review settings, it parses the PDF through the MinerU cloud API to get structured metadata, equations, and high-resolution page and figure crops. It then plans slide roles, positions exact figure crops in a JSON layout specification, renders the deck via Node.js and PptxGenJS, and optionally converts slides to images for multi-round visual inspection.",
+    "You receive an editable PowerPoint file tailored to your paper's figures and tables, alongside intermediate outline, layout specification, and speaker-note files for easy manual tweaking. Running the full pipeline requires a configured conda Python environment, a MinerU API token, Node.js presentation libraries, and LibreOffice plus Poppler when visual quality review is enabled."
+  ],
+  "capabilities": [
+    "Parses paper PDFs with the MinerU cloud API to extract metadata, equations, and figure crops.",
+    "Confirms preferred deck length, color scheme, and visual inspection settings before processing.",
+    "Crops exact figure and table bounding boxes directly from rendered high-resolution paper pages.",
+    "Prevents consecutive identical slide layouts and checks every quoted number against extracted paper data.",
+    "Renders editable PowerPoint files programmatically through a Node.js and PptxGenJS bridge.",
+    "Converts slides to images via LibreOffice to fix whitespace, misaligned icons, and column imbalance."
+  ],
+  "useCases": [
+    "You need to present a dense 12-page machine learning paper at tomorrow's lab meeting and want slides featuring its original figures.",
+    "You just published a research paper and want a clean conference slide deck with matching speaker notes and visual verification.",
+    "You already generated a draft deck from a PDF and want to re-run only the layout or visual polish stages with a different color theme."
+  ],
+  "howItWorks": [
+    "You supply a paper PDF path and confirm your preferred deck length, color scheme, and whether to run visual quality review.",
+    "A Python script sends the PDF to the MinerU cloud API, extracting paper text, equations, page images, and figure coordinates.",
+    "The agent plans a slide outline and builds a layout specification referencing exact cropped figures, icons, and speaker notes.",
+    "Node.js renders the PowerPoint file, and if visual review is enabled, LibreOffice exports slide images for automated content and layout fixes."
+  ],
+  "requirements": [
+    "The paper2anything conda Python environment and a MinerU cloud API token (MINERU_API_TOKEN) configured in a .env file",
+    "Node.js (20.9 or newer) with global PptxGenJS, react-icons, react, react-dom, and sharp packages",
+    "LibreOffice (soffice) and Poppler (pdftoppm) for rendering slides to images during visual quality review"
+  ],
+  "examplePrompts": [
+    "Turn this research paper PDF into a standard-length PowerPoint deck with visual review enabled.",
+    "Make a concise 10-minute lab meeting presentation from paper.pdf using a cool blue color palette.",
+    "Re-render the slides from stage 3 with a custom warm editorial color scheme."
+  ],
+  "tags": [
+    "paper-to-slides",
+    "powerpoint",
+    "academic",
+    "pdf",
+    "presentations"
+  ]
+}

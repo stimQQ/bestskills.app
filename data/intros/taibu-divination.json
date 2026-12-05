@@ -1,0 +1,37 @@
+{
+  "tagline": "Calculates authentic Chinese and Western divination charts locally with a bundled engine before delivering structured, school-specific readings.",
+  "overview": [
+    "Taibu Divination is a Chinese-language fortune-telling and chart-calculation toolkit covering major classical Chinese metaphysics systems alongside Western astrology, Rider-Waite tarot, Chinese almanac date selection, and dream interpretation. It is built for users asking in Chinese or English about birth charts, ten-year luck cycles, relationship compatibility, auspicious dates, specific decisions, or dream meanings.",
+    "What makes it reliable is that the AI never guesses heavenly stems, earthly branches, hexagrams, or planetary positions from memory. Instead, it runs a bundled local JavaScript calculation engine to generate the exact chart, then reads the corresponding school-specific method guide—such as Ziping or Mangpai BaZi, Flying Star Zi Wei Dou Shu, Liu Yao, Qi Men Dun Jia, or Rider-Waite tarot—to interpret only what appears in the output.",
+    "When your birth hour is unknown, it generates candidate charts for every two-hour window and narrows them down against past life events before running a full reading. Readings cite exact chart evidence, frame predictions conditionally rather than as absolute fate, and include grounded disclaimers for medical, legal, or major financial decisions."
+  ],
+  "capabilities": [
+    "Computes BaZi four-pillar charts, ten-year luck cycles, 30-year annual scans, compatibility matching, and birth-hour candidates.",
+    "Generates Zi Wei Dou Shu natal charts, annual horoscopes, and flying-star palace transformations.",
+    "Casts and analyzes Liu Yao, Plum Blossom Numerology, Qi Men Dun Jia, Da Liu Ren, Xiao Liu Ren, and Tai Yi charts.",
+    "Calculates Western astrology natal and transit charts, draws Rider-Waite tarot spreads, and filters auspicious Chinese almanac dates.",
+    "Interprets dreams using classical Chinese dream texts alongside modern psychological perspectives without external calculation tools."
+  ],
+  "useCases": [
+    "You know your birth date and place but forgot the exact birth hour, and want to narrow down the right two-hour window before reading your BaZi chart.",
+    "You want to pick an auspicious date next month for signing a contract or moving while avoiding clashes with your family's zodiac signs.",
+    "You have a specific career or relationship question and want a Liu Yao hexagram, Qi Men Dun Jia layout, or tarot spread calculated and explained.",
+    "You want to compare two birth charts for marriage or business partnership compatibility based on calculated pillar interactions."
+  ],
+  "howItWorks": [
+    "You share your question, birth details (solar or lunar calendar), or target date, plus any preferred divination school.",
+    "If you are asking about right now or giving a lunar date, the agent verifies the current timestamp or solar-lunar mapping using the local almanac tool.",
+    "It runs the bundled Node.js calculation script to compute the exact chart data and calls follow-up detail tools for specific palaces, lines, or luck cycles.",
+    "Following the matching tradition's method guide, it writes a structured Chinese reading grounded strictly in the tool's output."
+  ],
+  "requirements": [
+    "Node.js 18 or higher to run the bundled local calculation script (no external package installation is required)."
+  ],
+  "examplePrompts": [
+    "Calculate my BaZi birth chart and 10-year luck cycles for May 20, 1990 at 8 AM (male, solar calendar).",
+    "Find auspicious dates next month for moving house that do not clash with the Rabbit or Rooster zodiac.",
+    "Cast a Liu Yao hexagram for whether I should accept this new job offer.",
+    "Read my Zi Wei Dou Shu chart and explain this year's career palace luck."
+  ],
+  "tags": ["divination", "bazi", "astrology", "tarot", "chinese"]
+}

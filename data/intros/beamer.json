@@ -1,0 +1,46 @@
+{
+  "tagline": "Creates, compiles, audits, and polishes academic Beamer LaTeX slide decks with strict layout, math, and diagram rules.",
+  "overview": [
+    "Beamer guides researchers, lecturers, and graduate students through the full lifecycle of academic LaTeX slide decks—from reading a source paper and planning a talk to compiling PDFs, extracting paper figures, and auditing visual layout. It covers seminar talks, conference presentations, thesis defenses, and university lectures, and recognizes both English and Chinese presentation prompts, though it does not generate PowerPoint PPTX files directly.",
+    "Unlike generic LaTeX drafting, this workflow enforces strict stage gates and presentation rules. When creating a deck, the agent first reads your paper or Markdown notes, interviews you on talk duration and audience background, and seeks outline approval before writing slides. It drafts in 16:9 at 10pt for XeLaTeX, bans overlay animations in favor of clean multi-slide progression, pairs definitions with worked examples, uses a colorblind-safe palette, and computes TikZ diagram coordinates mathematically so plotted markers sit exactly on curves.",
+    "It also includes dedicated commands to compile with XeLaTeX and BibTeX, audit box overflows that Beamer hides from compiler warnings, check 13 pedagogical patterns, review slides as a critical audience member, and visually inspect rendered PDF pages. Full compilation and PDF figure extraction require a local TeX distribution with XeLaTeX."
+  ],
+  "capabilities": [
+    "Builds new Beamer decks in stages from paper analysis and audience interview through outline sign-off and batched compilation.",
+    "Enforces 16:9 layout, colorblind-safe palettes, motivation before formalism, and slide density limits.",
+    "Runs multi-pass XeLaTeX and BibTeX compilation and checks logs for overfull boxes and undefined citations.",
+    "Audits compiled PDF pages visually to catch hidden overflows inside colored blocks and cramped TikZ labels.",
+    "Reviews talks across 13 pedagogical patterns, grammar proofreading, and critical devil's-advocate questioning.",
+    "Extracts figures from existing paper PDFs and converts TikZ diagrams to scalable SVG files."
+  ],
+  "useCases": [
+    "You need a 20-minute seminar talk from a dense PDF paper and want a structured outline approved before writing LaTeX code.",
+    "Your conference slides compile cleanly, but equations spill out of colored blocks and need a layout and visual audit.",
+    "You want to pull clean figures from a paper PDF and draw mathematically accurate TikZ diagrams for your lecture.",
+    "You have a thesis defense deck ready and want a combined proofreading, pedagogical flow, and adversarial Q&A review."
+  ],
+  "howItWorks": [
+    "You specify an action such as create, compile, review, audit, pedagogy, tikz, visual-check, or extract-figures along with your source file.",
+    "For new decks, the agent analyzes your paper, interviews you about length and audience prerequisites, and waits for your approval on the slide plan.",
+    "It writes slides in small batches using the standard 16:9 XeLaTeX preamble, telegraphic bullets, reference slides, and backup appendix slides.",
+    "It compiles with XeLaTeX, inspects rendered PDF pages for visual or box overflow issues, and iterates until the quality score meets the threshold."
+  ],
+  "requirements": [
+    "A TeX distribution with XeLaTeX and BibTeX installed (such as MacTeX on macOS or TeX Live on Linux).",
+    "Poppler utilities (pdftoppm, pdfinfo), pdf2svg, or PyMuPDF if you extract figures or render slides to images for visual checks.",
+    "Optional pdf-mcp tool setup for reading large PDFs and extracting paper figures without token bloat."
+  ],
+  "examplePrompts": [
+    "Create a 20-minute seminar Beamer presentation from this paper PDF; walk me through the questions and outline first.",
+    "Audit my slides.tex and compiled PDF for box overflow, dense text, and missing motivation.",
+    "Review the TikZ diagrams in lecture3.tex to fix label overlaps and make sure plotted points lie on the curves.",
+    "Run a full excellence review on defense_slides.tex covering visual layout, pedagogy, and proofreading."
+  ],
+  "tags": [
+    "beamer",
+    "latex",
+    "academic slides",
+    "tikz",
+    "presentations"
+  ]
+}

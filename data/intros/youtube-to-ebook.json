@@ -1,0 +1,48 @@
+{
+  "tagline": "Turns latest videos from your favorite YouTube channels into magazine-style articles packaged as a readable EPUB ebook.",
+  "overview": [
+    "YouTube To Ebook is built for readers, researchers, and podcast fans who follow informative YouTube channels but prefer reading structured articles on an e-reader or phone instead of watching long videos. It guides you through setting up and running a local Python pipeline that tracks your saved channel list, skips YouTube Shorts, downloads transcripts, rewrites them into clean articles using Claude, and bundles everything into an EPUB file.",
+    "Instead of dumping messy auto-captions straight into a file, the skill incorporates practical fixes for real YouTube scraping headaches. It detects Shorts by testing redirect URLs rather than relying on duration limits, pulls chronological uploads from each channel's uploads playlist, feeds the video title and description to Claude so misspelled names and jargon get fixed, pauses two seconds between transcript fetches to avoid rate limits, and lets you customize the tone across magazine, academic summary, blog post, or technical documentation styles.",
+    "The finished EPUB includes a table of contents, clean mobile-friendly styling, and links back to the source videos, alongside an optional local web dashboard and optional Gmail delivery. Because YouTube blocks cloud servers such as GitHub Actions from downloading transcripts, recurring weekly runs are designed to run locally on your Mac via launchd instead of in the cloud."
+  ],
+  "capabilities": [
+    "Fetches the latest chronological uploads from your chosen YouTube channels while filtering out YouTube Shorts.",
+    "Extracts video transcripts with built-in delays between requests to avoid triggering YouTube rate limits.",
+    "Rewrites transcripts into magazine, academic, blog, or technical articles using video titles and descriptions to fix spelling.",
+    "Packages finished articles into a mobile-friendly EPUB ebook with a table of contents and original video links.",
+    "Provides a local web dashboard and optional Gmail delivery to send generated ebooks straight to your inbox.",
+    "Includes local macOS launchd scheduling guidance because cloud runners are blocked from fetching YouTube transcripts."
+  ],
+  "useCases": [
+    "You follow several two-hour interview and tech channels on YouTube and want a weekly EPUB digest for your Kindle.",
+    "You want to turn a creator's recent tutorials into readable reference articles complete with links back to each video.",
+    "You tried automating YouTube transcript fetching on GitHub Actions, got blocked, and want a working local pipeline."
+  ],
+  "howItWorks": [
+    "Guides you through setting up a local project folder, adding API keys to an environment file, and listing channels in channels.txt.",
+    "Queries each channel's uploads playlist via the YouTube Data API and filters out Shorts using redirect checks.",
+    "Fetches transcripts with the youtube-transcript-api library while waiting two seconds between videos.",
+    "Sends each transcript along with the video's title and description to Claude to write an article in your chosen style.",
+    "Compiles all articles into an EPUB file with ebooklib and optionally delivers it via Gmail."
+  ],
+  "requirements": [
+    "Python 3.8+ with required packages (google-api-python-client, youtube-transcript-api, anthropic, ebooklib, python-dotenv, markdown, requests)",
+    "A free YouTube Data API key from Google Cloud Console",
+    "An Anthropic API key for rewriting transcripts with Claude",
+    "A Gmail address and app password (optional, only for automatic email delivery)",
+    "macOS launchd (optional, only for scheduled local automation since cloud servers are blocked)"
+  ],
+  "examplePrompts": [
+    "Set up YouTube to ebook for me from scratch.",
+    "Help me add five tech podcast channels and generate my first EPUB digest.",
+    "Change the writing prompt so my YouTube ebook uses concise technical summaries instead of magazine articles.",
+    "Configure local macOS scheduling to build and email my YouTube ebook every Wednesday morning."
+  ],
+  "tags": [
+    "youtube",
+    "epub",
+    "ebook",
+    "transcripts",
+    "reading"
+  ]
+}

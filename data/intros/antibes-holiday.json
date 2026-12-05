@@ -1,0 +1,42 @@
+{
+  "tagline": "Draws original, relaxed black-pen illustrations, scenes, icons, and logos with natural hand-drawn stroke instability instead of stiff vector lines.",
+  "overview": [
+    "Antibes Holiday helps illustrators, designers, and founders create expressive black-pen graphics—including spot illustrations, narrative scenes, animals, objects, icons, and logo marks—that look drawn in one alert, slightly unsteady sitting. Instead of polished editorial sketches or tidy vector minimalism, it preserves natural pen movement, uneven ink pressure, missed junctions, and deliberate omission so simple drawings keep physical life.",
+    "Rather than sending a generic sketch prompt, the agent follows a structured three-pass drawing method: broad gesture sweeps, minimal shorthand for subject recognition, and physical pen details such as dry breaks, tapers, and local retracing. When you supply reference drawings, it extracts stroke behavior while blocking reuse of source subjects or layouts; without references, it applies a bundled stroke-calibration image and checks finished drafts against strict quality gates."
+  ],
+  "capabilities": [
+    "Turns concepts or reference sketches into relaxed, hand-drawn black-pen illustrations",
+    "Stages multi-actor story scenes with deliberate scale distortion and empty space",
+    "Separates line texture from source subjects so new compositions stay original",
+    "Builds two logo masters: an expressive raster sketch and a tuned production SVG",
+    "Audits full-size drafts against stroke physicality, tempo, and instability gates"
+  ],
+  "useCases": [
+    "You want editorial spot illustrations for an essay or newsletter that feel genuinely hand-inked rather than AI-polished.",
+    "You need a humorous narrative scene where posture, proportion, and blank paper tell the story without cartoon labels.",
+    "You are designing a brand mark and want to explore raw pen gestures before converting the winning mark into a clean vector logo.",
+    "You have a folder of favorite ink drawings and want new artwork with similar line energy without copying the original subjects."
+  ],
+  "howItWorks": [
+    "If you provide reference images, the agent studies their stroke tempo and density while isolating them from their subjects and compositions.",
+    "The agent defines the deliverable type, main action, scale distortion, quiet negative space, and one intentional structural imperfection.",
+    "It plans the artwork in three passes: fast gesture sweeps, minimal recognition shorthand, and physical pen details like dry terminals and local retracing.",
+    "Using your host environment's image tool and a bundled stroke-calibration image when needed, it renders the drawing and softens overly tidy contours.",
+    "Finally, it inspects the full-size result against quality gates and delivers the image or renderer-ready prompt along with format details."
+  ],
+  "requirements": [
+    "An AI agent host with a built-in raster image-generation tool if you want rendered images directly (otherwise it outputs renderer-ready prompts and checklists)"
+  ],
+  "examplePrompts": [
+    "Draw a relaxed black-pen illustration of a stray cat knocking a mug off a kitchen counter, leaving plenty of empty paper.",
+    "Use these three ink sketches only for line energy and create an original spot illustration of a cyclist riding into strong wind.",
+    "Explore a hand-drawn pen logo concept for a neighborhood bakery, then prepare a clean SVG version for small sizes."
+  ],
+  "tags": [
+    "illustration",
+    "black-pen",
+    "sketching",
+    "logos",
+    "line-art"
+  ]
+}

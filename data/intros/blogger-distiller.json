@@ -1,0 +1,41 @@
+{
+  "tagline": "Analyzes Xiaohongshu and Douyin creators using public API data to build an HTML strategy report and a reusable AI writing guide in their style.",
+  "overview": [
+    "Blogger Distiller is a Chinese-language social media research tool for studying creators on Xiaohongshu and Douyin. Whether you want to reverse-engineer a high-performing benchmark blogger or diagnose bottlenecks in your own account, it asks you to confirm the platform, analysis mode, post count (30, 50, or 80), and whether to transcribe spoken video audio before running.",
+    "The workflow splits labor between Python scripts and AI synthesis. Scripts fetch public creator profiles, post details, engagement metrics, and desensitized comments via the TikHub REST API, then compute title formulas, call-to-action patterns, save-to-like ratios, hashtag frequency, and posting cadence. If enabled, OpenAI Whisper and ffmpeg transcribe spoken video scripts so video-heavy accounts are analyzed accurately.",
+    "You receive two deliverables: a ten-module single-file HTML report covering persona, mindset, strategy, top ten viral breakdowns, and fifteen topic ideas, plus an installable creator skill folder containing cognitive frameworks, emotional pacing arcs, and language patterns. Running full analyses requires a funded TikHub account with Xiaohongshu or Douyin API permissions enabled."
+  ],
+  "capabilities": [
+    "Collects 30, 50, or 80 public posts, engagement metrics, and anonymized reader comments from Xiaohongshu or Douyin.",
+    "Analyzes eleven title patterns, six call-to-action styles, save-to-like ratios, visual emoji habits, and posting schedules.",
+    "Optionally transcribes spoken audio from creator videos using local OpenAI Whisper models and ffmpeg.",
+    "Generates a ten-section standalone HTML report dissecting persona, underlying beliefs, operational tactics, and viral hits.",
+    "Packages the creator's title formulas, opening hooks, emotional pacing, and phrasing habits into a reusable skill folder.",
+    "Supports follow-up cover visual analysis, keyword trend checks, and incremental upgrades to existing creator guides."
+  ],
+  "useCases": [
+    "You want to study how a niche Xiaohongshu creator turns everyday topics into high-save posts and reuse their structure.",
+    "Your Douyin account's growth has stalled and you want a data-backed diagnosis of your own past 50 videos.",
+    "You run a content team and need a repeatable style manual distilled from a benchmark creator's actual posts and video scripts.",
+    "You want fifteen fresh, platform-fit topic ideas derived from a competitor's top-performing content."
+  ],
+  "howItWorks": [
+    "Updates local scripts, checks Python and API readiness, and confirms your chosen platform, mode, sample size, and video transcription preference.",
+    "Fetches the creator's profile, posts, full note bodies, and comments through the TikHub REST API with automatic rate limiting and checkpoints.",
+    "Clusters topics, ranks top ten posts, extracts recurring opinion phrases, and optionally transcribes video speech with Whisper.",
+    "Writes an installable creator skill folder on disk first, followed by a self-contained HTML strategy report."
+  ],
+  "requirements": [
+    "Python 3.9 or newer (with python-docx, installed automatically by setup check)",
+    "A paid TikHub account and API token from user.tikhub.io with Xiaohongshu or Douyin endpoints enabled",
+    "Internet connection to reach api.tikhub.io",
+    "Optional: openai-whisper and ffmpeg for extracting spoken transcripts from videos under ten minutes"
+  ],
+  "examplePrompts": [
+    "Distill this Xiaohongshu creator so I can understand their content formulas and write in a similar style.",
+    "Diagnose my own Douyin account across my last 50 videos and find what is holding back engagement.",
+    "Analyze the top 30 notes from this Xiaohongshu blogger with video transcription turned on.",
+    "Review the cover visual style and keyword trends for the creator report we just generated."
+  ],
+  "tags": ["xiaohongshu", "douyin", "creator-analysis", "social-media", "chinese"]
+}

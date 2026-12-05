@@ -1,0 +1,48 @@
+{
+  "tagline": "Audits your website, researches competitors and backlinks, and turns evidence into practical 30/60/90-day SEO plans and branded reports.",
+  "overview": [
+    "BeyondSEO is a full website audit and search-improvement assistant built for business owners, marketers, and web teams. It inspects how your site performs in both traditional search engines and AI-powered answer engines, explaining technical findings, site structure, and conversion opportunities in everyday language tied directly to your business goals rather than raw jargon.",
+    "Instead of guessing from a quick prompt, it combines a local Python crawler with structured specialist workflows covering technical SEO, schema, entities, content, AI-answer readiness, competitors, backlinks, and reputation. It builds an evidence-backed profile of your business first, uses bounded page crawls (15 priority pages by default, or 1 quick / 50 deep), separates lab data from field metrics when reviewing Lighthouse or Search Console exports, and draws from a 206-source backlink and community posting library.",
+    "You receive prioritized findings, named competitor comparisons, a 30/60/90-day action plan, and optional branded HTML or PDF reports. When authorized, it can also apply website updates, run snapshot comparisons, or guide article publishing. It strictly reports crawl coverage limits and never fabricates rankings, traffic, or backlinks when a site blocks access."
+  ],
+  "capabilities": [
+    "Crawl websites via HTTP or Chromium to inspect pages, sitemaps, schema, and rendering differences.",
+    "Profile your business and verify direct competitors against matched service and customer criteria.",
+    "Evaluate AI-answer readiness, entity declarations, backlinks, and an evidence-adjusted reputation score.",
+    "Import Search Console CSVs and Lighthouse JSON reports without conflating lab and field metrics.",
+    "Export branded HTML and PDF audit reports alongside prioritized 30/60/90-day improvement plans.",
+    "Apply authorized website copy or technical updates and run snapshot comparisons over time."
+  ],
+  "useCases": [
+    "You want a complete SEO and AI-search health check of your company website before a redesign or marketing push.",
+    "You need to compare your site against five real competitors and see where their services, content, and backlinks differ.",
+    "You exported a Search Console CSV or Lighthouse report and want clear, plain-language priorities tied to business impact.",
+    "You want a structured backlink and guest-article plan using vetted community and publication targets."
+  ],
+  "howItWorks": [
+    "Checks the host environment, browser access, and local Python crawler readiness before starting.",
+    "Crawls priority pages (15 by default) and builds a verified profile of your business, offers, and customers.",
+    "Runs specialist checks across technical SEO, schema, AI-answer coverage, competitors, backlinks, and reputation.",
+    "Reconciles collected evidence into concrete findings, a 30/60/90-day plan, or a branded HTML and PDF report.",
+    "Optionally connects to Google properties, applies authorized website edits, or prepares drafts for approved publishing workflows."
+  ],
+  "requirements": [
+    "Python 3.10 or newer (3.12 recommended) and internet access to install dependencies and crawl sites",
+    "Optional local Chromium via Playwright for auditing JavaScript-rendered pages",
+    "Optional PDF renderer installed during setup if you want branded PDF report exports",
+    "Optional Google account read-only consent (or exported Search Console CSV and Lighthouse JSON files) for search performance data"
+  ],
+  "examplePrompts": [
+    "Audit our website at https://example.com and give me a 30/60/90-day SEO and AI-visibility plan.",
+    "Compare our site against our top five direct competitors and show where we are losing ground.",
+    "Review this Search Console CSV and Lighthouse JSON report and tell me what to fix first.",
+    "Build a backlink and article publishing plan from the posting library for our B2B software site."
+  ],
+  "tags": [
+    "seo",
+    "website-audit",
+    "competitors",
+    "backlinks",
+    "ai-search"
+  ]
+}

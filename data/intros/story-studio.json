@@ -1,0 +1,40 @@
+{
+  "tagline": "Produces Chinese historical and biography short-video packages from fact-checked scripts and Doubao voiceovers to JianYing drafts.",
+  "overview": [
+    "Story Studio is a Chinese-language short-video production pipeline for historical storytelling and real-life biographies, taking projects from scriptwriting through voiceover alignment, storyboard illustration, and editable JianYing (CapCut China) video drafts. Three independent switches let you run just writing, just illustration, just JianYing project assembly, or the full end-to-end production flow.",
+    "For writing, it draws on two styles distilled from over 370 high-performing Chinese short-video transcripts—historical narrative and character biography—while enforcing strict fact-checking rules so dates, quotes, and hardships are never invented for dramatic effect. When voiceover audio is needed, it either guides you through configuring Volcengine Doubao Speech synthesis or accepts your own MP3, then uses local Coli speech recognition to build exact word-level SRT timestamps.",
+    "In illustration and assembly, it keeps visual consistency across shots using three bundled art styles with reference image sets and exports vertical 9:16 JianYing drafts complete with slow pan-zoom keyframes. First-time setup scripts automatically install portable Python, Node.js, FFmpeg, Coli, and pyJianYingDraft, while image generation and Doubao voice synthesis require your own connected tools or credentials."
+  ],
+  "capabilities": [
+    "Writes fact-checked Chinese voiceover scripts in historical-narrative or character-biography styles with tested opening hooks and strict word counts.",
+    "Synthesizes voiceover MP3s via Doubao Speech or transcribes your own MP3 locally with Coli for exact SRT timing.",
+    "Generates time-aligned storyboards, image prompts, or finished visuals across three art styles backed by bundled reference libraries.",
+    "Exports editable 1080x1920 vertical JianYing drafts via pyJianYingDraft with slow pan-zoom keyframes and cut-point zoom effects.",
+    "Validates script, audio, and image alignment before export and resumes existing projects without overwriting earlier draft versions."
+  ],
+  "useCases": [
+    "You want to write a 1,500-character Chinese biography script about a historical figure with verified dates and an engaging opening hook.",
+    "You already have a finished voiceover script and want Doubao TTS audio, Coli subtitle alignment, 20 historical-realism images, and a JianYing draft.",
+    "You recorded your own MP3 narration and need time-aligned storyboards and image prompts without running paid image generation.",
+    "You already prepared images, a storyboard, and voiceover audio in a folder and only want them assembled into a vertical JianYing project."
+  ],
+  "howItWorks": [
+    "You state which stages to run (writing, illustration, JianYing draft, or all three), and on first use the bootstrapper sets up portable dependencies if needed.",
+    "When writing is enabled, the agent verifies historical facts in a timeline table, drafts the script in your chosen style, and checks word counts.",
+    "For voice-led projects lacking audio, it asks whether to configure Doubao voice synthesis or use your own MP3, then runs local Coli transcription for exact timing.",
+    "It builds time-aligned storyboards or images in your chosen art style, validates consistency with check_handoff.py, and exports a versioned JianYing draft."
+  ],
+  "requirements": [
+    "Windows or macOS (the built-in bootstrapper installs portable Python, Node.js, FFmpeg, Coli, and pyJianYingDraft into your user data folder).",
+    "JianYing (CapCut China) desktop app to preview and export final video from the generated draft.",
+    "Optional: a Volcengine Doubao Speech API key, speaker ID, and resource_id if you want the agent to generate voiceover MP3s.",
+    "Optional: an image generation tool or service if you request generated artwork instead of storyboard prompts only."
+  ],
+  "examplePrompts": [
+    "Write a 1,500-character Chinese historical-narrative script about a famous Tang dynasty event, script only.",
+    "Use this finished script to generate a Doubao voiceover MP3, Coli timing, 20 historical-realism images, and a JianYing draft.",
+    "Take my approved script and MP3 voiceover and create a 20-shot storyboard with monochrome-narrative prompts only.",
+    "Assemble the existing images, storyboard, and voiceover MP3 in this folder into a vertical JianYing draft without visible subtitles."
+  ],
+  "tags": ["short video", "jianying", "storytelling", "chinese", "voiceover"]
+}

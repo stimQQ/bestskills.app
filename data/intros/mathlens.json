@@ -1,0 +1,44 @@
+{
+  "tagline": "Turns math problems into step-by-step HTML visual guides and voice-synced Manim tutorial videos.",
+  "overview": [
+    "Built for teachers, tutors, and students creating clear math walkthroughs in Chinese, this workflow takes a math problem—typed or from a photo—and turns it into both an interactive HTML study sheet and a narrated Manim animation video. Explanations are paced gently for everyday learners rather than rushing through advanced shortcuts.",
+    "Instead of jumping straight into animation code, it enforces an eight-step production pipeline: deriving pure geometric proofs without coordinate-system shortcuts, drawing construction steps with scalable vector graphics (SVG) in HTML, writing a storyboard anchored to narration keywords, generating Microsoft Edge voiceovers with sentence timestamps, and building Manim scenes with collision-free screen zones and automatic subtitle fading.",
+    "You end up with a complete explainer HTML page, a storyboard script, synchronized WAV narration files, and a rendered 1080p MP4 video placed in your project root. It substitutes Unicode math symbols so you do not need to install LaTeX, though Python, Manim, Edge TTS internet access, and ffmpeg are required for video rendering."
+  ],
+  "capabilities": [
+    "Solves geometry and math problems step by step without coordinate shortcuts",
+    "Builds standalone HTML study pages with step-by-step SVG geometric diagrams",
+    "Generates conversational Chinese storyboards anchored to spoken keyword cues",
+    "Synthesizes Edge TTS narration audio with sentence-level sync timestamps",
+    "Assembles collision-free Manim Python scripts with synced highlights and subtitles",
+    "Validates script structure and renders finished MP4 tutorial videos locally"
+  ],
+  "useCases": [
+    "You snapped a photo of a tricky plane geometry proof and want a clear narrated video explaining each step for students.",
+    "You are preparing a math lesson and need both a printable HTML visual breakdown and a matching animated clip.",
+    "You want to publish approachable math explainer videos without manually timing Manim animations to voiceover tracks."
+  ],
+  "howItWorks": [
+    "Analyzes the math problem to establish verified facts, pure geometric reasoning, and exact coordinate geometry for drawing.",
+    "Creates an HTML file with SVG diagrams showing how the figure is built, then writes a multi-scene storyboard using narration keyword markers.",
+    "Runs Python scripts to synthesize Edge TTS audio files, record sentence start timestamps, and verify audio lengths before animation coding.",
+    "Fills in a structured Manim template with non-overlapping title, geometry, formula, and subtitle zones synced to the voiceover, checks the code, and renders the final MP4."
+  ],
+  "requirements": [
+    "Python 3 with the manim, numpy, edge-tts, mutagen, and pillow packages installed",
+    "ffmpeg and system libraries required by Manim for rendering video",
+    "Internet connection for Microsoft Edge text-to-speech audio generation"
+  ],
+  "examplePrompts": [
+    "Explain this geometry proof photo step by step and turn it into a narrated Manim video.",
+    "Create an HTML SVG visual breakdown and a Chinese explainer video for this triangle problem.",
+    "Build a voice-synced Manim lesson for average high school students covering this math problem."
+  ],
+  "tags": [
+    "math",
+    "manim",
+    "tutoring",
+    "explainer-video",
+    "education"
+  ]
+}

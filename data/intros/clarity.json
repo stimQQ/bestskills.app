@@ -1,0 +1,44 @@
+{
+  "tagline": "Drafts, rewrites, reviews, and lints reader-facing prose so it stays specific and true to you without inventing facts.",
+  "overview": [
+    "Clarity is built for writers, engineers, founders, and communicators working on essays, articles, newsletters, technical documentation, talks, or launch announcements that currently read hollow, generic, or overly synthetic. Rather than chasing AI-detector scores or injecting fake typos and slang, it improves reader-facing prose by anchoring every paragraph in real substance and clear thinking.",
+    "The skill operates in four explicit modes—co-write via interview, rewrite an existing draft, review without altering files, or run diagnostic linting scripts. Before touching a sentence, it identifies the reader, intended outcome, register, and source material, and enforces strict truth rules so citations, numbers, quotes, and attributions never silently drift.",
+    "When a draft lacks original insight, it flags the gap honestly instead of masking it with polish, inserting specific bracketed questions for facts only you know. In co-write mode, it also provides a provenance note separating your exact phrasing from model-supplied connective text, and a single self-review pass prevents over-editing from flattening your voice."
+  ],
+  "capabilities": [
+    "Switches cleanly between co-writing from an interview, rewriting drafts, critiquing without edits, and linting prose stats",
+    "Protects factual accuracy by keeping dates, numbers, quotes, links, and attributions strictly intact",
+    "Matches your voice, punctuation, and formality from writing samples without importing outside facts",
+    "Flags missing author knowledge with targeted bracketed questions instead of fabricating anecdotes",
+    "Separates personal experience from model-written connective text with a clear provenance note",
+    "Runs local Python markdown-stripping and prose-statistics scripts to spot stylistic habits in context"
+  ],
+  "useCases": [
+    "You have rough notes for a technical blog post and want an interview-led draft that preserves your exact phrasing and real examples.",
+    "You wrote a product launch email or newsletter that feels robotic and want a surgical rewrite that leaves all product claims and links untouched.",
+    "You want an honest critique of an essay draft that distinguishes material gaps from minor stylistic preferences without rewriting the file.",
+    "You want to check a long document for repetitive phrasing habits using local diagnostic scripts before final publication."
+  ],
+  "howItWorks": [
+    "Tell the assistant whether you want to co-write, rewrite, review, or lint your text, along with your draft or topic.",
+    "It maps out the piece's reader, desired outcome, register, and source facts, asking interview questions first if you are co-writing.",
+    "Using mode-specific editing and medium guides, it diagnoses substance, structure, and surface phrasing in order while preserving required headings, warnings, and voice.",
+    "For linting, it runs local Python scripts to measure sentence patterns, then delivers the edited text, review notes, or bracketed follow-up questions."
+  ],
+  "requirements": [
+    "Python 3 (only needed if you run the optional prose-linting diagnostic scripts)"
+  ],
+  "examplePrompts": [
+    "Interview me to co-write a newsletter post based on these rough bullet points without inventing any examples.",
+    "Rewrite this draft launch announcement so it sounds like my previous blog posts while keeping every stat and link exact.",
+    "Review my documentation guide for clarity and missing explanations, but do not rewrite the file.",
+    "Run the lint diagnostics on draft.md and point out any repetitive phrasing habits in context."
+  ],
+  "tags": [
+    "writing",
+    "editing",
+    "prose",
+    "review",
+    "documentation"
+  ]
+}

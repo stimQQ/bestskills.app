@@ -1,0 +1,41 @@
+{
+  "tagline": "Turns finished stories into production-ready scripts, shot lists, and digital asset inventories.",
+  "overview": [
+    "Built for Chinese screenwriters, short-drama creators, and AI video directors, this production workflow converts completed stories, short fiction, or detailed plot outlines into executable film and series materials. Unlike reading-focused pitch documents for executives, every Markdown file it creates is structured directly for live-action shooting, storyboard prep, or AI video generation.",
+    "To stop the AI from drifting off-plot or inventing melodrama, it enforces a checkpointed pipeline where you approve each stage before the next begins. It first recommends a screen format, locks story rules and forbidden tropes inside a 13-field prompt pack, builds a scene-by-scene outline, writes the screenplay in batches, and produces a separate self-audit report ranking fatal, high-priority, and optional fixes.",
+    "Once the script is approved, it asks which shot-list density you want—key shots, scene-level shots, or shot-by-shot breakdowns—and compiles a five-part digital asset inventory with locked IDs for characters, locations, props, motifs, and wardrobe continuity. Inputs under 500 Chinese characters or bare concepts without a full story are rejected until fleshed out."
+  ],
+  "capabilities": [
+    "Recommends the best screen format—feature, short film, series, or micro-drama—before drafting",
+    "Locks core plot, must-keep lines, props, and banned clichés in a 13-field prompt pack",
+    "Builds a structured scene outline with dramatic tasks, turning points, and end-of-scene hooks",
+    "Writes standard Chinese screenplays in 3,000-to-6,000-character batches saved to Markdown files",
+    "Generates separate revision audit reports that block shot listing until fatal issues are fixed",
+    "Produces key, scene-level, or shot-by-shot breakdowns based on your chosen production detail",
+    "Compiles stable character, location, prop, motif, and wardrobe asset tables for AI continuity"
+  ],
+  "useCases": [
+    "You have a completed Chinese short story and want to adapt it into a shootable screenplay without losing its subtle ending.",
+    "You have an approved script and need a shot-by-shot breakdown for an AI video production pass.",
+    "You want locked IDs and continuity notes for every character, outfit, prop, and location before generating video clips."
+  ],
+  "howItWorks": [
+    "Checks that your story has at least 500 characters, a clear protagonist, conflict, and ending, then recommends a screen format for your approval.",
+    "Drafts a 13-field adaptation prompt pack and a scene-by-scene outline, pausing after each step for your confirmation.",
+    "Writes the standard screenplay in batches to Markdown files and outputs a separate self-audit report flagging any plot drift or exposition-heavy dialogue.",
+    "After you approve the script, asks which shot-list density you want, generates the shot table, and builds a five-category digital asset inventory."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Adapt this 4,000-character Chinese short story into a standard screenplay, stopping at each stage for review.",
+    "Generate a scene-by-scene outline and 13-field adaptation prompt pack for my finished drama story.",
+    "Turn this approved script into a shot-by-shot breakdown and a digital asset inventory for AI video generation."
+  ],
+  "tags": [
+    "screenwriting",
+    "storyboard",
+    "short-drama",
+    "ai-video",
+    "chinese"
+  ]
+}

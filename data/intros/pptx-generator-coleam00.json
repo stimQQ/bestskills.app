@@ -1,0 +1,45 @@
+{
+  "tagline": "Builds branded 16:9 PowerPoint decks and square LinkedIn PDF carousels from reusable Python slide layouts.",
+  "overview": [
+    "A branded presentation and social-carousel builder for founders, marketers, consultants, and teams who want consistent, visually varied slide decks instead of plain bullet-point slides. It creates 16:9 PowerPoint files compatible with PowerPoint, Google Slides, and Keynote, edits existing PPTX presentations, builds 1:1 square LinkedIn PDF carousels, and lets you create or refine reusable Python layout templates.",
+    "Before generating slides, the workflow checks your configured brand folders for exact hex colors, fonts, logos, and tone-of-voice guides, or helps you set one up. It requires reading every layout definition in its cookbook library first so it can pick cards, stats, two-column comparisons, hero diagrams, quotes, and charts—keeping plain bullet slides below 25 percent and never repeating the same layout more than twice in a row.",
+    "To avoid output errors and formatting drift, it builds presentations in batches of at most five slides via uv and python-pptx, checks spacing and dark-background fills, and merges batches into one final file. For LinkedIn carousels, it generates 7.5-inch square slides and exports them to PDF using LibreOffice, and expects you to visually inspect the finished slides."
+  ],
+  "capabilities": [
+    "Generates on-brand 16:9 PowerPoint presentations and modifies existing PPTX files using configured colors and fonts.",
+    "Creates 1:1 square LinkedIn carousels following hook-body-CTA rules and exports them to PDF.",
+    "Enforces visual layout variety by prioritizing cards, stats, columns, charts, and quotes over bullet lists.",
+    "Generates decks in 5-slide batches, validates layout and background fills, and merges parts cleanly.",
+    "Guides brand setup with color, typography, logo, output, and tone-of-voice configuration files.",
+    "Supports creating, editing, and previewing reusable Python layout templates in the cookbook library."
+  ],
+  "useCases": [
+    "You have a brand style guide and need a 20-slide keynote or client deck that uses cards, charts, and stats instead of repetitive bullet points.",
+    "You want to turn a technical post into an 8-page square LinkedIn PDF carousel with short mobile-friendly copy and a clear call to action.",
+    "You already have a PowerPoint deck and want to update slides or add new sections while keeping existing dimensions and styling.",
+    "You want to add a new custom comparison or chart layout to your team's reusable slide template cookbook."
+  ],
+  "howItWorks": [
+    "The agent checks for configured brand profiles (colors, fonts, logos, and voice notes) and walks you through creating one if none exist.",
+    "It reads the metadata and constraints of every Python layout in the cookbook library, then presents a slide-by-slide plan checking for title uniqueness and layout variety.",
+    "Using uv and python-pptx, it generates slides in batches of up to five at a time, explicitly setting slide backgrounds and applying brand colors and typography.",
+    "After checking each batch for overflow, duplicates, or spacing issues, it combines all parts into one final PPTX file and removes temporary files.",
+    "For LinkedIn carousels, it builds 7.5-inch square slides and converts the PPTX to a swipeable PDF with LibreOffice."
+  ],
+  "requirements": [
+    "uv (Python package and script runner) with Python 3.11 or higher to run python-pptx 1.0.2",
+    "LibreOffice (soffice) installed locally when exporting LinkedIn carousels from PPTX to PDF",
+    "PowerPoint, Google Slides, Keynote, or LibreOffice to inspect and present the generated files"
+  ],
+  "examplePrompts": [
+    "Create a 12-slide presentation for our brand explaining our quarterly AI roadmap.",
+    "Build a 7-slide square LinkedIn carousel PDF about five lessons from shipping production agents.",
+    "Add a new three-metric comparison layout to the slide cookbook and preview it."
+  ],
+  "tags": [
+    "presentations",
+    "pptx",
+    "linkedin-carousel",
+    "slides"
+  ]
+}

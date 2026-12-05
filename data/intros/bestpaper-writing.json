@@ -1,0 +1,44 @@
+{
+  "tagline": "Drafts or rewrites ML and computer vision paper abstracts, introductions, methods, experiments, and figures using patterns from 60 award papers.",
+  "overview": [
+    "Bestpaper Writing helps machine learning and computer vision researchers turn raw project notes or a rough draft into a clear, persuasive paper targeting top conferences like CVPR, ICCV, and NeurIPS. It covers the title, abstract, introduction, method, experiments, and figure plans for full research manuscripts, workshop submissions, and early drafts alike.",
+    "Rather than rewriting sentences generically, it follows structural rules distilled from 55 annotated award papers published between 2021 and 2025. It guides the agent to build a claim map first, establish a concrete research tension, name the closest prior work with a checkable difference, and match claims strictly to your evidence.",
+    "It can output standalone Markdown or write directly into a LaTeX template such as a CVPR author kit, and includes a Chinese offline intake form for gathering project details. It never invents numbers, baselines, or citations, leaving placeholders wherever details are missing, and it excludes related-work surveys, rebuttals, and simple proofreading."
+  ],
+  "capabilities": [
+    "Drafts or revises paper titles, abstracts, introductions, method sections, and experiment sections.",
+    "Extracts a claim map and evidence map so every claim matches supported results without fabricated numbers.",
+    "Looks up sentence and paragraph exemplars from 55 annotated CVPR, ICCV, and NeurIPS award papers.",
+    "Plans figures and draws TikZ mechanism schematics and styled plots, leaving result grids as placeholders.",
+    "Checks prose against award-paper style metrics, flagging dashes, filler openers, and weak trailing clauses.",
+    "Exports directly into Markdown or an existing LaTeX project alongside a structured author report."
+  ],
+  "useCases": [
+    "You have experiment numbers and rough notes for a computer vision method and need a sharp abstract and introduction before a conference deadline.",
+    "Your current draft reads flat or defensive, and you want sentence-by-sentence revisions modeled on top-conference award papers.",
+    "You want a complete figure plan and vector schematic diagrams for Figure 1 and your method overview in LaTeX."
+  ],
+  "howItWorks": [
+    "You share a project description, an exported JSON file from the included Chinese intake form, or an existing abstract and introduction.",
+    "The agent maps your gap, key insight, closest competing work, and headline numbers, asking once for any missing required facts.",
+    "It selects a paper route, builds a claim-to-evidence skeleton, and pulls matching paragraph exemplars using bundled Python scripts.",
+    "It drafts the text and any TikZ or Matplotlib figures into Markdown or your LaTeX template, marking missing details with TODO placeholders.",
+    "It runs automated Python style and figure checks, fixes errors, and delivers the paper files plus an author report summarizing changes and limitations notes."
+  ],
+  "requirements": [
+    "Python 3 to run the included intake, exemplar lookup, style checker, and figure checker scripts",
+    "A LaTeX distribution such as TeX Live or Overleaf if compiling the generated LaTeX project and TikZ figures"
+  ],
+  "examplePrompts": [
+    "Here is our abstract and introduction for a CVPR submission; rewrite them in award-paper style without adding any new numbers.",
+    "Draft a title, abstract, introduction, and Figure 1 schematic plan from these notes on our 3D reconstruction method.",
+    "Write the method and experiments sections into our CVPR LaTeX template and check the prose with the style metrics script."
+  ],
+  "tags": [
+    "academic-writing",
+    "research-papers",
+    "latex",
+    "machine-learning",
+    "computer-vision"
+  ]
+}

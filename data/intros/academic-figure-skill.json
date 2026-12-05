@@ -1,0 +1,45 @@
+{
+  "tagline": "Builds publication-ready multi-panel scientific figures in Python or R sized to journal print widths, complete with vector PDFs and QA reports.",
+  "overview": [
+    "Academic Figure Skill helps researchers and graduate students turn experimental or computational data into publication-grade figures formatted for Nature, Cell, and Science family journals. Instead of defaulting to generic plotting templates, it requires a clear scientific question first and builds figures at exact journal print dimensions—89 mm for single-column and 183 mm for double-column layouts.",
+    "The skill ships with dozens of production Python and R plotting scripts covering bar comparisons, ablation charts, violin plots, clustered and 3D heatmaps, PCA, correlation matrices, AUROC curves, confusion matrices, Sankey diagrams, volcano plots, and ridge plots. When your data fits an existing script, it preserves that script's layout, typography, and restrained color palette; when no exact match exists, it extracts visual parameters from a related figure type and runs a four-pass quality check before delivery.",
+    "You receive a vector PDF master, a 300 dpi PNG preview, full reproducible code, a quality self-check report, and a mandatory statistics and reproducibility summary documenting sample sizes, tests, and data columns. It enforces strict data integrity by never downsampling rows, and intentionally refuses non-publication dashboards, pie or 3D charts, slide decks, or standalone statistical debugging."
+  ],
+  "capabilities": [
+    "Maps your scientific question and data structure to an appropriate single-panel or multi-panel figure layout plan.",
+    "Reuses bundled Python and R production scripts for heatmaps, PCA, volcano plots, violin plots, AUROC curves, and more.",
+    "Applies print-first typography, clean axes without chart clutter, and restrained, colorblind-friendly palettes.",
+    "Validates data ranges and never subsamples user datasets, stopping to ask if column mapping is ambiguous.",
+    "Runs a four-pass quality audit and delivers vector PDF masters alongside 300 dpi PNG previews.",
+    "Includes a reviewer simulation mode that critiques figures on clarity, hierarchy, color accessibility, and print legibility."
+  ],
+  "useCases": [
+    "You have RNA-seq or phenotype measurements in CSV tables and need a multi-panel figure sized for a Nature double-column layout.",
+    "You want to turn ablation benchmarks and confusion matrices into consistent, publication-grade vector PDFs.",
+    "You already drafted a manuscript figure and want a strict reviewer-style check before journal submission.",
+    "You need both reproducible plotting scripts and a complete statistics traceability table for your paper's methods section."
+  ],
+  "howItWorks": [
+    "You share your dataset and the scientific question or figure types you need (the agent pauses to ask if no question is given).",
+    "The agent proposes a panel-by-panel visualization plan with figure archetypes and waits for your confirmation.",
+    "It checks available Python and R runtimes, injects print typography and color baselines, and scans its bundled scripts for matching templates.",
+    "It runs data sanity checks, renders the panels into a composed figure, executes a four-pass quality audit, and delivers PDF, PNG, code, and statistics reports."
+  ],
+  "requirements": [
+    "Python 3.9+ with matplotlib, seaborn, numpy, pandas, and Pillow for Python-based figures and multi-panel composition.",
+    "Optional: R (with Rscript and packages such as ggplot2 or ComplexHeatmap) for R-based figures like clustered heatmaps or Mantel plots."
+  ],
+  "examplePrompts": [
+    "Create a two-panel figure from this CSV comparing treatment vs control groups and showing PCA clustering for a double-column Nature layout.",
+    "Make a publication-ready volcano plot and clustered heatmap from these differential expression results.",
+    "Review this draft figure against Nature/Cell standards and tell me what needs fixing before submission.",
+    "Turn these model ablation results into a clean bar comparison figure with vector PDF output."
+  ],
+  "tags": [
+    "scientific figures",
+    "academic",
+    "matplotlib",
+    "rstats",
+    "publication"
+  ]
+}

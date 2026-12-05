@@ -1,0 +1,48 @@
+{
+  "tagline": "Automates video editing in JianYing Pro by writing Python scripts for timelines, subtitles, voiceovers, effects, and exports.",
+  "overview": [
+    "Jianying Editor connects your AI assistant to JianYing Pro, the Chinese desktop video editor better known internationally as CapCut. Built for content creators, educators, and marketers working in Chinese or bilingual workflows, it turns plain-language editing requests into runnable Python scripts that assemble projects, import clips, add music, and render finished videos.",
+    "Rather than clicking through tracks manually, the agent follows built-in rules, asset search tools, and draft inspection commands to build timelines reliably. It looks up JianYing's built-in filters, transitions, and animations by Chinese or English name, aligns AI voiceovers with sentence-by-sentence subtitles, records screens with automatic zoom keyframes, and renders HTML animations into video clips.",
+    "Finished timelines are saved directly as JianYing Pro drafts ready for preview or automated export. Full automated MP4 and SRT subtitle export works on Windows with JianYing Pro version 5.9 or earlier; macOS users can still generate, edit, and inspect drafts locally, though automated export requires routing through a Windows machine."
+  ],
+  "capabilities": [
+    "Builds JianYing Pro multi-track video drafts from clips, images, and audio using Python scripts.",
+    "Searches JianYing's native filter, transition, and animation library by Chinese or English keywords.",
+    "Generates AI voiceovers and aligns split subtitles automatically along the video timeline.",
+    "Records your screen and applies smart zoom keyframes and highlight markers around actions.",
+    "Converts animated HTML and Canvas web graphics into timeline-ready video intro clips.",
+    "Exports finished drafts headlessly to 1080p or 4K MP4 videos and SRT subtitle files."
+  ],
+  "useCases": [
+    "You have a folder of vlog footage and want a rough cut with background music, transitions, and animated title text.",
+    "You want to turn a software README into a narrated tutorial video with screen recordings and auto-zoom callouts.",
+    "You need to batch-clone an existing JianYing template and swap in new clips and text for different clients.",
+    "You have a long spoken video and want automatic transcription, matching B-roll clips, and synced captions."
+  ],
+  "howItWorks": [
+    "The agent inspects your request and checks your local environment and existing JianYing drafts using a draft inspector script.",
+    "It searches available cloud music, local media, or JianYing's built-in effect catalog to pick matching audio and visual transitions.",
+    "It writes a Python editing script in your project folder that imports media, sets resolution, adds keyframes, and aligns voiceovers with subtitles.",
+    "It runs the script to save the JianYing Pro project draft, and optionally triggers the auto-exporter to render MP4 or SRT output."
+  ],
+  "requirements": [
+    "JianYing Pro installed locally (version 5.9 or earlier is required for automated headless export).",
+    "Python 3.8 or newer with dependencies from the skill's requirements file installed.",
+    "FFmpeg installed for screen recording and media processing tasks.",
+    "A Windows PC for automated export (macOS supports draft creation, while export requires a Windows helper).",
+    "The JY_SKILL_ROOT environment variable set if the skill folder is outside standard workspace paths."
+  ],
+  "examplePrompts": [
+    "Create a 1080p vlog draft in JianYing using my clips in assets/, add upbeat background music, and animate an opening title.",
+    "Record my screen while I demo this app, add smart zoom on clicks, and export an MP4.",
+    "Clone the hotel promo draft template and replace the video clips and captions for Client A.",
+    "Turn this README into a 60-second tutorial script with AI voiceover, synced subtitles, and a web-animated intro."
+  ],
+  "tags": [
+    "jianying",
+    "video editing",
+    "capcut",
+    "subtitles",
+    "chinese"
+  ]
+}

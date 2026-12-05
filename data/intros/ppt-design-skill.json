@@ -1,0 +1,45 @@
+{
+  "tagline": "Designs, builds, and visually inspects editable PowerPoint decks from a brief to reviewed slide images using a Python rendering engine.",
+  "overview": [
+    "Created for professionals, consultants, researchers, and educators who need polished, fully editable PowerPoint presentations rather than static slide images. It pairs a structured AI design-director workflow with the public pptx-designer Python library to plan, design, and build investor pitches, board updates, technical architecture briefings, scientific talks, and branded corporate decks.",
+    "Before writing any slide code, the skill requires an acceptance contract, domain detection, and a locked visual theme covering typography, color roles, spacing, and density. It supports three distinct modes: Build Mode for custom layouts, FreeStyle Mode for fast topic-driven drafts, and VI Build Mode for matching an existing corporate PowerPoint template. Afterward, it exports every slide to PNG images and inspects them visually for layout and readability defects.",
+    "You receive an editable PowerPoint file, the reproducible Python build script, a PDF export, and a folder of slide preview images verified against your requirements. While AI image generation is supported, it requires configuring an image provider key; otherwise, the workflow relies on native charts, diagrams, shapes, or images you supply, and template mode cannot replicate unsupported PowerPoint SmartArt or animations."
+  ],
+  "capabilities": [
+    "Locks a visual theme and acceptance contract before generating slides to keep styling consistent.",
+    "Builds custom editable layouts with native shapes, charts, tables, and diagrams in Python.",
+    "Extracts colors, fonts, and layout rules from an existing corporate PowerPoint template.",
+    "Adapts slide architecture to scientific, clinical, engineering, government, or business presentation domains.",
+    "Exports slides to PDF and PNG images to catch text overflow, clipping, and weak hierarchy.",
+    "Tracks every brief requirement as passed or needing revision before final delivery."
+  ],
+  "useCases": [
+    "You have a board update or investor pitch due and want a custom-designed, editable PowerPoint deck instead of a generic template.",
+    "Your company requires slides to match an official PowerPoint master template, and you need new pages that follow its exact colors and fonts.",
+    "You are preparing a scientific or technical presentation and want architecture diagrams and data figures rather than marketing bullet lists.",
+    "You want the AI to visually inspect rendered screenshots of its own slides and fix crowding or overlap before handing them over."
+  ],
+  "howItWorks": [
+    "You share your topic, audience, page count, and any reference materials or corporate PowerPoint templates.",
+    "The agent initializes a task folder, proposes visual directions, and locks your chosen theme and layout rules.",
+    "It generates and runs a Python script using the pptx-designer library to build an editable PowerPoint presentation.",
+    "A rendering script converts the deck to PDF and PNG images via PowerPoint or LibreOffice so the agent can inspect each slide for layout issues and revise."
+  ],
+  "requirements": [
+    "Python with the pptx-designer package (version 1.0.0b8 or newer) installed",
+    "Microsoft PowerPoint on Windows, or LibreOffice and Poppler (pdftoppm), to convert slides to PDF and PNG images for visual review",
+    "Optional: an API key for OpenAI, Gemini, Seedream, Wanx, Kimi, or a compatible endpoint if you want AI-generated slide images"
+  ],
+  "examplePrompts": [
+    "Design a 12-slide investor pitch deck in Build Mode and review the rendered PNGs before delivering.",
+    "Add five new technical architecture slides that match our existing corporate template.pptx.",
+    "Create a quick exploratory PowerPoint draft on quarterly product metrics and check every slide for text overflow."
+  ],
+  "tags": [
+    "powerpoint",
+    "slides",
+    "presentations",
+    "design",
+    "python"
+  ]
+}

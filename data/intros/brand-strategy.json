@@ -1,0 +1,33 @@
+{
+  "tagline": "Turns client discovery answers into a 12-section brand strategy report covering origin, audience personas, voice, competitors, and taglines.",
+  "overview": [
+    "Brand Strategy acts as a senior brand strategist for agencies, independent consultants, and founders building a new brand or refreshing an existing one. It works in two modes depending on where you are: it can either run a structured client intake questionnaire or convert an already completed brief into a finished strategy document.",
+    "Instead of producing generic marketing boilerplate, the skill follows a fixed 12-part blueprint with strict editorial tone rules. It collects basics, audience insights, brand values, five 1-to-8 personality sliders, and business goals, then fills gaps with reasoned category inferences while banning hollow buzzwords. Every report includes pull quotes, detailed customer personas, competitor comparisons that can separate Indian and international rivals, a text-based positioning map, and 3 to 5 tagline options with rationales.",
+    "You end up with a clean, client-ready strategy document formatted with horizontal dividers, numbered sections, and concise editorial prose. Every section avoids generic filler and names the brand consistently throughout. Because the skill runs purely as a text conversation without external diagram or design tools, the competitive positioning map is described in words rather than drawn as a visual chart."
+  ],
+  "capabilities": [
+    "Presents a 5-part, 18-question client questionnaire with five 1-to-8 brand personality sliders.",
+    "Converts raw client briefs or filled questionnaires directly into a 12-section brand strategy report.",
+    "Builds 2 to 3 realistic customer personas with lifestyle notes, quotes, frustrations, and solutions.",
+    "Maps up to 8 competitors with strengths, weaknesses, and differentiation, splitting Indian and international brands.",
+    "Defines brand voice rules, positioning narrative, and 3 to 5 tagline options with strategic rationales."
+  ],
+  "useCases": [
+    "You signed a new branding client and need a clean discovery questionnaire to send before your kickoff call.",
+    "A client returned a messy set of questionnaire notes and you need to turn them into a polished 12-section strategy deck draft.",
+    "You are launching a consumer product and want clear brand values, voice qualities, and tagline alternatives to test with stakeholders."
+  ],
+  "howItWorks": [
+    "The agent checks whether you are starting fresh with a client or already have a filled brief or questionnaire.",
+    "If starting fresh, it prints the 5-section questionnaire with personality sliders and waits for your answers.",
+    "Once it has the brief, it writes all 12 strategy sections in order, inferring missing details from the category and audience.",
+    "It delivers the formatted report with personas, voice guidelines, competitor rows, positioning narrative, and tagline options."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "I have a new branding client. Give me the brand strategy questionnaire to send them.",
+    "Here is my client's filled brand questionnaire—turn it into a full brand strategy report.",
+    "Help me build a brand identity strategy and tagline options from this founder brief."
+  ],
+  "tags": ["brand strategy", "branding", "client brief", "personas", "taglines"]
+}

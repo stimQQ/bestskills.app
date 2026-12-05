@@ -1,0 +1,44 @@
+{
+  "tagline": "Turns product briefs into 15-second, 30-second, or custom commercial director treatments, shot lists, and Seedance prompts.",
+  "overview": [
+    "Seedance Tvc Director is designed for brand marketers, commercial directors, and AI video creators producing 15-second, 30-second, or custom-length brand and product commercials, especially with Seedance 2.5. It translates business briefs and reference assets into structured creative concepts, shot-by-shot execution sheets, and copy-ready prompts rather than generic adjective-filled video descriptions.",
+    "The skill separates six production choices—duration, voiceover presence, direct vs. 3x3 storyboard grid generation, video model, single- vs. multi-segment output, and shot pacing—so each can be configured independently. It enforces a 0–3 second visual hook, single-source voiceover IDs to avoid audio loops or dead air, physical product-interaction checks, food flavor evidence rules, and strict group-seating continuity.",
+    "Beyond pitching three distinct creative routes and compiling clean model prompts, it diagnoses flawed existing prompts and reviews rendered clips by sampling frames to pinpoint exactly which layer failed without throwing away working shots. The skill is written in Chinese, delivers text plans and prompts without running external scripts, and defers logos, fine print, and endboards to post-production."
+  ],
+  "capabilities": [
+    "Pitches three narratively distinct commercial routes before locking a single creative direction",
+    "Independently configures duration, voiceover, direct vs. 3x3 storyboard mode, model, segments, and shot density",
+    "Compiles copy-ready Seedance 2.5 and multi-model prompts backed by shot lists and 0–3 second hooks",
+    "Coordinates single-source voiceover IDs, mid-spot attention handoffs, food flavor cues, and group seating maps",
+    "Diagnoses broken prompts and failed video renders by isolating which visual or timing layer needs a retake",
+    "Protects unverified product claims with explicit placeholders and flags text overlays for post-production"
+  ],
+  "useCases": [
+    "You have a product brief and bottle photos and want three distinct 30-second TVC pitches before committing to a Seedance 2.5 prompt.",
+    "You need a fast-paced 15-second launch commercial with a 0–3 second hook, synced voiceover script, and copy-ready video prompt.",
+    "You rendered an AI commercial where hands clipped or pacing dragged in the middle, and you want targeted retake instructions rather than starting over."
+  ],
+  "howItWorks": [
+    "Share your product brief, reference images or clips, and desired settings; the assistant confirms missing options like duration, voiceover, and pacing together.",
+    "If the concept is open, it proposes three distinct creative routes; once chosen, it builds a 0–3 second hook, casting and lighting direction, and scene progression.",
+    "It maps every shot's single action, camera motion, sound bridge, and voiceover ID, then outputs a clean prompt block (or text-free 3x3 storyboard grid prompts).",
+    "If you return a rendered video or screenshots, it inspects evenly sampled frames to isolate the failing layer and issue a focused retry prompt."
+  ],
+  "requirements": [
+    "Access to Seedance 2.5 or another AI video generation platform to run the compiled prompts",
+    "Native image-generation support in your AI agent if you ask it to render 3x3 storyboard preview grids directly"
+  ],
+  "examplePrompts": [
+    "Turn this skincare product brief and bottle photo into three 30-second TVC creative routes for Seedance 2.5.",
+    "Write a 15-second commercial director sheet, voiceover plan, and copy-ready prompt for our sparkling tea launch.",
+    "Generate a text-free 3x3 storyboard prompt packet for a restrained, cinematic 30-second coffee commercial.",
+    "Diagnose why my 30-second AI ad clip loses momentum at second 12 and give me a targeted retry prompt."
+  ],
+  "tags": [
+    "commercial-video",
+    "seedance",
+    "storyboard",
+    "tvc",
+    "chinese"
+  ]
+}

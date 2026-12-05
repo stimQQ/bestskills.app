@@ -1,0 +1,42 @@
+{
+  "tagline": "Applies restrained Fujifilm ETERNA-inspired cinema color, lighting, and framing rules to image-to-image edits and stills.",
+  "overview": [
+    "Written in both English and Chinese, this visual styling guide turns existing photos or new scene prompts into understated cinema stills inspired by Fujifilm ETERNA motion-picture film. It is built for creators, art directors, and prompt writers who want to strip away glossy, over-saturated AI artifacts in favor of believable movie-frame lighting and restraint.",
+    "Rather than treating film color as a heavy retro filter, it pairs structured color-grading prompt blocks with framing and lighting discipline. Users choose among three looks—standard-eterna for balanced muted tones and rich readable shadows, clean-cinema-eterna for sharper streaming-drama stills with minimal grain, or eterna-bleach-bypass for colder metallic contrast and deeper blacks—while preserving subject identity, perspective, and motivated light sources on existing images.",
+    "Companion reference guides cover concrete color palettes, negative constraints against plastic skin or orange-teal clichés, cinematic blocking, and a pre-delivery quality check for skin, olive greens, steel blues, and subtle grain. As an experimental prompt-based workflow not affiliated with Fujifilm, it does not bundle official LUTs or promise proprietary color-science matching."
+  ],
+  "capabilities": [
+    "Offers three distinct cinema looks: standard-eterna, clean-cinema-eterna, and high-contrast eterna-bleach-bypass.",
+    "Preserves subject identity, perspective, composition intent, and motivated lighting during image-to-image color grading.",
+    "Replaces generic centered portraits with story-driven framing, foreground-background depth, and controlled negative space.",
+    "Enforces natural skin tones, olive-sage greens, and steel blues while blocking HDR, plastic skin, and neon saturation.",
+    "Provides bilingual English and Chinese prompt recipes plus structured pre-delivery quality checks."
+  ],
+  "useCases": [
+    "You have an AI-generated portrait that looks too glossy and want to re-grade it into a muted 35mm movie still.",
+    "You need consistent, natural-looking drama or fashion frames with window light and readable shadows rather than orange-teal contrast.",
+    "You want to test a bleak, metallic bleach-bypass cinema treatment on an existing scene without changing the subject's pose."
+  ],
+  "howItWorks": [
+    "Selects one of the three ETERNA-inspired modes based on whether you want balanced drama, clean modern stills, or metallic bleach-bypass.",
+    "Combines your subject or attached reference image with the English or Chinese color-grading recipe and negative constraints.",
+    "Applies story-driven composition and motivated-light adjustments from the guide if framing or anti-AI polish is needed.",
+    "Generates or edits the image with your environment's image tool and checks skin tone, shadow detail, and grain before delivery."
+  ],
+  "requirements": [
+    "An AI agent or connected raster image generation/editing tool in your environment to render the styled image."
+  ],
+  "examplePrompts": [
+    "Transform this portrait into a muted standard-eterna cinema still while keeping the person's face, pose, and window light.",
+    "Generate a rainy-night train station movie frame using clean-cinema-eterna grading and natural steel-blue tones.",
+    "Apply an eterna-bleach-bypass treatment to this street photo for colder metallic shadows and controlled dramatic contrast.",
+    "Rewrite my scene prompt in Chinese to remove the glossy AI look and give it restrained ETERNA film color."
+  ],
+  "tags": [
+    "image to image",
+    "color grading",
+    "cinema style",
+    "film look",
+    "composition"
+  ]
+}

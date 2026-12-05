@@ -1,0 +1,40 @@
+{
+  "tagline": "Scans academic paper PDFs for image reuse, statistical anomalies, and signs of data fabrication.",
+  "overview": [
+    "Built for Chinese researchers, students, and peer reviewers, this academic integrity checker examines research paper PDFs using a six-part inspection framework inspired by Chinese academic whistleblower Geng Hongwei. It looks for image duplication, image splicing, fabricated table numbers, statistical inconsistencies, implausible publication timelines, and internal contradictions in methods or citations.",
+    "Instead of making vague accusations, it steps through each figure, table, and methods section to log exact locations, anomaly types, and supporting evidence. It checks for rotated or cropped Western blots, duplicated loading controls, uniform standard deviations, constant differences between data columns, p-values clustered just below 0.05, and mismatched degrees of freedom.",
+    "Findings are cross-checked to separate isolated honest mistakes from systematic fabrication, yielding a four-level verdict and a structured Chinese report with suggested next steps, witty commentary, and clear disclaimers. Because visual PDF inspection cannot run pixel-level Error Level Analysis or inspect EXIF metadata, it flags ambiguous image checks for specialized forensic tools rather than overclaiming."
+  ],
+  "capabilities": [
+    "Compares figures and subfigures for rotated, flipped, cropped, or duplicated image panels",
+    "Checks Western blots and gels for vertical splice seams, exposure jumps, and background mismatches",
+    "Audits data tables for integer-heavy standard deviations, constant column offsets, and impossible replicates",
+    "Flags statistical red flags including p-value clustering, sample-size mismatches, and wrong tests",
+    "Cross-checks methods timelines, reagent catalog numbers, ethics approvals, and citation claims",
+    "Produces a four-tier verdict and structured Chinese report while separating mistakes from systematic fraud"
+  ],
+  "useCases": [
+    "You are peer-reviewing a biomedical manuscript and want to check its Western blots and tables for duplicated panels or impossible statistics.",
+    "You want to inspect a published paper's figures and numerical results before building your lab's experiments on top of them.",
+    "You need a documented, evidence-based summary of anomalies in a paper PDF before raising questions on PubPeer."
+  ],
+  "howItWorks": [
+    "Reads the paper PDF you provide to extract full text, figure captions, tables, and visual panels.",
+    "Scans all six integrity dimensions—image reuse, numerical fabrication, image splicing, statistics, output anomalies, and methods/citations—recording page and figure locations.",
+    "Cross-validates suspicious points to determine whether anomalies are isolated errors or form a systematic pattern affecting core claims.",
+    "Outputs a structured Chinese assessment report with severity ratings, evidence summaries, recommended follow-up actions, and forensic disclaimers."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Analyze this paper PDF for possible image reuse, Western blot splicing, or statistical anomalies.",
+    "Check the tables and figures in paper.pdf and list any suspicious numbers or duplicated controls.",
+    "Review this manuscript PDF using the six-step academic integrity checklist and give me a structured report."
+  ],
+  "tags": [
+    "academic-integrity",
+    "pdf-analysis",
+    "research",
+    "peer-review",
+    "chinese"
+  ]
+}

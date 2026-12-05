@@ -1,0 +1,45 @@
+{
+  "tagline": "Profiles, cleans, reconciles, and analyzes Excel and CSV workbooks while preserving formulas, formatting, and source files.",
+  "overview": [
+    "Built for analysts, finance teams, and operations staff working with XLSX, XLSM, XLS, ODS, CSV, and TSV files. Rather than reading cached numbers blindly or breaking live formulas during cleanup, it follows a disciplined audit workflow that keeps source workbooks untouched and cleanly separates raw data issues from business conclusions.",
+    "The workflow starts with a read-only Python profiler that inventories sheet names, headers, row counts, and numeric ranges without triggering macros or external links. It then inspects live formulas separately from cached values, checks for hard-coded overrides, duplicate keys, and hidden sheets, and reconciles totals against authoritative figures before running calculations.",
+    "When edits or summary workbooks are requested, it writes changes to a new file, guards against spreadsheet formula injection in CSV exports, and recalculates and re-opens the output in a compatible spreadsheet engine such as Excel or LibreOffice to verify column widths, print areas, chart ranges, and live formula results."
+  ],
+  "capabilities": [
+    "Profiles CSV, TSV, XLSX, and XLSM files with a read-only Python standard-library script before editing.",
+    "Inspects live formulas separately from cached values to catch hard-coded overrides and reference drift.",
+    "Audits hidden sheets, duplicate keys, missing data, type mismatches, and join errors before analyzing.",
+    "Reconciles workbook totals against external ledgers or control figures and traces variances to exact rows.",
+    "Produces new summary workbooks, pivots, or charts while preserving existing styles, validations, and macros.",
+    "Guards untrusted workbooks by keeping macros, VBA events, external links, and refreshes disabled."
+  ],
+  "useCases": [
+    "Your monthly revenue tab is off by thousands from the accounting export and you need a row-by-row variance reconciliation.",
+    "You need to audit a complex planning model for broken formulas, hard-coded numbers, and hidden exclusions before a board meeting.",
+    "You have a messy survey CSV and want a cleaned summary workbook with verified totals and charts saved to a new file.",
+    "You received an untrusted XLSM workbook and want its structure and headers profiled safely without running macros."
+  ],
+  "howItWorks": [
+    "The agent hashes your source file, profiles sheets and column metadata with a read-only Python script, and works on a copy.",
+    "It checks installed local spreadsheet tools such as Excel, LibreOffice, openpyxl, pandas, or DuckDB and picks one that preserves needed features.",
+    "It inventories visible and hidden sheets, inspects formulas separately from cached values, and defines the exact row grain and keys.",
+    "It reconciles control totals, runs clearly defined metrics or comparisons, and writes requested edits or charts to a new workbook.",
+    "It recalculates formulas in a safe environment, re-opens the saved file to inspect layout and charts, and reports findings with evidence."
+  ],
+  "requirements": [
+    "Python 3 to run the included read-only table profiler script (standard library only)",
+    "Local spreadsheet tools matching your needs, such as Excel, LibreOffice Calc, openpyxl, pandas, Polars, or DuckDB for editing and recalculation"
+  ],
+  "examplePrompts": [
+    "Reconcile this monthly revenue Excel workbook against our ledger CSV and trace any discrepancies to exact rows.",
+    "Audit this financial planning spreadsheet for broken formulas, inconsistent ranges, and hard-coded overrides before Friday's meeting.",
+    "Clean this raw survey CSV and build a new XLSX summary workbook with pivot tables, charts, and verified totals."
+  ],
+  "tags": [
+    "spreadsheets",
+    "excel",
+    "csv",
+    "data-analysis",
+    "finance"
+  ]
+}

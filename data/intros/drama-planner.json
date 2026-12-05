@@ -1,0 +1,34 @@
+{
+  "tagline": "Transforms story ideas into structured vertical short-drama plans with three-second hooks, pacing, and paywalls.",
+  "overview": [
+    "Drama Planner helps screenwriters, producers, and content studios turn rough story concepts into commercial planning documents for vertical short dramas (micro-dramas). Originally adapted from a Chinese film and television creation toolkit into English, it pairs storytelling structure with the fast-paced commercial mechanics and hooks used in serialized mobile video production.",
+    "Instead of giving generic script feedback, the skill applies five dedicated vertical-drama rules from its built-in planning guide: prioritizing six core audience emotions (satisfaction, sweetness, angst, suspense, resonance, and warmth), grabbing attention in the opening three seconds with high-energy visual or dialogue conflict, pacing plots through an Expectation-Suppression-Explosion three-act arc, sharpening protagonist traits as clear emotional containers, and placing payment breakpoints right at narrative climaxes.",
+    "Given a story premise or outline—plus optional target audience and business goals—you receive a six-part planning blueprint covering emotional triggers, opening hooks, three-act beats, character setups, paywall placement, and concrete execution steps. It focuses on early project planning and commercial structure rather than writing full episode-by-episode dialogue scripts or production budgets."
+  ],
+  "capabilities": [
+    "Maps story premises to six core vertical-drama emotions and multi-level trigger mechanisms.",
+    "Designs high-impact opening three-second hooks with visual, auditory, and conflict cues.",
+    "Structures pacing around an Expectation-Suppression-Explosion three-act narrative arc.",
+    "Defines sharp protagonist and supporting character setups built for fast audience projection.",
+    "Pinpoints commercial payment breakpoints at plot climaxes while balancing viewer retention and monetization."
+  ],
+  "useCases": [
+    "You have a short romance or revenge story premise and need a commercial pitch plan before writing episodes.",
+    "You want to tighten the first three seconds and midpoint tension of an existing vertical micro-drama outline.",
+    "You are planning where to place paywall cliffhangers in a mobile short-drama series to improve conversion."
+  ],
+  "howItWorks": [
+    "Reviews your story idea or outline along with any target audience positioning and commercial goals you provide.",
+    "Evaluates the core emotional payoffs and selects trigger patterns from the vertical-drama planning guide.",
+    "Maps out the three-second opening hook, three-act emotional arc, character container traits, and paywall breakpoints.",
+    "Outputs a six-section vertical short-drama planning scheme with actionable creative and commercial recommendations."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Create a vertical short-drama planning scheme from this story outline about a falsely accused chef staging a comeback.",
+    "Design a golden three-second opening hook and three-act arc for a workplace romance micro-drama.",
+    "Review my short-drama plot and recommend where to place commercial paywall breakpoints for maximum retention.",
+    "Help me sharpen the protagonist and antagonist character setups for a 60-episode vertical drama pitch."
+  ],
+  "tags": ["short drama", "screenwriting", "video", "storytelling", "planning"]
+}

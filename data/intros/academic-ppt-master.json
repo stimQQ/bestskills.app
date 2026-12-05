@@ -1,0 +1,48 @@
+{
+  "tagline": "Converts papers, PDFs, documents, or web links into natively editable PowerPoint decks with LaTeX formulas, live preview, and speaker notes.",
+  "overview": [
+    "Academic PPT Master is a presentation-building pipeline for researchers, graduate students, and faculty turning academic papers, journal-club readings, thesis defenses, or web articles into editable PowerPoint (.pptx) decks. It supports both English and Chinese workflows (including WeChat articles and Chinese typography) and accepts PDFs, Word files, spreadsheets, EPUBs, notebooks, existing decks, web URLs, or plain topic prompts.",
+    "Instead of writing slides directly from text, the skill runs a strict sequential pipeline: it converts sources to Markdown, launches a local browser confirmation page where you approve eight design choices (slide ratio, page count, audience, style, colors, icons, fonts with formula rendering rules, and image sources), locks those choices into a specification file, and authors every slide one by one as SVG (a vector image format) while a live browser preview stays open for visual edits.",
+    "Built-in Python scripts render complex math formulas via online LaTeX services (CodeCogs, QuickLaTeX, MathPad, or Wikimedia), audit SVG syntax and formulas, embed icons, split speaker notes, and export a natively editable PPTX deck with default entrance animations. Optional workflows add chart coordinate calibration, custom animations, and narrated audio, though full runs involve many steps and Python package dependencies."
+  ],
+  "capabilities": [
+    "Converts PDF, Word, Excel, PowerPoint, EPUB, notebook, and web-page sources (including WeChat articles) into structured Markdown.",
+    "Launches a local confirmation page to lock canvas ratio, slide count, color palette, typography, icon set, and image plan.",
+    "Renders LaTeX equations cleanly as transparent PNG assets or keeps inline text based on your chosen formula policy.",
+    "Opens a live browser editor during slide creation so you can inspect pages, tweak text directly, or submit annotations.",
+    "Runs automated SVG quality and formula safety checks before exporting natively editable PowerPoint slides with embedded speaker notes.",
+    "Supports optional topic research, chart coordinate verification, PowerPoint template filling, and narrated audio export."
+  ],
+  "useCases": [
+    "You have a dense research PDF full of equations and want a 15-slide journal-club presentation that stays editable in PowerPoint.",
+    "You are preparing a thesis defense and want to approve the color scheme, fonts, and layout style visually before slides are built.",
+    "You found a technical WeChat article or blog post and want to turn its figures and takeaways into a clean slide deck.",
+    "You already have a university PowerPoint template and want the agent to fill its existing layouts with summarized paper content."
+  ],
+  "howItWorks": [
+    "Converts your PDF, document, spreadsheet, or URL into Markdown and extracts embedded images and vector graphics into a project folder.",
+    "Launches a local confirmation webpage (with chat fallback) so you lock eight settings covering layout, palette, typography, formulas, and imagery.",
+    "Renders selected LaTeX formulas as PNG assets and acquires any requested AI or web images into the project manifest.",
+    "Opens a live browser preview and authors each slide sequentially as an SVG vector page following the locked specification.",
+    "Runs quality and formula audits, splits speaker notes, post-processes icons and images, and exports the final editable PPTX deck."
+  ],
+  "requirements": [
+    "Python 3 with python-pptx, Pillow, numpy, and CairoSVG (or svglib and reportlab) for exporting editable PowerPoint decks",
+    "Additional Python packages depending on source format and options: PyMuPDF (PDF), mammoth, markdownify, ebooklib, and nbconvert (documents), openpyxl (Excel), requests, beautifulsoup4, and curl_cffi (web and WeChat), edge-tts (narration)",
+    "Optional: pandoc for legacy formats such as .doc, .odt, .rtf, or .tex",
+    "Optional: an AI image generation API key or cloud TTS API key if you choose AI-generated visuals or cloud narration"
+  ],
+  "examplePrompts": [
+    "Turn this research paper PDF into a 16:9 academic PowerPoint deck with rendered LaTeX formulas and speaker notes.",
+    "Create a thesis defense presentation from my dissertation chapter and let me pick the colors and fonts in the browser first.",
+    "Summarize this WeChat technical article into an editable slide deck in Chinese.",
+    "Fill this university PPTX template with the key findings and tables from my experiment notes."
+  ],
+  "tags": [
+    "powerpoint",
+    "academic",
+    "presentations",
+    "svg",
+    "latex"
+  ]
+}

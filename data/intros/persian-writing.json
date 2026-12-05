@@ -1,0 +1,46 @@
+{
+  "tagline": "Produces natural Persian prose and properly aligned right-to-left Word, PDF, slide, and web deliverables with automated orthography checks.",
+  "overview": [
+    "Persian Writing helps writers, researchers, marketers, and developers produce natural Persian (Farsi) text and properly aligned right-to-left (RTL) documents for Iranian readers and audiences. It tackles two separate failure modes at once: stiff, translated-sounding AI Persian and broken document layouts where punctuation jumps sides or fonts fall back to generic defaults.",
+    "Before writing, the skill identifies the exact register—formal-but-human proposals, official administrative letters, colloquial social captions, academic theses, or SEO copy—and bans stiff bureaucratic clichés and English-style AI patterns. It enforces Persian orthography including half-spaces (ZWNJ), Persian letter forms, Persian digits, guillemets, and avoiding Latin words at the start of RTL lines.",
+    "Alongside writing rules, it bundles Vazirmatn and Lalezar fonts and Python tools for text cleanup, 453K-word spell-checking, contextual linting, and verifying Word (.docx) and PDF XML structure and embedded fonts. It remains visually neutral by default—never inventing accent colors or themes—unless you supply branding or ask for a specific palette."
+  ],
+  "capabilities": [
+    "Matches Persian register accurately across formal proposals, official letters, academic papers, SEO copy, and colloquial social posts.",
+    "Eliminates bureaucratic clichés, translated AI phrasing, and unnatural rhythm in Persian prose.",
+    "Enforces Persian ZWNJ half-spaces, Persian ی and ک characters, Persian digits, punctuation, and safe mixed-direction line starts.",
+    "Runs bundled Python cleanup, 453K-word spell-check, and contextual lint scripts on Persian text.",
+    "Configures proper RTL XML, pagination, and embedded Vazirmatn or Lalezar fonts for Word, PowerPoint, PDF, HTML, and Excel files.",
+    "Verifies generated .docx and .pdf files automatically to catch corrupted sections, Arabic letter leaks, or fallback tofu glyphs."
+  ],
+  "useCases": [
+    "You need a formal Persian business proposal or official letter that reads naturally without stiff bureaucratic filler.",
+    "You are exporting a Persian report or thesis to Word and PDF and keep running into flipped numbers or broken fonts.",
+    "You have existing Persian copy full of missing half-spaces, Arabic characters, or Latin numerals that needs thorough cleanup.",
+    "You want Instagram captions, Telegram posts, or Persian landing-page copy written in the right colloquial or marketing tone."
+  ],
+  "howItWorks": [
+    "You request a Persian writing, translation, editing, or RTL document task and share your audience or target format.",
+    "The agent detects the required register, loads the matching format guide, and drafts or edits the text using natural Persian phrasing and orthography rules.",
+    "It runs the bundled Python cleanup and lint scripts to fix spacing, digits, and characters, then reviews remaining contextual flags by hand.",
+    "For Word, slide, or PDF files, it installs the bundled fonts, applies RTL XML layout rules, and runs automated verification scripts before delivery."
+  ],
+  "requirements": [
+    "Python 3.8 or newer (standard library only for the text cleanup, linting, and document verification scripts).",
+    "LibreOffice and fontconfig (fc-list) when converting Word or PowerPoint deliverables to PDF with the bundled fonts.",
+    "A PDF inspection tool (poppler-utils, pypdf, or PyMuPDF) when running automated PDF font and glyph verification."
+  ],
+  "examplePrompts": [
+    "Write a formal but warm Persian project proposal for a client and export it as an RTL Word document and PDF.",
+    "Clean up the half-spaces, digits, and Arabic characters in this Persian Markdown article and check it for AI phrasing.",
+    "Turn this product summary into engaging colloquial Persian captions for Instagram and Telegram.",
+    "Fix the flipped punctuation and missing Vazirmatn font in my Persian PowerPoint presentation."
+  ],
+  "tags": [
+    "persian",
+    "farsi",
+    "rtl",
+    "documents",
+    "writing"
+  ]
+}

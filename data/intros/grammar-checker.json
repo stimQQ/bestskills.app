@@ -1,0 +1,43 @@
+{
+  "tagline": "Checks Korean text for spelling, spacing, grammar, and punctuation errors with clear rule-based explanations.",
+  "overview": [
+    "Created for Korean writers, students, developers, and office workers, this skill reviews Korean prose, official documents, blog posts, and code comments for accuracy. Grounded in standard Korean rules from the National Institute of Korean Language (NIKL), it catches common spelling mistakes, spacing errors, mismatched particles, and punctuation slips while adapting to formal or casual contexts.",
+    "Instead of silently swapping words, it inspects text in four prioritized passes: spelling and orthography (such as 되/돼 or -ㄴ지/-는지), word spacing (dependent nouns, auxiliary verbs, counters, and compounds), grammatical structure (particles, verb endings, and tense), and punctuation (commas, middle dots, and exclamation marks). Every flag includes a confidence label—definite error, recommendation, or suggestion—along with an educational explanation of the underlying Korean rule, while leaving code blocks and deliberate stylistic phrasing untouched.",
+    "You get an error breakdown grouped by category, a fully corrected version of your Korean text, and a summary count—or concise inline feedback in real-time mode. It avoids over-correcting intentional colloquialisms, literary phrasing, brand names, or technical terms, and notes when a 1–2 sentence sample is too short for full context."
+  ],
+  "capabilities": [
+    "Catch common Korean spelling confusions such as 되/돼, -ㄴ지/-는지, 던/든, and 안/않.",
+    "Check spacing rules for dependent nouns, auxiliary verbs, unit counters, and compound words.",
+    "Spot incorrect Korean particles, mismatched verb endings, and tense inconsistencies.",
+    "Flag excessive commas, missing periods, and misused middle dots in simple lists.",
+    "Label every issue as a definite error, recommendation, or optional suggestion with clear rule explanations.",
+    "Ignore code blocks and adapt strictness between formal documents, technical docs, and casual posts."
+  ],
+  "useCases": [
+    "You are sending an important Korean business email or official notice and need a strict spelling and spacing check.",
+    "You wrote Korean documentation or code comments and want typos fixed without breaking technical terms or code.",
+    "You are studying Korean and want to understand why a specific spacing or particle choice is wrong.",
+    "You want quick real-time corrections on short Korean social or blog paragraphs before publishing."
+  ],
+  "howItWorks": [
+    "Reads the Korean text from your chat input, conversation context, or a referenced file.",
+    "Runs four prioritized checks: spelling, word spacing, grammar structure, and punctuation.",
+    "Consults built-in standard Korean rules and common error lists whenever a case is nuanced.",
+    "Evaluates formality, document type, and intentional style so technical terms or code blocks stay intact.",
+    "Outputs categorized corrections with confidence levels, rule explanations, a clean corrected text, and a summary."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Proofread this Korean email for spelling, spacing, and particle mistakes and explain each fix.",
+    "Check the Korean comments in my documentation file without touching any code blocks.",
+    "Review this short Korean paragraph in quick feedback mode and tell me what to fix.",
+    "Audit this formal Korean report against strict standard spacing and middle-dot rules."
+  ],
+  "tags": [
+    "korean",
+    "grammar",
+    "proofreading",
+    "spelling",
+    "writing"
+  ]
+}

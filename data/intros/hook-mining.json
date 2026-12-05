@@ -1,0 +1,43 @@
+{
+  "tagline": "Mines CSV exports of top-performing social hooks and writes fresh variations that keep the proven psychology intact.",
+  "overview": [
+    "Designed for short-form video creators, growth marketers, and social strategists, this workflow turns analytics spreadsheets of real winning posts into original hook variations. Instead of asking an AI to invent generic openers from scratch or rewrite a viral line into stiff prose, it starts strictly from hooks with verified audience performance.",
+    "A bundled Python script parses unpredictable CSV exports from Sandcastles, social analytics dashboards, or competitor scrapes, ranks entries by engagement, sorts them into twelve psychological patterns such as contrarian, secret-gap, and warning-fear, and tallies high-performing power words in your niche. From that data, the agent remixes three to five variants per winner by holding clause order, rhythm, and specificity fixed while swapping only emotionally charged verbs, intensifiers, and nouns.",
+    "Strict guardrails prevent shipping verbatim copies that platform originality filters suppress, and any number or statistic in a template must be replaced with your own verifiable figure. It focuses solely on crafting and remixing hooks from existing CSV data, leaving greenfield hook brainstorming, full scripting, and video editing to downstream workflows."
+  ],
+  "capabilities": [
+    "Auto-detects hook text and engagement columns across varied social analytics or Sandcastles CSV exports.",
+    "Ranks top performers and sorts them into twelve psychological hook patterns such as contrarian and secret-gap.",
+    "Tracks power-word frequency inside your specific niche so replacements draw from proven vocabulary.",
+    "Generates three to five hook variants per winner while keeping structure, rhythm, and curiosity gaps intact.",
+    "Flags verbatim copying and fabricated numbers so every remixed hook stays original and defensible."
+  ],
+  "useCases": [
+    "You exported a Sandcastles CSV of top Reels in your niche and want original opening lines modeled on what performed.",
+    "You scraped competitor video titles into a spreadsheet and need five fresh variations of the highest-view patterns.",
+    "You previously asked AI to rewrite viral hooks and ended up with flat, corporate sentences that lost the original tension."
+  ],
+  "howItWorks": [
+    "Accepts your CSV file containing hook, title, or caption text alongside views, likes, or performance scores.",
+    "Runs mine_hooks.py to normalize columns, rank top hooks, categorize patterns, and export hooks.mined.json.",
+    "Selects high-performing patterns—prioritizing high average performance even in small buckets—and inspects the niche power words.",
+    "Drafts three to five remixed hooks per winner by swapping charged words while keeping the proven skeleton and open curiosity loop."
+  ],
+  "requirements": [
+    "Python 3 installed locally to run the bundled mine_hooks.py script (uses standard library modules only).",
+    "A CSV export of hooks or captions paired with performance metrics (such as views, likes, or scores) from analytics tools or Sandcastles."
+  ],
+  "examplePrompts": [
+    "Mine hooks.csv for our top 40 performing patterns and generate three original variations for each winner.",
+    "Remix the contrarian and warning-fear hooks from this Sandcastles export for my AI automation channel.",
+    "Analyze this competitor captions CSV and give me fresh hook options that keep the exact rhythm without copying wording.",
+    "Find the highest-performing power words in my Instagram analytics CSV and build new opening lines around them."
+  ],
+  "tags": [
+    "hooks",
+    "social media",
+    "copywriting",
+    "csv analysis",
+    "short video"
+  ]
+}

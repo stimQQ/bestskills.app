@@ -1,0 +1,42 @@
+{
+  "tagline": "Generates hand-drawn editorial illustrations on opaque colored backdrops using Anthropic's bold black ink and ivory shape style.",
+  "overview": [
+    "Anthropic Art helps writers, designers, and content creators produce editorial illustrations for blog heroes, newsroom articles, conceptual posts, and social cards in a recognizable hand-drawn visual language. Instead of leaving subjects floating on a white or transparent background, it builds full-bleed opaque colored compositions suited for editorial layouts and cards.",
+    "Unlike a generic illustration prompt, the skill enforces a verified three-layer system: a full-frame opaque background chosen from eight curated muted or warm colors (or a calmer ivory variant), an irregular off-white carrier shape, and bold, rounded black ink linework. It also bundles three local style reference images and distills your topic down to a single visual metaphor before constructing a structured prompt.",
+    "After your image tool generates a draft, the skill inspects the output against a strict quality gate. It rejects results that look photographic, glossy, 3D, gradient-heavy, overly detailed, or missing the opaque colored corners, and applies one targeted correction at a time until the composition reads cleanly even at thumbnail size."
+  ],
+  "capabilities": [
+    "Distills abstract topics into one clear visual metaphor centered around a single focal object or gesture.",
+    "Applies a verified palette of eight opaque backdrop colors plus near-black ink and ivory carrier shapes.",
+    "Bundles three local style reference files so image tools match the thick, uneven hand-drawn line weight.",
+    "Builds structured image prompts specifying framing, aspect ratio, optional exact text, and strict negative rules.",
+    "Inspects generated images and iterates to eliminate white borders, transparency, gradients, or overly polished vectors."
+  ],
+  "useCases": [
+    "You are publishing a technical essay or product announcement and need a square or wide hero illustration on a muted colored backdrop.",
+    "You want a cohesive set of hand-drawn concept cards for a social thread without hiring an illustrator or building vector graphics.",
+    "Previous AI image prompts gave you glossy 3D icons on white backgrounds instead of flat, textured editorial ink drawings."
+  ],
+  "howItWorks": [
+    "Extracts your topic, intended use, aspect ratio (defaulting to a square editorial card), and any exact text to display.",
+    "Reads the verified style specification, picks one opaque background color from the palette, and reduces your idea to one symbolic metaphor.",
+    "Fills in a structured prompt contract and sends it along with the bundled reference images to your agent's built-in image generator.",
+    "Checks the rendered image against the visual rules and runs targeted corrections if borders, shading, or complexity slip in."
+  ],
+  "requirements": [
+    "An AI agent or environment with a built-in image generation tool that supports text prompts and local reference images."
+  ],
+  "examplePrompts": [
+    "Create a square Anthropic-style editorial illustration about AI safety using a hand holding a compass on a cactus green backdrop.",
+    "Generate a wide blog hero image in this hand-drawn style representing distributed systems, with a heather purple background.",
+    "Illustrate the idea of human-in-the-loop review as an editorial social card on a warm clay backdrop with no text.",
+    "Make a calmer ivory-toned hand-drawn illustration of two puzzle pieces connecting for a documentation header."
+  ],
+  "tags": [
+    "editorial illustration",
+    "hand-drawn",
+    "blog graphics",
+    "image generation",
+    "visual style"
+  ]
+}

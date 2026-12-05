@@ -1,0 +1,44 @@
+{
+  "tagline": "Turns rough scene ideas into raw, handheld, documentary-style prompts for Seedance, Sora, Kling, Runway, and Veo.",
+  "overview": [
+    "Realistic Video Prompting helps AI video creators break out of the glossy, hyper-cinematic look that models like Seedance, Sora, Kling, Runway, and Veo default to. Starting from a brief mood or everyday idea, it builds dense, structured prompts that read like real home camcorders, phone clips, 8mm film, or security cameras.",
+    "Rather than sprinkling buzzwords like photorealistic or 8K, the skill establishes four core facts upfront—who is filming, the device and era, the setting, and the emotional mood. From there, it generates a seven-part prompt specifying clothing textures and character consistency locks, grounded environmental details with commercial-clutter exclusions, six to ten physical camera flaws, and three explicit negative camera constraints.",
+    "Its timeline splits 10 to 15 seconds into five to seven connected shots, injecting a unique unscripted imperfection into each cut (like focus hunting or framing drift) and closing with a natural camera-off ending paired with synchronized ambient audio. The instructions are in Chinese, and the skill delivers final prompts in Chinese or English along with tunable style knobs."
+  ],
+  "capabilities": [
+    "Locks filmer identity, camera device, era, setting, and mood before writing a single shot",
+    "Generates a seven-section prompt covering character, location, visual style, camera flaws, timeline, audio, and goal",
+    "Replaces generic cinematic sheen with 6 to 10 concrete optical defects and explicit negative camera constraints",
+    "Writes 10–15 second timelines with unique unscripted micro-events in every cut and a realistic camera-off ending",
+    "Pairs every scene detail with matching natural ambient audio while blocking artificial music and narration",
+    "Diagnoses and rewrites existing video prompts that feel staged, shiny, or overly synthetic"
+  ],
+  "useCases": [
+    "You want an AI video clip that looks like a friend's shaky 2005 mini-DV home video rather than a perfume commercial.",
+    "You have a simple mood idea, like a quiet afternoon in a neighborhood alley, and need a complete English prompt for Seedance or Sora.",
+    "Your current video prompt keeps producing glowing lights, slow-motion sweeps, and fake crowds, and you want to strip out the synthetic polish.",
+    "You need multi-clip prompts for a video longer than 15 seconds while keeping the same character's wardrobe and hair consistent."
+  ],
+  "howItWorks": [
+    "Describe the scene or mood you want to capture, or paste an existing video prompt you want de-glossified.",
+    "The assistant confirms four baseline choices in one message: who is holding the camera, what device and era it uses, the subject and setting, and the emotional tone.",
+    "It drafts the seven-section prompt using device-specific defect references, an unscripted shot timeline, and a self-check against synthetic clichés.",
+    "It delivers the complete prompt in Chinese or English along with notes on which camera, lighting, or ending knobs you can swap."
+  ],
+  "requirements": [
+    "Access to an AI video generation model (such as Seedance, Sora, Kling, Runway, or Veo) to run the generated prompts"
+  ],
+  "examplePrompts": [
+    "Write a Seedance prompt for a 2004 handheld camcorder clip of friends walking through a rainy night market.",
+    "Turn this vague idea—an elderly baker opening shop at dawn—into a realistic documentary-style video prompt in English.",
+    "Optimize my existing Sora prompt so it looks like a casual vertical phone video with natural audio and no cinematic lighting.",
+    "Create a 90s security-camera-style prompt for a quiet convenience store aisle with realistic low-frame-rate artifacts."
+  ],
+  "tags": [
+    "video-prompts",
+    "seedance",
+    "realism",
+    "sora",
+    "filmmaking"
+  ]
+}

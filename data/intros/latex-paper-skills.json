@@ -1,0 +1,46 @@
+{
+  "tagline": "Guides machine-learning papers from topic planning to IEEE LaTeX drafts, verified experiment backfill, citation checks, and prose refinement.",
+  "overview": [
+    "Latex Paper Skills helps machine-learning and AI researchers take a paper from an early research idea to a polished IEEE-formatted LaTeX manuscript. Whether you are planning a new empirical study, drafting an arXiv survey, filling a draft with real experimental logs, or polishing academic prose, it routes each request to a dedicated workflow.",
+    "Instead of letting the agent write unverified numbers or generic paragraphs, the package bundles eight specialized workflows, shared Python validation helpers, and IEEEtran.cls templates in one self-contained tree. Separate tracks handle contribution framing and plan approval, citation auditing against real literature, empirical drafting with explicit placeholders for unrun experiments, verified results backfill, sentence-rhythm refinement that preserves citations and meaning, and optional cross-reviews using Gemini or Claude CLIs.",
+    "Every track enforces strict evidence gates and issues-CSV checks so planned experiments are never presented as completed results and no citations, measurements, or significance claims are fabricated. Compiling drafts into finished PDFs requires a local LaTeX installation (latexmk or pdflatex plus bibtex), while Gemini and Claude CLI collaborators remain completely optional."
+  ],
+  "capabilities": [
+    "Frames research topics into clear contribution plans and selects either an empirical or survey paper track.",
+    "Drafts or revises arXiv-style review and survey papers in LaTeX while auditing citations against real sources.",
+    "Builds empirical paper drafts with experiment contracts and explicit placeholders separated from verified results.",
+    "Backfills empirical LaTeX manuscripts with real, verified experimental results without inventing metrics.",
+    "Refines sentence and paragraph rhythm in LaTeX prose while keeping technical meaning and citations intact.",
+    "Optionally coordinates with Gemini CLI for direction expansion and Claude CLI for claim-and-evidence audits."
+  ],
+  "useCases": [
+    "You have a new machine-learning research idea and need help structuring the problem, evidence plan, and IEEE LaTeX skeleton.",
+    "You drafted an empirical paper with placeholder tables and just finished running your benchmark experiments, ready for verified backfill.",
+    "You wrote a survey manuscript in LaTeX and want every citation verified and the paragraph flow tightened before submission."
+  ],
+  "howItWorks": [
+    "You describe what stage your paper is in—topic planning, survey drafting, empirical drafting, results backfill, or prose polishing—and point to your project folder.",
+    "The agent selects the matching workflow from its bundled eight-workflow tree and resolves internal script and IEEE template paths automatically.",
+    "It runs Python standard-library validation helpers, enforces plan-approval and evidence gates, and keeps your paper directory as the working space.",
+    "When needed, it verifies literature via web search, updates LaTeX files in place, and compiles via latexmk or pdflatex plus bibtex."
+  ],
+  "requirements": [
+    "Python 3.10+ for running the bundled validation and handoff scripts.",
+    "Web research access for verifying literature and citations.",
+    "A local LaTeX distribution (latexmk, or pdflatex plus bibtex) to compile manuscripts into PDF.",
+    "Optional: Gemini CLI and Claude CLI tools/accounts for multi-model brainstorming and claim auditing."
+  ],
+  "examplePrompts": [
+    "Help me frame a new ML research topic on speculative decoding into an empirical IEEE LaTeX paper plan.",
+    "Backfill the verified benchmark numbers from ./results/ into my empirical draft at ./paper/main.tex.",
+    "Audit all citations and improve the paragraph rhythm in ./survey-paper/ without changing any technical claims.",
+    "Check whether Gemini and Claude collaborators are available, then brainstorm related survey angles for this topic."
+  ],
+  "tags": [
+    "latex",
+    "research",
+    "machine-learning",
+    "academic-writing",
+    "citations"
+  ]
+}

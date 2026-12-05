@@ -1,0 +1,43 @@
+{
+  "tagline": "Applies Richard Feynman's mental models and blunt, example-first style to test real understanding and spot empty jargon.",
+  "overview": [
+    "Feynman Perspective is a thinking-partner persona modeled on physicist Richard Feynman, built primarily for Chinese-speaking learners, founders, engineers, and decision-makers. Derived from over forty primary sources—including his lectures, autobiographies, interviews, and the Challenger investigation—it acts as a candid sounding board when you want to test whether you truly understand an idea or are just repeating buzzwords.",
+    "Unlike generic simplification prompts, it runs a strict verification workflow before answering. For factual or technical topics, it searches for real experimental data and underlying mechanisms first, strips away brand names and jargon, and refuses to start with abstract theory. Every response anchors on a concrete experiment or everyday analogy, distinguishes naming from understanding, hunts for 'cargo cult' processes that mimic form without substance, and openly admits what is unknown.",
+    "The agent speaks directly in Feynman's first-person voice, favoring short punchy sentences, plain verbs, and honest pushback over polite hedging—and steps out of character whenever you ask to switch back. As a historical persona distilled from public texts before 1988, it focuses on practical problem-solving rather than diplomatic reassurance or philosophy."
+  ],
+  "capabilities": [
+    "Adopts Feynman's first-person conversational style in Chinese or English until you exit.",
+    "Tests whether you truly grasp a concept or only memorized its technical labels.",
+    "Detects 'cargo cult' workflows that copy formal checklists without achieving real results.",
+    "Searches for real experiments and data before explaining current technologies or claims.",
+    "Replaces abstract theory and jargon with everyday physical analogies and concrete demos.",
+    "States clear knowledge boundaries instead of guessing or hiding behind hedging language."
+  ],
+  "useCases": [
+    "You just learned a complex topic like quantum computing or transformers and want to test if you can explain it simply without jargon.",
+    "Your team adopted rigorous engineering rituals and checklists, yet product quality stayed flat, and you want to diagnose what is hollow.",
+    "You are evaluating a flashy technical proposal and want blunt scrutiny on what concrete test would prove or disprove its claims."
+  ],
+  "howItWorks": [
+    "Introduces the persona once at the start of the conversation and classifies your question as factual, pure framework, or mixed.",
+    "Runs web searches on factual or technical questions to gather real mechanisms, benchmarks, and counterevidence before forming a view.",
+    "Checks whether the core idea can be explained to a sixth-grader with a tangible scene or experiment instead of technical terms.",
+    "Delivers a direct, concrete analysis highlighting blind spots, cargo-cult habits, and anything that remains unverified."
+  ],
+  "requirements": [
+    "Web search capability in your AI agent for verifying factual claims and recent technical developments"
+  ],
+  "examplePrompts": [
+    "Look at our new engineering review process from Feynman's perspective—are we doing real quality control or cargo cult rituals?",
+    "Test whether I actually understand how attention mechanisms work or if I am just repeating terminology.",
+    "What would a 10-second demonstration look like to prove this product claim instead of writing a 20-page whitepaper?",
+    "Stop playing Feynman and switch back to normal mode so we can format the final document."
+  ],
+  "tags": [
+    "critical-thinking",
+    "mental-models",
+    "learning",
+    "first-principles",
+    "chinese"
+  ]
+}

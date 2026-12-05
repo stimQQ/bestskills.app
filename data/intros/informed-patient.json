@@ -1,0 +1,44 @@
+{
+  "tagline": "Organizes your symptoms, searches medical literature, and builds a prioritized question sheet for doctor visits.",
+  "overview": [
+    "Preparing for a short doctor's appointment with complex, overlapping, or unexplained symptoms is overwhelming, and random web searches often cause unnecessary alarm or tunnel vision. Designed for patients and caregivers, this structured health-prep assistant helps you organize your personal medical experience, review relevant research, and walk into clinical appointments with focused questions.",
+    "Instead of giving instant guesses, it conducts a gentle three-part exercise: a guided interview capturing symptom timelines and concrete daily impacts, a transparent web search prioritized from systematic reviews and clinical guidelines down to primary studies, and a balanced evaluation of competing explanations or progression scenarios using ten research red flags—such as understudied conditions or diagnostic delays.",
+    "You end up with a saved Markdown health evidence review document containing your structured symptom inventory, plain-language study quality ratings with verified search URLs, and your top 2 to 3 prioritized questions for your care team. It stays strictly within physical health prep and never diagnoses conditions, recommends treatments, or replaces qualified clinicians."
+  ],
+  "capabilities": [
+    "Guides a structured symptom interview tracking onset triggers, frequency, trajectory, and daily impact",
+    "Runs transparent medical literature searches and shares every search query with you",
+    "Rates sources in plain language by study type, sample size, recency, and relevance",
+    "Maps out at least three competing explanations for unconfirmed symptoms to avoid tunnel vision",
+    "Flags research gaps such as understudied conditions, conflicting guidelines, or long diagnostic delays",
+    "Saves a structured Markdown appointment-prep document with verified URLs and top questions"
+  ],
+  "useCases": [
+    "You have lingering post-viral fatigue and unrelated-seeming symptoms and want an organized timeline before your primary care visit.",
+    "A doctor suggested a possible diagnosis and you want to see what systematic reviews and guidelines say about confirming it.",
+    "You read a striking health study online and want help checking its sample size, study design, and real-world weight.",
+    "You have a confirmed condition and want to prepare 2 or 3 sharp questions about monitoring or progression risks for a specialist."
+  ],
+  "howItWorks": [
+    "Asks permission to start a 10-to-15-minute prep exercise and interviews you conversationally about onset triggers, co-occurring symptoms, timeline, and daily impact.",
+    "Confirms your symptom framing and searches medical literature from systematic reviews and guidelines down to primary research, sharing every query and flagging thin or contested evidence.",
+    "Evaluates competing explanations (or progression scenarios for confirmed diagnoses) alongside relevant evidence red flags and helps you pick your top 2 to 3 questions.",
+    "Writes a structured Markdown review file (health-evidence-review) to your working folder with cited URLs and a clinician-discussion disclaimer."
+  ],
+  "requirements": [
+    "Web search enabled in your AI client so it can retrieve real medical guidelines and studies with verifiable URLs"
+  ],
+  "examplePrompts": [
+    "Use the informed-patient workflow to help me organize my symptoms before my rheumatologist appointment next week.",
+    "Can we do an informed-patient exercise to evaluate the research behind this treatment article I found?",
+    "Help me use informed-patient to prepare my top three questions for a follow-up visit about my confirmed diagnosis.",
+    "I have unexplained dizziness and joint pain—walk me through informed-patient to build an appointment summary."
+  ],
+  "tags": [
+    "health",
+    "medical",
+    "research",
+    "patients",
+    "appointments"
+  ]
+}

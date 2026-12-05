@@ -1,0 +1,44 @@
+{
+  "tagline": "Turns papers, PDFs, and reports into visually unified image slide decks and optional editable PowerPoint files.",
+  "overview": [
+    "Designed primarily for Chinese university competition defenses, pitches, research talks, and case presentations—with both Chinese and English documentation—this tool transforms books, PDFs, papers, or reports into cohesive 16:9 image-based slide decks and optional editable PPTX files. It also reconstructs existing slide images, scanned PDFs, or image-based presentations into native PowerPoint objects, though it is not intended for routine text edits on already-editable decks.",
+    "The workflow enforces human checkpoints before generating every page. First, it distills your source material into a slide-by-slide content plan—complete with narrative arc, exact on-screen copy, charts, and optional speaker notes—and waits for approval. Next, it generates four distinct visual styles as 3-by-2 preview grids so you can compare directions and lock one reference before producing each formal slide sequentially.",
+    "When editable output is requested, local Python tools convert text, shapes, tables, and data-backed charts into native PPTX elements while isolating photos and illustrations as replaceable image layers. Every exported slide is audited for editability, rendered with Microsoft PowerPoint or LibreOffice, and visually checked against its reference image before delivery."
+  ],
+  "capabilities": [
+    "Distills long papers, PDFs, reports, and competition briefs into structured slide-by-slide plans with factual checks.",
+    "Generates four contrasting 16:9 3-by-2 style preview grids from representative slides before committing to full production.",
+    "Produces visually consistent full-slide images anchored to the approved style reference and packs them into PPTX.",
+    "Reconstructs slide images and scanned PDFs into editable PPTX files with native text, shapes, tables, and separate image layers.",
+    "Audits object editability and renders exported slides side by side against reference images to catch layout drift."
+  ],
+  "useCases": [
+    "You are preparing a Challenge Cup or academic competition defense from a long technical proposal and need cohesive slides.",
+    "You have an image-only PDF or screenshot deck and want an editable PowerPoint file with selectable text and charts.",
+    "You want to compare four distinct visual directions across key slides before spending credits generating a full presentation."
+  ],
+  "howItWorks": [
+    "Checks the Python environment and prompts once on first image generation to use your host image tool or configure an API backend.",
+    "Reads your source materials, builds a slide-by-slide content draft with exact screen copy and optional speaker notes, and confirms the plan.",
+    "Generates four 3-by-2 style overviews, locks your chosen look, produces each formal slide via image generation, and builds image-deck.pptx.",
+    "When requested, runs reconstruction scripts to separate editable native objects from image layers and visually verifies rendered pages."
+  ],
+  "requirements": [
+    "Python 3.10 or newer (configured via install.py with Pillow, python-pptx, and jsonschema).",
+    "An image-generation capability in your AI client (such as Codex image generation) or a configured OpenAI-compatible image API (such as the optional FengYun AI backend).",
+    "Microsoft PowerPoint, or LibreOffice paired with Poppler, to render and visually verify exported PPTX slides."
+  ],
+  "examplePrompts": [
+    "Turn this competition proposal PDF into a 12-slide presentation plan and show four style previews before generating.",
+    "Build a 10-slide project update from this report, generate the image deck, and reconstruct an editable PPTX.",
+    "Reconstruct these scanned presentation slides into an editable PowerPoint file with native text and tables.",
+    "Create a reading-share slide deck in English from these book notes with concise speaker notes for each slide."
+  ],
+  "tags": [
+    "slides",
+    "powerpoint",
+    "presentations",
+    "editable pptx",
+    "competition deck"
+  ]
+}

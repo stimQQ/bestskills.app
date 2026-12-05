@@ -1,0 +1,46 @@
+{
+  "tagline": "Audits scientific papers at the claim level and tracks cumulative literature sweeps to surface feasible project opportunities.",
+  "overview": [
+    "Paper Opportunity Radar is an evidence-auditing and research-scouting skill for researchers, founders, R&D teams, and technical analysts. Instead of summarizing daily paper feeds at face value, it builds a cumulative, deduplicated paper database on a chosen topic, audits individual claims and methods, checks whether results were later replicated or retracted, and highlights overlooked project or business opportunities.",
+    "Unlike ordinary literature summaries, the skill enforces strict verification standards: it searches across multiple scholarly indexes such as OpenAlex, Crossref, Semantic Scholar, arXiv, and PubMed, tracks exact search queries and cursors in a persistent workspace, and inspects up to five full papers per standard run. It separates author claims from independent replications, flags integrity concerns or retractions responsibly, and scores evidence strength, novelty, feasibility, and user value separately so strong hype never masks weak data.",
+    "Each run updates your local corpus, claim-level paper dossiers, an opportunity ledger with prior-art checks and cheapest decisive experiments, and a dated report with verifiable citations. It caps abstract-only papers at low evidence scores without bypassing paywalls, and runs on demand—to run daily, you connect the provided recurring prompt to your own scheduler."
+  ],
+  "capabilities": [
+    "Builds a resumable local paper corpus across new releases, historical archive slices, and forward or backward citation graphs.",
+    "Audits individual paper claims against methods, sample sizes, controls, data provenance, corrections, and retraction notices.",
+    "Assigns clear evidence verdicts and caps abstract-only reviews without bypassing paywalls or guessing missing methods.",
+    "Checks later papers, patents, open-source repositories, and existing products before labeling an opportunity unexplored.",
+    "Ranks candidate projects by technical feasibility, blockers, and cheapest decisive test rather than excitement.",
+    "Produces source-grounded daily reports where facts, author claims, inferences, and unknowns stay visibly separate."
+  ],
+  "useCases": [
+    "You want to monitor a fast-moving research area such as solid-state batteries or protein folding and separate reproducible breakthroughs from overhyped preprints.",
+    "You are looking for under-cited academic mechanisms that have become practical to commercialize now that sensors or compute are cheaper.",
+    "You found a striking paper and need a claim-by-claim audit of its methods, follow-up replications, and possible contradictions before building on it.",
+    "You want a structured daily research radar that remembers what it already searched and picks up where the last sweep left off."
+  ],
+  "howItWorks": [
+    "Frames your topic with inclusion rules, mechanism synonyms, and skeptical terms, then saves the search plan in a dedicated local workspace.",
+    "Reads existing state files so cumulative runs resume cleanly without restarting or duplicating previously screened papers.",
+    "Queries multiple academic indexes and web search across new papers, historical backfill bands, and citation follow-ups, logging every query.",
+    "Deep-audits selected papers claim by claim using Crossref, Retraction Watch signals, and replication checks, then writes individual paper dossiers.",
+    "Tests candidate ideas against prior art and feasibility rubrics, updates the opportunity ledger, and delivers a dated report with handoff instructions."
+  ],
+  "requirements": [
+    "Web search or HTTP access to query scholarly databases such as OpenAlex, Crossref, Semantic Scholar, arXiv, or PubMed",
+    "A recurring task scheduler if you want automated daily runs instead of manual sweeps"
+  ],
+  "examplePrompts": [
+    "Run an initial Paper Opportunity Radar sweep on non-invasive continuous glucose monitoring and highlight feasible project ideas.",
+    "Audit this paper's core claims, check for failed replications or corrections, and tell me if the mechanism is solid enough to build on.",
+    "Continue yesterday's cumulative sweep on acoustic metamaterials and audit the top five queued papers.",
+    "Search buried pre-2020 robotics manipulation papers for ideas that are newly practical with today's cheaper cameras and compute."
+  ],
+  "tags": [
+    "research",
+    "papers",
+    "literature review",
+    "fact checking",
+    "opportunity scouting"
+  ]
+}

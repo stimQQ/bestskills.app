@@ -1,0 +1,45 @@
+{
+  "tagline": "Plans, writes, designs, and audits email campaigns and lifecycle flows with strict anti-slop copy rules and human-approved send gates.",
+  "overview": [
+    "Email Marketing Bible turns an AI agent into a careful email marketing operator for founders, marketers, and agencies running Klaviyo, Mailchimp, Brevo, Kit, or other email platforms via MCP, API, or connectors. It covers newsletters, welcome series, abandoned-cart and post-purchase flows, list segmentation, deliverability troubleshooting, cold outbound, SMS, RCS, WhatsApp, and privacy laws like GDPR and CAN-SPAM.",
+    "What sets it apart is its strict safety architecture and editorial rules. The agent defaults to drafts and small seed-list inbox tests, refuses to schedule or send to more than one person until you inspect a full pre-send packet and explicitly reply 'send it', checks SPF, DKIM, and DMARC sender verification plus Gmail Postmaster spam thresholds, lints copy against banned AI clichés, and outputs inbox-safe MJML, React Email, or Maizzle rather than fragile raw HTML.",
+    "You get audited lifecycle flows, crisp non-robotic copy, and verified drafts ready for your final approval. Because inbox rules, pricing, and platform features change over time, benchmark figures and dated facts in its reference guides are treated as starting hypotheses and verified live whenever a campaign decision depends on current numbers."
+  ],
+  "capabilities": [
+    "Enforces a hard approval gate so bulk campaigns and live flows never send without your explicit 'send it' confirmation",
+    "Runs pre-send checks covering audience suppressions, one-click unsubscribe, physical address, SPF/DKIM/DMARC alignment, and spam rate",
+    "Lints drafts against common AI phrasing patterns and enforces concrete brand facts and varied sentence rhythm",
+    "Compiles responsive, dark-mode-safe email layouts using MJML, React Email, or Maizzle instead of raw HTML",
+    "Diagnoses spam placement, bounce spikes, domain warm-up plans, and ESP migrations while protecting opt-out suppression lists",
+    "Advises on list segmentation, A/B measurement, cold email separation, and SMS, RCS, and WhatsApp consent rules"
+  ],
+  "useCases": [
+    "You connected Klaviyo or Mailchimp to your AI assistant and want it to draft campaigns and flows without any risk of sending prematurely.",
+    "Your marketing emails started landing in Gmail spam and you need a step-by-step audit of authentication, suppressions, and complaint rates.",
+    "You want to write a welcome sequence or founder newsletter that sounds specific and human rather than generic AI copy.",
+    "You are migrating from one email provider to another and want a safe domain warm-up and suppression-import checklist."
+  ],
+  "howItWorks": [
+    "Binds to your connected email platform first to verify the active account, sending domain, contact count, and workspace status.",
+    "Reads existing lists, flows, deliverability metrics, and brand assets before drafting copy, building segments, or compiling templates.",
+    "Runs anti-slop copy linting, link checks, dark-mode design checks, and a test send to your own seed addresses.",
+    "Presents a complete pre-send packet—audience size, exclusions, authentication, preview URL, and compliance risks—and waits for you to type 'send it'."
+  ],
+  "requirements": [
+    "An email service provider account (such as Klaviyo, Mailchimp, Brevo, or Kit) connected via MCP, API, or connector when managing live campaigns",
+    "MJML, React Email, or Maizzle if compiling designed email templates locally (optional)"
+  ],
+  "examplePrompts": [
+    "Audit our Klaviyo welcome flow and tell me why our recent campaigns might be hitting Gmail spam.",
+    "Draft a three-part abandoned-cart email sequence in MJML with non-generic copy and send a preview to my seed address.",
+    "Build a pre-send checklist and audience segment for Friday's product launch newsletter, but do not schedule it yet.",
+    "Review our DNS records and suppression export plan before we migrate from Mailchimp to Brevo."
+  ],
+  "tags": [
+    "email-marketing",
+    "deliverability",
+    "copywriting",
+    "klaviyo",
+    "newsletters"
+  ]
+}

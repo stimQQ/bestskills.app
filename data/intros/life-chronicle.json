@@ -1,0 +1,46 @@
+{
+  "tagline": "Turns verified life milestones and real photos into illustrated biography posters and HTML timelines with transparent portrait cutouts.",
+  "overview": [
+    "Written in Chinese, Life Chronicle helps writers, editors, and researchers turn a person's life story into visual timeline posters. Instead of writing plain text summaries or resumes, it turns turning points and verified historical dates into structured visual pages with real photographs, exporting both editable HTML pages and ready-to-share PNG images.",
+    "Rather than letting the AI invent dates or layouts freely, the workflow verifies identity and source dates first, marks uncertain dates as approximate, and uses a Python script to randomly pick among three templates—photo wall with timeline, center grid, or circular photo ring—unless you choose one. It pairs a cut-out main portrait with real scene photos and loads Noto Serif SC fonts from Feishu's font mirror.",
+    "You receive a PNG poster, an HTML page, an editable schema file, a source list for every event, and the template selection record. Timeline spacing reflects event order rather than exact year gaps, and if no verifiable milestones exist, it delivers a written fact sheet instead of inventing a chronology."
+  ],
+  "capabilities": [
+    "Verify biographical facts, avoid namesake confusion, and mark uncertain dates as approximate without inventing missing days or months.",
+    "Choose or randomly assign three poster layouts (photo-wall timeline, center grid, or photo ring) in horizontal or vertical orientation.",
+    "Cut out main portraits into transparent PNGs with white outlines using local rembg scripts or Doubao MediaKit.",
+    "Match each milestone with real scene photographs and note discrepancies when a photo's year differs from the event.",
+    "Export editable page schemas, self-contained HTML files, PNG posters, and full event source checklists."
+  ],
+  "useCases": [
+    "You are preparing a feature profile on a historical figure and need an illustrated life timeline with verified dates and photo credits.",
+    "You want to create a tribute poster for a retiring colleague or family elder from milestone photos without using design software.",
+    "You are curating an editorial or museum biography series and need consistent landscape or portrait visual timelines."
+  ],
+  "howItWorks": [
+    "Confirm the subject's identity, gather two to eight verifiable biographical events per page, and record each source and date precision.",
+    "Run the Python template-selection script to pick photo wall, center grid, or photo ring—or apply the layout you requested.",
+    "Remove the background from the main portrait using the local cutout script or Doubao MediaKit, and gather real scene photos for each milestone.",
+    "Build the editable page layout with Noto Serif SC typography via Feishu's font mirror and verify labels, dates, and margins.",
+    "Render the final HTML and PNG files using Playwright and Chromium, delivered alongside an event source list."
+  ],
+  "requirements": [
+    "Python 3.10 or later with Pillow 12.1.0 for image processing and layout building",
+    "Playwright 1.60.0 and Chromium (or a local Chrome browser) to export HTML pages to PNG",
+    "Optional: rembg (CPU) for local background removal, or a pre-cut transparent PNG portrait",
+    "Optional: Doubao MediaKit (byted-mediakit-image) access if using cloud portrait cutouts instead of local rembg",
+    "Network access to Feishu's font CDN (miaoda.feishu.cn) and ByteDance's VInfo SDK mirror for HTML rendering"
+  ],
+  "examplePrompts": [
+    "Create a life chronicle poster for physicist Wu Chien-shiung covering six key career milestones with sources.",
+    "Turn these biographical notes and family photos into a vertical timeline poster for my grandfather's 80th birthday.",
+    "Build a circular photo-ring biography graphic for architect I. M. Pei in landscape format."
+  ],
+  "tags": [
+    "biography",
+    "timeline",
+    "posters",
+    "chinese",
+    "design"
+  ]
+}

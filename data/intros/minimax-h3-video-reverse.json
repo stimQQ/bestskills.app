@@ -1,0 +1,44 @@
+{
+  "tagline": "Inspects reference videos, confirms narrative understanding in Chinese first, then builds verified MiniMax H3 generation prompts.",
+  "overview": [
+    "Minimax H3 Video Reverse is a Chinese-first video analysis and prompt reverse-engineering workflow designed for AI video creators targeting MiniMax H3. Rather than guessing a video's hidden original prompt or fabricating unseen details, it separates visual observation, user confirmation, and prompt compilation so every shot prompt matches what actually happens on screen.",
+    "Its signature safeguard is a two-stage confirmation loop: first the agent inspects the video across global, shot-cut, dense-action, and ending passes (with optional local Python, FFprobe, and FFmpeg frame-sampling scripts) and summarizes the storyline, visual logic, and key ambiguities in plain Chinese. Only after you confirm or adjust that understanding does it compile copy-ready H3 prompts in AUTO, text-to-video with audio (T2VA), image-to-video (I2V), or DUAL modes.",
+    "If a link cannot be opened or audio cannot be heard, the skill blocks or downgrades output honestly instead of inventing dialogue or music, and handles multi-clip adaptations or 30-second segment splits explicitly against platform duration limits. It delivers copy-ready prompts, analysis notes, and validated production contracts—it does not render videos or claim to recover a creator's hidden original prompt."
+  ],
+  "capabilities": [
+    "Analyzes reference videos by real shot boundaries, camera perspective, contact stages, and final resting states.",
+    "Presents a concise Chinese narrative summary and waits for user confirmation before outputting copyable prompts.",
+    "Outputs MiniMax H3 three-field blocks across AUTO, T2VA, I2V (first-frame and first/end-frame), and DUAL routes.",
+    "Tracks observed versus uncertain facts and refuses to invent unheard audio, dialogue, or off-screen endings.",
+    "Handles explicit adaptations—such as duration changes, subject swaps, or multi-job splits—while preserving source facts.",
+    "Includes Python helpers to probe video metadata, sample timestamped frames, build review sheets, and validate prompt contracts."
+  ],
+  "useCases": [
+    "You have a short reference clip and want verified first-frame image prompts plus motion prompts to recreate each shot in MiniMax H3.",
+    "You want to adapt a multi-shot commercial into a 30-second sequence split cleanly into platform-length jobs with consistent visual anchors.",
+    "You need an exact breakdown of a fast-action product demo where occlusions and ending states must be confirmed before generating prompts."
+  ],
+  "howItWorks": [
+    "The agent checks whether it can actually inspect the reference video frames and audio, using local FFprobe or FFmpeg scripts if available, and blocks if only an unreadable link is provided.",
+    "It inspects shot cuts, viewpoints, action phases, text, and audio boundaries to build an internal fact sheet marking what is directly observed versus uncertain.",
+    "It shares a plain Chinese summary of what happens, how shots connect, and one or two key questions, pausing until you confirm or correct the interpretation (unless you explicitly skip confirmation).",
+    "Once confirmed, it compiles verified H3 prompt blocks—and optional analysis.md, prompts.md, and contract.json files—matching your chosen T2VA, I2V, or DUAL workflow."
+  ],
+  "requirements": [
+    "An AI host capable of viewing video or extracted frame images for visual verification",
+    "Python 3, FFprobe, and FFmpeg (optional, used locally to inspect metadata, sample key frames, and validate prompt contracts)"
+  ],
+  "examplePrompts": [
+    "Reverse-engineer reference.mp4 into MiniMax H3 shot-by-shot I2V prompts—summarize the story in Chinese for me to confirm first.",
+    "Analyze this 10-second product clip and produce both T2VA and I2V (DUAL) H3 prompt blocks.",
+    "Adapt this reference video into a 30-second segmented plan for MiniMax H3 while keeping the original soundtrack handoff.",
+    "Extract the first-frame image prompt and motion prompt for each real shot in demo.mp4 without guessing unseen details."
+  ],
+  "tags": [
+    "video prompts",
+    "minimax",
+    "reverse engineering",
+    "chinese",
+    "storyboard"
+  ]
+}

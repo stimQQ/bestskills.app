@@ -1,0 +1,40 @@
+{
+  "tagline": "Translates local PDFs and scanned pages into Vietnamese or other Latin-script languages while keeping original layouts, math, and tables intact.",
+  "overview": [
+    "PDF Translate turns English or other source PDFs into Vietnamese by default, or other Latin-script languages, without altering your original file. Built around a bundled PDF layout engine, it is designed for students, researchers, and professionals working with technical papers, manuals, or scanned documents who want the translated pages to look like the original.",
+    "Unlike pasting text into a web translator, it extracts prose segments while locking formulas, code placeholders, inline bold or italic styles, figures, and page geometry in place. You can run it in Google mode for long books and batches, or switch to handoff mode so your AI agent translates extracted segments locally with full context and terminology consistency.",
+    "For image-only scans, an optional OCR mode reads safe prose while deliberately skipping complex tables, formulas, or unclear reading orders so nothing gets mangled. It cannot output Chinese, Japanese, Korean, Thai, Arabic, or other complex-script targets, and Google mode sends document text to Google while pausing for 10 minutes if rate-limited."
+  ],
+  "capabilities": [
+    "Translates local PDFs into Vietnamese or other Latin-script languages while keeping original page counts, formulas, and layout.",
+    "Produces side-by-side, alternating-page, or layered bilingual PDFs alongside the translated output.",
+    "Extracts segments to JSONL in handoff mode for terminology-accurate AI translation without sending text to Google.",
+    "Applies opt-in OCR to image-only scans while safely leaving complex tables, formulas, and figures untouched.",
+    "Processes selected page ranges or batch queues, caching finished segments so interrupted runs can resume."
+  ],
+  "useCases": [
+    "You have a 40-page technical manual with diagrams and equations that you need translated into Vietnamese without breaking the layout.",
+    "You are translating a confidential five-page contract and want local handoff mode so no text leaves your machine for Google Translate.",
+    "You have a scanned textbook chapter and need an OCR-assisted Vietnamese draft plus a side-by-side bilingual copy for studying.",
+    "A previous batch translation hit a Google rate limit and you need to resume from cached segments and verify every page."
+  ],
+  "howItWorks": [
+    "You specify the PDF path, target Latin-script language, optional page range, and whether to use Google mode or local handoff mode.",
+    "In Google mode, the Python runner extracts layout segments and translates one page at a time through Google Translate, caching progress.",
+    "In handoff mode, it exports segments with protected formula and formatting tags into a JSONL file for the AI agent to translate, then rebuilds the PDF.",
+    "Before finishing, the agent checks page counts, extracted text, and rendered pages if available, reporting any deliberately preserved tables or untranslated scan regions."
+  ],
+  "requirements": [
+    "Python 3.11 or 3.12 with a dedicated virtual environment for the bundled translation libraries.",
+    "Internet access on first run to download layout and font assets (unless using the packaged Windows app).",
+    "Internet access during Google mode runs; not needed for local handoff mode.",
+    "Optional: confirm privacy before using Google mode on sensitive documents, as extracted text is sent to Google Translate."
+  ],
+  "examplePrompts": [
+    "Translate paper.pdf into Vietnamese and save a side-by-side bilingual copy as well.",
+    "Use handoff mode to translate pages 1 to 5 of this technical PDF into Vietnamese without sending text to Google.",
+    "Run OCR translation on this scanned PDF chapter and tell me which tables or figures stayed untranslated.",
+    "Translate these three PDFs into French one by one and stop if Google blocks the queue."
+  ],
+  "tags": ["pdf", "translation", "vietnamese", "ocr", "bilingual"]
+}

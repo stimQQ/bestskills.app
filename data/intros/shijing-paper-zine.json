@@ -1,0 +1,38 @@
+{
+  "tagline": "Turns everyday snapshots into quiet paper-editorial zine posters with torn-edge photo fragments, sparse line drawing, and one print color.",
+  "overview": [
+    "Shijing Paper Zine is a visual-design workflow for photographers, creators, and casual phone shooters who want ordinary snapshots transformed into calm, print-inspired editorial posters. It handles portraits, pets, food, interiors, streets, architecture, landscapes, and daily objects, supporting minimal micro-copy in either English (one to five words) or Chinese (up to eight characters).",
+    "Instead of applying a generic filter, the skill builds a six-part Scene Note from your photo—picking one recognizable anchor, a spatial relationship, an eye path, a quiet background to turn into paper, repeated clutter to remove, and one meaningful structural color. It chooses between pixel-preserving mode for exact faces or products and generative reconstruction for non-critical scenes.",
+    "You receive a flat, scan-like 3:4 poster with 40-60% fibrous paper whitespace, an irregular hand-torn photo edge, simplified drawing that strips 60-85% of small clutter, and a brief note explaining what changed. It also builds cohesive three-poster series with a cover and source-to-poster comparisons while avoiding heavy shadows, sticker borders, or 3D mockups."
+  ],
+  "capabilities": [
+    "Transforms casual phone photos into flat 3:4 editorial posters with generous warm cream or neutral paper whitespace.",
+    "Preserves exact faces, products, and signs in pixel-preserving mode or reinterprets open scenes in generative mode.",
+    "Creates an irregular hand-torn boundary linking the photo fragment, simplified line or print drawing, and paper field.",
+    "Selects one structural color from the photo to guide eye movement and balance visual weight without decorative clutter.",
+    "Produces consistent three-poster series with unequal-fragment covers and side-by-side original-to-poster comparisons.",
+    "Runs a full-size and thumbnail quality check with one targeted revision to avoid sticker borders or filter effects."
+  ],
+  "useCases": [
+    "You took a quick phone snapshot of your cat by a window and want a quiet, tactile editorial poster without losing its likeness.",
+    "You have three street and cafe photos from a weekend walk and want a cohesive zine cover and poster series.",
+    "You want to turn a cluttered travel or food photo into a calm print-style page with minimal wording."
+  ],
+  "howItWorks": [
+    "Inspects your photo, chooses pixel-preserving or generative mode based on identity-critical details, and writes a six-part Scene Note.",
+    "Routes the composition by subject type and maps 30-45% photo fragment, 40-60% fibrous paper, one drawing style, and one structural hue.",
+    "Generates the flat poster with a hand-torn paper edge and optional typewriter or pencil micro-copy, avoiding shadows, tape, or 3D mockups.",
+    "Checks the output at full size and thumbnail size against a quality gate, making one focused fix if needed before explaining the design choices."
+  ],
+  "requirements": [
+    "An image-capable AI agent or image-generation tool (plus a compositing canvas if using pixel-preserving mode).",
+    "At least one source photograph you own or have permission to use."
+  ],
+  "examplePrompts": [
+    "Turn this coffee-shop corner photo into a Shijing Paper Zine poster with pixel-preserving mode and no text.",
+    "Create a cohesive three-poster zine series and cover from these three street snapshots.",
+    "Make a quiet 3:4 editorial poster from this portrait of my dog, keeping the face exact and removing background clutter.",
+    "Design a source-to-poster comparison using this rainy train station snapshot and the three-word caption 'Wait for rain'."
+  ],
+  "tags": ["editorial design", "posters", "zine", "photo styling", "collage"]
+}

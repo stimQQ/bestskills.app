@@ -1,0 +1,45 @@
+{
+  "tagline": "Connects your AI agent to Anki via AnkiConnect to search, create, edit, suspend, and sync flashcard decks safely.",
+  "overview": [
+    "Anki Connect lets students, language learners, and spaced-repetition users inspect and manage their local Anki flashcard collection through natural conversation. It connects directly to the AnkiConnect plugin running inside the desktop Anki app, giving your agent structured access to decks, notes, cards, note templates, media files, study statistics, and cloud sync.",
+    "Instead of guessing API payloads or risking accidental card loss, the agent crafts structured JSON requests with jq and sends them via curl to AnkiConnect's local HTTP endpoint on port 8765. It follows a strict safety policy: read-only searches and previews run directly, while any modifying or destructive action—such as adding, updating, deleting, suspending, or rescheduling notes and cards—requires a single grouped confirmation from you first, showing the scope and count.",
+    "The skill also guards against common Anki pitfalls: it warns you not to leave a note open in the Anki browser editor during updates (which can block changes), notes that macOS users should keep Anki in the foreground or disable App Nap so the local server stays responsive, and clarifies that deck deletion only removes cards when explicitly requested."
+  ],
+  "capabilities": [
+    "Lists decks, inspects note models, previews note fields, and queries cards using Anki search syntax.",
+    "Adds new notes in batches after running preflight checks with canAddNotes.",
+    "Updates note fields, replaces tags, suspends or unsuspends cards, and moves cards between decks.",
+    "Uploads, retrieves, and removes media files and triggers AnkiWeb collection synchronization.",
+    "Batches multiple AnkiConnect calls using the multi action to reduce round-trips.",
+    "Enforces mandatory user confirmation before any note, card, deck, or model modification."
+  ],
+  "useCases": [
+    "You want to find all due or suspended cards in your French verb deck and update their tags in one batch.",
+    "You prepared 50 vocabulary pairs in a chat and want to verify and add them as new Anki notes with confirmation.",
+    "You want to check today's review count, inspect a note template's fields, and sync your Anki collection."
+  ],
+  "howItWorks": [
+    "The agent checks that Anki is open and verifies that AnkiConnect responds on http://127.0.0.1:8765 with API version 6.",
+    "It translates your request into Anki search queries or AnkiConnect action names and runs read-only previews first.",
+    "If the request adds, edits, moves, suspends, reschedules, or deletes data, it asks you to confirm the exact scope and item count once.",
+    "After confirmation, it builds JSON payloads with jq, runs them via curl (batching with multi when appropriate), checks each response for errors, and summarizes the returned IDs."
+  ],
+  "requirements": [
+    "Anki desktop application running locally",
+    "AnkiConnect add-on installed and listening on http://127.0.0.1:8765",
+    "curl and jq installed on your command line"
+  ],
+  "examplePrompts": [
+    "List all my Anki decks and show how many cards I reviewed today.",
+    "Find all notes in deck:French tagged verbs, preview five of them, and add the tag grammar after I confirm.",
+    "Check if these 10 new flashcard notes can be added to my Medical deck, then create them once I approve.",
+    "Suspend all cards in my Biology deck that are tagged chapter-1 and sync my Anki collection."
+  ],
+  "tags": [
+    "anki",
+    "flashcards",
+    "spaced repetition",
+    "study",
+    "automation"
+  ]
+}

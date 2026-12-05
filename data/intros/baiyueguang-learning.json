@@ -1,0 +1,39 @@
+{
+  "tagline": "Turns any study concept into an investigable network of sources, related ideas, prerequisites, and next leads instead of rote memorization.",
+  "overview": [
+    "Written in Chinese, Baiyueguang Learning is a study framework for students, self-learners, and curious readers who get stuck trying to memorize textbook definitions and conclusions. Rather than treating a concept as an isolated paragraph to cram, it teaches you to investigate a topic the way you would explore an unfamiliar social media profile and its surrounding network.",
+    "Whenever you enter a concept from any discipline, the agent runs a six-step translation into a structured investigation report. It frames the concept as an Account and breaks down its Information Sources (where it gets its ideas), Following List (concepts that often appear alongside it), Likes (most representative facts), Bookmarks (must-keep takeaways), History (prerequisites needed first), and Mutual Friends (connected fields).",
+    "It also separates repeated background information from genuinely new insights and ends by pointing to the single best Next Lead to study next. Because it is a pure conceptual thinking template, it works entirely through text without needing external software, though its labels and output structure are written in Chinese."
+  ],
+  "capabilities": [
+    "Translate abstract textbook definitions into an intuitive, structured investigation report in Chinese.",
+    "Identify prerequisite knowledge (History) and primary origins (Information Sources) before diving into advanced details.",
+    "Map co-occurring concepts (Following List) and cross-disciplinary links (Mutual Friends) into a clear relationship network.",
+    "Separate repeated background information from genuinely new insights to focus study time.",
+    "Recommend the highest-value next concept (Next Lead) to keep learning momentum going."
+  ],
+  "useCases": [
+    "You are starting a difficult university topic like Fourier transforms or macroeconomic equilibrium and want to see how it connects to what you already know.",
+    "You feel overwhelmed by long textbook definitions and want a structured map of prerequisites, key takeaways, and related ideas.",
+    "You are building a personal study notebook in Chinese and want a repeatable template for exploring new concepts one clue at a time."
+  ],
+  "howItWorks": [
+    "Take the concept or topic you want to learn and frame it as the central Account under investigation.",
+    "Trace where the concept originates, what prerequisites come before it, and which neighboring ideas or fields connect to it.",
+    "Filter the core information into representative highlights, must-save essentials, repeated facts, and genuinely new insights.",
+    "Output the complete structured investigation report in Chinese and finish with one recommended Next Lead to explore next."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Investigate the concept of backpropagation using the Baiyueguang Learning Method.",
+    "Break down Shannon entropy into an information network with prerequisites, related concepts, and a next study lead.",
+    "Turn supply-side structural reform into a structured investigation report instead of a textbook definition."
+  ],
+  "tags": [
+    "learning",
+    "study-method",
+    "chinese",
+    "mental-models",
+    "education"
+  ]
+}

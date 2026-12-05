@@ -1,0 +1,44 @@
+{
+  "tagline": "Builds personalized triathlon, marathon, and ultra-endurance plans from Strava history or manual fitness data, rendered as an interactive calendar.",
+  "overview": [
+    "Claude Coach acts as an endurance training planner for runners, cyclists, swimmers, triathletes, and ultra-endurance athletes preparing for a target race. It handles both athletes who want to connect their Strava account for detailed historical analysis and those who prefer describing their recent weekly training routine and race history manually.",
+    "If you connect Strava, a built-in CLI tool syncs up to two years of workouts into a local SQLite database so the agent can inspect your training load, strengths, limiters, and preferred units. After validating its fitness assessment with you, it establishes heart-rate, power, or swim pace zones and structures multi-week base, build, peak, and taper phases that avoid back-to-back sessions in the same sport.",
+    "The finished plan is saved as a structured JSON file whose workout durations accurately match every warm-up, interval, and cool-down segment, then rendered into a standalone interactive HTML calendar. You can browse workouts by week, inspect full session details, and check off completed days right in your local web browser."
+  ],
+  "capabilities": [
+    "Syncs up to two years of Strava workout history into a local SQLite database or builds plans from manual intake.",
+    "Evaluates fitness foundation, weekly volume, strengths, limiters, and schedule or injury constraints.",
+    "Calculates personalized training zones for running heart rate, cycling power (FTP), and swimming pace (CSS).",
+    "Designs periodized multi-week training schedules with recovery weeks, strength work, and race-specific tapers.",
+    "Includes race-day pacing and carbohydrate/fluid nutrition guidance tailored to your target event.",
+    "Exports a structured JSON plan and renders an offline, dark-mode interactive HTML calendar with local progress tracking."
+  ],
+  "useCases": [
+    "You registered for an Ironman 70.3 five months from now and want a structured plan built from your last two years of Strava data.",
+    "You do not use Strava, but you run 30 km a week and want a conservative 16-week marathon plan with clear pace zones.",
+    "You travel twice a month for work and need a triathlon schedule that adapts pool days to weekdays and keeps workout times accurate."
+  ],
+  "howItWorks": [
+    "The agent checks for an existing local workout database or asks whether you want to connect Strava or enter fitness details manually.",
+    "If using Strava, it walks you through creating a Strava API app, authorizing in your browser, and syncing activities via npx claude-coach.",
+    "It summarizes your current fitness, strengths, and constraints and confirms the assessment with you before prescribing workouts.",
+    "It sets training zones and weekly volume targets, builds the phased schedule with race-day strategy, and saves a validated JSON plan.",
+    "Finally, it runs the renderer to generate an interactive HTML file you can open in any web browser."
+  ],
+  "requirements": [
+    "Node.js and npx (Node.js 22.5+ uses built-in SQLite; older versions also need the sqlite3 CLI tool)",
+    "A Strava account and Strava API application credentials (Client ID and Client Secret) only if syncing Strava history"
+  ],
+  "examplePrompts": [
+    "Create a 20-week Ironman 70.3 training plan starting from my Strava history and render the HTML calendar.",
+    "Build a 16-week marathon plan for an October race using my manual running times and a limit of 5 training days per week.",
+    "Sync my latest Strava workouts and adjust the final four weeks of my plan for a proper taper and race-day nutrition strategy."
+  ],
+  "tags": [
+    "triathlon",
+    "marathon",
+    "training-plan",
+    "strava",
+    "endurance-sports"
+  ]
+}

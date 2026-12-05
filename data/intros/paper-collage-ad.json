@@ -1,0 +1,47 @@
+{
+  "tagline": "Produces a finished stop-motion paper-collage product ad from concept and script sign-off to narrated, sound-mixed, stream-verified MP4.",
+  "overview": [
+    "Paper Collage Ad is an end-to-end commercial video workflow for designers, marketers, and indie makers who want a playful stop-motion paper-cut advertisement for a product, supporting both Chinese and English scripts. Instead of handing you loose prompts or standalone images, it drives the entire production pipeline from creative metaphor and storyboard to rendered MP4.",
+    "The workflow enforces a hard approval gate on the script and storyboard before generating a single visual or voice take, requires real product icons, logos, and screenshots so models never invent brand marks, and locks paper grain, halftone dots, cut edges, and drop shadows from an approved anchor frame. For motion, it separates creative generation from deterministic assembly: you can animate with an AI video model like Seedance, draft quick edits with Gemini Omni via ChatCut, build precise logo and UI motion in HyperFrames (HTML and GSAP), or use local FFmpeg layered stop-motion scripts.",
+    "Audio production supports candidate selection across external TTS, macOS Tingting, or optional Apple Silicon voice cloning from an authorized 6 to 12 second clip via IndexTTS-2 MLX—disclosed as AI-generated and kept outside the skill folder. Each scene adjusts picture duration before compressing speech, ducks background music to about -16 LUFS, and passes FFprobe stream and contact-sheet checks."
+  ],
+  "capabilities": [
+    "Enforces a mandatory script, visual metaphor, and beat-by-beat storyboard approval gate before any rendering begins.",
+    "Locks real brand logos, UI screenshots, paper grain, halftone dots, and shadow depth across every generated keyframe.",
+    "Animates scenes via AI image-to-video models, optional Gemini Omni drafts, HyperFrames HTML/GSAP compositions, or local FFmpeg cutout scripts.",
+    "Generates scene-by-scene narration using external TTS, macOS say (Tingting), or authorized local IndexTTS-2 MLX voice cloning on Apple Silicon.",
+    "Balances narration, sound effects, and background music with voice-triggered ducking to around -16 LUFS.",
+    "Verifies H.264 and AAC durations, frame counts, contact sheets, and opening/CTA holds with FFprobe to prevent truncated streams."
+  ],
+  "useCases": [
+    "You have a desktop or mobile app and want a 30-second paper-collage launch ad built around one clear visual metaphor.",
+    "You have static paper-cut keyframes and want them animated with stop-motion cutout entrances, narration, and sound effects.",
+    "You need precise animated brand logos and crisp on-screen URLs that AI video generators usually misspell or distort.",
+    "You want to narrate a Chinese or English product ad using an authorized reference voice cloned locally without uploading private audio."
+  ],
+  "howItWorks": [
+    "The agent checks core tools with check-deps.sh, gathers your product brief and real brand assets, and writes a concept, storyboard, and dialogue for your sign-off.",
+    "Once approved, it generates and locks a style-anchor first frame, then produces consistent scene keyframes or layered transparent PNG cutouts.",
+    "It animates each scene separately using HyperFrames, local FFmpeg scripts, or connected video generators so timing stays reversible.",
+    "It generates candidate narration takes and music cues for your selection, mixes audio to match scene durations, and renders and validates the final MP4."
+  ],
+  "requirements": [
+    "ffmpeg, ffprobe, Node.js 18 or newer, and bash",
+    "External image, video, or music generators when not using local FFmpeg still or layered animation (such as Seedance via arkcli, or HyperFrames with headless Chrome)",
+    "Optional: ChatCut plugin with a signed-in account and video entitlement for Gemini Omni drafting",
+    "Optional: Apple Silicon Mac, uv, demucs, and huggingface_hub CLI for local IndexTTS-2 reference-voice cloning (macOS say provides a built-in TTS fallback)"
+  ],
+  "examplePrompts": [
+    "Create a 30-second 16:9 paper-collage advertisement for our desktop file organizer app using our logo and screenshots.",
+    "Turn these five approved paper-cut keyframes into an animated ad with local stop-motion layer entrances and sound effects.",
+    "Use HyperFrames to animate our spinning paper-cut app icon and crisp URL card without morphing the logo.",
+    "Clone this authorized 8-second Chinese voice sample locally on Apple Silicon and mix it into the scene renders."
+  ],
+  "tags": [
+    "video production",
+    "paper collage",
+    "advertisement",
+    "ffmpeg",
+    "voice cloning"
+  ]
+}

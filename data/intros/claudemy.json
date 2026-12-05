@@ -1,0 +1,46 @@
+{
+  "tagline": "Turns any topic or writer's archive into a short audio course with two-voice lessons, source-cited summary cards, and small practice tasks.",
+  "overview": [
+    "Claudemy is built for self-directed learners who want to study a subject or a specific writer's body of work without getting lost in scattered articles or long textbooks. You supply a topic, your starting experience level, and an optional lesson count (12 by default), or name a writer whose blog or Substack archive you want turned into a class, and it produces an audio-first course with two-minute episodes, one-screen summary cards, and a personal playbook.",
+    "Instead of inventing lessons from memory, the skill searches the web to map 12 to 18 sub-topics, collects 20 to 40 real source pages—capping any site at three pages and deliberately including dissenting viewpoints—and saves every page locally. Parallel reader helpers summarize batches into an agreement map that shows how many sources support each idea and where experts split, then verify that every factual claim and citation URL traces back to a downloaded file before producing Lesson 1 as a sample for your review.",
+    "After you approve the sample lesson's tone and pacing, it writes and checks the remaining scripts, renders MP3 audio via ElevenLabs or free built-in macOS voices, and packages combined cards and zip bundles. For health, legal, financial, and safety topics, it notes where guidance depends on personal circumstances; if an author's archive is paywalled or requires JavaScript, it tells you plainly and offers general web research instead."
+  ],
+  "capabilities": [
+    "Maps 12 to 18 sub-topics and downloads 20 to 40 web pages or a chosen author's blog or Substack archive.",
+    "Clusters research notes into an agreement map showing where sources align and where credible viewpoints diverge.",
+    "Writes two-host, two-minute lesson scripts paired with one-screen summary cards and two-to-fifteen-minute practice tasks.",
+    "Verifies every claim and cited URL against locally saved source pages using a validation script before rendering.",
+    "Renders MP3 audio lessons using ElevenLabs voices or free macOS speech synthesis and bundles shareable zip archives."
+  ],
+  "useCases": [
+    "You want to learn salary negotiation or sourdough baking during your daily walk and prefer two-minute audio episodes over dense reading.",
+    "You follow an essayist on Substack or a personal blog and want their archive organized into a structured twelve-lesson study course.",
+    "You are preparing for technical interviews and want to know which advice most practitioners agree on versus where opinions conflict."
+  ],
+  "howItWorks": [
+    "Takes your topic, experience level, optional lesson count, and an optional author name if you want a single-creator course.",
+    "Maps sub-topics and runs Python scraping scripts to save 20 to 40 real web pages or the author's published archive locally.",
+    "Reads downloaded pages in parallel, builds an agreement map of shared principles and disagreements, and drafts a multi-arc lesson plan.",
+    "Creates and renders Lesson 1 first—sending the audio and summary card—so you can shape the format before the rest are produced.",
+    "Generates, fact-checks, and renders all remaining lessons into MP3s, adds an effort-tracking playbook, and packages the deliverables."
+  ],
+  "requirements": [
+    "Python 3 with the beautifulsoup4 package installed",
+    "ffmpeg for rendering and packaging MP3 audio files",
+    "An ElevenLabs API key for natural two-voice audio (optional; falls back to free built-in voices on macOS)",
+    "Web search access in your agent session to find real source pages"
+  ],
+  "examplePrompts": [
+    "Make me a 12-lesson audio course on salary negotiation for beginners.",
+    "Build a class on product strategy from Ben Thompson's writing as short podcast-style lessons.",
+    "Break sourdough baking down into 8 audio lessons; I already know the basics.",
+    "Teach me technical interviewing with short audio episodes and one small practice task per lesson."
+  ],
+  "tags": [
+    "audio-course",
+    "learning",
+    "research",
+    "podcast",
+    "study-guide"
+  ]
+}

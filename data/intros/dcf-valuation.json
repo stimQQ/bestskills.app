@@ -1,0 +1,43 @@
+{
+  "tagline": "Builds structured Discounted Cash Flow valuation models with WACC calculations, terminal values, and sensitivity tables from company financials.",
+  "overview": [
+    "DCF Valuation guides you through estimating a company's intrinsic value using the Discounted Cash Flow method common in investment banking and equity research. Designed for finance professionals, analysts, and students, it supports English and Chinese and lets you choose between a standard five-year projection, a two-stage high-to-stable growth model, or a three-stage model covering growth, transition, and maturity.",
+    "Rather than outputting a rough guess, it walks step by step through standard corporate finance formulas. It projects Unlevered Free Cash Flow from revenue, EBITDA margins, depreciation, capital expenditures, and working capital changes, calculates the Weighted Average Cost of Capital using CAPM for cost of equity and after-tax cost of debt, estimates terminal value via both Gordon Growth and sector exit multiples, and bridges Enterprise Value to an implied share price.",
+    "Each model includes a WACC-versus-terminal-growth sensitivity grid, driver impact summary, and company risk notes. The skill explicitly states that its models are for educational and informational use rather than investment advice, results depend heavily on your assumptions (with terminal value often driving 60 to 80 percent of total value), and the method does not suit early-stage unprofitable companies."
+  ],
+  "capabilities": [
+    "Builds Standard, Two-Stage, and Three-Stage Discounted Cash Flow valuation models.",
+    "Projects five-year Unlevered Free Cash Flow from revenue growth, EBITDA margin, capex, and working capital assumptions.",
+    "Calculates WACC using CAPM cost of equity, credit spread cost of debt, tax shield, and capital weights.",
+    "Estimates terminal value with both the Gordon Growth Model and sector-specific EBITDA exit multiples.",
+    "Generates WACC-by-terminal-growth sensitivity tables and bridges Enterprise Value to intrinsic value per share."
+  ],
+  "useCases": [
+    "You have five years of historical financials for a SaaS company and want to estimate its fair share price against today's market price.",
+    "You are preparing a finance case study and need a complete free cash flow projection table with clear WACC assumptions.",
+    "You want to see how sensitive a valuation is if the discount rate shifts by 1 percent or terminal growth changes by 0.5 percent.",
+    "You need both Gordon Growth and exit multiple terminal values side by side for a valuation report."
+  ],
+  "howItWorks": [
+    "You provide historical financials (typically 3 to 5 years of revenue, EBITDA, capex, and depreciation), share count, and industry context.",
+    "You specify growth, margin, tax, and discount rate assumptions, or ask the agent to apply industry defaults.",
+    "The agent projects free cash flows, computes WACC and terminal value, and discounts them to Enterprise Value and Equity Value per share.",
+    "It outputs a complete valuation report with assumption tables, cash flow schedules, sensitivity matrices, and risk disclaimers."
+  ],
+  "requirements": [
+    "Optional: an office MCP server (such as office-mcp) if you want the agent to read financial data from Excel files or export workbooks directly."
+  ],
+  "examplePrompts": [
+    "Build a 5-year DCF model for a SaaS company with $500M revenue growing from 25% down to 15% and 100M shares.",
+    "Calculate WACC and intrinsic value per share from these historical income statement and cash flow numbers.",
+    "Run a sensitivity analysis showing how share price changes across WACC from 8% to 10% and terminal growth from 1.5% to 3%.",
+    "Build a two-stage DCF valuation and compare Gordon Growth against a 12x EBITDA exit multiple."
+  ],
+  "tags": [
+    "valuation",
+    "finance",
+    "dcf",
+    "modeling",
+    "investing"
+  ]
+}

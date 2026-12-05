@@ -1,0 +1,42 @@
+{
+  "tagline": "Produces 90-second 2K Chinese historical rap-battle videos end-to-end, from cited lyrics to lip-synced Seedance clips.",
+  "overview": [
+    "Ancient Rap Battle helps Chinese video creators turn rivalries between historical figures—such as Zhuge Liang versus Sima Yi or Yue Fei versus Qin Hui—into complete 90-second, 16:9, 2K AI music videos. Everything runs in Chinese and ends with a finished video formatted for YouTube Shorts, Instagram, Douyin, and Xiaohongshu, complete with source citations under every bar.",
+    "Rather than generating loose AI clips, the skill enforces strict creative and technical rules across nine guided steps. It writes 16 rhyming lines per character backed by verified historical texts, guides two-part song creation in Suno, trims interlude gaps with Whisper timing, creates nine Midjourney character sheets, separates vocals with Demucs, and builds Seedance 2.5 prompt packages timed to 0.01 seconds for accurate lip-sync.",
+    "Once you generate the clips in Jimeng's Seedance 2.5 web app (or submit batches via an optional MiniMax H3 API path after cost approval), local Python and FFmpeg scripts align every shot, assemble 2K 60fps footage, burn gold lyrics and historical footnotes, and generate covers and bilingual captions. It refuses living people, modern politicians, real-person lookalikes, or watermark removal."
+  ],
+  "capabilities": [
+    "Writes 32 Chinese battle bars switching rhymes every four lines, each paired with a verified historical citation.",
+    "Guides two-part Suno music generation and trims interlude pauses precisely using Whisper word timestamps.",
+    "Generates nine consistent Midjourney character turnaround, expression, DJ, crowd, and stage reference prompts.",
+    "Separates clean vocals with Demucs and packs Seedance 2.5 prompts timed to 0.01 seconds per half-line.",
+    "Aligns, assembles, color-grades, and packages 2K 60fps videos with gold subtitles, name cards, and source footnotes.",
+    "Creates 3:4 and 16:9 cover images plus bilingual Instagram, YouTube Shorts, Douyin, and Xiaohongshu captions."
+  ],
+  "useCases": [
+    "You want to launch a Chinese history channel with fast-paced rap battles between famous historical rivals.",
+    "You tried AI music videos before, but character faces drifted between shots and lip-sync fell out of time.",
+    "You want every punchline grounded in real historical records or classical novels with citations displayed on screen.",
+    "You already generated an episode and need to swap a mismatched shot, adjust vocal pitch, or re-export subtitles."
+  ],
+  "howItWorks": [
+    "Writes and checks battle lyrics and historical citations against past episodes so jokes and phrasing do not repeat.",
+    "Guides you to generate the two-character track in Suno, then analyzes word timing and trims interlude gaps with Python.",
+    "Prepares Midjourney prompts for character sheets and stages, then isolates clean vocals and builds timed Seedance 2.5 asset packs.",
+    "After you generate and upscale clips in Jimeng (or via the optional MiniMax H3 API), aligns each clip against the beat.",
+    "Assembles 2K 60fps video, renders gold lyrics, historical footnotes, titles, and sound effects, then exports covers and post copy."
+  ],
+  "requirements": [
+    "Python 3.9+ and FFmpeg built with the rubberband filter for vocal pitch adjustments",
+    "Python libraries: numpy, scipy, soundfile, pillow, demucs, faster-whisper, and pypinyin (about 1-2 GB with PyTorch; mediapipe and opencv-python optional)",
+    "Accounts for Suno (paid plan needed for commercial use), Midjourney, and a Jimeng (即梦) membership for Seedance 2.5",
+    "Optional: a MiniMax API key stored in MINIMAX_API_KEY if using the automated H3 video generation path"
+  ],
+  "examplePrompts": [
+    "Make a historical rap battle video between Zhuge Liang and Sima Yi from scratch.",
+    "Analyze my Suno MP3 for this episode, trim the awkward interlude gap, and separate the vocals.",
+    "Build the timed Seedance 2.5 clip packages and prompt files for our next ancient rap battle.",
+    "Assemble the 2K clips, add gold lyrics and historical footnotes, and generate the cover and social captions."
+  ],
+  "tags": ["video creation", "ai video", "chinese", "music video", "history"]
+}

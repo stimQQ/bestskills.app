@@ -1,0 +1,47 @@
+{
+  "tagline": "Copyedits academic Word manuscripts with tracked changes, editor comments, a clean accepted copy, PDF, and an audit report.",
+  "overview": [
+    "Journal Copyeditor DOCX is built for academic researchers, non-native English authors, and editorial assistants preparing Microsoft Word manuscripts for peer-reviewed journal submission or revision. Unlike general chat proofreading that rewrites entire paragraphs and strips away formatting, it follows a strict editorial workflow that works only on file copies and protects your existing revisions, comments, reference-manager fields, equations, tables, figures, footnotes, and section layout.",
+    "The skill edits directly with small, reviewable tracked changes for grammar, concision, academic register, and Chinese-influenced phrasing while leaving unresolved author decisions as concise Word comments. It builds an internal construct dictionary to stop technical terms from drifting, checks theory and causal claim boundaries, audits statistical reporting across text and tables, verifies in-text citations against the reference list, and flags potential peer-reviewer risks by severity.",
+    "For a full submission review, you receive four deliverables: a tracked-changes manuscript, a clean accepted Word file, a PDF review copy, and a structured editorial review report. It also includes Python audit scripts and requires visual page-by-page verification before delivery, though it does not fabricate missing citations or statistical values and relies on heuristic scripts that still need human interpretation."
+  ],
+  "capabilities": [
+    "Edits academic manuscripts with minimal, word-level Word tracked changes instead of whole-paragraph rewrites.",
+    "Preserves reference-manager fields, equations, tables, figures, footnotes, section breaks, and existing comments.",
+    "Audits construct and terminology consistency across theory, methods, results, tables, and appendices.",
+    "Cross-checks sample sizes, p-values, confidence intervals, and causal claims against study design boundaries.",
+    "Verifies one-to-one correspondence between in-text citations and the reference list without altering citation fields.",
+    "Produces tracked, clean accepted, and PDF manuscript copies alongside a structured editorial review report."
+  ],
+  "useCases": [
+    "You are a non-native English researcher preparing an empirical paper in Word and want natural academic phrasing without losing citation fields.",
+    "You need a submission-ready check before sending a revised manuscript back to a target journal, complete with tracked changes and editor queries.",
+    "A co-author changed variable names and numbers across tables, and you want an audit of terminology drift and statistical consistency.",
+    "You want both a redlined Word file for your co-authors to review and a clean PDF copy for final visual inspection."
+  ],
+  "howItWorks": [
+    "Copies your source Word document into a work folder, verifies package integrity, and runs Python baseline audits on structure, citations, and statistics.",
+    "Maps the article's sections, construct definitions, terminology rules, and optional target-journal profile before making any edits.",
+    "Applies paragraph-by-paragraph copyediting with Track Changes via Word automation or direct XML redlines, keeping local formatting intact.",
+    "Inserts concise editor comments for unresolved author questions and compiles a separate Word review report covering language, logic, methods, and reviewer risks.",
+    "Generates the clean accepted Word copy and PDF from the tracked file, re-runs audit scripts, and visually inspects rendered pages."
+  ],
+  "requirements": [
+    "Python 3 to run the bundled Word structure, citation, and statistics audit scripts.",
+    "Microsoft Word (or an Office automation environment) for automated Track Changes, comment insertion, and PDF export.",
+    "A document rendering and PDF inspection environment (such as LibreOffice or the companion docx workflow) when Word automation is unavailable."
+  ],
+  "examplePrompts": [
+    "Copyedit manuscript.docx for an empirical management journal and deliver tracked changes, a clean copy, a PDF, and a review report.",
+    "Line-edit my draft in Word to remove translationese while preserving all EndNote fields, equations, and existing co-author comments.",
+    "Audit the construct names, p-values, and reference list consistency across my paper and leave Word comments where numbers conflict.",
+    "Do a light proofread on this revised manuscript using Copy Editor as the reviewer name and export a clean PDF for submission."
+  ],
+  "tags": [
+    "academic writing",
+    "copyediting",
+    "docx",
+    "tracked changes",
+    "peer review"
+  ]
+}

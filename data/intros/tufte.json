@@ -1,0 +1,45 @@
+{
+  "tagline": "Builds clean, clutter-free charts, dashboards, and tables in HTML/SVG or React following Edward Tufte's visual display rules.",
+  "overview": [
+    "Built for analysts, designers, developers, and anyone presenting quantitative data, this skill turns vague requests like 'make me a chart' into disciplined visualizations modeled on Edward Tufte's three classic books on information design. It works across standalone charts, KPI tiles, sparkline tables, small multiples, distribution plots, choropleths, and executive dashboards.",
+    "Instead of default library templates cluttered with borders, legends, and decorative effects, it enforces a strict decision table to pick the right chart for your data and applies a 'kill list' that removes 3D effects, pie charts, dual axes, rainbow scales, drop shadows, and heavy gridlines. It favors direct data labels, range frames, sorted categories, and one intentional accent color highlighting the focal point, while editing accompanying text into plain English without em-dashes or hype.",
+    "Depending on your project, it outputs either a single self-contained HTML file with inline SVG (a vector image format) and zero external dependencies, or React components built with Recharts and D3 for specialized views like slopegraphs, verified against a 20-item checklist. If you explicitly ask for a banned chart type, it complies while noting the Tufte alternative."
+  ],
+  "capabilities": [
+    "Selects the most appropriate chart or table format from your data structure and communication goal.",
+    "Strips visual clutter including pie charts, 3D effects, dual axes, drop shadows, and disconnected legends.",
+    "Applies direct data labels, range frames, sparklines, small multiples, and a single focal accent color.",
+    "Outputs either dependency-free HTML/SVG files for reports and slides or React code using Recharts and D3.",
+    "Rewrites surrounding captions and report prose into concise business English free of hype and em-dashes.",
+    "Includes printable cheat sheets, six before-and-after comparison examples, and a 20-item pre-publish checklist."
+  ],
+  "useCases": [
+    "You have quarterly metrics in a spreadsheet and want a clean, single-file HTML/SVG chart you can embed in a slide deck.",
+    "You want to critique an existing React dashboard and replace dual-axis and pie charts with small multiples and dot plots.",
+    "You need a compact sparkline-in-table or slopegraph component in a React app where standard chart libraries fall short.",
+    "You drafted a board recap with charts and want both the visuals and the surrounding prose cleaned up."
+  ],
+  "howItWorks": [
+    "Reviews your data and message against its 10 core design principles and chart-selection decision table.",
+    "Removes banned clutter from its kill list and applies direct labels, sorted order, and a single focal accent color.",
+    "Generates either a self-contained HTML/SVG file or React components using Recharts and D3 depending on your stack.",
+    "Edits surrounding headlines, captions, and takeaways into plain business English and runs a 20-item final quality check."
+  ],
+  "requirements": [
+    "A web browser to open HTML/SVG outputs and the included before-and-after reference pages",
+    "Node.js and a React project with Recharts and D3 (d3-scale, d3-shape) if generating React components instead of standalone HTML/SVG"
+  ],
+  "examplePrompts": [
+    "Turn this CSV of monthly revenue by region into a clean, self-contained HTML/SVG small-multiples chart.",
+    "Build a React sparkline-in-table component for our KPI summary following Tufte's design principles.",
+    "Critique this dashboard screenshot and show me how to replace its pie charts and dual axes.",
+    "Create a slopegraph comparing 2024 vs 2025 team performance and tighten the recap prose around it."
+  ],
+  "tags": [
+    "data visualization",
+    "tufte",
+    "charts",
+    "svg",
+    "react"
+  ]
+}

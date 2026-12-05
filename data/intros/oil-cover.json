@@ -1,0 +1,42 @@
+{
+  "tagline": "Creates 3:4, 4:3, and 16:9 video covers for Xiaohongshu and Bilibili AI tutorials using real video frames and refined Chinese titles.",
+  "overview": [
+    "Oil Cover is a Chinese-language production workflow built for creators publishing hands-on AI tool tutorials on Xiaohongshu and Bilibili. Given a video file or screenshot and optional subtitles, it generates clean, high-contrast covers across three formats—3:4 vertical, 4:3 horizontal, and 16:9 widescreen—featuring authentic software interfaces, concise headlines, and optional creator portrait compositing.",
+    "It supports both an automated script pipeline and an agent-native flow that uses your host's built-in vision and image tools. In script mode, ffmpeg filters out blurry or blank frames locally, a vision model selects the strongest frame, and long tool names are separated into small badges so the main two-line Chinese headline stays large and readable. If enabled in your local config, a transparent creator portrait is composited locally onto the finished base covers without being uploaded to image APIs."
+  ],
+  "capabilities": [
+    "Outputs 3:4 Xiaohongshu, 4:3 Bilibili home, and 16:9 widescreen covers in parallel",
+    "Pre-screens video frames locally with ffmpeg to drop blurry, blank, or loading shots",
+    "Distills concise two-line Chinese titles while isolating long brand names into small badges",
+    "Matches official product logos from verified assets without inventing fake brand marks",
+    "Composites an optional transparent creator portrait locally onto the bottom-right corner"
+  ],
+  "useCases": [
+    "You finished editing a screen-recorded AI coding tutorial and need matching covers for both Xiaohongshu and Bilibili.",
+    "You have a walkthrough video with an SRT subtitle file and want the agent to find the clearest UI moment and write a punchy title.",
+    "You already captured a great app screenshot and want three cover aspect ratios featuring the official product logo.",
+    "You want your transparent creator cutout added consistently to every thumbnail without altering the generated screen UI."
+  ],
+  "howItWorks": [
+    "The agent checks your local configuration to decide whether to run the automated script pipeline or its own built-in vision and image tools.",
+    "It reads any subtitle or transcript file and distills a short, self-explanatory Chinese headline before calling image generation.",
+    "In script mode, ffmpeg samples sharp candidate frames locally, a vision model selects the best shot and builds prompts, and an image model renders complete base covers.",
+    "If a creator portrait is enabled in your config, a local Pillow step composites your transparent PNG cutout onto the finished covers and records all artifacts."
+  ],
+  "requirements": [
+    "For default script mode: Python 3, ffmpeg, Pillow, Node.js, and an API key (such as ZENMUX_API_KEY) for Gemini analysis and gpt-image-2.5-flare image generation",
+    "For agent-native mode: an AI agent host with multimodal vision and reference-based image generation (plus Python and Pillow if compositing a creator portrait)"
+  ],
+  "examplePrompts": [
+    "Use oil-cover to generate 3:4, 4:3, and 16:9 covers for my tutorial video at ./demo.mp4 using ./demo.srt.",
+    "Create oil-cover thumbnails from this app screenshot for Xiaohongshu and Bilibili, highlighting faster UI prototyping.",
+    "Regenerate only the 16:9 oil-cover version for this video with a clearer two-line title."
+  ],
+  "tags": [
+    "xiaohongshu",
+    "bilibili",
+    "thumbnails",
+    "video-covers",
+    "chinese"
+  ]
+}

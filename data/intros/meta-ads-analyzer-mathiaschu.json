@@ -1,0 +1,44 @@
+{
+  "tagline": "Diagnoses Meta Ads performance using the Breakdown Effect and marginal efficiency frameworks to turn campaign exports into testable action plans.",
+  "overview": [
+    "Meta Ads Analyzer is built for performance marketers, media buyers, and growth teams who want structured diagnoses of Facebook and Instagram ad campaigns. Whether you upload CSV exports (comma-separated spreadsheet files), paste raw tables, or share Meta Ads Manager screenshots, it helps explain why costs shift and where budget is working.",
+    "Unlike generic ad advice that tells you to pause any placement or demographic with a high average cost per acquisition, this skill enforces Meta's Breakdown Effect and marginal efficiency principles. It picks the right evaluation level first—such as campaign level for Advantage+ Campaign Budget—checks Learning Phase status and auction overlap, and consults nine reference guides from Meta's documentation. It also enforces standardized metric names like Clicks (all) versus Link Clicks and avoids calling reach 'people.'",
+    "Each diagnosis follows a seven-part report ending with testable hypotheses rather than risky pause directives. You can use it right away on CSV exports, pasted metrics, or screenshots, while pulling live data directly from your ad account requires setting up the companion Model Context Protocol (MCP) server with Meta Marketing API credentials."
+  ],
+  "capabilities": [
+    "Choose the right evaluation level (campaign or ad set) based on Advantage+ Campaign Budget and placement setup.",
+    "Diagnose Learning Phase resets, auction overlap, budget pacing, and creative relevance rankings across time-series data.",
+    "Apply the Breakdown Effect framework so high average-cost segments are not wrongly paused when marginal costs rise elsewhere.",
+    "Enforce Meta's standardized metric names and legal audience terminology (Accounts Center accounts instead of people).",
+    "Produce a structured seven-section report with data-backed root causes and testable optimization hypotheses."
+  ],
+  "useCases": [
+    "You exported a CSV from Meta Ads Manager showing one placement with a higher average cost per purchase and want to know whether to turn it off.",
+    "Your campaign's cost per acquisition spiked after recent edits, and you need to check for Learning Phase resets or auction overlap.",
+    "You want to pull live account metrics through the Meta Marketing API and generate a weekly performance review with compliant metric names."
+  ],
+  "howItWorks": [
+    "Identify the proper evaluation level (campaign or ad set) so aggregate system optimization is not misread through breakdown splits.",
+    "Check whether ad sets are still in the Learning Phase (needing roughly 50 optimization events) or affected by recent edits.",
+    "Analyze marginal cost trends, ad relevance diagnostics, auction overlap, pacing, and day-to-day fluctuations using nine Meta reference guides.",
+    "Translate raw metrics into Meta's standardized display names and interpret anomalies through the Breakdown Effect lens.",
+    "Output a seven-part report covering summary, evaluation level, learning status, metrics, root causes, testable hypotheses, and breakdown notes."
+  ],
+  "requirements": [
+    "No extra tools required for analyzing CSV exports, pasted metrics, or Meta Ads Manager screenshots",
+    "Optional (for live campaign data): Node.js v18 or later to run the included MCP server",
+    "Optional (for live campaign data): A Meta Business App with Marketing API access and a token with ads_read, ads_management, and business_management permissions"
+  ],
+  "examplePrompts": [
+    "Analyze this Meta Ads Manager CSV export and tell me why Reels has a higher average CPA than Feed.",
+    "Check these ad set metrics for learning phase issues, auction overlap, and creative fatigue.",
+    "Pull my active Meta Ads campaigns from the last 14 days and write a structured diagnostic report."
+  ],
+  "tags": [
+    "meta-ads",
+    "marketing",
+    "analytics",
+    "roas",
+    "advertising"
+  ]
+}

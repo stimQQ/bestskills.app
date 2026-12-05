@@ -1,0 +1,44 @@
+{
+  "tagline": "Guides you through building fact-checked resource recommendation articles with domain templates, candidate vetting, and optional site screenshots.",
+  "overview": [
+    "Rico Resource Article is built for tech bloggers, designers, and developer advocates who publish curated resource roundups—such as top UI component libraries, Figma plugins, or AI utilities—in Chinese or bilingual formats. It only triggers when you explicitly ask to write or generate a recommendation article, leaving casual tool-recommendation questions to be answered directly.",
+    "Rather than letting the AI invent vague praise or fictional links, it follows a controlled multi-step workflow by default (while also supporting one-shot, outline-based, and quick-list modes). It detects your topic domain—Design, Development, Marketing, Product, Content, or General—gathers real candidates with verifiable metrics such as GitHub stars or NPM downloads, pauses for you to edit the list, offers six title options across three styles, and then drafts a structured post with metadata, opening context, per-tool breakdowns, and a closing takeaway.",
+    "The finished Markdown file is saved in a descriptive hyphenated folder ready for static blogs, complete with metadata, bilingual search tags, and Chinese item labels. If you want visual previews alongside each entry, it asks after drafting whether to capture 16:9 website screenshots via ScreenshotOne or urlscan.io and embeds them automatically."
+  ],
+  "capabilities": [
+    "Detects the topic domain automatically to apply terminology tailored to designers, developers, marketers, product managers, or writers.",
+    "Vets real candidate tools using verifiable numbers like GitHub stars, forks, NPM downloads, and official feature counts.",
+    "Pauses for candidate approval and offers six title options across pain-point, exploratory, and recommendation styles.",
+    "Supports four workflows: interactive step-by-step, one-shot, outline-based expansion, and quick list-only output.",
+    "Formats blog-ready Markdown with metadata headers, structured Chinese item blocks, and natural anti-cliche prose.",
+    "Optionally captures 16:9 or custom-sized website screenshots via ScreenshotOne or urlscan.io and embeds them in the post."
+  ],
+  "useCases": [
+    "You want to publish a Chinese blog roundup of eight shadcn/ui component libraries and approve each pick before the full draft is written.",
+    "You already collected six gradient generator URLs in an outline and want each turned into a consistent introduction and advantage breakdown.",
+    "You need a quick, bare-bones list of recommended Figma plugins without blog headers or a long conclusion.",
+    "You finished drafting a tool recommendation post and want matching 1600x900 screenshots fetched and linked under every heading."
+  ],
+  "howItWorks": [
+    "You specify a topic, item count, or existing outline and ask for a recommendation article.",
+    "The agent identifies the subject domain, researches real tools with verifiable URLs and public stats, and asks you to confirm the shortlist.",
+    "It proposes six title choices across three styles, waits for your selection, and writes the full index.md article in a hyphenated folder.",
+    "After saving the draft, it asks whether to skip screenshots or capture them with ScreenshotOne or urlscan.io and updates the file."
+  ],
+  "requirements": [
+    "Optional: a free ScreenshotOne or urlscan.io API key (stored in .rico-skills/.env) if you want automated website screenshots."
+  ],
+  "examplePrompts": [
+    "Generate a recommendation article about 8 popular shadcn/ui component libraries.",
+    "Write a curated blog article on 6 Figma plugins for design systems using the step-by-step workflow.",
+    "Turn this outline of 5 CSS gradient tools into a complete resource recommendation article.",
+    "Give me a quick recommendation list of 4 open-source markdown editors without intro or outro sections."
+  ],
+  "tags": [
+    "writing",
+    "curation",
+    "blogging",
+    "chinese",
+    "screenshots"
+  ]
+}

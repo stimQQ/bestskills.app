@@ -1,0 +1,38 @@
+{
+  "tagline": "Writes empathetic, structured Chinese business columns and case breakdowns modeled on Liu Run's 28-year writing framework.",
+  "overview": [
+    "Liurun Bookwriter is a specialized Chinese writing framework built around business columnist Liu Run's 28 years of commercial writing experience and his book on writing craft. Designed for Chinese business writers, founders, analysts, and content editors, it produces long-form commentary, methodology essays, company visit recaps, entrepreneur interviews, and trending-topic analyses—while explicitly steering clear of short social posts, academic papers, or fiction.",
+    "Rather than generating generic corporate essays, the workflow enforces strict structural and stylistic rules. Before drafting, the agent verifies business facts, case timelines, and data sources, then selects one of three core structures (3-section, 10-point pearl-chain, or 32-item commentary) paired with SCQA logic patterns (ASC, CSA, or QSCA). It replaces vague plural greetings and buzzwords with direct first-to-second-person dialogue, keeps sentences under 45 Chinese characters, adds concrete stories and quotable lines, and runs multi-item quality checks."
+  ],
+  "capabilities": [
+    "Structures Chinese business articles into 3-section, 10-point, or 32-item formats",
+    "Applies ASC, CSA, and QSCA logic flows plus the 5-step SCA++ teaching template",
+    "Verifies company cases, statistics, and event timelines before writing any draft",
+    "Replaces corporate buzzwords and vague greetings with direct second-person dialogue",
+    "Enforces sentence-length caps, memorable takeaways, and multi-item quality checkpoints"
+  ],
+  "useCases": [
+    "You want to write an in-depth Chinese commentary responding to a major tech announcement in a tight 32-point format.",
+    "You visited a company or interviewed a founder and need a 10-point narrative essay where each section connects smoothly to the next.",
+    "You drafted a Chinese business column that feels stiff or full of buzzwords and want it rewritten with sharper phrasing and concrete examples."
+  ],
+  "howItWorks": [
+    "The agent classifies your task—new long-form article, specific structural format, or targeted rewrite—and verifies cited companies, figures, and timelines.",
+    "It chooses the matching structure (3-section, 10-point, or 32-item) and SCQA logic sequence based on your communication goal.",
+    "It drafts the piece in conversational first- and second-person Chinese, weaving in stories, analogies, and quotable lines while banning corporate buzzwords.",
+    "Finally, it runs structure-specific quality checks for sentence rhythm, dialogue frequency, and factual precision before delivering the finished article."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Write a Chinese business commentary on recent AI hardware competition using the 32-point format.",
+    "Turn my notes from visiting a manufacturing factory into a 10-point Liu Run style business essay.",
+    "Rewrite this stiff corporate draft into direct conversational Chinese, removing buzzwords and adding concrete analogies."
+  ],
+  "tags": [
+    "chinese",
+    "business-writing",
+    "columns",
+    "storytelling",
+    "copyediting"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "tagline": "Rebuilds flat screenshots, paper figures, and posters into layered, editable SVG and native PowerPoint files.",
+  "overview": [
+    "When you lose the source file for a diagram, want to adapt a research paper figure, or have an AI-generated slide stuck as a flat image, redrawing everything by hand takes hours. Originally documented in Chinese (with an English guide as well), this tool helps designers, researchers, and presenters convert raster images into editable SVG, a vector image format, and native PowerPoint (.pptx) decks.",
+    "Rather than tracing everything blindly, the assistant follows a strict four-stage workflow: survey, material prep, assembly, and visual verification. It inspects each region and assigns every visual piece to one of four sources: redrawn vector shapes and text, clean image crops, AI-erased clean background plates with regenerated icons, or preserved image blocks. It also handles complex math formulas and checks every rendered element against the original image using pixel-difference heatmaps.",
+    "You receive an output folder containing standalone and embedded SVGs, a native PowerPoint presentation with ungroupable text boxes, shapes, and connectors, cropped visual assets, a preview image, and quality audit reports. Simple flat-background diagrams convert using local Python scripts, while poster or photo background cleanup requires an external image-generation API key."
+  ],
+  "capabilities": [
+    "Converts flat PNG or JPEG figures into editable SVGs and native PowerPoint slides",
+    "Extracts text with PaddleOCR and converts math formulas into editable equations",
+    "Measures tight bounding boxes, colors, and font sizes before assembling layouts",
+    "Uses AI clean plates and chroma-key extraction when text sits over photos or posters",
+    "Audits finished slides against the source image with pixel-error heatmaps and fix lists",
+    "Supports text-only edits, selective asset extraction, or full vector reconstruction"
+  ],
+  "useCases": [
+    "You generated a slide or architecture diagram with an AI image tool and need real editable text boxes and movable shapes in PowerPoint.",
+    "You want to reuse the layout and color palette of a research paper diagram while replacing its labels and math formulas.",
+    "You have a poster or cover image where titles overlap a continuous photo background and need the text separated onto editable layers.",
+    "A designer sent a flattened infographic whose source file is lost, and you need to update numbers and swap icons."
+  ],
+  "howItWorks": [
+    "Surveys the source image once to lock a region-by-region plan, separating what will be redrawn as vectors, cropped, preserved, or regenerated with AI.",
+    "Runs OCR and geometry measurement scripts to detect panels, text slots, colors, and tight icon boundaries.",
+    "Generates clean background plates or transparent foreground icons via an image API only if needed and approved by you.",
+    "Builds a manifest, exports layered SVG and native PowerPoint files, and runs a visual difference check to fix misaligned text or elements."
+  ],
+  "requirements": [
+    "Python 3.10+ with required packages (OpenCV, PaddleOCR, PaddlePaddle, Pillow, NumPy, SciPy, Matplotlib, latex2mathml, lxml)",
+    "An API key for Labnana, Google Gemini, or OpenAI if your image needs AI background cleanup or icon regeneration",
+    "Optional Microsoft PowerPoint (for native slide rendering verification) or cairosvg"
+  ],
+  "examplePrompts": [
+    "Turn this diagram screenshot into an editable SVG and native PowerPoint file.",
+    "Make only the text labels on this poster editable while keeping the photo background intact.",
+    "Rebuild this research paper architecture figure so I can edit its boxes, arrows, and math formulas in PowerPoint.",
+    "Extract the icons in this flowchart as clean assets and convert the layout into editable slides."
+  ],
+  "tags": [
+    "svg",
+    "pptx",
+    "diagrams",
+    "ocr",
+    "design"
+  ]
+}

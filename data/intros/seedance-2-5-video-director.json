@@ -1,0 +1,38 @@
+{
+  "tagline": "Writes controllable scripts, shot timelines, and copy-ready prompts for Dreamina Seedance 2.5 across eight video creation and editing modes.",
+  "overview": [
+    "Seedance 2 5 Video Director is a specialized prompt and script assistant built specifically for ByteDance's Dreamina (Jimeng) Seedance 2.5 video model. Designed for video creators, directors, and AI filmmakers working primarily in Chinese or English, it turns rough concepts, storyboards, or labeled images, videos, and audio clips into structured prompts ready to paste into Dreamina without ever submitting paid generation jobs.",
+    "Unlike generic prompt writers, it validates inputs against Seedance 2.5 capabilities and chooses one of eight primary modes: 4-to-30-second multimodal creation, exact 30-second timestamped timelines, 30-to-180-second Long Video, before-or-after video extension, marked or unmarked video editing, coarse or fine Clay Renderer 3D white-model control, two-clip bridge transitions, and multi-grid storyboards.",
+    "Before outputting a directing plan, asset mapping table, continuity locks, and a copy-ready prompt, it audits every beat for causal physics, spoken-line pacing, camera consistency, and identity locking across characters and wardrobe. You can also ask for a prompt-only block, a playable scene script, a diagnosis of a broken prompt, or a structured rewrite."
+  ],
+  "capabilities": [
+    "Selects among eight Seedance 2.5 modes including 30-second timelines, Long Video, extension, editing, Clay Renderer, and transitions.",
+    "Normalizes user assets into ordered image, video, and audio labels with explicit rules on what each clip contributes or preserves.",
+    "Locks character faces, wardrobes, props, voices, and spatial geography to prevent cross-binding across multi-person scenes.",
+    "Audits dialogue duration, reaction pauses, camera movement, and cause-and-effect motion timing across continuous segments.",
+    "Applies specialist controls for timbre reference, background music removal, green-screen compositing, and realistic acting.",
+    "Supports five deliverable formats: full directing package, copy-ready prompt only, playable script, prompt diagnosis, or revision."
+  ],
+  "useCases": [
+    "You have character reference photos and a voice sample and need a 15-second acted dialogue prompt for Seedance 2.5.",
+    "You want to extend an existing 10-second clip cleanly before its first frame or after its last frame without unexplained resets.",
+    "You generated two separate clips and need a smooth bridge transition prompt that leaves both source videos intact.",
+    "Your current Seedance prompt produces garbled lip-sync or swapped outfits and you want a diagnosis and tight rewrite."
+  ],
+  "howItWorks": [
+    "Locks the primary Seedance 2.5 mode, output format, duration, aspect ratio, and language, asking a focused question only when critical details like extension direction are missing.",
+    "Inventories your supplied images, videos, and audio clips into an asset lock table defining active time and preserved traits.",
+    "Applies the matching Seedance 2.5 blueprint and specialist patterns for acting, camera grammar, or Clay Renderer mapping.",
+    "Runs a final audit on timestamps, dialogue pacing, physics causality, and continuity locks before delivering the prompt or script."
+  ],
+  "requirements": [
+    "Access to Dreamina (Jimeng) Seedance 2.5 to paste and run the generated prompts"
+  ],
+  "examplePrompts": [
+    "Write a Seedance 2.5 prompt for a 15-second rainy street argument using these two character reference images.",
+    "Help me extend this 8-second video after its final frame without changing the lighting or outfit.",
+    "Diagnose why my 30-second timestamped Seedance prompt rushes the dialogue and loses track of the props.",
+    "Turn this 4-panel storyboard image into a multi-grid Seedance 2.5 prompt-only block."
+  ],
+  "tags": ["seedance", "video-prompts", "dreamina", "storyboarding", "ai-video"]
+}

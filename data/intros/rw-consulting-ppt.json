@@ -1,0 +1,45 @@
+{
+  "tagline": "Turns rough notes and bullet points into consulting-grade 16:9 full-slide images and image-only decks.",
+  "overview": [
+    "Consultants, strategy analysts, founders, and researchers who want executive slide exhibits rather than generic bullet-point templates can turn rough notes, interview transcripts, or draft outlines into complete 16:9 slide images. It supports both sparse live-presentation decks built for spoken delivery and denser standalone report decks meant to be read independently without a presenter.",
+    "Instead of jumping straight to layouts, it enforces three explicit approval gates: aligning audience, mode, and color preferences; approving a storyline blueprint; and reviewing one or two sample slide briefs before batch rendering. Every slide requires a conclusion-led title and a clear visual proof object—like a route map, price ladder, or matrix—while keeping deck headers and takeaways consistent.",
+    "You get visually inspected 16:9 slide PNGs and an optional PowerPoint file containing only full-slide images, with zero editable text boxes or chart clutter. It requires an image-generation backend able to render complete text-heavy slides, and stops after slide briefs and prompts rather than falling back to HTML, CSS, or native PowerPoint templates if image generation is unavailable."
+  ],
+  "capabilities": [
+    "Convert raw notes or transcripts into structured consulting inputs and storyline blueprints",
+    "Tailor text density for either live presentations or standalone reader reports",
+    "Anchor every slide around one conclusion title and a concrete visual proof object",
+    "Generate and audit one or two sample slides before batch-producing the full deck",
+    "Lock consistent page markers, headers, source notes, and takeaways across all slides",
+    "Package approved 16:9 PNG slides into an image-only PPTX file via Python"
+  ],
+  "useCases": [
+    "You have messy market research notes and need a 10-page standalone strategy report deck that readers can understand without a presenter.",
+    "You are preparing a live executive presentation and want clean 16:9 visual exhibits built around ladders, matrices, and route maps.",
+    "You already have a draft slide outline and want each slide sharpened into clear conclusions with an image-only PPTX export."
+  ],
+  "howItWorks": [
+    "Asks up to six alignment questions covering audience, live vs. standalone mode, slide count, detail level, visual tone, and PNG vs. PPTX output.",
+    "Organizes your notes into structured page claims, then presents a core question, thesis, and page-by-page storyline blueprint for your approval.",
+    "Designs slide briefs pairing each claim with a visual proof object, shows sample briefs for approval, and generates one or two 16:9 test slides.",
+    "Audits the samples against strict hierarchy and readability checks, then batch-generates the remaining slides under a shared deck-system contract.",
+    "Produces a contact sheet for visual consistency checks and optionally packages the accepted PNGs into an image-only PPTX using a Python script."
+  ],
+  "requirements": [
+    "An AI image-generation backend capable of rendering complete text-heavy 16:9 consulting slides",
+    "Python 3 if packaging approved PNG slides into an image-only PPTX file"
+  ],
+  "examplePrompts": [
+    "Turn these market research notes into a standalone 8-slide consulting report deck as 16:9 PNGs.",
+    "Help me convert this messy bullet outline into a live presentation deck and package the final images into a PPTX.",
+    "Create a storyline blueprint and two sample consulting slides comparing two pricing architectures.",
+    "Sharpen my existing draft deck outline into conclusion-led action titles with clear proof objects for each page."
+  ],
+  "tags": [
+    "presentations",
+    "consulting",
+    "slides",
+    "strategy",
+    "decks"
+  ]
+}

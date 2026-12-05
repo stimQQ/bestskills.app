@@ -1,0 +1,43 @@
+{
+  "tagline": "Edits Chinese prose across 11 genres to remove AI clichés and filler while preserving original facts, certainty, and author voice.",
+  "overview": [
+    "Built in Chinese for writers, editors, marketers, and researchers, this text-editing skill cleans up hollow buzzwords, repetition, and template-like phrasing in existing Chinese drafts without changing what the text actually says. It adapts its tone across 11 distinct genres—including personal essays, work briefs, marketing copy, technical docs, academic papers, grant proposals, official or legal notices, emails, release notes, news, and fiction.",
+    "Rather than applying a one-size-fits-all rewrite or stripping every formal phrase into casual chat, it evaluates 35 content, grammar, formatting, and structural patterns alongside Chinese-specific issues such as stacked '的' modifiers, weak nominalized verbs like '进行,' Europeanized syntax, and empty era-background openings. Optional author writing samples guide rhythm and punctuation without letting facts leak across documents, while specialized references handle commercial copy, academic papers, and grant proposals.",
+    "It strictly protects facts, numbers, uncertainty hedges, code blocks, LaTeX math, links, and headings, refusing to invent anecdotes or fake efficiency claims. You can ask for a light polish, a full cleanup, a structural rewrite, or a review-only critique, and optionally run its read-only Python script check_structure.py on Markdown files to confirm headings, tables, links, and formulas remain intact."
+  ],
+  "capabilities": [
+    "Adapts editing rules across 11 genres so legal, technical, academic, and personal texts keep appropriate registers.",
+    "Fixes 35 template patterns plus Chinese-specific phrasing issues like weak nominalized verbs and stacked modifiers.",
+    "Preserves exact numbers, dates, scope, negation, attribution, and uncertainty levels without fabricating missing examples or sources.",
+    "Matches an optional author writing sample's rhythm and punctuation without borrowing facts from the sample.",
+    "Loads specialized editing guides for commercial marketing copy, academic writing and rebuttals, or grant proposals.",
+    "Protects Markdown code, math, headings, tables, and front-matter links, with an optional read-only structure verification script."
+  ],
+  "useCases": [
+    "You have a Chinese product update or technical README packed with buzzwords like '赋能' and '闭环' and want plain, accurate prose.",
+    "You want a review-only diagnostic listing stiff phrasing and hollow conclusions in a Chinese essay before editing it yourself.",
+    "You are polishing a Chinese grant proposal or academic manuscript and need domain rules that protect citations, formulas, and cautious claims."
+  ],
+  "howItWorks": [
+    "Reads the full Chinese draft to identify the target genre, audience, desired editing depth, and any protected elements like code or formulas.",
+    "Loads a specialized reference guide if the text is commercial marketing, academic writing, or a grant proposal, and notes habits from any provided author sample.",
+    "Rewrites flagged filler, fake contrasts, and repetitive structures while checking line by line that numbers, conditions, and certainty levels stay unchanged.",
+    "Delivers the final edited prose (or review notes without overwriting), optionally running check_structure.py to confirm Markdown structure stayed intact."
+  ],
+  "requirements": [
+    "Optional: Python 3 to run the read-only check_structure.py helper when verifying edited Markdown files"
+  ],
+  "examplePrompts": [
+    "Polish this Chinese product release note to remove empty buzzwords while keeping every feature limit and test status exact.",
+    "Review this Chinese essay and list where the phrasing sounds templated or overly dramatic, without overwriting the file yet.",
+    "Clean up this Chinese grant proposal using the academic and grant rules so the research goals and risks read clearly.",
+    "Rewrite this work memo in Chinese to match the concise rhythm of my attached sample without copying any details from it."
+  ],
+  "tags": [
+    "chinese",
+    "humanizer",
+    "editing",
+    "copywriting",
+    "writing"
+  ]
+}

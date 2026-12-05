@@ -1,0 +1,47 @@
+{
+  "tagline": "Turns photos or objects into two-tone dot-grid artwork and animates them into looping MP4 videos and live HTML pages.",
+  "overview": [
+    "Designed for visual artists, motion creators, and designers, this skill transforms photos, sculptures, hands, or everyday objects into crisp dot-grid artwork and looping animations. Every element sits on a fixed tall-cell charcoal grid using just two grey tones for form, reserving rare crimson streaks strictly for moving particles that bring scenes to life.",
+    "Rather than generating rough text characters, its Python scripts compute local contrast and adaptive tone percentiles from your image to build an editable dot map, then export PNG and SVG (a vector image format) renders. For motion, a composable scene engine drives five effects—wind-blown disintegration, emerging figures, growing tendrils, swirling voids, and subtle ambient shimmer—using whole-cycle math so a brief intro flows into an endless cut-free loop.",
+    "You end up with a live interactive HTML page and a 30 fps MP4 video saved to your Downloads folder, verified on contact sheets and at least one full-size frame before final encoding. Busy, low-contrast photos do not resolve well on the coarse grid, so subjects with clear silhouettes and strong lighting work best."
+  ],
+  "capabilities": [
+    "Convert photos, sculptures, or objects into editable bright-and-dim dot maps on a fixed charcoal grid.",
+    "Render still dot artwork as PNG and SVG vector files at adjustable scales.",
+    "Tilt or resize second figures while keeping every dot aligned to the same lattice.",
+    "Animate disintegration, emerging forms, growing tendrils, swirling voids, or subtle ambient shimmer.",
+    "Build cut-free looping HTML animations with a 3-to-5-second intro followed by an endless cycle.",
+    "Capture contact sheets and full-size frames headlessly, then encode 30 fps MP4 videos."
+  ],
+  "useCases": [
+    "You have a dramatic portrait or sculpture photo and want a minimalist dot-art poster in PNG or SVG.",
+    "You want a looping monochrome animation where one side of a face dissolves into wind-blown dust.",
+    "You are creating visual loops for music, social posts, or web hero sections using a strict two-tone aesthetic.",
+    "You want to combine two subjects, like a head and a reaching hand, aligned on one consistent dot grid."
+  ],
+  "howItWorks": [
+    "Prepares a high-contrast subject on a dark background and picks a focal area to keep untouched.",
+    "Runs a Python script to sample local contrast and output an editable text map of bright and dim dots.",
+    "Renders test variants as PNG and SVG images so you can judge silhouette and internal shading.",
+    "Builds an HTML scene from a JSON config that pairs a one-time intro with a mathematically exact loop.",
+    "Captures frames with headless Chromium via Playwright and encodes the final MP4 with ffmpeg."
+  ],
+  "requirements": [
+    "Python with numpy, scipy, Pillow, and Playwright packages installed",
+    "A cached Chromium browser for Playwright to capture animation frames",
+    "ffmpeg installed to encode captured frames into MP4 video"
+  ],
+  "examplePrompts": [
+    "Turn this portrait photo into dot art on a dark charcoal grid and render an SVG.",
+    "Animate this dot portrait so the right side slowly disintegrates into wind-blown dust.",
+    "Make a looping MP4 of tentacles growing out of this skull dot map.",
+    "Combine this head and hand photo onto one dot grid and preview a contact sheet."
+  ],
+  "tags": [
+    "ascii-art",
+    "dot-art",
+    "pixel-art",
+    "animation",
+    "mp4"
+  ]
+}

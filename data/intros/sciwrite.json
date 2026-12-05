@@ -1,0 +1,40 @@
+{
+  "tagline": "Audits scientific manuscripts and abstracts across six clarity passes without changing your data, claims, or LaTeX markup.",
+  "overview": [
+    "An editorial review system for researchers, engineers, and graduate students revising journal papers, conference manuscripts, thesis chapters, and abstracts. Built on Dr. Kristin Sainani's Writing in the Sciences methodology and Nature's summary paragraph structure, it improves how your science is communicated while strictly refusing to invent data, weaken or overstate claims, or alter technical content.",
+    "Rather than rewriting your draft blindly, the reviewer runs up to six structured audit passes covering word clutter, passive voice and hidden verbs, sentence and paragraph architecture, consistent terminology, numerical and citation consistency, and abstract structure. It preserves LaTeX commands, equations, citations, US or UK spelling choices, and legitimate domain terms while grouping repetitive habits and ranking issues as critical, major, or minor.",
+    "By default, it delivers an actionable editing report with exact line numbers, quoted originals, concrete rewrites, and a top-five priority list rather than silently editing your source file. It focuses purely on prose quality and does not perform statistical checks, technical peer review, citation formatting, language translation, or drafting brand-new sections from scratch."
+  ],
+  "capabilities": [
+    "Runs full-manuscript, single-section, targeted, interactive paragraph-by-paragraph, or abstract-only reviews.",
+    "Replaces wordy boilerplate, empty openers, and hidden noun phrases with direct active verbs.",
+    "Flags buried verbs, overloaded sentences, dangling modifiers, vague pronouns, and broken paragraph flow.",
+    "Audits terminology consistency across sections and ensures acronyms are defined in both abstract and text.",
+    "Cross-checks sample sizes and numbers across text and tables and flags secondary-source citation chains.",
+    "Evaluates abstracts against Nature's rhetorical sequence while leaving LaTeX math and citation keys untouched."
+  ],
+  "useCases": [
+    "You finished a LaTeX journal draft and want a line-by-line clarity audit before sending it to coauthors or peer reviewers.",
+    "Your abstract keeps exceeding the journal's word limit or buries your main finding under background setup.",
+    "You want to walk through an Introduction or Discussion paragraph by paragraph to fix passive voice and inconsistent terminology.",
+    "You need to verify that percentages and sample sizes in your Results section match your tables without altering any equations."
+  ],
+  "howItWorks": [
+    "The agent selects a review mode—full manuscript, single section, targeted pass, interactive walkthrough, or abstract review—based on your request.",
+    "It loads section-specific or abstract reference guides when reviewing full sections or summary paragraphs.",
+    "It scans your text across the relevant passes, keeping math, LaTeX macros, spelling variety, and technical terms intact.",
+    "It outputs a structured report with line-numbered findings, concrete before-and-after edits, minor tweaks, and your top five priority revisions, editing files only if you approve."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Run a full writing review on my LaTeX manuscript draft in paper.tex.",
+    "Check my abstract against Nature's summary paragraph structure and trim any clutter.",
+    "Walk me through improving the Discussion section paragraph by paragraph without changing my claims."
+  ],
+  "tags": [
+    "scientific-writing",
+    "editing",
+    "manuscript",
+    "latex"
+  ]
+}

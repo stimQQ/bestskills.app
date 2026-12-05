@@ -1,0 +1,35 @@
+{
+  "tagline": "Designs short-form video strategies around one conversion goal, high-arousal emotions, curiosity hooks, and DM funnels.",
+  "overview": [
+    "Going Viral gives creators, marketers, and founders a repeatable strategy layer for short-form vertical videos on Instagram Reels, TikTok, and YouTube Shorts. Instead of handing out isolated hook lines or generic posting tips, it treats short-form reach as an engineered sequence connecting viewer psychology directly to a measurable conversion funnel.",
+    "The framework starts by forcing you to pick a single goal—Saves, Shares, Follows, or Leads—and maps that goal to the high-arousal emotion and identity signal that drives action. From there, it structures a mute-friendly visual motion hook inside the first 1.5 seconds, mid-video re-hooks around 4, 9, and 15 seconds, and an explicit curiosity loop whose payoff is held until the very last beat.",
+    "You finish with a five-step blueprint covering the video hook, visual pacing, caption depth, and a comment-keyword-to-DM call to action designed to convert viewers without triggering comment-link reach penalties. It focuses strictly on video strategy, hook structure, and funnel architecture rather than editing video files or automating DM replies directly."
+  ],
+  "capabilities": [
+    "Aligns every video concept to one primary goal—Saves, Shares, Follows, or Leads—before scripting.",
+    "Pairs each goal with high-arousal emotional triggers and shareable identity-signaling angles.",
+    "Architects 0-to-1.5-second visual motion hooks legible on mute with clear claim timing.",
+    "Builds mid-video re-hooks and escalating curiosity gaps that hold viewers until the final payoff.",
+    "Designs caption-and-comment-keyword funnels that move leads into DMs without posting suppressed links.",
+    "Enforces honesty and originality rules so every promised payoff is delivered in your own words."
+  ],
+  "useCases": [
+    "Your Instagram Reels explain useful tips calmly but stall at a few hundred views with almost no shares or saves.",
+    "You want to turn a six-day AI experiment or case study into an escalating short-form video people watch to the end.",
+    "You are launching a free template or guide and want a comment-keyword Reel funnel that outperforms a link-in-bio CTA."
+  ],
+  "howItWorks": [
+    "Locks in your single video goal (Saves, Shares, Follows, or Leads) and identifies the matching high-arousal emotion.",
+    "Selects a hook angle and designs a moving first frame that stays readable on mute and lands the claim within 1.6 seconds.",
+    "Structures mid-video re-hooks and an open curiosity loop that escalates through numbered beats to a genuine final payoff.",
+    "Splits value cleanly between the video teaser, the caption, and a single keyword-triggered DM call to action."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Turn my idea about automating weekly client reports into a viral Instagram Reel optimized for shares.",
+    "Why are my TikTok tutorials getting low watch time? Rebuild my concept with a stronger 1.5-second hook and curiosity loop.",
+    "Design a lead-generation Reel strategy for a free Notion template using a comment-keyword DM funnel.",
+    "Structure my 6-day coding experiment into an escalating YouTube Shorts script that holds attention to the end."
+  ],
+  "tags": ["reels", "tiktok", "shorts", "viral", "video strategy"]
+}

@@ -1,0 +1,42 @@
+{
+  "tagline": "Edits Russian articles, posts, emails, and docs from big-picture meaning down to sentence rhythm and word choice.",
+  "overview": [
+    "Redaktura is a Russian-language editing skill built for writers, marketers, editors, and teams working with Russian articles, social posts, newsletters, landing pages, and documentation. Based on the editorial method of Lyudmila Sarycheva and co-authored with Nikita Arkhipov, it treats editing as fixing the reader's problem first rather than polishing pretty wording on a broken draft.",
+    "Instead of rewriting sentences blindly, the agent first checks who the reader is, where the text lives, and whether the piece needs a strict third-person editorial tone or an authorial voice, reading a project style-policy file if one exists. It then edits in seven strict passes: meaning and facts, structure, respectful tone, sentence clarity, word choice, reading-aloud rhythm, and removing AI-writing habits.",
+    "You can ask for either an Audit mode—a brief diagnosis plus a table of top fixes and factual questions—or a Rewrite mode that delivers clean Russian copy alongside 3 to 7 named rule explanations. It never invents missing facts or metrics and leaves Russian em dashes and correct grammar untouched."
+  ],
+  "capabilities": [
+    "Audits Russian drafts with a clear diagnosis table or delivers a full rewrite with explanations.",
+    "Applies seven sequential editing passes from factual logic and structure down to rhythm.",
+    "Cuts Russian bureaucratese, empty clichés, passive voice, and overly dense clauses.",
+    "Separates strict third-person media or doc style from personal blog and newsletter tone.",
+    "Strips common AI-generated habits from Russian prose without touching valid punctuation.",
+    "Flags missing facts or unsupported claims as questions rather than inventing details."
+  ],
+  "useCases": [
+    "You wrote a Russian blog post or Telegram update that feels stiff, wordy, or overly formal.",
+    "You drafted a product landing page in Russian with an AI tool and want to remove robotic phrasing.",
+    "You want an editor's critique explaining the three biggest structural problems in your article before rewriting.",
+    "You need technical documentation in Russian checked for respectful tone and clear, active sentences."
+  ],
+  "howItWorks": [
+    "Checks any existing project editorial policy file and briefly clarifies the target reader, platform, and strict or authorial register.",
+    "Chooses Audit mode if you asked for feedback, or Rewrite mode if you want a finished draft.",
+    "Works through meaning, structure, tone, sentence load, vocabulary, spoken rhythm, and AI-pattern cleanup in order.",
+    "Delivers either a prioritized table of fixes or the edited Russian text with named rule notes and open factual questions."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Edit this Russian article draft to remove bureaucratese and make the structure clearer.",
+    "Review my Russian Telegram post and tell me what feels unnatural or robotic.",
+    "Shorten this Russian landing page copy while keeping all concrete facts and numbers.",
+    "Rewrite this Russian email in a friendly, direct tone without sounding pushy."
+  ],
+  "tags": [
+    "russian",
+    "editing",
+    "copywriting",
+    "proofreading",
+    "writing"
+  ]
+}

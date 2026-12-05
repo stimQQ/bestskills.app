@@ -1,0 +1,48 @@
+{
+  "tagline": "Builds or restyles editable PowerPoint decks from articles, outlines, or plain slides using reference images, brand guides, or company templates.",
+  "overview": [
+    "Luobo PPT is an all-in-one Chinese and English slide creation and restyling skill for anyone who wants editable PowerPoint (.pptx) files instead of static images. Whether you start with a rough topic, a long article, a spoken script, an outline, or an existing plain presentation, it produces slides with structured layouts, consistent colors, native charts, and editable text boxes.",
+    "Instead of writing slide copy blindly, the skill separates content, styling, and layout planning into three intermediate files handled by Python scripts and agent review. When restyling an existing deck, it preserves every word of your original text, footnotes, formulas, and chart numbers while applying a style from a reference image, one of 14 built-in presets, a corporate .pptx or .potx template, or a brand VI manual PDF.",
+    "Finished decks pass through automated quality checks for text overflow, missing text, chart accuracy, contrast, and brand compliance, followed by a five-dimension self-review. You can supply your own photos, search royalty-free stock libraries, connect an AI image generator, or fall back to offline procedural illustrations, though LibreOffice is recommended for crisp slide preview sheets."
+  ],
+  "capabilities": [
+    "Generate editable .pptx decks from topics, articles, outlines, or spoken scripts",
+    "Restyle existing PowerPoint files from a reference image without altering original text",
+    "Apply corporate .pptx/.potx templates or extract exact colors and logos from VI PDFs",
+    "Include native editable charts, tables, formulas, SWOT/PEST matrices, and speaker notes",
+    "Add step-by-step click animations for lectures and spoken video scripts",
+    "Source visuals via AI image models, stock photo libraries, user files, or procedural art",
+    "Run automated checks for text preservation, layout overflow, contrast, and fine print"
+  ],
+  "useCases": [
+    "You have a plain company slide deck and a design screenshot you like, and want the whole deck restyled without losing any text or chart data.",
+    "You wrote a long blog post or speech script and need a conclusion-led presentation with keyword slides, speaker notes, and step-by-step animations.",
+    "Your organization gave you a corporate .potx template or brand guidelines PDF and you need new slides that strictly follow its safe zones, fonts, and logo placement."
+  ],
+  "howItWorks": [
+    "The agent checks your Python environment, picks either the restyle route or from-scratch generation route, and extracts any corporate template or brand PDF rules if provided.",
+    "It organizes every slide's page type, titles, bullet points, data charts, and speaker notes into a structured deck file, showing you a title-only outline to confirm when generating from scratch.",
+    "A layout planner assigns slide templates, icons, and illustration prompts, while a style extractor captures colors, fonts, and visual accents from your reference image or a chosen preset.",
+    "Asset scripts fetch stock photos, prepare user images, generate AI artwork if configured, or draw offline procedural graphics, then assemble the editable .pptx file.",
+    "Automated checks verify word-for-word accuracy, chart labels, footnotes, and layout margins before rendering preview sheets and running a five-dimension design review."
+  ],
+  "requirements": [
+    "Python 3.8 or newer with python-pptx, Pillow, numpy, and lxml (installed automatically on first check)",
+    "LibreOffice and either pdftoppm or PyMuPDF for full-fidelity slide preview images (optional; falls back to approximate previews)",
+    "Chinese CJK fonts such as fonts-noto-cjk on Linux for accurate text sizing",
+    "Optional AI image generation API key (OpenAI, Gemini, Seedream, or HiAPI) or free Pexels/Unsplash/Pixabay API keys for stock photos"
+  ],
+  "examplePrompts": [
+    "Turn this article into a 12-slide presentation with speaker notes and click animations.",
+    "Beautify my existing draft.pptx using this reference screenshot without changing any of the text.",
+    "Create a project review deck that follows our company template.potx and brand manual PDF.",
+    "Make slides from this outline in quick mode using offline illustrations."
+  ],
+  "tags": [
+    "powerpoint",
+    "slides",
+    "presentation",
+    "design",
+    "office"
+  ]
+}

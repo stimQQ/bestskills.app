@@ -1,0 +1,45 @@
+{
+  "tagline": "Builds 10-to-60-second brand films in HTML, GSAP, and Python-synthesized audio gated by automated layout and pixel audits.",
+  "overview": [
+    "Built for founders, creative technologists, and marketers working in English or Chinese, this video-production system creates 10-to-60-second brand films and product promos entirely in code. Instead of generating blurry AI video clips or flat slide shows, it builds a local HTML stage animated on a paused GSAP timeline, renders frames deterministically via HyperFrames, and mixes an original Python-synthesized music score.",
+    "To prevent thin, template-like animations with abstract shapes and no real product, it requires harvesting the brand's actual logo, official screenshots, clips, and fonts before writing a shot list and source-backed copy. For products that already ship official motion clips, a dedicated footage-led mode matches the stage color to the studio background and cuts real clips cleanly.",
+    "No video ships until three automated pass/fail gates print zero failures: film_audit.py checking animation depth, shot lists, and copy provenance; layout_audit.mjs in headless Chrome catching colliding or clipped text; and frame_audit.py verifying pixel coverage and motion on the silent MP4 before loudness-normalized -14 LUFS audio is muxed onto the final cut."
+  ],
+  "capabilities": [
+    "Harvests official logos, product images, clips, and local CJK or Latin webfont subsets into a sourced asset manifest.",
+    "Authors multi-act GSAP timelines with camera layers, depth staging, and deterministic frame-by-frame HyperFrames rendering.",
+    "Synthesizes original Python soundtracks and sound effects synced to picture cuts and normalized to -14 LUFS.",
+    "Runs automated code, headless Chrome placement, and rendered MP4 pixel audits that block delivery on defects.",
+    "Repairs ghosting, contrast, font, transition, or missing-soundtrack issues in existing code-generated brand films."
+  ],
+  "useCases": [
+    "You need a 15-second product launch teaser that shows real app UI and crisp typography instead of generic AI video.",
+    "You want to cut official product clips into a cohesive Chinese or English promo with synchronized original background music.",
+    "You already generated an HTML-based promo video that looks sparse or has overlapping text and want it audited and fixed."
+  ],
+  "howItWorks": [
+    "Collects the brief and scrapes official logos, imagery, fonts, and clips from the product page into assets.md, shot-list.md, and copy.md.",
+    "Scaffolds the HTML template and writes a multi-act GSAP animation timeline using verified motion recipes.",
+    "Runs film_audit.py and headless Chrome layout_audit.mjs until both report zero failures, then renders the silent MP4 via HyperFrames.",
+    "Passes frame_audit.py on the rendered video, synthesizes and loudness-normalizes the Python score, and muxes the final film."
+  ],
+  "requirements": [
+    "Node.js 22 or newer and npm/npx to run HyperFrames 0.8.78 and puppeteer-core.",
+    "Google Chrome (or Chromium) for headless browser layout and placement auditing.",
+    "Python 3 with NumPy installed for template building, audio synthesis, and code/pixel audit scripts.",
+    "ffmpeg installed on your system PATH for frame extraction, audio mixing, and -14 LUFS loudness normalization."
+  ],
+  "examplePrompts": [
+    "Produce a 15-second English brand film for our SaaS product from this landing page URL, complete with original music.",
+    "Create a Chinese product launch teaser with real UI screenshots and pass all three audit gates before rendering.",
+    "Write and mix a synchronized Python soundtrack for this silent brand film MP4.",
+    "Audit this HTML brand film for overlapping text, ghosting, and low frame coverage, then fix every defect."
+  ],
+  "tags": [
+    "brand film",
+    "promo video",
+    "gsap",
+    "hyperframes",
+    "motion graphics"
+  ]
+}

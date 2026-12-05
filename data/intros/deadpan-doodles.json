@@ -1,0 +1,42 @@
+{
+  "tagline": "Creates deadpan pen-and-watercolor illustrations with childlike proportions, hesitant ink lines, and subtle translucent washes.",
+  "overview": [
+    "Deadpan Doodles is a Chinese-language illustration workflow designed to produce quirky, restrained pen-and-watercolor artwork that looks earnestly drawn by a child. It covers character mascots, cats and dogs, plants, everyday objects, and small narrative scenes, as well as targeted edits to existing illustrations. By pairing offbeat proportions and deadpan expressions with airy negative space, it avoids slick commercial vectors and overly cute mascot tropes.",
+    "Instead of letting an image model improvise freely, the agent runs a local Python prompt assembler that locks in fixed medium and line-quality rules while letting you specify the subject, story, and shape allocation. It pairs those prompts with curated style-reference images from the package and includes a dedicated module for recognizable human portraits. When your host supports image generation, it renders and inspects the image; otherwise, it delivers the ready-to-use prompt bundle."
+  ],
+  "capabilities": [
+    "Generates deadpan pen-and-watercolor illustrations for characters, animals, plants, objects, and scenes",
+    "Locks medium, line hesitation, and wet color wash rules via a local Python script",
+    "Supports recognizable human portraits and recurring character IPs through a dedicated module",
+    "Performs targeted partial edits on approved illustrations without disturbing other areas",
+    "Checks generated images against visual criteria for ink authenticity, proportions, and wash bleed"
+  ],
+  "useCases": [
+    "You are creating an offbeat illustrated mascot or pet character for a newsletter, blog, or independent brand.",
+    "You want a series of deadpan everyday-object doodles with consistent translucent watercolor washes and slightly uneven ink lines.",
+    "You need to turn a person's photo into a recognizable line-and-wash avatar without making it look like a glossy caricature.",
+    "You already approved an illustration draft and want to adjust one detail while keeping the original drawing intact."
+  ],
+  "howItWorks": [
+    "The agent reads the workflow protocol and selects the drawing recipe, mode (new illustration or partial edit), and reference characters from the asset index.",
+    "It runs the local Python script render_prompt.py to assemble a verified prompt bundle combining fixed medium rules with your subject and story details.",
+    "Using your host environment's image-generation tool and the required style-reference images, it generates the artwork.",
+    "The agent checks the output against a visual quality checklist and saves both the bundle and image, or hands over the bundle if no generator is available."
+  ],
+  "requirements": [
+    "Python 3 to run the local prompt-assembler script",
+    "An AI agent host with a built-in image-generation tool that supports reference images (or an external generator to run the assembled prompt)"
+  ],
+  "examplePrompts": [
+    "Illustrate a grumpy tuxedo cat sitting beside a tiny houseplant in deadpan pen-and-watercolor style.",
+    "Turn this portrait photo into a deadpan doodle avatar with light watercolor shading and uneven black ink lines.",
+    "Edit my approved bicycle illustration to add a small paper bag in the basket while keeping everything else unchanged."
+  ],
+  "tags": [
+    "illustration",
+    "watercolor",
+    "doodles",
+    "chinese",
+    "character-art"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "tagline": "Translates articles between Chinese, English, and Japanese through a four-stage analysis, draft, critique, and polish workflow.",
+  "overview": [
+    "Translate Polisher is a long-form article translator for writers, editors, bloggers, and technical readers working strictly between Chinese and English or Chinese and Japanese (direct English-to-Japanese translation is not supported). Written with Chinese instructions, it aims for natural, publication-ready prose in your chosen audience and style preset rather than stiff, word-for-word machine output.",
+    "Instead of translating straight through in one pass, it follows a disciplined four-stage process: deep pre-translation analysis, drafting, self-critique, and final revision. It checks built-in bilingual glossaries, maps idioms and internet slang, locks a consistent polite or plain verb form in Japanese, preserves English AI terms such as agentic in Chinese tech articles, and splits texts over 4,000 words into parallel chunks with seam checks. For web links, it fetches Markdown via Jina Reader and stops rather than guessing if a page is paywalled or incomplete.",
+    "You get the finished translation directly in chat—or saved to a file with a translated suffix when requested—alongside a brief author line when available, after a Python script fixes full-width Chinese punctuation and cleans up all temporary working notes. It also lists any embedded images or diagrams that appear to need separate text localization."
+  ],
+  "capabilities": [
+    "Supports Chinese-English and Chinese-Japanese article translation from pasted text, local files, or URLs.",
+    "Analyzes core thesis, target audience, register, idioms, and title subject-verb direction before drafting.",
+    "Applies built-in bilingual glossaries and optional custom glossary files for consistent terminology.",
+    "Splits articles longer than 4,000 words across parallel workers and checks seams for tone consistency.",
+    "Runs a self-critique pass to catch literal phrasing, missing nuance, and inconsistent Japanese verb endings.",
+    "Fixes full-width Chinese punctuation with a Python script while preserving code blocks and URLs."
+  ],
+  "useCases": [
+    "You found a long English engineering essay and want a natural Chinese translation with accurate AI terminology and proper punctuation.",
+    "You are localizing a Chinese product blog post into Japanese and need either polite or plain style applied consistently throughout.",
+    "You have a custom company glossary and want an article translated into English without flattening the author's humor or tone.",
+    "You want to paste a web URL and get a faithful full-text translation rather than a summary."
+  ],
+  "howItWorks": [
+    "It loads the built-in glossary for your language pair, merges any custom glossary, and reads your text, file, or URL via curl and r.jina.ai.",
+    "It writes a pre-translation analysis covering thesis, tone, Japanese formality level, cultural hurdles, and metaphor strategy.",
+    "It drafts the full translation—splitting articles over 4,000 words into parallel sections—while applying audience and style presets.",
+    "It runs a critical review comparing source and draft for omissions, literal phrasing, and punctuation errors.",
+    "It runs fix_punctuation.py for Chinese output, applies all edits, flags images needing localization, and removes temporary files."
+  ],
+  "requirements": [
+    "Python 3, used by the punctuation-fixing script when translating into Chinese.",
+    "curl and internet access to fetch web articles via r.jina.ai when you provide a URL instead of pasted text or a local file."
+  ],
+  "examplePrompts": [
+    "Translate this English AI engineering article into natural Chinese for software developers.",
+    "Localize our Chinese company announcement into polite Japanese and save it to a file.",
+    "Translate this Chinese essay into conversational English using the attached custom glossary.",
+    "Fetch this article URL and produce a polished Chinese translation without skipping any sections."
+  ],
+  "tags": [
+    "translation",
+    "chinese",
+    "japanese",
+    "localization",
+    "editing"
+  ]
+}

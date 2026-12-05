@@ -1,0 +1,44 @@
+{
+  "tagline": "Guides AI agents from learning objectives to accessible storyboards, narration scripts, and QA checks for educational animations.",
+  "overview": [
+    "Educational Animation Production is a provider-independent production workflow for educators, instructional designers, trainers, and video creators making animated lessons. Whether the final piece uses AI-generated video, vector SVG animation, whiteboard explainers, slides-to-video, or math visualization tools like Manim and D3, it keeps teaching clarity and measurable learning goals ahead of visual decoration.",
+    "Unlike generic video prompting, the skill starts with an instructional contract: defining the learner, writing one to three measurable learning objectives, setting evidence standards, and choosing the animation's exact teaching job. It pairs cognitive load and multimedia learning principles with scene-by-scene storyboard grammar, three-layer asset prompts, progressive formula reveals, and embedded checks for understanding.",
+    "It also builds in accessibility checks, localization planning, review gates for regulated or sensitive topics, and a five-part quality checklist. For technical diagrams, equations, maps, and charts, it steers you toward deterministic code or editable compositor text overlays rather than trusting generative models to render accurate labels, axes, or formulas on their own."
+  ],
+  "capabilities": [
+    "Define learner profiles, measurable learning objectives, and evidence review gates before scripting",
+    "Structure lessons from hook and prior-knowledge activation through checks for understanding",
+    "Build scene-by-scene storyboards specifying visual models, motion events, and narration timing",
+    "Translate teaching goals into three-layer prompts with accuracy constraints for generative tools",
+    "Keep equations, charts, and maps accurate using deterministic tools or post-production text layers",
+    "Plan captions, transcripts, audio descriptions, reduced motion, and right-to-left localization",
+    "Run instructional, factual, animation, accessibility, and rights checklists before final export"
+  ],
+  "useCases": [
+    "You are scripting a 75-second STEM microlearning clip and want to correct a common misconception without cluttering the screen.",
+    "You need a four-minute warehouse safety training module with hazard-identification pauses and subject-matter review documentation.",
+    "You are planning an educational history explainer that separates dated events from contested interpretations and avoids stereotyping.",
+    "You want to localize an animated lesson for global classrooms without baking text into generated images."
+  ],
+  "howItWorks": [
+    "The agent collects your audience, learning objectives, topic sensitivity, and target delivery format such as classroom, LMS, or short-form video.",
+    "It drafts a paced script and scene-by-scene storyboard that introduces one main idea per scene, builds from concrete to abstract, and inserts comprehension checks.",
+    "For visual production, it separates atmospheric generated assets from factual diagrams, formulas, and labels added via deterministic rendering or editable compositor layers.",
+    "It outputs an accessibility and localization plan covering synchronized captions, transcripts, color independence, flashing safety, and adaptable text zones.",
+    "Before delivery, it walks through instructional, factual, motion, accessibility, and asset-provenance checklists and flags any topics needing expert review."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Plan a 90-second animated explainer on why Earth's axial tilt causes the seasons, including a misconception check and storyboard.",
+    "Design a 4-minute workplace ladder-safety training animation with pause-and-predict quiz moments and a safety review package.",
+    "Write three-layer image prompts and compositor label notes for a circuit diagram animation without baking text into the renders.",
+    "Audit this educational animation storyboard for cognitive load, captions, color accessibility, and localization readiness."
+  ],
+  "tags": [
+    "animation",
+    "education",
+    "storyboarding",
+    "accessibility",
+    "video"
+  ]
+}

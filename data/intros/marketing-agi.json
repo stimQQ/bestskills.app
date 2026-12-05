@@ -1,0 +1,44 @@
+{
+  "tagline": "Delivers scored landing-page audits, AI-search optimization, ad hooks, emails, and de-slopped marketing copy from a 14-module playbook.",
+  "overview": [
+    "Marketing AGI gives founders, growth marketers, and solo builders a structured fourteen-module toolkit covering nearly every marketing discipline—from landing-page conversion audits and AI-search visibility (GEO/AEO) to an 18-tactic ad hook engine, paid-ad diagnostics, email sequences, LinkedIn and X posts, product launch plans, competitor teardowns, test design, and App Store optimization.",
+    "Instead of giving generic marketing advice, the skill enforces three strict standards across every module: audits produce weighted 0-100 heuristic scores, deliverables include ready-to-ship artifacts like rewritten headlines and JSON-LD blocks rather than vague critiques, and every report ends with an explicit section listing what could not be verified rather than inventing fake statistics or placeholders.",
+    "It loads only the module files needed for your task, reads a local brand-context file if present, and fans out parallel subagents on multi-dimensional audits or copy batches when available. Every piece of copy passes an AI-tell removal check before delivery, and full reports are saved directly as Markdown files."
+  ],
+  "capabilities": [
+    "Audits websites and landing pages with weighted 0-100 scores across six marketing dimensions",
+    "Diagnoses AI-search citability for ChatGPT, Perplexity, and Google AI Overviews with llms.txt guidance",
+    "Generates scored copy variants and strips recognizable AI phrasing before final delivery",
+    "Builds targeted ad hook batches using an 18-tactic framework and diagnoses paid-ad fatigue",
+    "Drafts welcome, nurture, and launch email sequences, LinkedIn/X posts, and Product Hunt launch plans",
+    "Runs competitor teardowns, pricing/positioning reviews, App Store audits, and honest test-design checks"
+  ],
+  "useCases": [
+    "Your landing page traffic is not converting and you want a scored diagnosis plus rewritten hero copy you can ship today.",
+    "ChatGPT and Perplexity never cite your product, and you need an AI-search audit with concrete extractability fixes.",
+    "Your paid ad CPMs are rising and you need twenty fresh video or static ad hooks diagnosed by angle and fatigue."
+  ],
+  "howItWorks": [
+    "The agent checks for a local brand-context.md file (or offers a template) to ground voice, audience, and constraints.",
+    "It routes your request to only the relevant module references—such as audit, GEO, copy, hooks, paid ads, email, or social.",
+    "For broad audits or multi-angle copy batches, it can fan out parallel subagents when available and synthesize one unified scorecard.",
+    "It runs all written copy through the AI-slop filter, flags any unverified figures explicitly, and saves full reports as Markdown files."
+  ],
+  "requirements": [
+    "An optional brand-context.md file in your workspace if you want outputs tailored to your exact product, audience, and voice",
+    "Web search or URL-fetching tools when auditing live pages, checking AI search citations, or verifying current platform rules"
+  ],
+  "examplePrompts": [
+    "Audit our homepage for conversion issues, score it out of 100, and rewrite the hero headline and subhead.",
+    "Write 20 ad hooks for our SaaS onboarding tool using distinct angles and strip out any AI-sounding phrasing.",
+    "Check why AI search engines aren't citing our docs and give us concrete GEO fixes and a sample llms.txt.",
+    "Run a competitor teardown comparing our pricing page and positioning against these two rivals."
+  ],
+  "tags": [
+    "marketing",
+    "copywriting",
+    "landing-page-audit",
+    "geo",
+    "paid-ads"
+  ]
+}

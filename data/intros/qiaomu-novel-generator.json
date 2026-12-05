@@ -1,0 +1,44 @@
+{
+  "tagline": "Turns a brief story idea into a high-tension, complete Chinese short story after confirming plot hooks and an outline.",
+  "overview": [
+    "Qiaomu Novel Generator helps fiction writers, web-novel authors, and hobbyists write original Chinese short stories (typically 1,800 to 4,000 Chinese characters) across suspense, wuxia, sci-fi, fantasy, and workplace drama. Instead of jumping straight into generic prose from a one-line prompt, it acts like a structured story editor that nails down reader appeal before drafting.",
+    "The workflow moves through clear checkpoints: clarifying vague ideas with quick numbered options, translating named authors or classic works into abstract narrative techniques rather than copying them, and proposing classic plot-beat remixes alongside a compact outline. Once you confirm the plan, it builds protagonist desire, escalating costs, and a resonant ending while filtering out stiff, formulaic AI phrasing.",
+    "You receive a finished Chinese short story with a title, plus revision modes to sharpen weak openings, heighten dialogue tension, strengthen character motivation, or rewrite endings. By default it keeps self-check notes hidden unless you ask for an evaluation. All interactions and outputs are in Simplified Chinese, and it refuses to imitate living authors directly or copy protected plots."
+  ],
+  "capabilities": [
+    "Clarifies vague story premises using compact numbered option cards before drafting.",
+    "Converts references to classic novels, films, or authors into reusable narrative techniques.",
+    "Generates a plot strategy sheet and outline with three or more conflict escalations.",
+    "Drafts complete 1,800 to 4,000 character Chinese short stories with strong opening hooks.",
+    "Rewrites stiff, repetitive AI-sounding narration into concrete action, dialogue, and imagery.",
+    "Supports targeted revision modes for openings, character motivation, dialogue tension, and endings."
+  ],
+  "useCases": [
+    "You have a rough premise for a Chinese suspense or sci-fi short story and want to pick from several plot twists before writing.",
+    "You want to adapt the tension of a classic martial arts or cultivation trope into an original setting without copying existing characters.",
+    "You already wrote a story opening or chapter draft, but it feels flat and needs stronger character stakes and cleaner prose."
+  ],
+  "howItWorks": [
+    "Identifies your input type, genre promise, and whether your premise is ready for outlining or needs quick multiple-choice clarification.",
+    "Gathers optional public context for modern references and offers classic plot-beat inspirations remixed into original story functions.",
+    "Presents a strategy summary and compact story outline covering protagonist desire, obstacles, hidden pressure, and ending payoff for your approval.",
+    "Drafts the full Chinese story with an immediate opening disturbance and at least three escalating turns, then checks prose against anti-cliche and genre quality rules.",
+    "Optionally runs the bundled Python scripts to validate structure or measure draft metrics like dialogue and hook signals."
+  ],
+  "requirements": [
+    "Python 3 (optional, only needed to run the bundled draft evaluation and structure check scripts)"
+  ],
+  "examplePrompts": [
+    "Write a 3,000-character Chinese wuxia suspense story about two swordsmen trapped in an inn during a storm.",
+    "I want to write a near-future sci-fi story about memory trading—give me plot options and an outline first.",
+    "Rewrite my opening scene in Chinese so the conflict hits in the first three paragraphs and remove any AI-sounding phrasing.",
+    "Help me build a cultivation short story with strong stakes for an underdog protagonist."
+  ],
+  "tags": [
+    "fiction",
+    "chinese",
+    "short-story",
+    "creative-writing",
+    "storytelling"
+  ]
+}

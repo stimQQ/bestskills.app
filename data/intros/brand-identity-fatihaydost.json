@@ -1,0 +1,48 @@
+{
+  "tagline": "Designs measured logo, typography, and color systems from one brief, previews them on your site, and exports a brand guidelines PDF and token kit.",
+  "overview": [
+    "Brand Identity is a design workflow for founders, designers, and teams creating a new brand, refreshing an existing look, or auditing what they already have. From a single brief—or by scanning your current website and competitors—it creates up to four cohesive identity directions, building each logo mark, typeface pairing, and color palette around one unifying visual concept.",
+    "Rather than guessing aesthetic choices, the skill pairs agent design decisions with Python measurement scripts that check WCAG 2.2 color contrast, simulate color blindness, verify glyph coverage across your brand's languages, inspect font licenses, and render logos at 16 and 32 pixels to catch small-size clogging. It also flags overused AI design defaults unless your brief justifies them, and previews each direction directly on your live website pages.",
+    "After comparing the directions side by side on a board, you choose one (or mix a logo from one with a palette from another) and the skill generates a handoff kit: an 8- or 13-page PDF brand book, multi-format SVG and PNG logo files, and design tokens for CSS, SCSS, Tailwind, and Figma variables. It requires a local Python setup and Chromium browser, so it cannot run in hosted web chat sandboxes, and trademark clearance remains yours."
+  ],
+  "capabilities": [
+    "Builds up to four cohesive identity sets from one brief, supporting new brands, refreshes, partial updates, or critiques.",
+    "Reads your existing website and competitor sites in a headless browser to preserve kept assets and differentiate your look.",
+    "Measures WCAG 2.2 contrast, color-blindness legibility, language glyph coverage, font licenses, and 16-pixel logo clarity using Python scripts.",
+    "Prevents generic AI design clichés by flagging overused palettes and fonts unless justified by your specific brief.",
+    "Generates a side-by-side comparison board and previews each proposed identity directly on your own website pages.",
+    "Exports an 8- or 13-page PDF guidelines book, full and reversed SVG/PNG logo packs, and CSS, Tailwind, or Figma tokens."
+  ],
+  "useCases": [
+    "You are launching a startup or local shop and want three distinct logo, font, and color options tested against real competitors.",
+    "You already have a logo you want to keep, and need a matching typography system and accessible color palette built around it.",
+    "You want to see how three proposed rebrand directions would actually look applied to your current website before committing.",
+    "Your engineering and design team needs an exportable brand kit with PDF guidelines, app icons, favicons, and Figma-ready design tokens."
+  ],
+  "howItWorks": [
+    "Collects your brief in one round of questions—what to build or keep, brand languages, attributes, and competitor URLs—and extracts assets from your site if provided.",
+    "Searches font families excluding generic defaults, gathers competitor references, and designs up to four cohesive sets with inline SVG symbols and color seeds.",
+    "Runs Python scripts to render 16px and 32px logo contact sheets, iteratively fixing small-size defects before building full palettes and identity cards.",
+    "Measures every set against contrast, glyph, license, and render gates, then displays the comparison board and waits for you to pick or mix parts.",
+    "Generates the final brand guidelines PDF, SVG and PNG logo variations, font embed sheet, and CSS, SCSS, Tailwind, and DTCG token files."
+  ],
+  "requirements": [
+    "Python 3.10 or newer with uv (or fonttools[woff], uharfbuzz, and skia-pathops installed manually)",
+    "A local Chromium-based browser (Chrome, Chromium, Edge, or Brave)",
+    "Internet access to download Google Fonts metadata and licenses and to inspect your site or competitor URLs",
+    "Does not run in hosted web sandboxes (such as claude.ai or ChatGPT web) because it needs a local browser and open network"
+  ],
+  "examplePrompts": [
+    "Create three brand identity directions for our independent bookshop in Edinburgh, comparing them against these two competitor URLs.",
+    "Keep our existing SVG logo, refresh our typography and color palette for English and Turkish, and check WCAG contrast.",
+    "Critique our current website's brand identity and show where our type hierarchy and color contrast fall short.",
+    "Build the full guidelines PDF and Figma design tokens for Identity Set B, using the logo from Set A."
+  ],
+  "tags": [
+    "branding",
+    "logo design",
+    "typography",
+    "color palette",
+    "design tokens"
+  ]
+}

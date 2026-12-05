@@ -1,0 +1,42 @@
+{
+  "tagline": "Runs a 14-module marketing workflow covering site audits, AI-search visibility, ad hooks, copywriting, launches, and ASO.",
+  "overview": [
+    "Marketing OS gives founders, solo marketers, and growth teams a structured, multi-discipline marketing department in English. It covers fourteen specialized areas: landing-page audits, AI-search citation optimization (GEO and AEO), conversion copywriting, ad hooks, paid-ad diagnostics, email sequences, LinkedIn and X posts, launches, positioning, pricing, competitor teardowns, app store listings, and honest analytics.",
+    "Instead of offering vague tips, it loads a shared brand-context file if present, routes directly to the specific module you need, and enforces three strict rules: score audits on a weighted 0-to-100 scale, ship finished deliverables like rewritten headlines or JSON-LD blocks rather than complaints, and strip AI-sounding clichés from every piece of copy. On complex requests, it can fan out parallel subagents across audit dimensions or copy angles.",
+    "Every report follows a consistent file-ready format that highlights what is already working alongside a clear section of gaps it could not verify. It strictly refuses to invent customer proof, case studies, or statistics, labels all scores honestly as heuristic judgments, and leaves live ad-account and campaign changes to you."
+  ],
+  "capabilities": [
+    "Audits websites and funnels with weighted 0-to-100 scores across messaging, conversion, search, competition, trust, and growth.",
+    "Optimizes pages for citations in ChatGPT, Perplexity, and Google AI Overviews using GEO and llms.txt checks.",
+    "Writes and rewrites headlines, landing pages, emails, and LinkedIn or X posts with panel scoring and cliché removal.",
+    "Generates targeted paid-ad hook batches using an 18-tactic engine and diagnoses creative fatigue from campaign metrics.",
+    "Builds competitor teardowns, Product Hunt launch plans, pricing and positioning strategies, and App Store or Google Play optimizations.",
+    "Designs honest A/B tests and analytics readouts without declaring false winners on tiny sample sizes."
+  ],
+  "useCases": [
+    "Your landing page traffic is rising but signups are flat, and you want a scored audit plus rewritten hero copy.",
+    "You noticed ChatGPT and Perplexity recommend competitors instead of your product and want a concrete AI-search citation plan.",
+    "Your paid ad costs are climbing and you need a creative fatigue check along with twenty fresh video hooks.",
+    "You are preparing a Product Hunt launch and need email sequences, social posts, and positioning grounded in your brand context."
+  ],
+  "howItWorks": [
+    "Checks your workspace for a brand-context file to align on product details, audience, proof points, and voice.",
+    "Routes your request to the matching marketing modules—or runs parallel subagents for multi-angle audits, teardowns, and copy.",
+    "Applies rubric scoring, cliché filtering, and honesty checks that flag missing proof rather than making up numbers.",
+    "Saves formatted markdown reports and ready-to-use copy deliverables while listing any assumptions or unverified gaps."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Audit our SaaS landing page, score it out of 100, and rewrite the hero headline and subheadline.",
+    "Write 20 paid-ad hooks across different angles for our bookkeeping app and strip out any AI-sounding phrasing.",
+    "Why isn't ChatGPT or Perplexity citing our product? Run a GEO review and draft the fixes.",
+    "Tear down these two competitors' positioning and give us a Product Hunt launch plan."
+  ],
+  "tags": [
+    "marketing",
+    "copywriting",
+    "conversion audit",
+    "paid ads",
+    "geo"
+  ]
+}

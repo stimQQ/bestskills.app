@@ -1,0 +1,40 @@
+{
+  "tagline": "Rewrites stiff, AI-generated Japanese articles into natural human prose by fixing weak stance, uniform rhythm, and telltale vocabulary.",
+  "overview": [
+    "Built for Japanese-language writers, editors, bloggers, and teams who draft or review articles with AI tools and want the final text to read like a real person wrote it. Written entirely in Japanese, the skill targets essays, blog posts, and commentary where generic AI phrasing, vague conclusions, and mechanical formatting make the writing feel hollow.",
+    "Rather than simply swapping a few buzzwords, the skill attacks what it identifies as the core symptom of AI-written Japanese: the absence of an authorial voice. It enforces 14 rules across stance, structure, vocabulary, and punctuation, backed by reference lists of banned patterns and 17 before-and-after comparison examples. It removes false agency where objects act like people, replaces balanced non-committal endings with falsifiable claims, and varies paragraph lengths.",
+    "You get an edited draft or a structured review scored across five criteria out of 50 points, with a rewrite triggered whenever a piece scores below 35. Because the skill asks you to commit to concrete opinions, personal examples, and occasional sharp phrasing, you may need to supply your own real-world details before polishing."
+  ],
+  "capabilities": [
+    "Rewrites sentences where inanimate objects take human actions into clear, named-subject Japanese.",
+    "Replaces vague balanced conclusions and hedged disclaimers with concrete, arguable claims.",
+    "Varies paragraph length, sentence endings, and emotional tone to break uniform AI rhythm.",
+    "Strips overused Japanese AI buzzwords, forced English metaphors, and unnecessary katakana loanwords.",
+    "Removes mechanical formatting artifacts such as full-width dashes, middle-dot trios, and repeated decorative emojis.",
+    "Scores drafts on a 50-point rubric across stance, rhythm, agency, specificity, and conciseness."
+  ],
+  "useCases": [
+    "You drafted a Japanese blog post or newsletter with an AI assistant and notice it sounds preachy, generic, and overly symmetrical.",
+    "You are editing a company technical article in Japanese and want to remove stiff translated phrasing and hollow buzzwords.",
+    "You want a structured review checklist to catch subtle AI writing habits in your own Japanese essays before publishing."
+  ],
+  "howItWorks": [
+    "You paste a Japanese draft or ask the agent to write or review an article in Japanese.",
+    "The agent checks the core argument first, identifying missing personal stance, vague generalizations, and non-committal conclusions.",
+    "It rewrites the structure and wording using bundled rules for human agency, varied rhythm, natural Japanese phrasing, and clean punctuation.",
+    "Finally, it runs a five-axis quality check and scores the result out of 50, revising further if it falls below 35."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Review this Japanese draft and rewrite it to remove any AI-sounding phrasing and uniform structure.",
+    "Score my Japanese essay using the 50-point rubric and fix the weakest sections first.",
+    "Clean up the stiff metaphors, full-width dashes, and repetitive sentence endings in this Japanese article."
+  ],
+  "tags": [
+    "japanese",
+    "editing",
+    "rewriting",
+    "prose",
+    "writing"
+  ]
+}

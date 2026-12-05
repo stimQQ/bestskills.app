@@ -1,0 +1,44 @@
+{
+  "tagline": "Answers questions strictly from your local Markdown and text files, citing exact locations and separating facts from guesses.",
+  "overview": [
+    "Z Grounded Source Qa is designed for researchers, writers, analysts, and anyone working with interview transcripts, meeting notes, or local document collections who cannot afford made-up answers. It supports both English and Chinese workflows and keeps your original files untouched while building answers strictly from what those files actually say.",
+    "Instead of letting the AI skim a document or blend in outside memory, the skill runs a bundled Python search script using three to eight varied search expressions, synonyms, and likely phrasings. It groups results into complete paragraphs, merges adjacent matches, tracks file paths, line numbers, page numbers, timestamps, and speakers, and retries with new wording before claiming a source is silent.",
+    "Every claim in the output is sorted into direct evidence, multi-passage synthesis, labeled inference, or unsupported gaps, while conflicting passages are shown side by side. You can ask for a concise cited answer, a formal evidence audit, a source-grounded voice simulation, or package a recurring corpus into its own dedicated reusable skill."
+  ],
+  "capabilities": [
+    "Searches local Markdown and plain-text folders recursively with multi-expression Python retrieval",
+    "Preserves exact document paths, line numbers, page markers, timestamps, and speaker tags",
+    "Separates direct quotes, cross-passage synthesis, labeled inferences, and unsupported gaps",
+    "Surfaces conflicting passages across dates, speakers, or definitions instead of hiding them",
+    "Converts extracted PDF text with page markers into retrieval-ready Markdown files",
+    "Packages a frequently queried book, policy, or person corpus into a standalone advisor skill"
+  ],
+  "useCases": [
+    "You have a folder of user interview transcripts and need every claim backed by exact file names and timestamps.",
+    "You want to verify a draft article against company policy documents without letting the AI invent facts from general knowledge.",
+    "You have an extracted PDF handbook and want to turn it into a reusable Q&A assistant that cites page numbers."
+  ],
+  "howItWorks": [
+    "Identifies the exact local Markdown or text files in scope and converts PDFs or transcripts if needed.",
+    "Generates three to eight search expressions covering your phrasing, synonyms, and opposing terms, then runs the Python search script.",
+    "Retries with rewritten queries and inspects surrounding passages directly if the first search returns partial or conflicting hits.",
+    "Writes a cited answer, structured evidence audit, or persona response with every claim traced back to its source location."
+  ],
+  "requirements": [
+    "Python 3 installed locally (uses only the Python standard library)",
+    "A document parser such as pdftotext if you need to convert PDF, Office, audio, or video files into text first"
+  ],
+  "examplePrompts": [
+    "Answer only from the interview transcripts in this folder: why did customers cancel, and cite file and line numbers.",
+    "Run an evidence audit on these five claims using our local policy Markdown files and list any gaps or conflicts.",
+    "Prepare this extracted PDF text with page markers and turn it into a dedicated grounded Q&A skill.",
+    "Check these meeting notes for what was decided about the Q3 launch date, without adding outside assumptions."
+  ],
+  "tags": [
+    "research",
+    "citations",
+    "qa",
+    "transcripts",
+    "evidence"
+  ]
+}

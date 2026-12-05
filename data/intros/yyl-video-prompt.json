@@ -1,0 +1,43 @@
+{
+  "tagline": "Turns scripts, storyboards, or one-line ideas into segmented Chinese AI video prompts for Seedance, Jimeng, and Dreamina.",
+  "overview": [
+    "Yyl Video Prompt acts as a Chinese-language AI video director for creators working with Seedance 2.0/2.5, Jimeng, Dreamina, LibTV, and TT AI. Whether you start from a full script, spoken narration, a shot list, or a single idea, it converts your material into structured, ready-to-submit segmented prompts tailored to your target generator.",
+    "The skill automatically chooses between two production tiers: a Short Video mode tailored for Douyin, Xiaohongshu, and Reels (featuring fast two-second one-take beats or two-to-five-second multi-cut shots), and a Cinematic Drama mode for slower four-to-twelve-second acting scenes built around an eight-dimension performance formula and Facial Action Units. Each segment stays strictly self-contained with generation mode, resolution, aspect ratio, single-purpose reference image bindings, physical support points, timecoded actions, synchronized sound, and ending-frame handoffs.",
+    "Before writing multi-segment prompts, it presents one concise director's breakdown for confirmation, and an optional Python script can validate segment duration limits, reference numbering, and formatting. Prompts and acting cues are written in Chinese, and actual video rendering takes place inside whichever supported AI video platform you choose to run."
+  ],
+  "capabilities": [
+    "Routes projects between fast-paced Short Video mode and performance-driven Cinematic Drama mode.",
+    "Splits long scripts into self-contained segments within each video generator's duration limit, preserving continuity via end-state notes.",
+    "Assigns each reference image one clear role—stating what to lock and what to ignore—using each tool's native tag syntax.",
+    "Writes timecoded actions with physical support points, pre-action starting frames, visible emotion cues, and embedded dialogue.",
+    "Validates finished prompt files and builds structured eight-dimension acting beats via an optional Python helper script."
+  ],
+  "useCases": [
+    "You have a 30-second vertical short-drama script and need self-contained multi-cut prompts formatted for Seedance 2.5 or Jimeng.",
+    "You want to direct an emotional two-person dialogue scene in Cinematic Drama mode with precise micro-expressions and reaction chains.",
+    "You only have a rough one-line concept and character portrait and need a complete first-frame-to-end prompt with matching ambient sound."
+  ],
+  "howItWorks": [
+    "Selects Short Video or Cinematic Drama mode based on your target platform and pacing, then locks your model, visual tone (film, phone footage, or animation), and reference assets.",
+    "Splits the story by scene shifts, time limits, and emotional turns, sending one brief director's plan for your sign-off when multiple segments are needed.",
+    "Writes each self-contained segment with generation parameters, reference bindings, timecoded actions, synchronized audio, hard constraints, and ending pose.",
+    "Runs a shared and mode-specific checklist (and optionally prompt_builder.py) to verify continuity and tool syntax before delivery."
+  ],
+  "requirements": [
+    "Python 3 (optional) if you want to run the bundled prompt_builder.py script for automated validation and acting-beat generation.",
+    "Access to a supported AI video generator such as Seedance 2.0/2.5, Jimeng, Dreamina, LibTV, or TT AI to render the prompts."
+  ],
+  "examplePrompts": [
+    "Turn this 20-second cafe breakup dialogue into Cinematic Drama prompts for Seedance 2.5 with two character reference images.",
+    "Break my Douyin street-style product story into a one-take 15-second Short Video prompt with 2-second action beats.",
+    "Convert this vertical short-drama script into Jimeng multi-cut segments and keep character outfits consistent across cuts.",
+    "Validate my draft video prompt file with prompt_builder.py and fix any missing reference bindings or continuity gaps."
+  ],
+  "tags": [
+    "video prompts",
+    "seedance",
+    "storyboard",
+    "ai video",
+    "chinese"
+  ]
+}

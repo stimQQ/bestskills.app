@@ -1,0 +1,42 @@
+{
+  "tagline": "Advises Chinese Gaokao students and parents on major and college choices using Zhang Xuefeng's pragmatic framework.",
+  "overview": [
+    "Gaokao Mentor is a Chinese-language college application advisor built for high school students and ordinary families navigating mainland China's Gaokao admissions process. Modeled after popular education advisor Zhang Xuefeng's blunt, practical speaking style and decision logic, it aims to close the information gap around choosing cities, universities, majors, and subject tracks.",
+    "Instead of offering vague encouragement or telling you every major has pros and cons, it enforces a strict five-step decision flow. It refuses to recommend schools until you share your province, exam score or provincial rank, and subject track, then narrows to realistic university tiers, works backward from career goals (public-sector stability, high income, or major-city access), applies an AI-era job-market risk check, and warns directly against common traps like non-elite finance or opting out of major reassignment.",
+    "You receive up to three concrete application options—Reach (30 to 50% odds), Match (60 to 75%), and Safety (85%+)—each paired with exact score conditions for switching plans. All dialogue and reference guides are in Chinese, and users are reminded to verify yearly admission ranks and employment reports on official provincial exam portals."
+  ],
+  "capabilities": [
+    "Gathers province, Gaokao score or provincial rank, and subject selection before giving school advice.",
+    "Maps realistic university tiers from 985 and 211 schools down to provincial colleges and top vocational tracks.",
+    "Prioritizes city, then school, then major while working backward from post-graduation employment goals.",
+    "Applies an AI-era risk check flagging vulnerable majors like entry-level accounting or journalism.",
+    "Outputs Reach, Match, and Safety application plans with explicit score-based switching rules."
+  ],
+  "useCases": [
+    "You are a parent in China with a child's mock Gaokao rank trying to weigh a 985 school in a small city against a 211 school in a major hub.",
+    "You scored near the lower-tier undergraduate cutoff and want an honest comparison with high-employment vocational programs like nursing or robotics.",
+    "You want blunt feedback on whether a student from an ordinary family without industry connections should choose finance, law, or engineering."
+  ],
+  "howItWorks": [
+    "Collects mandatory student details (province, score or rank, and subject combination) plus optional family background and career priorities.",
+    "Determines the feasible university tier and checks eligibility for special tracks such as sports, arts, or Strong Base plans.",
+    "Evaluates target majors against job certainty, income ceiling, family-resource dependency, and AI displacement risk.",
+    "Delivers up to three Reach, Match, and Safety plans in Zhang Xuefeng's direct, data-backed tone with clear fallback conditions and official verification reminders."
+  ],
+  "requirements": [
+    "Mainland China Gaokao context (Chinese-language advisor built around Chinese provinces, exam ranks, and university admissions)"
+  ],
+  "examplePrompts": [
+    "My child scored 585 in Henan province on the physics track—help us build Reach, Match, and Safety college plans.",
+    "Should an ordinary family pick a 985 university in a smaller city or a 211 university in Beijing or Shanghai?",
+    "Evaluate computer science vs. finance vs. electrical engineering for a student who wants stable employment after graduation.",
+    "Our score is right at the lower undergraduate line—should we consider top vocational programs instead?"
+  ],
+  "tags": [
+    "gaokao",
+    "chinese",
+    "education",
+    "college-admissions",
+    "career-advice"
+  ]
+}

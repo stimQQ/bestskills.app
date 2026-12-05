@@ -1,0 +1,42 @@
+{
+  "tagline": "Breaks down dense articles and research papers using ten structured thinking models to uncover flaws, insights, and next steps.",
+  "overview": [
+    "Deep Reading Analyst is made for students, researchers, strategists, and curious readers who want more than a quick summary of a long article or paper. Instead of producing generic bullet points, it guides you through four selectable depth levels—from a 15-minute structural scan to a 120-minute multi-source research synthesis—tailored to your reading goal, whether that is learning, writing, decision-making, or solving a concrete problem.",
+    "Rather than treating every text the same, the skill combines ten established thinking frameworks from dedicated reference guides. Quick passes map the core thesis using SCQA (Situation, Complication, Question, Answer) and 5W2H completeness checks, while deeper passes evaluate argument strength, look for logical fallacies, run inversion pre-mortems to expose hidden risks, strip ideas down to first principles, map feedback loops with systems thinking, and examine angles through Six Thinking Hats.",
+    "You walk away with goal-specific outputs such as study notes with verification questions, quotable evidence tables for writing, decision matrices, or a 24-hour action plan. Because it intentionally separates quick scans from deep dives, it asks about your goal and preferred depth first rather than overwhelming you with every model at once, and it requires web search only if you choose the multi-source research tier."
+  ],
+  "capabilities": [
+    "Offers four depth modes from 15-minute quick scans to 120-minute cross-source research syntheses.",
+    "Maps an article's core thesis and logic flow using SCQA and 5W2H completeness checks.",
+    "Evaluates argument strength, evidence quality, and logical fallacies through structured critical thinking.",
+    "Runs inversion and pre-mortem checks to reveal hidden assumptions and potential failure modes.",
+    "Applies multidisciplinary mental models, first principles, systems feedback maps, and Six Thinking Hats.",
+    "Generates goal-tailored outputs including study notes, decision comparisons, writing briefs, and 24-hour action steps."
+  ],
+  "useCases": [
+    "You have a dense strategy essay or research paper and want structured study notes with self-test questions instead of a superficial summary.",
+    "You are evaluating a business proposal or opinion piece and want to spot logical gaps, missing evidence, and failure risks before acting.",
+    "You are drafting an article and need extracted claims, counterarguments, and quotable evidence organized for citation.",
+    "You want to compare two or three competing articles on the same topic to see where experts agree and diverge."
+  ],
+  "howItWorks": [
+    "Asks for your reading goal, preferred depth level, and any thinking frameworks you want to emphasize, defaulting to Standard 30-minute mode.",
+    "Maps the text's structure, core thesis, key concepts, SCQA arc, and missing 5W2H details before deeper critique.",
+    "Loads and applies the frameworks matched to your depth level, such as Critical Thinking, Inversion, Mental Models, First Principles, or Systems Thinking.",
+    "Formats the findings around your chosen goal—problem-solving plan, learning notes, writing reference, or decision framework—and closes with top takeaways and a quick win."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Analyze this article in Standard mode and show me the SCQA breakdown, argument weaknesses, and inversion risks.",
+    "Help me deeply understand this machine learning paper using 5W2H, First Principles, and study notes with review questions.",
+    "Use Six Thinking Hats and Mental Models to evaluate this founder essay for a product strategy decision.",
+    "Do a Research-level deep dive on this policy brief and compare it against two related sources via web search."
+  ],
+  "tags": [
+    "reading",
+    "critical thinking",
+    "mental models",
+    "research",
+    "study notes"
+  ]
+}

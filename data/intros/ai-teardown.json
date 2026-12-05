@@ -1,0 +1,46 @@
+{
+  "tagline": "Turns a book, open-source project, or software topic into a multi-episode Chinese video course with interactive web lessons.",
+  "overview": [
+    "AI Teardown is a Chinese-language video course studio designed for educators, technical creators, and teams turning an AI product, open-source repository, book, or software tutorial into a structured multi-lesson series. Each project outputs 4-to-7-minute 1080p MP4 lessons, a 2-to-3-minute intro video, a course overview webpage, and interactive web lessons where viewers can pause and click visuals to inspect sources.",
+    "The workflow enforces strict source-tracing: no number, quote, or step enters a slide unless linked to tiered references. It stops at three confirmation gates—after researching facts, drafting the series outline, and producing the first lesson—before batching the rest across parallel subagents. Voiceover tracks use Xiaomi MiMo voice cloning with Whisper word-level alignment and automated ASR read-back checks, while visuals compile through a Notion-style hand-drawn engine, macaron slide templates, or a Three.js and shader code-driven video engine.",
+    "Because it renders frame-by-frame through HyperFrames and headless Chromium, producing each lesson takes roughly 12 to 15 minutes and requires significant local setup including MiMo keys and Whisper models. Note that the code-driven Three.js style produces standalone 1080p MP4 videos without interactive web versions, and the studio is not intended for single standalone promotional clips."
+  ],
+  "capabilities": [
+    "Researches source material into tiered citations and tags every number, quote, and step with its origin.",
+    "Structures multi-episode series with three-point lesson arcs, pause-and-think prompts, and review maps.",
+    "Synthesizes Chinese voiceovers via MiMo voice cloning, aligns words with Whisper, and flags pronunciation errors.",
+    "Compiles lessons in Notion-style hand-drawn visuals, macaron slide templates, or Three.js shader code.",
+    "Builds contact sheets and six-frame filmstrip checks to catch clipped labels, overlap, or occluded figures.",
+    "Outputs 1080p MP4s, interactive web lesson pages, and a central course index page from one source script."
+  ],
+  "useCases": [
+    "You want to adapt an open-source technical book into a 15-to-25-part Chinese video series with clickable source citations.",
+    "You are teaching a coding or AI workflow and want terminal screen recordings paired with hand-drawn callouts and pixel presenter characters.",
+    "You want a series of dark-background Three.js and shader explainer videos covering real AI video production workflows."
+  ],
+  "howItWorks": [
+    "Collects and ranks official, secondary, and community sources, then pauses to confirm the target audience, episode count, voice, and visual style.",
+    "Drafts the series outline and course overview page for your approval before writing individual lesson scripts.",
+    "Generates beat-by-beat narration scripts, synthesizes MiMo voiceovers, aligns word timing with Whisper, and verifies pronunciation via ASR read-back.",
+    "Compiles scene definitions into contact sheets for visual inspection, then queues 1080p rendering through HyperFrames and packages interactive web pages."
+  ],
+  "requirements": [
+    "Python 3, Node.js (with esbuild and HyperFrames), Playwright headless Chromium, and ffmpeg installed locally.",
+    "A Xiaomi MiMo API key (MIMO_API_KEY) configured for voice cloning synthesis and audio read-back verification.",
+    "whisper-cpp (whisper-cli) with local Whisper model files for word-level audio timestamp alignment.",
+    "A local royalty-free background music folder if you want automated background music mixing."
+  ],
+  "examplePrompts": [
+    "Turn this open-source engineering handbook into a 10-lesson Chinese video course using the Notion sketch style.",
+    "Research this new AI developer tool and draft a course outline plus a 2-minute intro video plan for my approval.",
+    "Generate the narration, MiMo voiceover, and scene contact sheet for lesson 3 of our existing series.",
+    "Build a code-driven Three.js explainer series walking through our real product demo session."
+  ],
+  "tags": [
+    "video course",
+    "chinese video",
+    "voice cloning",
+    "interactive lessons",
+    "hyperframes"
+  ]
+}

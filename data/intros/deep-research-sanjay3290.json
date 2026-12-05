@@ -1,0 +1,44 @@
+{
+  "tagline": "Runs multi-step web research with Google Gemini Deep Research to deliver detailed, cited reports on markets, competitors, and technical topics.",
+  "overview": [
+    "Deep Research connects your AI agent to Google Gemini's autonomous Deep Research Agent for in-depth investigations that go far beyond a quick web search. Designed for market analysts, product managers, engineers, and researchers, it plans sub-questions, searches and reads sources across the web, and synthesizes findings into thorough, cited reports.",
+    "A bundled Python script lets the agent launch research tasks with optional custom report outlines, stream live progress, run asynchronously without blocking, check status by interaction ID, or ask follow-up questions that continue from an earlier report. Outputs can be returned as readable Markdown reports, structured JSON, or raw API responses.",
+    "Each research run typically takes two to ten minutes and consumes substantial token volume—roughly 250k to 900k input tokens and 60k to 80k output tokens—costing around 2 to 5 USD per task depending on complexity. Because of that time and API spend, this skill is best saved for substantial research projects rather than quick fact lookups."
+  ],
+  "capabilities": [
+    "Execute autonomous multi-step planning, web searching, reading, and synthesis via Gemini Deep Research",
+    "Enforce custom report sections and table structures using a format prompt option",
+    "Stream live research progress or run tasks in the background and poll by interaction ID",
+    "Ask follow-up questions that build directly on a completed research session",
+    "Export finished reports as human-readable Markdown, structured JSON, or raw API data"
+  ],
+  "useCases": [
+    "You need a cited competitive landscape report comparing major EV battery suppliers before an executive review.",
+    "You are evaluating Python web frameworks and want a structured comparison table with pros, cons, and recommendations.",
+    "You want to run due diligence or trace the historical timeline of a complex technology like Kubernetes."
+  ],
+  "howItWorks": [
+    "The agent takes your research question and optional report outline, then warns you that the task takes roughly 2 to 10 minutes.",
+    "It executes the bundled Python script, sending your query to the Gemini Deep Research API using your GEMINI_API_KEY.",
+    "The script either streams progress live or returns an interaction ID so the agent can check status and wait for completion.",
+    "Once finished, it returns the cited Markdown or JSON report and can continue the same session if you ask follow-up questions."
+  ],
+  "requirements": [
+    "Python 3.8 or newer with httpx and python-dotenv installed (pip install -r requirements.txt)",
+    "A Google Gemini API key from Google AI Studio set in GEMINI_API_KEY or a .env file",
+    "Paid Gemini API billing, as each Deep Research task typically costs 2 to 5 USD"
+  ],
+  "examplePrompts": [
+    "Run deep research on the EV battery market and stream progress as it works.",
+    "Compare modern Python web frameworks with an executive summary, comparison table, and recommendations.",
+    "Research the history of Kubernetes and give me a cited Markdown report.",
+    "Check the status of my running research task, or follow up on point 2 from the previous report."
+  ],
+  "tags": [
+    "research",
+    "gemini",
+    "reports",
+    "analysis",
+    "citations"
+  ]
+}

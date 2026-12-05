@@ -1,0 +1,43 @@
+{
+  "tagline": "Teaches any codebase, document, or topic strictly through guided questions so you discover every answer yourself.",
+  "overview": [
+    "Socrates turns your AI assistant into a patient tutor for learners, students, and developers studying codebases, technical documentation, markdown notes, PDFs, or configuration files. Whenever you trigger it with the word socrates or its Korean equivalent, the assistant refuses to hand over direct explanations or final answers, even if you ask repeatedly.",
+    "Instead of summarizing a file for you, the skill follows a structured questioning loop built for active recall. It reads your source material silently without leaking conclusions, gauges your baseline with an opening question, and escalates through five targeted question types: clarifying assumptions, probing dependencies, connecting concepts, challenging ideas with counterexamples, and testing hypothetical scenarios.",
+    "When you head in the wrong direction, it asks a question that exposes the contradiction rather than correcting you outright; when you get stuck, it breaks the problem into smaller pieces. Once you reach the answer, it asks you to summarize what you learned and suggests a follow-up question, matching English, Korean, or whichever language you write in."
+  ],
+  "capabilities": [
+    "Teaches codebases, markdown notes, PDFs, documentation, and configuration files without ever revealing direct answers",
+    "Escalates smoothly across clarifying, probing, connecting, counter-example, and hypothetical questions",
+    "Exposes flawed reasoning through targeted contradiction questions instead of blunt corrections",
+    "Breaks overwhelming questions into smaller sub-questions whenever you say you do not know",
+    "Redirects direct requests for answers back into guided inquiry without giving in",
+    "Detects and responds in your language, including English and Korean"
+  ],
+  "useCases": [
+    "You inherited an unfamiliar repository and want to truly understand how a data-fetching module works rather than skimming an AI summary.",
+    "You are reading a dense research paper or architecture doc and want someone to test your grasp of its core argument.",
+    "You are preparing for a technical interview and want to practice reasoning through trade-offs and production failure modes step by step.",
+    "You want a study partner that speaks Korean or English and refuses to spoil the exercise when you feel tempted to ask for a shortcut."
+  ],
+  "howItWorks": [
+    "Trigger the dialogue by including socrates, socratic, or its Korean equivalent along with the file or topic you want to explore.",
+    "The assistant reads your files or source material silently to map out the logic without sharing the conclusions.",
+    "It asks an opening question to check what you already think the code or document does.",
+    "Based on your replies, it steers you with progressive follow-up questions, simplifying when you are stuck or challenging assumptions when you miss a case.",
+    "Once you state the answer clearly, it asks you to summarize your takeaway in your own words and offers a next topic to explore."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Use Socrates to help me understand how the authentication middleware works in this repo.",
+    "Walk me through this architecture PDF in socratic mode—do not give me the answer directly.",
+    "Socrates: quiz me on the main argument and hidden assumptions in my draft essay.",
+    "Help me debug why this cache configuration behaves weirdly using the Socratic method."
+  ],
+  "tags": [
+    "learning",
+    "socratic",
+    "tutoring",
+    "study",
+    "code-reading"
+  ]
+}

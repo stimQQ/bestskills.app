@@ -1,0 +1,46 @@
+{
+  "tagline": "Prepares Indian income tax filings and advance-tax estimates using tested Python math, regime comparison, and a portal field map.",
+  "overview": [
+    "Itr Wala helps resident individuals in India prepare their income tax returns for FY 2025-26 or plan advance-tax installments for FY 2026-27 without paying a consultant for standard cases. You drop documents like Form 16, encrypted AIS JSON exports, TIS, Form 26AS, and broker capital-gains reports into a private workspace, and the assistant walks you through checking deductions and reconciling totals.",
+    "Its core safeguard is that the AI never performs tax arithmetic itself. All calculations—old versus new regime comparisons, capital gains exemptions, late fees, and rounding—are executed by a tested, deterministic Python tax engine after an input validator cross-checks your figures against document totals. Built-in scripts can also decrypt password-protected AIS files and strip personal identifiers like PAN and Aadhaar before reading.",
+    "You receive a full computation breakdown, a portal field map showing which number goes into each schedule on the income-tax website, and step-by-step filing guidance. You always pay, submit, and e-verify yourself, and complex cases like non-resident status, intraday trading, or tax audits are flagged early for a chartered accountant."
+  ],
+  "capabilities": [
+    "Computes Indian income tax across old and new regimes for FY 2025-26 returns and FY 2026-27 advance tax.",
+    "Decrypts password-protected AIS JSON exports and redacts PAN, Aadhaar, and account numbers via blind extraction scripts.",
+    "Validates extracted salary, TDS, bank interest, and broker capital-gains numbers against Form 26AS and AIS totals.",
+    "Interviews you for eligible deductions under sections like 80C and 80D and compares rupee savings across regimes.",
+    "Recommends the appropriate ITR form and recalculates late-filing interest or fees based on planned filing dates.",
+    "Generates a schedule-by-schedule portal field map and walks you through verification against the government e-filing preview."
+  ],
+  "useCases": [
+    "You are a salaried employee in India with Form 16, bank interest, and mutual fund sales wanting to compare old and new tax regimes.",
+    "Your Form 26AS and Form 16 show different TDS amounts and you want to find the missing deduction before filing.",
+    "You want to estimate your quarterly advance-tax payments for FY 2026-27 based on projected income and expected TDS.",
+    "You want a clean, chartered-accountant-ready summary and portal field map while keeping your passwords and OTPs strictly private."
+  ],
+  "howItWorks": [
+    "Confirms your residency, age bracket, income sources, and tax year, runs the engine self-test, and creates a git-ignored workspace.",
+    "Guides you to place Form 16, AIS JSON, TIS, Form 26AS, and broker P&L files in the workspace, decrypting and redacting sensitive IDs.",
+    "Transcribes figures into a structured JSON file with source notes and runs the validator until every document total reconciles.",
+    "Interviews you for eligible deductions, runs the Python tax engine for both regimes, and selects the applicable form and due date.",
+    "Outputs a complete filing or estimate pack with a portal field map and guides you as you pay, submit, and e-verify yourself."
+  ],
+  "requirements": [
+    "Python 3 installed on your computer to run the tax engine, validator, and AIS decryption/redaction scripts.",
+    "Resident individual taxpayer status in India with documents such as Form 16, AIS, TIS, Form 26AS, or broker Tax P&L."
+  ],
+  "examplePrompts": [
+    "Help me file my Indian income tax return for FY 2025-26 using my Form 16 and AIS.",
+    "Compare the old and new tax regimes for my salary and Zerodha capital gains this year.",
+    "Plan my advance-tax estimates for FY 2026-27 based on my expected salary and freelance income.",
+    "Reconcile why my Form 16 TDS does not match my Form 26AS before I submit my ITR."
+  ],
+  "tags": [
+    "indian tax",
+    "income tax",
+    "personal finance",
+    "itr",
+    "tax planning"
+  ]
+}

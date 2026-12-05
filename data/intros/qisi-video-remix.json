@@ -1,0 +1,45 @@
+{
+  "tagline": "Adapts a reference video into an original script, character and scene image prompts, shot list, and copyable AI video prompts.",
+  "overview": [
+    "Qisi Video Remix is a Chinese-language AI video planning skill for short-form creators, scriptwriters, and filmmakers who want to borrow the storytelling structure of a reference video without copying its plot. You can feed it a video file, screenshots, a transcript, or a rough synopsis, and it delivers a complete production plan ready for image and video generation tools.",
+    "Rather than simply swapping character names and outfits, it breaks down why the reference works—its opening hook, information gap, conflict escalation, and payoff—and writes a genuinely new story. Before grouping shots into generation clips, it requires you to pick a 15-second or 30-second clip limit and splits segments cleanly at scene changes, outfit swaps, or complex camera moves.",
+    "You get the full creative plan directly in chat (and saved as creative-plan.md when file saving is available), including separate image prompts for each character's face, each outfit, and each empty scene, a timestamped shot table, and self-contained segment prompts. It handles planning only—no video downloading, transcription, or rendering is built in."
+  ],
+  "capabilities": [
+    "Analyzes a reference video's narrative mechanics and adapts them into an original story.",
+    "Writes a full script with consistent character looks, props, lighting, and spoken dialogue.",
+    "Generates standalone image prompts for each character identity, outfit look, and empty scene.",
+    "Builds a continuous timestamped shot list with framing, camera movement, and audio cues.",
+    "Splits shots into copy-ready 15-second or 30-second video prompts without shorthand references.",
+    "Audits shot timing, segment continuity, and spoken-line pacing before delivering the plan."
+  ],
+  "useCases": [
+    "You saw a 30-second vertical comedy skit with a great twist and want an original script using the same pacing.",
+    "You have screenshots and a transcript of a viral short video and need character, scene, and video prompts to remake the concept.",
+    "You need your 60-second storyboard split cleanly into 15-second AI video clips with consistent outfits and start-to-end states.",
+    "You want to revise one scene's ending and have every affected shot, dialogue line, and video prompt updated together."
+  ],
+  "howItWorks": [
+    "Reads your reference video, screenshots, or story text, notes what can be verified, and asks whether to cap video segments at 15 or 30 seconds.",
+    "Extracts the original video's narrative technique and writes a new script tailored to your audience, aspect ratio, and visual style.",
+    "Produces individual image prompts for every character identity, outfit, and scene alongside a continuous shot table.",
+    "Groups shots into compatible video segments under your duration cap and delivers self-contained, copy-ready prompts in chat and Markdown."
+  ],
+  "requirements": [
+    "An AI agent capable of reading video or images if you pass a video file directly (otherwise supply screenshots, a transcript, or a text synopsis)",
+    "External image and video generation tools to render the output prompts, as this skill produces written production plans only"
+  ],
+  "examplePrompts": [
+    "Remix this reference video into a lighthearted 30-second vertical short for young office workers, capped at 15 seconds per clip.",
+    "Use these screenshots and transcript to plan a new mystery short with character prompts, shot list, and 30-second video segments.",
+    "Change the ending of scene 2 to a funny misunderstanding and update all affected shots and prompts.",
+    "Turn this story synopsis into a 9:16 shot breakdown with identity, outfit, and scene image prompts."
+  ],
+  "tags": [
+    "ai-video",
+    "storyboard",
+    "scriptwriting",
+    "video-prompts",
+    "chinese"
+  ]
+}

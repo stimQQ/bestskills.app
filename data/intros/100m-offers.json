@@ -1,0 +1,35 @@
+{
+  "tagline": "Structures high-converting product and service offers using Alex Hormozi's value equation, obstacle mapping, and value stacking.",
+  "overview": [
+    "100m Offers is designed for founders, freelancers, and service businesses that already attract qualified prospects in a validated market yet struggle to close sales or charge premium prices. Built as an independent synthesis of Alex Hormozi's $100M Offers playbook alongside practical startup guardrails, it focuses on fixing what you sell rather than chasing more traffic.",
+    "Rather than writing generic sales copy, the skill walks through a structured six-step method built around the Value Equation: raising the dream outcome and perceived likelihood of success while shrinking wait times and customer effort. After checking that your target market has urgent pain, purchasing power, and clear reachability, it maps at least 15 customer obstacles across four categories, designs concrete delivery formats, scores every piece on a value-versus-cost matrix, and trims weak items down to six to ten strong components.",
+    "You finish with a named, stacked offer backed by value-price-savings anchoring math, risk-reversing guarantees, and believable scarcity or urgency. It explicitly warns that the framework assumes validated product-market fit from real customer interviews, and notes that offer stacking fits poorly for pre-validation concepts, commodity goods, low-ticket impulse buys under fifty dollars, heavily regulated services, or simple per-seat software subscriptions."
+  ],
+  "capabilities": [
+    "Evaluates target markets against urgent pain, purchasing power, and targetability before shaping an offer.",
+    "Applies the four-lever Value Equation to boost perceived results while cutting customer time and effort.",
+    "Maps 15 or more buyer obstacles across knowledge, skill, environmental, and psychological barriers.",
+    "Scores offer pieces on a value-versus-cost matrix and trims them to six to ten core and bonus items.",
+    "Packages pricing with stacked component values, total savings math, guarantees, and specific outcome-driven names."
+  ],
+  "useCases": [
+    "Qualified leads keep browsing your service page or booking calls without buying, and you suspect the offer feels weak.",
+    "Clients constantly compare your consulting package on hourly price and you want to make it distinct from competitors.",
+    "You want to bundle onboarding, templates, and guarantees around a core product so you can raise prices with confidence."
+  ],
+  "howItWorks": [
+    "Confirms that your market is already validated and checks whether your audience meets pain, budget, and reachability criteria.",
+    "Defines a concrete dream outcome with a specific result, timeframe, and emotional payoff in your customers' own words.",
+    "Lists buyer obstacles across four categories, turns each into a practical solution, and assigns delivery formats.",
+    "Scores each solution for customer value and delivery cost, trims weak items, and stacks the best ones with guarantees and urgency.",
+    "Names the final package and presents it with three-part price anchoring showing total value, your price, and customer savings."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Help me repackage my B2B agency retainer into a stacked offer so prospects stop comparing hourly rates.",
+    "Walk me through the Value Equation and obstacle mapping for a 90-day fitness coaching program.",
+    "Score these twelve deliverables on value versus delivery cost and trim them into a focused core offer and bonuses.",
+    "Write a one-page offer summary with price anchoring math and a strong guarantee for my bookkeeping service."
+  ],
+  "tags": ["offers", "pricing", "conversion", "positioning", "marketing"]
+}

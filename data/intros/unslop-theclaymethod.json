@@ -1,0 +1,34 @@
+{
+  "tagline": "Audits prose for AI writing clichés and rewrites drafts into natural, human-sounding text while preserving every original fact.",
+  "overview": [
+    "Unslop helps writers, editors, and professionals spot robotic AI phrasing in drafted prose and rewrite it into clear, natural human language before publishing. It adapts to whether you only want AI patterns flagged during an editorial review or want a full rewrite that keeps your original facts and structure intact.",
+    "Instead of rewriting loosely, it routes requests into four structured modes—cleanup, rewrite, teach, and mimic—governed by a shared preservation contract and an authoritative catalog of AI clichés. In audit mode it flags telltale phrases and structural habits without altering a word; in rewrite mode it performs a two-pass diagnosis and reconstruction under strict fact-preservation rules, validating results on a 40-point rubric with an optional strict pass at 32 or higher. It also offers four built-in voice presets (crisp, warm, expert, and story) and can learn your own writing style through sample harvesting and A/B calibration quizzes.",
+    "For quick rewrites, you receive only the cleaned prose; for audits or strict checks, you also receive a structured report detailing every issue found, factual constraints preserved, readability grade, percentage changed, and overall rubric score. Unless you supply writing samples or pick another preset, it defaults to its concise crisp tone."
+  ],
+  "capabilities": [
+    "Flags AI writing clichés, filler openers, and repetitive sentence structures without editing when run in audit mode.",
+    "Rewrites drafts in a two-pass diagnose-and-reconstruct flow while enforcing strict fact and constraint preservation.",
+    "Applies four built-in tone presets—crisp, warm, expert, and story—matched to docs, emails, articles, or case studies.",
+    "Learns your personal writing voice by harvesting your past samples and running A/B calibration quizzes.",
+    "Validates strict rewrites with constraint counts, readability grade, percent changed, and a 40-point rubric score."
+  ],
+  "useCases": [
+    "You drafted a blog post with an AI assistant and want it rewritten without clichés like 'Here's the thing' or robotic transitions.",
+    "You want an editor to flag every AI-sounding phrase in a team memo before publishing without changing the wording yet.",
+    "You want to teach an agent your personal writing cadence so future drafts sound like your own essays."
+  ],
+  "howItWorks": [
+    "Routes your request to cleanup (audit or co-editing), rewrite (two-pass cleanup), teach (voice profiling), or mimic (voiced drafting).",
+    "Checks the text against its taboo-phrase catalog and records every factual constraint, number, and detail that must stay intact.",
+    "Either outputs a categorized audit report of AI patterns found or reconstructs the prose using your chosen preset or voice profile.",
+    "Validates the edited draft against preservation and readability rules, returning clean text or a full scored validation report."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Audit this article draft and flag every AI cliché without changing my text.",
+    "Rewrite this product announcement using the warm preset and keep every statistic intact.",
+    "Run a strict cleanup on this essay and show me the validation report and 40-point score.",
+    "Study these three newsletters I wrote and calibrate a voice profile so you can draft like me."
+  ],
+  "tags": ["editing", "humanizer", "ai writing", "prose", "voice matching"]
+}

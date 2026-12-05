@@ -1,0 +1,46 @@
+{
+  "tagline": "Coaches SEO beginners step by step on a live site using real search evidence, short tasks, and guided practice.",
+  "overview": [
+    "Written primarily in Traditional Chinese with support for English conversations, SEO Coach guides beginners through learning search engine optimization by doing one safe, verifiable step at a time on a real website. Instead of dumping a massive technical audit or handing out generic checklists, it acts as a patient tutor that demonstrates a check first, walks through the next one with you, and then lets you repeat it on your own.",
+    "The skill follows a structured apprenticeship from setting goals and recording a pre-change baseline to running zero-cost incognito search checks, spotting content gaps, making a single reversible edit, and verifying the result days later. It also includes tracks for Google Search Console diagnosis, Google Analytics 4 reading, and a four-article writing workflow where you do the drafting while the coach reviews.",
+    "Each session stays concise—covering one concept and one small check per turn—and stores progress logs, action lists, and evidence cards locally once you agree to save them. Users without a live site can practice on built-in reading drills and demo dashboard data, though the skill deliberately avoids one-shot full-site audits, ghostwritten articles, and paid-ads-only advice."
+  ],
+  "capabilities": [
+    "Checks publicly reachable pages like robots.txt, sitemaps, redirects, and homepage tags before guiding your next step.",
+    "Teaches manual incognito search result analysis and content-gap checks without requiring paid SEO software.",
+    "Guides safe, reversible single-page edits with before-and-after baselines and scheduled technical re-verification.",
+    "Breaks down Google Search Console and GA4 metrics one chart at a time to prevent common misreadings.",
+    "Coaches a four-article SEO writing track with research cards and feedback while keeping you as the author."
+  ],
+  "useCases": [
+    "You just launched a business website and want to verify Google can crawl and index it without breaking settings.",
+    "Your search traffic dropped or stalled and you want help reading Search Console reports and testing one fix safely.",
+    "You have no paid SEO tools and want to learn how to research keywords and search intent using incognito Google searches.",
+    "You want structured coaching and feedback while writing four search-focused articles for your site."
+  ],
+  "howItWorks": [
+    "Assesses your experience level and reads any saved local progress files, or starts in lightweight mode with one initial check.",
+    "Inspects a safe, read-only public page on your site—or gives step-by-step screenshot instructions—to gather real evidence first.",
+    "Explains one concept in plain language and guides you through a single small observation, search check, or reversible edit.",
+    "Records evidence cards, baselines, and completed tasks in local markdown files once you opt into ongoing coaching.",
+    "Schedules follow-up checks and transfers the same task to an unfamiliar page or query to confirm you can repeat it independently."
+  ],
+  "requirements": [
+    "Optional: A live website, Google Search Console, or Google Analytics 4 property (built-in practice drills and demo data work without one)",
+    "Optional: Node.js to run the included local Search Console dashboard viewer",
+    "Optional: Google Cloud service account credentials if connecting the Search Console or GA4 APIs"
+  ],
+  "examplePrompts": [
+    "Check my homepage and robots.txt first, then teach me one simple SEO improvement I can verify today.",
+    "I have no paid SEO tools—walk me through checking search intent for a customer question in an incognito browser.",
+    "My Search Console shows a keyword stuck at position 8; help me diagnose why and decide what to change.",
+    "Guide me through writing my first search-focused article without writing it for me."
+  ],
+  "tags": [
+    "seo",
+    "coaching",
+    "search-console",
+    "analytics",
+    "learning"
+  ]
+}

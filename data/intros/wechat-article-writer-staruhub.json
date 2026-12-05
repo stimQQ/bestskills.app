@@ -1,0 +1,39 @@
+{
+  "tagline": "Writes Chinese WeChat Official Account articles, generates image prompt manifests, and outputs WeChat-safe inline HTML layouts.",
+  "overview": [
+    "WeChat Article Writer is a Chinese-language publishing assistant for WeChat Official Accounts (微信公众号), built for corporate brand teams, tech bloggers, community organizers, and product reviewers. It works across four independent, composable modes: writing the article body, generating structured image prompt manifests, converting drafts into WeChat-compatible inline HTML, or running the full pipeline end to end.",
+    "Instead of producing generic prose, it detects your account style—official corporate copy, first-person technical blog with runnable code, lively event recap, or objective product comparison—and supplements your notes with web search. It structures short mobile paragraphs, creates three title options in the 13-to-20-character sweet spot, and runs an anti-translationese check so the Chinese reads naturally.",
+    "When creating image prompts and layout HTML, it enforces strict safety checks: prompts are saved in a validated JSON manifest with stable anchors without pretending images were already generated, and HTML strips scripts, external stylesheets, and horizontal overflow. It never logs into WeChat or auto-publishes, and it is not meant for English articles or academic citation reports."
+  ],
+  "capabilities": [
+    "Auto-detects four Chinese writing styles: corporate official copy, personal tech blog, event recap, and product comparison.",
+    "Enriches drafts via web search and outputs three tailored title options, a summary under 100 Chinese characters, and engagement prompts.",
+    "Scans drafts for five common English-to-Chinese translationese patterns, with an optional deep native-Chinese polish pass.",
+    "Generates a validated, provider-neutral image-prompt manifest paired with stable anchors and placeholders inside the article.",
+    "Converts Markdown articles and manifests into WeChat-safe inline HTML without scripts, external CSS, or horizontal overflow."
+  ],
+  "useCases": [
+    "You want to turn rough engineering notes into a personal WeChat tech blog post with accurate code blocks and natural phrasing.",
+    "Your marketing team needs a formal company announcement that avoids absolute claims and sensitive words while fitting mobile screens.",
+    "You already wrote a WeChat article in Markdown and want matching image prompts plus clean inline HTML ready to paste into the editor.",
+    "You hosted a developer meetup and want a community recap with photo placement suggestions and discussion questions."
+  ],
+  "howItWorks": [
+    "You pick a mode (article, image-prompts, layout, or full-pipeline) and provide your topic, source URLs, text notes, or existing draft.",
+    "The agent matches one of four WeChat writing styles, asks at most two clarifying questions if needed, and researches supporting facts online.",
+    "In article mode, it writes mobile-friendly sections, three titles, and a summary, then runs a Chinese quality and anti-translationese check.",
+    "In image-prompts and layout modes, it validates the prompt manifest with a Python schema checker and renders WeChat-safe inline HTML."
+  ],
+  "requirements": [
+    "No extra software required for article drafting (web search access helps enrich technical and product articles).",
+    "Optional: Python to run the manifest validator and fallback inline HTML layout script.",
+    "Optional: an external image generation tool if you want to turn the exported prompt manifest into actual images."
+  ],
+  "examplePrompts": [
+    "Write a personal WeChat tech blog post explaining how we cut API latency in half, using these benchmark notes.",
+    "Draft an official company WeChat announcement for our new product release, with three title options and a short summary.",
+    "Generate an image-prompt manifest and WeChat-safe inline HTML layout for my finished article.md file.",
+    "Run the full pipeline on this meetup recap: write the Chinese article, prepare image prompts, and output inline HTML."
+  ],
+  "tags": ["wechat", "chinese writing", "html layout", "social media", "tech blog"]
+}

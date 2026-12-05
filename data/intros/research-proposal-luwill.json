@@ -1,0 +1,44 @@
+{
+  "tagline": "Drafts PhD research proposals and Chinese thesis proposals with verified academic citations and section-by-section review.",
+  "overview": [
+    "A structured academic writing workflow for doctoral applicants, graduate students, and researchers preparing forward-looking research proposals in English or Chinese. It handles standard PhD proposals, Chinese thesis opening reports, humanities dissertation plans with chapter outlines, and the narrative sections of Chinese NSFC or US NSF grant proposals, adapting section weights and headings to each institution or funder.",
+    "Instead of generating a whole proposal in one pass, the workflow enforces a strict five-phase process with approval gates and citation verification. Before drafting, the agent gathers candidate papers through your Zotero library, Crossref, arXiv, PubMed, or web search, verifying every author, year, and identifier. It then drafts section by section in connected academic prose, avoids common AI cliché phrases, and formats citations in APA, MLA, Chicago, or Chinese GB/T 7714 style.",
+    "You finish with a Markdown proposal file that passes a bundled Python checker verifying that every in-text citation matches the reference list and no placeholders remain, with optional conversion to Word or PDF via Pandoc. It does not build exhaustive systematic-review corpora, write backward-looking literature surveys, or fill out grant budget tables and official funder web forms."
+  ],
+  "capabilities": [
+    "Adapts proposal structure for PhD applications, Chinese thesis opening reports, humanities dissertations, and grant narratives.",
+    "Verifies paper existence, authors, and publication years via Crossref, arXiv, PubMed, or Zotero before citing.",
+    "Drafts connected academic prose section by section while flagging any unverified references instead of inventing sources.",
+    "Strips repetitive AI cliché phrases in both English and Chinese and applies cautious academic hedging.",
+    "Runs a Python verification script to reconcile in-text citations with references and catch leftover placeholders."
+  ],
+  "useCases": [
+    "You are applying to a doctoral program and need a 3,000-word research proposal with verified references in APA or MLA format.",
+    "You are a graduate student in China preparing a 15,000-character thesis opening report with GB/T 7714 numbered citations and a feasibility section.",
+    "You are drafting the research rationale and methodology sections for an NSFC or NSF grant application before copying them into the funder portal.",
+    "You already collected papers in Zotero and want to turn your notes into a structured proposal without risking fabricated citations."
+  ],
+  "howItWorks": [
+    "The agent asks about your topic, scenario, discipline, language, and target length to select the matching section template.",
+    "It searches your Zotero library via MCP or checks open-access databases and the Crossref API, then shows you a verified list of candidate papers.",
+    "It generates a detailed outline with target word or character counts and pauses until you explicitly approve the structure.",
+    "It loads an English or Chinese writing scaffold and drafts each section as flowing prose, verifying every citation and claim before moving on.",
+    "It saves the finished Markdown file, runs the bundled Python checker script to audit citations and clichés, and optionally converts the file via Pandoc."
+  ],
+  "requirements": [
+    "Python 3 to run the bundled citation and placeholder checker script",
+    "Optional Zotero desktop library with a Zotero MCP connection for searching closed-access papers",
+    "Optional Pandoc (and LaTeX for PDF) to convert the finished Markdown proposal to Word or PDF"
+  ],
+  "examplePrompts": [
+    "Help me write a 3,000-word PhD research proposal on federated learning privacy in medical imaging.",
+    "Draft a Chinese thesis opening report (kaitibaogao) of about 15,000 characters using my Zotero library.",
+    "Turn these research questions and methodology notes into a humanities dissertation proposal with a chapter outline."
+  ],
+  "tags": [
+    "research-proposal",
+    "academic-writing",
+    "citations",
+    "chinese"
+  ]
+}

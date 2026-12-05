@@ -1,0 +1,47 @@
+{
+  "tagline": "Drafts and checks English or Chinese research papers strictly from your real experimental data, verified citations, and reporting checklists.",
+  "overview": [
+    "Research Paper is a manuscript-drafting assistant for researchers and graduate students writing original research articles—or individual sections such as Abstract, Methods, Results, or Discussion—in English or Chinese. It covers medical imaging AI, risk prediction, diagnostic accuracy, observational studies, and computer science conference papers, while stopping cleanly if you have no results yet or need a literature review, grant proposal, or clinical trial report.",
+    "To prevent fabricated science, it enforces two hard rules: every metric must trace back to tables, CSVs, figures, or notebooks you actually supplied, and every reference must be verified in a real bibliography file. Before drafting a full paper, it audits your numbers into a claims ledger, maps your study type to established reporting standards such as CLAIM 2024, TRIPOD+AI, STARD 2015, or STROBE, and asks you to sign off on the outline.",
+    "You end up with a structured draft using stable citation keys, alongside mechanical verification via check_paper.py or regex checks that catch unmatched numbers, missing references, placeholder text, and cliché AI phrasing, plus a submission package ready for final formatting. Unverified claims and missing numbers stay explicitly flagged rather than guessed."
+  ],
+  "capabilities": [
+    "Drafts full manuscripts or standalone sections in English or Chinese from completed experimental results.",
+    "Tracks every metric against its source file in results_ledger.csv and marks missing data as pending.",
+    "Verifies references against references.bib using stable citation keys and flags unverified entries.",
+    "Maps studies to CLAIM 2024, TRIPOD+AI, STARD 2015, STROBE, or conference reproducibility checklists.",
+    "Runs check_paper.py and text scans to catch uncited keys, unverified numbers, placeholders, and AI clichés.",
+    "Assembles submission materials including title page, venue abstract, keywords, cover letter, and author contributions."
+  ],
+  "useCases": [
+    "You finished your experiments and have result CSVs, figures, and a BibTeX library ready to turn into a conference or journal draft.",
+    "You already wrote Methods and Results, and need help drafting a disciplined Discussion that never overclaims your findings.",
+    "You are submitting a diagnostic accuracy or imaging-AI study and must reconcile every item on STARD 2015 or CLAIM 2024.",
+    "You want an automated audit of an existing manuscript draft to ensure every prose number matches your results tables."
+  ],
+  "howItWorks": [
+    "It collects your study type, target venue, language, completed result files, and reference list, then records a paper_plan.md.",
+    "It audits every metric and figure into results_ledger.csv, flagging any missing items before prose drafting begins.",
+    "It builds a section outline mapped to your data and pauses for your approval on full-paper drafts.",
+    "It writes section by section into paper_draft.md with verified citation keys and matching verb tenses.",
+    "It runs check_paper.py and checklist reviews, then prepares the cover letter and submission-pack files."
+  ],
+  "requirements": [
+    "Completed experimental results (tables, CSVs, metrics, figures, or code notebooks); it will not invent data for unexecuted studies.",
+    "Optional: Python 3, to run the check_paper.py consistency and citation verification script.",
+    "Optional: Pandoc with a venue .csl style file, to convert citation keys into final formatted journal references."
+  ],
+  "examplePrompts": [
+    "Draft our imaging-AI manuscript for a radiology journal using these result CSVs and my Zotero .bib file.",
+    "Write only the Discussion section for our CVPR paper from the attached ablation table without inventing claims.",
+    "Audit paper_draft.md against results_ledger.csv and references.bib and flag any AI cliché phrases.",
+    "Put together the submission pack—cover letter, CRediT author roles, and TRIPOD+AI checklist—for this finished draft."
+  ],
+  "tags": [
+    "research paper",
+    "academic writing",
+    "citations",
+    "imrad",
+    "science"
+  ]
+}

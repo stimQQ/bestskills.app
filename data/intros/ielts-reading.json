@@ -1,0 +1,36 @@
+{
+  "tagline": "Diagnoses IELTS reading mistakes, maps synonym paraphrases, and guides logic step by step in Chinese.",
+  "overview": [
+    "Ielts Reading is a Chinese-language close-reading coach for students preparing for IELTS Academic or General Reading. It explains passage logic and step-by-step answer derivation in Chinese while quoting English source sentences directly, helping learners understand why an answer is right or wrong instead of just handing over the answer key.",
+    "It works across three modes: mistake analysis, guided reading practice without spoiling answers, and targeted drills for tricky question types such as True/False/Not Given and Matching Headings. Every diagnosis traces the exact paragraph and sentence, exposes common traps like partial matches or overstated qualifiers, and builds a reusable synonym-paraphrase table.",
+    "You walk away with a clear error breakdown by question type, complete reasoning chains from text to answer, a full synonym-paraphrase table, and practical time-pacing reminders across passages. Because the skill contains no built-in question bank, you paste in your own passages and questions, such as from Cambridge IELTS practice books."
+  ],
+  "capabilities": [
+    "Classifies errors across ten IELTS reading formats, including T/F/NG, Y/N/NG, Matching Headings, and Summary Completion.",
+    "Traces each wrong answer to the exact source paragraph and sentence with a step-by-step logic explanation.",
+    "Separates False from Not Given using a strict two-step verification rule without relying on outside assumptions.",
+    "Extracts every question-to-passage paraphrase pair into a structured vocabulary table for review.",
+    "Coaches unattempted passages with subtle paragraph hints instead of spoiling the correct answers right away.",
+    "Teaches Matching Headings elimination strategies and 15/20/25-minute pacing rules across three passages."
+  ],
+  "useCases": [
+    "You finished a Cambridge IELTS reading passage and keep mixing up False and Not Given on tricky statements.",
+    "You missed several Matching Headings questions and want to see how the main idea differs from distracting details.",
+    "You want to practice a tough Passage 3 article with gentle location hints when you get stuck rather than reading the answer key.",
+    "You want to collect all synonym paraphrases from a completed test into a study table for vocabulary review."
+  ],
+  "howItWorks": [
+    "Determines whether you need mistake diagnosis on completed answers, guided practice on a new passage, or a specific question-type drill.",
+    "Groups questions by IELTS task type and locates the matching evidence sentences in the English passage.",
+    "Breaks down wrong answers by checking topic presence, logical contradiction versus missing information, and common qualifier traps.",
+    "Compiles a full synonym-paraphrase table and summarizes your main error patterns with targeted next steps."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Analyze why I got questions 4, 7, and 11 wrong on this IELTS reading passage and build a synonym table.",
+    "Explain the exact difference between False and Not Given for these statements based on the article.",
+    "Walk me through this Cambridge IELTS passage with hints only, without giving away the answers first.",
+    "Train me on Matching Headings strategy using this reading passage and show how to rule out distractors."
+  ],
+  "tags": ["ielts", "reading comprehension", "exam prep", "paraphrasing", "study coach"]
+}

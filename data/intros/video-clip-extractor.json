@@ -1,0 +1,47 @@
+{
+  "tagline": "Extracts highlight clips from YouTube, Bilibili, or local videos using Whisper transcripts, AI moment picking, covers, and burned subtitles.",
+  "overview": [
+    "Video Clip Extractor is for podcasters, livestreamers, educators, and video editors who want to turn long recordings into short highlight clips without scrubbing through timelines manually. It runs the openclip Python orchestrator, accepting YouTube or Bilibili URLs alongside local MP4, WebM, AVI, MOV, and MKV files, and outputs trimmed clips, cover thumbnails, and optional styled or subtitled exports.",
+    "Rather than slicing videos blindly, the tool divides long recordings for parallel AI evaluation, pulls platform captions or transcribes speech locally with Whisper, and lets you steer clip selection toward a specific topic with a user-intent prompt. It also supports ten styled title presets, customizable cover text placement and colors, optional speaker identification using short reference WAV samples, burned-in or translated subtitles, and skip flags so you can re-render clips or covers without redoing downloads or transcription.",
+    "Running the tool requires Python 3.11 or newer, git and uv (to clone and manage the openclip environment automatically on first global run), ffmpeg (built with libass if you want burned-in subtitles), and an API key for Qwen, OpenRouter, GLM, or Minimax. Multi-speaker diarization requires an extra dependency install and a Hugging Face token."
+  ],
+  "capabilities": [
+    "Downloads YouTube or Bilibili videos (or reads local MP4, MOV, MKV, AVI, and WebM files) and reuses matching SRT files.",
+    "Generates transcripts from platform subtitles or local Whisper models, with optional speaker labeling from reference WAV clips.",
+    "Scores transcript segments with an LLM to pick engaging moments, optionally guided toward your chosen topic.",
+    "Cuts highlight clips with ffmpeg and creates cover images with customizable text position, fill, and outline colors.",
+    "Overlays opt-in artistic titles in ten preset styles and burns original or translated subtitles into video frames.",
+    "Allows skipping download, transcription, or analysis steps to iterate quickly on clip styling or cover layouts."
+  ],
+  "useCases": [
+    "You recorded a two-hour podcast and want the top five moments clipped with cover thumbnails and burned-in subtitles.",
+    "You have a long Bilibili or YouTube livestream and want highlight clips focused specifically on AI safety discussions.",
+    "You are editing a multi-person interview and want speaker-labeled transcripts using short reference voice samples."
+  ],
+  "howItWorks": [
+    "Collects your video URL or local file path and asks if you want clips focused on a specific topic or theme.",
+    "Checks for ffmpeg and an LLM API key, cloning and syncing the openclip repository with git and uv if not already installed.",
+    "Downloads the video (or copies your local file), splits long footage into segments, and extracts captions via platform subtitles or Whisper.",
+    "Scores segments with your chosen LLM provider to select top highlights and cuts each clip with ffmpeg.",
+    "Generates cover thumbnails and optionally adds artistic title overlays or translated burned-in subtitles into your output folder."
+  ],
+  "requirements": [
+    "Python 3.11+ with git and uv installed to set up and run openclip",
+    "ffmpeg installed (with libass support if using burned-in subtitles)",
+    "An API key for one supported LLM provider: QWEN_API_KEY (default), OPENROUTER_API_KEY, GLM_API_KEY, or MINIMAX_API_KEY",
+    "A HUGGINGFACE_TOKEN and extra speakers dependencies (optional, only for multi-speaker diarization)"
+  ],
+  "examplePrompts": [
+    "Extract the 5 best clips from this YouTube podcast URL with yellow cover text and burned-in English subtitles.",
+    "Find moments about AI risks in my local livestream.mp4 file and export highlight clips.",
+    "Process this Bilibili video using Whisper instead of platform captions and translate subtitles into Simplified Chinese.",
+    "Cut highlights from this interview video and label speakers using my reference WAV files."
+  ],
+  "tags": [
+    "video-editing",
+    "highlights",
+    "whisper",
+    "subtitles",
+    "clips"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "tagline": "Drafts, revises, and audits Chinese government and party official documents in strict compliance with GB/T 9704-2012 formatting standards.",
+  "overview": [
+    "Official Document Writing is designed for civil servants, administrative staff, and anyone writing Chinese government or institutional correspondence in Mandarin. It covers six core official document types: requests for approval, notices, inter-agency letters, work summaries, meeting minutes, and formal reports, guiding users from initial planning and drafting through final pre-release review.",
+    "Instead of producing generic business prose, this skill applies China's national GB/T 9704-2012 layout standard alongside formal administrative writing rules. It supplies standard templates with 30 real-world examples, more than 50 approved opening and closing phrases, over 100 common error fixes, and a detailed quality checklist covering typography, hierarchy numbering, and logic."
+  ],
+  "capabilities": [
+    "Drafts six Chinese official document types including requests, notices, letters, summaries, minutes, and reports.",
+    "Applies GB/T 9704-2012 layout specs covering A4 margins, line spacing, red headers, fonts, and numbering.",
+    "Selects appropriate templates and examples from a built-in library of over 30 reference cases.",
+    "Revises drafts to maintain accurate, plain, concise, and formal official Chinese wording.",
+    "Audits existing documents against a 100-item checklist across formatting, content, language, logic, and punctuation.",
+    "Flags more than 100 common official writing mistakes and suggests compliant replacements."
+  ],
+  "useCases": [
+    "You need to write a formal funding or staffing request to a higher-level department and want the exact opening, body structure, and closing formula.",
+    "You drafted a meeting notice or work summary and want to check whether its fonts, numbering hierarchy, dates, and phrasing follow national standards.",
+    "You are reviewing a colleague's official letter to an external agency and need a thorough check for missing details, casual wording, or formatting errors."
+  ],
+  "howItWorks": [
+    "Clarifies the document's purpose, issuing organization, target recipient, and core facts.",
+    "Selects the right Chinese official document type based on the administrative relationship between sender and recipient.",
+    "Loads the matching template and formal phrase conventions for that document type.",
+    "Writes or edits the text while enforcing formal Chinese tone, accurate document numbers, and standard heading levels.",
+    "Runs the completed draft through the quality checklist to catch any formatting, wording, or structural gaps."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Help me write an official request for approval to fund a new municipal office project in standard Chinese format.",
+    "Check this Chinese meeting notice against GB/T 9704-2012 formatting and wording rules.",
+    "Turn these bullet points from our department meeting into formal Chinese meeting minutes.",
+    "Review this annual work summary draft and fix any informal phrasing or structural issues."
+  ],
+  "tags": [
+    "chinese",
+    "official-documents",
+    "writing",
+    "templates",
+    "compliance"
+  ]
+}

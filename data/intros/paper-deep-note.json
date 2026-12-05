@@ -1,0 +1,42 @@
+{
+  "tagline": "Turns a PDF, arXiv link, or abstract into a structured Chinese deep-reading note with explicit evidence limits and reading priority.",
+  "overview": [
+    "Paper Deep Note helps Chinese-speaking researchers, graduate students, and engineers dissect individual academic papers, especially in AI, natural language processing, large language models, agents, retrieval-augmented generation, and AI safety. Whether you supply a full PDF, an arXiv link, partial excerpts, or just a title and abstract, it generates a consistent Chinese reading card.",
+    "What sets it apart from a generic summary is strict evidence discipline. The agent first classifies how much of the paper it actually has—full text, partial excerpts, abstract only, or title plus abstract—and prints that boundary at the top of the card. It follows a fixed template covering research questions, core methods, experimental setup, results, strengths, limitations, reproduction hurdles, and inspiration, marking missing datasets or metrics as unknown instead of guessing.",
+    "Every card ends with a clear reading verdict using one of three labels: worth deep reading, worth a quick skim, or can wait. When you only want to triage a stack of papers quickly, it can compress each field into a compact screening card while keeping the same source-grounded rules."
+  ],
+  "capabilities": [
+    "Produces structured Chinese reading cards from PDFs, arXiv links, abstracts, excerpts, or user notes.",
+    "Declares exact input coverage at the top so abstract-only guesses never masquerade as full-paper conclusions.",
+    "Marks unstated experimental setups, datasets, metrics, or ablation details as unknown instead of inventing them.",
+    "Highlights strengths, limitations, and reproduction difficulties tailored to AI, LLM, agent, and safety research.",
+    "Assigns one of three reading priority labels: worth deep reading, worth a quick skim, or can wait.",
+    "Switches between a full deep-reading card and a compact screening format using the same fields."
+  ],
+  "useCases": [
+    "You downloaded a 20-page arXiv paper and want a structured Chinese reading note before your weekly lab meeting.",
+    "You only have a paper's title and abstract and want an honest assessment of whether it deserves a full read.",
+    "You pasted a few key sections from a paper and want to separate what the text states from reasonable inferences.",
+    "You are evaluating a new method for your project and want to spot reproduction risks like missing code or heavy compute needs."
+  ],
+  "howItWorks": [
+    "The agent inspects your input to determine whether it has the full paper, partial text, an abstract, or only a title.",
+    "It loads the built-in Chinese note template and, when judging priority or reproduction risks, checks the reading guidelines.",
+    "It extracts the problem, method, experiments, and results strictly from provided evidence without fabricating missing metrics.",
+    "It delivers the Chinese reading card with a top coverage notice and a clear reading-priority judgment."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Write a full Chinese deep-reading note for this arXiv paper PDF and tell me if it is worth reading carefully.",
+    "Here are the title and abstract of a new agent memory paper; give me a quick screening card in Chinese.",
+    "Read these method and experiment excerpts and separate confirmed facts from possible limitations and reproduction risks.",
+    "Summarize this RAG safety paper into a structured Chinese reading card with inspiration for our current benchmark."
+  ],
+  "tags": [
+    "academic papers",
+    "reading notes",
+    "chinese",
+    "research",
+    "arxiv"
+  ]
+}

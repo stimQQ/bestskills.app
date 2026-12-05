@@ -1,0 +1,36 @@
+{
+  "tagline": "Turns one product photo and a short brief into a tailored advertising image direction, full prompt, and accuracy-checked visual.",
+  "overview": [
+    "Product Image Direction is built for e-commerce sellers, brand designers, and marketers who want a single product photo turned into an advertising-ready hero image. Written in Chinese and delivering in whichever language your brief uses—including English—it respects your target audience, aspect ratio, and visual style instead of forcing every item into a generic luxury studio setup.",
+    "The skill separates observable product traits from uncertain details before writing a prompt. It preserves the item's shape, packaging proportions, colors, material texture, and legible logos, refuses to invent blurred text, prices, or certification badges, and picks one purposeful visual move—such as backlighting for translucency, a close-up for tactile detail, or an authentic lifestyle scene.",
+    "You receive either a complete direction and prompt or, once you approve the plan, a generated image checked against the original photo. It is built for creating one new product scene rather than pixel-exact retouching, layout typography, or multi-image batch campaigns, and clearly flags unreadable text or full-frame regeneration limits."
+  ],
+  "capabilities": [
+    "Preserves visible product shape, proportions, colors, materials, and legible branding while refusing to guess blurred text or fake claims.",
+    "Selects one purposeful visual strategy—such as backlighting, texture close-up, or usage context—suited to the product's selling point.",
+    "Writes a focused, conflict-free prompt specifying subject preservation, scene relationship, framing, lighting, surfaces, and forbidden changes.",
+    "Adjusts only requested elements like background or lighting on follow-up edits while protecting the rest of the product facts.",
+    "Verifies generated results against the original photo and marks any unreadable text for manual review."
+  ],
+  "useCases": [
+    "You have a plain studio photo of a beverage bottle and want an outdoor sunlit lifestyle scene that preserves the label.",
+    "You need an ad visual direction showing the woven texture of a fabric bag without adding unwanted promotional badges.",
+    "You want to swap the background and lighting of an existing product concept while keeping the product angle and framing intact."
+  ],
+  "howItWorks": [
+    "Reviews your product photo and brief, asking only which photo is the primary subject if multiple conflicting images are supplied.",
+    "Separates visible product facts from creative variables and chooses one clear visual action suited to your selling point.",
+    "Delivers a full prompt and brief explanation, or triggers your host's image generator after confirming the plan when you request a finished image.",
+    "Inspects the generated image against your original product photo to catch drift and flag any text that needs verification."
+  ],
+  "requirements": [
+    "At least one clear reference photo of the product",
+    "An image-generation tool in your AI host if you want to generate the finished picture rather than receive only the direction and prompt"
+  ],
+  "examplePrompts": [
+    "Turn this coffee grinder photo into an advertising hero image direction in a warm morning kitchen setting.",
+    "Write a product image prompt for this translucent glass serum bottle using backlighting to highlight clarity.",
+    "Generate a new scene from this headphone photo with a clean matte desk background, keeping the logo and shape intact."
+  ],
+  "tags": ["product photography", "advertising", "e-commerce", "image prompts", "chinese"]
+}

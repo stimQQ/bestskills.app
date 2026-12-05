@@ -1,0 +1,36 @@
+{
+  "tagline": "Breaks down Chinese court judgments issue by issue to separate court findings, cited evidence, reasoning gaps, and operative orders.",
+  "overview": [
+    "Judgment Analysis helps lawyers, legal researchers, and readers working with Chinese court rulings understand exactly what a court found, which evidence supported each conclusion, and where reasoning gaps deserve closer verification. Designed for Chinese first-instance, appellate, and other trial-level judgments, it analyzes one judgment at a time without requiring the rest of the case file.",
+    "Rather than writing a loose summary, the method strictly separates party allegations, facts formally found by the court, evidence merely paraphrased in the text, analyst inferences, and unaddressed points. It applies tailored extraction rules for first-instance, second-instance, or intellectual property disputes, maps each contested issue with exact figures, calculation rules, and burden-of-proof allocations, and audits whether facts, legal reasoning, and the operative order actually align.",
+    "Depending on your request, it produces an internal deep-dive memo, a plain-language client explanation, or a list of follow-up research questions, while masking unrelated ID numbers and bank details for external sharing. It does not search external legal databases, verify whether cited laws remain valid, guess appeal deadlines without a service date, or predict reversal odds."
+  ],
+  "capabilities": [
+    "Indexes each judgment by case number, court, cause of action, trial level, date, and page or section references.",
+    "Separates party claims, court-established facts, paraphrased evidence, and unmentioned points to prevent misreading.",
+    "Reconstructs each disputed issue with exact amounts, calculation methods, rejected arguments, and burden of proof.",
+    "Audits internal reasoning for unsupported leaps, unanswered defenses, math errors, or mismatches with the final order.",
+    "Outputs an internal analysis, a client-friendly summary, a research-question list, or a structured handoff summary."
+  ],
+  "useCases": [
+    "You received a lengthy Chinese civil or IP judgment and need a clear map of how the court ruled on every claim.",
+    "You need to explain a complex ruling and its payment terms to a client in plain language with sensitive IDs redacted.",
+    "You are reviewing an adverse judgment to spot contradictions, missing defenses, and legal points worth researching for appeal."
+  ],
+  "howItWorks": [
+    "Confirms which judgment file to read, extracts text with page markers if scanned, and notes any missing sections as partial.",
+    "Loads first-instance, second-instance, or domain-specific reading rules to map metadata and source reliability.",
+    "Traces each disputed issue across claims, cited evidence, court findings, legal rules cited in the text, and final conclusions.",
+    "Checks internal consistency, explains operative orders and appeal notice terms without guessing service dates, and delivers your chosen format."
+  ],
+  "requirements": [
+    "A readable text copy of the court judgment, or an OCR/document-reading tool if starting from a scanned PDF or image"
+  ],
+  "examplePrompts": [
+    "Analyze this Chinese first-instance contract judgment and list every reasoning gap or unaddressed defense.",
+    "Write a plain-language client summary explaining what this judgment orders us to pay and why.",
+    "Extract all disputed issues, calculation methods, and follow-up legal research questions from this IP appeal ruling.",
+    "Review this partial excerpt of a court judgment and map what is established versus what still needs verification."
+  ],
+  "tags": ["legal", "court judgments", "chinese law", "case analysis", "litigation"]
+}

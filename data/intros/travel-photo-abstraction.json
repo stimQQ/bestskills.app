@@ -1,0 +1,45 @@
+{
+  "tagline": "Pairs your untouched travel photograph with a minimal abstract lower panel and three archival labels.",
+  "overview": [
+    "Travel Photo Abstraction turns a personal photograph into a two-panel editorial artwork for visual journaling and prints. Your exact original photograph stays untouched at full native resolution on top, while a newly generated minimal abstract composition sits below on a flat neutral-ivory background (#F3F0E8) with a sequence number, date, and short uppercase English phrase.",
+    "Instead of applying a filter or redrawing the scene, the workflow forces the agent to analyze your photo's visual structure—dominant masses, axes, counts, gaps, overlaps, and color roles—map those relationships to minimal marks guided by 19 bundled reference images, and leave 75 to 88 percent of the lower panel as empty space.",
+    "Python composition and validation scripts then lock the original image at its exact native pixel dimensions, place the three corner microtype labels, and block delivery unless the upper photo matches pixel-for-pixel and the lower background remains uniform without gradients or grain. You need an image-generation tool in your agent and Python with Pillow installed."
+  ],
+  "capabilities": [
+    "Preserves your uploaded photograph at its exact native dimensions, orientation, and pixel values.",
+    "Deconstructs visual relationships like mass, direction, count, overlap, and color hierarchy into a structured worksheet.",
+    "Selects 3 or 4 of 19 bundled style references to guide minimal mark vocabulary without copying scenes.",
+    "Generates a clean, text-free abstract panel on a uniform neutral-ivory background.",
+    "Adds deterministic corner microtype for the sequence number, date, and one-to-three-word uppercase phrase.",
+    "Runs automated pixel and layout validation before returning the final composite image."
+  ],
+  "useCases": [
+    "You have a favorite travel photo and want a quiet, gallery-style diptych print pairing the raw photo with an abstract memory below.",
+    "You are building a numbered visual travel journal where every photo carries a consistent ivory lower panel, date, and short title.",
+    "You want an abstract visual companion to a photograph without altering, cropping, or stylizing the original camera shot."
+  ],
+  "howItWorks": [
+    "An installation check script verifies that all 19 bundled style references and composition scripts are present.",
+    "The agent inspects your uploaded photograph, picks 3 or 4 style references, and fills out a visual relationship worksheet.",
+    "Using your agent's image-generation tool, it generates a clean, text-free lower panel leaving 75 to 88 percent empty space.",
+    "A Python finalizer script stitches the untouched original photo above the abstract panel and renders the archive number, date, and phrase.",
+    "A validation script confirms pixel-exact photo preservation and uniform background color before approving delivery."
+  ],
+  "requirements": [
+    "Python 3 with the Pillow image library installed",
+    "An AI agent with a built-in image generation tool enabled",
+    "A local photograph uploaded in your prompt"
+  ],
+  "examplePrompts": [
+    "Create a travel photo abstraction diptych from this coastal photograph using sequence number NO. 001.",
+    "Analyze the visual structure of my attached Kyoto street photo and build a clean lower abstract panel with today's date.",
+    "Make an editorial upper-photo, lower-abstraction artwork from this mountain shot and title it QUIET RIDGE."
+  ],
+  "tags": [
+    "photography",
+    "abstract-art",
+    "editorial",
+    "image-generation",
+    "python"
+  ]
+}

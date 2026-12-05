@@ -1,0 +1,44 @@
+{
+  "tagline": "Run a seven-reviewer pre-submission referee report with claim verification for economics and finance LaTeX papers.",
+  "overview": [
+    "Created for academic economists and finance researchers preparing an empirical or theoretical LaTeX manuscript for top-five economics journals, leading finance outlets, macroeconomics journals, or strong field journals. It coordinates a full mock editorial review so you can catch weak arguments, inconsistencies, and technical errors before real referees see your draft.",
+    "Instead of a single generic pass, it automatically maps your active LaTeX include tree and dispatches seven specialized review agents in parallel—checking copy editing, numerical and table consistency, causal claim discipline, math and notation, table and figure documentation, associate-editor fit, and a six-question contribution test. An eighth verification agent then checks every critical and major finding against the live text to drop false positives and merge duplicates.",
+    "You get a structured referee report saved in a reviews folder, complete with a preliminary recommendation, contribution rating, and ranked priority action items. Because agents cannot inspect image plots directly, figure checks rely on LaTeX captions and notes, and minor polish notes do not go through the eighth verification pass."
+  ],
+  "capabilities": [
+    "Discover your main LaTeX file automatically while excluding stale drafts, slides, and unreferenced assets.",
+    "Cross-check numbers, sample sizes, fixed effects, and terminology across prose and table files.",
+    "Flag causal overclaiming, unsupported mechanisms, missing caveats, and statistical-versus-economic significance confusion.",
+    "Verify mathematical derivations, undefined symbols, regression equations, and numbering consistency.",
+    "Generate an associate editor assessment and six-question contribution rating calibrated to your target journal.",
+    "Verify critical and major findings against the manuscript text to eliminate mistakes and duplicates."
+  ],
+  "useCases": [
+    "You are submitting an empirical economics paper to QJE, AER, or JF and want a demanding mock referee report first.",
+    "You updated regression tables late in a revision and need to confirm every figure and control description in the text still matches.",
+    "You want to test whether your central contribution and framing can survive an editor's initial screening before submission.",
+    "You want a skeptical econometrician to point out sentences where correlational findings sound overly causal."
+  ],
+  "howItWorks": [
+    "Parses your optional target journal and resolves your main LaTeX document along with its active included sections, tables, and figure paths.",
+    "Launches seven specialized review agents in parallel, limiting them strictly to live manuscript files and ignoring old drafts or past reviews.",
+    "Collects all critical and major issues and passes them to an eighth verification agent that checks quotes and mismatches directly against the text.",
+    "Applies keep, downgrade, drop, or merge verdicts and saves a formatted Markdown referee report in a dedicated reviews subfolder."
+  ],
+  "requirements": [
+    "An academic economics or finance manuscript in LaTeX (.tex) format",
+    "An AI coding agent capable of launching parallel subagents for the seven-reviewer and verification pipeline"
+  ],
+  "examplePrompts": [
+    "Review my paper targeting QJE and save a pre-submission referee report.",
+    "Run a mock referee check on main.tex for a top-field finance journal.",
+    "Check this economics manuscript for causal overclaiming, table mismatches, and notation errors before submission."
+  ],
+  "tags": [
+    "economics",
+    "academic-writing",
+    "peer-review",
+    "latex",
+    "research"
+  ]
+}

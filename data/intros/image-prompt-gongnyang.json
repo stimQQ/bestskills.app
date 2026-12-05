@@ -1,0 +1,42 @@
+{
+  "tagline": "Compiles vague image ideas into validated Korean production prompts for gpt-image-2 across posters, editorials, and slides.",
+  "overview": [
+    "Image Prompt is a Korean-language prompt compiler built for designers, marketers, and creators working with gpt-image-2. Instead of handing you generic style buzzwords, it translates rough visual ideas into production-ready prompts tailored for editorial fashion portraits, typographic posters, brand promotions, product mockups, infographics, card news, comics, icons, and presentation slide decks.",
+    "Unlike ordinary prompt writing, the skill routes every request through specialized category patterns, replaces negative scene exclusions with positive descriptions, bans deprecated quality tags like 8k or masterpiece, and specifies concrete camera effects, lighting ratios, color temperature, and exact HEX palettes. It also keeps all rendered text inside the image prompt rather than relying on post-render overlays.",
+    "Before delivering high-stakes prompts or JSONL batch files, it checks compliance with a built-in Node.js validation script covering pixel size locks, formatting rules, and text-rendering guards. Prompts are compiled primarily in Korean paired with English technical tokens, and actual image generation runs afterward through your connected gpt-image-2 or Codex image tool."
+  ],
+  "capabilities": [
+    "Routes requests into specialized templates for 12 content categories, 17 typographic posters, 12 promos, and 9 mood presets.",
+    "Fills in missing camera, lighting, composition, and aspect-ratio choices while asking only for essential Korean copy or brand names.",
+    "Enforces positive-only scene phrasing, concrete HEX color palettes, and visible skin or material textures.",
+    "Structures rendered headlines, subheads, and callouts with clear roles to prevent duplicate or garbled text.",
+    "Prepares batch JSONL files using supported gpt-image-2 pixel dimensions and validates every prompt with a Node script."
+  ],
+  "useCases": [
+    "You need a Korean promotional poster or album cover prompt with exact typography placement and a locked five-color HEX palette.",
+    "You want to generate a series of matching editorial fashion portraits with realistic skin texture and consistent lighting.",
+    "You are preparing a batch of presentation slide illustrations or card-news visuals as a validated JSONL file for gpt-image-2."
+  ],
+  "howItWorks": [
+    "Matches your request to the right category, poster pattern, promo style, or editorial portrait format and infers missing visual details.",
+    "Compiles a six-section structured prompt (or a comma-separated editorial paragraph) using concrete camera, lighting, color, texture, and typography rules.",
+    "Runs the bundled check_prompt.mjs Node script to verify formatting, size constraints, and text-rendering rules before passing the prompt to your image generator."
+  ],
+  "requirements": [
+    "Node.js installed locally to run the prompt validation script (check_prompt.mjs).",
+    "Access to gpt-image-2 (such as Codex image generation or an OpenAI Images workflow) to generate images from the compiled prompts."
+  ],
+  "examplePrompts": [
+    "Compile a Korean typographic poster prompt for a jazz festival with bold headline placement and a 3:4 aspect ratio.",
+    "Write a gpt-image-2 editorial portrait prompt for a winter coat lookbook in soft window light, 2:3 vertical.",
+    "Turn these five product features into a validated JSONL batch of card-news prompts with a unified pastel HEX palette.",
+    "Draft an isometric app icon prompt with zero text and check it against the prompt validator."
+  ],
+  "tags": [
+    "image prompts",
+    "gpt-image-2",
+    "korean",
+    "typography",
+    "design"
+  ]
+}

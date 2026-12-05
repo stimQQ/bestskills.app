@@ -1,0 +1,46 @@
+{
+  "tagline": "Produces frame-accurate historical route maps and location animations ready for Chinese video platforms and compositing tools.",
+  "overview": [
+    "MapStage creates reproducible animated map shots for history, geography, and military-campaign explainers, built around MapLibre GL JS 5.6. Designed specifically with Chinese video creators in mind, it ships with an antique parchment look and additional terrain presets while enforcing compliance checks for domestic Chinese platforms—omitting internal borders, disabling fog or vignettes, and keeping Taiwan, Hainan, and South China Sea islands complete.",
+    "Rather than hand-keyframing a web map, you describe places, faction-colored routes, label states, and camera targets in a structured story JSON file. The runtime automatically frames shots around safe screen zones, ensures deterministic frame-by-frame seeking without drift, and runs a two-stage render pipeline: a fast low-resolution preview for approval followed by a 1080p MP4 export.",
+    "You can export full frames or split map and transparent HUD label layers for compositors like Remotion or HyperFrames, or fine-tune map colors and elevation in the local studio tool. It is built for scripted video shots rather than interactive web maps, and relies on public map tile servers during rendering."
+  ],
+  "capabilities": [
+    "Builds animated route marches, encirclements, highlighted place names, and regional locator shots from a story JSON file.",
+    "Applies an antique parchment theme or seven alternate basemap styles including ink, qinglv, atlas, paper, and dusk.",
+    "Calculates safe camera framing automatically from location coordinates and limits simultaneous on-screen arrows and labels.",
+    "Runs automated compliance checks for Chinese video platforms covering borders, full island framing, and vignette removal.",
+    "Renders a 960x540 preview video first, then locks fingerprints before exporting final 1920x1080 MP4 footage.",
+    "Outputs optional separated map and transparent overlay frames for integration into Remotion or HyperFrames projects."
+  ],
+  "useCases": [
+    "You are editing a Chinese history documentary and need an animated march route from Wuwei to Dunhuang.",
+    "You need a national locator map shot that passes Chinese video platform review without cropping island regions.",
+    "You want reproducible 1080p map clips or transparent label overlays that sync cleanly with your voiceover timing."
+  ],
+  "howItWorks": [
+    "You provide start and stop locations, duration or voiceover timing, and which video host or compositor you use.",
+    "The agent verifies coordinates and writes a story JSON defining sites, faction-colored routes, label beats, and camera shots.",
+    "It starts a local HTTP server and uses Playwright with headless Chromium to render a low-resolution 960x540 preview.",
+    "Once you inspect and approve the preview and compliance checks, ffmpeg encodes the final 1920x1080 MP4 or layered frames."
+  ],
+  "requirements": [
+    "Node.js installed locally to run the preview server, Playwright frame shooter, and verification scripts",
+    "Playwright with Chromium installed for headless frame capture",
+    "ffmpeg installed on your PATH to encode frame sequences into MP4 videos",
+    "Internet access to fetch public OpenFreeMap vector tiles and Mapterhorn or AWS Terrarium elevation tiles (or your own tile config)"
+  ],
+  "examplePrompts": [
+    "Create an animated map route from Wuwei to Dunhuang along the Hexi Corridor with parchment styling",
+    "Make a full-country locator map in ink landscape style that keeps Taiwan and Hainan complete",
+    "Adjust shot three in my map story JSON to show an overview first before zooming into Zhangye",
+    "Render a 960x540 preview video of my route animation so I can check pacing before final 1080p export"
+  ],
+  "tags": [
+    "map animation",
+    "history video",
+    "chinese",
+    "ffmpeg",
+    "remotion"
+  ]
+}

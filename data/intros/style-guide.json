@@ -1,0 +1,43 @@
+{
+  "tagline": "Unifies tone, terminology, numbers, lists, quotes, and date formats across Korean documents and multi-file projects.",
+  "overview": [
+    "Built for Korean content teams, technical writers, and solo authors managing multi-section documents or entire repositories, this skill enforces internal style consistency rather than grammar or spelling fixes. It spots mixed honorific levels, competing terms for the same concept (such as 사용자 vs. 유저), inconsistent date and number formats, and uneven bullet list punctuation.",
+    "What makes it structured is a 7-category priority system paired with a 4-genre matrix covering business/official documents, academic papers, technical documentation, and marketing/blogs. It identifies the document type from your instructions or opening text, applies majority-rule frequency analysis across single or multiple files, and anchors suggestions to recognized references such as NIKL public-document guidelines, APA/MLA academic styles, and Korean tech company guides—while putting your explicit brand or project rules first.",
+    "You receive a document-type analysis, frequency counts for each inconsistency, a unified rewrite of the text, and an optional reusable style-guide checklist for your project. When Korean and English appear together, it checks only the Korean prose and leaves code blocks, direct quotes, proper nouns, and deliberate stylistic contrasts intact."
+  ],
+  "capabilities": [
+    "Detect mixed Korean speech levels, inconsistent pronouns, and clashing formal or casual styles.",
+    "Standardize competing Korean terms, loanword spacing, and abbreviations across single or multiple files.",
+    "Align number formatting, unit spacing, bullet markers, and list-item sentence endings.",
+    "Unify quotation marks, bold emphasis, date/time formats, and link or footnote styles.",
+    "Apply different style rules automatically for business, academic, technical, or blog writing.",
+    "Generate a clean rewritten version alongside a project-wide Korean style checklist."
+  ],
+  "useCases": [
+    "Multiple authors edited a Korean product guide and mixed formal and polite endings plus conflicting terms.",
+    "You are preparing an official Korean business report and need consistent dates, units, and standard terminology.",
+    "You want to align terminology and ISO date formatting across several Korean technical documentation files.",
+    "You have a company brand glossary and want an entire Korean marketing draft checked against it."
+  ],
+  "howItWorks": [
+    "Loads your Korean text or multiple project files and determines the document type (business, academic, technical, or blog).",
+    "Scans seven style categories in priority order, loading detailed reference rules for any mismatches found.",
+    "Counts how often competing expressions appear and applies majority rule alongside genre and brand standards.",
+    "Ignores code blocks, proper nouns, and intentional quotes so only genuine inconsistencies are flagged.",
+    "Outputs categorized mismatches with counts and sources, a unified rewrite, and an optional style checklist."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Check this Korean technical doc for mixed terminology, date formats, and inconsistent list endings.",
+    "Standardize tone and terms across these three Korean markdown files using our company glossary.",
+    "Review this Korean business report for style consistency and generate a reusable project style checklist.",
+    "Audit this Korean blog post to make sure the voice and formatting stay uniform without sounding stiff."
+  ],
+  "tags": [
+    "korean",
+    "style-guide",
+    "consistency",
+    "editing",
+    "documentation"
+  ]
+}

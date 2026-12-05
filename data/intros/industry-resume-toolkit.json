@@ -1,0 +1,43 @@
+{
+  "tagline": "Diagnoses and rewrites resumes for Chinese corporate, state-owned, banking, and foreign-firm roles without inventing experience.",
+  "overview": [
+    "Industry Resume Toolkit is a career coaching and resume editing workflow designed for Chinese job seekers targeting internships, campus recruiting, or experienced industry hires. It covers four distinct employer types—big tech, state-owned enterprises, banks and finance, and multinational companies—across twelve functions including operations, product, data, marketing, finance, audit, HR, sales, engineering, legal, strategy, and design, in Chinese or English.",
+    "Unlike generic generators that invent inflated titles or buzzwords, it separates editing into three stages: cleaning up amateur formatting clutter, translating daily tasks into business impact, and interviewing you like a hiring manager to uncover missing metrics. Separate rulebooks adjust tone, vocabulary, and structure to match both the target employer culture and the specific job function.",
+    "For career switchers, recent graduates without internships, overseas returnees, or candidates restarting after a gap, a dedicated creation mode uses multi-round factual questioning to rebuild a resume from scratch. You receive an edited or newly drafted Word document, with optional Markdown or PDF export, while strict truthfulness rules block fabricated numbers or roles."
+  ],
+  "capabilities": [
+    "Diagnoses your target role, seniority, industry, employer type, and language before touching your resume.",
+    "Removes student-style clutter such as QR codes, unpassed exam prep notes, and redundant contact details.",
+    "Rewrites task descriptions into concrete action, execution, and measurable outcome statements tailored to job descriptions.",
+    "Applies tailored rulebooks for big tech, state-owned enterprises, banks, and foreign firms across 12 job functions.",
+    "Interviews you in short batches to uncover real metrics and context whenever bullet points look vague.",
+    "Rebuilds resumes from scratch for career changers, fresh graduates, returnees, and gap-year candidates using factual questioning."
+  ],
+  "useCases": [
+    "You are applying to both Chinese internet giants and state-owned banks and need versions matched to each culture.",
+    "Your current resume reads like a list of chores and you want help uncovering measurable business impact.",
+    "You only have a PDF copy of your old resume and want an edited Word file tailored to a specific job post.",
+    "You are switching careers or returning from overseas study and need to rebuild your resume around transferable facts."
+  ],
+  "howItWorks": [
+    "You share an existing resume in Word, PDF, Markdown, or text, or start fresh if you are rebuilding.",
+    "The agent runs a six-question diagnosis covering career stage, target role, industry, employer type, transition status, and language.",
+    "It loads matching company-type and job-function rulebooks and checks whether your bullet points have enough concrete detail.",
+    "If metrics or context are missing, it asks focused follow-up questions in small rounds without inventing facts.",
+    "It delivers a revised or newly drafted Word document and offers optional Markdown, PDF, or bilingual versions."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Diagnose my resume for a ByteDance content operations role and help me rewrite it",
+    "Tailor my existing resume to this state-owned bank job description without exaggerating my duties",
+    "I am switching careers with no direct experience; walk me through building a new resume",
+    "Convert my English overseas resume into a bilingual Chinese and English Word document"
+  ],
+  "tags": [
+    "resume",
+    "job search",
+    "chinese",
+    "career",
+    "editing"
+  ]
+}

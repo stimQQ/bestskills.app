@@ -1,0 +1,45 @@
+{
+  "tagline": "Crafts verified Higgsfield AI video and image prompts, selects engines and camera presets, and tracks generation budgets.",
+  "overview": [
+    "A production-oriented prompt and workflow guide for filmmakers, ad creators, and AI video artists using the Higgsfield platform. It spans Higgsfield's full engine lineup—including Kling 3.0, Google Veo 3.1, Wan 2.7, Seedance 2.0 and 2.5, Minimax Hailuo, Soul 2.0, Nano Banana, Seedream, and GPT Image—along with Cinema Studio, Marketing Studio, Canvas, Vibe Motion, 3D generation, and audio tools.",
+    "To prevent invented preset names or invalid settings, the agent routes each request to dedicated sub-guides and checks a pre-delivery checklist before responding. It verifies model parameters, durations, and aspect-ratio enums against dated specs or live platform schemas, structures short video prompts using the five-layer MCSLA formula (Model, Camera, Subject, Look, Action), and appends model-specific negative constraints.",
+    "It supports both a fast single-prompt mode with sensible defaults and a full multi-shot production pipeline covering character bibles, facial action codes, VFX footage transforms, and ad variations. A bundled Python memory script also logs kept and rejected takes so you can monitor takes-per-kept ratios and credit costs; live execution requires a Higgsfield account and optional CLI or MCP setup."
+  ],
+  "capabilities": [
+    "Routes video, image, ad, 3D, audio, and motion-graphics tasks to specialized Higgsfield sub-guides.",
+    "Verifies model names, aspect-ratio enums, durations, and camera or motion presets against platform specs.",
+    "Builds short video prompts with the five-layer MCSLA framework or structured multi-shot Seedance briefs.",
+    "Troubleshoots failed takes, character drift, and Seedance artifacts using documented failure playbooks.",
+    "Supports character design sheets, Soul ID consistency locks, FACS facial expressions, and VFX footage transforms.",
+    "Logs kept and rejected takes via a local Python ledger to track credit efficiency."
+  ],
+  "useCases": [
+    "You want a ready-to-paste Higgsfield video prompt for a night car chase with verified camera controls and negative constraints.",
+    "You are producing a multi-shot Seedance 2.5 sequence or commercial campaign and need character sheets, shotlists, and credit estimates before generating.",
+    "Your last Seedance or Cinema Studio render came back with extra limbs or drifting faces, and you want to diagnose and fix the prompt.",
+    "You want to choose between Higgsfield engines for a 20-second clip, transparent-background product image, or Remotion-based kinetic typography."
+  ],
+  "howItWorks": [
+    "The agent inspects your request and routes it to the matching sub-guides for prompt writing, model selection, Cinema Studio, Seedance, Marketing Studio, or troubleshooting.",
+    "For simple creative asks, it applies sensible defaults and writes immediately; for production briefs, it confirms generation type, duration, aspect ratio, and model in one message.",
+    "It verifies allowed durations, ratios, and exact camera or motion preset names against stored model specs or the live Higgsfield CLI and MCP tools.",
+    "It assembles the prompt using the MCSLA layers or production block templates, adds model-appropriate negative constraints, and saves larger deliverables under workspace/output.",
+    "When you report whether a take succeeded or failed, it logs the outcome with a standard-library Python ledger script to inform future credit budgets."
+  ],
+  "requirements": [
+    "A Higgsfield AI account with credits to run generated prompts on the platform",
+    "Python 3 (standard library only) if logging generation results and credit ratios with the memory script",
+    "Optional Higgsfield CLI or Higgsfield MCP server connection for live model schema checks, cost estimates, and job execution"
+  ],
+  "examplePrompts": [
+    "Write me a Higgsfield video prompt for a moody cyberpunk street chase at night in 16:9.",
+    "Which Higgsfield video model should I use for a single 20-second clip with multiple reference images?",
+    "Break this product commercial script into a Seedance shotlist with consistent character references and negative constraints."
+  ],
+  "tags": [
+    "higgsfield",
+    "ai-video",
+    "prompt-engineering",
+    "filmmaking"
+  ]
+}

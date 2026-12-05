@@ -1,0 +1,44 @@
+{
+  "tagline": "Generates print-ready city guide maps from place lists or address data, with optional AI poster stylization.",
+  "overview": [
+    "Written in Chinese, Map Creator turns a city name, list of venues, or point-of-interest JSON file into a clean 16:10 or 16:9 city guide map—ideal for neighborhood walks, coffee trails, or bar directories. It combines automated address lookup, coordinate alignment, OpenStreetMap street rendering, and collision-free labeling into a reproducible Python workflow.",
+    "When given Chinese place names or addresses, the tool queries Amap (Gaode), logs candidate matches and confidence scores for manual review, and converts GCJ-02 coordinates into WGS84 so pins align accurately with OpenStreetMap streets. It caches map downloads locally, chooses walking or driving networks by area size, and lays out numbered markers alongside a left-hand address index.",
+    "An automated label placer prevents venue names, park labels, and major road names from overlapping important pins. Draft maps save directly as high-resolution PNG files, and if you supply an OpenAI API key, an optional step sends the finished map draft through GPT Image style templates to create illustrated city map posters."
+  ],
+  "capabilities": [
+    "Resolves venue names and street addresses via Amap and exports reviewable point-of-interest JSON files.",
+    "Converts GCJ-02 coordinates to WGS84 so custom pins match OpenStreetMap roads, parks, and buildings.",
+    "Renders 16:10 or 16:9 guide maps with numbered markers, water, green spaces, and a left-hand index.",
+    "Automatically filters minor transit lines and places road, park, and venue labels without overlapping text.",
+    "Optionally transforms completed map drafts into hand-drawn or stylized posters using GPT Image templates."
+  ],
+  "useCases": [
+    "You have a list of ten neighborhood coffee shops in Shanghai and want a clean walking-guide map with a numbered index.",
+    "You want to inspect geocoded addresses and coordinates in a JSON file before rendering a final city map.",
+    "You already generated a clean GIS map draft and want to restyle it into an illustrated poster."
+  ],
+  "howItWorks": [
+    "Extracts the city, ordered place list or POI JSON file, map title, and any priority road-name hints from your request.",
+    "Resolves place addresses through Amap, converts GCJ-02 coordinates to WGS84, and optionally saves a reviewable JSON file.",
+    "Fetches and caches OpenStreetMap road networks, buildings, parks, and waterways, picking walk or drive scale automatically.",
+    "Renders the 16:10 or 16:9 map with collision-free labels and a left-hand index, then optionally stylizes it with GPT Image."
+  ],
+  "requirements": [
+    "Python 3 with the repository's GIS and mapping dependencies installed",
+    "An Amap (Gaode) Web Service API key or local AMap CLI when resolving place names or addresses (optional if using a pre-built POI JSON file)",
+    "Optional: An OpenAI API key if stylizing finished map drafts with GPT Image"
+  ],
+  "examplePrompts": [
+    "Create a walking guide map of Nanjing featuring these six cocktail bars with a numbered address index.",
+    "Resolve these eight Shanghai cafe names into a POI JSON file first so I can verify their addresses before rendering.",
+    "Generate a city guide map from my existing POI JSON and highlight Changle Road and Julu Road labels.",
+    "Take my finished GIS map draft and stylize it into a hand-drawn illustrated city poster."
+  ],
+  "tags": [
+    "maps",
+    "gis",
+    "openstreetmap",
+    "city-guide",
+    "design"
+  ]
+}

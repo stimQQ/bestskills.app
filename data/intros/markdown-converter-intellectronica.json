@@ -1,0 +1,44 @@
+{
+  "tagline": "Converts PDFs, Office files, images, audio, ZIP archives, and YouTube links into structured Markdown using markitdown.",
+  "overview": [
+    "Markdown Converter turns everyday office documents, media files, and web data into clean Markdown text ready for AI analysis, note-taking, or documentation pipelines. It is built for writers, analysts, researchers, and developers who need readable text extracted from Word docs, PowerPoint decks, Excel spreadsheets, PDFs, HTML pages, CSVs, JSON, XML, EPub books, and ZIP archives.",
+    "Rather than requiring manual Python environment setup, the skill runs Microsoft's markitdown command-line utility through uvx with zero permanent installation, caching dependencies automatically after the first run. It preserves document structure—including headings, tables, lists, and links—while also extracting image EXIF metadata and OCR text, transcribing audio files, walking through ZIP contents, and fetching text from YouTube URLs.",
+    "You can inspect output directly in the terminal, save it straight to a Markdown file, or pipe stdin streams with extension, MIME type, and charset hints. For scanned or layout-heavy PDFs where standard extraction falls short, you can enable third-party plugins or route conversion through an Azure Document Intelligence endpoint for stronger structural parsing."
+  ],
+  "capabilities": [
+    "Converts PDF, Word (.docx), PowerPoint (.pptx), and Excel (.xlsx, .xls) files to Markdown.",
+    "Preserves headings, tables, bullet lists, and hyperlinks across converted documents.",
+    "Extracts EXIF metadata and optical character recognition (OCR) text from images, plus transcripts from audio.",
+    "Processes HTML, CSV, JSON, XML, EPub e-books, ZIP archives, and YouTube URLs.",
+    "Reads from file paths or standard input with optional extension, MIME type, and charset hints.",
+    "Supports third-party markitdown plugins and optional Azure Document Intelligence for complex PDFs."
+  ],
+  "useCases": [
+    "You received a multi-tab Excel workbook or PowerPoint deck and want clean Markdown tables and headings to summarize.",
+    "You have a folder of scanned PDFs or images with embedded text and need searchable Markdown files on disk.",
+    "You want to pull a readable transcript from a YouTube URL or unpack and convert everything inside a ZIP archive."
+  ],
+  "howItWorks": [
+    "You specify the local file path, piped input, or YouTube URL you want converted, plus an optional output .md filename.",
+    "The agent invokes uvx markitdown (automatically caching dependencies on first run) with any needed format, charset, or plugin flags.",
+    "If you are converting a complex or scanned PDF and provide an Azure Document Intelligence endpoint, it enables the -d flag for higher-accuracy layout extraction.",
+    "The converted Markdown is either printed for immediate reading or saved directly to your chosen output file."
+  ],
+  "requirements": [
+    "uv (providing uvx) installed to run markitdown without manual package setup",
+    "Azure Document Intelligence resource and endpoint URL (optional, only for complex PDF extraction with -d)"
+  ],
+  "examplePrompts": [
+    "Convert quarterly-report.docx and slides.pptx into Markdown files in this folder.",
+    "Extract the tables from data.xlsx into data.md so we can analyze the numbers.",
+    "Convert this YouTube video URL to Markdown text for my research notes.",
+    "Run markitdown with Azure Document Intelligence on scan.pdf using my endpoint URL."
+  ],
+  "tags": [
+    "markdown",
+    "pdf",
+    "office",
+    "conversion",
+    "ocr"
+  ]
+}

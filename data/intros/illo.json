@@ -1,0 +1,46 @@
+{
+  "tagline": "Turns articles and concepts into cohesive editorial illustrations and diagrams starring a recurring mascot in 17 print-inspired styles.",
+  "overview": [
+    "Illo Skill is for writers, newsletter authors, bloggers, and creators who want distinctive, hand-crafted editorial illustrations instead of generic stock graphics or mismatched AI art. Rather than treating a mascot as decoration, every illustration puts a recurring character—by default Blot, a deadpan ink-drop—at the center of the scene to act out one clear idea.",
+    "The skill enforces an editorial method: it reads an article to find load-bearing concepts, maps out a shot list, checks character anatomy against actions, and locks a single palette and style across an entire set by using the first approved image as a visual anchor. It includes 17 bundled looks—spanning risograph print, blueprint, woodcut, pixel art, clay, gouache, sketchbook, and toy bricks—plus mini-comics, labeled-stage explainer diagrams, transparent mascot cutouts, and a character builder.",
+    "It also supports a surprise mode that picks a character and provenance, proposes three saying candidates, and renders your choice into a finished image. Because it generates images through external backends rather than locally, output quality, generation cost, and transparent cutout support depend on which image provider you choose to configure."
+  ],
+  "capabilities": [
+    "Illustrates full articles, newsletters, or single concepts as cohesive editorial scenes starring a recurring mascot.",
+    "Draws hand-built explainer diagrams—labeled stages, timelines, loops, and fan-outs—as well as 2-to-4-panel mini-comics.",
+    "Produces transparent PNG character cutouts for overlays, stickers, and animated bot avatars.",
+    "Includes 17 visual styles, named color presets, single-color palette derivation, and custom character pack building.",
+    "Installs and updates community character packs from GitHub and keeps multi-image article sets visually consistent.",
+    "Generates three original or quote-backed concept candidates in surprise mode before rendering your favorite."
+  ],
+  "useCases": [
+    "You finished a long blog post or newsletter and need a matching hero banner plus three section illustrations.",
+    "You want to explain a multi-step engineering workflow using a hand-drawn diagram instead of a corporate flowchart.",
+    "You need a custom recurring mascot designed for your brand and saved as a reusable character pack.",
+    "You want a transparent PNG cutout of your mascot in a specific pose to paste onto slides or social graphics."
+  ],
+  "howItWorks": [
+    "You share an article URL, pasted draft, bare concept, or a surprise request along with your preferred character or destination.",
+    "The agent checks readiness with a built-in doctor script, locks the core idea, and optionally plans a shot list.",
+    "It resolves your character pack, look, and concrete hex palette, then drafts a structured prompt conditioned on the character reference sheet.",
+    "It renders the image through Codex CLI, Grok CLI, OpenRouter, or a supported native assistant tool, inspects the result against quality rules, and delivers the final files."
+  ],
+  "requirements": [
+    "Python 3 installed (standard library only for generation; PyYAML 6.0.2 is optional for nested settings like watermarks).",
+    "An image backend: Codex CLI (logged-in subscription, macOS or Linux only), Grok CLI (logged-in subscription; no transparent cutouts), an OpenRouter API key, or Grok Bot / Meta Muse native image tools.",
+    "Internet access to generate images and install or update community character packs."
+  ],
+  "examplePrompts": [
+    "Illustrate this newsletter draft with a hero image and three section spots using Blot.",
+    "Make a labeled-stages explainer diagram showing how our review pipeline filters bad drafts.",
+    "Build a custom character pack for a friendly brass compass mascot in the blueprint style.",
+    "Surprise me with an editorial illustration about patience using an installed character."
+  ],
+  "tags": [
+    "illustration",
+    "editorial",
+    "mascot",
+    "diagrams",
+    "image-generation"
+  ]
+}

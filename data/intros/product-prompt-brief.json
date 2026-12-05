@@ -1,0 +1,32 @@
+{
+  "tagline": "Turns scattered product notes and optional references into a self-contained image prompt with clear verification checkpoints.",
+  "overview": [
+    "Product Prompt Brief helps e-commerce operators, copywriters, and designers turn messy product specs and rough creative ideas into structured, copy-ready image prompts. Written in Chinese while matching your chosen language and brand tone, it works purely from text descriptions as well as optional image references, without forcing you to upload photos first.",
+    "Unlike generic prompt rewriting, the skill strictly separates verified product facts from creative styling. It preserves what must stay unchanged—subject identity, target audience, setting, requested on-image text, and aspect ratio—while refusing to invent prices, certifications, product benefits, or blurry brand names, and asks at most one essential question when critical details are missing.",
+    "Every response delivers two clean parts: a self-sufficient image prompt free of internal IDs or vague back-references, plus up to three short checkpoints flagging facts you still need to confirm. It handles targeted edits like swapping only the background while keeping Chinese copy exact, and stops at the prompt stage without generating images itself."
+  ],
+  "capabilities": [
+    "Organizes fragmented product facts, audience notes, and optional image details into one complete, self-contained image prompt.",
+    "Works from plain text notes alone without requiring product photos or external marketing campaign plans.",
+    "Separates confirmed product facts from creative choices and refuses to fabricate prices, claims, certifications, or illegible logos.",
+    "Includes up to three brief verification checkpoints highlighting open facts while keeping internal notes out of the prompt body.",
+    "Revises existing prompts surgically—such as changing only the background—while preserving specified copy and flagging tradeoffs if shortened."
+  ],
+  "useCases": [
+    "You have rough bullet points from a product manager and need a clean, copy-ready image prompt for an e-commerce banner.",
+    "You want to rewrite an old prompt to swap the backdrop while keeping all Chinese headline text and product specs intact.",
+    "You already have a cluttered prompt draft with conflicting style words and want the effective parts cleaned up."
+  ],
+  "howItWorks": [
+    "Collects your product facts, target audience, setting, required copy, and preservation rules, asking at most one critical question if essential info is missing.",
+    "Separates verified facts from visual styling and resolves conflicts or redundant adjectives in any existing draft you supplied.",
+    "Outputs a self-contained prompt body covering subject identity, scene relationship, composition, lighting, materials, text, and ratio, plus up to three short checkpoints."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Turn these product notes for a ceramic travel mug into a complete image prompt with natural morning lighting.",
+    "Clean up my existing product prompt so it keeps the Chinese headline verbatim and changes only the background.",
+    "Organize this skincare product brief into a copy-ready image prompt and list what facts still need confirmation."
+  ],
+  "tags": ["image prompts", "product brief", "e-commerce", "copywriting", "chinese"]
+}

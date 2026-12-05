@@ -1,0 +1,45 @@
+{
+  "tagline": "Plans and renders a cohesive 6-slide presentation design board as a single TV-ready composite image.",
+  "overview": [
+    "Presentation Design creates a visual 6-slide presentation concept board as a single 3:2 composite image arranged in two columns by three rows. It is built for strategists, executives, sports analysts, and creative teams who want to preview a keynote-style deck's visual direction, layout variety, and pacing at a glance rather than generating plain text outlines or editable PowerPoint files.",
+    "Instead of jumping straight to an image, the skill walks through a structured planning and review loop. It gathers your topic, audience, tone, brand colors, and slide text language (supporting English, Chinese, or bilingual decks), asks you to pick light or dark mode, pulls concrete typography and palettes from built-in style guides, and pairs each slide with a distinct layout from a named layout library before writing an editable deck plan for your approval.",
+    "Once you confirm the plan, an image-generation model renders the full 2x3 board of 16:9 slide mockups. The skill then inspects the finished PNG twice—checking story flow, title legibility, layout variety, and accent consistency—and can regenerate up to two times before saving the final image and plan files. It produces visual mockups rather than editable PowerPoint files."
+  ],
+  "capabilities": [
+    "Plans a 6-slide narrative arc using varied layouts from a named slide-layout library",
+    "Asks you to choose light or dark mode and matches sub-modes like executive keynote or sports broadcast",
+    "Saves a structured markdown deck plan for review and revision before any image is generated",
+    "Renders a unified 3:2 composite PNG showing six 16:9 slides in a clean 2x3 grid",
+    "Supports English, Chinese, and bilingual slide text with concise, TV-readable typography",
+    "Runs a two-pass visual self-check and retries up to twice to fix broken text or mismatched layouts"
+  ],
+  "useCases": [
+    "You are pitching a visual direction for a quarterly business review or B2B SaaS keynote and want a quick 6-slide concept board.",
+    "You need a broadcast-style sports recap or news story deck rendered as a cohesive visual mockup for client approval.",
+    "You want to preview how brand accent colors, charts, and hero photography work together across six slides before building a real deck.",
+    "You have a Chinese or bilingual presentation brief and want clean, cinematic slide concepts without clutter."
+  ],
+  "howItWorks": [
+    "You describe the deck topic, audience, tone, language, and any required data or brand colors.",
+    "The agent asks whether you prefer light or dark mode, then picks a matching color palette, typography direction, and six varied slide layouts.",
+    "It saves a slide-by-slide plan file with titles, short bullets, and visual descriptions, and waits for your approval or edits.",
+    "After you approve, the agent calls an image-generation tool to render all six 16:9 slides into one 3:2 composite PNG.",
+    "It inspects the generated board for readability, story flow, and visual consistency, regenerating up to two times if needed, then returns the saved plan and image."
+  ],
+  "requirements": [
+    "An image-generation tool (such as the agent's built-in image_gen tool or a configured image-generation workflow)"
+  ],
+  "examplePrompts": [
+    "Design a 6-slide presentation board for our Q4 electric vehicle launch keynote in dark cinematic style.",
+    "Create a light minimal 6-page slide mockup for a B2B cybersecurity SaaS pitch deck.",
+    "Build a 6-slide sports broadcast analysis board recapping the NBA playoffs finals.",
+    "Make a bilingual English and Chinese editorial data story slide board on urban solar adoption."
+  ],
+  "tags": [
+    "presentations",
+    "slides",
+    "keynote",
+    "mockups",
+    "design"
+  ]
+}

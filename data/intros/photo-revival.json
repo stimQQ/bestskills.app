@@ -1,0 +1,40 @@
+{
+  "tagline": "Reimagines everyday snapshots as delicate hand-drawn illustrations on wide blank white paper with localized color and tiny handwritten notes.",
+  "overview": [
+    "Photo Revival is for photographers, journalers, and creators who want ordinary everyday photos turned into quiet, hand-drawn illustrations rather than filtered or photorealistically retouched pictures. You give it a snapshot of a person, object, pet, or street scene, and it translates the memory into a vertical 3:4 illustration set against mostly blank white paper. Its companion repository notes are in Chinese and mention a separate Jimeng edition, while the illustration instructions work smoothly in English or Chinese.",
+    "Rather than telling an image generator vaguely to apply a watercolor effect, the skill enforces strict spatial and compositional ratios. It shrinks the illustrated subject cluster to 10 to 16 percent of the page (never exceeding 18 percent), preserves 80 to 88 percent as clean white-paper negative space, confines vivid color strictly inside the drawn area, and adds only tiny handwritten captions, dates, or subtle stamp hints while ruling out full-bleed fills, flat vectors, and heavy poster typography."
+  ],
+  "capabilities": [
+    "Identifies the main subject, setting, and one or two memorable details from any everyday snapshot to preserve.",
+    "Directs 3:4 vertical compositions where 80 to 88 percent of the canvas remains blank white paper.",
+    "Constrains the hand-drawn pencil, brush, or watercolor focal cluster to 10 to 16 percent of the page.",
+    "Keeps vivid color concentrated inside the small illustrated zone instead of letting paint spill into the white margin.",
+    "Adds minimal handwritten labels, dates, or brief poetic notes while blocking photo filters and dense layouts."
+  ],
+  "useCases": [
+    "You took a casual travel snapshot of a quiet street corner and want it reimagined as a minimalist illustrated postcard.",
+    "You want to turn everyday photos of your cat, coffee cup, or desk into cohesive watercolor journal pages with tiny date notes.",
+    "You tried asking an image AI to sketch a photo and kept getting cluttered, full-bleed digital paintings instead of airy paper art."
+  ],
+  "howItWorks": [
+    "Examines your photo to pick out the core subject, setting, and one or two telling details worth keeping.",
+    "Simplifies those elements so they read as a fresh handmade drawing rather than a literal traced copy of the photo.",
+    "Builds a focused image-generation prompt (or runs your connected image tool) specifying white paper texture, brush or pencil marks, and 80–88% empty space.",
+    "Places localized vivid color inside the small illustration and adds a tiny handwritten caption or date."
+  ],
+  "requirements": [
+    "An AI image generation or image editing tool (connected to your agent or used separately with the generated prompt)"
+  ],
+  "examplePrompts": [
+    "Turn this street snapshot into a small hand-drawn watercolor illustration on mostly blank white paper.",
+    "Reimagine this photo of my cat as a 3:4 sketch taking up about 12 percent of the page with a tiny handwritten date.",
+    "Write an image prompt for this travel photo with wide white paper negative space and localized color only."
+  ],
+  "tags": [
+    "illustration",
+    "photo-to-art",
+    "watercolor",
+    "minimalist",
+    "image-prompts"
+  ]
+}

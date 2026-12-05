@@ -1,0 +1,45 @@
+{
+  "tagline": "Turns raw course slides, transcripts, and notes into complete Chinese and bilingual Obsidian study packs with adaptive quizzes and exams.",
+  "overview": [
+    "Written in Chinese for self-learners, university students, and cross-disciplinary readers studying Chinese or bilingual English-Chinese materials, this skill transforms raw slides, OCR text, screenshots, PDFs, or transcripts into standalone Obsidian study packs. Rather than producing brief outlines that force you back to the original deck, each lesson is built as a self-contained chapter so you can understand definitions, formulas, diagrams, and exam tips in one place.",
+    "Before generating lessons, the skill inventories your source files, aligns OCR text with slide screenshots to preserve spatial layout, and redesigns the topic order from intuition to mastery. It creates a global learner background file across courses to adapt analogies to what you already know, and runs in two independent modes: step-by-step feedback or full-course generation, paired with default, single-concept-per-lesson, or story-driven teaching granularity. Bilingual content receives three-tier translations—literal, concept-preserving, and plain Chinese—plus full word-for-word translations of non-Chinese slide screenshots.",
+    "Everything is saved in a structured course folder inside a local learning-history directory using Obsidian wikilinks, LaTeX math, callouts, concept cards, and a dedicated media folder. Once lessons finish, it generates a mock final exam, answer sheet, detailed solutions, grading logs, and targeted follow-up drills until weak spots are cleared. Note that all generated templates, prompts, and course documents are in Simplified Chinese."
+  ],
+  "capabilities": [
+    "Reorders messy lecture slides and notes into a logical learning path with tracked prerequisites and difficulty levels.",
+    "Produces full self-contained lessons starting from everyday analogies before moving into formal definitions, formulas, and applications.",
+    "Delivers three-tier English-to-Chinese translations and complete word-for-word translations for non-Chinese slide screenshots and charts.",
+    "Supports single-concept-per-lesson and story-based teaching modes alongside step-by-step feedback or full-pack generation.",
+    "Tracks mastery across six levels, logging sticking points and updating a reusable cross-course learner profile.",
+    "Builds Obsidian-ready concept cards, wikilinks, LaTeX equations, and a final exam with iterative remedial practice sets."
+  ],
+  "useCases": [
+    "You have English university lecture slides, screenshots, and transcripts for an econometrics course and want a self-contained Chinese study pack in Obsidian.",
+    "You get lost jumping straight into dense textbook chapters and want each tough concept taught one at a time through an everyday story.",
+    "You finished reading course notes and want a realistic mock final exam that grades your answers and builds extra practice around only your mistakes.",
+    "You want an interactive study tutor that remembers what you learned in past courses and adjusts difficulty after every lesson based on your feedback."
+  ],
+  "howItWorks": [
+    "It confirms which source files are in scope, creates a timestamped course folder, and logs every slide deck, screenshot, OCR file, and note in a source inventory.",
+    "It asks a few quick questions to build your global learner profile, then reorganizes the syllabus from foundational concepts to advanced topics.",
+    "It writes Lesson 1 (or the full set if requested) with everyday examples, formal explanations, LaTeX formulas, bilingual terminology tables, media callouts, and practice questions.",
+    "After you fill in the feedback box, it updates your mastery level, error log, and learner profile to decide whether to reteach, add drills, or move to the next lesson.",
+    "Once all lessons are mastered, it generates a final exam, answer sheet, and detailed key, then creates numbered review sets for any missed topics."
+  ],
+  "requirements": [
+    "Obsidian (recommended for viewing wikilinks, callouts, embedded images, and LaTeX math formulas)",
+    "Chinese-language reading comfort (all generated templates, instructions, and study materials are in Simplified Chinese)"
+  ],
+  "examplePrompts": [
+    "Turn these English lecture slides and screenshots into a Chinese Obsidian study pack, starting with Lesson 1.",
+    "Generate the full set of study notes from these course materials using one core concept per lesson.",
+    "Teach this textbook chapter in story mode so each concept has a concrete story before the formal math.",
+    "Grade my final exam answer sheet and generate a targeted second practice set for the topics I missed."
+  ],
+  "tags": [
+    "obsidian",
+    "chinese",
+    "study-guide",
+    "bilingual"
+  ]
+}

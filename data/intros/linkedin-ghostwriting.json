@@ -1,0 +1,43 @@
+{
+  "tagline": "Turns raw founder stories and metrics into conversion-focused B2B LinkedIn posts with engineered hooks and mobile formatting.",
+  "overview": [
+    "Designed for B2B founders, executives, and ghostwriters, this workflow turns real business experiences, client wins, and hard-won lessons into LinkedIn posts aimed at generating direct messages and leads rather than empty impressions. Rather than guessing what sounds persuasive, it guides you from raw facts to a finished post built around concrete results and clear reader takeaways. It is focused specifically on LinkedIn posts, not email newsletters or long-form articles.",
+    "What sets it apart from asking an AI to write a post is its strict three-phase sequence. First, it runs a structured interview of 8 to 14 questions and refuses to draft until it has at least one quantified metric, a counter-intuitive insight, a two- or three-step method, and a specific call to action. Next, it proposes 3 to 5 opening hooks from six proven frameworks using an 80/20 rule that reveals the result while holding back the method, waiting for your selection before writing the body.",
+    "For the body, it enforces mobile-first formatting designed for phone readers: paragraphs limited to two visual lines, active voice, bullet lists, and Unicode bold text you can copy and paste directly into LinkedIn. It strips out rhetorical questions, filler adverbs, and cliché analogies, and finishes by recommending a natural-writing cleanup pass that preserves your opening hook."
+  ],
+  "capabilities": [
+    "Interviews you with 8 to 14 targeted questions to extract metrics, constraints, insights, and proof before drafting.",
+    "Validates four mandatory ingredients—a number, a contrarian insight, a short mechanism, and a call to action—before writing.",
+    "Generates 3 to 5 opening hooks across six tested frameworks and waits for you to pick one.",
+    "Structures post bodies with re-hooks, problem-to-solution logic, varied sentence lengths, and direct calls to action.",
+    "Formats drafts for mobile screens using two-line paragraphs, heavy line breaks, bullet points, and copy-pasteable Unicode bold text.",
+    "Flags passive voice, empty buzzwords, rhetorical questions, and excessive emojis so posts read cleanly in the feed."
+  ],
+  "useCases": [
+    "You are a founder with a specific client turnaround or cost-saving story and want a post that brings inbound DMs.",
+    "You ghostwrite for an executive who sends messy voice notes or bullet points and need a structured interview to pull out concrete numbers.",
+    "Your LinkedIn drafts keep getting skipped in the feed because the opening lines give away too little or sound generic.",
+    "You want ready-to-paste LinkedIn formatting with clean Unicode bold headers instead of raw Markdown asterisks."
+  ],
+  "howItWorks": [
+    "Asks 8 to 14 interview questions about your audience, business goal, before-and-after metrics, three-step method, and contrarian insight.",
+    "Checks that all four required elements—quantified result, insight, mechanism, and call to action—are present before drafting.",
+    "Presents 3 to 5 standalone opening hook options drawn from its reference frameworks and pauses for you to choose one.",
+    "Writes the mobile-formatted post body using short two-line paragraphs, active voice, and Unicode bold emphasis.",
+    "Recommends a final humanizing review to clean up stiff AI phrasing while leaving the engineered opening hook untouched."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Turn this case study about cutting our onboarding time from 14 days to 2 days into a LinkedIn post for SaaS founders.",
+    "Ghostwrite a LinkedIn post for our CEO about why we stopped offering free trials and how demo bookings changed.",
+    "Interview me to get the right details and draft a B2B LinkedIn post around my latest product launch metrics.",
+    "Give me five hook options first, then write a mobile-friendly LinkedIn post from these rough notes."
+  ],
+  "tags": [
+    "linkedin",
+    "ghostwriting",
+    "b2b-marketing",
+    "copywriting",
+    "social-media"
+  ]
+}

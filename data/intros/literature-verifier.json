@@ -1,0 +1,44 @@
+{
+  "tagline": "Audits English and Chinese references via CrossRef, CNKI, and web records to verify DOIs, metadata, and AI-fabricated citations.",
+  "overview": [
+    "Literature Verifier helps researchers, students, and editors verify whether cited papers, books, news articles, dissertations, policy documents, and web links actually exist. Built with full bilingual support for both English and Chinese references, it cross-checks titles, authors, journals, publication years, DOIs, and ISBNs to catch accidental citation errors and AI-generated hallucinations.",
+    "Instead of guessing from memory, it routes each citation to dedicated Python scripts and live lookups based on identifier type: DOIs and English titles go through CrossRef and DOI.org; URLs are checked for reachability and embedded metadata tags; books are checked via OpenLibrary, WorldCat, Douban Books, and the National Library of China. For Chinese journal articles—which often lack DOIs—it prioritizes direct CNKI searching via Chrome DevTools browser automation when available, falling back to multi-step web searches across CNKI, Wanfang, CQVIP, and Baidu Scholar.",
+    "When mismatches appear, it consults built-in catalogs of common English and Chinese AI hallucination patterns, verifies Peking University Core, CSSCI, and CSCD journal claims, and checks whether a cited source actually supports a specific quote. It supports batch audits across full bibliographies and assigns explicit verdicts—from Confirmed to Metadata Error or Confirmed Fabricated—never leaving Chinese references marked as unverified."
+  ],
+  "capabilities": [
+    "Verifies English DOIs, paper titles, and metadata against CrossRef and DOI.org using bundled Python scripts.",
+    "Searches Chinese journal articles directly on CNKI via Chrome browser automation or multi-source web searches across Wanfang and Baidu Scholar.",
+    "Validates live URLs, extracts embedded citation metadata, and suggests Wayback Machine links when pages are offline.",
+    "Audits full reference lists in batches and summarizes DOI, title, author, year, and confidence ratings in a table.",
+    "Checks core Chinese journal claims (Peking University Core, CSSCI, CSCD) and verifies specific content claims against retrieved sources."
+  ],
+  "useCases": [
+    "You used an AI assistant to draft a literature review and want to audit 30 English and Chinese citations before submission.",
+    "You have a bibliography with missing DOIs or suspicious journal names and need a clear table showing which entries are real or flawed.",
+    "You need to confirm whether a Chinese paper cited in a thesis actually exists in CNKI and belongs to a CSSCI core journal."
+  ],
+  "howItWorks": [
+    "The agent detects whether each citation is in English, Chinese, or mixed, and extracts its title, authors, year, venue, DOI, URL, or ISBN.",
+    "For English sources and links, it runs bundled Python scripts against CrossRef, DOI.org, and target web pages, or searches OpenLibrary and WorldCat for ISBNs.",
+    "For Chinese publications, it opens CNKI advanced search through Chrome browser tools when available (or runs mandatory multi-source web searches across CNKI, Wanfang, and Baidu Scholar).",
+    "It compares claimed metadata against retrieved records, checks hallucination patterns if mismatches appear, and reports a structured verdict for every citation."
+  ],
+  "requirements": [
+    "Python 3 installed locally to run the bundled CrossRef, DOI, URL, and Chinese search scripts.",
+    "Internet access to reach CrossRef, DOI.org, OpenLibrary, CNKI, Wanfang, and web search tools.",
+    "Optional: Chrome DevTools MCP browser tools for direct CNKI searching (falls back to web search if unavailable; CNKI slider verification may require manual completion)."
+  ],
+  "examplePrompts": [
+    "Verify this list of 15 English and Chinese citations and flag any fabricated DOIs or mismatched journal years.",
+    "Check whether this Chinese paper exists on CNKI and confirm if the journal is listed in CSSCI.",
+    "Audit these five references and check whether Smith (2022) actually states the statistic quoted in my draft.",
+    "Check if these cited article URLs are still live and extract their real titles and authors."
+  ],
+  "tags": [
+    "citations",
+    "fact-checking",
+    "academic",
+    "cnki",
+    "bibliography"
+  ]
+}

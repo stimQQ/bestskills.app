@@ -1,0 +1,45 @@
+{
+  "tagline": "Analyzes, audits, and drafts Polish B2B, IP, and IT contracts using law-firm clause banks and strict verification gates.",
+  "overview": [
+    "Drafting or reviewing commercial contracts under Polish law—especially for software development, SaaS, IT body leasing, NDAs, and copyright transfers—requires precise statutory terminology that generic AI prompts often invent or mistranslate. Built by the Polish law firm KTZR and operating entirely in Polish, this assistant supports both practicing lawyers and non-lawyers reviewing agreements.",
+    "Rather than generating contracts in a single pass, it loads a curated library of 24 clause categories, 17 legal doctrine notes, mandatory-law checks, and 10 step-by-step workflows covering quick triage, deep risk audits, devil's-advocate opposing-party reviews, and cross-reference checks for long documents. It adapts its tone automatically: lawyers receive operational tools, while non-lawyers receive clear warnings and draft-only labels.",
+    "Strict confirmation gates pause before any final document is issued so you can verify party registration details and Polish statutory citations, using an optional MCP legal-lookup server when connected. The tool is scoped strictly to Polish B2B, IP, and IT agreements—excluding tax, family, criminal, and court litigation—and never replaces advice from a licensed Polish attorney."
+  ],
+  "capabilities": [
+    "Performs 5-to-10-minute green/yellow/red contract triage or full 5-stage contract analysis in Polish",
+    "Audits risks with severity ratings across liability caps, IP transfers, penalties, and GDPR data processing",
+    "Drafts Polish B2B, IT body leasing, NDA, SaaS, and terms-of-service agreements from 24 clause banks",
+    "Checks internal paragraph and definition cross-references in long contracts via a two-pass workflow",
+    "Automatically switches between lawyer mode and layperson mode with draft-only safeguards",
+    "Verifies exact Polish statute wording when connected to the optional legal-cite MCP server"
+  ],
+  "useCases": [
+    "You are a Polish legal counsel reviewing a client's IT body-leasing or SaaS agreement and need a structured risk audit.",
+    "You are a freelancer or startup founder handed a Polish NDA or software contract and want plain warnings about hidden risks before consulting a lawyer.",
+    "You need to draft terms of service for a Polish SaaS platform with GDPR Article 28 data-processing provisions.",
+    "You edited a 20-page Polish agreement and need to verify that every section number and definition reference still lines up."
+  ],
+  "howItWorks": [
+    "Detects whether you are a legal professional or a layperson and loads any local law-firm profile alongside core drafting rules.",
+    "Selects the matching workflow—such as quick triage, risk audit, opposing-party review, or contract generator—and asks clarifying questions if needed.",
+    "Applies Polish clause templates, mandatory-law checks, and contract math (calculating penalty exposure and caps) stage by stage, pausing for your feedback.",
+    "Cross-checks cited articles via the optional legal-cite MCP tool (or marks unverified citations) and halts at a final confirmation gate before producing output."
+  ],
+  "requirements": [
+    "Optional legal-cite-pl MCP server (installed via uvx from GitHub) to verify exact Polish statute wording from Sejm ELI and EUR-Lex",
+    "Optional Google NotebookLM recommended by the workflow for checking cross-references in contracts over 30 pages"
+  ],
+  "examplePrompts": [
+    "Do a quick green/yellow/red triage of this Polish NDA and highlight any high-risk clauses.",
+    "Audit this Polish IT body-leasing contract for IP transfer gaps, liability caps, and contractual penalties.",
+    "Draft a Polish SaaS terms-of-service agreement with GDPR data-processing clauses, pausing at each step for my input.",
+    "Check all internal section and paragraph cross-references in this long Polish software contract."
+  ],
+  "tags": [
+    "legal",
+    "contracts",
+    "polish",
+    "it-law",
+    "gdpr"
+  ]
+}

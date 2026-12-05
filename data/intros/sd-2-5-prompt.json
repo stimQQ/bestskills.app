@@ -1,0 +1,45 @@
+{
+  "tagline": "Builds structured five-part Seedance 2.5 video prompts with second-by-second timelines, camera paths, sound cues, and consistency rules.",
+  "overview": [
+    "Sd 2 5 Prompt helps video creators, ad producers, and AI filmmakers turn rough ideas, reference images, or sample clips into structured prompts formatted for Seedance 2.5 (SD 2.5). Written in Chinese around five mandatory sections—Subject, Style, Timeline, BGM, and Constraints—it replaces vague adjectives like exciting or epic with concrete physical actions, camera movements, and continuous start-to-end states.",
+    "The workflow supports multiple creation modes including from-scratch 15-second or 30-second scripts, multimodal image and audio references using asset tags, reverse-engineering an existing clip along real cut points, single-take continuous camera choreography, video extensions, and targeted smart edits. For action, combat, or liquid shots, it maps motion explicitly from origin and path to final landing point, then runs a bundled Python validation script to catch timing gaps, overlapping timestamps, brand leaks, or missing sections.",
+    "By default it delivers one copy-ready Chinese prompt block inside a plain text snippet rather than outputting lengthy commentary or submitting generation jobs automatically, though it will execute generation when you explicitly ask to operate a platform. Every prompt is checked to ensure the main subject appears within the first two seconds, character and product details remain consistent across cuts, and the ending lands on a clear final frame."
+  ],
+  "capabilities": [
+    "Formats prompts into five Chinese sections covering Subject, Style, Timeline, BGM, and 3 to 8 targeted Constraints.",
+    "Divides 15-second and 30-second videos into non-overlapping timeline segments where each ending state flows into the next shot.",
+    "Assigns explicit roles to uploaded reference images, clips, and audio tracks using @asset labels without conflicting instructions.",
+    "Handles reverse-prompting from sample videos, continuous single-take camera routes, video extensions, and targeted edits.",
+    "Pairs background music tempo, key sound effects, and spoken dialogue timing directly to visual beats.",
+    "Validates timeline coverage, duration bounds, and brand-safety rules with a bundled Python checker script."
+  ],
+  "useCases": [
+    "You have product photos and want a 15-second commercial prompt that keeps packaging geometry consistent across four camera shots.",
+    "You watched a reference action clip and need a reverse-engineered SD 2.5 prompt matching its exact cuts and camera motion.",
+    "You want to extend the final frame of an existing 15-second video smoothly while locking character appearance and lighting.",
+    "You drafted a video prompt that causes character morphing or pacing glitches and want to audit and fix timeline contradictions."
+  ],
+  "howItWorks": [
+    "Loads the bundled five-part formula and mode rules tailored to your task, such as from-scratch generation, multimodal references, or video extension.",
+    "Defines locked subjects and asset roles, merges duration, aspect ratio, lighting, and tone into Style, and builds a continuous 0-to-end Timeline.",
+    "Adds BGM genre, BPM, sound effects, dialogue cues, and 3 to 8 task-specific consistency constraints.",
+    "Runs the Python check_prompt.py script to verify timing continuity and unbranded flags, then outputs one clean text block."
+  ],
+  "requirements": [
+    "Python 3 to run the bundled prompt validation script (check_prompt.py), using only standard library modules.",
+    "Access to Seedance 2.5 (SD 2.5) if you plan to paste and run the generated prompts on the video platform."
+  ],
+  "examplePrompts": [
+    "Create a 15-second SD 2.5 product commercial prompt using @image1 for a matte ceramic coffee dripper with warm morning sunlight.",
+    "Reverse-engineer this 15-second martial arts clip into a five-part SD 2.5 prompt preserving every cut and camera move.",
+    "Write a single-take continuous camera prompt in SD 2.5 format following a runner through a rainy neon alley for 30 seconds.",
+    "Audit and repair this draft SD 2.5 prompt so the timestamps cover 0 to 15 seconds cleanly with no brand names."
+  ],
+  "tags": [
+    "video prompts",
+    "seedance",
+    "storyboard",
+    "chinese",
+    "ai video"
+  ]
+}

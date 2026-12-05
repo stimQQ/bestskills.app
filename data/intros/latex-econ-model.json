@@ -1,0 +1,42 @@
+{
+  "tagline": "Writes and typesets economic models in clean, publication-ready LaTeX using standard notation, proofs, and equation layouts.",
+  "overview": [
+    "Built for academic economists, theory students, and lecturers drafting theory sections or problem sets, this skill turns economic setups into clean, publication-ready LaTeX code. Whether you are formalizing a two-period consumer problem, a firm's dynamic Bellman equation, or a game-theoretic equilibrium, it ensures your math compiles cleanly and reads like a journal paper.",
+    "The skill enforces standard economics notation—such as capital and lowercase utility functions, price and quantity symbols, time subscripts, and Greek parameters—while structuring every model into five clear parts: environment, preferences or technology, constraints, equilibrium concept, and solution. Its LaTeX templates load essential math and theorem packages like amsmath, amssymb, amsthm, mathtools, bm, and dsfont, define handy macros for expectations, real numbers, and partial derivatives, and follow strict formatting rules such as aligned multiline equations, boxed key results, auto-sized brackets, and labeled equation references.",
+    "You receive complete LaTeX source code with theorem and proof environments, custom command shortcuts, and first-order conditions ready to paste into Overleaf or your manuscript. Because it outputs raw LaTeX markup rather than compiling PDFs directly, you will still need a LaTeX editor or compiler to render and inspect the finished pages."
+  ],
+  "capabilities": [
+    "Structures economic models into environment, preferences or technology, constraints, equilibrium conditions, and formal solutions.",
+    "Applies standard economics notation for utility, production, prices, time subscripts, and Greek parameters.",
+    "Includes ready-to-use theorem, proposition, lemma, and proof environments along with expectation and derivative macros.",
+    "Formats multiline derivations with align environments, labeled cross-references, boxed results, and properly sized brackets.",
+    "Covers static optimization, dynamic programming Bellman equations, general equilibrium, and game theory setups."
+  ],
+  "useCases": [
+    "You sketched a two-period household savings model on paper and need clean LaTeX with the Lagrangian, Euler equation, and proposition proof.",
+    "You are preparing graduate macro lecture notes and want properly typeset Bellman equations and capital-accumulation constraints.",
+    "Your coauthor's draft uses inconsistent symbols and messy display math, and you want it standardized with macros and labeled equations.",
+    "You are writing the theory section of an academic paper and need a complete LaTeX preamble with economics shortcuts."
+  ],
+  "howItWorks": [
+    "The agent asks four clarifying questions: model type, participating agents, applicable constraints, and whether you need full proofs or just the setup.",
+    "It organizes the math into five standard sections from environment and preferences through equilibrium and closed-form solutions.",
+    "It writes the LaTeX document using standard economics symbols, amsmath and amsthm environments, custom helper commands, and aligned equations.",
+    "It checks for common typesetting slips—like raw asterisks for multiplication or unaligned equals signs—before returning the source code."
+  ],
+  "requirements": [
+    "A LaTeX compiler or editor (such as Overleaf, TeX Live, or MacTeX) to render the generated code into a PDF"
+  ],
+  "examplePrompts": [
+    "Write a two-period consumer utility maximization model in LaTeX with budget constraints, Lagrangian, and Euler equation proof.",
+    "Typeset a firm's infinite-horizon dynamic capital accumulation problem and Bellman equation in clean publication LaTeX.",
+    "Give me a reusable LaTeX preamble with custom macros for expectations, probabilities, indicator functions, and partial derivatives.",
+    "Convert these handwritten game-theory equilibrium conditions into aligned, labeled LaTeX equations."
+  ],
+  "tags": [
+    "latex",
+    "economics",
+    "math-typesetting",
+    "theory"
+  ]
+}

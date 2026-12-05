@@ -1,0 +1,44 @@
+{
+  "tagline": "Turns interviews, podcasts, and long Chinese articles into horizontal HTML note slides that follow the original flow.",
+  "overview": [
+    "Designed for readers, podcasters, and content curators working with Chinese interviews, podcasts, WeChat official account articles, course transcripts, or project retrospectives. Instead of writing an outside summary, it turns long source material into a single-file HTML slide deck that reads like detailed field notes taken directly from the original conversation or text.",
+    "The workflow forces a strict faithfulness pass before any layout is built. The agent reads the full source, logs genuine turning points and interview questions, maps every slide back to a specific quote, number, example, or concept, and checks the plan and finished HTML with built-in Python scripts across varied container widths and comfortable whitespace.",
+    "You get one self-contained HTML file you can open in any browser and flip through horizontally, keeping your place on refresh and avoiding decorative clutter, dashes, or unnecessary quotation marks. When given a WeChat article link, it verifies that full text was retrieved rather than a verification page, and falls back to pasted text or local files if needed."
+  ],
+  "capabilities": [
+    "Preserves the original sequence of interviews, podcasts, and long articles instead of reordering into a generic overview.",
+    "Anchors every slide to a specific source question, judgment, example, number, or original term.",
+    "Adapts color palettes and five container widths to match technical, biographical, or cultural material.",
+    "Validates WeChat official account links to ensure real article content was captured before building slides.",
+    "Runs Python checks on source indexes, slide plans, and the finished HTML before delivery.",
+    "Exports a single offline HTML deck that saves your current slide position on refresh."
+  ],
+  "useCases": [
+    "You recorded a two-hour founder podcast in Chinese and want slide-by-slide notes tracking every follow-up question and key claim.",
+    "You found a long WeChat official account essay and need a clean horizontal deck you can present at a team reading group.",
+    "You have a course transcript or project retrospective and want the key turning points and figures organized without commentary.",
+    "You want a readable deck to share locally with colleagues without setting up a web server or presentation software."
+  ],
+  "howItWorks": [
+    "The agent reads your transcript, article, local Markdown or HTML file, or WeChat link and checks that the full text is accessible.",
+    "It compiles an index of key turning points, genuine interview questions, recurring terms, numbers, and notable quotes.",
+    "It drafts a slide-by-slide plan following the source order, assigns varied layouts and container widths, and selects a fitting color palette.",
+    "It builds a single self-contained HTML deck from its template and checks every slide against visual comfort and punctuation rules.",
+    "It runs local Python validation scripts on the plan and HTML file before handing you the finished deck."
+  ],
+  "requirements": [
+    "Python 3 to run the included source-indexing, plan-checking, and HTML validation scripts (standard library only)"
+  ],
+  "examplePrompts": [
+    "Turn this Chinese podcast transcript into horizontal HTML note slides while keeping the original conversation order.",
+    "Convert this long WeChat article into a clean single-file note deck with source labels on every page.",
+    "Make a 25-slide HTML deck from my course notes that preserves all exact numbers and examples without adding commentary."
+  ],
+  "tags": [
+    "slides",
+    "html",
+    "notes",
+    "wechat",
+    "chinese"
+  ]
+}

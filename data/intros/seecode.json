@@ -1,0 +1,44 @@
+{
+  "tagline": "Generates interactive, animated HTML diagrams across 45 visual types and exports them to SVG, PNG, GIF, or MP4.",
+  "overview": [
+    "An editorial diagramming tool for developers, product managers, writers, and planners who want clean visual explanations of software systems, data flows, physical objects, or everyday plans like trips and budgets. It supports 45 diagram types—including architecture, sequence, database schema, Gantt, Sankey, treemap, Wardley, 3D isometric, and floor plans—and works for both technical systems and personal planning.",
+    "Rather than having the AI hand-code fragile SVG or HTML, the agent writes a compact JSON specification while a bundled Node.js script handles all layout geometry, typography, color styling, animation, and validation. It enforces strict clarity budgets of at most nine nodes and twelve edges per diagram, highlights one primary path, and can import existing Mermaid, PlantUML, Graphviz, D2, draw.io, Excalidraw, OpenAPI, SQL, or CSV files.",
+    "It can also scan a real code repository to attach file-and-line evidence to diagram nodes, or extract a color palette from a website or project folder. Every diagram is delivered as a standalone interactive HTML file with reveal or trace motion, and can be exported into vector SVG, PNG, JPEG, animated GIF, or MP4 video."
+  ],
+  "capabilities": [
+    "Creates standalone animated HTML diagrams across 45 technical, chart, hierarchy, and 3D isometric types.",
+    "Imports Mermaid, Graphviz, PlantUML, D2, draw.io, Excalidraw, OpenAPI, SQL, or CSV into clean specs.",
+    "Scans local codebases to map modules and attach real file-and-line evidence to nodes.",
+    "Extracts and saves brand color palettes from any website URL or theme directory.",
+    "Exports finished diagrams tailored for PDF, docs, READMEs, slides, Google Docs, social posts, or video.",
+    "Validates layout geometry automatically and iterates with small targeted patches rather than full rewrites."
+  ],
+  "useCases": [
+    "You want an interactive, animated architecture or API sequence diagram to embed as a standalone HTML artifact or export for slides.",
+    "You have a messy Mermaid, draw.io, or SQL schema file and want to redraw it into a cleaner, focused visual.",
+    "You need to document an unfamiliar codebase by scanning its modules and linking diagram boxes to exact source files and line numbers.",
+    "You are organizing a trip, move, or household budget and want a clear timeline, flowchart, or Sankey breakdown."
+  ],
+  "howItWorks": [
+    "The agent checks project settings via the bundled Node.js CLI and optionally extracts a brand color palette from your URL or folder.",
+    "If you provide existing code, diagrams, or CSV data, it runs the CLI scan or import command to gather structure and evidence.",
+    "It writes a compact JSON specification selecting one of the 45 diagram types, concise labels, focal paths, and an animation mode.",
+    "It runs the CLI renderer in a loop—applying small patches up to three times if geometry or layout warnings appear.",
+    "It delivers the standalone interactive HTML file or exports it as SVG, PNG, JPEG, GIF, or MP4 for your target destination."
+  ],
+  "requirements": [
+    "Node.js to run the bundled seecode.mjs CLI script",
+    "Optional media/browser export dependencies checked by the CLI's built-in doctor command when exporting to PNG, SVG, GIF, or MP4"
+  ],
+  "examplePrompts": [
+    "Scan my src folder and create an interactive architecture diagram showing how requests flow to the database.",
+    "Convert this Mermaid sequence diagram into a clean animated HTML diagram and export an SVG for our README.",
+    "Draw a Sankey diagram from this monthly-budget.csv file showing where our expenses go."
+  ],
+  "tags": [
+    "diagrams",
+    "visualization",
+    "html",
+    "svg"
+  ]
+}

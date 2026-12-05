@@ -1,0 +1,44 @@
+{
+  "tagline": "Extracts 50 practical idioms, slang, and phrases from any TV episode into Anki flashcards and Markdown study notes.",
+  "overview": [
+    "Built primarily for Chinese-speaking learners studying English through American and British TV shows—though the native explanation language can be switched to any language—this skill prepares vocabulary sheets before you press play. You give it a series title and an episode code, and it handles transcript lookup and card formatting for that single episode.",
+    "Instead of guessing random words or generating artificial textbook sentences, it fetches the actual episode script from public subtitle archives such as Springfield Springfield or subslikescript. It prioritizes phrasal verbs, idioms, everyday slang, and intermediate-to-advanced expressions, pairing each item with IPA pronunciation, a translation in your native language, and the exact dialogue line from the show.",
+    "Each run produces two ready-to-use study files: an Anki CSV file pre-configured with import headers so the deck, card type, and front/back columns map automatically, and a dated Markdown vocabulary table saved to your chosen folder or note vault. It is designed strictly for TV episodes, not YouTube videos or general translation."
+  ],
+  "capabilities": [
+    "Remember your preferred notes folder (such as an Obsidian or Logseq vault) and native language",
+    "Locate public English TV episode transcripts across Springfield Springfield, subslikescript, or web search",
+    "Select 50 prioritized phrasal verbs, idioms, slang terms, and B2-C1 vocabulary items",
+    "Pair every entry with IPA pronunciation, native-language meaning, and an exact quote from the episode",
+    "Export an Anki-ready CSV file with automatic deck and Front/Back import headers",
+    "Save a clean Markdown study sheet with a vocabulary table and review instructions"
+  ],
+  "useCases": [
+    "You want to spend 10 minutes previewing tricky idioms and slang before watching tonight's episode of Breaking Bad or Severance.",
+    "You study English with Anki flashcards and want dialogue-backed cards ready to import without manual column mapping.",
+    "You keep language notes inside Obsidian or Logseq and want dated Markdown vocabulary tables organized by TV show."
+  ],
+  "howItWorks": [
+    "Asks once for your preferred notes directory and native explanation language, saving those defaults in a local config file.",
+    "Parses the English show name and season/episode number, then searches public script archives (or asks you to paste the text if an episode is unavailable).",
+    "Extracts 50 useful phrases in priority order using real lines from the transcript without reproducing the full copyrighted script.",
+    "Writes an Anki CSV file to your Downloads folder and saves a matching Markdown vocabulary table in your configured notes directory."
+  ],
+  "requirements": [
+    "Internet access (via curl or web search) to fetch public episode transcripts from subtitle websites",
+    "Anki desktop or mobile app if you want to import the generated CSV flashcard deck"
+  ],
+  "examplePrompts": [
+    "Extract series vocabulary for Breaking Bad S02E03.",
+    "Learn English from Severance S01E01 and make an Anki deck.",
+    "Create a 50-word TV vocabulary study sheet for The Pitt S01E04.",
+    "Pull idioms and phrasal verbs from Grey's Anatomy S02E03 for my Obsidian notes."
+  ],
+  "tags": [
+    "english-learning",
+    "anki",
+    "vocabulary",
+    "tv-series",
+    "flashcards"
+  ]
+}

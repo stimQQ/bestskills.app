@@ -1,0 +1,44 @@
+{
+  "tagline": "Generates and edits raster images, transparent assets, and game sprites using OpenAI's gpt-image-2 model.",
+  "overview": [
+    "GPT Image is built for developers, designers, and indie creators who want their AI agent to create or edit raster images directly inside a project workspace. It wraps OpenAI's gpt-image-2 Images API inside a bundled Python helper script so you can produce landscape hero graphics, transparent UI assets, game sprites, and reference-guided edits from a chat prompt.",
+    "Rather than writing one-off API snippets from scratch, the skill standardizes command flags for aspect ratios (1:1, 16:9, 9:16, 3:2, 2:3, or custom sizes), quality tiers, opaque or transparent backgrounds, output formats (png, jpeg, webp), and multiple reference images. It also enforces a prompt and inspection discipline: explicitly prohibiting unwanted text, captions, logos, or watermarks on feature images, and checking every generated file at full size for malformed objects, crop issues, or stray lettering before delivering it.",
+    "The helper script automatically creates missing output directories and saves finished files directly to disk without popping open image viewers in your workspace. If an image shows a concrete flaw or mismatches a reference image, the agent revises the prompt to address that defect rather than blindly retrying the exact same request."
+  ],
+  "capabilities": [
+    "Generates raster images in PNG, JPEG, or WebP via OpenAI's gpt-image-2 model.",
+    "Supports 1:1, 16:9, 9:16, 3:2, 2:3, auto, and explicit custom aspect ratios.",
+    "Creates transparent-background PNG or WebP assets and centered game sprites via a dedicated sprite flag.",
+    "Conditions new generations or edits on one or more local reference images.",
+    "Inspects generated files at full resolution for crop safety, stray text, and defects before delivery."
+  ],
+  "useCases": [
+    "You are building a product landing page and need a 3:2 hero illustration in WebP format with no accidental text or logos.",
+    "You are developing a 2D game and want a centered, transparent-background PNG sprite matching an existing art style reference.",
+    "You need consistent social or blog cover images generated directly into your project's assets directory.",
+    "You have two reference product photos and want to generate an edited scene combining elements from both."
+  ],
+  "howItWorks": [
+    "You describe the image subject, style, dimensions, format, and any local reference image paths you want matched.",
+    "The agent drafts a detailed prompt specifying composition, lighting, materials, and explicit exclusions such as no text or watermarks.",
+    "It runs the bundled Python generation script via uv or Python 3 using your OpenAI API key and saves the output file.",
+    "It inspects the finished image at full size against your brief and adjusts the prompt to regenerate only if concrete defects appear."
+  ],
+  "requirements": [
+    "Python 3 with either uv or the openai Python package installed",
+    "An OpenAI API key set in the GPT_API_KEY or OPENAI_API_KEY environment variable"
+  ],
+  "examplePrompts": [
+    "Generate a 16:9 high-quality WebP hero illustration of a minimalist workspace with no text or watermarks.",
+    "Create a centered transparent PNG game sprite of a mossy stone lantern using style-ref.png as a reference.",
+    "Make a 1:1 opaque JPEG feature image of ceramic coffee mugs on warm oak wood and save it to assets/coffee.jpg.",
+    "Edit mockup.png using palette-ref.png as a second reference to give it softer morning lighting."
+  ],
+  "tags": [
+    "image-generation",
+    "openai",
+    "sprites",
+    "transparent-png",
+    "assets"
+  ]
+}

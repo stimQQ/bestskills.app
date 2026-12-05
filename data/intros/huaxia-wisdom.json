@@ -1,0 +1,41 @@
+{
+  "tagline": "Analyze life, career, and relationship dilemmas using 34 classical Chinese wisdom frameworks and multi-school philosopher debates.",
+  "overview": [
+    "This Chinese-language decision and personal growth skill applies 34 analytical frameworks drawn from classical Chinese philosophy, including Confucianism, Daoism, Legalism, Mohism, Military Strategy, the School of Diplomacy, Zen Buddhism, and Traditional Chinese Medicine. It is built for Chinese-speaking users navigating tough career choices, workplace dynamics, burnout, persuasion, or emotional stagnation.",
+    "Rather than giving generic AI advice, the skill matches your stated dilemma—such as indecision, perfectionism, over-controlling a team, or knowing what to do without acting—to specific thinking tools like risk-first matrices, structural decomposition, or interest-alignment maps. You can also call a specific framework by name, combine multiple modules in diagnostic-to-execution order, or summon three to four distinct schools for a structured debate.",
+    "Each response uses a grounded, half-classical, half-modern sage persona that pairs concrete reasoning based on your exact details with up to three practical steps, a fitting historical quote, and a short four-line takeaway verse. Because all triggers, framework names, and stylistic cues are written for Chinese phrasing, it works best in Chinese."
+  ],
+  "capabilities": [
+    "Matches user frustration, indecision, or burnout automatically to 34 classical Chinese frameworks",
+    "Combines multiple frameworks across decision, efficiency, growth, relationship, money, and life modules",
+    "Runs multi-school philosopher debates comparing agreements, clashes, and unified next steps",
+    "Adapts persona tone to each thinker, from Sunzi's directness to Zhuangzi's lightness",
+    "Limits recommendations to three concrete, situation-specific actions per analysis"
+  ],
+  "useCases": [
+    "You are torn between staying at a stable job and taking a risky higher-paying offer and want a structured risk-and-timing review.",
+    "You need to persuade a skeptical boss or client and want a strategy built around their incentives rather than brute-force arguments.",
+    "You feel stuck in a career or startup slump and want multiple philosophical schools to debate what you should change or accept.",
+    "You keep putting off an important project despite knowing the steps and want a clear calibration from thought to action."
+  ],
+  "howItWorks": [
+    "Reads your situation to detect emotional or strategic cues and selects the matching framework, or loads the specific framework you requested.",
+    "Pulls detailed step-by-step instructions from the corresponding category reference file covering decision, efficiency, growth, relationship, money, or life.",
+    "Applies a preset or custom multi-module sequence—or convenes three to four contrasting philosophical schools for a debate—when your problem spans several dimensions.",
+    "Presents a structured diagnosis, key insights, up to three practical actions, a downside reminder, and a fitting classical quote in a sage tone."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "I have a higher-paying job offer from a smaller company and cannot decide whether to leave my stable role.",
+    "Hold a multi-school philosopher debate on whether I should start a side business this year or wait.",
+    "Use the Pao Ding Jie Niu framework to break down this messy cross-team project so I know where to start.",
+    "I am exhausted from working overtime every day and feel stuck—help me sort out my priorities."
+  ],
+  "tags": [
+    "decision-making",
+    "chinese-philosophy",
+    "personal-growth",
+    "career-advice",
+    "strategy"
+  ]
+}

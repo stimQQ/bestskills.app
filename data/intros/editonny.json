@@ -1,0 +1,42 @@
+{
+  "tagline": "Edits local talking-head videos, Reels, ads, and lessons conversationally with pause cleanup, captions, motion scenes, and automated checks.",
+  "overview": [
+    "Editonny is a local video editing assistant for creators, educators, and marketers making talking-head lessons, Reels, ads, or multi-take videos directly on their computer. It cleans up dead pauses, breaths, and repeated takes, syncs word-level captions, combines multiple clips, and optionally inserts code-animated visual scenes without uploading your footage to external AI video editors.",
+    "Every edit starts with a strict inspect-and-confirm gate: it probes your files, checks up to 30 seconds of speech to identify the spoken language, and presents a plain-language settings card covering cleanup, captions, audio loudness, aspect ratio, visuals, and delivery path. Nothing is cut or rendered until you reply to approve, and music, sound effects, color filters, and HDR-to-SDR conversions stay strictly off unless you ask for them.",
+    "During editing, it measures cuts against actual audio waveforms and renders an 8-to-15-second preview sample before producing the final MP4 and keeping editable project files beside it. Because it runs local transcription, browser scene rendering, and OCR caption checks, initial installation downloads models and dependencies locally, and no LLM API key is needed."
+  ],
+  "capabilities": [
+    "Inspects local clips and presents a clear 10-part settings card for approval before touching any footage.",
+    "Removes long pauses, audible breaths, false starts, and duplicate takes based on measured speech waveforms.",
+    "Generates local transcripts and adds readable word-by-word captions positioned clear of faces, with optional SRT or VTT subtitles.",
+    "Normalizes voice loudness to social-media levels while keeping music, sound effects, and color filters strictly opt-in.",
+    "Inserts customizable visual scenes from a bundled catalog or local code animation to illustrate lists, steps, or numbers.",
+    "Verifies an 8-to-15-second sample and runs automated quality checks on playback, framing, sync, and captions before export."
+  ],
+  "useCases": [
+    "You recorded two raw takes of a vertical lesson and want them stitched together with mistakes removed and crisp three-word captions added.",
+    "You have a horizontal sales video and need a tightened cut with animated step callouts while keeping your original colors and tone untouched.",
+    "You want to adapt the pacing and caption layout of a reference video for your own talking-head Reel.",
+    "You already have an Editonny project folder and want a quick revision—such as larger captions or trimming the intro—without re-doing approved cuts."
+  ],
+  "howItWorks": [
+    "On each run, the agent runs local diagnostic checks, probes your selected video files, and samples brief audio clips to detect the spoken language.",
+    "It displays a formatted settings card summarizing every proposed choice and waits for your explicit approval or changes.",
+    "Once approved, it creates a project workspace, transcribes speech locally using MLX Whisper on Apple Silicon or Faster Whisper elsewhere, cuts pauses, and builds any requested scenes.",
+    "It reviews an 8-to-15-second sample, runs automated quality checks including local OCR caption verification, and exports the final MP4 alongside reusable project files."
+  ],
+  "requirements": [
+    "Python 3.10 to 3.13 with uv (and Python 3.9+ for the launcher script).",
+    "Node.js 22.13+ or 24+ with npx for the pinned HyperFrames scene renderer.",
+    "FFmpeg and ffprobe installed on your system.",
+    "A local OCR reader for caption verification: Apple Vision with Swift on macOS, or Tesseract with language data on other operating systems.",
+    "Initial internet access and disk space during setup to download the local transcription model, pinned browser renderer, and bundled media (no LLM API key needed)."
+  ],
+  "examplePrompts": [
+    "Combine take-1.mov and take-2.mov into a vertical 9:16 lesson with pauses removed and word-for-word captions.",
+    "Install and verify all local dependencies for editonny on my Mac.",
+    "Add visual step callouts to this product demo video without changing the original lighting or adding background music.",
+    "Update my latest editonny project to make the captions bigger and keep the pause at 0:42."
+  ],
+  "tags": ["video editing", "captions", "reels", "local ai", "ffmpeg"]
+}

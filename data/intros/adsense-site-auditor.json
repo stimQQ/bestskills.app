@@ -1,0 +1,44 @@
+{
+  "tagline": "Audits websites against every official Google AdSense eligibility and compliance rule with severity-ranked fixes.",
+  "overview": [
+    "Adsense Site Auditor is a thorough compliance and readiness checker for publishers, bloggers, indie toolmakers, and site owners preparing to apply for Google AdSense or recover from a \"site not ready\" rejection. It evaluates live websites, local code repositories, or both directly against official Google AdSense and Google Publisher policy documentation.",
+    "Instead of glancing at a homepage and offering vague advice, the skill enforces an exhaustive item-by-item check against its full requirements reference. Every single requirement ID must receive a concrete status—Pass, Fail, Unknown, or N/A with an explanation—backed by specific findings such as blocked AdSense crawlers, thin scraped content, missing privacy disclosures, or excessive ad blocks.",
+    "At the end of the review, you receive a clear readiness verdict (Ready, Not ready, or Ready after fixes), findings ordered from Blocker down to Medium, and a complete checklist table verified for missing items. It refreshes live Google docs when online to catch policy updates, while honestly noting that passing an audit cannot guarantee Google approval."
+  ],
+  "capabilities": [
+    "Audit every requirement ID in the AdSense checklist without skipping or sampling items.",
+    "Inspect robots.txt, sitemaps, canonical tags, HTTP status codes, redirects, and login or firewall blocks.",
+    "Evaluate content originality, depth, navigation clarity, ownership contact pages, and privacy policy disclosures.",
+    "Inspect local site templates and routes alongside live pages when repository access is available.",
+    "Rank issues as Blocker, High, or Medium with concrete evidence and exact remediation steps."
+  ],
+  "useCases": [
+    "You built a content blog or web tool and want to know what needs fixing before submitting your first Google AdSense application.",
+    "Your site was rejected by AdSense for low-value content or navigation issues and you need a pinpoint diagnostic report.",
+    "You already run ads and want to verify that new layouts, affiliate widgets, or ads.txt updates still comply with publisher policies.",
+    "You have a site codebase locally and want to check route templates and missing legal pages before deploying."
+  ],
+  "howItWorks": [
+    "Identifies whether you are checking a live URL, a local codebase, or both, and notes your site type and audit goal.",
+    "Refreshes official Google AdSense and Publisher policy documentation when internet access is available so checks reflect current rules.",
+    "Crawls representative pages and inspects crawler files, navigation, legal disclosures, content quality, ad density, and source templates.",
+    "Produces a severity-ranked report with concrete fixes and verifies that every requirement ID appears in the final checklist table before giving a readiness verdict."
+  ],
+  "requirements": [
+    "Internet access or web-fetching tools in your agent to crawl the live website and check current Google AdSense documentation",
+    "Local codebase access if you want template, route, and content source files audited alongside the live site"
+  ],
+  "examplePrompts": [
+    "Audit https://example.com for Google AdSense readiness and tell me every blocker I need to fix before applying.",
+    "My blog got rejected by AdSense for low-value content—inspect both the live site and my local repo to find out why.",
+    "Check my tool site's privacy policy, robots.txt, and ad placement against Google Publisher Policies.",
+    "Give me a reusable prompt template to run an AdSense compliance check on a new directory website."
+  ],
+  "tags": [
+    "adsense",
+    "compliance",
+    "website-audit",
+    "monetization",
+    "seo"
+  ]
+}

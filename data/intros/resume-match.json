@@ -1,0 +1,43 @@
+{
+  "tagline": "Scores how well your resume fits a job posting across six weighted criteria and drafts honest line-by-line rewrites.",
+  "overview": [
+    "Resume Match is built for job seekers who want an objective, structured reality check before hitting apply. By comparing your resume (PDF, Word, or pasted text) against a target job description (text, screenshot image, or URL), it replaces vague encouragement with a concrete diagnostic report, defaulting to Chinese output unless you ask for English.",
+    "The skill scores six weighted dimensions: Hard Skills (25%), Work Experience (25%), Soft Skills (15%), Keyword Coverage (15%), Education (10%), and Resume Quality (10%). Based on the weighted total, it assigns Strong Fit (75+), Stretch Fit (50–74), or Poor Fit (below 50), displaying progress bars, missing essentials, bonus strengths, and tier-specific guidance—including honest upskilling paths or better-fitting roles when the gap is wide.",
+    "Before producing a revised Markdown resume, it pauses so you can approve or reject suggested edits and verify any flagged uncertain items. Strict truth rules forbid inventing experience, inflating titles, stuffing keywords, or rewriting strong lines needlessly, and you can also request a standalone single-file HTML report to share or save."
+  ],
+  "capabilities": [
+    "Reads resumes in PDF, DOCX, or plain text alongside job descriptions from text, screenshots, or URLs",
+    "Scores six weighted fit criteria and assigns Strong, Stretch, or Poor Fit tiers with clear evidence",
+    "Highlights critical job requirements missing from your resume alongside bonus strengths to pitch in interviews",
+    "Suggests line-by-line bullet rewrites without keyword stuffing, hollow filler words, or duplicate claims",
+    "Flags uncertain skill or experience edits for your explicit confirmation before updating your Markdown resume",
+    "Exports an optional self-contained HTML analysis report for viewing, screenshotting, or sharing in a browser"
+  ],
+  "useCases": [
+    "You found a dream job posting and want to know whether you are a strong fit or need to reframe specific projects before applying.",
+    "You keep getting rejected after online applications and want to see which hard skills or keywords your resume fails to communicate.",
+    "You are considering a career pivot and want an honest assessment of whether a role is a stretch or a mismatch, plus what skills to build next."
+  ],
+  "howItWorks": [
+    "Provide your resume file or text together with the target job description as text, an image, or a link.",
+    "The assistant extracts skills, experience, and requirements from both sides and calculates a weighted score across six dimensions.",
+    "It delivers a detailed breakdown with progress bars, critical gaps, bonus strengths, and targeted line-by-line rewrite proposals.",
+    "Once you confirm which edits are accurate, it outputs a deduplicated, updated Markdown resume and optionally builds a single-file HTML report."
+  ],
+  "requirements": [
+    "Your resume (PDF, DOCX, or pasted text) and a target job description (text, image, or URL)"
+  ],
+  "examplePrompts": [
+    "Score how well my attached PDF resume matches this backend engineer job description.",
+    "Compare my resume text against this job posting URL, list the key gaps, and tell me if I should apply.",
+    "Analyze my resume and this job screenshot in English, then propose honest bullet-point rewrites.",
+    "Run a match analysis on my CV and this role, and generate a standalone HTML report I can open in my browser."
+  ],
+  "tags": [
+    "resume",
+    "job-fit",
+    "career",
+    "jd-analysis",
+    "hiring"
+  ]
+}

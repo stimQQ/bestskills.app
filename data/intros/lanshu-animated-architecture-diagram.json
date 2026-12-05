@@ -1,0 +1,38 @@
+{
+  "tagline": "Turns articles or system designs into black-background hand-drawn diagrams with editable Excalidraw files, PNGs, and animated GIFs.",
+  "overview": [
+    "A technical diagramming tool for developers, technical writers, and educators who want dark-canvas, hand-drawn architecture sketches inspired by the Lanshu and DailyDoseOfDS visual style. It supports both Chinese and English diagram labels and fits technical blog posts, system explainers, and software workflow breakdowns where a static box chart feels flat.",
+    "Instead of letting the AI draw arbitrary shapes, the skill maps your system into a clean, fixed visual structure: inputs on one side, three core processing cards, a decision check, and three lower detail panels, topped with a green capsule title highlight and an author signature slot. It converts that JSON spec locally using a bundled Python and Pillow renderer, keeping static arrows crisp in white while adding moving glow dots and pulsing module highlights only in the animated GIF.",
+    "Each run outputs three synchronized files: an editable .excalidraw file (Excalidraw is a popular open-source whiteboard format), a static PNG preview, and a 20-frames-per-second animated GIF measuring 1210 by 1138 pixels by default. Built-in verification flags confirm that pixels actually move across GIF frames and check the Excalidraw structure, without needing Excalidraw, a browser, or ImageMagick installed."
+  ],
+  "capabilities": [
+    "Generates an editable .excalidraw file, a static PNG preview, and an animated GIF from one JSON spec.",
+    "Renders dark-canvas hand-drawn boxes, arrows, green title capsules, and seven built-in simple icons.",
+    "Adds moving glow points and pulsing module highlights to GIFs while keeping static previews clean.",
+    "Maps complex articles or workflows into three main stage cards, decision gates, and lower detail panels.",
+    "Verifies frame-to-frame GIF motion and Excalidraw formatting rules automatically after rendering."
+  ],
+  "useCases": [
+    "You wrote an engineering blog post explaining a RAG pipeline and want an eye-catching animated GIF diagram.",
+    "You want a dark-mode hand-drawn architecture sketch you can also open and tweak later in Excalidraw.",
+    "You have a reference flowchart and want to recreate its layout with your own system stages in Chinese or English.",
+    "You are preparing technical slides or social posts and need both a static PNG and a looping animated version."
+  ],
+  "howItWorks": [
+    "Extracts the key actors, inputs, three main stages, decision checks, and outputs from your article or prompt.",
+    "Writes a concise JSON specification starting from the skill's default layout template, keeping labels short and readable.",
+    "Runs the local Python renderer with Pillow to generate the .excalidraw, PNG, and animated GIF files.",
+    "Checks pixel differences between GIF frames and inspects the PNG preview to catch cramped or overlapping text."
+  ],
+  "requirements": [
+    "Python 3.9 or newer with the Pillow library installed",
+    "Optional: ffprobe (from FFmpeg) for inspecting GIF dimensions, frame rate, and duration"
+  ],
+  "examplePrompts": [
+    "Turn this blog post about how our CI/CD deployment pipeline works into a black-background animated architecture GIF.",
+    "Create a Lanshu-style hand-drawn diagram with editable Excalidraw output explaining agent memory retrieval.",
+    "Recreate this reference workflow diagram in Chinese with moving highlight dots and a custom top-right signature.",
+    "Generate a PNG and animated GIF flowchart showing how user prompts flow through caching, routing, and verification."
+  ],
+  "tags": ["diagrams", "architecture", "excalidraw", "gif", "visualization"]
+}

@@ -1,0 +1,46 @@
+{
+  "tagline": "Builds print-ready PDF proposals, impact reports, and budgets from branded HTML templates with live page previews before final export.",
+  "overview": [
+    "PDF Design is a document layout skill built for nonprofits, journalism organizations, grant writers, and program managers who need polished 8.5x11-inch PDF reports, funding proposals, impact summaries, and budget tables. Instead of fighting fragile word-processor formatting, you edit structured HTML and CSS templates and inspect visual page screenshots interactively until every page looks right.",
+    "The skill enforces strict print layout rules, including sentence-case headings, left-aligned copy, grid-based footer clearance so body text never overlaps page footers, and tight vertical rhythm using reusable components like stat strips, four-column pillar cards, partner grids, and multi-year budget tables. It comes with Center for Cooperative Media (CCM) and Democracy Day color palettes, plus an interactive session loop with commands such as preview, preview page N, show cover, show budget, and regenerate.",
+    "To protect sensitive grant drafts, the skill disables JavaScript in a temporary headless Chromium profile during PDF rendering, treats source text as untrusted data, and keeps local generation separate from remote upload unless you explicitly approve a destination. Note that its default templates load Montserrat and Source Sans Pro from Google Fonts, so offline or confidential documents should use local fonts."
+  ],
+  "capabilities": [
+    "Create print-ready letter-size (8.5x11 in) funding proposals, impact reports, and budget PDFs",
+    "Iterate interactively with commands to preview covers, budget tables, or specific page numbers",
+    "Apply reusable layout blocks including stat strips, three-column grids, pillar tiles, and partner rosters",
+    "Enforce grid-based footer clearance so content never bleeds into page footers",
+    "Render HTML cleanly to PDF and PNG screenshots using headless Chromium with JavaScript disabled",
+    "Keep local PDF generation isolated and upload to a chosen folder like Google Drive only after confirmation"
+  ],
+  "useCases": [
+    "You are writing a multi-year grant proposal and need a branded cover page, stat highlights, and a clean budget table exported as a letter-size PDF.",
+    "You have program impact numbers for an annual update and want to preview every page screenshot before sharing the final PDF with funders.",
+    "You need a repeatable, brand-consistent PDF template for civic journalism or nonprofit reports without manual InDesign work."
+  ],
+  "howItWorks": [
+    "The agent copies the bundled HTML proposal template into your project directory and populates your report text, metrics, brand colors, and budget rows.",
+    "It renders the HTML inside a temporary headless Chromium profile with JavaScript blocked, saving either a preview screenshot or the full PDF.",
+    "You inspect the rendered pages using commands like preview or show budget, describe any layout or copy edits, and repeat until satisfied.",
+    "Once you type done or regenerate, it outputs the final print-ready PDF locally and optionally helps upload it only if you confirm a destination."
+  ],
+  "requirements": [
+    "Chromium (chromium-browser) for headless PDF printing and page screenshots",
+    "Poppler utilities (pdftoppm and pdfinfo) for converting PDF pages to PNG previews and counting pages",
+    "Internet access if loading Google Fonts (Montserrat and Source Sans Pro) instead of local bundled fonts",
+    "Optional connected Google Drive integration if you want the agent to upload finished PDFs remotely"
+  ],
+  "examplePrompts": [
+    "Start a new grant proposal PDF using the Democracy Day template and show me a preview of the cover.",
+    "Add a four-pillar summary and a two-year budget table to our impact report, then preview page 2.",
+    "Fix the spacing on page 3 so the text stays clear of the footer, then regenerate the final PDF.",
+    "Show me the current PDF size and help me upload it to my selected Google Drive folder."
+  ],
+  "tags": [
+    "pdf",
+    "proposals",
+    "reports",
+    "html-to-pdf",
+    "journalism"
+  ]
+}

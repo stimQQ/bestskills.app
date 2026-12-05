@@ -1,0 +1,44 @@
+{
+  "tagline": "Turns rough research ideas or stalled projects into sharp, falsifiable scientific questions with pilot plans and risk checks.",
+  "overview": [
+    "Good Question is a research-framing mentor built for PhD students, principal investigators, and grant writers deciding what to study next. Whether you are staring at a vague topic, an existing dataset, a stalled project, or a grant draft, it helps turn broad curiosity into a clear, defensible research question in English or Chinese.",
+    "Instead of rattling off generic brainstorm lists, it separates topics, problems, hypotheses, and project plans while adapting across four modes: mentor, reviewer, collaborator, and grant writer. It applies structured lenses like strong inference, boundary probing, and assumption challenging, enforces source audits before claiming a literature gap, and filters out unfalsifiable or method-first ideas using strict kill rules.",
+    "At the end of a session, you receive ranked Good Question Cards detailing competing hypotheses, what evidence would disprove each idea, a two-week pilot experiment, and the strongest objection a skeptical reviewer will raise. When live web search is unavailable or skipped, it honestly marks domain claims as unverified assumptions and provides a verification checklist rather than inventing field facts."
+  ],
+  "capabilities": [
+    "Adapts feedback across mentor, reviewer, collaborator, and grant-proposal working modes.",
+    "Runs an information sufficiency check and source audit before claiming literature gaps.",
+    "Generates five to ten candidate questions using lenses like strong inference and boundary probing.",
+    "Scores candidates on importance, feasibility, falsifiability, and evidence leverage to drop weak ideas.",
+    "Outputs structured Good Question Cards with competing hypotheses, falsifiers, and two-week pilots.",
+    "Supports both English and Chinese researchers with localized card templates."
+  ],
+  "useCases": [
+    "You have a general interest or messy dataset and need to turn it into a falsifiable thesis question before your proposal defense.",
+    "Your research project hit a dead end and you want to reframe the problem around boundary conditions or competing explanations.",
+    "You are drafting a grant pitch and want a skeptical reviewer stress-test to expose weak assumptions and define a quick pilot study."
+  ],
+  "howItWorks": [
+    "Identifies your starting state and working mode, asking at most one clarifying question if essential context is missing.",
+    "Checks whether existing details are enough or gathers recent literature first to build an evidence-labeled domain brief.",
+    "Generates multiple question candidates across structured thinking lenses and identifies the hidden assumptions each one challenges.",
+    "Scores and prunes candidates against strict kill rules, then stress-tests finalists against common desk-rejection risks.",
+    "Delivers one to three Good Question Cards complete with discriminating tests, reviewer objections, and immediate next steps."
+  ],
+  "requirements": [
+    "Web search tools in your agent if you want live literature checks and source-audited domain briefs"
+  ],
+  "examplePrompts": [
+    "Help me turn this vague machine learning robustness interest into a falsifiable thesis question with a two-week pilot.",
+    "Act as a skeptical reviewer and stress-test my grant hypothesis before I commit six months of lab time.",
+    "I have three years of ecological field data but no clear paper angle—help me frame and rank candidate research questions.",
+    "My current experiment failed to show the expected effect; help me diagnose why and pivot the research question."
+  ],
+  "tags": [
+    "research",
+    "hypothesis",
+    "academia",
+    "grants",
+    "thesis"
+  ]
+}

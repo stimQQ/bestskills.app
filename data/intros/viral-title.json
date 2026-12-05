@@ -1,0 +1,37 @@
+{
+  "tagline": "Generates 30 formula-driven headline candidates, tunes them for specific platforms, and picks the strongest winner.",
+  "overview": [
+    "Viral Title helps writers, video creators, and newsletter editors brainstorm and select clickable headlines without guessing. Built primarily with Chinese and bilingual creators in mind, it defaults to Chinese titles for Chinese prompts and English titles for English material, while covering both universal structures and platform rules for WeChat public accounts, X, YouTube, and Bilibili.",
+    "Instead of outputting a random list of ten ideas, the skill runs a structured two-stage workflow. It first generates exactly 30 platform-neutral titles—three variants across ten universal formulas—then applies separate platform packaging guides for WeChat headlines, X hooks, YouTube title-thumbnail pairings, or Bilibili cover tags. You can also query its curated title libraries and log which headline you actually chose.",
+    "After generating the pool, it scores every candidate against a quality rubric, recommends one decisive top pick alongside three runners-up, and appends a short prompt so you can rate or log your final edit. It will not invent unsupported numbers or facts, and avoids hollow clickbait unless you explicitly request that tone."
+  ],
+  "capabilities": [
+    "Produces 30 headline candidates across 10 universal formulas in every full ideation pass.",
+    "Adapts titles and packaging hooks specifically for WeChat public accounts, X, YouTube, and Bilibili.",
+    "Retrieves matching patterns from bundled hot-title libraries using a Python search script.",
+    "Scores all candidates against rubric rules and recommends one decisive winner plus top three alternatives.",
+    "Logs chosen titles, edits, and 1-to-5 ratings locally to analyze patterns over time.",
+    "Switches cleanly between Chinese and English output based on your prompt and source text."
+  ],
+  "useCases": [
+    "You wrote a deep-dive AI engineering post for a WeChat public account and need 30 angles before picking one headline.",
+    "You are publishing a YouTube or Bilibili video and want title options paired with thumbnail or cover text ideas.",
+    "You want to adapt one technical article into high-retention opening hooks for X posts without distorting the facts."
+  ],
+  "howItWorks": [
+    "Extracts the topic, target audience, core value or conflict, and strict factual boundaries from your draft or prompt.",
+    "Loads the universal 10-formula guide, anti-pattern rules, and any matching platform reference for WeChat, X, YouTube, or Bilibili.",
+    "Generates 30 universal candidates plus platform-tuned variants, retrieving similar proven patterns if you ask to reuse library examples.",
+    "Scores the pool, presents the winning title with reasoning and three runners-up, and optionally logs your final edit via Python."
+  ],
+  "requirements": [
+    "Python 3 (only needed if you run the optional title-library retrieval, feedback logging, or evaluation scripts)"
+  ],
+  "examplePrompts": [
+    "Here is my draft on building local AI agents—generate 30 title candidates and pick the best one for YouTube.",
+    "Adapt this Chinese product launch article into WeChat public account titles using your title library.",
+    "Give me X hook candidates and a top recommendation for a thread comparing two coding workflows.",
+    "Score these five Bilibili video title ideas and suggest sharper cover-packaging alternatives."
+  ],
+  "tags": ["headlines", "titles", "youtube", "wechat", "bilibili"]
+}

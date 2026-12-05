@@ -1,0 +1,41 @@
+{
+  "tagline": "Packages dense comparisons, metrics, timelines, and checklists into a single self-contained HTML page you open locally.",
+  "overview": [
+    "HTML Express turns information-heavy Chinese or English notes—such as research briefs, multi-option comparisons, KPI snapshots, timelines, and checklists—into a single readable HTML file instead of a wall of Markdown text. It is built for office workers, researchers, and analysts whose readers would otherwise struggle to scan long tables or metrics in chat.",
+    "Rather than letting the AI invent arbitrary styling, the workflow provides a fixed HTML skeleton, CSS design tokens, and 10 ready-made layout components: metric cards, comparison tables, data tables, timelines, checklists, quote cards, code blocks, zero-JavaScript collapsible details, status badges, and multi-column layouts so every block fits the shape of your data.",
+    "All pages follow a warm-paper palette (#F5F4ED) with terracotta and ink-blue accents, while strictly banning placeholder text, fabricated numbers, gradients, or heavy shadows. You end up with one portable .html file that opens in any browser by double-clicking, and it stays scoped to quick briefs rather than PDFs, slide decks, videos, or deployed sites."
+  ],
+  "capabilities": [
+    "Matches dense information types to 10 built-in layout components including metric cards, comparison tables, and timelines.",
+    "Embeds CSS design tokens directly into a base HTML skeleton so the output runs from one standalone file.",
+    "Supports zero-JavaScript collapsible detail blocks, status badges, checklists, and side-by-side columns.",
+    "Enforces consistent warm-paper, terracotta, and ink-blue color tokens with accessible link contrast.",
+    "Blocks placeholder leftovers, invented statistics, gradients, glass effects, and heavy shadows."
+  ],
+  "useCases": [
+    "You compared five software vendors or research options and want a clean side-by-side HTML matrix instead of a cramped Markdown table.",
+    "You need to share a project roadmap, SOP checklist, and key metrics with teammates who can just double-click one local file.",
+    "You want an AI-generated research brief to use consistent editorial colors and readable typography without needing React or a server."
+  ],
+  "howItWorks": [
+    "The agent checks whether your content fits a quick HTML brief rather than a formal PDF, slide deck, or video.",
+    "It classifies your material into shapes like comparisons, metrics, timelines, or checklists and picks two to five matching components.",
+    "It copies the HTML skeleton and inlines the CSS design tokens directly into the page header.",
+    "It fills every section with your real data—marking missing numbers explicitly instead of guessing—and saves one self-contained .html file."
+  ],
+  "requirements": [
+    "A web browser to double-click and view the generated HTML file"
+  ],
+  "examplePrompts": [
+    "Turn these vendor evaluation notes into a self-contained HTML comparison page with metric cards and status badges.",
+    "Format our Q3 roadmap milestones and launch checklist into a single local HTML report I can share.",
+    "Build a clean HTML dashboard from these weekly metrics, and mark any missing figures clearly."
+  ],
+  "tags": [
+    "html",
+    "reports",
+    "dashboards",
+    "comparison-tables",
+    "single-file"
+  ]
+}

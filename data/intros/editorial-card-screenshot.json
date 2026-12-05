@@ -1,0 +1,47 @@
+{
+  "tagline": "Turns raw text into magazine-style HTML info cards and fixed-ratio PNG screenshots for social posts and presentations.",
+  "overview": [
+    "Editorial Card Screenshot helps writers, marketers, and designers turn dense notes or articles into structured information cards styled like modern Swiss magazines. You feed it raw text or key takeaways, and it builds a self-contained HTML card along with a matching PNG screenshot in exact ratios such as 3:4, 4:3, 1:1, 16:9, or 9:16. Its default typography includes Google Fonts for both Chinese and English text.",
+    "Rather than squeezing every point into identical boxes, the workflow first judges whether your content is sparse, medium, or dense, then picks a ratio-specific layout skeleton. It relies on fixed pixel canvases, warm paper backgrounds, accent rules, and strict hierarchy checks so headlines stay anchored and dense analytical sections never collapse into cramped columns or empty gaps.",
+    "You receive a density assessment, a complete standalone HTML file that still adapts cleanly for mobile browser previews, and a rendered PNG captured through a bundled script. If remote fonts fail to load offline, local fallback font stacks keep spacing intact, though you need Chrome or Chromium installed locally to capture screenshots."
+  ],
+  "capabilities": [
+    "Evaluates whether source text has low, medium, or high information density before selecting a card layout.",
+    "Generates standalone HTML cards with embedded CSS, warm paper palettes, and typography tuned for Chinese and English.",
+    "Adapts layouts across eight preset ratios: 3:4, 4:3, 1:1, 16:9, 9:16, 2.35:1, 3:1, and 5:2.",
+    "Applies Swiss-style visual hierarchy using heavy accent rules, oversized numbers, tinted panels, and structured comparison blocks.",
+    "Renders fixed-canvas PNG screenshots via a bundled shell script and inspects them for cropping or dead space.",
+    "Includes an optional bottom-trimming script when you want a slightly shorter image with extra whitespace removed."
+  ],
+  "useCases": [
+    "You wrote a detailed industry analysis and want a 3:4 portrait info card ready to post on social media.",
+    "You need a 16:9 slide graphic summarizing five key takeaways without opening a design tool.",
+    "You tried asking an AI for an HTML card and got tiny text or huge empty gaps at the bottom.",
+    "You want both an editable HTML version and a crisp PNG cover image from the same source notes."
+  ],
+  "howItWorks": [
+    "You paste your source text or notes and specify an aspect ratio and optional visual style.",
+    "The agent assesses information density, maps semantic units, and plans space allocation across hero, body, and footer zones.",
+    "It builds a fixed-pixel HTML card with embedded CSS, Google Fonts, and local fallback font stacks.",
+    "When you want an image, it runs the bundled capture_card.sh script using local Chrome or Chromium to save a PNG.",
+    "It inspects the rendered PNG for alignment, contrast, or empty gaps and revises the layout if anything looks off."
+  ],
+  "requirements": [
+    "Google Chrome or Chromium installed locally to render HTML cards into PNG screenshots",
+    "A Unix-like shell environment (zsh or bash on macOS or Linux) to run the bundled capture and trim scripts",
+    "Internet access during capture if you want Google Fonts loaded instead of local fallback fonts"
+  ],
+  "examplePrompts": [
+    "Turn these meeting takeaways into a 3:4 editorial info card and export a PNG",
+    "Make a 16:9 magazine-style summary card from this article with a bold visual hierarchy",
+    "Create a 1:1 square capability map in HTML and capture a screenshot of it",
+    "Generate a 2.35:1 wide cover card for this report title and subtitle"
+  ],
+  "tags": [
+    "info cards",
+    "editorial design",
+    "html to png",
+    "screenshots",
+    "typography"
+  ]
+}

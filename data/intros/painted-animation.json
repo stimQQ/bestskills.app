@@ -1,0 +1,40 @@
+{
+  "tagline": "Draws hand-painted 2D watercolor-and-ink cartoons, music videos, and looping GIFs completely in code.",
+  "overview": [
+    "Painted Animation helps creators, storytellers, and developers make 2D watercolor-and-ink animated shorts, music videos, lyric videos, and looping GIFs completely in code without drawing software or AI video models. Built in English from the open-source ClaudeAnimationBase kit, it includes an expressive mascot character named Clawd while supporting custom characters and props.",
+    "Every 1920-by-1080 frame is written as a pure function of time using p5.js and the p5.brush library for textured watercolor washes, jittering ink outlines, and hand-drawn character turns rather than 3D models. For music or lyric videos, it measures song tempo with a beat-grid script, syncs word-by-word karaoke overlays, and enforces a storyboard-first workflow with timed viewer reads.",
+    "Before rendering the final MP4 video or PNG loop frames in headless Chrome and ffmpeg, the agent inspects contact sheets, motion strips, and zoomed face crops to catch visual glitches early. Rendering textured watercolor fills typically takes one to two seconds per frame, and complex scenes work best with a real GPU."
+  ],
+  "capabilities": [
+    "Scaffolds a runnable animation workspace with character emotion sheets, view turns, and an example 31-second lyric video.",
+    "Paints every frame with watercolor fills and boiling ink lines using p5.js and p5.brush instead of flat vector shapes.",
+    "Detects musical beats from audio files and supports word-by-word LRC karaoke subtitles for lyric videos.",
+    "Connects scenes with story-driven transitions such as brush wipes, shaped irises, whip pans, and match cuts.",
+    "Renders contact sheets, motion strips, and cropped face details so frames are visually checked before full encoding.",
+    "Exports parallel-rendered 1080p MP4 videos or looped PNG sequences for animated GIFs."
+  ],
+  "useCases": [
+    "You want to turn a 30-second song clip and LRC lyrics file into a watercolor music video with karaoke captions.",
+    "You want a short animated cartoon starring Clawd or a custom illustrated character following a clear emotional arc.",
+    "You need a continuous four-second looping watercolor animation to convert into an animated GIF for a website or social post.",
+    "You want to learn frame-by-frame code animation with real anticipation, follow-through, and visual transition craft."
+  ],
+  "howItWorks": [
+    "Scaffolds a project folder, installs dependencies, checks Node, ffmpeg, and Chrome, and reviews the bundled animation guide and character model sheets.",
+    "Drafts a shot-by-shot storyboard defining color arcs, character emotions, and timed visual reads for your approval.",
+    "Builds each scene as pure time-based code, detects beats with Python if audio is provided, and renders contact sheets, strips, and crops to verify timing and art.",
+    "Renders all frames across parallel headless Chrome workers and encodes the final MP4 with ffmpeg."
+  ],
+  "requirements": [
+    "Node.js and Google Chrome (for headless rendering of p5.js and p5.brush canvases)",
+    "ffmpeg installed on your system path for encoding MP4 videos or converting GIF loops",
+    "Python 3 with numpy (only required when using the tempo detection script for music or lyric videos)"
+  ],
+  "examplePrompts": [
+    "Make a 15-second watercolor animation of Clawd trying to catch a butterfly.",
+    "Create a 30-second hand-painted lyric video from this MP3 and LRC lyrics file.",
+    "Storyboard a short 2D cartoon about a sleepy robot making morning coffee, then build the first two shots.",
+    "Build a continuous 4-second looping watercolor animation I can export as a GIF."
+  ],
+  "tags": ["animation", "watercolor", "p5js", "music video", "cartoon"]
+}

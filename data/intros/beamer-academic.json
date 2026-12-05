@@ -1,0 +1,41 @@
+{
+  "tagline": "Converts a thesis or paper in LaTeX, Word, or PDF into compiled academic Beamer slides with pacing notes.",
+  "overview": [
+    "Beamer Academic is a bilingual English-and-Chinese skill for graduate students and researchers preparing thesis defenses, proposal talks, or conference presentations. It reads your paper or thesis from LaTeX (.tex), Word (.docx), or PDF sources and guides you step by step through turning your research into clean, structured academic Beamer slides.",
+    "Rather than dumping bullet lists onto uniform slides, it uses 13 layout types, five color schemes, and strict composition rules that mix short paragraphs, equations, tables, and highlight boxes. Every step is interactive in chat: it catalogs extracted figures first, proposes a chapter-by-chapter and slide-by-slide outline for your approval, compiles with xelatex, and checks build logs for overlaps or text overflows.",
+    "You end up with a compiled PDF presentation, reusable LaTeX source, extracted figures, optional bilingual terminology tables, and optional speaker notes with per-slide time pacing for rehearsal. If you lack a local LaTeX setup, it can deliver the .tex, theme, and figure files ready to upload and compile on Overleaf instead."
+  ],
+  "capabilities": [
+    "Extracts chapters, tables, equations, and figures from .tex, .docx, or .pdf manuscripts into an organized materials folder.",
+    "Uses your university's existing Beamer .sty template, searches public school templates, or applies a built-in 5-color academic theme.",
+    "Builds a terminology mapping table when translating an English paper into Chinese defense slides.",
+    "Designs outlines across 13 layouts while banning bullet-list overuse and preventing repetitive consecutive slide designs.",
+    "Compiles slides with xelatex, inspects logs for box overflows, and offers concrete revision choices in conversation.",
+    "Generates optional speaker notes with per-slide seconds-per-page pacing and dual-screen Beamer note blocks."
+  ],
+  "useCases": [
+    "You have a 40,000-word thesis in LaTeX or Word and need a 38-slide defense deck timed for a 20-minute talk.",
+    "Your paper is in English, but your thesis defense slides must be in Chinese with consistent translated terminology.",
+    "You need a 15-to-25 slide conference talk compiled in your university's Beamer style with numbered figures and tables.",
+    "After building the slides, you want a slide-by-slide rehearsal script and time budget to stay within your speaking limit."
+  ],
+  "howItWorks": [
+    "Locates your thesis file (.tex, .docx, or .pdf), checks for xelatex, selects a Beamer template, and confirms presentation settings.",
+    "Extracts figures, tables, equations, and structure, then shows a figure catalog in chat so you can pick must-keep visuals.",
+    "Proposes the chapter structure and each chapter's page-by-page outline in conversation, waiting for your confirmation before writing code.",
+    "Generates the Beamer .tex file using varied layouts, compiles it twice with xelatex, and fixes any overflow warnings.",
+    "Guides visual tweaks with multiple-choice options and optionally writes speaker notes and pacing tables."
+  ],
+  "requirements": [
+    "A local LaTeX distribution with xelatex (such as MacTeX or TeX Live with Chinese language support) to compile PDFs, or an Overleaf account as a fallback.",
+    "Optional: python-docx for extracting embedded images and tables from Word (.docx) files.",
+    "Optional: pdfimages, mutool, PyMuPDF, or pdftoppm with Pillow for extracting and cropping figures from PDF manuscripts."
+  ],
+  "examplePrompts": [
+    "Turn my LaTeX thesis in this folder into a 20-minute Chinese Beamer defense presentation.",
+    "Convert this English conference paper PDF into a 15-slide academic Beamer deck with bilingual terms.",
+    "Help me extract all figures from my Word dissertation and plan a thesis proposal presentation.",
+    "Generate speaker notes and a per-slide time pacing table for the Beamer defense slides we just built."
+  ],
+  "tags": ["beamer", "academic slides", "thesis defense", "latex", "research"]
+}

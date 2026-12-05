@@ -1,0 +1,44 @@
+{
+  "tagline": "Provides ready-to-paste After Effects expressions, export recipes, crash troubleshooting, and project organization scripts.",
+  "overview": [
+    "After Effects serves as a practical reference and automation toolkit for motion designers and video editors working in Adobe After Effects. Because After Effects is desktop interface software rather than a command-line renderer, the skill delivers copy-paste JavaScript expressions, step-by-step export recipes, performance triage checklists, and ExtendScript automation files you run inside the application.",
+    "It routes questions across four common bottlenecks: building reusable motion rigs with sliders, nulls, Essential Graphics templates, and Lottie exports; configuring Render Queue and Adobe Media Encoder settings for clean transparency without black backgrounds; diagnosing slow RAM previews, sluggish renders, and sudden crashes; and standardizing folder structures, naming rules, and missing-footage relinking.",
+    "For repetitive timeline chores, the package includes ready-made ExtendScript files to batch-rename layers, offset layers sequentially, and apply effects across selections using reliable internal effect names. Every guide specifies exact menu paths for both Windows and macOS along with tested starting values for bitrates, codecs, memory limits, and expression parameters."
+  ],
+  "capabilities": [
+    "Supplies tested JavaScript expressions for wiggles, loops, inertial bounce, staggered echoes, and slider-driven motion rigs.",
+    "Explains Render Queue versus Media Encoder workflows to export transparent alpha channels and web-ready H.264 video.",
+    "Walks through ordered troubleshooting steps for slow previews, stalled renders, out-of-memory errors, and crashes.",
+    "Provides folder templates, naming conventions, missing-footage relinking tips, and Collect Files handoff checklists.",
+    "Includes ready-to-run ExtendScript (.jsx) files to batch-rename layers, stagger sequences, and apply effects."
+  ],
+  "useCases": [
+    "Your transparent animation keeps exporting with a solid black background and you need the right alpha codec settings.",
+    "You want to link dozens of layers to one master control slider and package the setup as a reusable template for editors.",
+    "After Effects freezes during RAM previews or crashes mid-render and you need a safe order of fixes to try first.",
+    "You inherited a messy project with broken file paths and want to clean up bins and batch-offset fifty layers."
+  ],
+  "howItWorks": [
+    "Identifies whether your request involves expressions and rigging, exporting, performance problems, or project cleanup.",
+    "Consults the matching reference guide for exact menu locations, expression formulas, or codec recommendations.",
+    "Outputs tailored JavaScript expression snippets, step-by-step preference adjustments, or export settings ready to apply in After Effects.",
+    "Provides or adapts the included .jsx ExtendScript automations when you need to batch-edit layers inside your composition."
+  ],
+  "requirements": [
+    "Adobe After Effects installed on Windows or macOS",
+    "Adobe Media Encoder (needed for H.264/H.265 MP4 exports and social delivery presets)"
+  ],
+  "examplePrompts": [
+    "Write an After Effects expression for an inertial bounce that settles smoothly after my last keyframe.",
+    "Why is my transparent logo animation exporting with a black background, and which codec fixes it?",
+    "My 4K After Effects timeline takes forever to preview and keeps running out of RAM—walk me through fixing it.",
+    "Help me organize my project bins and write a script to offset selected layers by three frames each."
+  ],
+  "tags": [
+    "after-effects",
+    "motion-design",
+    "expressions",
+    "video-export",
+    "extendscript"
+  ]
+}

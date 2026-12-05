@@ -1,0 +1,47 @@
+{
+  "tagline": "Audits Chinese-law contracts across seven structured steps and delivers a redlined Word file, legal opinion, analysis memo, and HTML report.",
+  "overview": [
+    "Contract Review Pro is a Chinese-language legal contract auditing workflow built for lawyers, in-house counsel, and business teams reviewing Chinese contracts. It turns a contract review into a disciplined seven-step process covering client identification, stance declaration, contract-type routing, structural fairness checks, validity screening, legal research, and clause-by-clause revision, while enforcing strict rules against altering the original file or inventing legal citations.",
+    "Rather than leaving feedback in a plain chat summary, the skill includes 5 universal review gates, 16 specialized gates covering 13 contract types (such as construction, lending, equity transfer, leasing, technology, and VC/PE investment) plus 3 cross-cutting clauses (anti-dilution, buyback, and valuation adjustment), an 8-dimension risk scoring model, and a 5-way revision router that decides when to apply Track Changes, add Comments, or log strategic notes.",
+    "At the end of a review, Python scripts package three Word (.docx) deliverables—a redlined contract with Track Changes and Comments, a formal legal opinion with a one-page client brief and 8-axis risk radar chart, and an internal legal analysis memo—plus an optional offline HTML visual report. Everything runs self-contained from built-in reference gates and clause templates, though optional local client-preference and clause-library folders are supported."
+  ],
+  "capabilities": [
+    "Establishes your client stance upfront, separating deal-breaker terms from negotiable items and setting a conservative, standard, or assertive tone.",
+    "Routes contracts into 13 specialized Chinese-law review checklists plus 3 cross-type gates for anti-dilution, buyback, and valuation-adjustment clauses.",
+    "Screens contract validity and overall symmetry before editing individual clauses, flagging one-sided obligations, exit rights, or missing placeholders.",
+    "Classifies every edit into replace, insert, delete, comment, or report-only using a four-question decision tree and minimal-edit rules.",
+    "Scores risk across 8 dimensions on a 1-to-5 scale and generates a three-document Word delivery package plus an offline HTML report.",
+    "Logs deviations from standard clauses and scans completed reviews for candidate clauses to save for future projects."
+  ],
+  "useCases": [
+    "You are reviewing a vendor procurement or technology service contract in Chinese and want redlined Word edits plus a client-ready legal opinion.",
+    "Your team is negotiating a VC/PE capital increase or equity transfer agreement and needs specialized checks for buyback, anti-dilution, and performance-compensation terms.",
+    "You want to audit a draft lease or loan contract for hidden validity flaws and one-sided termination penalties before marking up wording.",
+    "You need an interactive HTML risk report alongside Word deliverables so business stakeholders can filter clauses by severity."
+  ],
+  "howItWorks": [
+    "Identifies the client, confirms which side you represent, and records deal-breakers, priorities, and review strictness before reading the contract.",
+    "Routes the document to matching contract-type and clause-level gates, checks overall fairness and legal validity, and lists substantive legal issues to verify.",
+    "Conducts structured legal research using available search tools or local databases, blocking further edits until each legal point has verified sources.",
+    "Reviews every clause on positive obligations, fallback remedies, and enforcement steps, assigning Track Changes, Comments, or report-only actions and scoring 8 risk dimensions.",
+    "Runs built-in Python scripts (using python-docx and an internal Word XML engine) to generate the annotated contract, legal opinion, legal analysis, and optional HTML report."
+  ],
+  "requirements": [
+    "Python 3 with the python-docx package installed for generating the Word (.docx) legal opinion and analysis files",
+    "Designed for Chinese-language contracts and PRC legal practice; prompts and deliverables are primarily in Chinese",
+    "Access to legal search tools or a local statutory/case database if you want automated verification during the legal-research step"
+  ],
+  "examplePrompts": [
+    "Review this Chinese technology service contract on behalf of the client and produce the annotated Word file and legal opinion.",
+    "Audit this equity transfer agreement for hidden validity risks and score its eight risk dimensions.",
+    "Check this VC investment term sheet for buyback, anti-dilution, and valuation-adjustment pitfalls.",
+    "Generate the full contract review package and an offline HTML risk report for this procurement agreement."
+  ],
+  "tags": [
+    "contract review",
+    "legal",
+    "docx",
+    "risk assessment",
+    "chinese"
+  ]
+}

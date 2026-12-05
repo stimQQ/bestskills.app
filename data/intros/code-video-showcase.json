@@ -1,0 +1,47 @@
+{
+  "tagline": "Builds beat-synced showcase videos purely in code with custom themes, animations, synthesized music, and no generative AI models.",
+  "overview": [
+    "Code Video Showcase is a production system for creators, developers, and marketers who want fast-paced, 30-to-90-second style showcase or product launch videos rendered entirely with deterministic code. Written in Chinese and modeled after the 61-second Opus 5.5 and DeepSeek V4.1-Flash style showcase films, it replaces generative video, image, and music models with reproducible HTML, Canvas, SVG, and Three.js visuals paired with synthesized audio.",
+    "Unlike a casual prompt asking an AI to animate a scene, this workflow enforces a strict 120 BPM editing grid, a two-round intake brief, and eight coordinated color-and-material themes such as Coral Noir, Blueprint Stone, and Celadon Paper. It pairs four rotating title-card layouts with eleven distinct visual style recipes—from flat illustration and 8-bit pixel art to ink wash and Three.js 3D—while keeping every frame strictly a function of time with no random drift.",
+    "You get a 1080p MP4 video at 30 frames per second, a matching stereo soundtrack synthesized with Python, preview contact sheets, and a cover frame. Because it forbids generative media and relies on coded scenes, it is not suited for live-action footage, photorealistic characters, or long narrative films, and it requires a local browser and media toolchain to render."
+  ],
+  "capabilities": [
+    "Collects project requirements and locks one of eight color-and-material themes before coding.",
+    "Builds a 120 BPM beat-synced timeline alternating bold title cards with eleven visual styles.",
+    "Renders deterministic Canvas, SVG, and Three.js frames without CSS animations or random numbers.",
+    "Synthesizes matching 120 BPM A-minor soundtracks in Python with kick-driven ducking and restraint checks.",
+    "Pipes headless Chromium screenshots directly into FFmpeg for two-pass H.264 MP4 encoding.",
+    "Generates contact sheets, spectrograms, and frame-count audits to verify visual and audio timing."
+  ],
+  "useCases": [
+    "You want a 61-second product launch reel that rapidly demonstrates eleven visual capabilities on a strict 120 BPM beat without using generative video tools.",
+    "You already built a coded showcase video and want to reskin the entire film across different brand palettes like dark amber gold or light blueprint paper.",
+    "You need a reproducible promotional video where every frame renders identically across runs and audio hits align within milliseconds of visual cuts."
+  ],
+  "howItWorks": [
+    "Asks up to two rounds of questions to lock your topic, aspect ratio, brand name, ending call to action, and one of eight previewed themes into a brief file.",
+    "Calculates exact start times, durations, and frame counts for the opening, title cards, style segments, rapid flash sequence, and ending.",
+    "Builds each segment from HTML, JavaScript, and theme templates, checking sample still frames in a contact sheet before rendering the full clip.",
+    "Synthesizes a 48 kHz stereo soundtrack in Python using numpy and scipy so drum hits and drop-outs match the cut list.",
+    "Captures frames through headless Chromium via Playwright, encodes them with FFmpeg, and verifies frame counts, contrast, and audio spectrum balance."
+  ],
+  "requirements": [
+    "Node.js 20 or newer with Playwright and Chromium (or Chrome for Testing) installed",
+    "FFmpeg and ffprobe with H.264 (libx264) and AAC audio support",
+    "Python 3.10 or newer with the numpy and scipy libraries",
+    "Local open-source fonts (such as Noto Sans CJK SC, JetBrains Mono, and Inter)"
+  ],
+  "examplePrompts": [
+    "Create a 61-second beat-synced showcase video in pure code for my AI developer tool using the coral dark theme.",
+    "Switch my existing code-rendered showcase video to the blueprint stone theme and check contrast across all title cards.",
+    "Build a 120 BPM product launch video with Canvas and Three.js segments, synthesized electronic music, and no generative AI models.",
+    "Generate still contact sheets for segment 5 and check whether the audio hits line up with the visual cuts."
+  ],
+  "tags": [
+    "video",
+    "motion-graphics",
+    "canvas",
+    "ffmpeg",
+    "chinese"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "tagline": "Turns a concept into a 1080p narrated explainer MP4 video built from an HTML slide deck, TTS voiceover, captions, and background music.",
+  "overview": [
+    "Explain Video automates turning an idea, topic, or article into a finished, narrated 1920x1080 explainer video with no digital human or avatar. Designed for creators, educators, and developers—and tested for both English and Chinese voiceovers and CJK subtitles—it treats a code-based HTML slide deck as the single source of truth that drives both on-screen animations and spoken narration.",
+    "Rather than jumping straight to rendering, the skill first collaborates with you on a slide-by-slide framework (typically eight pages for a 90 to 110 second video) and lets you approve the spoken script before generating audio. Its build pipeline then synthesizes voiceover using a local Voicebox server, Microsoft Edge neural voices, or macOS say, aligns SRT subtitles to the actual measured audio length, renders crisp transparent caption images via Pillow, mixes background music with loudness normalization, records the deck in Playwright, and trims browser startup lag before muxing the final MP4.",
+    "Because every stage saves intermediate files under your presentation folder, you can re-run just the background music mix, regenerate captions, swap voices, or re-record edited slides without rebuilding everything. Its record-mode layout also reserves space above the subtitle band so slides look balanced at 1080p. Note that macOS say only runs on Mac, cloned voices need a local Voicebox server, and a real audio track is recommended over the fallback synth tone."
+  ],
+  "capabilities": [
+    "Plans a slide-by-slide narrative framework and drafts spoken narration directly inside an HTML slide template.",
+    "Generates voiceover audio using a local Voicebox cloned voice, Edge neural TTS (including Chinese voices), or macOS say.",
+    "Distributes subtitles across measured audio duration so captions stay aligned without speech-recognition errors.",
+    "Renders transparent caption PNGs with CJK font support so subtitles work even when ffmpeg lacks libass.",
+    "Records animated 1920x1080 slides with Playwright, trims startup delay, mixes background music, and outputs an MP4.",
+    "Supports partial rebuilds to adjust music volume, update captions, or re-record edited slides quickly."
+  ],
+  "useCases": [
+    "You wrote a technical blog post and want to turn its core idea into a 90-second narrated video for social media.",
+    "You need a clean Chinese or English explainer deck with synced subtitles and background music without editing timelines by hand.",
+    "You already generated a video with this pipeline and want to swap the voiceover or lower the background music volume.",
+    "You want an animated slide presentation whose script, timing, and visuals all live in versionable HTML and text files."
+  ],
+  "howItWorks": [
+    "You discuss the topic with the agent, agree on a page-by-page outline, and approve the generated narration script.",
+    "The agent copies the HTML deck template, embeds narration text and estimated durations, and exports sibling script files.",
+    "A shell pipeline runs Python scripts to synthesize voice audio, compute subtitle timing, render caption overlays, and mix background music.",
+    "Playwright records the animated deck in headless Chromium, and ffmpeg trims lead-in lag, overlays captions, and exports the final MP4."
+  ],
+  "requirements": [
+    "Python 3.9+ with playwright (plus Chromium installed via python -m playwright install chromium) and pillow.",
+    "ffmpeg and ffprobe installed on your system.",
+    "A TTS option: macOS built-in say, the edge-tts Python package for free neural voices, or a local Voicebox server on port 17493 for cloned voices.",
+    "A CJK system font (such as Arial Unicode, Hiragino Sans GB, or STHeiti) when rendering Chinese captions, plus an audio file if adding background music."
+  ],
+  "examplePrompts": [
+    "Make a 90-second narrated explainer video introducing how vector databases work.",
+    "Turn this Chinese article into an HTML slide deck and render a 1080p explainer MP4 using Edge TTS.",
+    "Lower the background music volume to 0.12 and re-compose my existing explainer video.",
+    "Regenerate the subtitles and swap to a different Edge TTS voice for this presentation folder."
+  ],
+  "tags": [
+    "explainer video",
+    "html slides",
+    "tts",
+    "ffmpeg",
+    "subtitles"
+  ]
+}

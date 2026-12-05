@@ -1,0 +1,42 @@
+{
+  "tagline": "Research live search results and draft practitioner-style SEO articles free of generic AI filler and clichés.",
+  "overview": [
+    "Write Content helps content marketers, founders, and bloggers draft complete search-ready articles that sound like an experienced practitioner rather than a generic chatbot. You only need a topic or target keyword—plus an optional existing brief or interview notes—and the skill handles competitive search research, article structuring, and final drafting in your chosen language.",
+    "Instead of writing from a blank template, it saves your business context—audience, brand voice, language, and off-limits topics—for future sessions, inspects the top five search results to choose from 23 content-type templates, and asks a few quick interview questions to pull in real first-hand examples. It enforces strict rules banning common AI clichés, balanced three-item lists, repetitive sentence rhythms, and unverified numbers.",
+    "You end up with a clean Markdown article formatted for featured snippets, reader questions, and natural internal links, written with varied rhythm and concrete details. If you skip the interview questions or work autonomously, the skill notes where first-party examples would strengthen the draft and never invents fake statistics or citations."
+  ],
+  "capabilities": [
+    "Saves your audience, brand tone, language, and forbidden topics so future sessions stay consistent.",
+    "Researches top-ranking pages and picks from 19 bundled article templates plus four E-E-A-T-focused formats.",
+    "Interviews you with targeted questions to weave real client stories and hard-won lessons into the draft.",
+    "Enforces an anti-filler ruleset that bans common AI buzzwords, repetitive sentence lengths, and padded summaries.",
+    "Places direct featured-snippet answers, reader questions, and descriptive internal links without inventing fake sources."
+  ],
+  "useCases": [
+    "You want to publish a how-to guide or comparison article that ranks well without sounding robotic or repetitive.",
+    "You already have a content brief and want an agent to interview you briefly and turn it into a complete draft.",
+    "You run a small company blog and want consistent brand voice and compliance rules remembered across every new post."
+  ],
+  "howItWorks": [
+    "On first use, the agent asks a few questions about your business, tone, language, and competitors and saves them.",
+    "Unless you supply a brief, it searches Google for your topic and reviews the top five ranking pages.",
+    "It recommends a matching content format—such as a how-to, comparison, or case study—and loads that template.",
+    "It asks two or three short questions to capture first-hand opinions, examples, or mistakes to avoid.",
+    "It drafts the full article in clean Markdown, then runs a self-check against banned phrases and generic filler."
+  ],
+  "requirements": [
+    "An AI agent with web search and page fetching capabilities when researching topics without an existing brief"
+  ],
+  "examplePrompts": [
+    "Write a complete comparison article on PostgreSQL vs MySQL for a startup engineering blog.",
+    "Use this content brief to draft a practical how-to guide, and interview me first for real examples.",
+    "Draft an SEO-friendly buying guide for standing desks that avoids robotic AI phrasing."
+  ],
+  "tags": [
+    "seo",
+    "writing",
+    "blogging",
+    "copywriting",
+    "content"
+  ]
+}

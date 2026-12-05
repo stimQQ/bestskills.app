@@ -1,0 +1,45 @@
+{
+  "tagline": "Set up or upgrade a structured Obsidian vault for turning raw notes and clippings into published content.",
+  "overview": [
+    "Ray Obsidian sets up and verifies a clean local folder structure inside Obsidian for Chinese-language writers and content creators who want one reliable workspace to collect raw sources, grow long-term knowledge, draft articles or video scripts, and archive published work. All included templates, workbench dashboards, and folder names are written in Chinese.",
+    "Unlike generic note templates that overwrite existing files or modify Obsidian settings, this skill runs a dedicated Python setup script with a preview step first. It separates incoming sources, evergreen knowledge, active drafts, published outputs, and system templates into numbered directories, writes a small manifest file for compatibility, and leaves every existing note and hidden editor config untouched.",
+    "Whether you are starting from scratch, upgrading an older version of the layout, or connecting an existing vault, you finish with a verified workspace containing ready-to-use templates for content briefs and spoken scripts. You also get clear guidance on where new ideas and drafts belong, while bulk file moves, renames, or Git setup never run automatically without approval."
+  ],
+  "capabilities": [
+    "Audits an existing Obsidian vault and reports whether its content-production folders and templates are ready.",
+    "Previews planned directory and template additions with a dry-run mode before touching your local disk.",
+    "Separates raw sources, permanent knowledge notes, writing drafts, spoken scripts, and published archives cleanly.",
+    "Preserves all existing user notes, custom templates, and hidden Obsidian settings without overwriting anything.",
+    "Upgrades legacy v1 content vaults to the v2 manifest and folder layout safely."
+  ],
+  "useCases": [
+    "You want to start a new Chinese Obsidian vault organized specifically for research, drafting, and publishing articles.",
+    "You already have hundreds of Obsidian notes and want to add a publishing workflow without reorganizing old files.",
+    "Your writing tool cannot find your content templates and you need to check which folders are missing.",
+    "You want to upgrade an older v1 knowledge vault layout to the latest structure without losing notes."
+  ],
+  "howItWorks": [
+    "The agent asks for or locates your target local directory without guessing default folder paths.",
+    "It runs a Python check script to inspect whether the folder layout is missing, incomplete, or ready.",
+    "If changes are needed, it runs a dry-run preview and explains which folders and Chinese templates will be added.",
+    "After initialization, it re-runs the check and verifies key entry dashboards and draft templates are in place.",
+    "It hands back the vault path along with clear entry points for new clips, ideas, drafts, and published pieces."
+  ],
+  "requirements": [
+    "Python 3 to run the vault inspection and initialization script",
+    "Obsidian or any Markdown editor to open and work inside the local folder"
+  ],
+  "examplePrompts": [
+    "Set up a new Obsidian content vault in my Documents folder for research and article writing.",
+    "Check my existing Obsidian vault to see if it matches the content-production structure.",
+    "Connect my current notes folder to the publishing workflow without moving or editing my old notes.",
+    "Upgrade my older v1 content vault to the new layout and verify all templates are ready."
+  ],
+  "tags": [
+    "obsidian",
+    "knowledge-base",
+    "chinese",
+    "workflow",
+    "markdown"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "tagline": "Applies fifteen classic business and marketing principles to diagnose bottlenecks and plan concrete 48-hour experiments.",
+  "overview": [
+    "Marketing Principles helps founders, solo operators, and marketing leads cut through tactic overload when evaluating tough strategic choices, fixing stalled growth, or deciding what to test next. It draws on fifteen foundational ideas from thinkers like Drucker, Ogilvy, Godin, Buffett, Munger, Bezos, and Jobs, offered in quick gut-check, standard analysis, or deep roadmap modes.",
+    "Rather than handing out broad advice after a vague question, the skill requires three mandatory intake answers first: what you sell and at what price, your current business stage, and the exact decision or obstacle in front of you. If it cannot identify a specific action you can take within 48 hours, it asks another clarifying question before recommending anything.",
+    "It matches common bottlenecks—such as low awareness, losing to rivals, or poor conversion—to targeted principle pairs via a Decision Engine table, fills in structured worksheets like experiment briefs and assumption audits, and finishes every recommendation with a mandatory Inversion Critique listing how the plan could fail and how to prevent each risk."
+  ],
+  "capabilities": [
+    "Enforces a three-question business intake before advising so recommendations fit your price point and stage.",
+    "Maps common growth bottlenecks to fifteen core principles covering strategy, brand, execution, risk, and distribution.",
+    "Adapts depth across a quick gut-check, a full multi-principle analysis, or a strategic implementation roadmap.",
+    "Provides fill-in-the-blank templates for positioning statements, assumption audits, experiment briefs, and failure worksheets.",
+    "Requires a concrete 48-hour first step (or smaller 2-hour test) alongside every strategic recommendation.",
+    "Includes a mandatory Inversion Critique identifying specific failure modes, preventions, and success metrics."
+  ],
+  "useCases": [
+    "Your marketing team is stretched across too many channels and you need a framework to pick the two activities that actually compound.",
+    "You are debating a costly ad campaign or pricing change and want to stress-test what could make it fail before spending money.",
+    "Your homepage traffic is steady but conversions are flat, and you need a focused first-principles rewrite and 48-hour test plan."
+  ],
+  "howItWorks": [
+    "Asks three required context questions about your offer, business stage, and specific obstacle before giving any advice.",
+    "Matches your situation to a problem pattern in its Decision Engine and selects one to three relevant marketing principles.",
+    "Applies structured templates—such as an experiment brief or assumption audit—to build a tailored action plan with 48-hour next steps.",
+    "Runs an Inversion Critique to surface likely failure modes and preventions, defines success metrics, and offers follow-up refinement."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Should we launch a sponsored podcast test next month? Walk me through your intake questions and stress-test the idea.",
+    "Our landing page gets decent traffic from search, but signups are weak—apply marketing principles to diagnose and fix it.",
+    "Give me a quick strategic gut-check on whether we should target enterprise buyers or stay focused on small agencies.",
+    "Run an inversion analysis on our Q3 customer acquisition plan and give me concrete 48-hour actions."
+  ],
+  "tags": [
+    "marketing strategy",
+    "first principles",
+    "decision making",
+    "growth",
+    "business frameworks"
+  ]
+}

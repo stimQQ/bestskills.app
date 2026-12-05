@@ -1,0 +1,41 @@
+{
+  "tagline": "Screens Chinese A-share companies for financial fraud and risk signals using a 7-layer checklist.",
+  "overview": [
+    "Minesweeper is a financial report screening tool for investors, analysts, and students researching companies listed on China's A-share stock markets. Based on Tang Chao's Chinese accounting book on reading financial statements, it helps you spot warning signs in annual reports before investing time or money. Instructions and output reports are formatted primarily in Chinese.",
+    "Instead of summarizing a stock broadly, the skill follows a structured exclusion mindset. It pulls 10 years of income statements, balance sheets, cash flows, audit opinions, shareholder records, and industry peer medians through the Tushare API, downloads the full annual report PDF to extract footnote details like freight expenses and R&D capitalization, and evaluates over two dozen rules across seven risk layers.",
+    "You receive a full graded report right in the chat—showing PASS, WARN, FAIL, or SKIP with real numbers, a weighted risk score, and an overall rating from Low Risk to Instant Reject—plus saved markdown files in an output folder. It is strictly a risk-screening checklist, not investment advice or a stock-picking system."
+  ],
+  "capabilities": [
+    "Resolves a Chinese company name or A-share ticker and pulls 10 years of structured financial statements and peer medians.",
+    "Downloads the latest annual report PDF and converts it to text to check footnotes that summary APIs omit.",
+    "Applies Layer 0 instant-reject checks for non-standard audit opinions or missed April 30 filing deadlines.",
+    "Cross-checks margins, cash flow vs. net profit, high cash paired with high debt, inventory turnover, and receivables growth.",
+    "Flags non-financial risks such as auditor changes, CFO resignations, major shareholder sell-offs, and regulatory penalties.",
+    "Outputs a scored report in chat and saves raw data, report, and calculation logs to a dedicated stock folder."
+  ],
+  "useCases": [
+    "You are considering buying an A-share stock and want a quick red-flag check before reading the full 200-page annual report.",
+    "You want to compare a company's gross margins, receivables, and inventory turnover against industry peers over 10 years.",
+    "You need an organized breakdown of footnote risks like related-party fund occupation, top customer concentration, and R&D capitalization.",
+    "You are studying Tang Chao's financial statement analysis method and want a worked checklist log for a real listed company."
+  ],
+  "howItWorks": [
+    "Takes an A-share stock code or Chinese company name and an optional target year, looking up the ticker online if needed.",
+    "Runs a Python script to fetch 10 years of statements, audit history, shareholder data, and peer benchmarks from Tushare Pro.",
+    "Searches for and downloads the company's annual report PDF, converting it to plain text with pdftotext to inspect footnotes.",
+    "Evaluates every quantitative and qualitative rule across seven layers, computes base and combination risk scores, and prints the full report while saving local logs."
+  ],
+  "requirements": [
+    "Python 3.9 or newer with the tushare, pandas, and requests packages installed",
+    "A free Tushare Pro account and API token (TUSHARE_TOKEN) saved in the project environment",
+    "Poppler's pdftotext command-line tool installed to convert downloaded annual report PDFs into searchable text",
+    "Internet access for Tushare API queries and web search to locate official A-share annual report PDFs"
+  ],
+  "examplePrompts": [
+    "Run a financial minesweeper check on A-share stock 600519.",
+    "Check Kweichow Moutai's 2024 annual report for accounting red flags.",
+    "Screen 000858 for cash flow and receivables anomalies over the past 10 years.",
+    "Analyze this Chinese listed company for fraud signals and save the full checklist log."
+  ],
+  "tags": ["finance", "a-shares", "financial statements", "risk analysis", "chinese"]
+}

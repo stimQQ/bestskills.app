@@ -1,0 +1,41 @@
+{
+  "tagline": "Assembles 16 paid-traffic specialists to plan, audit, track, and scale Meta, Google, and YouTube ad campaigns.",
+  "overview": [
+    "Traffic Masters is designed for media buyers, performance marketers, and business owners managing paid acquisition campaigns across Meta Ads, Google Ads, and YouTube Ads. Part of the Xquads open-standard skill collection, its instructions and default responses are written in Brazilian Portuguese unless you explicitly request English or another language for your campaign work.",
+    "Rather than answering ad questions from general marketing advice, the skill starts with a Traffic Chief who assesses your request and routes it to one of 15 focused specialists—covering practitioners like Pedro Sobral, Kasim Aslam, Molly Pittman, Depesh Mandalia, Ralph Burns, Tom Breeze, and Nicholas Kusmich, plus dedicated roles for pixel tracking, creative analysis, budgeting, and scaling. It pairs these personas with nine structured tasks, two multi-agent workflows for account audits and campaign launches, and platform benchmark data.",
+    "You receive step-by-step campaign strategies, ad account audit checklists, pixel and tracking setup plans, creative briefs, and budget-scaling guidance. Because the skill runs purely on conversation without direct ad-account connections, you provide your own performance metrics and context, and interactive tasks pause for your answers at each step before moving forward."
+  ],
+  "capabilities": [
+    "Routes paid-media questions through a Traffic Chief to 15 platform and performance specialists.",
+    "Covers Meta Ads, Google Ads, and YouTube Ads strategy, media buying, creative testing, and scaling.",
+    "Executes nine structured tasks including account audits, budget management, tracking setup, and diagnostics.",
+    "Runs two multi-agent workflows for full ad-account audits and coordinated campaign launches.",
+    "Checks campaign metrics and deliverables against bundled platform benchmarks and quality checklists."
+  ],
+  "useCases": [
+    "Your Meta Ads cost per acquisition is climbing and you want a structured account audit covering creatives, audiences, and tracking.",
+    "You are launching a new product on Google Ads or YouTube Ads and need a full campaign architecture and budget plan.",
+    "You want to set up clean pixel and conversion tracking before scaling ad spend across multiple channels.",
+    "You need fresh ad creative angles and performance diagnostics grounded in media-buying playbooks."
+  ],
+  "howItWorks": [
+    "Loads the Traffic Chief persona and routing catalog, greets you in Brazilian Portuguese, and gathers your campaign context.",
+    "Selects the appropriate specialist among the 15 paid-traffic experts based on your platform, metric issue, or stage.",
+    "Walks through the matching task script or multi-agent workflow step by step, asking for account metrics or goals at required checkpoints.",
+    "Verifies the recommendations against the output quality checklist before handing back your strategy, audit, or tracking plan."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Use Traffic Masters to audit our Meta Ads account metrics and diagnose why our ROAS dropped this month.",
+    "Route me to a YouTube Ads specialist to build a campaign launch strategy and creative plan.",
+    "Walk me through setting up conversion tracking and pixel events before we increase our daily ad budget.",
+    "Run the campaign launch workflow in English for a B2B software trial on Google Ads and Meta Ads."
+  ],
+  "tags": [
+    "paid traffic",
+    "meta ads",
+    "google ads",
+    "media buying",
+    "portuguese"
+  ]
+}

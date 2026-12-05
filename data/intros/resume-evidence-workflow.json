@@ -1,0 +1,42 @@
+{
+  "tagline": "Builds a reusable Markdown career-evidence bank, maps your experience to any job description, and delivers tailored resumes or editable HTML.",
+  "overview": [
+    "Resume Evidence Workflow helps job seekers and career changers organize their actual work history into a reusable Markdown evidence bank before tailoring resumes for specific roles. Instead of rewriting a resume from scratch for each application or inventing vague claims, it separates verified facts from how those facts are styled for a given job posting.",
+    "The process runs across modular stages you can enter at any point: inventorying existing resumes, transcripts, or dictated voice notes; running a three-pass deep dive to uncover hidden business impact; decoding a job description into a direct, adjacent, and missing-evidence matrix; and rewriting content within clear structure rules. When you supply a resume once, it saves reusable Markdown and layout profile files (named in Chinese by default, alongside bilingual support) so you do not have to re-upload the same PDF every time.",
+    "You end up with a tailored, verified application resume—or an interactive editable HTML version with one-click copy fields for employer name, job title, dates, and bullets on online job portals—plus an updated evidence bank whenever new metrics surface. It stops before inventing unverified details, requires your approval before dropping existing roles, and avoids drifting into mock interview prep."
+  ],
+  "capabilities": [
+    "Extracts career facts from existing resumes, project notes, transcripts, or dictated audio narratives into a portable Markdown bank.",
+    "Saves reusable base-resume and layout-profile files so future job applications skip repetitive PDF parsing.",
+    "Decodes job descriptions into must-haves, ATS keywords, and a matrix showing direct, adjacent, weak, and absent evidence.",
+    "Separates full-time jobs, internships, and non-employment projects transparently without inflating relationship types.",
+    "Outputs tailored Markdown resumes or an interactive, editable HTML resume with copy buttons for online application forms.",
+    "Syncs newly recalled metrics or corrections back to the career-evidence bank without overwriting your base resume automatically."
+  ],
+  "useCases": [
+    "You want to interview yourself thoroughly about past projects once so future job applications take minutes instead of hours.",
+    "You found a target job posting and want an honest gap analysis before deciding which experiences to highlight or compress.",
+    "You have messy voice-note transcripts describing your recent work and need them turned into structured, verifiable resume bullets.",
+    "You are applying across different role families or languages and want to preserve separate tailored versions without losing your master record."
+  ],
+  "howItWorks": [
+    "Inventories your uploaded resumes, portfolios, or voice transcripts and saves reusable base-resume and layout files if none exist yet.",
+    "Guides a three-pass deep dive—recall, lateral value scan, and selective follow-up—confirming neutral facts before storing them in the evidence bank.",
+    "Breaks down the target job description and shows a requirement-to-evidence matrix explaining what to emphasize, compress, or flag as a gap.",
+    "Rewrites the resume using verified evidence, checks every before-and-after edit, delivers Markdown or editable HTML, and saves any newly confirmed facts."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Read my current resume and help me build a reusable career-evidence bank by digging into my last three engineering projects.",
+    "Here is a senior product manager job description; build a requirement-to-evidence matrix against my evidence bank before rewriting.",
+    "Turn these dictated notes about my internship into verified career evidence and tailor a one-page resume for this data analyst role.",
+    "Update my base resume into an editable HTML version tailored for this posting, and show me every before-and-after change."
+  ],
+  "tags": [
+    "resume",
+    "job search",
+    "career",
+    "markdown",
+    "tailoring"
+  ]
+}

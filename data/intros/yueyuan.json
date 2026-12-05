@@ -1,0 +1,44 @@
+{
+  "tagline": "Conducts rigorous Chinese BaZi birth-chart analysis using classical ZiPing rules, blind validation, and interactive HTML reports.",
+  "overview": [
+    "Yueyuan is a Chinese-language BaZi (Four Pillars of Destiny) analysis skill designed for astrology learners, researchers, and curious users who want structured, falsifiable readings rather than vague fortune-telling. Drawing on classical ZiPing texts alongside Blind School cross-validation, its instructions and reports are written in Chinese and enforce strict rules against fatalism, sycophancy, and ungrounded numerical scoring.",
+    "Unlike ordinary AI chat readings that guess or bend interpretations to match whatever story you share first, Yueyuan uses a two-phase blind validation protocol. It first locks in an independent structural chart reading and pre-registered predictions before looking at your life history, then checks your feedback against four states—hit, partial hit, miss, or unknown—without retroactively altering the locked baseline. Every claim carries an evidence grade, a rule hierarchy level, and an explicit uncertainty rating.",
+    "The skill covers natal strength, pattern classification, useful gods across six dimensions, seasonal climate balancing, luck cycles, and domain tendencies for career, wealth, relationships, family, academics, and wellbeing. When environment support allows, it outputs a self-contained visual HTML report formatted for both beginners and advanced practitioners, though birth-hour calculation requires either its bundled Python script or a chart you already generated."
+  ],
+  "capabilities": [
+    "Calculates or verifies Four Pillars, hidden stems, ten gods, void branches, and luck cycles via its Python engine.",
+    "Runs a two-phase blind pre-registration and posterior validation workflow to prevent hindsight bias.",
+    "Labels every judgment with evidence grades, rule hierarchy tiers, and low, medium, or high uncertainty levels.",
+    "Tracks competing interpretations side by side for borderline charts instead of forcing a single answer.",
+    "Separates plain-language takeaways from technical classical derivations so beginners and experts can both follow.",
+    "Generates a styled, self-contained HTML birth-chart report with clear cultural and non-medical disclaimers."
+  ],
+  "useCases": [
+    "You want an analytical BaZi reading of your birth data that states its uncertainty and reasoning steps openly rather than making sweeping claims.",
+    "You already have your Four Pillars chart and want to test specific past years against pre-registered chart predictions without leading the AI.",
+    "You study classical ZiPing and Blind School methods and want a multi-school comparison showing where traditions agree or diverge.",
+    "You want a clean visual HTML report explaining your favorable five-element tendencies in everyday, non-jargon language."
+  ],
+  "howItWorks": [
+    "Computes your Four Pillars and luck cycles with the bundled Python engine from your birth date, time, and gender, or validates a chart you provide.",
+    "Evaluates natal balance, classical patterns, sickness-and-medicine dynamics, climate adjustment, and six-dimensional useful gods with explicit rule priorities.",
+    "Locks in a Phase A blind forecast of high-probability themes and falsification conditions before checking any personal life events you share.",
+    "Compares your feedback in Phase B using four verification states, narrows competing hypotheses when evidence supports it, and produces an HTML or Markdown report."
+  ],
+  "requirements": [
+    "Python 3 with the lunar-python package (optional; needed only for automatic birth-chart calculation from birth date and time instead of pasting an existing chart)."
+  ],
+  "examplePrompts": [
+    "Analyze my BaZi chart for a male born on 1995-08-14 at 10:30 AM and give me a blind Phase A forecast first.",
+    "Here are my Four Pillars and luck cycles—run a deep multi-school analysis and explain the favorable elements in plain Chinese.",
+    "Let us verify my chart: I have not shared my past events yet, so lock your predictions before I tell you what happened in 2022.",
+    "Check my career and relationship tendencies from this BaZi chart and generate the HTML report."
+  ],
+  "tags": [
+    "bazi",
+    "astrology",
+    "chinese",
+    "zi-ping",
+    "html report"
+  ]
+}

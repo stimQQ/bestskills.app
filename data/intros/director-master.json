@@ -1,0 +1,46 @@
+{
+  "tagline": "Guides Chinese screenplays through directing style, pacing, shot breakdowns, and a nine-column Excel storyboard.",
+  "overview": [
+    "Director Master (山音超级导演大师) is a Chinese-language directing and storyboarding workflow for filmmakers, video creators, and writers who want to turn scripts or rough story outlines into production-ready shooting plans. It integrates with a companion Chinese screenwriting skill or accepts any existing screenplay, rough text, synopsis, or draft storyboard you bring.",
+    "Rather than dumping an entire shot list at once, the skill enforces a strict five-stage process with user sign-off at every step: establishing directorial tone across six creative dimensions using built-in style guides for dozens of film genres, mapping two-track pacing and shot groups, refining only filmable action and dialogue, breaking scenes into batches of shots, and exporting a styled nine-column spreadsheet. Its writing rules forbid unfilmable inner thoughts or vague summaries, insisting every shot specify visible action, audible sound, and clear narrative intent.",
+    "The final deliverable is a formatted nine-column .xlsx storyboard spreadsheet ready for crew or studio production. Every stage also includes built-in quality checklists covering pacing, camera continuity, visual motifs, dialogue rhythm, and framing variety, which the agent runs silently before each reply and can display whenever you ask for a self-check."
+  ],
+  "capabilities": [
+    "Accepts finished scripts, rough story text, brief outlines, or existing storyboards needing revisions",
+    "Synthesizes directorial approaches across six creative dimensions and dozens of genre style templates",
+    "Maps dual-track plot and emotional pacing, shot density, lens focus, and connected shot groups",
+    "Refines scripts to replace unfilmable internal thoughts with visible action, dialogue, and visual motifs",
+    "Breaks scenes into batches with double-checked camera transitions, framing variety, and complete audio cues",
+    "Exports a formatted nine-column .xlsx storyboard file ready for studio or crew use"
+  ],
+  "useCases": [
+    "You wrote a Chinese short-film script and want step-by-step help picking a visual style, pacing curve, and camera plan.",
+    "You only have a rough story outline and need it organized into scenes and broken down into shootable camera shots.",
+    "You want a clean nine-column Excel storyboard table with shot sizes, camera moves, sound design, and estimated durations.",
+    "You already drafted a storyboard and need a director-level audit of visual transitions and dialogue coverage."
+  ],
+  "howItWorks": [
+    "You provide a script, rough story text, outline, or existing storyboard in Chinese (and the agent organizes rough notes into scenes if needed).",
+    "Step 1 sets the directorial tone through guided questions and genre reference guides, pausing for your approval or edits.",
+    "Step 2 plans scene-by-scene pacing, shot groups, and durations, followed by Step 3 script polishing for camera-ready action and motifs.",
+    "Step 4 breaks scenes into nine-column storyboard previews in manageable batches with continuity and variety checks at each pause.",
+    "Once you approve the full Markdown storyboard, Step 5 converts and formats it into a downloadable .xlsx spreadsheet."
+  ],
+  "requirements": [
+    "A script, rough story text, or outline (the skill operates in Chinese)",
+    "Spreadsheet software (such as Excel, LibreOffice Calc, or Google Sheets) to open the exported .xlsx storyboard file"
+  ],
+  "examplePrompts": [
+    "Help me break this Chinese short-film script into a director treatment and nine-column storyboard.",
+    "I have a rough story outline for a 3-minute suspense short; guide me through directing tone and shot breakdown.",
+    "Plan the pacing wave and shot groups for this dramatic confrontation scene before we write the storyboard.",
+    "Convert my approved scene breakdown into a formatted .xlsx storyboard spreadsheet."
+  ],
+  "tags": [
+    "storyboard",
+    "directing",
+    "filmmaking",
+    "chinese",
+    "xlsx"
+  ]
+}

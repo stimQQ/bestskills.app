@@ -1,0 +1,42 @@
+{
+  "tagline": "Translates abstract brand feelings like edgy, trustworthy, or cozy into concrete colors, fonts, layouts, and motion specs.",
+  "overview": [
+    "Vibe Matcher helps founders, product designers, and creators bridge the gap between a gut feeling and concrete visual decisions. When you know you want a site or brand to feel warm, playful, or authoritative—but cannot name the exact hex codes, fonts, or spacing—this skill translates mood words into a structured visual specification.",
+    "Rather than treating adjectives as one-size-fits-all cliches, it asks about your domain, audience, and medium first. Edgy means one thing for a developer portfolio and another for an e-commerce store; trustworthy looks different in healthcare than in banking. It builds a complete Visual DNA covering palette roles, typography weights, grid structure, animation speeds, and psychological rationale.",
+    "You walk away with an actionable style blueprint and reference directions you can hand directly to a designer, feed into a token generator, or adapt across web, mobile touch screens, print layouts, and VR spaces. It focuses strictly on visual direction and specifications rather than writing front-end code, brand strategy, or marketing copy."
+  ],
+  "capabilities": [
+    "Translate emotional mood words into primary, secondary, accent, and neutral hex palettes",
+    "Recommend heading and body font families, weights, and sizing matched to brand tone",
+    "Define grid systems, whitespace density, and visual hierarchy tailored to your industry",
+    "Specify interaction pacing and motion patterns from snappy hovers to slow transitions",
+    "Adapt the same visual personality across web, mobile touch interfaces, print, and VR",
+    "Resolve conflicting mood requests by pairing a dominant feel with selective accents"
+  ],
+  "useCases": [
+    "You are launching a meditation app and want it to feel premium and warm rather than sterile or corporate.",
+    "You need your software engineering portfolio to feel bold and distinctive without scaring off enterprise hiring managers.",
+    "Your team agrees the current dashboard feels dated, and you need concrete font, color, and spacing updates to modernize it.",
+    "You are bringing a web brand to printed brochures and need guidance on shifting colors and hierarchy for static pages."
+  ],
+  "howItWorks": [
+    "Asks for your primary and secondary mood words, product category, target audience, and any fixed brand constraints.",
+    "Calibrates each emotion against industry conventions and current design trends so the aesthetic fits your real users.",
+    "Assembles a complete Visual DNA specification covering colors, typography, layout system, and interaction timing.",
+    "Explains the visual psychology behind every choice and adapts the specs for web, mobile, print, or spatial media if needed."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Make my software engineer portfolio feel edgy and memorable while still looking credible to technical recruiters.",
+    "Translate a playful yet trustworthy vibe into exact colors, Google Fonts, layout rules, and animation speeds for a project management app.",
+    "Our wellness brand feels too cold—give us a warm, high-end visual specification with rationale for each choice.",
+    "Adapt our sleek dark-mode tech brand vibe for a printed event brochure."
+  ],
+  "tags": [
+    "branding",
+    "visual-design",
+    "typography",
+    "color-palette",
+    "aesthetics"
+  ]
+}

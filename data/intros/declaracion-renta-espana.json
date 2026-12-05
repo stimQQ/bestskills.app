@@ -1,0 +1,46 @@
+{
+  "tagline": "Reviews Spanish 2025 income tax drafts or calculates returns from raw documents to uncover missed deductions and savings.",
+  "overview": [
+    "Filing Spain's personal income tax (IRPF) for the 2025 tax year involves juggling national rules alongside hundreds of regional deductions and four independent Basque and Navarre tax regimes. Designed for Spanish taxpayers and written in Spanish, this assistant guides you through either auditing an existing tax draft or building a return from payslips, bank certificates, and freelance invoices.",
+    "Instead of relying on rough AI guesses, it follows a structured five-phase workflow backed by official AEAT and regional tax manuals. It detects whether you live under Spain's common regime or a foral territory (Navarra, Alava, Bizkaia, or Gipuzkoa), checks strict eligibility rules like age and income caps, and runs exact cent-level Python calculations rather than mental math.",
+    "At the end, you receive a prioritized breakdown of missed deductions with estimated savings, a comparison between individual and joint filing, and a Renta WEB box summary linked back to your source documents. It serves strictly as tax guidance and includes a professional verification checklist rather than replacing a licensed Spanish tax advisor."
+  ],
+  "capabilities": [
+    "Audits AEAT or regional tax drafts to spot missed state and regional deductions",
+    "Prepares full 2025 tax calculations from raw PDFs, spreadsheets, images, and text",
+    "Supports hybrid cases by adding undeclared freelance or investment income to a draft",
+    "Covers all 17 Spanish autonomous communities plus Ceuta, Melilla, and four foral regimes",
+    "Checks exact municipality lists for rural and depopulation tax deductions",
+    "Compares individual versus joint filing outcomes using exact Python decimal math"
+  ],
+  "useCases": [
+    "You downloaded your 2025 Renta WEB draft or received one from a tax preparer and want to double-check for missed regional deductions.",
+    "You are an autonomo (freelancer) in Spain with invoices, payslips, and bank statements and need to estimate your IRPF return before filing.",
+    "You have a standard tax draft that is missing crypto trades, stock sales, or a property sale you need to factor in.",
+    "You are married and want to see the exact euro difference between filing individually or jointly for 2025."
+  ],
+  "howItWorks": [
+    "Identifies your fiscal residence (common regime or Navarra/Basque foral territory) and whether you are reviewing a draft, preparing from scratch, or combining both.",
+    "Collects your AEAT draft PDF or extracts and confirms figures from raw payslips, bank certificates, and invoices.",
+    "Asks targeted questions in small batches about your family, municipality, housing, donations, and investments to test eligibility for deductions.",
+    "Runs Python scripts with exact decimal arithmetic across state and regional tax brackets to compare individual and joint filing.",
+    "Presents a prioritized summary of applicable deductions, estimated savings, Renta WEB box mappings, and items to verify with a professional."
+  ],
+  "requirements": [
+    "Python 3 available if you want automated exact bracket and decimal calculations (recommended)",
+    "Your 2025 AEAT/foral tax draft PDF or raw financial documents (payslips, bank certificates, invoices)"
+  ],
+  "examplePrompts": [
+    "Review my 2025 Spanish AEAT tax draft PDF and check if I missed any regional deductions.",
+    "Help me calculate my 2025 Spanish IRPF return from my payslips and freelance invoices.",
+    "I live in a small town in La Rioja and have a mortgage—what 2025 Spanish tax deductions could apply to me?",
+    "Compare whether individual or joint filing saves more money on my Spanish tax draft."
+  ],
+  "tags": [
+    "spain",
+    "taxes",
+    "irpf",
+    "finance",
+    "spanish"
+  ]
+}

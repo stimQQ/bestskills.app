@@ -1,0 +1,44 @@
+{
+  "tagline": "Extracts text from YouTube videos, web articles, or PDFs and automatically builds a five-step action plan you can ship.",
+  "overview": [
+    "Learn This is an English-language productivity workflow for builders, learners, and creators who want to turn online content into real projects instead of letting bookmarks pile up. Given a single link to a YouTube video, blog post, or PDF document, it automatically identifies the source format, pulls out the full text, and converts the key ideas into a structured implementation plan.",
+    "Instead of stopping at a generic summary, the skill pairs automated content extraction with the Ship-Learn-Next planning method. For YouTube links, it downloads and cleans auto-generated captions into a readable transcript; for web articles, it uses Mozilla Readability or Trafilatura (falling back to basic HTML parsing); for PDFs, it downloads the file and extracts plain text before distilling actionable lessons into a four-to-eight-week quest.",
+    "At the end of a run, you receive two saved files in your working folder: a clean plain-text transcript or document file of the extracted source material and a markdown plan breaking your project into five progressive iterations, starting with a concrete first version you can build and share this week."
+  ],
+  "capabilities": [
+    "Detects whether a submitted link points to a YouTube video, YouTube Short, web article, or PDF document.",
+    "Downloads YouTube auto-captions and strips timestamps and duplicate lines into a clean text transcript.",
+    "Extracts main article body text from blogs and web pages using Readability, Trafilatura, or HTML parsing fallback.",
+    "Downloads PDF documents and converts them to plain text when Poppler's pdftotext utility is installed.",
+    "Generates a five-rep Ship-Learn-Next markdown plan focused on deliverable weekly iterations rather than passive notes."
+  ],
+  "useCases": [
+    "You found a 45-minute technical talk on YouTube and want both a clean transcript and a concrete plan to build a prototype this week.",
+    "You bookmarked a long engineering blog post and want to turn its core lessons into a structured multi-week learning project.",
+    "You want to download a research paper PDF, extract its text locally, and map out practical experiments to test its ideas."
+  ],
+  "howItWorks": [
+    "Inspects the URL pattern or HTTP headers to classify the link as a YouTube video, PDF file, or standard web article.",
+    "Runs the matching command-line extraction workflow to save a cleaned text file titled from the video, article, or document name.",
+    "Reads the saved text file, identifies actionable takeaways, and organizes them into a five-step Ship-Learn-Next progression.",
+    "Saves the plan as a markdown file alongside the transcript and prompts you to commit to shipping your first weekly iteration."
+  ],
+  "requirements": [
+    "yt-dlp and Python 3 for downloading and cleaning YouTube video transcripts (the workflow tries Homebrew installation if yt-dlp is missing).",
+    "reader (npm) or trafilatura (pip) for cleaner web article extraction, though a basic curl and Python HTML fallback is built in.",
+    "pdftotext (from the Poppler package, optional) to convert downloaded PDFs into plain text."
+  ],
+  "examplePrompts": [
+    "learn-this https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "Extract the main text from this engineering article and turn it into a 5-step action plan: https://example.com/guide",
+    "Help me plan how to apply the ideas from this PDF paper: https://example.com/research-paper.pdf",
+    "Weave this blog post into a weekly build quest I can start today."
+  ],
+  "tags": [
+    "learning",
+    "action plan",
+    "youtube",
+    "summarizer",
+    "productivity"
+  ]
+}

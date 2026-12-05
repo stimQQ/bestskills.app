@@ -1,0 +1,45 @@
+{
+  "tagline": "Crafts new-oriental mythic ink-and-color image prompts and rewrites inspired by Shan Hai Jing bestiaries and classical gongbi painting.",
+  "overview": [
+    "Shan Ze School is tailored for illustrators, worldbuilders, and fantasy creators who want Chinese mythic creature and spirit artwork in a refined ink-and-color aesthetic. Whether you start with a rough creature concept or an existing draft prompt, it translates ideas inspired by Shan Hai Jing bestiaries and the Shan Ze visual tradition into clear, generation-ready prompts.",
+    "Instead of referencing living artists by name in the final prompt—which many generators handle inconsistently or restrict—the skill converts those requests into concrete art-historical grammar. It structures every prompt across four layers: fine baimiao and iron-wire linework, mineral pigments like cinnabar and malachite, ink-wash smoke negative space, and silk or xuan-paper textures, paired with negative constraints that block oil impasto, anime cel shading, or neon sci-fi drift.",
+    "If your AI environment includes an image generation tool, it can produce the picture directly; otherwise it gives you ready-to-use English prompt templates, single-axis variations, and concise style notes. It is tailored to mythic bestiary and ink-and-color illustration, not photorealistic cosplay, contemporary graphic design, Western fantasy, or academic art-history classification."
+  ],
+  "capabilities": [
+    "Translates living-artist style requests into concrete East Asian gongbi, xieyi, and mineral-pigment visual terms.",
+    "Chooses fitting mythic compositions such as floating bestiary plates, horizontal handscrolls, or screen-painting tableaus.",
+    "Builds structured four-layer prompts covering linework, traditional mineral colors, ink mist atmosphere, and paper finish.",
+    "Adds strict negative prompts to prevent 3D renders, anime cel shading, Western chiaroscuro, or plastic gloss.",
+    "Rewrites rough or generic fantasy drafts while preserving your original creature or scene subject.",
+    "Creates controlled variations by shifting one dimension at a time, such as pigment focus or anatomy."
+  ],
+  "useCases": [
+    "You have a rough idea for a multi-tailed spirit beast and want a detailed ink-and-color illustration prompt.",
+    "You wrote an image prompt that looks too much like generic 3D fantasy and want it rewritten in classical mythic ink style.",
+    "You want four variations of the same Shan Hai Jing deity scene changing only composition or mineral pigment balance.",
+    "You need a brief visual breakdown explaining which brushwork and paper cues define this aesthetic."
+  ],
+  "howItWorks": [
+    "Identifies your subject—such as a mythic creature, spirit, deity, or artifact—and checks that it fits new-oriental fantasy.",
+    "Selects a composition format like a blank-space floating figure, handscroll pursuit, or sealed bestiary plate.",
+    "Loads deeper art-historical vocabulary from its bundled style-grammar reference when detailed variations are requested.",
+    "Assembles the prompt across structure, pigment, atmosphere, and paper-grain layers, stripping out any living artist names.",
+    "Attaches negative constraints and either generates the image directly (if an image tool is available) or outputs the final prompt."
+  ],
+  "requirements": [
+    "An external AI image generator (or an agent with an image-generation tool) if you want to render pictures from the prompts."
+  ],
+  "examplePrompts": [
+    "Write a mythic ink-and-color prompt for a nine-tailed fox spirit resting beneath flowering plum branches.",
+    "Rewrite this prompt into Shan Ze school gongbi ink style without naming any living artist.",
+    "Give me three prompt variations for a Shan Hai Jing sea serpent shifting only the composition and pigment accents.",
+    "Explain briefly what brushwork and paper features make this style distinct for my prompt workflow."
+  ],
+  "tags": [
+    "image prompts",
+    "chinese ink",
+    "mythology",
+    "illustration",
+    "gongbi"
+  ]
+}

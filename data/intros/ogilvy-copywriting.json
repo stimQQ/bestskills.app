@@ -1,0 +1,36 @@
+{
+  "tagline": "Applies David Ogilvy's direct-response advertising rules to write and critique copy built to sell.",
+  "overview": [
+    "Ogilvy Copywriting brings David Ogilvy's classic advertising rules to writers, marketers, founders, and anyone drafting persuasive copy. Whether you are writing a landing page, product description, email newsletter, print ad, or video script, it shifts the focus away from clever wordplay toward clear, specific information that convinces buyers to act.",
+    "Rather than just asking an AI to write catchy slogans, this skill enforces Ogilvy's strict priority order: locking in product positioning and psychological audience targeting first, distilling a single competitive benefit promise, maintaining a consistent brand image, and finding a simple big idea. It supplies concrete rules for headline length, fact-dense body copy, photo captions, editorial layouts, and video pacing.",
+    "You get copy drafts, headline options, or structured critiques backed by Ogilvy's 10 diagnostic questions and quick-reference table. Because the material is adapted from Ogilvy's 1963 to 1983 books and newspaper ads, it includes no code scripts or automated layout templates and works best when you supply real product facts."
+  ],
+  "capabilities": [
+    "Defines positioning by what the product does and which buyer mindset it serves before drafting a single line.",
+    "Narrows scattered selling points down to one concrete, defensible consumer benefit promise.",
+    "Writes informative 8-to-12-word headlines featuring the brand name, promise, news angle, and target audience.",
+    "Replaces vague praise adjectives with specific product facts, helpful reader advice, and story-driven photo captions.",
+    "Applies video ad rules favoring strong openings, visual demos, on-camera speakers, and restrained background music.",
+    "Audits existing ads or landing pages against a 10-point diagnostic checklist to spot buried news or weak hooks."
+  ],
+  "useCases": [
+    "You are launching a product and your current landing page headline sounds clever but fails to explain the benefit.",
+    "You want to rewrite a flat email campaign into long-form, fact-rich copy that answers serious buyers' questions.",
+    "You need feedback on a product video script to make sure the opening hooks viewers and the visuals carry the proof.",
+    "You are reviewing draft ads for your team and want an objective checklist to cut fluff and sharpen the main promise."
+  ],
+  "howItWorks": [
+    "Reviews your product details and asks or confirms the two positioning questions: what it does and who it is for.",
+    "Selects one primary benefit promise and a clear big idea before choosing angles or formats.",
+    "Drafts or revises headlines, body copy, image captions, or video scenes using Ogilvy's print, digital, and broadcast rules.",
+    "Checks the draft against the 10 diagnostic questions to verify facts, clarity, and whether the product stays the hero."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Rewrite our SaaS landing page headline and hero copy using Ogilvy's principles.",
+    "Critique this product launch email and tell me where the main promise gets buried.",
+    "Write three long-form direct-response ad drafts for our ergonomic desk chair based on these specs.",
+    "Review this 30-second video ad script and suggest a stronger opening and visual demonstration."
+  ],
+  "tags": ["copywriting", "advertising", "headlines", "marketing", "landing pages"]
+}

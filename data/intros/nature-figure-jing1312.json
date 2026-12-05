@@ -1,0 +1,46 @@
+{
+  "tagline": "Creates submission-grade Nature and journal figures in Python, R, or the FigureForge browser editor with SVG, PDF, and 600 dpi TIFF outputs.",
+  "overview": [
+    "Nature Figure helps scientists and PhD researchers design publication-grade multi-panel figures for leading journals and conferences such as Nature, Science, Cell, NeurIPS, and ICLR. Instead of treating plots as isolated pretty charts, it requires defining a one-sentence scientific claim and evidence hierarchy first, then organizes panels around one primary hero figure supported by subordinate data.",
+    "It routes requests along two distinct tracks: no-code users are sent to FigureForge, an interactive browser editor with 22 templates, 16 palettes, and 83 pre-built atlas panels, while scripted workflows ask you to choose Python (Matplotlib and Seaborn) or R (ggplot2, patchwork, and ComplexHeatmap) and stick exclusively to that language for all plotting and visual checks. Hard-coded journal rules enforce final print font sizes of 5 to 7 points, keep legends outside data areas, and unify color families across panels.",
+    "Every scripted figure exports through one helper into editable SVG, TrueType PDF, and 600 dpi TIFF files alongside source-data traceability, sample sizes, and statistical notes. It intentionally skips interactive web dashboards such as Plotly, Altair, or Bokeh, exploratory-only plots without a publication target, 3D or GIS maps, and Illustrator-first infographics."
+  ],
+  "capabilities": [
+    "Triages no-code layout requests to the FigureForge browser editor with 22 templates, 16 palettes, and 83 atlas panels.",
+    "Enforces strict single-language execution in either Python or R for drawing, previewing, exporting, and visual quality checks.",
+    "Applies print-scale typography (5 to 7 points for 183 mm double-column layouts) so labels never shrink unreadably.",
+    "Keeps legends and statistical summaries outside dense data regions using frameless headers or direct labels.",
+    "Covers multi-panel grids, heatmaps, radar plots, forest plots, trend lines, and dark microscopy or volume image plates.",
+    "Exports matched submission bundles containing editable SVG, TrueType PDF, and 600 dpi TIFF outputs."
+  ],
+  "useCases": [
+    "You have experimental CSV tables and need a multi-panel Nature double-column figure coded cleanly in Python or R.",
+    "You want to prototype a manuscript figure layout visually without writing code using drag-and-drop templates and curated palettes.",
+    "Your draft journal figure has tiny tick labels and overlapping legends after scaling to column width and needs a submission audit.",
+    "You need a consistent color system and matched vector plus 600 dpi raster exports across five independent manuscript figures."
+  ],
+  "howItWorks": [
+    "Routes visual layout requests directly to the FigureForge browser editor, or pauses on scripted tasks to confirm Python or R.",
+    "Establishes a figure contract defining the central scientific claim, panel evidence roles, archetype, and journal width dimensions.",
+    "Reuses matching geometries and palettes from 83 bundled showcase panels and applies publication typography and legend rules.",
+    "Checks runtime packages, renders the figure in the chosen backend, audits visual quality, and exports SVG, PDF, and 600 dpi TIFF files."
+  ],
+  "requirements": [
+    "For the Python track: Python with matplotlib, seaborn, and numpy (plus optional LaTeX if math-rich labels require text.usetex).",
+    "For the R track: R and Rscript with ggplot2, patchwork, ComplexHeatmap, ggrepel, svglite, cairo_pdf, and ragg.",
+    "For the no-code track: A modern web browser to run the FigureForge editor."
+  ],
+  "examplePrompts": [
+    "Use Python to build a two-column Nature figure from results.csv with a hero heatmap and two supporting violin panels.",
+    "I don't want to write code—show me how to lay out a four-panel clinical figure in FigureForge.",
+    "Build this multi-panel transcriptomics figure in R using ggplot2, patchwork, and ComplexHeatmap, and export SVG, PDF, and 600 dpi TIFF.",
+    "Audit my draft manuscript figures for Nature Machine Intelligence typography, color consistency, and legend placement."
+  ],
+  "tags": [
+    "scientific figures",
+    "nature",
+    "matplotlib",
+    "ggplot2",
+    "publication"
+  ]
+}

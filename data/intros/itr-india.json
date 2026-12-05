@@ -1,0 +1,46 @@
+{
+  "tagline": "Prepares and reconciles Indian resident personal income tax returns step by step across both tax regimes.",
+  "overview": [
+    "Salaried employees, freelancers, creators, small business owners, investors, and pensioners who are tax residents in India can prepare ITR-1, ITR-2, ITR-3, or ITR-4 returns accurately for the official e-filing portal. It covers salary, house property, presumptive business receipts, equity and property capital gains, interest, and crypto or virtual digital assets.",
+    "Instead of accepting pre-filled portal numbers blindly, it maps your full financial-year employment timeline first—catching multiple employers or job gaps—and ties every rupee to Form 16s, Form 26AS, AIS/TIS, and bank or broker statements. It checks eligible deductions, selects the right form, and computes tax independently in Python under both old and new regimes to identify the cheaper legal choice.",
+    "You get reconciled income schedules, step-by-step guidance around known portal quirks, and zero-error validation checks before you step in to handle login, tax payment, final submission, and e-verification yourself. Non-resident or RNOR returns, foreign tax credits, GST filings, corporate returns, TDS returns, and forward-looking tax-saving investment recommendations are strictly outside its scope."
+  ],
+  "capabilities": [
+    "Confirm assessment year, residency gate, deadlines, and full-year employment timeline",
+    "Reconcile salary, interest, capital gains, and crypto across Form 16, 26AS, and AIS",
+    "Compute and compare total tax under both old and new Indian tax regimes",
+    "Determine eligibility for ITR-1, ITR-2, ITR-3, or ITR-4 including Form 10-IEA rules",
+    "Check every legitimate old-regime deduction with required supporting proofs",
+    "Guide schedule-by-schedule portal entry and resolve validation errors before filing"
+  ],
+  "useCases": [
+    "You switched jobs mid-year and need to reconcile two Form 16s with Form 26AS and AIS before choosing between old and new tax regimes.",
+    "You earn freelance or creator income alongside salary and stock sales and need help picking between ITR-3 and ITR-4.",
+    "You sold Indian mutual funds or crypto during the year and want every tax schedule verified before you log in to pay and submit."
+  ],
+  "howItWorks": [
+    "Confirms the assessment year, filing deadlines, resident status, and your full April-to-March employment and income timeline.",
+    "Collects your Form 16s, Form 26AS, AIS/TIS, bank statements, broker capital-gains reports, and any deduction receipts.",
+    "Reconciles each income head against source documents and runs an independent Python calculation comparing old and new regimes.",
+    "Selects the appropriate ITR form and walks through filling and confirming each portal schedule while handling known portal quirks.",
+    "Cross-checks the final preview against the independent calculation and hands off exact tax payment, submission, and e-verification steps to you."
+  ],
+  "requirements": [
+    "An active account on the Indian Income Tax e-filing portal (eportal.incometax.gov.in)",
+    "Your financial-year income documents (Form 16s, Form 26AS, AIS/TIS, bank and broker statements, and deduction proofs)",
+    "Python 3 if running the optional employment-timeline and tax calculation verification scripts"
+  ],
+  "examplePrompts": [
+    "Help me prepare my Indian ITR for FY 2025-26—I changed jobs once and also earned freelance income.",
+    "Compare my tax under the old and new regimes using my Form 16, HRA rent receipts, and 80C/80D proofs.",
+    "Check whether I should file ITR-2 or ITR-3 given my salary, mutual fund capital gains, and crypto trades.",
+    "Reconcile my Form 26AS and AIS entries against my bank interest statements and check for portal mismatches."
+  ],
+  "tags": [
+    "india",
+    "income-tax",
+    "itr",
+    "finance",
+    "reconciliation"
+  ]
+}

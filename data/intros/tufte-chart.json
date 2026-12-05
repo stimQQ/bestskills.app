@@ -1,0 +1,43 @@
+{
+  "tagline": "Generates clean, publication-ready SVG and HTML charts following Edward Tufte's minimal-ink design principles.",
+  "overview": [
+    "Tufte Chart is a data visualization builder for analysts, researchers, journalists, and designers who want crisp, honest graphics modeled on Edward Tufte's The Visual Display of Quantitative Information. Rather than giving vague styling tips, it outputs self-contained SVG (a scalable vector image format) or standalone HTML chart files free of decorative clutter.",
+    "Instead of producing default spreadsheet bar charts with heavy gridlines, 3D effects, or separate legends, it applies a strict checklist: zero baselines for bars, range-frame axes spanning only the data bounds, direct endpoint labels, white backgrounds, minimal ink, and colorblind-safe palettes. Bundled Python scripts render time-series lines, small-multiples grids, quartile plots, and range-frame scatters, automatically suggest tables when you have twenty or fewer numbers, and adjust currency over time for inflation. When a dataset fits multiple valid forms, it renders two alternatives side by side so you can choose.",
+    "You end up with clean, inert SVG files—containing no embedded scripts, event handlers, external references, or animations—or self-contained Tufte-styled HTML pages bundled with open-source ET Book typography for reliable offline browser sharing. It focuses strictly on designing, building, or rebuilding charts from raw data rather than critiquing existing graphics or charts."
+  ],
+  "capabilities": [
+    "Renders time-series, small-multiples, quartile, and range-frame scatter charts via Python scripts.",
+    "Replaces cluttered legends and chart boxes with direct labels and range-frame axes.",
+    "Converts historical currency values into inflation-adjusted real terms using a deflation helper.",
+    "Recommends compact supertables instead of charts when datasets have twenty or fewer numbers.",
+    "Renders two valid Tufte chart alternatives side by side for ambiguous data shapes.",
+    "Wraps inert SVG charts in self-contained HTML pages styled with ET Book typography."
+  ],
+  "useCases": [
+    "You have quarterly revenue figures across several regions and want clean small-multiples charts sharing one honest scale.",
+    "You need a minimalist, vector SVG time-series plot adjusted for inflation to drop straight into an academic paper or report.",
+    "You want to rebuild a noisy spreadsheet graphic with direct line labels, zero gridlines, and a standalone web page for sharing."
+  ],
+  "howItWorks": [
+    "Inspects your dataset size and shape to pick the matching Tufte chart type—or advises using a table for small datasets.",
+    "Adjusts monetary time series for inflation if needed and enforces honest baselines, minimal ink, and colorblind-safe contrast.",
+    "Runs bundled Python scripts to output a clean, script-free SVG file (or hand-builds one for custom layouts like supertables).",
+    "Optionally wraps the SVG into a self-contained HTML page with Tufte CSS and local ET Book font assets for offline browser viewing."
+  ],
+  "requirements": [
+    "Python 3 to run the bundled SVG rendering, inflation-adjustment, and HTML wrapper scripts"
+  ],
+  "examplePrompts": [
+    "Plot this 20-year revenue dataset as a Tufte-style SVG line chart adjusted to 2023 dollars.",
+    "Create a small-multiples grid comparing daily active users across six regions on a shared scale.",
+    "Build a quartile plot and a strip plot side by side for these four experimental treatment groups.",
+    "Turn this bivariate scatter dataset into a range-frame SVG with marginal frequency dashes and wrap it in a Tufte HTML page."
+  ],
+  "tags": [
+    "data-visualization",
+    "tufte",
+    "svg",
+    "charts",
+    "design"
+  ]
+}

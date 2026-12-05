@@ -1,0 +1,37 @@
+{
+  "tagline": "Explores 6 to 12 distinct brand logo concepts across wordmarks, lockups, and monograms with sizing and production specs.",
+  "overview": [
+    "A structured logo design workflow for founders, brand designers, and product teams who have a brand name and want to explore serious logo directions before committing to final artwork. Instead of spitting out one generic icon, it treats a logo as a flexible system of marks tailored to real-world constraints like 16-pixel browser favicons, social profile squares, signage, single-color printing, and fabric embroidery.",
+    "The skill guides the AI through five structured decisions: mark architecture, typographic family, symbol approach, application discipline, and visual restraint tests such as silhouette squinting and one-color legibility. It deliberately builds distinct options across different architectures—like wordmarks, lockups, monograms, and letterform symbols—while documenting what each option communicates, what it rejects, and which fallback mark takes over at tiny sizes.",
+    "You walk away with a decision-ready markdown specification file featuring 6 to 12 distinct variants, production notes for the top three candidates, and visual mockups across web headers, business cards, favicons, and patches when image rendering is available. It focuses strictly on logos rather than full brand identity systems, strategy, or standalone illustrations, and final refinement happens after you pick a direction."
+  ],
+  "capabilities": [
+    "Explores five logo architectures: wordmarks, lockups, standalone symbols, letterform marks, and monograms.",
+    "Selects deliberate type families across geometric, humanist, neo-grotesque, serif, and slab categories.",
+    "Tests every concept against 16px favicons, 28px app icons, embroidery, foil stamps, and reverse backgrounds.",
+    "Filters weak ideas with silhouette, sketchability, two-second recall, and black-and-white legibility checks.",
+    "Documents color tokens, minimum sizes, motion behavior, and SVG-ready construction specs for top picks.",
+    "Creates application mockups for web headers, business cards, favicons, and signage."
+  ],
+  "useCases": [
+    "You named your new startup and need 8 distinct logo directions to review with your co-founders.",
+    "Your current horizontal wordmark turns unreadable as a 16px favicon and needs a matching monogram fallback.",
+    "You are refreshing an established brand's mark and want to test literal versus abstract symbol approaches.",
+    "You need embroidery-safe and single-color logo specs before ordering company hats and packaging."
+  ],
+  "howItWorks": [
+    "Collects your brand name, industry, audience, tonal direction, required sizes, and reference likes or dislikes.",
+    "Establishes a primary mark architecture and produces 3 to 4 distinct wordmark-only typographic explorations.",
+    "Pairs wordmarks with literal, abstract, geometric, letterform, or monogram symbol candidates.",
+    "Tests each variant against small-size, single-color, and embroidery limits, cutting variants that fail too many.",
+    "Delivers a structured spec document with 6 to 12 finalists, top-three production specs, and context mockups."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Design 8 distinct logo variants for my specialty coffee roaster called Atlas Coffee, including a favicon fallback.",
+    "Explore monogram and wordmark lockup options for a modern boutique law firm named Mercer & Cole.",
+    "Refine our existing SaaS wordmark and suggest three abstract symbol pairings that survive single-color print.",
+    "Test our current logo concept across 16px favicons, embroidery patches, and dark-mode headers, and spec fallbacks."
+  ],
+  "tags": ["logo", "branding", "typography", "design", "identity"]
+}

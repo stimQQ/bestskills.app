@@ -1,0 +1,39 @@
+{
+  "tagline": "Cleans Shopee BR and Mercado Livre category exports with Python and evaluates whether a niche is worth entering.",
+  "overview": [
+    "Sop Market Research is a Chinese-language market-analysis workflow built for cross-border e-commerce sellers evaluating categories on Shopee Brazil and Mercado Livre. Instead of pasting raw spreadsheets into chat and letting an AI guess totals, it separates deterministic calculation from strategic judgment so every market-size, concentration, and price-band number traces back to verifiable script output.",
+    "Bundled Python scripts first normalize messy CSV or Excel category exports—such as those from Shaduola—handling Brazilian currency formats like R$ 1.234,56, Chinese unit shorthand, and missing monthly revenue figures. A second script computes category volume, brand and seller concentration (CR3, CR10, and HHI), unsmoothed price-band valleys, and specification cross-tables, which the agent then interprets using built-in selection thresholds.",
+    "You get a clean normalized JSON dataset, a formatted Markdown or JSON metrics report, and a structured go-or-no-go category assessment highlighting viable price bands and underserved product specs. It does not scrape live marketplace listings itself, its metrics exclude Brazilian taxes, and displayed sales figures remain subject to platform brushing noise."
+  ],
+  "capabilities": [
+    "Standardizes messy CSV and Excel exports including Brazilian currency formats and Chinese sales-volume units.",
+    "Calculates category market capacity alongside brand and seller concentration metrics (CR3, CR10, and HHI) via Python.",
+    "Detects unsmoothed price-band valleys to compare market sweet spots against your landed cost floor.",
+    "Builds specification cross-tables to separate overcrowded low-margin specs from underserved configurations.",
+    "Applies built-in e-commerce heuristics, such as flagging high CR3 dominated by unbranded white-label sellers."
+  ],
+  "useCases": [
+    "You exported 500 Shopee Brazil listings from Shaduola and want to know if one big brand locks up the niche.",
+    "You need to verify whether your target retail price sits in a healthy price-band peak or a dead valley on Mercado Livre.",
+    "You want to compare product configurations like wattage or capacity to find specs with steady demand and fewer competitors.",
+    "You want to test the analysis pipeline on synthetic messy data before pulling a real category export."
+  ],
+  "howItWorks": [
+    "Takes your exported category CSV or Excel file, platform name, and optional product specification columns.",
+    "Runs a Python parser script to clean currency formatting, text numbers, and missing revenue fields into normalized JSON.",
+    "Runs a Python metrics script to generate market capacity, CR3/CR10/HHI concentration scores, price-band bins, and spec cross-tables.",
+    "Interprets the exact script outputs against built-in SOP rules to deliver a traceable category entry recommendation."
+  ],
+  "requirements": [
+    "Python 3 to run the data-normalization and metrics scripts (standard library only for CSV)",
+    "Optional openpyxl Python package if reading .xlsx Excel exports directly",
+    "Category product data exported as CSV or Excel from a tool such as Shaduola or seller analytics"
+  ],
+  "examplePrompts": [
+    "Clean this Shaduola Shopee BR category CSV and tell me whether the niche is worth entering.",
+    "Run a price-band and CR3/HHI concentration breakdown on this Mercado Livre export with 10 bins.",
+    "Analyze these power-tool listings across wattage and weight specs to spot overcrowded vs. promising configurations.",
+    "Generate a sample messy dataset first so I can test the market research scripts locally."
+  ],
+  "tags": ["market-research", "shopee", "mercado-livre", "cross-border", "ecommerce"]
+}

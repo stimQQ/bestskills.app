@@ -1,0 +1,42 @@
+{
+  "tagline": "Applies 30 curated modern visual design styles with exact color palettes and typography to slide decks.",
+  "overview": [
+    "PPTX Design Styles gives business professionals, marketers, educators, and designers a ready-made visual library of 30 distinct presentation aesthetics—ranging from Glassmorphism, Bento Grid, and Swiss International to Dark Academia, Neo-Brutalism, and Architectural Blueprint. Instead of settling for generic default templates, you can request a named look or let the assistant match a style to your audience.",
+    "Beyond naming aesthetics, the skill pairs a goal-to-style recommendation matrix with strict production rules and exact design specs stored in its reference guide. It enforces consistent signature elements across slides, bans text-only slides in favor of visual hierarchy, and requires exact HEX color values and curated font pairings rather than approximate guesses.",
+    "It is important to know that this skill focuses purely on visual direction, color palettes, typography, and layout specifications rather than exporting presentation files directly. To actually build and save a downloadable PowerPoint deck, it explicitly instructs the AI agent to work alongside a separate PPTX generation skill or slide-creation tool."
+  ],
+  "capabilities": [
+    "Choose from 30 distinct slide aesthetics such as Bento Grid, Glassmorphism, Swiss International, and Risograph Print.",
+    "Match presentation goals—like startup pitches, finance briefings, or tech architecture—to suitable visual styles.",
+    "Apply exact HEX color codes, typography pairings, and recurring signature elements across every slide.",
+    "Enforce visual variety so every slide includes structured shapes, icons, or color blocks instead of plain text walls."
+  ],
+  "useCases": [
+    "You are building an investor pitch deck and want a sharp Neo-Brutalism or Bento Grid look instead of standard corporate bullet slides.",
+    "You have a quarterly finance or consulting review and need a clean Swiss International or Monochrome Minimal layout.",
+    "You are preparing a university lecture or research talk and want a refined Dark Academia or Brutalist Newspaper tone.",
+    "You want your AI assistant to pick a cohesive color palette and font pairing before generating slides for a product launch."
+  ],
+  "howItWorks": [
+    "Identifies the style you requested or consults its built-in recommendation matrix to propose styles suited to your topic and audience.",
+    "Loads the full color, typography, background, and layout specifications for that chosen style from its reference guide.",
+    "Applies the exact HEX values, font hierarchy, and signature visual elements across every slide in your deck outline.",
+    "Hands those design rules over to your separate PPTX generation skill or tool to build the actual presentation file."
+  ],
+  "requirements": [
+    "A separate PowerPoint or PPTX file-generation skill or tool, because this skill supplies visual design specifications rather than creating .pptx files on its own"
+  ],
+  "examplePrompts": [
+    "Design a 10-slide AI startup pitch deck using the Bento Grid style.",
+    "Recommend a modern presentation style for an annual cybersecurity briefing and apply its exact color palette.",
+    "Restyle my quarterly consulting slides into Swiss International minimalism with no text-only slides.",
+    "Build a dark, atmospheric product launch deck using Aurora Neon Glow."
+  ],
+  "tags": [
+    "presentations",
+    "pptx",
+    "slides",
+    "design-systems",
+    "typography"
+  ]
+}

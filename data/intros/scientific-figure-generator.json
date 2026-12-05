@@ -1,0 +1,44 @@
+{
+  "tagline": "Classifies AI and computer science papers to select diagram structures and produce publication-ready figure prompts or images.",
+  "overview": [
+    "Built for AI and computer science researchers preparing submissions for top venues such as NeurIPS, ICML, CVPR, ACL, and Nature Machine Intelligence. Rather than forcing every paper into a generic left-to-right three-box template, it first analyzes your paper's research type and core mechanism, then turns dense method text into clear, low-noise scientific diagrams.",
+    "The workflow classifies your paper into one of seven categories, including method papers, mechanism studies, benchmarks, scaling laws, embodied AI, interdisciplinary applications, or surveys. Based on that classification, it selects an appropriate visual structure such as a closed-loop robotics diagram, ablation matrix, or taxonomy tree, and enforces flat 2D vector styling with restrained colors.",
+    "When used in Claude, the agent passes the assembled prompt directly to built-in image generation; in Codex, it outputs a ready-to-paste prompt for ChatGPT or another image generator. Because generated images come from image models rather than editable vector code, you can iterate up to three rounds to refine layout or labels."
+  ],
+  "capabilities": [
+    "Classifies research papers across seven AI and computer science categories before choosing a layout.",
+    "Matches each paper type to tailored structures like closed-loop diagrams, ablation matrices, or taxonomy trees.",
+    "Enforces flat 2D vector rules with white or light-gray backgrounds and at most three color groups.",
+    "Checks inputs so abstract-only submissions prompt you for method details and module relationships.",
+    "Generates figures directly with Claude image generation or outputs complete prompts for external image tools.",
+    "Guides up to three structured revision rounds, separating layout changes from cosmetic tweaks."
+  ],
+  "useCases": [
+    "You wrote the method section for a NeurIPS submission and need a clean architecture diagram that avoids cluttered three-column clichés.",
+    "You are drafting an embodied AI paper and want a closed-loop figure connecting perception, planning, action, and environment.",
+    "You are preparing a survey paper and need a clear taxonomy tree and comparison structure for your introduction.",
+    "You already generated a figure draft but the labels look cramped and you need a targeted structural revision."
+  ],
+  "howItWorks": [
+    "You share your paper title, abstract, method section, core contributions, and any layout preferences.",
+    "If only an abstract is provided, the agent asks for method details so the diagram reflects actual mechanisms rather than results alone.",
+    "It classifies the paper type and picks a matching diagram structure along with flat vector and typography rules.",
+    "It assembles the full visual prompt and either generates the image in Claude or hands you a copy-ready prompt for ChatGPT or another image API.",
+    "It checks the draft against five common failure modes and runs up to three revision rounds if you want changes."
+  ],
+  "requirements": [
+    "Access to an image generation tool (built-in image generation in Claude, or an external service such as ChatGPT GPT Image 2 or DALL-E 3 when using Codex)"
+  ],
+  "examplePrompts": [
+    "Create a NeurIPS-style method overview diagram from this paper title, abstract, and architecture section.",
+    "Classify this robotics paper and generate a closed-loop perception-to-action figure prompt.",
+    "Turn these benchmark evaluation steps and dataset stats into a clean multi-panel scientific figure."
+  ],
+  "tags": [
+    "research",
+    "diagrams",
+    "academic",
+    "illustrations",
+    "ai-papers"
+  ]
+}

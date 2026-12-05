@@ -1,0 +1,39 @@
+{
+  "tagline": "Learns your target journal's writing style from sample papers and revises your manuscript section by section without changing facts.",
+  "overview": [
+    "Journal Adapt helps academic researchers tailor a draft manuscript to the conventions of a specific journal or conference. Instead of relying on generic editing advice, it operates in two distinct phases: first analyzing a folder of published papers from your target venue alongside optional field-top papers, advisor exemplars, and bundled discipline defaults, then using that extracted profile to revise your paper.",
+    "In the first phase, the skill extracts structural Style Cards from each reference paper without ever quoting or paraphrasing their findings. It merges those observations into a temporary writing guide tailored to your target journal, resolves conflicts between general academic habits and journal norms, and pauses for your review and approval before touching your draft.",
+    "Once you confirm the temporary guide, the second phase edits your manuscript one section at a time through a three-step pass: paragraph-level diagnosis, targeted revision, and a detailed change log. Strict rules prohibit adding new claims, data, or citations, and preserve all equations, LaTeX commands, variable names, and numbers verbatim. It handles Markdown or plain text directly and supports PDF inputs through the MinerU converter."
+  ],
+  "capabilities": [
+    "Builds structural Style Cards for target-journal papers, secondary field exemplars, and lab writing samples without copying content.",
+    "Generates a reviewable temporary writing guide with priority rules for abstracts, introductions, methods, results, and discussions.",
+    "Combines journal patterns with bundled defaults for general academic writing, economics, ML/CV/NLP, or CS and engineering.",
+    "Revises manuscripts one section at a time using a structured diagnosis, rewrite, and paragraph-by-paragraph change log.",
+    "Preserves LaTeX math, citation keys, variable notation, numbers, and footnotes verbatim while removing formulaic AI phrasing.",
+    "Outputs revised Markdown sections alongside a summary of recurring writing rule candidates for future papers."
+  ],
+  "useCases": [
+    "You are submitting an environmental economics paper to JEEM and want your introduction and framing to match recent issues.",
+    "You have five accepted papers from a top AI conference and want to adapt a rough draft to match their rhetorical structure.",
+    "Your advisor gave you sample lab manuscripts and asked you to match the group's tone without changing any technical results.",
+    "You want a traceable log showing why each paragraph changed and confirming that every citation and equation stayed intact."
+  ],
+  "howItWorks": [
+    "Collects your target journal name, reference paper folders, discipline, and optional static base rules, converting any PDFs with MinerU if needed.",
+    "Reads each reference paper to produce structural Style Cards and aggregates them into a journal profile and conflict table.",
+    "Creates a temporary writing guide tailored to your destination and waits for you to review and confirm it.",
+    "Diagnoses each section of your manuscript paragraph by paragraph, rewrites it under strict preservation rules, and logs every change.",
+    "Saves the revised Markdown sections, change logs, style profile, and aggregated rule candidates into a dedicated output folder."
+  ],
+  "requirements": [
+    "Optional: MinerU (mineru CLI) if your reference papers or manuscript are PDFs instead of Markdown or plain text"
+  ],
+  "examplePrompts": [
+    "Build a dynamic writing skill for my manuscript using this folder of target journal papers.",
+    "Help me adapt my economics paper for JEEM using these Markdown reference articles.",
+    "Analyze these five exemplar papers from my lab and revise my introduction and abstract to match their structure.",
+    "Use the ML/CV/NLP base rules and these conference papers to audit and rewrite my methods and results sections."
+  ],
+  "tags": ["academic-writing", "journals", "manuscript-editing", "research", "latex"]
+}

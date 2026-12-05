@@ -1,0 +1,45 @@
+{
+  "tagline": "Turns 1 to 10 real travel photos into a reordered storyboard and copy-ready image-to-video prompts for beginners.",
+  "overview": [
+    "Travel Photo To Video is a beginner-friendly Chinese-language directing skill for travelers and creators who want their real vacation photos to come alive as a cohesive destination film. You supply 1 to 10 real photos and a place name—no filmmaking or AI video experience required—and it handles the pacing, ordering, and motion design.",
+    "Instead of overwhelming video models with aggressive drone swoops or rewriting your photo from scratch, the skill treats the photo as fixed truth and describes only gentle, believable movement: slow camera glides, subtle parallax, natural walking, wind in hair, or rippling water. It automatically reorders your photos by time of day, matching people, or visual flow, and creates one shared visual-style prefix so every clip matches.",
+    "You receive a concise plan summary, a recommended shot order, a copyable visual master prefix, and individual 3-to-6-second prompts (defaulting to 4 seconds in 16:9 widescreen) ready to generate one clip per photo for straightforward hard-cut or match-cut editing—without asking AI tools to invent complex transitions or submit jobs automatically."
+  ],
+  "capabilities": [
+    "Analyze 1 to 10 travel photos for subject, framing, depth layers, lighting time, and movable elements",
+    "Reorder photos automatically by daylight progression, recurring people, visual matches, and story rhythm",
+    "Generate a unified visual master prefix matched to your photos' natural palette rather than forced filters",
+    "Write standalone image-to-video prompts combining one main camera move with subtle ambient motion",
+    "Preserve faces, architecture, and readable signs without inventing unseen landmarks or exaggerated CGI",
+    "Flag mismatched aspect ratios early so you can reframe photos before generating clips"
+  ],
+  "useCases": [
+    "You came back from Kyoto with six photos and want to animate each one into a calm, matching travel reel without learning camera jargon.",
+    "You uploaded photos in random camera-roll order and want them sequenced naturally from morning street scenes to sunset waterfronts.",
+    "You want standalone Chinese prompts you can paste one by one into an image-to-video tool and cut together later.",
+    "Several shots show signs or storefronts, and you want prompts that keep text readable and buildings faithful to the real place."
+  ],
+  "howItWorks": [
+    "Inspects your 1 to 10 photos and destination name, using sensible defaults (16:9, 4-second clips, no music or subtitles) unless you specify otherwise.",
+    "Reorders the photos for time-of-day flow, person continuity, and visual match-cuts, noting any aspect-ratio mismatches.",
+    "Builds a unified visual master prefix tailored to your photos' natural lighting (such as golden-hour warmth or overcast tones).",
+    "Outputs one self-contained Chinese prompt per photo with a single restrained camera move, natural micro-motion, and editing advice."
+  ],
+  "requirements": [
+    "1 to 10 real travel photos (3 to 6 recommended) and the destination name",
+    "An image-to-video AI tool to generate each 3-to-6-second clip from the output prompts"
+  ],
+  "examplePrompts": [
+    "Here are 5 photos from my trip to Lisbon—reorder them into a travel promo and write standalone 4-second video prompts for each.",
+    "Turn these 4 coastal Italy portraits and street photos into gentle vertical 9:16 video prompts in Chinese.",
+    "I have 7 snow-scene photos from Hokkaido; keep my original sequence and generate restrained motion prompts without warm orange filters.",
+    "Analyze these 3 cafe and alley photos from Taipei and suggest which should be 3 seconds versus 5 seconds."
+  ],
+  "tags": [
+    "travel-video",
+    "image-to-video",
+    "storyboarding",
+    "chinese",
+    "prompt-writing"
+  ]
+}

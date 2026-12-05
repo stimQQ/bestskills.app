@@ -1,0 +1,48 @@
+{
+  "tagline": "Builds browser-ready reveal.js slide decks with custom themes, charts, and overflow checks—no build tools needed to present.",
+  "overview": [
+    "Revealjs helps writers, educators, engineers, and office presenters build polished HTML and CSS slide decks powered by reveal.js. Because there is no build step or bundler to configure, you end up with standard web files that open directly in any modern browser, complete with themes, speaker notes, animations, and multi-column layouts.",
+    "Instead of picking generic colors or cramming text onto slides, the skill analyzes your topic and branding first, selects a cohesive three-to-five color palette, and explains its design choices before writing code. It generates a clean slide structure—supporting horizontal slides, vertical drill-down stacks, and section dividers—sizes all typography predictably in points, integrates Font Awesome icons and Chart.js charts, and varies layouts from slide to slide.",
+    "Before finishing, the agent runs an automated overflow script to catch content spilling off the slide edges, captures screenshots of every slide for visual inspection, and fixes wrapping or contrast issues. You also get a local browser-based editing command so you can click and polish any wording directly on the page."
+  ],
+  "capabilities": [
+    "Scaffolds single, vertical-stack, and section-divider slide structures into standalone HTML and CSS files.",
+    "Selects topic-matched color palettes and Google Fonts or web-safe typography with point-based sizing.",
+    "Builds varied multi-column grid layouts, styled cards, blockquotes, and Font Awesome icon callouts.",
+    "Embeds responsive Chart.js bar, line, pie, doughnut, and scatter charts that fit slide containers.",
+    "Runs an automated overflow check and captures per-slide screenshots to verify layout and contrast.",
+    "Provides a local browser editor for clicking and tweaking slide text without editing raw HTML."
+  ],
+  "useCases": [
+    "You have a quarterly review outline and want a clean, branded browser presentation with embedded revenue charts.",
+    "You are giving a technical talk and need vertical drill-down slides for optional deep-dive topics alongside speaker notes.",
+    "You drafted a deck of slides and want automated checks to catch overflowing text, clipped charts, or unreadable color contrast.",
+    "You want a presentation you can share as a folder of files and fine-tune wording directly in your browser."
+  ],
+  "howItWorks": [
+    "You describe your presentation topic, audience, slide count, or any brand colors and charts you want included.",
+    "The agent outlines the slide structure and explains its chosen color palette, fonts, and layout approach before writing code.",
+    "It runs a Node.js scaffold script to create the HTML and base CSS files, customizes the theme variables, and fills in each slide.",
+    "It runs an overflow-checking script and captures slide screenshots with Decktape to inspect every page for layout or color issues.",
+    "You open the HTML file in your browser to present, or launch the included inline editor script to tweak text directly."
+  ],
+  "requirements": [
+    "Node.js installed to run the presentation scaffold, overflow checker, and browser text-editing scripts.",
+    "Puppeteer (npm install puppeteer) for automated horizontal and vertical slide overflow checking.",
+    "Decktape (available via npx decktape) to render PDFs and per-slide screenshots for visual review.",
+    "Internet access when presenting or previewing, as reveal.js, Font Awesome, and Google Fonts load from CDNs."
+  ],
+  "examplePrompts": [
+    "Create a 10-slide reveal.js presentation summarizing our Q4 product launch with a sage and terracotta palette.",
+    "Turn these talk notes into a browser slideshow with section dividers and vertical slides for code examples.",
+    "Add a two-column slide with a Chart.js quarterly revenue bar chart and check every slide for text overflow.",
+    "Build an HTML slide deck for an onboarding workshop with speaker notes and clean typography."
+  ],
+  "tags": [
+    "presentations",
+    "revealjs",
+    "slides",
+    "html",
+    "charts"
+  ]
+}

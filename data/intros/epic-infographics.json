@@ -1,0 +1,45 @@
+{
+  "tagline": "Builds custom, print-ready PNG infographics and animated MP4 or GIF data visuals with automated text-overlap checks.",
+  "overview": [
+    "Epic Infographics helps marketers, analysts, educators, and writers turn raw statistics, verified facts, or research notes into finished PNG infographic images and short animated data clips. It supports six canvas presets—square social posts, phone stories, widescreen slides, link-preview banners, A4 print handouts, and tall scrolling pages—ready to share or print.",
+    "Instead of dropping numbers into generic bar charts and boxy card grids, the skill guides you through choosing a clear story angle and a physical visual metaphor that fits the topic. It builds a single self-contained HTML page with inline SVG charts styled strictly by one chosen design language—such as blueprint, editorial, retro print, hand-drawn, naturalist plate, isometric world, or cutaway—then runs a headless browser preflight check to catch colliding, clipped, or unreadable text before rendering.",
+    "Once rendered to PNG, the agent visually inspects the finished image against an anti-template checklist to fix hierarchy, contrast, or spacing flaws before delivering both the PNG and HTML source. If you ask for motion, it adds sequenced CSS keyframe choreography to the same approved file and exports an MP4 video or GIF."
+  ],
+  "capabilities": [
+    "Pitches two or three distinct story angles from your facts before committing to a layout.",
+    "Matches topics to physical visual metaphors and varied inline SVG data displays instead of repetitive bar charts.",
+    "Applies one complete design-language specification from options like blueprint, editorial, dark-glass, retro-print, or cutaway.",
+    "Runs an automated headless layout check (check.mjs) to block overlapping, clipped, or undersized text before rendering.",
+    "Renders crisp PNGs across six aspect presets and inspects the output visually to fix hierarchy or spacing flaws.",
+    "Animates approved static infographics with CSS keyframes and exports MP4 videos or GIFs via animate.mjs."
+  ],
+  "useCases": [
+    "You have survey stats or product milestones and need a 1080x1080 social infographic that avoids looking like a generic dashboard.",
+    "You want an A4 printable poster or handout explaining how a machine or system works using a cutaway or blueprint style.",
+    "You need an animated data summary video (MP4 or GIF) to embed in a presentation slide or social feed."
+  ],
+  "howItWorks": [
+    "Clarifies your audience, goal, destination format, and whether you want a still image or an animated version, then offers 2-3 story angles.",
+    "Chooses a visual metaphor, canvas preset, and one design-language style file, then builds a self-contained HTML and inline SVG layout.",
+    "Runs node scripts/check.mjs to catch text collisions or overflow errors, renders the PNG with render.mjs, and visually reviews the image for fixes.",
+    "If animation was requested, adds sequenced CSS keyframes to the approved file and renders an MP4 or GIF with a contact sheet check."
+  ],
+  "requirements": [
+    "Node.js and npm to install Playwright and run the bundled check, render, and animation scripts.",
+    "Chromium installed via Playwright (npx playwright install chromium) for headless layout checks and PNG rendering.",
+    "ffmpeg installed on your system PATH if you want to render animated MP4 or GIF outputs."
+  ],
+  "examplePrompts": [
+    "Turn these five Q3 energy statistics into a square infographic in the retro-print style.",
+    "Create an A4 blueprint-style infographic explaining how coffee roasting works, ready for printing.",
+    "Build a wide 1920x1080 dark-glass infographic summarizing our API latency improvements, plus an animated MP4 version.",
+    "Make a tall scrolling infographic comparing battery types using varied visual metaphors rather than plain bar charts."
+  ],
+  "tags": [
+    "infographics",
+    "data visualization",
+    "svg",
+    "png export",
+    "motion graphics"
+  ]
+}

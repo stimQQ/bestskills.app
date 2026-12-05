@@ -1,0 +1,45 @@
+{
+  "tagline": "Rebuilds realistic lighting, tone, capture feel, and natural skin texture in AI or edited portraits without changing identity.",
+  "overview": [
+    "Xxg Portrait Rebuild Light is built for photographers, retouchers, and AI image creators who want to fix harsh synthetic skin, flat lighting, color drift, or banding in an existing JPG, PNG, or WebP portrait. It treats your uploaded photo as the same photograph—never a loose character reference—so facial geometry, expression, pose, framing, and age stay consistent.",
+    "Instead of applying local blurs or generic realism buzzwords that add fake dirt and coarse pores, it separates the edit into strict scopes: texture-only cleanup, tone and exposure, relighting, camera or film emulation, optical restyle, quality repair, and multi-round drift recovery. It compiles a compact English prompt for your host's AI image editor using one physical key-light system and region-aware skin microdetail.",
+    "It explicitly forbids altering or exporting the final delivered image with local scripts such as Pillow, NumPy, OpenCV, or FFmpeg, restricting Python to a read-only aspect-ratio check that allows at most 5% drift. After generation, it audits the result at normal viewing size first and falls back to handing you a compact prompt if your host lacks an image editor."
+  ],
+  "capabilities": [
+    "Removes plastic AI skin look while preserving original lighting, framing, and facial structure.",
+    "Rebuilds single-source lighting effects such as golden hour, candlelight, neon, prism, rim light, or silhouettes.",
+    "Emulates camera, film, CCD, or smartphone capture character without changing pose or camera angle.",
+    "Repairs synthetic repeating textures, gradient banding, edit seams, and cumulative multi-round color drift.",
+    "Constrains skin pores and microdetail by facial region, focus plane, and face scale.",
+    "Hands back a structured prompt if your host environment lacks a callable image editor."
+  ],
+  "useCases": [
+    "An AI-generated portrait has waxy, overly smooth skin and you want natural texture without changing the person's face or lighting.",
+    "You want to relight a studio headshot with warm window shadows or dramatic neon rim light while keeping the exact pose.",
+    "After several rounds of AI edits, your portrait picked up color drift, halos, and banding that need clean recovery against the original.",
+    "You want a digital portrait to look like it was shot on 35mm film or an early digital compact camera."
+  ],
+  "howItWorks": [
+    "Inspects your portrait and picks one edit scope—such as texture-only, relight-and-skin, capture-style, or multi-round repair.",
+    "Selects compatible lighting, exposure, skin-scale, color, and quality recipes from its reference guides.",
+    "Compiles a compact four-to-six-line English prompt locking identity and optics, then invokes your host's native image-editing tool.",
+    "Verifies aspect-ratio stability and audits the output at normal size, retrying with targeted fixes if skin looks fake or lighting misses."
+  ],
+  "requirements": [
+    "A host environment with a native AI image-editing tool (such as Codex image generation or an equivalent image-edit action) to render images.",
+    "Python 3 with Pillow installed if running the read-only aspect-ratio verification script."
+  ],
+  "examplePrompts": [
+    "Remove the plastic AI skin look from this portrait while keeping the exact studio light and expression.",
+    "Relight this outdoor portrait with soft golden-hour backlight and natural skin highlights.",
+    "Repair the color drift and gradient banding in this edited portrait using my original photo as the base reference.",
+    "Give this indoor portrait a 35mm negative film look without changing the person or camera framing."
+  ],
+  "tags": [
+    "portrait",
+    "relighting",
+    "skin texture",
+    "image repair",
+    "ai photography"
+  ]
+}

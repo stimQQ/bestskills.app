@@ -1,0 +1,35 @@
+{
+  "tagline": "Structures explanations, status updates, comparisons, and tutorials in Chinese or English so readers find answers and key caveats fast.",
+  "overview": [
+    "Clear Communication is a bilingual writing and editing guide written in Chinese for organizing explanations, status reports, option comparisons, tutorials, and technical or academic prose in Chinese and English. It is built for writers, engineers, and researchers who want readers to grasp relationships and act on information without wading through filler or losing critical qualifications.",
+    "Rather than forcing a rigid template, it matches structure to the reader's task: answering directly before explaining conditions, introducing concepts through concrete behavior, framing comparisons around decision-relevant differences, ordering tutorials by operational dependency, and placing unverified scope right next to status conclusions. It insists on naming clear actors and actions, keeping one term per concept, and never dropping warnings, failures, or numbers just to shorten a draft.",
+    "Before delivering any text, the skill checks that possibilities were not inflated into certainties, planned steps were not conflated with tested results, and code paths, commands, and citations remain accurate. If an original passage is already clear, it leaves it untouched instead of rewriting for show, and it hides its internal review notes from the final output."
+  ],
+  "capabilities": [
+    "Adapts document structure to six tasks: Q&A, concept explainers, comparisons, status reports, tutorials, and academic prose.",
+    "Separates action-critical facts from background details so setup guides lead with steps, limitations, and recovery paths.",
+    "Rewrites vague noun stacks into clear actor-action sentences while preserving causal links, exceptions, and numerical precision.",
+    "Audits certainty levels so words like may, planned, tested, and production-ready never get blurred together.",
+    "Preserves existing clear writing, technical identifiers, commands, and citation mappings without padding or gratuitous edits."
+  ],
+  "useCases": [
+    "You have messy installation notes and test logs that need to become a straightforward quick-start guide for users.",
+    "You need to report an incident or project status without burying unfinished checks or exaggerating what has been verified.",
+    "You want to compare two technical approaches around the differences that actually affect a team's decision.",
+    "You drafted a dense Chinese or English explanation and want clearer flow without losing caveats or technical accuracy."
+  ],
+  "howItWorks": [
+    "Determines what the reader already knows and needs to accomplish, asking follow-up questions only when missing facts would change the answer.",
+    "Extracts verifiable facts, conditions, exceptions, numbers, and execution states from your source material, flagging gaps rather than inventing details.",
+    "Chooses an ordering suited to the task and rewrites unclear passages with consistent terms and explicit logical bridges.",
+    "Checks certainty wording, unit accuracy, command paths, and caveats against the source before returning only the clean final text."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Turn these raw setup logs and error notes into a clear user guide without dropping the known limitations.",
+    "Compare these two storage options for our team, highlighting only the differences and conditions that affect our choice.",
+    "Rewrite this Chinese status update so the current state, unverified scope, and next steps are unmistakable.",
+    "Tighten this technical explanation in English while keeping every caveat, number, and command intact."
+  ],
+  "tags": ["writing", "communication", "chinese", "editing", "documentation"]
+}

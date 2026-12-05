@@ -1,0 +1,41 @@
+{
+  "tagline": "Drafts and polishes Chinese official and government-style documents with accurate document types, restrained tone, and anti-AI cleanup.",
+  "overview": [
+    "Official Document Skill is designed for writers, civil servants, administrators, and exam candidates working with Chinese official documents (公文) and practical institutional writing. It covers formal document categories such as notices, reports, approval requests, replies, letters, minutes, and decisions, alongside practical formats like work plans, summaries, speeches, briefings, survey reports, and policy explainers.",
+    "To stop drafts from reading like hollow AI-generated boilerplate, the skill pairs Chinese administrative format rules—including upward, downward, and parallel document relationships—with expression standards modeled on People's Daily prose and a humanizer cleanup pass. It enforces fact density, limits abstract buzzwords unless backed by concrete actions, verifies document-type fit, and internally scores each draft on a 100-point rubric before delivery.",
+    "You receive a complete, ready-to-use Chinese draft first without chatbot preambles, using minimal bracketed placeholders where essential details are absent and adding a short list of items to fill in only when missing facts affect real use. It never fabricates laws, document numbers, official seals, leader names, meeting records, or statistics."
+  ],
+  "capabilities": [
+    "Selects and corrects Chinese official document types across 12 formal categories and 15 practical writing formats.",
+    "Enforces directional register rules for upward requests, downward directives, and parallel inter-agency letters.",
+    "Applies formal title, main recipient, body, closing formula, attachment, and signature conventions without fabricating file numbers or seals.",
+    "Strips empty four-character slogans, ungrounded praise, forced three-part symmetry, and chatbot framing via two cleanup passes.",
+    "Scores drafts internally on a 100-point rubric across fact density, type fit, restraint, rhythm, and structure, rewriting sections under 80."
+  ],
+  "useCases": [
+    "You need to draft a formal workplace notice or upward approval request without mixing up report and request conventions.",
+    "You have an AI-written quarterly work summary full of vague buzzwords and want it rewritten with concrete actions and restrained tone.",
+    "You are preparing a Chinese civil-service practical writing response or policy explainer that must follow strict structural boundaries.",
+    "You want to turn rough meeting notes into an actionable meeting summary with clear responsibilities and deadlines."
+  ],
+  "howItWorks": [
+    "You specify the document type, audience, key facts, and tone, or paste an existing Chinese draft to revise.",
+    "The agent identifies the issuing relationship, confirms or corrects the document type, and organizes concrete actors, tasks, and deadlines.",
+    "It writes a full draft using type-specific openings and closings, marking any missing essential details with bracketed placeholders.",
+    "It runs an anti-AI fact-density pass and a humanizer cadence pass, scores the result against its rubric, and outputs the clean document first."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Draft a formal Chinese notice asking departments to submit warehouse electrical safety inspection results by Friday.",
+    "Revise this quarterly work summary in Chinese to remove empty slogans and replace vague praise with concrete actions.",
+    "Help me write an upward approval request (请示) for purchasing new lab equipment without mixing in report-style phrasing.",
+    "Turn these bullet points into a People's Daily-style policy explainer for local residents."
+  ],
+  "tags": [
+    "chinese",
+    "official writing",
+    "documents",
+    "editing",
+    "government"
+  ]
+}

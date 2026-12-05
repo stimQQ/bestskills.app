@@ -1,0 +1,42 @@
+{
+  "tagline": "Brings perceptual color science, accessible contrast rules, and palette algorithms to UI design, generative art, and code.",
+  "overview": [
+    "Color Expert is a comprehensive color reference and decision guide for designers, frontend developers, and creative coders. Whether you are building a brand design system, tuning CSS gradients, mixing digital pigments, naming swatches from an image, or programming generative artwork, it replaces guesswork and outdated rules of thumb with practical modern color science.",
+    "Instead of suggesting generic palettes from static lists, the skill steers the agent toward perceptual color spaces like OKLCH and OKLAB, where lightness and hue stay consistent across scales and gradients never turn muddy gray in the middle. It includes WCAG and APCA contrast benchmarks, gamut-mapping guidance for sRGB and Display P3, semantic design-token patterns, and over 180 deep reference files on historical and contemporary color theory.",
+    "Depending on your goal, it matches its advice to the job: recommending contrast-driven tools like Leonardo and Huetone for UI tokens, Kubelka-Munk pigment mixing via Spectral.js for painterly code, or algorithmic palette generators like Poline and RampenSau for creative coding, while clearly explaining where traditional color-wheel myths break down in practice."
+  ],
+  "capabilities": [
+    "Builds perceptually even light and dark UI color ramps using OKLCH and semantic token layers",
+    "Checks text, chart, and interface readability against WCAG and APCA contrast thresholds",
+    "Guides wide-gamut Display P3 and CSS Color 4/5 syntax with safe chroma gamut mapping",
+    "Recommends algorithmic palette generators and perceptual sorting libraries over static swatch pickers",
+    "Explains painterly pigment mixing, color temperature, and narrative color choices accurately",
+    "Identifies colors across scientific, industrial, Japanese traditional, and wide-gamut naming systems"
+  ],
+  "useCases": [
+    "You are building a 9-step brand accent scale for light and dark mode and want every shade to look evenly spaced and stay readable.",
+    "Your CSS gradient between blue and yellow turns dull gray in the middle and you need modern CSS syntax to fix it.",
+    "You are coding a generative art piece in p5.js or WebGL and want paint-like color mixing instead of flat digital blending.",
+    "You need distinct, colorblind-safe colors for a multi-series data chart without sacrificing visual balance."
+  ],
+  "howItWorks": [
+    "You describe your color task, such as designing UI theme tokens, picking brand colors, fixing a gradient, or writing a palette script.",
+    "The agent matches your request to one of five modes: project design, design systems, generative coding, color theory questions, or generator development.",
+    "It consults built-in comparison tables and over 180 specialized reference documents covering color spaces, naming systems, and libraries.",
+    "The agent delivers tailored CSS, code snippets, tool recommendations, or contrast-checked palette options suited to your medium."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Build a 9-step OKLCH accent color scale that passes WCAG AA contrast in both light and dark mode.",
+    "Why does my CSS gradient between blue and yellow look muddy in the middle, and how do I fix it?",
+    "Recommend a palette algorithm and JavaScript library for paint-like color mixing in my p5.js sketch.",
+    "Help me pick accessible, distinct colors for a six-line dashboard chart."
+  ],
+  "tags": [
+    "color",
+    "palette",
+    "oklch",
+    "accessibility",
+    "css"
+  ]
+}

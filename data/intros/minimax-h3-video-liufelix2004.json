@@ -1,0 +1,43 @@
+{
+  "tagline": "Builds multi-shot MiniMax H3 video prompts and stitches 4-to-15-second clips into consistent 20-to-60-second videos with synced audio.",
+  "overview": [
+    "Minimax H3 Video is a Chinese-language production playbook and prompt library for creators using MiniMax H3 (Hailuo 3.0) to produce finished short videos. Since H3 caps single generations at 15 seconds, the skill shows how to plan single-prompt multi-shot clips as well as longer 20-to-60-second stories across multiple linked segments.",
+    "Rather than guessing at prompts, it enforces a four-part prompt grammar—style anchor, shot-by-shot camera cues, beat-synced audio directions, and negative constraints—backed by five tested templates reverse-engineered from reference videos. For multi-segment pieces, it chains the last frame of each clip into the next segment's first frame while locking character appearance and voice with reference images and reference audio. Bundled FFmpeg shell scripts handle end-frame extraction and crossfaded splicing, though long sequences still require careful segment breaks to keep continuity steady."
+  ],
+  "capabilities": [
+    "Designs single-prompt multi-shot sequences for clips up to 15 seconds or multi-segment plans for 20-to-60-second videos.",
+    "Formats prompts into a four-block structure covering visual style, camera motion tags, synced 32kHz audio, and exclusions.",
+    "Maintains character faces and voices across segments using last-frame chaining, reference images, and reference audio.",
+    "Provides five tested prompt templates covering vector animation, first-person action vlogs, motion comics, and dialogue.",
+    "Extracts final frames and stitches clips with audio crossfades using bundled FFmpeg shell scripts."
+  ],
+  "useCases": [
+    "You want to produce a 29-second MiniMax H3 video without the main character's face or voice changing between cuts.",
+    "You have a reference clip and want to reverse-engineer its pacing, camera movement, and sound design into an original H3 prompt.",
+    "You generated two separate H3 clips and need to join them smoothly with an audio crossfade locked to an exact runtime."
+  ],
+  "howItWorks": [
+    "Chooses whether your target length fits in a single multi-shot 15-second prompt or needs two or more chained segments.",
+    "Drafts each segment prompt using the four-part grammar, repeating the style anchor verbatim across every segment.",
+    "Calls the MiniMax H3 API with first/last frames and up to 12 combined image, video, and audio reference files.",
+    "Exports the last frame of each generated clip via FFmpeg to feed the next segment, then stitches all clips with crossfaded audio."
+  ],
+  "requirements": [
+    "A MiniMax API key (MINIMAX_API_KEY) with access to MiniMax H3 video generation",
+    "FFmpeg installed locally for extracting end frames and stitching clips",
+    "Bash and Python to run the helper scripts and API calls"
+  ],
+  "examplePrompts": [
+    "Help me plan a 29-second MiniMax H3 video in two segments with consistent character appearance and voice.",
+    "Write a 15-second multi-shot H3 prompt in motion-comic style with camera movement and sound cues.",
+    "Reverse-engineer the camera pacing and visual style of this reference clip into an original H3 prompt.",
+    "Stitch these two generated H3 clips into a 29-second video with a clean audio crossfade."
+  ],
+  "tags": [
+    "minimax",
+    "video-generation",
+    "prompts",
+    "ffmpeg",
+    "chinese"
+  ]
+}

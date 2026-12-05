@@ -1,0 +1,43 @@
+{
+  "tagline": "Develops and rigorously scores advertising and activation concepts using structured ideation methods and a library of 569 classic campaigns.",
+  "overview": [
+    "Creative Director acts as an agency-level creative director for marketers, brand strategists, copywriters, and founders who need campaign concepts, Big Ideas, PR stunts, or honest critiques of existing creative work. Rather than relying on free association, it accepts briefs in text, voice transcripts, PDFs, or rough notes and guides work through five phases: intake, insight mining, ideation, recursive evaluation, and presentation.",
+    "What separates it from ordinary brainstorming is its strict methodology and anti-cliché discipline. It classifies briefs using a seven-level idea taxonomy, applies structured frameworks like SIT, TRIZ, bisociation, and Oblique Strategies across multiple ideation categories, and checks concepts against a built-in library of 569 notable campaigns mapped across 18 patterns so saturated formats are capped and generic warmup ideas are discarded.",
+    "Every concept goes through recursive self-assessment across brief compliance, six weighted strength criteria, and the HumanKind and Grey calibration scales until a top candidate reaches at least 9 out of 10 (or five refinement passes finish). You end up with a top-three concept presentation, discarded directions, and an honest recommendation—though it explicitly excludes media planning, production budgeting, logo design, final copywriting, or market research data collection."
+  ],
+  "capabilities": [
+    "Mines consumer, cultural, and category tensions into clear one-sentence insights before generating any campaign ideas.",
+    "Matches concept scope to seven creative levels—from multi-year brand platforms to non-advertising stunts and single executions.",
+    "Combines structural, associative, and inversion ideation techniques across multiple passes to avoid obvious first-thought concepts.",
+    "Checks originality against 569 historical campaigns and 18 pattern maps, capping scores on overused advertising mechanics.",
+    "Scores concepts recursively using six weighted criteria, a multi-role panel critique, and HumanKind and Grey calibration scales.",
+    "Outputs structured presentations, concept one-pagers, campaign platforms, or quick brief responses with honest pre-mortem risks."
+  ],
+  "useCases": [
+    "You have a rough product launch brief and want three original campaign concepts backed by sharp consumer insights instead of generic taglines.",
+    "Your team already brainstormed an idea, and you want a brutally honest critique checking whether a competitor could slap their logo on it.",
+    "You need an experiential PR stunt or brand utility idea that still carries meaning even without paid media ads.",
+    "You want to find the underlying human tension behind a brief before writing social media or video concepts."
+  ],
+  "howItWorks": [
+    "Extracts audience, objectives, constraints, and required idea level from your brief, asking focused questions if key details are missing.",
+    "Finds a sharp tension and single-sentence consumer insight using structured strategy frameworks before any brainstorming starts.",
+    "Scans relevant historical campaigns to avoid saturated patterns, then generates 8 to 12 ideas using three distinct ideation methods.",
+    "Evaluates ideas on brief compliance, six weighted criteria, emotional depth, and HumanKind scores, recursively refining weak spots up to five passes.",
+    "Runs a final pre-mortem check and delivers the top three concepts, discarded directions, scores, and a clear recommendation."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Develop three campaign concepts for a new zero-sugar energy drink targeting college students on a medium digital-first budget.",
+    "Critique this experiential activation idea and score it honestly against your creative criteria.",
+    "Help me mine a fresh human insight from these customer interview notes before we start ideating.",
+    "Give me five sharp execution concepts for our coffee brand's summer social media launch."
+  ],
+  "tags": [
+    "creative strategy",
+    "advertising",
+    "brainstorming",
+    "campaigns",
+    "ideation"
+  ]
+}

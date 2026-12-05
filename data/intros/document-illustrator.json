@@ -1,0 +1,43 @@
+{
+  "tagline": "Reads any document, summarizes its core themes, and generates matching visual illustrations with Gemini.",
+  "overview": [
+    "Document Illustrator is built for bloggers, product teams, educators, and note-takers who want cohesive visual illustrations for an article or report without writing image prompts one by one. Rather than relying on strict Markdown headings, it reads Markdown, plain text, or PDF content directly to grasp the narrative and group ideas into balanced visual themes.",
+    "Before generating a single image, the assistant asks three setup questions—aspect ratio (16:9 widescreen or 3:4 vertical), whether to include an overview cover image, and how many illustrations to make (typically three to ten). It then presents its content breakdown for your review so you can adjust topics before spending API calls.",
+    "Once approved, a Python script generates each image via Google's Gemini image model in one of three built-in styles—gradient glass cards, high-contrast ticket cards, or flat vector illustration—at 2K or optional 4K resolution, saving cover and numbered PNG files into an images folder beside your document. It requires Python dependencies and a paid or quota-backed Gemini API key."
+  ],
+  "capabilities": [
+    "Reads Markdown, plain text, or other document formats without requiring fixed heading syntax",
+    "Summarizes key points into balanced illustration themes and asks for confirmation before generating",
+    "Generates optional cover images plus numbered content illustrations saved beside your document",
+    "Supports 16:9 widescreen and 3:4 portrait aspect ratios at 2K or optional 4K resolution",
+    "Offers three consistent visual styles: gradient-glass cards, ticket layouts, and flat vector illustrations"
+  ],
+  "useCases": [
+    "You finished a long blog post and want a cover graphic plus six matching 16:9 slide-style illustrations.",
+    "You are sharing notes on Xiaohongshu or Instagram and need a series of 3:4 vertical ticket-style summary cards.",
+    "You have an unstructured plain-text memo and want visual concept illustrations without manually crafting prompts."
+  ],
+  "howItWorks": [
+    "Reads your target document and identifies its main narrative sections and takeaways.",
+    "Asks you to choose 16:9 or 3:4 aspect ratio, cover image inclusion, target image count, and visual style.",
+    "Displays the planned cover and per-image topic breakdown so you can revise or approve it.",
+    "Runs a Python script calling the Gemini image generation API and saves PNG files into an images subfolder."
+  ],
+  "requirements": [
+    "Python 3 with google-genai, pillow, and python-dotenv packages installed",
+    "A Google Gemini API key configured via GEMINI_API_KEY or a local .env file"
+  ],
+  "examplePrompts": [
+    "Generate 6 widescreen 16:9 illustrations and a cover image for my Markdown blog post using the gradient-glass style.",
+    "Create 5 vertical 3:4 ticket-style summary graphics for this plain-text research note.",
+    "Read this product essay, propose 4 vector-illustration themes for my approval, and save the images next to the file.",
+    "Make 8 social media illustrations without a cover image for my notes on AI tools."
+  ],
+  "tags": [
+    "illustration",
+    "images",
+    "gemini",
+    "blogging",
+    "visuals"
+  ]
+}

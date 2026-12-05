@@ -1,0 +1,42 @@
+{
+  "tagline": "Audits Chinese and English drafts to strip AI phrasing and chatbot residue, then rewrites them in your chosen human voice.",
+  "overview": [
+    "Created for writers, developers, and bilingual teams working in Chinese or English who want AI-assisted drafts to sound natural and direct. Rather than blindly swapping synonyms, it operates like a careful editor using a two-step method: subtracting synthetic AI patterns first, then pulling the prose toward a specific human voice.",
+    "Before touching a sentence, it fences protected spans such as version numbers, shell commands, file paths, error logs, and direct quotes so technical facts never drift. It checks 17 pattern categories across overused vocabulary, translated English-to-Chinese phrasing, false concessions, promotional fluff, uniform sentence rhythm, and leftover chatbot markers and citations.",
+    "You can run it in detect-only mode to audit a draft, edit-in-place mode for minimal targeted file patches, or full rewrite mode calibrated to your own writing samples and scene packs such as README intros, release notes, or issue replies. It treats flagged patterns as signals rather than proof and requires no external tools or API keys."
+  ],
+  "capabilities": [
+    "Operates in three modes: full rewrite, detect-only audit, and minimal edit-in-place file patching.",
+    "Supports both English and Chinese prose, including fixing English-style translation phrasing in Chinese drafts.",
+    "Protects numbers, commands, file paths, error messages, and quotes from accidental edits.",
+    "Flags overused AI vocabulary, chatbot greetings, vague attributions, promotional hype, and uniform rhythm.",
+    "Adapts rewrites to scenes like README files, release notes, forum posts, or issue replies.",
+    "Learns rhythm and connector habits from 2 to 3 paragraphs of your own writing samples."
+  ],
+  "useCases": [
+    "You drafted a project README or release note with an AI assistant and want to strip robotic buzzwords without breaking code snippets.",
+    "You translated product copy into Chinese and need to remove stiff passive phrasing and marketing filler.",
+    "You want a detect-only report showing which sentences in an article sound templated before you rewrite them yourself.",
+    "You pasted two paragraphs of your own blog writing and want a draft rewritten to match your blunt, concise tone."
+  ],
+  "howItWorks": [
+    "The agent picks rewrite, detect, or edit mode based on your request and loads any matching scene context.",
+    "It fences protected spans first so commands, numbers, paths, and quoted facts remain untouched.",
+    "It scans for AI-heavy vocabulary, structural habits, chatbot residue, and flat rhythm across 17 rule categories.",
+    "Unless you requested detect-only mode, it applies the smallest effective edits and aligns the tone to your target voice or writing sample.",
+    "It runs a quick final check for leftover synthetic phrasing and delivers send-ready text."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Rewrite this English README introduction so it sounds direct and natural without changing any version numbers or commands.",
+    "Audit this Chinese product announcement in detect-only mode and tell me which phrases sound AI-generated.",
+    "Here are two paragraphs of my own writing; rewrite this draft blog post to match my voice."
+  ],
+  "tags": [
+    "writing",
+    "editing",
+    "humanizer",
+    "bilingual",
+    "chinese"
+  ]
+}

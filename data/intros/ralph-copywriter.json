@@ -1,0 +1,34 @@
+{
+  "tagline": "Learns your writing voice, researches fresh angles, and self-critiques through multiple drafts until a post is ready to publish.",
+  "overview": [
+    "Ralph Copywriter is built for founders, marketers, and writers who want long-form blog posts and thought-leadership articles that sound like their own writing instead of generic AI output. Rather than optimizing for speed, it works from the premise that one strong, publishable article is worth far more than ten forgettable drafts.",
+    "Before writing anything, it follows a seven-stage quality loop: Discover, Learn, Research, Ideate, Write, Critique, and Iterate. It studies your existing blog posts and social updates to build a Voice DNA profile capturing tone, sentence rhythm, paragraph spacing, signature phrases, and call-to-action style. It then scans competitor articles for overused takes, gathers primary studies, data points, and real examples, and picks a contrarian or data-backed angle instead of a standard tips list.",
+    "Every draft must pass a strict self-critique asking whether the author would publish it unchanged. If it detects weak openings, unsupported claims, or obvious AI clichés, it iterates through multiple passes—tightening structure, injecting voice, trimming roughly 30 percent of fluff, and rewriting hooks—until the piece clears the quality bar. You get the best results when you share real writing samples and data for it to learn from."
+  ],
+  "capabilities": [
+    "Analyzes your existing posts and social updates to extract tone, sentence length, hooks, and signature phrases.",
+    "Researches competitor coverage, audience questions, and primary data to spot gaps other writers missed.",
+    "Generates specific, data-backed or contrarian article angles instead of generic 'top 10 tips' headlines.",
+    "Drafts articles in your personal style using short paragraphs, concrete examples, and your preferred call-to-action tone.",
+    "Self-critiques drafts against red-flag checklists and iterates through up to five sharpening passes before delivery."
+  ],
+  "useCases": [
+    "You want an AI-drafted blog post on an industry topic that reads like your own essays rather than template marketing copy.",
+    "You have an upcoming article idea and need deep competitor gap analysis and a sharper, contrarian hook before drafting.",
+    "You have a rough draft that feels bloated and generic, and want it rewritten with tighter pacing and concrete proof."
+  ],
+  "howItWorks": [
+    "Reviews your existing writing samples, competitor articles, and market questions to understand your landscape.",
+    "Builds a structured Voice DNA profile recording your tone, phrasing habits, data usage, and storytelling patterns.",
+    "Gathers primary sources, statistics, and counter-arguments, then chooses a distinct angle nobody else is covering.",
+    "Writes a full draft, runs a strict self-critique checklist, and rewrites weak hooks or bloated sections until it passes."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Analyze these five blog posts of mine, build a Voice DNA profile, and write an article on AI agent reliability in my style.",
+    "Research what competitors are saying about B2B onboarding and find a sharper, data-backed angle for our next post.",
+    "Critique this draft as if you were our founder, cut the fluff, and rewrite the opening hook five ways.",
+    "Turn these experiment notes into a long-form post that matches the voice of my LinkedIn updates."
+  ],
+  "tags": ["copywriting", "brand voice", "content strategy", "blogging", "editing"]
+}

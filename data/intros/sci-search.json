@@ -1,0 +1,46 @@
+{
+  "tagline": "Searches seven academic paper databases at once and enriches results with journal impact factors and citations.",
+  "overview": [
+    "Built for researchers, graduate students, and scientific writers, this tool queries up to seven major literature databases simultaneously—arXiv, PubMed, Web of Science, Springer Nature, Scopus, Semantic Scholar, and OpenAlex. Whether you ask in English or Chinese, it helps you find recent or high-impact papers on any topic from one command.",
+    "Rather than checking each scholarly portal separately, a bundled Python script runs targeted searches across all enabled sources or a single selected database. It automatically pairs papers with Journal Citation Reports (JCR) partitions and impact factors, highlights articles published in top-tier journals such as Nature, Science, and Advanced Materials, and shows citation counts when available.",
+    "Results can be viewed right in chat or exported as a formatted Markdown report. OpenAlex and Semantic Scholar work out of the box with no keys, while Web of Science, Springer Nature, and Scopus activate once you add their free or institutional API keys to a shared local configuration file."
+  ],
+  "capabilities": [
+    "Searches arXiv, PubMed, Web of Science, Springer Nature, Scopus, Semantic Scholar, and OpenAlex together.",
+    "Targets a single database on demand using source flags such as wos, pubmed, or scopus.",
+    "Attaches journal impact factors and JCR partition rankings automatically to search results.",
+    "Highlights papers published in top-tier journals and includes times-cited counts.",
+    "Exports organized literature search results directly to a formatted Markdown file.",
+    "Supports both English and Chinese search prompts and literature queries."
+  ],
+  "useCases": [
+    "You are starting a literature review on solid-state electrolytes and want recent Web of Science and Scopus papers ranked by impact factor.",
+    "You need a quick cross-database scan of arXiv, Semantic Scholar, and OpenAlex without registering for paid tools.",
+    "You want to search PubMed for cancer immunotherapy studies and save the results to a Markdown reading list.",
+    "You are filtering Springer Nature and Nature open-access journals for machine learning applications in materials science."
+  ],
+  "howItWorks": [
+    "The agent takes your research topic, optional database choice, and result limit from your English or Chinese prompt.",
+    "It runs the bundled Python script (sci_search.py), loading any API keys saved in ~/.aut_sci_write/.env.",
+    "The script queries the selected academic APIs, enriches matched journals with impact factor and partition metadata, and ranks top-tier journals.",
+    "It returns the paper list with citation counts and links, or writes a clean Markdown report file if requested."
+  ],
+  "requirements": [
+    "Python 3 with network access to academic database APIs",
+    "Optional free API keys in ~/.aut_sci_write/.env for Web of Science (WOS_API_KEY), Springer Nature (SPRINGER_API_KEY / SPRINGER_OA_API_KEY), and Elsevier Scopus (SCOPUS_API_KEY, which requires institutional affiliation for full access)",
+    "Optional API keys or emails for higher rate limits on Semantic Scholar, OpenAlex, and PubMed/NCBI, plus optional Zotero credentials"
+  ],
+  "examplePrompts": [
+    "Search academic papers on perovskite solar cells across all sources and show the top 5.",
+    "Find recent papers about solid state electrolytes on Web of Science with impact factors.",
+    "Search Semantic Scholar and OpenAlex for CRISPR gene editing papers and export to Markdown.",
+    "Look up cancer immunotherapy articles on PubMed and highlight high-impact journals."
+  ],
+  "tags": [
+    "research",
+    "papers",
+    "academic",
+    "citations",
+    "science"
+  ]
+}

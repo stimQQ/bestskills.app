@@ -1,0 +1,48 @@
+{
+  "tagline": "Turns an AI concept, paper, or product into a 11-slide Xiaohongshu carousel with verified primary sources and custom layout scripts.",
+  "overview": [
+    "Cy Carousel is a Chinese-language social media production skill built for creators making Xiaohongshu \"AI study note\" carousels. Given a topic such as an AI concept, research paper, or product, it helps an agent research primary sources, gather open-licensed visuals, hand-lay out a 1440x1920 cover plus 10 interior slides in a dark or light-paper theme with cyan accents, and package everything needed to post.",
+    "Rather than generating generic AI slides or relying on automatic template layouts, the workflow uses custom Python scripts to place two-tone brush headlines, zoomed paper excerpts with red circles or underlines, large cyan statistics, and short question stickers. Every quote, date, and figure must trace back to an original paper or primary record in a fact table, and images must be public domain or Creative Commons with SHA256 hashes and licenses logged.",
+    "You receive rendered slide images, a full preview grid, three candidate titles, post copy, a pinned comment with source credits, and a structured source list saved in separate UTF-8 files. On revisions, the renderer can rebuild only modified pages, an optional strict visual gate flags spacing or repeated-layout blockers on dark drafts, and the packaging scripts never auto-publish. Scanned book-page word matching relies on macOS Vision."
+  ],
+  "capabilities": [
+    "Compares 2 to 4 candidate topics by source availability, fact risk, and contrast angle when no topic is specified.",
+    "Traces statistics, quotes, and dates to original papers via PyMuPDF or historical records inside a structured fact table.",
+    "Collects public-domain, CC0, CC BY, CC BY-SA, or open-access media while logging licenses and SHA256 hashes.",
+    "Lays out 1440x1920 slides in Python using brush-style dual-color headlines, zoomed paper strips, red circles, and cyan numbers.",
+    "Locates exact word coordinates on scanned book pages on macOS using a compiled Vision OCR helper.",
+    "Runs automated rule checks for margins, red-line compliance, background consistency, and optional visual spacing gates.",
+    "Packages final slides alongside three short titles, post copy, pinned comment credits, and source markdown without auto-posting."
+  ],
+  "useCases": [
+    "You want to explain a classic AI paper like ELIZA on Xiaohongshu using real excerpts and historical photos instead of stock graphics.",
+    "You need a repeatable visual identity for an AI tech account that alternates between dark backgrounds and light paper textures.",
+    "You are breaking down a court case, product launch, or AI benchmark and need every claim backed by verifiable primary screenshots.",
+    "You already drafted a carousel script and want to re-render only modified pages and compare spacing against a reference post."
+  ],
+  "howItWorks": [
+    "You give the agent an AI concept, paper, or product—or ask it to propose and compare a few candidate topics.",
+    "The agent verifies quotes, page numbers, and dates from primary documents in a fact table and downloads open-licensed photos and PDFs.",
+    "It generates a font sample sheet, then builds a per-page layout script specifying images, paper cutouts, headlines, body copy, and stickers.",
+    "It runs render.py to produce 1440x1920 slides and a contact-sheet preview, then compares problem pages and checks rules with check_all.py.",
+    "Once you visually approve the slides, package.py bundles the finished images with separate title, post copy, pinned comment, and source files."
+  ],
+  "requirements": [
+    "Python 3.10+ with Pillow (12.1+), numpy (2+), PyMuPDF, and optional jieba",
+    "macOS with the Vision framework (required when locating word boxes on scanned book pages)",
+    "A local copy of the cy-carousel repository containing its fonts, layout scripts, and example templates"
+  ],
+  "examplePrompts": [
+    "Create an 11-slide Xiaohongshu carousel explaining the Clever Hans effect in AI benchmarks, dark background.",
+    "Turn this open-access AI paper PDF into a Cy Carousel study note with highlighted paper excerpts.",
+    "Suggest 3 AI concept topics with strong primary-source photos for my next Xiaohongshu carousel.",
+    "Re-render only the changed slides in this carousel project and run the final check and packaging script."
+  ],
+  "tags": [
+    "xiaohongshu",
+    "carousel",
+    "ai education",
+    "layout",
+    "chinese"
+  ]
+}

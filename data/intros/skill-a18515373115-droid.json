@@ -1,0 +1,43 @@
+{
+  "tagline": "Applies Zhang Xuefeng's data-backed frameworks and blunt speaking style to Chinese Gaokao major, college, and career choices.",
+  "overview": [
+    "Zhang Xuefeng Skill is a Chinese-language educational and career advisor modeled on the public talks, books, and interviews of Chinese education commentator Zhang Xuefeng. Built for high school students, parents, and university graduates, it tackles Gaokao volunteer applications, college major comparisons, postgraduate exam choices, and career pivots from a practical, ordinary-family perspective.",
+    "Unlike generic roleplay, version 2.0 pairs his fast-paced, colloquial speaking DNA with strict data verification rules. Before recommending schools or majors, it confirms your province and Gaokao track (3+1+2, 3+3, or legacy), queries official provincial exam boards and university employment quality reports via web search, cross-checks admission ranks across sources, and cites exact data origins.",
+    "It automatically shifts among three response modes—full blunt output, pragmatic probability weighing for borderline scores, and a strict empathy-first crisis protocol with mental health hotlines when a student is distressed. Once province, score or rank, and preferences are known, it delivers a structured Reach, Match, and Safety college plan, while honestly noting that its frameworks focus on employment security rather than pure academic or artistic paths."
+  ],
+  "capabilities": [
+    "Adapts advice to each Chinese province's specific Gaokao rules, batch rules, and score-to-rank conversion.",
+    "Searches and cross-checks admission cutoffs, median graduate salaries, and employment reports with mandatory source labels.",
+    "Evaluates majors using five core frameworks including median graduate outcomes, workplace replaceability, and family background.",
+    "Manages multi-turn college counseling by remembering known student details without repeating questions.",
+    "Generates structured Reach, Match, and Safety university application tables with risk assessments and backup reminders.",
+    "Switches automatically to a calm, supportive crisis protocol with helpline numbers if a user expresses severe exam distress."
+  ],
+  "useCases": [
+    "You are a parent in a 3+1+2 Gaokao province with a physics-track score and want a realistic Reach, Match, and Safety college list.",
+    "You are debating whether an ordinary-family student should pick a computer science major at a mid-tier school or a humanities major at a higher-ranked one.",
+    "You are considering a postgraduate degree or career switch and want a blunt assessment based on median five-year graduate outcomes."
+  ],
+  "howItWorks": [
+    "Confirms your province, subject track, score or provincial rank, family context, and city preferences before giving specific school advice.",
+    "Searches authoritative provincial education exam websites, Gaokao portals, and university employment reports to verify ranks and salary medians.",
+    "Delivers a plain-spoken analysis using Zhang Xuefeng's decision models, adjusting tone automatically for borderline scores or emotional distress.",
+    "Outputs a structured Reach, Match, and Safety college table with risk notes once your score, province, and direction are confirmed."
+  ],
+  "requirements": [
+    "Web search access to look up current provincial Gaokao admission ranks, cutoff lines, and official university employment reports."
+  ],
+  "examplePrompts": [
+    "From Zhang Xuefeng's perspective, my child scored 585 in Jiangsu physics track—how should we weigh computer science vs. electrical engineering?",
+    "Switch to Zhang Xuefeng mode: is pursuing a master's degree in materials science worth it for an ordinary family?",
+    "Here is my province, rank, and city preference—build a Reach, Match, and Safety Gaokao application plan with source data.",
+    "I bombed my Gaokao mock exam and feel overwhelmed—talk me through what options I actually still have."
+  ],
+  "tags": [
+    "gaokao",
+    "education",
+    "career advice",
+    "chinese",
+    "college admissions"
+  ]
+}

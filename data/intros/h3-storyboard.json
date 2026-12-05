@@ -1,0 +1,46 @@
+{
+  "tagline": "Breaks scripts into MiniMax H3 shot lists and beat timings so facial expressions, framing, and dialogue actually render.",
+  "overview": [
+    "H3 Storyboard is a Traditional Chinese directing and shot-planning guide for video creators, directors, and prompt writers using the open-weight MiniMax H3 video generation model. While syntax helpers format prompts you already planned, this skill solves the step before prompting: breaking scripts into shots and timing actions that H3 can genuinely execute.",
+    "Every rule comes from controlled production tests rather than guesswork. Because H3 averages away crowded facial instructions into a frozen stare, the skill caps close-ups at two or three expression beats per 2-to-3-second shot, decides camera position before facial acting, describes framing by crop edges rather than fractions, and uses dialogue tags, body-part subjects, and clip reuse to hold continuity.",
+    "Following its six-step workflow yields emotional beat tables, frame-grid durations with tail buffers to absorb end-of-clip artifacts, shot-splitting plans, and post-production guidelines for text overlays or exposure matching. It also documents objective verification with ffmpeg motion scores and Whisper word timestamps, though you still need MiniMax H3 access to render clips."
+  ],
+  "capabilities": [
+    "Breaks scripts into 5-to-13-second scenes and 2-to-3-second shots tuned for MiniMax H3.",
+    "Prevents frozen faces by limiting facial beats per shot and pairing emotions with physical actions.",
+    "Replaces vague size numbers and negative camera rules with crop boundaries and visual anchors.",
+    "Hides emotional transitions and character look swaps behind blinks, occlusion, or cutaways.",
+    "Maps target shot lengths to H3 frame grids with tail buffers and clip-reuse flags.",
+    "Verifies rendered clips using ffmpeg frame-difference scores and Whisper dialogue timestamps."
+  ],
+  "useCases": [
+    "You wrote a dialogue scene for MiniMax H3, but the character's face looks frozen when you render a long shot.",
+    "You need to break a short-drama script into H3 shot lists with exact beat timings and frame counts.",
+    "You want to direct two characters in a conversation without characters duplicating or looking straight into the lens.",
+    "You are planning episodic AI video shoots and want to know what to render in H3 versus fix in editing."
+  ],
+  "howItWorks": [
+    "Reviews your script to spot reusable shots, peak emotional turns, and 5-to-13-second scene blocks.",
+    "Chooses each shot's audience feeling and camera angle first, then builds an observable beat table.",
+    "Splits crowded facial beats into short shots, sets frame counts on the H3 grid with tail padding, and checks prompt wording against known H3 pitfalls.",
+    "Guides post-generation verification with ffmpeg PSNR checks and Whisper transcripts, routing pauses or screen graphics to editing."
+  ],
+  "requirements": [
+    "Access to the MiniMax H3 video model (such as through ComfyUI or a compatible inference setup) to generate the planned shots",
+    "ffmpeg installed locally if running clip trims, multi-take stitches, or PSNR motion verification",
+    "mlx_whisper on Apple Silicon (optional) for checking word-level timing on generated dialogue"
+  ],
+  "examplePrompts": [
+    "Break this two-person scene into MiniMax H3 shots with beat timings and frame counts.",
+    "My character's expression barely moves in this 7-second H3 close-up; help me split and rewrite it.",
+    "How should I stage a silent reaction shot in H3 so the character doesn't stare at the camera?",
+    "Check my H3 shot prompt for phrasing that might freeze the face or spawn extra people."
+  ],
+  "tags": [
+    "minimax-h3",
+    "storyboard",
+    "ai-video",
+    "directing",
+    "chinese"
+  ]
+}

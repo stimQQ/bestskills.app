@@ -1,0 +1,41 @@
+{
+  "tagline": "Applies viewer-psychology principles silently to write and edit sharp short-form video hooks, scripts, and social posts.",
+  "overview": [
+    "Content Principles is designed for creators, video editors, and social media writers making short-form videos for Reels, TikTok, YouTube Shorts, or brief social posts. Rather than giving you a fill-in-the-blank script template or recycled viral hook formulas, it teaches the AI how a viewer decides whether to keep watching or scroll away.",
+    "The skill operates silently in the background, shaping how the AI thinks without dumping rubrics or headings into your draft. It starts by identifying one specific target viewer and writing as if sending the clip directly to them. From there, it enforces line-by-line progressive disclosure so every sentence earns the next, replaces vague summaries with concrete numbers, names, and dates, trims filler that slows the opening 3 to 10 seconds, opens and pays off curiosity loops, and preempts viewer doubts before they scroll.",
+    "You get tighter, more natural short-form scripts, hooks, or line edits tailored to the specific idea and audience rather than a cookie-cutter formula or fill-in-the-blank beat sheet. It explicitly frames its ten ideas as practical priors rather than rigid rules, reminding you that a genuinely compelling script always beats one that merely ticks every structural box."
+  ],
+  "capabilities": [
+    "Rewrites vague openings into concrete, visual details using specific numbers, names, and timeframes.",
+    "Checks line-by-line flow so each sentence earns the viewer's attention for the next line.",
+    "Builds and maintains curiosity loops across the script without deflating trust through fake payoffs.",
+    "Trims preamble and throat-clearing so the first useful payoff lands within 5 to 10 seconds.",
+    "Anticipates and disarms common viewer objections like ad skepticism or complexity in a single line.",
+    "Shapes script beats to support frequent visual cuts rather than static talking-head monologues."
+  ],
+  "useCases": [
+    "You drafted a 45-second TikTok or Reel script that feels generic and starts with 'hey guys' or a slow personal backstory.",
+    "Your video hook gets skipped in the first three seconds and you want to test sharper, concrete ways to frame the value gap.",
+    "You want an AI editor to trim fluff and shorten long sentences in your YouTube Shorts draft without turning it into a rigid template."
+  ],
+  "howItWorks": [
+    "Asks who the single intended viewer is—what they do, already know, struggle with, and want—if you have not specified yet.",
+    "Identifies the core gap between what you know and what the viewer knows, keeping the main idea clear enough to pass a 10-year-old test.",
+    "Applies the viewer-psychology principles silently to draft or edit each line, tightening sentences, adding concrete specifics, and chaining curiosity loops.",
+    "Reviews visual pacing and viewer objections, removing any line that does not directly serve the opening promise."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Edit this 45-second Reels script so the first 5 seconds land faster and every sentence feels specific.",
+    "Write three short-form video hooks about how we cut cloud costs by $2,800 last month, aimed at solo founders.",
+    "Review my TikTok draft and cut the fluff, vague phrases, and anything that breaks the curiosity loop.",
+    "Turn these rough bullet points into a punchy YouTube Shorts script with clear visual beats."
+  ],
+  "tags": [
+    "short-form video",
+    "hooks",
+    "scriptwriting",
+    "tiktok",
+    "reels"
+  ]
+}

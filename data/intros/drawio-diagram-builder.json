@@ -1,0 +1,46 @@
+{
+  "tagline": "Builds and iteratively refines editable draw.io diagrams for research papers and technical systems using automated screenshot reviews.",
+  "overview": [
+    "Drawio Diagram Builder helps researchers, engineers, and technical writers create clean, editable diagrams in draw.io (.drawio XML) format from text prompts, academic papers, codebases, or reference screenshots. Instead of delivering a flat image you cannot tweak later, it builds real shapes, connectors, and bundled SVG icons that open cleanly in diagrams.net.",
+    "What sets it apart is its strict inspection pipeline. Before rendering, a Python static checker scans the XML for arrow-box collisions, text overflow, spacing drift, and mismatched fonts. If you supply a reference figure for style matching or replication, the agent first extracts exact hex colors, typography, and layout coordinates into planning files rather than guessing by eye.",
+    "The agent then previews the diagram in a local iframe viewer and runs at least three mandatory screenshot-and-fix cycles across nine visual zones, checking text legibility, connector semantics, alignment, and color coherence. Afterward, it completes a red-team reviewer audit and a 50-point self-score check before handing over the finished editable diagram."
+  ],
+  "capabilities": [
+    "Authors editable .drawio XML diagrams for research paper methods, ML pipelines, and software architectures.",
+    "Replicates or adapts reference figures after extracting exact palettes, strokes, fonts, and layout grids.",
+    "Uses bundled MIT-licensed Tabler SVG icons and editable primitive icon recipes for crisp paper symbols.",
+    "Catches arrow overlaps, clipped labels, and alignment drift early using a Python XML pre-flight validator.",
+    "Serves a local iframe preview that avoids Windows long-URL limits and iterates through screenshot audits."
+  ],
+  "useCases": [
+    "You are writing a computer science paper and need an editable method overview diagram sized for a conference column.",
+    "You want to turn a codebase's architecture into a clean system diagram that teammates can edit later in draw.io.",
+    "You have a blurry screenshot of an existing diagram and want an accurate, editable vector replica.",
+    "Your current .drawio diagram has overlapping arrows, cramped boxes, or uneven spacing that needs systematic repair."
+  ],
+  "howItWorks": [
+    "You provide a prompt, paper excerpt, repository, existing .drawio file, or reference image for style or replication.",
+    "The agent extracts any reference style contract, maps connector meanings, writes planning specs for complex or replicated figures, and authors the .drawio XML.",
+    "It runs a Python pre-flight quality script to fix computable geometry and spacing defects before rendering.",
+    "It launches a local preview server, takes cropped canvas screenshots via browser automation, logs defects across nine zones, patches the XML over at least three cycles, and validates the final file."
+  ],
+  "requirements": [
+    "Python 3.7 or newer to run the XML pre-flight checker, local preview server, and validation scripts.",
+    "Browser automation tools (such as Playwright or Puppeteer) to capture canvas screenshots during visual inspection.",
+    "Vision/image-reading capability (or user-provided hex codes) when extracting colors from reference images.",
+    "Internet access so the local preview page can load the embed.diagrams.net viewer."
+  ],
+  "examplePrompts": [
+    "Create an editable draw.io architecture diagram of this repository's ingestion and indexing pipeline.",
+    "Build a top-conference paper method figure for this multimodal training workflow with clean spacing and icons.",
+    "Replicate this reference screenshot as an editable .drawio file matching its colors, arrows, and typography.",
+    "Fix the overlapping arrows, clipped labels, and uneven box alignment in this existing .drawio diagram."
+  ],
+  "tags": [
+    "drawio",
+    "diagrams",
+    "research-figures",
+    "architecture",
+    "xml"
+  ]
+}

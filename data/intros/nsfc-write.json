@@ -1,0 +1,36 @@
+{
+  "tagline": "Guides you through writing Chinese NSFC grant proposals section by section while protecting mandatory form headings from screening errors.",
+  "overview": [
+    "Nsfc Write is a Chinese-language grant writing guide for researchers applying to China's National Natural Science Foundation (NSFC), including Youth Category C, General, and Key programs. It walks you through every part of a proposal—from picking a focused scientific topic and writing a 25-character title and 400-character bilingual abstract to drafting the research rationale, content, technical plan, and foundation.",
+    "Instead of giving generic writing tips, it enforces NSFC's formal rules and reviewer habits. It warns you never to alter or delete fixed first- and second-level headings in the official yearly Word template, since doing so causes immediate desk rejection during formal screening. It structures your argument around four questions reviewers check in roughly 20 minutes—what, why, how, and why you—while keeping the body concise.",
+    "You get section templates, phrasing patterns, Youth Category C portfolio advice, and a 2026 compliance checklist covering mandatory AI-assistance disclosure. Because it is a pure writing guide without code or submission tools, you still download the official yearly template yourself, verify every factual claim, and complete figures and references on your own."
+  ],
+  "capabilities": [
+    "Evaluates topic suitability across scientific importance, innovation, and feasibility, avoiding pure engineering or overly broad ideas.",
+    "Drafts concise titles under 25 Chinese characters and matching 400-character Chinese and English abstracts using general or medical templates.",
+    "Structures research rationale from macro background to core bottlenecks, integrating international, domestic, and your own prior findings.",
+    "Organizes 3 to 4 interlocking research tasks, 2 key scientific problems, and step-by-step technical roadmaps.",
+    "Checks Youth Category C proposals for focused scope and representative first-author paper selection.",
+    "Rewrites informal or exaggerated phrasing into objective academic Chinese while avoiding flagged claims like first-ever or filling a gap."
+  ],
+  "useCases": [
+    "You are applying for an NSFC Youth Category C grant for the first time and need to structure your rationale, key problems, and five representative papers.",
+    "You have a draft General Program proposal that feels scattered and want to tighten it to under 20 pages with clear reviewer takeaways.",
+    "Your previous NSFC application was rejected and you want to rework the topic framing and address reviewer criticisms before resubmitting.",
+    "You want to draft a 400-character Chinese abstract and matching English version without missing required conclusions."
+  ],
+  "howItWorks": [
+    "You share your research topic, grant type (such as Youth Category C or General), and any existing notes or prior papers.",
+    "The agent evaluates your topic and helps you settle on a title, application code strategy, and four-part narrative structure.",
+    "Working inside the official current-year NSFC outline headings without changing top-level titles, it drafts or refines each section using built-in templates.",
+    "It reviews the draft against reviewer scoring criteria, tone rules, and 2026 AI-disclosure guidelines, flagging vague claims or risky formatting."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Help me turn my research idea into an NSFC Youth Category C proposal outline and title.",
+    "Draft a 400-character Chinese NSFC abstract and matching English abstract from these project notes.",
+    "Review my NSFC research rationale and point out where the scientific problem feels too broad.",
+    "Rewrite my NSFC innovations section so it sounds rigorous and avoids flagged buzzwords."
+  ],
+  "tags": ["nsfc", "grant writing", "academic chinese", "research proposal"]
+}

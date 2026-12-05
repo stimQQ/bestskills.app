@@ -1,0 +1,45 @@
+{
+  "tagline": "Decodes any job description against your resume and opens a bilingual English-Chinese HTML strategy report with gaps and interview prep.",
+  "overview": [
+    "Job Description Skill helps job seekers figure out what a hiring manager actually wants behind corporate job-post phrasing, how well their background matches, and whether the role is worth applying to. The skill's instructions are in Chinese, and every generated report is strictly bilingual with a working English and Chinese toggle.",
+    "In three steps—paste a job link or text, share your resume or LinkedIn profile, and generate—it runs five analyses at once: a five-layer job decode separating must-haves from hidden signals, a weighted match score with a three-tier gap breakdown, targeted resume edit snippets without fabricated metrics, ten likely interview questions, and a go or no-go recommendation with outreach templates and a six-week prep plan.",
+    "It saves a ten-section single-file HTML report with built-in PDF and Markdown export buttons to your Desktop folder and opens it automatically in your browser. It also archives a summary in a local job-description bank so you can revisit a role later without re-pasting it. Note that the template keeps a fixed author footer and relies on separate resume or behavioral-interview skills for full-resume rewrites."
+  ],
+  "capabilities": [
+    "Decodes job descriptions into five layers: real hiring need, must-haves, nice-to-haves, hidden signals, and expected level.",
+    "Scores resume fit using weighted criteria and groups missing skills into three actionable gap tiers.",
+    "Suggests targeted resume wording diffs strictly from existing resume facts without inventing metrics.",
+    "Predicts top interview questions and produces an apply-or-skip verdict with interview odds and outreach message templates.",
+    "Generates a bilingual English-Chinese HTML report with PDF and Markdown export buttons and opens it in your browser.",
+    "Archives each analyzed job in a local Markdown index so past roles can be reused automatically."
+  ],
+  "useCases": [
+    "You found an appealing job post full of vague buzzwords and want to know what the hiring manager really values.",
+    "You are unsure whether to spend time applying to a stretch role and want an honest match score and gap check.",
+    "You want to tailor a few key resume bullet points and prepare likely interview questions before submitting an application.",
+    "You are tracking multiple roles and want every analyzed job saved locally in both bilingual HTML and searchable notes."
+  ],
+  "howItWorks": [
+    "You paste a job description link or full text and confirm the company, role, and target level.",
+    "You upload or paste your resume, share your full LinkedIn text, or answer a few short background questions one by one.",
+    "The agent runs decoding, matching, gap analysis, resume diffing, interview prediction, and apply-or-skip scoring in one pass.",
+    "It verifies bilingual tags and template checks, saves the HTML file to Desktop/Claude skills, updates the local job bank, and opens the report."
+  ],
+  "requirements": [
+    "Local file write access to save HTML reports to Desktop/Claude skills and update the local job bank.",
+    "Optional: web fetch or browser access to read job posting links directly (otherwise you can paste the job text)."
+  ],
+  "examplePrompts": [
+    "Decode this job description and compare it against my resume to tell me if I should apply.",
+    "Analyze this product manager job posting, score my fit, and show my biggest gaps.",
+    "Generate an offer strategy report for this job text and predict the top interview questions.",
+    "Pull up the job description we decoded for this company last time and check my updated resume against it."
+  ],
+  "tags": [
+    "job description",
+    "career",
+    "bilingual",
+    "interview prep",
+    "chinese"
+  ]
+}

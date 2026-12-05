@@ -1,0 +1,45 @@
+{
+  "tagline": "Turns Bilibili videos and opus posts into structured, citation-backed Markdown study notes.",
+  "overview": [
+    "Made for students, researchers, and knowledge-base builders using Bilibili, this Chinese-language workflow extracts single or multi-part Bilibili videos and opus image-text articles into thorough Markdown study notes. Rather than producing a generic paragraph summary, it saves a complete long-term archive of subtitles, text, images, and filtered comments alongside your note.",
+    "Before downloading anything, a preflight script checks video duration and subtitle density and asks whether to enable visual review—which packs up to 12 keyframes into a single 4x3 contact sheet so an agent can inspect slides, whiteboards, or code without wasting tokens. It pulls public subtitles first, fetches hidden web AI subtitles through your logged-in Chrome or Edge session, or falls back to local Qwen3-ASR or Whisper transcription, then sizes the note using a dynamic content budget and scores the finished draft.",
+    "You get a structured study guide featuring concept cards, practical checklists, common pitfalls, self-test questions, and numbered footnotes linking back to exact transcript timestamps or comments. Videos with sparse subtitles are explicitly flagged as limited-coverage summaries whenever keyframe visual review is turned off or your AI model lacks vision support."
+  ],
+  "capabilities": [
+    "Runs a lightweight metadata and subtitle-density check before downloading video content",
+    "Extracts public subtitles, logged-in browser AI subtitles, or local speech-to-text transcripts",
+    "Captures 4x3 keyframe contact sheets to read slides, diagrams, and code on screen",
+    "Downloads Bilibili opus articles, embedded images, code blocks, and filtered helpful comments",
+    "Calculates a dynamic word-count budget and scores finished notes for evidence coverage",
+    "Archives raw materials and JSONL indexes alongside numbered footnote links"
+  ],
+  "useCases": [
+    "You want to turn a multi-part Bilibili technical course into structured study notes with self-test questions.",
+    "You found a long Bilibili opus tutorial with diagrams and comments and want everything archived in your local Markdown vault.",
+    "You need accurate notes from a coding screencast where most key details appear on slides rather than in the transcript."
+  ],
+  "howItWorks": [
+    "Runs a preflight check on the Bilibili URL to inspect duration, part count, and subtitle density, then asks whether to extract a 4x3 keyframe contact sheet.",
+    "Downloads public subtitles, pulls web AI subtitles via an active Chrome or Edge session when needed, or transcribes audio locally with Qwen3-ASR or Whisper, plus comments if requested.",
+    "Archives all raw text, images, and JSONL evidence indexes, and writes a target note-budget file calibrated to video length and engagement signals.",
+    "Drafts a structured Markdown study note with numbered citations and runs a scoring script to verify length, compression ratio, and evidence coverage."
+  ],
+  "requirements": [
+    "Python 3 (standard library handles metadata, public subtitles, opus posts, and archiving)",
+    "A logged-in Bilibili session in Chrome (with web-access) or Edge remote debugging (with websocket-client) for hidden web AI subtitles",
+    "A local Qwen3-ASR or Whisper environment if audio transcription fallback is needed",
+    "Multimodal vision support in your AI agent when enabling keyframe visual review"
+  ],
+  "examplePrompts": [
+    "Extract this multi-part Bilibili video into a structured Markdown study note with helpful comments.",
+    "Archive this Bilibili opus article with its images and summarize the key steps into my knowledge base.",
+    "Check the subtitle density of this Bilibili lecture first, then create study notes with keyframe review on."
+  ],
+  "tags": [
+    "bilibili",
+    "study-notes",
+    "markdown",
+    "transcription",
+    "knowledge-base"
+  ]
+}

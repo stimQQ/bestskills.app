@@ -1,0 +1,44 @@
+{
+  "tagline": "Plans, storyboards, builds, and inspects Chinese-first vertical motion videos using HyperFrames, GSAP animations, and verified frame renders.",
+  "overview": [
+    "Built for creators, product marketers, and developers turning articles, product launches, landing pages, or technical repositories into short motion videos. By default, it targets Simplified Chinese vertical 9:16 video at 1080 by 1920 pixels for platforms like Douyin, TikTok, Reels, and Shorts, though you can override the language and screen size for widescreen YouTube or website hero videos.",
+    "Rather than jumping straight into animation code, the skill enforces a two-phase production workflow. First, it delivers a concise design proposal covering visual metaphor, layout zones, and product proof components, then waits for your confirmation. Once approved, it generates structured scene, vector, and GSAP (GreenSock Animation Platform) choreography contracts, enforces a minimal dark #050505 aesthetic with warm gold accents by default, and builds custom visual components rather than repetitive fade-in text slides.",
+    "You end up with a complete HyperFrames video project, design and storyboard documents, validation reports, snapshot frames, and rendered MP4 video files checked at entry, hold, and exit points. You will need local HyperFrames and image-generation tools if your brief requires custom bitmap artwork, and kinetic typography reels face strict scoring gates before delivery."
+  ],
+  "capabilities": [
+    "Produces a brief and storyboard proposal first and waits for confirmation before writing code.",
+    "Defaults to Simplified Chinese 9:16 vertical videos with mobile-safe margins for short-video platforms.",
+    "Turns product features and articles into interactive proof components instead of static slide decks.",
+    "Locks scene geometry, vector templates, and GSAP timeline choreography into JSON production contracts.",
+    "Validates image assets, transparent cutouts, and text placement before rendering final video.",
+    "Renders draft and high-quality MP4 videos and inspects extracted still frames for clipping or overlap."
+  ],
+  "useCases": [
+    "You want to turn a product README or landing page into a 15-second Simplified Chinese vertical launch film for Douyin.",
+    "You have a long essay or newsletter and want a kinetic typography promo with smooth masks and transitions rather than static title cards.",
+    "You are building a HyperFrames motion project and want strict storyboard contracts and frame-by-frame render checks before publishing."
+  ],
+  "howItWorks": [
+    "You provide a product link, article, or creative brief, and the agent extracts the core message, visual metaphor, and target platform.",
+    "It presents a compact design proposal and pauses until you approve the direction, layout plan, and asset list.",
+    "After approval, it scaffolds the project, prepares background and transparent component assets, and writes the HyperFrames HTML, CSS, SVG, and GSAP composition.",
+    "It runs bundled Node.js validation scripts and HyperFrames CLI checks, renders draft and final MP4 files, and inspects extracted frames to catch layout errors."
+  ],
+  "requirements": [
+    "Node.js and the HyperFrames CLI (npx hyperframes) to validate compositions, take snapshots, and render MP4 videos",
+    "Docker (optional) if you want to run high-quality containerized HyperFrames renders",
+    "An image generation tool or supplied artwork when the brief calls for custom background plates or transparent component sheets"
+  ],
+  "examplePrompts": [
+    "Turn this product README into a 15-second Chinese vertical HyperFrames promo, starting with the design proposal.",
+    "Create a kinetic typography launch video in 9:16 format with custom SVG transitions and inspect the rendered frames.",
+    "Review and fix the text clipping and pacing issues in my existing HyperFrames video project."
+  ],
+  "tags": [
+    "video",
+    "motion-graphics",
+    "hyperframes",
+    "gsap",
+    "chinese"
+  ]
+}

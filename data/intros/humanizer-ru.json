@@ -1,0 +1,45 @@
+{
+  "tagline": "Clean AI phrasing, bureaucratese, and filler out of Russian prose while keeping every fact, number, and author tone intact.",
+  "overview": [
+    "Built for Russian-language writers, editors, marketers, and specialists who want their posts, articles, business emails, or documentation to read naturally and directly. It works strictly on Russian text—covering social posts, marketing copy, expert articles, news, academic papers, docs, business letters, and fiction—while leaving code blocks, URLs, CLI commands, and legally binding clauses untouched.",
+    "Instead of rewriting freely or inventing lively filler, it follows a strict subtraction-first rule: remove artificial phrasing and restructure existing words without adding emotions, jokes, or unverified claims. A register matrix controls what gets edited per genre, backed by 21 hard bans (such as hollow transitions, frequent em dashes, and template openings), a 67-pattern catalog, and a local Python scanner that tracks before-and-after cleanliness scores.",
+    "You receive clean Russian prose—or a diagnostic breakdown in audit mode—followed by a strict fact-lock verification comparing every number, unit, exception, and causal link against the source text. It is not built to write new articles from scratch, translate between languages, check standalone grammar, or game AI detectors by inserting fake typos."
+  ],
+  "capabilities": [
+    "Scan Russian drafts with a local Python tool to score AI markers and bureaucratese before and after editing.",
+    "Remove 21 hard-banned clichés, chatbot leftovers, and hollow openers without flattening the author's voice.",
+    "Adjust editing rules automatically across marketing, expert, business, news, academic, docs, legal, and fiction genres.",
+    "Protect numbers, units, dates, proper names, and qualifiers through a fact-lock verification step.",
+    "Operate in full edit, audit-only, targeted-fix, or voice-matched mode using your own writing samples.",
+    "Preserve Markdown headings, lists, code blocks, links, commands, and quoted passages verbatim."
+  ],
+  "useCases": [
+    "You drafted a Russian Telegram post or blog article with AI help and want to strip robotic transitions and corporate filler.",
+    "You want to audit a Russian draft to see which phrases give away machine writing without changing the text yet.",
+    "You have Russian technical docs or a business letter weighed down by officialese and want direct verbs without altering requirements.",
+    "You want edits to follow the rhythm and punctuation of your own past Russian writing rather than a generic neutral tone."
+  ],
+  "howItWorks": [
+    "Runs the local Python scanner on your Russian draft with the matching genre flag to record a baseline score.",
+    "Reads the whole text to determine its register and author stance, flagging only disruptive phrases for removal, trimming, or splitting.",
+    "Applies edits by deleting hollow wrappers and replacing nominalized officialese with plain verbs while preserving every fact and qualifier.",
+    "Verifies the result against the original text (and re-runs the scanner if available) to confirm no facts or causal claims changed."
+  ],
+  "requirements": [
+    "Russian-language input text (not designed for English or other languages)",
+    "Python 3 to run the local pattern-scanning script for automated scoring (manual editing works without it)"
+  ],
+  "examplePrompts": [
+    "Humanize this Russian Telegram post by removing AI clichés while keeping all numbers and dates exact.",
+    "Audit this Russian article and show what makes it sound like a chatbot without rewriting it.",
+    "Strip only the stiff bureaucratese from this Russian documentation and leave all commands untouched.",
+    "Edit this Russian blog draft to match the tone and rhythm of these two sample posts I wrote."
+  ],
+  "tags": [
+    "russian",
+    "writing",
+    "editing",
+    "humanizer",
+    "copywriting"
+  ]
+}

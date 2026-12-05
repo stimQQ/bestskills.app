@@ -1,0 +1,35 @@
+{
+  "tagline": "Turns complex technical or abstract topics into five-slide visual explainers with simple SVG diagrams and everyday metaphors, opened in your browser.",
+  "overview": [
+    "Nakama Eli5 is a teaching skill designed to explain any concept as if the reader has zero background knowledge. Instead of writing long walls of text or technical summaries, it breaks one idea down into simple everyday metaphors such as recipe cards, boxes, janitors, or editors, pairing big pictures with short words so a smart stranger can grasp the core point in one glance.",
+    "By default, it creates a single self-contained HTML slide deck with inline CSS and large, high-contrast SVG diagrams, capped at five slides total. Each slide handles a single job, such as showing what the thing is, how it differs from what already exists, or a before-and-after contrast, with a short heading and at most two short sentences. It avoids dashboards, dense stat grids, quizzes, buttons, and external network requests.",
+    "When you only want a quick text answer or a one-sentence topic, it falls back to a one-line metaphor followed by up to three short bullet points in chat. On macOS it opens the generated HTML file directly in your browser from a temporary folder, making it best suited for rapid visual orientation rather than deep reference documentation."
+  ],
+  "capabilities": [
+    "Builds a single self-contained HTML explainer with inline CSS and custom high-contrast SVG illustrations.",
+    "Limits every deck to five or fewer slides, keeping only the essential ideas ranked by importance.",
+    "Pairs each slide with one concrete everyday metaphor, a short heading, and at most two short sentences.",
+    "Follows a clear visual arc covering what something is, what exists today, what is new, and before-versus-after.",
+    "Switches to a compact one-line metaphor and up to three short bullets when you ask for chat-only output."
+  ],
+  "useCases": [
+    "You are reading a technical proposal or pull request and want a quick picture-book explanation without repo paths or acronyms.",
+    "You need to explain a backend concept like caching, webhooks, or containers to a non-technical teammate in two minutes.",
+    "You are learning a new field from scratch and want a visual mental model before diving into documentation.",
+    "You want a fast chat-based analogy for a confusing term during a conversation."
+  ],
+  "howItWorks": [
+    "Identifies the single core idea you need to understand and translates technical terms into everyday objects and roles.",
+    "Selects up to four or five essential visual beats, dropping unnecessary details and avoiding architecture dumps.",
+    "Draws high-contrast inline SVG diagrams with large labels inside a self-contained HTML file using system fonts only.",
+    "Saves the HTML file to your temporary directory or a path you specify and opens it in your browser, or replies inline if text-only."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "ELI5 how public-key encryption works with a visual diagram.",
+    "Explain this pull request like I know nothing about the codebase.",
+    "Give me a five-slide browser visual showing how browser cookies differ from JWT tokens.",
+    "Explain vector databases in chat only using big pictures and few words."
+  ],
+  "tags": ["eli5", "visual-explainer", "learning", "svg", "metaphors"]
+}

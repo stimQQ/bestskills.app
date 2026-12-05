@@ -1,0 +1,44 @@
+{
+  "tagline": "Produces editable HTML and exported PNG magazine carousels for Xiaohongshu and Douyin across six themed editorial templates.",
+  "overview": [
+    "Made for Chinese social media creators, editors, and lifestyle writers who publish multi-page magazine-style posts on Xiaohongshu and Douyin. Written in Chinese, it provides ready-to-edit HTML templates tailored for six distinct visual content formats: news digests, biographical profiles, outfit breakdowns, travel itineraries, chronological stories, and four-page concept explainers for readers.",
+    "Instead of relying on chart libraries or heavy front-end frameworks, the skill builds pure HTML and CSS Grid or Flexbox layouts paired with lightweight inline SVG (a vector image format) accents. It defaults to a mobile-friendly 3:4 portrait canvas at 1080 by 1440 pixels (with an optional denser 9:16 classic magazine layout), verifies facts like travel legs and dates, keeps color palettes consistent across a whole carousel, and replaces vector placeholders with real photos or background-removed outfit cutouts.",
+    "You receive an editable self-contained HTML file with embedded images and fonts, sequential page PNGs, a ZIP archive of individual assets, and a source log. Generating the PNG exports requires Python, Playwright, and Chromium, and if you lack photos for news or feature posts, the agent searches online or calls image generation unless you restrict it to supplied files."
+  ],
+  "capabilities": [
+    "Offers six tailored layout templates for news, biographies, outfits, travel guides, timelines, and explainers.",
+    "Supports mobile-friendly 3:4 portrait layouts by default and denser 9:16 classic magazine editions.",
+    "Builds clean, framework-free HTML and CSS pages with coordinated color themes across every slide.",
+    "Processes background-removed outfit cutouts on neutral backdrops for full-look overviews and item breakdowns.",
+    "Validates image sizing, text overflow, and page bounds while exporting sequential PNG files.",
+    "Bundles offline-ready HTML, page PNGs, an image archive, and source attribution notes together."
+  ],
+  "useCases": [
+    "You have outfit photos and want a cohesive Xiaohongshu carousel showing an editorial cover, multi-look grid, and item-by-item breakdown.",
+    "You are sharing a four-day city travel guide and need a scenic title cover, cultural page, and day-by-day transit itinerary.",
+    "You want to turn a historical biography or concept explainer into crisp 1080 by 1440 magazine cards for Douyin or Xiaohongshu."
+  ],
+  "howItWorks": [
+    "You pick a content type or share your draft and photos, and the agent selects the matching template and mobile or classic layout edition.",
+    "It structures your facts, gathers missing imagery or prepares background-removed cutouts, and applies a unified color theme.",
+    "Using Python scripts, it populates semantic HTML and CSS pages, embeds fonts and images, and checks for overflow or empty placeholders.",
+    "An automated Playwright exporter renders each page to a crisp PNG and packages the HTML, PNGs, and image ZIP into your output folder."
+  ],
+  "requirements": [
+    "Python 3.10 or later to run the layout starter and export scripts",
+    "Python Playwright with Chromium or Chrome installed to render HTML pages into PNG images",
+    "Optional: image background-removal or generation support if creating outfit cutouts or original illustrations without supplied photos"
+  ],
+  "examplePrompts": [
+    "Turn these five outfit photos into a Xiaohongshu magazine carousel with a cover, overview grid, and item breakdowns.",
+    "Create a 4-page travel guide for Kyoto in 3:4 portrait format with daily routes and transit times.",
+    "Build a four-slide editorial explainer on how vector search works and export all pages as PNGs."
+  ],
+  "tags": [
+    "magazine",
+    "xiaohongshu",
+    "douyin",
+    "editorial",
+    "chinese"
+  ]
+}

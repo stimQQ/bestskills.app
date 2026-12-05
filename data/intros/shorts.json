@@ -1,0 +1,45 @@
+{
+  "tagline": "Turns long videos into vertical 1080x1920 clips with animated captions for YouTube Shorts, TikTok, and Instagram Reels.",
+  "overview": [
+    "Shorts is an interactive video-clipping pipeline for podcasters, educators, and creators who want vertical 9:16 short-form clips from long horizontal video recordings. It handles talking-head videos, podcasts, and screen captures, guiding you through selecting strong moments, customizing animated caption styles, and exporting ready-to-upload MP4 files across major social video platforms.",
+    "Unlike automated clippers that rely on simple keyword heuristics, the skill transcribes audio with word-level timestamps via faster-whisper, then reads the full transcript to score 8 to 12 candidate segments on hook strength, standalone coherence, emotional intensity, value density, and payoff. After you approve segments and pick a caption style, Python scripts snap cut points to word boundaries and natural silences, track faces or mouse cursors for 9:16 reframing, and render animated captions in Remotion before FFmpeg exports platform-tuned H.264 files."
+  ],
+  "capabilities": [
+    "Transcribes long videos with word-level timestamps using GPU-accelerated or CPU faster-whisper.",
+    "Scores 8 to 12 candidate clips across five weighted narrative criteria and lets you adjust timestamps interactively.",
+    "Cleans filler words from captions and snaps cut boundaries to sentence endings and audio silences.",
+    "Reframes talking-head, podcast, and cursor-tracked screen recordings into 1080x1920 vertical video.",
+    "Renders Bold, Bounce, or Clean animated word-highlight captions with Remotion.",
+    "Exports and validates H.264 MP4s tuned for YouTube Shorts, TikTok, and Instagram Reels."
+  ],
+  "useCases": [
+    "You recorded a one-hour podcast interview and want the strongest 30-second vertical clips with animated captions.",
+    "You have a software tutorial screen recording and need vertical shorts that pan smoothly to follow the mouse cursor.",
+    "You want to review suggested hook lines, tweak start and end timestamps, and export separate files for TikTok, Reels, and Shorts."
+  ],
+  "howItWorks": [
+    "Checks video health and GPU availability, transcribes speech with faster-whisper, and detects whether footage is talking-head, podcast, or screen capture.",
+    "Scores candidate segments from the transcript and presents a ranked table so you can pick clips, caption style, and target platforms.",
+    "Snaps clip edges to word boundaries and natural pauses, cuts lossless segments with FFmpeg, and computes 9:16 reframe coordinates.",
+    "Renders vertical clips with animated captions in Remotion, encodes platform-specific MP4s, and runs playback and audio validation."
+  ],
+  "requirements": [
+    "FFmpeg installed as a system package",
+    "Python 3.10 or higher with the faster-whisper environment installed via setup.sh",
+    "Node.js 18 or higher for Remotion caption rendering",
+    "macOS, Linux, or Windows with WSL 2 (NVIDIA GPU optional for faster CUDA transcription and NVENC encoding)"
+  ],
+  "examplePrompts": [
+    "Find the best vertical short clips in this podcast video and render them with Bold captions for TikTok and YouTube Shorts.",
+    "Extract 30-second shorts from this screen recording tutorial using cursor tracking and Clean captions.",
+    "Transcribe this interview, show me the top scored segments, and let me adjust timestamps before rendering.",
+    "Create Instagram Reels from this keynote talk and validate all exported MP4 files."
+  ],
+  "tags": [
+    "video",
+    "shorts",
+    "captions",
+    "remotion",
+    "ffmpeg"
+  ]
+}

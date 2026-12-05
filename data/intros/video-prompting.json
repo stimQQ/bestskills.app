@@ -1,0 +1,43 @@
+{
+  "tagline": "Crafts model-specific AI video prompts and consistent character-sheet prompts across ten major video generators.",
+  "overview": [
+    "Built for filmmakers, AI video creators, and storytellers, this prompting workflow turns rough scene ideas into prompts formatted for ten specific video models: Ovi, Veo 3 and 3.1, Wan 2.2, Wan Animate 2, Seedance 2.0, Seedance 2.5, MiniMax H3, LTX-2, LTX-2.3, and LTX-2.5. It supports text-to-video, image-to-video, keyframe-to-video, and reference-driven or video-editing modes, plus character-sheet prompts for image generators.",
+    "Instead of giving generic cinematic prose, the agent loads the dedicated guide for your target model and enforces strict cross-model hygiene. It strips model names, clip lengths, resolutions, and control flags from the prompt body—except where a schema like MiniMax H3 timestamps or Seedance 2.5 timelines requires them—and places settings on a separate line when asked. For image-to-video, it treats your input frame as the visual anchor so the prompt focuses on motion, camera, performance, and audio.",
+    "When a project needs a recurring character across multiple clips, it routes first to an image-model character sheet, then an anchor scene still, and finally the follow-on video shot. Prompts are delivered as single-line prose by default or structured multiline schemas where models like MiniMax H3 or Seedance 2.5 require them, with optional variants provided on request."
+  ],
+  "capabilities": [
+    "Formats prompts to match dedicated rules for Veo 3, Seedance, MiniMax H3, Wan, Ovi, and LTX models.",
+    "Supports text-to-video, image-to-video, first-and-last-frame keyframing, reference-to-video, and editing modes.",
+    "Writes consistent-character turnaround, expression, costume, and photographic identity sheet prompts for image models.",
+    "Keeps model names, aspect ratios, and control parameters out of prompt text unless a schema requires timing.",
+    "Focuses image-to-video prompts on motion, camera movement, emotion, and audio instead of re-describing the still.",
+    "Offers two to three distinct prompt variants or separates recommended external settings when requested."
+  ],
+  "useCases": [
+    "You want to animate a product photo in Seedance 2.5 or MiniMax H3 without the model drifting off-prompt or hallucinating details.",
+    "You are producing a multi-shot AI short and need a character turnaround sheet before generating matching video clips.",
+    "You switched from Veo 3 to LTX-2.5 or Wan 2.2 and need your scene idea rewritten in that model's preferred structure."
+  ],
+  "howItWorks": [
+    "Routes your request to either the video-prompt workflow or the character-sheet workflow—or sequences character sheet, scene still, and video shot together.",
+    "Identifies your target video model and input mode, asking only essential clarifying questions such as duration for timed cuts or reference images.",
+    "Loads the chosen model's dedicated prompting guide and applies its exact section order, dialogue notation, and timing rules.",
+    "Outputs clean single-line prose or model-required multiline schema text with settings kept outside the prompt."
+  ],
+  "requirements": [
+    "Access to a supported AI video model (such as Veo 3, Seedance, MiniMax H3, Wan, Ovi, or LTX) or an image generator to run the drafted prompts."
+  ],
+  "examplePrompts": [
+    "Write an image-to-video prompt for Veo 3.1 to make the woman in this street photo look up slowly as rain begins.",
+    "Create a photographic character identity sheet prompt first, then an anchor scene still and a follow-on Seedance 2.5 video prompt.",
+    "Draft a MiniMax H3 first-and-last-frame prompt for a 6-second product reveal with synchronized camera pull-back.",
+    "Give me three LTX-2.5 prompt options for a tense dialogue scene between two detectives in a diner."
+  ],
+  "tags": [
+    "video prompting",
+    "ai video",
+    "character consistency",
+    "image to video",
+    "prompt engineering"
+  ]
+}

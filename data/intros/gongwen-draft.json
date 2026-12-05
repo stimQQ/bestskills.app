@@ -1,0 +1,45 @@
+{
+  "tagline": "Drafts and rewrites formal Chinese official documents following statutory regulations, sending rules, and confidentiality checks.",
+  "overview": [
+    "Gongwen Draft assists writers in Chinese government agencies, public institutions, schools, hospitals, and state-owned enterprises with drafting and revising formal statutory documents. Written in Chinese and tailored to domestic administrative standards, it covers notices, requests for instructions, single-topic reports, inter-agency letters, circulars, replies, opinions, internal memos, decisions, and public announcements.",
+    "Instead of generating generic bureaucratic prose, it enforces China's official document handling regulations step by step: verifying confidentiality markers first, determining the exact document type from sender-recipient hierarchy, checking sending rules such as single-recipient requests and non-bypassing, and building strictly from facts you supply. Any missing details like document numbers, amounts, or dates are marked with placeholders rather than invented.",
+    "When Python is available, it runs local scripts to screen for classified markings, lint formatting against national standards (GB/T 9704), and verify no new numbers crept into rewrites. Note that non-commercial use is free under its PolyForm Noncommercial license, and classified materials must never be sent to online AI tools."
+  ],
+  "capabilities": [
+    "Selects the legally appropriate document type based on sender, recipient relationship, and purpose.",
+    "Drafts and restructures notices, requests, reports, official letters, approvals, and internal sign-off memos.",
+    "Screens inputs for secrecy labels and personal identifiers, halting immediately if classified marks appear.",
+    "Marks missing facts, amounts, and approval stances with explicit placeholders instead of fabricating data.",
+    "Checks hierarchy rules, single-topic requirements, and matching closing formulas against statutory clauses.",
+    "Rewrites misclassified drafts while comparing numbers and dates against the original source text."
+  ],
+  "useCases": [
+    "You need to write a formal letter to an equal-level finance bureau and are unsure whether to use a request or an official letter.",
+    "You have rough notes for a meeting notice and need a properly structured draft with all five mandatory elements.",
+    "You need to rewrite a colleague's draft that mixed a report and a funding request into two compliant documents.",
+    "You want to adapt a forwarded notice from a higher agency while cleaning up nested titles and missing unit details."
+  ],
+  "howItWorks": [
+    "Checks for confidentiality markings or sensitive personal data (running secret_check.py when Python is available) and loads any local unit profile.",
+    "Determines the document type, writing direction, and role mode from who is sending, who is receiving, and what action is needed.",
+    "Verifies sending rules, drafts pure plain-text content using only your stated facts, and tags missing items with placeholders.",
+    "Runs linting and fact-diff scripts (or a manual checklist if offline) before delivering the text and a short drafting note."
+  ],
+  "requirements": [
+    "Python 3 (optional) to run automated secrecy screening, national-standard linting, and fact-comparison checks.",
+    "An offline intranet AI model if you are handling internal or sensitive institutional materials."
+  ],
+  "examplePrompts": [
+    "Draft a formal official letter to the municipal finance bureau requesting budget coordination for next month's training.",
+    "Should this matter be written as a qingshi or a baogao? Explain the rule and draft it from these notes.",
+    "Turn these meeting details into a standard meeting notice and mark any missing items clearly.",
+    "Rewrite this draft report so the funding request is split into a separate compliant document without inventing numbers."
+  ],
+  "tags": [
+    "official documents",
+    "chinese",
+    "office writing",
+    "compliance",
+    "drafting"
+  ]
+}

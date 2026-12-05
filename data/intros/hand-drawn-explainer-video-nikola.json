@@ -1,0 +1,48 @@
+{
+  "tagline": "Turns Chinese scripts or SRT files into verified hand-drawn explainer videos with voiceover, subtitles, and editable projects.",
+  "overview": [
+    "Hand Drawn Explainer Video Nikola helps Chinese-language educators, creators, and knowledge sharers turn a topic, script, or SRT subtitle file into a playable hand-drawn explainer video. It focuses on delivering complete MP4s with voiceover, subtitles, timelines, and editable project files, while also offering a zero-dependency mode that outputs image and video prompts only.",
+    "To prevent visual shortcuts, the skill strictly separates two animation routes: progressive stroke-by-stroke drawing on a single whiteboard canvas (using a bundled whiteboard backend, supporting chibi characters, a sparse black-and-white Xiaohei stick-figure style, or dual left-right story islands), and programmatic motion graphics built with HyperFrames, SVG, HTML, and GSAP for process cards and concept diagrams.",
+    "Before rendering a full video, it verifies a 10-to-15-second representative clip, syncs scenes to real audio timestamps rather than blind averages, and keeps exact dates, numbers, and names in deterministic subtitle layers. It defaults to an authorized Volcengine voice (or reuses existing audio), refuses to substitute low-quality system text-to-speech, and is not built for photorealistic digital avatars."
+  ],
+  "capabilities": [
+    "Routes requests cleanly between true stroke-by-stroke whiteboard drawing and programmatic SVG or GSAP motion graphics.",
+    "Supports chibi human character stories, the minimalist Xiaohei stick-figure style, and left-right semantic island layouts.",
+    "Outputs self-contained image and video prompts when you only want prompts without running local rendering tools.",
+    "Syncs scene animations to real voiceover timestamps and keeps Chinese labels sharp in deterministic subtitle layers.",
+    "Validates a 10-to-15-second representative clip before rendering full videos and decodes final MP4s for quality checks.",
+    "Edits existing video projects selectively without regenerating approved audio tracks or unaffected scenes."
+  ],
+  "useCases": [
+    "You have a Chinese historical story or biography script and want a stroke-by-stroke whiteboard video with a chibi narrator.",
+    "You want to explain an abstract workflow using process cards and clean Chinese typography animated with SVG and GSAP.",
+    "You already have a recorded Chinese voiceover and SRT file and want progressive hand-drawn visuals timed accurately to it.",
+    "You only want structured drawing prompts to run manually in external image or video tools without installing rendering software."
+  ],
+  "howItWorks": [
+    "Clarifies whether you want prompt-only output, a short sample clip, a full MP4 video, or edits to an existing project.",
+    "Selects either the progressive stroke-story route (plus scene layout and visual style) or the programmatic HTML/SVG/GSAP route.",
+    "Runs a local environment preflight check, prepares or reuses approved Chinese voiceover audio, and verifies a 10-to-15-second preview clip.",
+    "Renders all scenes, composites subtitles and audio with FFmpeg, decodes the final MP4 to verify every cut, and saves editable project files."
+  ],
+  "requirements": [
+    "No extra software is needed if you choose prompt-only mode.",
+    "Python 3.10 or higher with an isolated virtual environment (configured via the bundled prepare_env script) for stroke-by-stroke rendering.",
+    "FFmpeg and FFprobe installed on your system PATH to assemble final MP4 videos.",
+    "Node.js 20+, a Chromium-based browser (Chrome, Chromium, or Edge), and HyperFrames for programmatic SVG/HTML/GSAP animations.",
+    "Authorized Volcengine TTS credentials (or your own pre-recorded narration audio) for voiceovers, plus optional accounts for external image or video models."
+  ],
+  "examplePrompts": [
+    "Turn this Chinese script about how AI agents work into a programmatic SVG explainer video with subtitles.",
+    "Create a 15-second sample whiteboard animation in the Xiaohei style from this Chinese paragraph and SRT file.",
+    "Give me just the illustration prompts for a dual-island hand-drawn explainer without calling paid video APIs.",
+    "Update the second scene in my existing explainer project while keeping the original voiceover track intact."
+  ],
+  "tags": [
+    "explainer video",
+    "whiteboard animation",
+    "chinese video",
+    "hand-drawn",
+    "ffmpeg"
+  ]
+}

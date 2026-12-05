@@ -1,0 +1,47 @@
+{
+  "tagline": "Researches AI tools, open-source repos, and tech news to write Chinese WeChat popular-science articles with matching cover visuals.",
+  "overview": [
+    "Built for tech bloggers and WeChat Official Account operators writing in Simplified Chinese, this skill takes a tool name, AI model, technical concept, or breaking tech story and turns it into a 2,000 to 3,000-character popular-science article. It targets everyday readers and tech enthusiasts who want clear explanations rather than dense academic or developer documentation.",
+    "Rather than inventing facts from memory, the agent conducts three to five targeted web searches and reads primary materials from official sites, GitHub READMEs, and Chinese developer platforms like Juejin and CSDN. It rewrites findings in accessible second-person prose with everyday analogies, keeps URLs as plain text for WeChat compatibility, and strips out trailing reference sections.",
+    "Every article automatically triggers a bundled Python image script to produce a Simplified Chinese cover image with topic-matched gradients, and optionally generates up to two supporting charts or architecture diagrams only when data comparisons or complex systems call for them. You receive a complete Markdown article and image files, provided you supply an image API key."
+  ],
+  "capabilities": [
+    "Adapts article structure across four formats: tech news, product explainers, benchmark reviews, and getting-started guides.",
+    "Runs multi-stage web searches and fetches official docs, GitHub repositories, and technical blogs.",
+    "Rewrites technical jargon into accessible Simplified Chinese using short sentences and relatable analogies.",
+    "Generates a mandatory topic-matched gradient cover image with Simplified Chinese titles.",
+    "Conditionally creates up to two extra comparison charts or architecture diagrams when the content justifies them.",
+    "Formats external links as plain text and omits extra reference sections to fit WeChat publishing habits."
+  ],
+  "useCases": [
+    "A new open-source tool is trending on GitHub and you want a beginner-friendly Chinese explainer with a cover banner.",
+    "A major AI model release just dropped and you need a structured comparison article for your WeChat subscribers.",
+    "You want to explain a concept like vector databases or tool calling to non-engineers without copying documentation.",
+    "You need a fast workflow that delivers both the Chinese article draft and visual charts in one folder."
+  ],
+  "howItWorks": [
+    "Determines the topic category and reader angle from your prompt, such as news, overview, comparison, or tutorial.",
+    "Runs three to five web searches and fetches two to five authoritative sources including official docs and GitHub pages.",
+    "Rewrites the extracted facts into a structured 2,000 to 3,000-character Simplified Chinese draft using plain-text links.",
+    "Calls the bundled Python script to generate a Simplified Chinese cover image via Gemini or DALL-E, plus optional comparison or architecture visuals if needed.",
+    "Runs a final quality checklist and writes the Markdown file alongside the generated PNG images."
+  ],
+  "requirements": [
+    "Python 3 with the google-genai and requests packages installed for the image generation script",
+    "A Google Gemini API key (GEMINI_API_KEY or GOOGLE_API_KEY) or an OpenAI API key for DALL-E image generation",
+    "An AI agent with web search, web fetch, and shell command access"
+  ],
+  "examplePrompts": [
+    "Research this trending GitHub repo and write a beginner-friendly WeChat tech article in Chinese.",
+    "Write a WeChat popular-science post comparing the latest AI coding models, including a comparison chart and cover image.",
+    "Explain how RAG works for general readers in a 2,500-character Chinese WeChat article.",
+    "Turn today's major AI framework announcement into a clear Chinese news breakdown with a cover graphic."
+  ],
+  "tags": [
+    "wechat",
+    "chinese",
+    "tech writing",
+    "popular science",
+    "image generation"
+  ]
+}

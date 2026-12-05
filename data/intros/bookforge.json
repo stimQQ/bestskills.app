@@ -1,0 +1,44 @@
+{
+  "tagline": "Builds commercial-grade Korean ebook PDFs from a topic or manuscript with automated layout checks.",
+  "overview": [
+    "Tailored for Korean authors, educators, and business teams creating polished digital books or reports, this publishing system turns either a one-line topic or a finished manuscript (.md, .txt, or .docx) into a print-structured Korean PDF complete with a designed cover, page-numbered table of contents, chapter openers, running headers, and copyright page.",
+    "Unlike generic document formatters, it separates Markdown writing from six locked design styles—four built on Typst (practical, academic, essay, business) and two built on HTML and headless Chromium (insight, magazine). Built-in build scripts render optional data charts and vector diagrams, then enforce strict quality gates checking font embedding, text overlap, color contrast, and verifying that callout stats and pull quotes actually appear in the text.",
+    "No PDF enters the final output folder until every automated layout and citation check passes, followed by a contact-sheet visual review of key pages. It blocks artificial padding like empty lines or shrinking body fonts, and requires Node.js, global Playwright, and Chromium alongside Typst and Python when using HTML styles or diagrams."
+  ],
+  "capabilities": [
+    "Generates complete Korean ebooks from either a topic prompt or an existing manuscript",
+    "Offers six book design styles across Typst and Chromium HTML typesetting engines",
+    "Scaffolds structured chapter folders, callout boxes, tables, and optional custom brand colors",
+    "Renders data visualizations and technical SVG diagrams directly inside chapters",
+    "Enforces automated quality gates blocking overflows, text collisions, and fabricated stats",
+    "Exports multi-page contact sheets so you can inspect covers, TOCs, and spreads visually"
+  ],
+  "useCases": [
+    "You wrote a book manuscript in Markdown or Word and want it typeset as a commercial-looking Korean PDF.",
+    "You need a 30-page Korean industry insight report or business white paper built from a topic brief.",
+    "You want an automated publishing pipeline that guarantees clean page breaks, matching page numbers, and readable contrast."
+  ],
+  "howItWorks": [
+    "Detects whether you supplied a topic or manuscript, picks the best-fit book style and page trim, and scaffolds the project with a Python setup script.",
+    "Populates the outline and chapter Markdown files—plus optional data diagram specs or SVGs—following strict callout and citation rules.",
+    "Runs the build script to produce a draft PDF and runs automated quality gates covering typography, page geometry, contrast, and quote accuracy, adjusting spacing if needed.",
+    "Generates contact-sheet PNG previews of key pages for final visual sign-off once the finished PDF passes into the final folder."
+  ],
+  "requirements": [
+    "Typst 0.14.x installed for the four Typst-based book styles",
+    "Python 3 with PyMuPDF and markdown-it-py installed",
+    "Node.js, npm, globally installed Playwright, and Chromium if using the insight or magazine HTML styles or generating diagrams"
+  ],
+  "examplePrompts": [
+    "Turn my finished Korean Markdown manuscript into a commercial-quality PDF book in essay style.",
+    "Create a short Korean business strategy ebook on AI workflows for small teams.",
+    "Typeset this research report into a magazine-style Korean PDF with charts and verify the layout."
+  ],
+  "tags": [
+    "ebook",
+    "pdf",
+    "korean",
+    "typesetting",
+    "publishing"
+  ]
+}

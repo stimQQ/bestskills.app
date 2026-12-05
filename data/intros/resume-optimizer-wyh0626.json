@@ -1,0 +1,42 @@
+{
+  "tagline": "Audits your resume line by line, rewrites duty lists into measurable outcomes, and tailors drafts or one-page versions in Simplified Chinese.",
+  "overview": [
+    "Resume Optimizer is a Simplified Chinese resume audit and rewriting assistant built for job seekers who want blunt, practical feedback before applying or interviewing. It operates in Simplified Chinese throughout—from diagnostic questions to final rewritten drafts—and focuses on fixing content issues that cause resumes to get rejected, rather than giving polite surface-level praise.",
+    "Instead of inventing impressive metrics, the skill uses bundled audit checklists, red-flag guides (covering outsourcing experience, toy projects, timeline gaps, and frequent job changes), and narrative frameworks like STAR/CAR. It opens with a direct 30-second recruiter impression, extracts what you actually built and who it affected, requires a one-line project context before bullet points, and inserts explicit placeholders wherever numbers or facts are missing.",
+    "You get an evidence-backed audit report, prioritized fixes, rewritten summary and project bullets, and an optional compressed one-page version (generated only if you ask or confirm). If you do not supply a target job description, it notes clearly that it can improve writing quality but cannot tailor keyword fit for a specific role."
+  ],
+  "capabilities": [
+    "Delivers a sharp 30-second first impression highlighting deal-breakers and strongest selling points.",
+    "Audits career continuity, tech stack alignment, outsourcing or toy-project risks, and conflicting details.",
+    "Rewrites vague duty statements into action-deliverable-result bullets with a required one-line project context.",
+    "Refuses to fabricate metrics or titles, marking missing project backgrounds or numbers with clear placeholders.",
+    "Tailors keywords, project emphasis, and career narrative around a target job description when provided.",
+    "Compresses a full resume into a focused one-page draft when you explicitly request or confirm it."
+  ],
+  "useCases": [
+    "Your resume lists what you were responsible for at work, and you want to turn those lines into concrete deliverables and business impact.",
+    "You have an upcoming application for a specific Chinese tech role and need to adjust project order and keywords to match the job description.",
+    "You are worried that short stints, outsourcing work, or side projects on your CV might raise red flags with interviewers.",
+    "Your multi-page resume feels bloated and you want a tight one-page version keeping only your strongest recent work."
+  ],
+  "howItWorks": [
+    "You share your resume along with a target job description (optional), your current level, and whether you want a full or partial edit.",
+    "The agent gives a quick 30-second pass-or-fail verdict and runs a deep audit against its checklist and red-flag references.",
+    "It extracts deliverables and impact into a value table, asking follow-up questions if your original bullets are too vague.",
+    "It produces prioritized rewrite instructions, revised sections with placeholders for missing data, an optional one-page version, and an action checklist."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Audit my Chinese resume for a backend engineer role and tell me the top three problems that would get me screened out.",
+    "Rewrite these two project descriptions into deliverable-and-impact bullets without making up any numbers.",
+    "Tailor my resume to match this job description and tell me which facts or metrics I still need to fill in.",
+    "Compress my full resume into a one-page version focused on the last five years of product work."
+  ],
+  "tags": [
+    "resume",
+    "job search",
+    "chinese",
+    "career",
+    "editing"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "tagline": "Creates platform-native Chinese social posts for WeChat, Xiaohongshu, and Douyin with five headline options and image prompts.",
+  "overview": [
+    "Viral Writer is a Chinese-language content creation engine for self-media creators publishing on WeChat Official Accounts, Xiaohongshu, and Douyin. Given a topic or raw material, it confirms your target platform, audience, and tone, then writes a complete, ready-to-edit Markdown draft tailored to how readers consume content on each Chinese platform.",
+    "Before writing a word, the skill works silently through an 11-dimension editorial framework covering a single sharp thesis, supporting angles, persuasion tactics, emotional triggers, quotable lines, pacing curves, perspective shifts, and comment-section hooks. Rather than merely shortening the same essay across platforms, it writes 1,500-to-3,000-character structured essays for WeChat, 300-to-800-character friend-style notes with tags for Xiaohongshu, and 200-to-500-character spoken scripts with shot ideas for Douyin.",
+    "Every output includes five alternative headlines labeled by strategy—such as curiosity gap, data shock, or counter-intuitive framing—along with Chinese image-generation prompts and aspect ratios (2.35:1 for WeChat, 3:4 for Xiaohongshu, and 9:16 for Douyin) for covers and inline visuals. You still need a separate image generator to render those prompts."
+  ],
+  "capabilities": [
+    "Plans every piece silently across 11 dimensions including core thesis, emotional pacing, perspective shifts, and reader hooks.",
+    "Writes platform-native Chinese articles, Xiaohongshu notes, and Douyin spoken video scripts rather than simple summaries.",
+    "Provides 5 alternative headline options per draft, each tagged with its psychological strategy.",
+    "Recommends cover ratios and inline image placements with detailed Chinese prompts for AI image tools.",
+    "Saves the complete article, backup titles, and visual guide as a structured Markdown file."
+  ],
+  "useCases": [
+    "You have a topic idea for a WeChat Official Account article and want a complete 2,000-character draft with headline choices.",
+    "You want to adapt a product insight into a punchy Xiaohongshu note with tags and a 3:4 cover image prompt.",
+    "You need a fast-paced Douyin spoken script with a strong 3-second hook and scene ideas for filming."
+  ],
+  "howItWorks": [
+    "The agent confirms your topic, target platform (defaulting to WeChat Official Accounts), audience, and desired tone.",
+    "Internally, it maps the piece across 11 content dimensions including persuasion strategy, quotable lines, and interaction hooks.",
+    "It drafts the body copy to match the chosen platform's length, formatting, and conversational style.",
+    "It appends 5 strategy-labeled headlines and cover/inline image prompts, then saves everything to a Markdown file."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Write a WeChat Official Account article about why solo founders burn out, with 5 title options.",
+    "Turn this skincare ingredient note into a Xiaohongshu post with tags and cover image prompts.",
+    "Draft a 300-character Douyin spoken script on AI productivity habits with a strong opening hook."
+  ],
+  "tags": ["chinese", "wechat", "xiaohongshu", "douyin", "copywriting"]
+}

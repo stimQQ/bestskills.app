@@ -1,0 +1,43 @@
+{
+  "tagline": "Turns Chinese narration or still sketches into warm, hand-drawn pen-and-pencil explainer animations with synced sound effects.",
+  "overview": [
+    "Muyang Flat Animation converts short Chinese spoken scripts, abstract ideas, or still illustrations into clean 5-to-8-second editorial B-roll clips. Styled like natural black ink linework and selective colored-pencil shading on warm paper, it is built for Chinese knowledge creators and short-video editors who want clear, fixed-camera visual explanations—with or without an on-screen character—without slick corporate vectors or distracting camera pans.",
+    "To prevent vague metaphors and wasted renders, the workflow enforces a three-gate approval sequence. First, it submits a written storyboard using literal, recognizable objects tied directly to your topic. Second, once approved, it generates and verifies the finished keyframe illustration with clean negative space. Third, it runs bundled Python scripts with the Google GenAI SDK and ffmpeg to animate structural growth, sorting, or connections via Gemini, outputting 9:16 or custom H.264 MP4 clips with light synced sound effects and zero pen-scratch noise."
+  ],
+  "capabilities": [
+    "Transforms 5-to-10-second Chinese narration lines into literal, fixed-camera explainer animations",
+    "Enforces three approval gates: storyboard plan, finished still frame, and video render",
+    "Supports both character-driven scenes and object-only content-visualization modes",
+    "Generates clean action sound effects synced to motion while banning pen-scratch audio",
+    "Inspects rendered frames via contact sheets to catch morphing, fake text, or drift"
+  ],
+  "useCases": [
+    "You are editing a vertical 9:16 Chinese knowledge video and need a 6-second hand-drawn B-roll clip explaining an abstract concept.",
+    "You want a clean, no-character visual diagram where messy cards filter through a funnel into three clear takeaways.",
+    "You already have an approved pen-and-pencil illustration and want elements to grow or connect smoothly without moving the camera."
+  ],
+  "howItWorks": [
+    "The agent runs check_setup.py to verify Python, ffmpeg, and your Gemini API key, then locks subject mode, palette, canvas size, and audio settings.",
+    "At Gate 1, it proposes a literal visual concept, object list, timeline, and sound plan, pausing for your confirmation before generating images.",
+    "At Gate 2, it generates the completed still frame using your host's image tool and presents a numbered contact sheet for review.",
+    "At Gate 3, it runs Python scripts using Gemini video generation and ffmpeg to render, resize, and visually inspect the finished MP4."
+  ],
+  "requirements": [
+    "Python 3.10 or newer with the google-genai package (version 2.10.0 or higher)",
+    "ffmpeg and ffprobe installed on your system",
+    "A Google Gemini API key set as GEMINI_API_KEY",
+    "An AI agent host with an image-generation tool for creating Gate 2 still frames"
+  ],
+  "examplePrompts": [
+    "Turn this 6-second Chinese narration line about making abstract ideas concrete into a 9:16 Muyang flat animation.",
+    "Create a no-character explainer animation showing cluttered cards filtered through a funnel into three clear cards.",
+    "Animate this approved hand-drawn desktop illustration with subtle synced sound effects and no background music."
+  ],
+  "tags": [
+    "animation",
+    "explainer-video",
+    "chinese",
+    "gemini",
+    "b-roll"
+  ]
+}

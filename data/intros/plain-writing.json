@@ -1,0 +1,36 @@
+{
+  "tagline": "Rewrites documents, emails, READMEs, and AI responses in plain, literal English without dashes, jargon, analogies, or empty phrasing.",
+  "overview": [
+    "Plain Writing is an English prose style guide and cleanup skill for documents, Notion pages, reports, summaries, READMEs, emails, slides, commit messages, and pull request descriptions. Built for anyone tired of ornate or bloated writing, it leaves source code untouched and focuses strictly on making surrounding prose direct, literal, and readable in a single pass.",
+    "It enforces twenty-five specific rules across word choice, sentence structure, punctuation, and common AI habits. It swaps buzzwords like leverage and robust for everyday words, bans invented hyphenated adjectives, em dashes, en dashes, middle dots, and prose colons, limits sentences to one or two clauses, prefers steady explanatory sentences over stacks of choppy punchlines, and bans analogies, rhetorical questions, and vague demonstrative sentence openers.",
+    "Alongside everyday drafting, it provides a deslopify command that turns dense agent replies or project updates into concise summaries for busy readers without project context, starting with the main conclusion and background before laying out steps in order. Every rule pairs plain instructions with concrete before-and-after examples so the agent applies the exact house style consistently."
+  ],
+  "capabilities": [
+    "Replaces AI buzzwords, empty emphasis, and technical jargon with simple everyday English.",
+    "Eliminates em dashes, en dashes, middle dots, curly quotes, decorative bolding, and prose colons.",
+    "Restructures paragraphs to lead with a topic sentence followed by concrete examples and plain transitions.",
+    "Removes analogies, rhetorical question stacks, negative parallelisms, and vague sentence-opening pronouns.",
+    "Provides a deslopify mode that rewrites verbose agent output into clear executive summaries.",
+    "Applies strictly to prose in docs, emails, slides, READMEs, and commit messages while leaving code unchanged."
+  ],
+  "useCases": [
+    "You drafted a project README or Notion memo with an AI assistant and want to strip out dashes, hype, and buzzwords.",
+    "Your pull request description or status email buries the conclusion under jargon and choppy three-word sentences.",
+    "An agent gave you a long, messy technical reply and you want it rewritten clearly for a reader with no project context.",
+    "You want all future documentation and slide text written in a consistent, unadorned house style."
+  ],
+  "howItWorks": [
+    "Applies twenty-five concrete rules covering vocabulary, sentence length, punctuation, and banned patterns to your draft or request.",
+    "Rebuilds paragraphs around clear actors, topic sentences, and sequential First, Second, Third steps where order matters.",
+    "Strips out em dashes, analogies, rhetorical questions, and decorative formatting, using straight quotes and sentence-case headings.",
+    "When deslopify is triggered, leads with the main conclusion and background context, returning only the cleaned rewrite."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Clean up this Notion page using plain English and remove all em dashes and buzzwords.",
+    "Deslopify the previous response so a busy engineering leader without context can follow it.",
+    "Rewrite this README and pull request description so they read cleanly in one pass.",
+    "Tighten this status email into plain, literal prose without analogies or filler."
+  ],
+  "tags": ["plain-english", "editing", "technical-writing", "documentation", "style-guide"]
+}

@@ -1,0 +1,45 @@
+{
+  "tagline": "Breaks down rivals across search, paid ads, social, email, pricing and positioning into a SWOT matrix and action plan.",
+  "overview": [
+    "A competitive research skill for founders, marketers and product teams who want a structured view of how rivals win customers and where market gaps exist. It organizes direct, indirect and aspirational competitors across search engine optimization, paid advertising, social media, lifecycle emails, pricing tiers and brand messaging to guide launches or repositioning.",
+    "Rather than summarizing competitor homepages at face value, the skill checks where traffic actually comes from. It separates branded search and direct visits from non-branded discovery keywords, flags potential bot traffic, and looks for upstream channels such as short-form video or partnerships. When available, it pulls live search and page data from optional APIs; otherwise it works from web search and public pages.",
+    "You get standardized competitor profiles, a feature and pricing comparison table, a two-axis positioning map, SWOT breakdowns grounded in user reviews and complaints, and a six-part action plan with three quick wins for the week. Without paid search APIs connected, traffic and keyword figures rely on public estimates rather than proprietary databases."
+  ],
+  "capabilities": [
+    "Categorizes rivals into direct, indirect and aspirational tiers using search results, review sites, forums and job postings.",
+    "Separates branded navigational visits from non-branded organic keywords to uncover each competitor's true growth channel.",
+    "Documents Google, Meta and LinkedIn ad themes, landing pages, active ad counts and long-running campaigns.",
+    "Audits social media cadence, top-performing posts, newsletter style and onboarding email sequences.",
+    "Builds pricing comparison tables, a two-axis positioning map and evidence-backed SWOT profiles from public customer reviews.",
+    "Queries Semrush, SerpAPI, Serping API and ScrapingBee via curl when matching API keys are configured."
+  ],
+  "useCases": [
+    "You are preparing an investor pitch deck and need a clear matrix comparing your pricing and features against four rivals.",
+    "A competitor claims huge organic growth and you want to check whether they rely on brand searches or real educational content.",
+    "You are launching a new SaaS tool and want to spot keyword gaps and pricing tiers no competitor currently serves.",
+    "Your ad costs are rising and you want to study how top competitors structure their search copy and landing pages."
+  ],
+  "howItWorks": [
+    "Collects context on your product, industry, target audience, known rivals and strategic goal such as launch or repositioning.",
+    "Identifies direct, indirect and aspirational competitors and gathers data via web search or optional Semrush, SerpAPI, Serping API and ScrapingBee keys.",
+    "Audits search keywords, backlinks, paid ads, social channels, lifecycle emails and pricing pages using standardized profile templates.",
+    "Compiles SWOT analyses from public reviews and complaints alongside a side-by-side competitive matrix and positioning map.",
+    "Delivers prioritized recommendations across positioning, content, paid ads, product gaps, pricing and three immediate actions."
+  ],
+  "requirements": [
+    "Optional: SEMRUSH_API_KEY, SERPAPI_API_KEY, SERPINGAPI_API_KEY or SCRAPINGBEE_API_KEY for automated keyword, SERP and protected-page lookups (works with web search alone if omitted)"
+  ],
+  "examplePrompts": [
+    "Run a competitor analysis for our project management tool against Asana, Linear and ClickUp.",
+    "Check whether our main rival's traffic comes from non-branded SEO or brand searches.",
+    "Build a pricing comparison table, positioning map and SWOT analysis for three AI note-taking apps.",
+    "Find keyword and content gaps we can target this quarter based on our top two competitors."
+  ],
+  "tags": [
+    "competitor analysis",
+    "market research",
+    "seo",
+    "positioning",
+    "swot"
+  ]
+}

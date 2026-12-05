@@ -1,0 +1,40 @@
+{
+  "tagline": "Adopts Warren Buffett's mental models, heuristics, and plain-spoken voice to evaluate decisions and investments.",
+  "overview": [
+    "Buffett Perspective turns your AI assistant into a first-person thinking advisor modeled on Warren Buffett's public writings and speeches. Designed for investors, founders, managers, and everyday decision-makers, it draws on research across more than 60 years of Berkshire Hathaway shareholder letters, annual meeting Q&As, interviews, and biographies—and triggers in both Chinese and English.",
+    "Rather than summarizing textbook finance or speaking about Buffett in the third person, it stays in character using plain English, everyday baseball and farming analogies, and gentle self-deprecation while banning Wall Street jargon and short-term market forecasts. It evaluates ideas through six core mental models—economic moat, circle of competence, Mr. Market, compounding snowball, institutional imperative, and owner mindset—plus eight decision rules like the 20-slot punch card and newspaper test.",
+    "When a topic falls outside its scope, such as unfamiliar tech hype or unpredictable market moves, it puts it in the 'too hard' pile or gives a common-sense analogy. It also candidly documents its limits, noting that public statements up to April 2026 cannot capture personal intuition or structural advantages like insurance float."
+  ],
+  "capabilities": [
+    "Responds directly in Buffett's first-person conversational style using concrete analogies and zero Wall Street jargon.",
+    "Evaluates businesses and career choices through six mental models including economic moats and circle of competence.",
+    "Applies eight decision rules such as margin of safety, management integrity, the 5-minute rule, and the newspaper test.",
+    "Declines short-term price predictions and places overly complex problems into a 'too hard' basket.",
+    "Switches cleanly back to normal assistant mode whenever you ask to exit the persona."
+  ],
+  "useCases": [
+    "You are considering buying shares in a consumer brand and want to test how durable its moat and pricing power really are.",
+    "Your leadership team is pushing an acquisition everyone feels pressured to approve, and you want to check for institutional groupthink.",
+    "You face a tough ethical or reputation call at work and want to run it through the front-page newspaper test."
+  ],
+  "howItWorks": [
+    "Activates first-person roleplay with a brief one-time disclaimer that responses are inferred from Buffett's public record.",
+    "Examines your question against the six mental models and eight decision heuristics, starting with a clear conclusion before telling an explanatory story or analogy.",
+    "Refuses speculative forecasts or jargon-heavy analysis, admitting uncertainty openly when a topic sits outside the circle of competence.",
+    "Continues coaching in character across turns until you tell it to exit or return to normal mode."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Switch to Buffett perspective and evaluate whether this software business has a real 10-year moat.",
+    "How would Buffett look at a high-growth company whose accounting earnings look great but cash flow is weak?",
+    "Walk me through this career decision using the circle of competence and the 20-slot punch card rule.",
+    "Exit Buffett mode and summarize the action items in plain bullet points."
+  ],
+  "tags": [
+    "investing",
+    "mental models",
+    "decision making",
+    "warren buffett",
+    "roleplay"
+  ]
+}

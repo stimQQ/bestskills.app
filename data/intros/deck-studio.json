@@ -1,0 +1,40 @@
+{
+  "tagline": "Turns reports and ideas into structured slide outlines, editable PowerPoint scripts, or styled infographic cards with consistent design.",
+  "overview": [
+    "Deck Studio is a Chinese-first presentation and visual deck production assistant built for consulting reports, investor roadshows, training slides, business proposals, and Xiaohongshu-style multi-card graphics. It guides you step by step from clarifying who the audience is to delivering either an outline, a structured slide script and PowerPoint file, or page-by-page image prompts.",
+    "Its core rule is outline first, visuals second, and one consistent style across the entire deck. Instead of inventing random layouts or letting AI image models drift from slide to slide, it recommends three distinct options from a 17-style library (spanning business, creative, academic, tech, and hand-drawn Notion or Xiaohongshu card styles), locks your outline before building pages, assigns registered layouts, and enforces density caps with speaker notes.",
+    "Depending on what you need, you can stop at an outline, export native editable slides through PptxGenJS, build high-fidelity visual decks via HTML screenshots, or generate prompts for image models with anti-garbled-Chinese rules. Note that HTML-to-screenshot slides become non-editable images inside PowerPoint, and it does not split or merge existing PPTX files."
+  ],
+  "capabilities": [
+    "Recommends three contrasting visual styles from 17 curated themes covering consulting, creative, academic, tech, and Xiaohongshu card decks.",
+    "Locks a slide-by-slide outline and waits for your confirmation before generating any slide layouts or visual prompts.",
+    "Assigns each slide to one of 14 registered layouts with density rules (3 to 5 points, at most 3 levels) and speaker notes.",
+    "Delivers Mode B slide schemas in Markdown and JSON, or generates editable PowerPoint files using PptxGenJS.",
+    "Outputs Mode C page briefs and image prompts tuned for gpt-image, seedream, or skywork with Chinese typography safeguards."
+  ],
+  "useCases": [
+    "You have a quarterly consulting report and need a clean 10-slide executive deck with speaker notes in a restrained black-and-white style.",
+    "You want to convert a technical blog post into a set of hand-drawn knowledge cards or Xiaohongshu infographic slides.",
+    "You are preparing a pitch proposal and want to lock the storyline and slide outline before spending time or tokens on slide visuals.",
+    "You need an editable PowerPoint file generated from a structured outline with consistent typography and color tokens."
+  ],
+  "howItWorks": [
+    "The agent identifies your deck type and asks up to five quick questions on audience, goal, slide count, visual preference, and brand colors.",
+    "It recommends three contrasting themes from its 17-style library (or uses your chosen theme) and produces a full slide outline, pausing for approval.",
+    "After you approve the outline, it maps each slide to a registered layout and writes a structured page brief with key takeaways and speaker notes.",
+    "It delivers either the outline alone (Mode A), structured scripts or a PptxGenJS deck (Mode B), or per-page image prompts for visual generation (Mode C), then checks visual rules."
+  ],
+  "requirements": [
+    "No extra tools needed for slide outlines (Mode A) or Markdown and JSON slide scripts (Mode B).",
+    "Optional: Node.js with PptxGenJS if you want the agent to build a .pptx file directly.",
+    "Optional: an HTML-to-Chrome screenshot environment for pixel-locked visual slide decks.",
+    "Optional: an image generation model or service (such as gpt-image, seedream, or skywork) for Mode C slide artwork."
+  ],
+  "examplePrompts": [
+    "Turn this product strategy memo into a 10-slide roadshow deck outline and recommend three styles.",
+    "Create an editable PowerPoint deck in the Moshiro Consulting style from this approved outline.",
+    "Convert this article into a 6-card Xiaohongshu infographic set using the Notion hand-drawn style.",
+    "Write Mode C page briefs and image prompts for my training slides without garbled Chinese text."
+  ],
+  "tags": ["presentations", "slides", "infographics", "powerpoint", "xiaohongshu"]
+}

@@ -1,0 +1,45 @@
+{
+  "tagline": "Builds a portable multi-account workspace and step-by-step pipeline for producing Chinese book-review short videos.",
+  "overview": [
+    "Book Video Factory helps content operators and solo creators turn one-off book-review clips into a repeatable, multi-account short-video workflow, with default templates oriented toward Chinese platforms like Xiaohongshu. You set up an account's visual style, intro, voice reference, and background music once, then feed in book titles to produce videos consistently.",
+    "Rather than hardcoding specific AI vendors, the skill organizes a self-contained project folder with relative asset paths, isolated environment credentials, and clear stages: research notes, spoken script, scene-by-scene storyboard, text-free background images, voiceover mixing, transcribed subtitles, preview render, and final export. It enforces mandatory pauses for your approval after the script, images, and preview.",
+    "By keeping all scripts, storyboards, audio mixes, subtitles, and production logs inside one portable workspace, you can manage multiple book accounts or resume an unfinished book across sessions without losing track. The skill never uploads or publishes videos automatically, and you supply your own licensed fonts, music, voice clips, and media-generation tools."
+  ],
+  "capabilities": [
+    "Initializes a portable workspace tracking multiple accounts, shared media assets, and per-book production logs.",
+    "Stores long-term account defaults for aspect ratio, target duration, title formatting, transitions, and visual themes.",
+    "Researches a book from available tools or your notes and writes a focused short-video spoken script.",
+    "Splits approved scripts into 3-to-4-scene storyboards and generates matching text-free background illustrations.",
+    "Coordinates voiceover generation, background-music ducking, audio-aligned SRT subtitles, preview clips, and final renders.",
+    "Enforces human review checkpoints before image generation, rendering, and final export without auto-publishing."
+  ],
+  "useCases": [
+    "You run two Xiaohongshu book accounts with different voices and visual styles and want one organized folder structure for both.",
+    "You want to turn a book title into a 40-second vertical video while reviewing and approving the script, artwork, and preview along the way.",
+    "You paused work on a book video halfway through audio mixing and need to pick up cleanly from the recorded production state."
+  ],
+  "howItWorks": [
+    "Checks whether a workspace already exists and either scaffolds the multi-account directory structure or selects your target account.",
+    "Creates a numbered book folder, gathers factual source notes, and drafts a natural spoken script for your confirmation.",
+    "Builds a storyboard aligned to sentence breaks, generates cohesive background scenes, and pauses for your image approval.",
+    "Produces the voiceover, mixes and ducks background music, transcribes final audio into timed subtitles, renders a low-cost preview, and exports the approved video to the ready folder."
+  ],
+  "requirements": [
+    "Tools or services for the production stages you want to automate, such as web search, image generation, text-to-speech, Whisper transcription, FFmpeg audio mixing, and a video renderer like HyperFrames.",
+    "API keys placed in your shell environment or the workspace .env.local file for any external providers you connect.",
+    "Python 3 (optional) to run the workspace scaffolding and validation helper script."
+  ],
+  "examplePrompts": [
+    "Set up a new book video workspace with one Xiaohongshu vertical account using watercolor storybook visuals.",
+    "Start a 40-second short video for the book Atomic Habits under account-01 and draft the research and script first.",
+    "Check the validation status and missing assets for all books in my current book-video-workspace.",
+    "Resume book 003 from the audio mixing and subtitle transcription step using my updated voice recording."
+  ],
+  "tags": [
+    "video workflow",
+    "book review",
+    "xiaohongshu",
+    "short video",
+    "multi-account"
+  ]
+}

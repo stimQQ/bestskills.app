@@ -1,0 +1,45 @@
+{
+  "tagline": "Fetches any Letterboxd member's recently watched films, star ratings, and diary reviews as a clean list.",
+  "overview": [
+    "Designed for movie fans and Letterboxd users, this tool pulls recently logged films, star ratings, rewatches, and written reviews from any public Letterboxd profile. You can ask what you or a friend watched last night, list everything logged since a certain date, or pull your latest reviews without opening the website or scrolling through your diary.",
+    "Instead of scraping web pages or guessing ratings from messy title strings, the agent reads Letterboxd's official public RSS feed (a standard XML data feed) and extracts dedicated fields for the film title, release year, watched date, numeric rating, and review text. It handles tricky edge cases like movie titles containing hyphens, filters by actual watch date rather than log date, and steps through a four-stage retrieval path if your chat environment blocks direct downloads.",
+    "You receive a crisp, distraction-free film list formatted with links, years, and half-star symbols, with your username remembered locally if you choose. Keep in mind that Letterboxd's RSS feed only includes the 50 most recent diary entries by publish date and does not provide a feed for your saved watchlist."
+  ],
+  "capabilities": [
+    "Fetches the latest watched film or a custom count of recent diary entries.",
+    "Filters watched films by specific dates, months, date ranges, ratings, likes, or rewatches.",
+    "Converts numeric ratings accurately into full and half-star symbols.",
+    "Extracts and cleans written diary reviews while stripping HTML tags and spoiler wrappers.",
+    "Saves your default Letterboxd username in environment variables or agent memory after asking once.",
+    "Falls back through curl, web fetch, pasted links, or browser tools in restricted sandboxes."
+  ],
+  "useCases": [
+    "You want a quick list of every movie you watched and rated this month to share with friends.",
+    "You want to check what a friend's Letterboxd account watched most recently along with their review.",
+    "You backdated several older movie logs and want them sorted by the actual date you watched each film.",
+    "You want a summary table of your recent three-and-a-half-star or higher films from the past few weeks."
+  ],
+  "howItWorks": [
+    "The agent checks your request, environment variables, or saved preferences for a Letterboxd username, or asks for it once on first use.",
+    "It retrieves the member's public XML RSS feed using curl first, falling back to a fetch tool, a user-pasted link, or an in-app browser if restricted.",
+    "It filters out non-diary list items, parses the dedicated title, year, rating, and watched-date tags, and cleans any review text.",
+    "It sorts results by watch date and prints a minimal formatted list, noting if a date range reaches past the feed's 50-entry limit."
+  ],
+  "requirements": [
+    "A public Letterboxd account username",
+    "Network access to letterboxd.com via curl, a host fetch tool, or an in-app browser (may require domain allowlisting in sandboxed environments)"
+  ],
+  "examplePrompts": [
+    "What was the last movie I watched on Letterboxd?",
+    "Show me the last five films I logged along with my ratings and watch dates.",
+    "List every movie my friend logged on Letterboxd since September 1.",
+    "Pull my recent Letterboxd films that include written reviews."
+  ],
+  "tags": [
+    "movies",
+    "letterboxd",
+    "rss",
+    "diary",
+    "reviews"
+  ]
+}

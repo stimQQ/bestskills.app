@@ -1,0 +1,44 @@
+{
+  "tagline": "Queries a local Zizhitongjian archive across all 294 chapters with Classical Chinese text, vernacular translations, and exact citations.",
+  "overview": [
+    "Zizhitongjian History lets students, researchers, and history readers look up people, places, events, and original passages from the Chinese historical chronicle Zizhitongjian (资治通鉴). It runs locally against a cloned copy of the repository, which stores Classical Chinese and modern vernacular Chinese text for all 294 chapters (juan) plus a structured entity and relationship index covering the first five chapters (431 paragraphs).",
+    "Instead of letting the AI recite historical details from memory, the skill runs a zero-dependency Python 3.11+ script (query.py) that outputs structured JSON with chapter, segment, and fragment references plus source URLs. It treats extracted entities and relations strictly as search leads, requiring the agent to verify both Classical and translated passages before answering and to distinguish quoted speeches or commentary from recorded events.",
+    "Because the structured graph covers only the first five chapters while full-text search spans all 294 chapters, the workflow explicitly avoids treating empty structured results as proof that a person or event never existed. It also separates historical speeches, hypothetical arguments, and commentary from recorded actions, flags undated flashbacks, avoids treating modern place coordinates as verified ancient sites, and surfaces conflicts instead of filling gaps silently."
+  ],
+  "capabilities": [
+    "Searches full Classical Chinese and vernacular Chinese text across all 294 chapters of Zizhitongjian locally.",
+    "Looks up roles, locations, polities, organizations, schools, events, and directed relations in the indexed first five chapters.",
+    "Retrieves exact Classical and vernacular passages by chapter, segment, and fragment index along with upstream source URLs.",
+    "Flags ambiguous entity IDs that span multiple entity types and prevents silently merging same-name historical figures.",
+    "Runs completely offline using Python 3.11+ standard library modules with no external APIs or API keys."
+  ],
+  "useCases": [
+    "You are reading Zizhitongjian and want to trace where a specific historical figure or event appears across Classical and vernacular text.",
+    "You are researching Warring States or Qin-era politics in the first five chapters and want to inspect character relationships with primary citations.",
+    "You want an AI assistant to answer a Chinese history question using verifiable chapter, segment, and line citations instead of memory.",
+    "You need exact Classical Chinese quotes alongside modern translations and reader links for a paper or study note."
+  ],
+  "howItWorks": [
+    "You ask a question about a historical person, place, event, or passage in Zizhitongjian.",
+    "The agent runs query.py against the local repository to check coverage and search entities, events, or literal text substrings.",
+    "It follows returned source IDs to fetch full Classical and vernacular passages and inspect surrounding chapter lines when needed.",
+    "It synthesizes an answer grounded in the verified passages, citing exact chapter numbers, segment IDs, URLs, and any ambiguities."
+  ],
+  "requirements": [
+    "Python 3.11 or newer",
+    "A local clone of the JY0284/zizhitongjian GitHub repository"
+  ],
+  "examplePrompts": [
+    "Look up Gan Mao and Chen Zhuang in Zizhitongjian and trace their relationship back to the original passages.",
+    "Search chapter 3 of Zizhitongjian for mentions of Chen Zhuang with both Classical and vernacular text.",
+    "Find what events are recorded in the indexed chapters involving this polity and verify the exact segment sources.",
+    "Check the coverage of my local Zizhitongjian archive and read lines 1 to 40 of chapter 3."
+  ],
+  "tags": [
+    "chinese history",
+    "zizhitongjian",
+    "classical chinese",
+    "research",
+    "citations"
+  ]
+}

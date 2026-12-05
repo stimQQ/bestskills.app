@@ -1,0 +1,49 @@
+{
+  "tagline": "Turns an audio track and lyrics into a beat-synced Vocaloid-style animated music video rendered to 16:9 and 9:16 MP4.",
+  "overview": [
+    "Made for musicians, Vocaloid producers, and video creators who want a complete hand-drawn or kinetic-typography music video (MV or PV) from an audio track and lyrics, supporting English, Japanese, and Chinese songs. Instead of editing existing video clips, it builds an original concept, character design, storyboard, and animated visual timeline from scratch.",
+    "The pipeline analyzes your WAV or MP3 file to map exact beats, downbeats, bars, and quiet stops, and uses forced alignment to timestamp plain-text lyrics when needed. It layers custom Canvas2D scenes, WebGL2 post-processing effects, and the JIZURA kinetic lyric engine, with optional Blender 3D toon sequences and AI-generated character poses anchored to one master reference.",
+    "A headless Chrome or Edge browser driven by Playwright renders frames deterministically and encodes them via ffmpeg into 16:9 widescreen and 9:16 vertical Shorts MP4 videos. Full GPU rendering expects an NVIDIA GPU with NVENC, and omitting optional tools like Blender or speech alignment packages falls back cleanly to 2.5D scenes or manual LRC timing."
+  ],
+  "capabilities": [
+    "Analyzes WAV or MP3 audio to extract real beat grids, bars, impacts, and song sections.",
+    "Timestamps plain-text lyrics automatically via forced alignment or accepts existing timed LRC files.",
+    "Develops an original creative concept, color script, and consistent character sheet before generating artwork.",
+    "Combines Canvas2D illustration scenes, JIZURA kinetic typography, and WebGL2 bloom, grain, and line-boil effects.",
+    "Supports optional Blender 5.x cel-shaded 3D camera shots synced to musical bars.",
+    "Renders deterministic frames in a headless browser and exports both 16:9 master and 9:16 vertical MP4s."
+  ],
+  "useCases": [
+    "You finished an original Vocaloid or J-pop song and want a full beat-locked lyric MV with an original character.",
+    "You have a Chinese or Japanese ballad as an MP3 with plain-text lyrics and want an atmospheric kinetic-typography PV.",
+    "You need both a full 16:9 YouTube master video and a re-laid-out 9:16 vertical version for Shorts or TikTok.",
+    "You want to preview contact sheets of character designs and midpoint stills before committing to a full render."
+  ],
+  "howItWorks": [
+    "The agent checks your system tools with Python, scaffolds a project folder, and analyzes your audio file for beats, bars, and sections.",
+    "It prepares timed lyrics in LRC format, proposes a visual concept and character design for your approval, and generates reference artwork.",
+    "It maps a shot-by-shot storyboard onto the beat grid and builds custom Canvas2D, typography, and optional Blender 3D scenes.",
+    "It renders still contact sheets first so you can review framing, readability, and style consistency across sections.",
+    "Once approved, Playwright drives Chrome or Edge to render frames and ffmpeg encodes the final 16:9 and 9:16 MP4 videos."
+  ],
+  "requirements": [
+    "Node.js 20+, Python 3.10+, and ffmpeg/ffprobe installed locally",
+    "Google Chrome or Microsoft Edge (driven headless by Playwright for GPU rendering)",
+    "An image generation model or Codex CLI image tool for character and background art",
+    "NVIDIA GPU with NVENC (optional, for fast hardware rendering and encoding)",
+    "Blender 5.x (optional, for toon 3D shots; falls back to 2.5D layers without it)",
+    "PyTorch 2.8, torchaudio, faster-whisper, onnxruntime, and pykakasi (optional, only if lyrics lack timestamps)"
+  ],
+  "examplePrompts": [
+    "Make a Vocaloid-style animated lyric MV for my WAV song using these Japanese lyrics.",
+    "Turn this upbeat MP3 track and Chinese lyrics into a 16:9 music video plus a 9:16 vertical Shorts cut.",
+    "Check my local environment and scaffold a lyric video project for this audio file and timed LRC."
+  ],
+  "tags": [
+    "music-video",
+    "vocaloid",
+    "lyric-video",
+    "animation",
+    "mp4"
+  ]
+}

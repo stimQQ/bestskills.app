@@ -1,0 +1,43 @@
+{
+  "tagline": "Creates, converts, reads, and edits Korean HWP and HWPX office documents with schema validation, table diagrams, and form filling.",
+  "overview": [
+    "Hwpx Skill is a Korean-language document automation toolkit for office workers, educators, and administrators who regularly create, convert, or update Hancom Office files (.hwp and .hwpx). It supports generating official letters, executive brief reports, planning reports, 28-page school research plans, and general Markdown-driven documents without building raw XML files by hand.",
+    "Instead of having an AI write fragile XML directly, the skill separates drafting from assembly: the agent writes structured JSON specifications or Markdown, while Python build and validation scripts enforce JSON Schema contracts, verify embedded images and fonts, strip stale line-break caches that cause overlapping text, and save passing files atomically. When Hancom Office is available on Windows, it also converts legacy HWP files via COM and renders pages to PNG for visual inspection."
+  ],
+  "capabilities": [
+    "Generates editable .hwpx official letters, brief reports, plan reports, research plans, and general documents from JSON specs.",
+    "Converts legacy .hwp files to .hwpx using Hancom Office COM on Windows or built-in Python converters.",
+    "Fills existing .hwpx templates and forms while stripping stale layout caches to prevent overlapping Korean text.",
+    "Builds editable table flowcharts, diagrams, and HTML-to-HWPX worksheets without manual XML coordinate editing.",
+    "Validates XML structure, image hashes, cell heights, and required facts before atomically writing output files.",
+    "Renders finished pages to PDF and PNG through Hancom Office for visual layout verification."
+  ],
+  "useCases": [
+    "You need to draft a formal Korean government letter or executive brief report as an editable .hwpx file with approval fields.",
+    "You have an existing .hwpx school or agency form and want to populate its fields cleanly without breaking table rows.",
+    "You want to convert older .hwp files into .hwpx, update their text, and inspect rendered page images for clipping or overflow."
+  ],
+  "howItWorks": [
+    "Gathers required facts, document type, and layout preferences without inventing missing organization details or dates.",
+    "Writes a structured v1 or v2 JSON specification containing the text, semantic blocks, table diagrams, and image paths.",
+    "Runs the Python one-shot builder or form-filling scripts to assemble the .hwpx archive and validate every XML and media reference.",
+    "Strips stale layout tags, repairs cell heights if needed, and optionally renders pages via Hancom Office for visual review."
+  ],
+  "requirements": [
+    "Python with python-hwpx, lxml, and the dependencies listed in requirements-one-shot.txt",
+    "Hancom Office on Windows (optional, required for COM-based .hwp conversion and visual page rendering)"
+  ],
+  "examplePrompts": [
+    "Create an editable Korean official letter .hwpx file with approval fields and an attachment list.",
+    "Fill this existing .hwpx application form using my JSON values and check that no text overlaps.",
+    "Convert this .hwp report to .hwpx, turn the workflow table into a diagram, and validate the layout.",
+    "Build a Korean brief report .hwpx document from these Markdown notes and render PNG previews."
+  ],
+  "tags": [
+    "korean",
+    "hwpx",
+    "hwp",
+    "documents",
+    "automation"
+  ]
+}

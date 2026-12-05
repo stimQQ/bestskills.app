@@ -1,0 +1,33 @@
+{
+  "tagline": "Drafts structured research goals, topics, and key scientific questions for Chinese NSFC and provincial grant proposals.",
+  "overview": [
+    "Built in Chinese for academic researchers applying to the National Natural Science Foundation of China (NSFC) and provincial funding programs, Fund Research Content Writer drafts the core research plan section covering objectives, content breakdown, and key scientific questions. Grounded in patterns extracted from 16 funded management-science proposals, it defaults to NSFC General Program standards and scales topic counts for Key, Youth, and provincial grants.",
+    "Instead of generating generic academic filler, it builds a tight logical loop where research objectives map cleanly to progressive topics, each split into two to four sub-studies following a fixed six-step argument flow from real-world complexity to theoretical breakthrough. Built-in style guides and skeleton templates enforce strict section lengths—such as 180 to 250 Chinese characters for the opening overview—and frame methods around management science and decision-making.",
+    "Before finishing, a built-in validation checklist verifies cross-section consistency, flags engineering-only phrasing, checks paragraph lengths, and strips exaggerated claims like 'first ever' or 'world-leading' while keeping formal grant voice. You receive structured Markdown ready for your proposal, though it reflects management-science conventions and never copies specific data or conclusions from its historical sample grants."
+  ],
+  "capabilities": [
+    "Generates research objectives, multi-level research topics, and key scientific questions in a closed logical loop.",
+    "Adjusts topic and question counts automatically for General, Key, Youth, and provincial NSFC grant tracks.",
+    "Structures each sub-study with a six-sentence sequence from practical dilemma to scientific breakthrough.",
+    "Applies fixed word-count norms and skeleton templates for opening overviews and topic introductions.",
+    "Runs a four-part quality check covering consistency, anti-patterns, word counts, and prohibited wording."
+  ],
+  "useCases": [
+    "You have a rough research topic for an NSFC General Program grant and need to break it into three or four progressive sub-topics.",
+    "You want to turn engineering-heavy implementation steps into management-science research questions reviewers expect.",
+    "You are drafting a Youth Fund application and need concise, tightly linked objectives and key scientific questions."
+  ],
+  "howItWorks": [
+    "Collects your research topic, target grant category, and any initial outline you already have.",
+    "Loads its style guide and logic pattern files to extract core research problems and map out progressive objectives.",
+    "Breaks objectives into numbered topics and sub-studies using skeleton templates, then distills cross-cutting scientific questions.",
+    "Checks the finished Chinese Markdown against consistency, word-count, and forbidden-wording rules before returning it."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Draft the research goals, three research topics, and key scientific questions for my NSFC General Program proposal.",
+    "Help me turn this supply chain topic into a Youth Fund research plan with two scientific questions.",
+    "Rewrite my draft research content so it focuses on scientific mechanisms rather than software engineering."
+  ],
+  "tags": ["grants", "nsfc", "research", "chinese", "academic"]
+}

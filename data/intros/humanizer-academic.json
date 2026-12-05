@@ -1,0 +1,45 @@
+{
+  "tagline": "Removes AI writing patterns from academic medical manuscripts while keeping your clinical data, citations, and scientific tone intact.",
+  "overview": [
+    "Medical researchers and manuscript authors who use AI to draft or polish sections of clinical papers often end up with text that sounds inflated, vague, or unnaturally uniform. Humanizer Academic acts as a medical writing editor that identifies and removes AI-generated phrasing patterns while preserving scientific accuracy, formal journal tone, and every number or citation in the original draft.",
+    "Based on Wikipedia's \"Signs of AI writing\" guide adapted for medical literature, the skill enforces 36 editing patterns and an author voice profile modeled on pre-2023 published research. It resolves unclear comparisons and subjects first, varies sentence lengths and openings without merging short claim statements, strips em dashes, stacked hedging, and promotional adjectives, and runs a bundled Python checker script to measure sentence word counts, repeated openers, and numeric fidelity.",
+    "You receive the revised manuscript text, a summary of the changes and patterns applied, a fidelity confirmation, and explicit data-needed placeholders wherever specific statistics or references are missing. The skill never invents citations or clinical figures; if it recalls a plausible candidate reference, it lists it separately as unverified for you to confirm."
+  ],
+  "capabilities": [
+    "Scans manuscripts for 36 AI writing tells, including significance puffery, superficial participle tails, em dashes, and ornamental adverbs.",
+    "Rebuilds paragraph rhythm and sentence openings to avoid uniform lengths while keeping short declarative claim sentences intact.",
+    "Preserves legitimate academic transitions and single-layer hedging while keeping defined study terms consistent across the paper.",
+    "Clarifies anthropomorphized subjects so readers immediately see whether the authors, a figure, or prior studies made a judgment.",
+    "Runs a two-pass draft and self-audit workflow, optionally backed by a Python script that counts sentence lengths and added numbers.",
+    "Flags unsupported claims with data-needed placeholders instead of fabricating statistics, trial outcomes, or citations."
+  ],
+  "useCases": [
+    "You drafted a clinical Discussion section with an AI assistant and want to strip out em dashes, buzzwords, and repetitive sentence lengths before journal submission.",
+    "A peer reviewer noted that your observational study sounds overly promotional or makes causal claims that go beyond your data.",
+    "You need to revise a response to reviewers so each edit clearly attributes what the research team changed rather than saying 'the figure separates' or 'the report excludes'.",
+    "You want to tighten wordy AI prose in an epidemiology paper without accidentally breaking paragraph transitions or renaming defined study outcomes."
+  ],
+  "howItWorks": [
+    "Reads your manuscript text and checks for compressed comparisons, unclear subjects, and the 36 documented AI writing patterns.",
+    "Restructures sentence lengths and openings across each paragraph while keeping your short claim sentences, passive Methods phrasing, and calibrated hedging.",
+    "Replaces inflated vocabulary, em dashes, curly quotes, and stacked hedges with direct academic phrasing matched to the built-in author voice profile.",
+    "Audits the draft a second time and runs the bundled Python script (when Python is available) to verify sentence rhythm, repeated phrases, and unchanged numbers.",
+    "Returns the rewritten text alongside a change summary, a fidelity confirmation, and placeholders for any missing supporting data."
+  ],
+  "requirements": [
+    "Optional: Python 3 to run the bundled mechanical check script (humanizer_check.py); without it, the agent performs the checks manually"
+  ],
+  "examplePrompts": [
+    "Humanize this Discussion section from my cardiology manuscript without changing any statistics or citations.",
+    "Check this draft abstract for AI writing tells, em dashes, and stacked hedging.",
+    "Rewrite this response to peer reviewers so it reads like natural medical journal prose.",
+    "Audit this epidemiology paper for uniform sentence rhythm and vague attributions."
+  ],
+  "tags": [
+    "academic writing",
+    "medical papers",
+    "editing",
+    "ai cleanup",
+    "manuscripts"
+  ]
+}

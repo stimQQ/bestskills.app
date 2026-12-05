@@ -1,0 +1,42 @@
+{
+  "tagline": "Diagnose corporate crises, product flops, market panics, and governance failures using John Brooks's Business Adventures patterns.",
+  "overview": [
+    "This analytical skill applies the diagnostic patterns from John Brooks's classic book Business Adventures to live business problems, corporate postmortems, market selloffs, product launches, governance breakdowns, and regulatory disputes. It is designed for founders, executives, investors, analysts, and business students who want grounded historical pattern recognition rather than generic commentary.",
+    "Instead of summarizing the book or making deterministic predictions, an orchestrator routes your query only to the relevant specialist modules among six areas: failure diagnosis, market panic, regulatory risk, product innovation, governance accountability, and fraud or institutional fragility. It looks for recurring human patterns—hubris, incentive drift, communication gaps, and tolerated-practice blind spots—amplified by rules and timing.",
+    "You receive a structured diagnostic chain detailing triggers, decisions, incentives, amplifiers, warning signals, missing facts, and concrete next checks, backed by module case libraries and exact quote anchors. If your initial facts are thin, it pauses to ask for the timeline, actors, incentives, and disclosures before concluding, and avoids treating historical parallels as deterministic forecasts."
+  ],
+  "capabilities": [
+    "Routes business questions selectively across six specialist diagnostic modules",
+    "Maps failures to recurring patterns like hubris, incentive drift, and communication breakdown",
+    "Analyzes market crashes by separating panic phases, forced selling, and technical amplifiers",
+    "Evaluates gray-area regulatory or disclosure habits before enforcement or public backlash hits",
+    "Reviews product launches for market-fit gaps and incumbent blind spots rather than hype",
+    "Traces hidden counterparty and collateral exposure in fraud or institutional fragility cases"
+  ],
+  "useCases": [
+    "A major startup or product launch collapsed despite heavy research and funding, and you want a structured postmortem.",
+    "A sharp market selloff is underway and you want to separate forced liquidity spirals from fundamental business news.",
+    "Your company relies on an industry-tolerated disclosure or pricing habit and you want to gauge regulatory risk.",
+    "You want to assess whether a board and executive team showed real accountability during a crisis."
+  ],
+  "howItWorks": [
+    "Matches your question to one or more of the six specialist sub-modules using a routing table, avoiding unnecessary checks on narrow questions.",
+    "Asks for missing timeline, actor, incentive, or consequence details if your initial description is too thin for a solid diagnosis.",
+    "Examines the human pattern first and then traces how institutional rules, incentives, and information flow amplified the outcome.",
+    "Outputs a diagnostic chain, current and latent risks, an action recommendation, and case-library references or exact book quotes."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Why did this heavily researched consumer product flop right after launch? Diagnose it through Brooks's patterns.",
+    "Analyze this sudden market selloff and liquidity crunch—what historical panic dynamics apply here?",
+    "Our industry treats this aggressive disclosure timing as normal practice; evaluate the regulatory risk.",
+    "Review how this company's board handled an accounting scandal from a governance accountability angle."
+  ],
+  "tags": [
+    "business-analysis",
+    "case-study",
+    "risk-management",
+    "governance",
+    "strategy"
+  ]
+}

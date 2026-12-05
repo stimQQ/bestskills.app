@@ -1,0 +1,46 @@
+{
+  "tagline": "Turns a phone recording or photo of handwriting into an interactive 3D pop-up HTML story where ink lifts off the page, and exports MP4.",
+  "overview": [
+    "Handwriting Stand Up transforms a short phone screen recording of handwriting (such as in Apple Notes) or a photo of handwritten text into a self-contained ~0.5 MB HTML story—and optionally a 16:9 or 9:16 MP4 video. It handles both Latin cursive runs and Chinese/CJK characters (automatically merging radicals), making it ideal for creative social posts, greetings, or playful parodies.",
+    "A Python preprocessing script traces the ink from the last frame, splits it into up to eight hinged pieces along a paper baseline, and outputs a trace-check image so you can verify letter splits before animating. In the browser, the original video plays inside a phone mockup, hands over cleanly to the traced vector ink, lifts each letter upright into thick 3D paper-stage blocks, plays a roughly 90-second GSAP-animated story with medieval-marginalia characters, captions, and synthesized audio, and folds everything back down into margin doodles.",
+    "It ships with a customizable boxing tale template where you can swap cast names, props, and captions or rewrite the entire plot using its story API. Because every animation runs on one seekable timeline, a Node script can capture contact sheets at exact timestamps for fast layout checks before bundling inline fonts into a file that opens offline or in WeChat."
+  ],
+  "capabilities": [
+    "Traces handwritten video recordings or photos into hinged vector letter pieces with automatic CJK radical merging.",
+    "Supports custom cut lines, baseline pivots, crop regions, and ink thresholds via trace-check preview images.",
+    "Stands handwritten ink up as solid 3D letters on a paper stage and plays a 90-second animated story with synthesized sound.",
+    "Lets you recast character names, colors, props, and captions or write a custom plot with its GSAP story toolkit.",
+    "Screenshots key timestamps across desktop and phone viewports onto contact sheets for quick visual checks.",
+    "Packages fonts, video, and engine into one offline-ready HTML file or renders frame-by-frame 16:9 and 9:16 MP4 videos."
+  ],
+  "useCases": [
+    "You recorded yourself writing a word in a phone notes app and want the letters to stand up and stage a funny short story.",
+    "You photographed a handwritten Chinese greeting or brand name and want a shareable animated HTML card for WeChat.",
+    "You want to recast the bundled knight boxing template with two rival founders, custom props, and new captions.",
+    "You need a portrait 9:16 MP4 video version of your animated handwriting project for short-video platforms."
+  ],
+  "howItWorks": [
+    "You provide a handwriting screen recording or photo and describe the story or characters you want.",
+    "A Python script (prepare.py) traces the ink, sets baseline hinges, generates trace_check.png for inspection, and scaffolds a project folder.",
+    "The agent customizes assets/story.js with your cast, captions, and plot beats, then uses Playwright (shot.js) to verify contact-sheet frames.",
+    "Running build.py bundles subsetted Google Fonts and media into a single HTML file, and record.js optionally exports an MP4 video."
+  ],
+  "requirements": [
+    "Python 3.9+ with opencv-python and numpy, plus ffmpeg and ffprobe.",
+    "Node.js 18+ with playwright-core and Chrome or Chromium for timestamp screenshots (shot.js) and MP4 rendering (record.js).",
+    "Optional: internet access during build to fetch and inline Google Fonts (or use --no-fonts for system fonts)."
+  ],
+  "examplePrompts": [
+    "Turn this screen recording of me writing 'Opus5' into a 3D pop-up HTML story with two rival knights.",
+    "Animate this photo of handwritten Chinese calligraphy so the characters stand up and act out a short story.",
+    "Recast the existing stand-up project with new character names and captions, then check screenshots on a phone viewport.",
+    "Export a 1080x1920 vertical MP4 video from my handwriting stand-up project."
+  ],
+  "tags": [
+    "handwriting",
+    "3d animation",
+    "html story",
+    "mp4 export",
+    "gsap"
+  ]
+}

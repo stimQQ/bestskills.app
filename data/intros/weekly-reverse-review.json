@@ -1,0 +1,40 @@
+{
+  "tagline": "Synthesizes inbox tasks, diaries, calendars, and life goals into a calm, balanced weekly plan and 3x3 grid card.",
+  "overview": [
+    "Weekly Reverse Review is a personal reflection and planning skill rooted in Traditional Chinese life-planning practices (Centered on a Peaceful & Happy Week, or 幸福寧靜週). Rather than starting Monday by stuffing more to-dos onto a list, it works backward from actual evidence—inbox clutter, Todoist exports, daily diaries, calendar logs, annual plans, and existing priorities—to cut noise before planning.",
+    "Its guiding filter asks whether an activity is driven by proving yourself or by genuine peace, happiness, service, health, and meaningful work. It checks for imbalance across eight life domains—Work, Family, Health, Finance, Inner Life, Learning, Community, and Leisure—spotting where heavy work or writing is crowding out sleep, exercise, finances, or relationships, and assigning small minimum viable actions to neglected areas.",
+    "By default, it returns a concise diagnosis, a formatted 3x3 iMandalArt weekly grid card, three minimum actions, up to three relationship or writing cards, and a brief note on what to drop or do less of. People meetings become person-theme-next-step cards, writing tasks are capped at three manuscript cards, and uncertain inferences are clearly marked rather than presented as fact."
+  ],
+  "capabilities": [
+    "Distills messy inbox tasks, Todoist exports, diaries, and calendar logs into evidence of what actually happened last week.",
+    "Detects life-domain imbalance when work or creative projects crowd out health, leisure, finances, or family.",
+    "Filters commitments by asking whether they serve ego-driven proof or genuine happiness, peace, and long-term values.",
+    "Builds a balanced 3x3 iMandalArt weekly grid across eight life domains with concrete minimum viable actions.",
+    "Converts upcoming meetings into person-theme-next-step cards and caps writing goals to three focused manuscript cards."
+  ],
+  "useCases": [
+    "You ended a chaotic week with dozens of half-finished Todoist tasks and diary notes and want a calmer plan for next week.",
+    "Work or writing took over your entire calendar, leaving health and family time neglected, and you want small realistic resets.",
+    "You practice MandalArt 3x3 weekly planning in Traditional Chinese and want your calendar and annual goals synthesized into one grid."
+  ],
+  "howItWorks": [
+    "The agent reads whatever personal records you share—such as inbox notes, Todoist exports, diaries, calendar events, and yearly plans.",
+    "It identifies which life domain dominated your week and which quieter areas need small protective actions.",
+    "It filters tasks through reverse-check questions to decide what to delete, delay, delegate, or scale down.",
+    "It delivers a concise diagnosis, an eight-domain 3x3 weekly grid card, three minimum actions, up to three people or writing cards, and a short do-less reminder."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Review my exported Todoist inbox, last week's calendar, and diary entries to build next week's 3x3 weekly plan.",
+    "Help me do a Sunday weekly reverse review and spot which life domains got crowded out by work.",
+    "Turn these messy meeting notes and annual goals into a calm weekly plan with three minimum actions and a do-less list.",
+    "Synthesize my daily logs into an eight-domain MandalArt weekly card focused on peace, health, and family presence."
+  ],
+  "tags": [
+    "weekly review",
+    "planning",
+    "mandalart",
+    "reflection",
+    "life balance"
+  ]
+}

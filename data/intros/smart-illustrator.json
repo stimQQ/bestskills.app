@@ -1,0 +1,46 @@
+{
+  "tagline": "Analyzes articles or scripts to generate matching cover art, slide infographics, and diagrams with Gemini, Excalidraw, or Mermaid.",
+  "overview": [
+    "Smart Illustrator is a Chinese-language visual content skill built for writers, technical bloggers, newsletter authors, and course creators. You pass it a markdown article or presentation script, and it produces either ready-to-use PNG images or copyable prompt bundles across three modes: in-article illustrations, batch slide infographics, and social platform cover thumbnails.",
+    "What sets it apart from asking an AI for a single image is its three-tier engine router and preset style guides. It reads dedicated style templates—covering light, dark, minimal, bento-grid feature showcases, and cover layouts—then assigns creative metaphors and covers to Gemini (at 2K resolution), conceptual or comparison diagrams of up to eight nodes to Excalidraw, and complex multi-layer architectures to color-coded Mermaid diagrams exported as PNGs.",
+    "When run in article mode, it leaves your original text untouched, saves the generated cover and inline images alongside it, and outputs a new markdown file with all image references inserted. If you prefer not to spend API credits, adding a prompt-only option formats the style and content into JSON and copies it straight to your clipboard for manual pasting into Gemini Web."
+  ],
+  "capabilities": [
+    "Detects three to five natural illustration spots in an article and creates a matching cover plus inline visuals.",
+    "Routes each visual automatically between Gemini for creative art, Excalidraw for hand-drawn concepts, and Mermaid for complex charts.",
+    "Generates batch 16:9 infographic sets for presentation scripts in slides mode using consistent style templates.",
+    "Creates 2K cover thumbnails sized for YouTube, WeChat Official Accounts, Twitter, and Xiaohongshu.",
+    "Supports light, dark, minimal, and bento-grid feature showcase styles along with custom reference images.",
+    "Exports clipboard-ready JSON prompts in prompt-only mode so you can generate images manually without calling an API."
+  ],
+  "useCases": [
+    "You wrote a long technical blog post in markdown and want a matching cover image plus three clear diagrams inserted automatically.",
+    "You have a slide outline and need a batch of consistent 16:9 infographics without designing each slide by hand.",
+    "You publish across YouTube, WeChat, and Xiaohongshu and need properly proportioned cover thumbnails from one article or topic."
+  ],
+  "howItWorks": [
+    "Reads your target markdown file and loads the matching preset style definition from its built-in styles folder.",
+    "Identifies key illustration points and selects Gemini, Excalidraw, or Mermaid based on visual complexity and node count.",
+    "Runs local Bun scripts to render Mermaid or Excalidraw source files to PNG, or sends structured prompts to the Gemini image API.",
+    "Writes a new illustrated markdown copy containing the cover metadata and image links while preserving your original draft."
+  ],
+  "requirements": [
+    "Bun runtime to execute the image generation and diagram export scripts.",
+    "A Google Gemini API key (GEMINI_API_KEY) for direct creative image and cover generation (optional when using prompt-only mode).",
+    "Mermaid CLI (@mermaid-js/mermaid-cli) for exporting Mermaid diagrams to PNG, unless embedding Mermaid code blocks directly.",
+    "Local npm and Playwright Firefox dependencies inside the skill's scripts folder for automated Excalidraw PNG export (optional; can export manually on excalidraw.com)."
+  ],
+  "examplePrompts": [
+    "Illustrate this draft article with a cover image and diagrams using the light style.",
+    "Generate a batch of 16:9 slide infographics from this presentation script.",
+    "Create a 3:4 Xiaohongshu cover image and a 2.35:1 WeChat banner for my latest post.",
+    "Analyze this technical guide and output Gemini prompts in prompt-only mode so I can run them manually."
+  ],
+  "tags": [
+    "illustrations",
+    "diagrams",
+    "thumbnails",
+    "slides",
+    "chinese"
+  ]
+}

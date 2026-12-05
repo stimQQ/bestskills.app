@@ -1,0 +1,33 @@
+{
+  "tagline": "Reverse-engineers reference images into paired Chinese and English AI image prompts with strict visual anchors and negative terms.",
+  "overview": [
+    "Image Prompt Reverse is built for designers, illustrators, and AI image creators who want to recreate the look, lighting, or composition of a reference picture in an AI generator. Instead of giving a casual caption of what is in the frame, it breaks down the underlying visual mechanics that actually drive similarity.",
+    "Written in Chinese, the skill applies a structured 12-dimension framework alongside category-specific rules and a separate guide strictly for illustration styles. It locks the 3 to 5 most important visual anchors into the opening third of the prompt, sets hard medium boundaries so photography prompts exclude 3D or anime looks, and converts logos, text, and protected characters into plain visual descriptions of shape, color, and layout rather than trademarked names.",
+    "You receive only the finished prompts with no internal analysis clutter: a 450-to-700-character Chinese positive prompt, a semantically matched English positive prompt, and 10 to 15 tailored English negative prompt terms. It stays focused on visual recreation rather than plain text extraction, and it avoids inventing camera models, focal lengths, or details that are not visible in the source image."
+  ],
+  "capabilities": [
+    "Extracts 3 to 5 high-impact visual anchors and places them in the first third of the prompt.",
+    "Applies category-specific visual rules and loads dedicated style rules only for illustration references.",
+    "Enforces strict medium boundaries between photography, realistic 3D, anime, impasto illustration, and flat vector.",
+    "Replaces protected brands, logos, and unreadable text with neutral descriptions of shapes, colors, and patterns.",
+    "Outputs paired Chinese and English positive prompts alongside 10 to 15 image-specific English negative terms."
+  ],
+  "useCases": [
+    "You have a product photo with dramatic studio lighting and want an accurate prompt to generate similar shots.",
+    "You want to capture the brushwork and color palette of a digital illustration without triggering trademarked artist names.",
+    "You need both Chinese and English prompts tailored to avoid common artifacts like distorted hands or unwanted watermarks."
+  ],
+  "howItWorks": [
+    "The agent inspects your uploaded image at full quality and classifies its purpose, medium, and subject type internally.",
+    "It consults general visual rules, category-specific guides, and illustration style references when the image is an illustration.",
+    "It selects 3 to 5 essential visual anchors covering composition, lighting, color, materials, and spatial depth.",
+    "It outputs the Chinese positive prompt, its English equivalent, and 10 to 15 custom negative prompt terms without extra commentary."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Reverse-engineer an AI image prompt from this reference photograph.",
+    "Extract a Chinese and English image-generation prompt capturing the lighting and composition of this poster.",
+    "Write a prompt to imitate this 3D product render style, including negative prompts."
+  ],
+  "tags": ["image prompts", "reverse engineering", "ai art", "chinese", "visual design"]
+}

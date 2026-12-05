@@ -1,0 +1,49 @@
+{
+  "tagline": "Edits talking-head clips into dynamic Chinese short videos using verified web evidence, HTML motion layers, and AI video self-review.",
+  "overview": [
+    "Seecut is a macOS-tested post-production workflow that turns raw talking-head footage—recorded by a real person or generated as a digital human—plus screenshots, screen recordings, or B-roll into dynamic vertical or horizontal Chinese short videos. Instead of adding simple captions, it choreographs information cards, callout chips, hand-drawn highlights, and speaker framing that shows the speaker when addressing viewers and yields to visual layers when demonstrating evidence.",
+    "The skill transcribes speech at the word level with faster-whisper, verifies factual claims by capturing real webpage screenshots with Playwright rather than faking interfaces, and renders animations through HyperFrames (HTML and GSAP) plus ffmpeg. For quality control, it does not rely on blind one-shot generation: every cut goes through geometric collision and face-blocking checks, followed by AI video inspection and pairwise A/B comparison through the Antigravity CLI across up to three self-iteration rounds.",
+    "If your raw video exceeds 60 seconds, it renders a 20 to 30 second sample first so you can confirm the style before full processing. It outputs a finished MP4 and layered engineering assets, and can build an editable Jianying draft with sound effects when a compatible Jianying engine is installed."
+  ],
+  "capabilities": [
+    "Transcribes talking-head audio at word level with faster-whisper so animations trigger on the exact spoken keyword frame.",
+    "Captures real webpage screenshots via Playwright as visual evidence instead of fabricating mock software windows or code grids.",
+    "Schedules full-screen speaker shots versus inset framing using HTML/GSAP compositions rendered with HyperFrames and ffmpeg.",
+    "Runs geometric self-checks to catch overlapping cards, occluded faces, empty frames, and timing errors before rendering.",
+    "Evaluates rendered clips with Antigravity CLI video inspection and pairwise A/B comparison for up to three iterative versions.",
+    "Plans and aligns sound effects to motion events, mixing them into the MP4 or placing them on a Jianying draft track.",
+    "Exports layered transparent PNGs, background plates, audio stems, and optional Jianying drafts for manual fine-tuning."
+  ],
+  "useCases": [
+    "You recorded a vertical talking-head video mentioning several websites or tools and want real screenshots and animated callouts synced to your speech.",
+    "You generated a digital-human clip and want an automated editor to build dynamic information layers instead of manually keyframing in an editor.",
+    "You want an AI workflow that checks its own video renders for covered faces and awkward pacing before handing you the final MP4.",
+    "You edit in Jianying and want layered visual assets and sound-effect tracks exported so you can adjust volume, subtitles, and background music yourself."
+  ],
+  "howItWorks": [
+    "The agent runs preflight checks, analyzes your video and image assets, and transcribes speech into a word-level timeline.",
+    "It flags sentences referencing real products or pages, captures verified screenshots, and drafts a shot-by-shot SHOTBOOK plan.",
+    "It builds an HTML and GSAP composition with HyperFrames, renders an MP4 (starting with a 20 to 30 second sample if the source is over a minute), and verifies frame-level geometry.",
+    "It invokes Antigravity CLI to inspect failure frames and run pairwise comparisons against previous versions for up to three iterations, then adds sound effects and delivers the MP4 and layered package."
+  ],
+  "requirements": [
+    "macOS (the pipeline and preflight checks are tested on macOS)",
+    "Antigravity CLI (agy) signed into a Google account in a supported region with sufficient quota (and proxy configured if needed)",
+    "Node.js 22+ with playwright-core installed and npx access to hyperframes",
+    "Python 3 with faster-whisper, plus ffmpeg and ffprobe",
+    "Optional: Easy Jianying for Jianying draft export, a local sound-effects folder, or HeyGen and Volcengine Doubao Voice if generating digital-human footage"
+  ],
+  "examplePrompts": [
+    "Use Seecut to edit this 30-second talking-head clip and folder of screenshots into a dynamic vertical video.",
+    "Run a 25-second sample cut first from my 3-minute product demo video so I can review the motion style.",
+    "Turn this digital-human narration clip into a Seecut short with live webpage evidence captured from these URLs.",
+    "Export the finished Seecut MP4 along with layered assets and sound-effect tracks for Jianying."
+  ],
+  "tags": [
+    "video editing",
+    "talking head",
+    "motion graphics",
+    "jianying",
+    "chinese"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "tagline": "Turns your notes, articles, and top creator posts into scheduled X (Twitter) content calendars and single-tweet rewrites in your own voice.",
+  "overview": [
+    "Jayce X Creator is a Chinese-language X (Twitter) operations system designed for creators and solo operators who want a repeatable publishing workflow instead of staring at a blank box every day. On first use, an interactive setup builds a structured workspace folder containing your configuration, style guide, source materials, and reference accounts.",
+    "Unlike one-off tweet prompts, it separates multi-day batch scheduling from on-demand single-tweet rewriting. Your config.yaml controls posting frequency, daily time slots (such as industry takes or deep-dive posts), and content mix across original notes, trending topics, and benchmark rewrites. A dedicated voice.md file acts as the single source of truth for your tone, favorite openings, and banned phrases, while used-index.md logs every published angle to avoid repeating topics.",
+    "The skill outputs ready-to-review Markdown schedules and individual tweet files—it never posts automatically to X, pausing for your confirmation at topic selection and rewrite checkpoints. Automated scraping of reference creators' viral posts and recent-tweet deduplication rely on the optional agent-reach skill, falling back cleanly to manual copy-paste if you skip it."
+  ],
+  "capabilities": [
+    "Initializes a local workspace with config.yaml, voice.md style rules, benchmarks.md, source folders, and a deduplication index.",
+    "Generates multi-week X posting calendars mixing original notes, trending topics, and benchmark-inspired rewrites.",
+    "Rewrites specific notes, articles, or pasted ideas into standalone short tweets matched to your voice.md rules.",
+    "Tracks used topics, angles, and source materials in used-index.md to prevent repetitive posting.",
+    "Maintains a reference creator list in benchmarks.md and optionally pulls recent high-performing posts via agent-reach."
+  ],
+  "useCases": [
+    "You have folders of reading notes and long-form articles in Chinese and want a two-week X schedule with four daily time slots.",
+    "You just read an insightful paragraph or industry take and want it distilled into a single short tweet matching your personal tone.",
+    "You want to track a handful of top creators in your niche and adapt their high-performing structures without repeating yourself."
+  ],
+  "howItWorks": [
+    "On first run, the agent asks six setup questions one by one—handle, niche, cycle length, daily slots, and benchmark accounts—to build your workspace.",
+    "For batch scheduling, it reads config.yaml, voice.md, benchmarks.md, and used-index.md, checks new files in sources/, and optionally fetches benchmark posts.",
+    "For single-tweet rewrites, it loads the distiller module and applies your voice.md guidelines directly to the content you paste.",
+    "It pauses for your confirmation on topics and drafts, saves Markdown outputs to schedule/ or tweets/, and updates used-index.md."
+  ],
+  "requirements": [
+    "Optional: the agent-reach skill installed to scrape reference creators' posts and check your recent tweets for duplicates (falls back to manual pasting without it).",
+    "Optional: the last30days skill for trending-topic research during batch scheduling."
+  ],
+  "examplePrompts": [
+    "Initialize my X creator workspace and walk me through setting up my schedule and voice guide.",
+    "Schedule next week's tweets using my new notes in sources/ and my current content mix.",
+    "Rewrite this article excerpt into a sharp short tweet following my voice.md rules.",
+    "Add @naval to my benchmarks.md creator list and pull recent high-engagement examples."
+  ],
+  "tags": [
+    "twitter",
+    "x",
+    "content-calendar",
+    "chinese",
+    "copywriting"
+  ]
+}

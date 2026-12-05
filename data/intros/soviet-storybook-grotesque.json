@@ -1,0 +1,45 @@
+{
+  "tagline": "Transforms everyday photos into offbeat 1980s Eastern European storybook illustrations with shaky ink and absurd rhymes.",
+  "overview": [
+    "Soviet Storybook Grotesque converts user-supplied photos into intentionally awkward, funny, and slightly unsettling illustrations modeled after vintage 1980s Soviet and Eastern European children's books. It is aimed at artists, meme makers, writers, and illustrators who want raw, off-kilter editorial character rather than cute cartoons, smooth vector graphics, or glossy AI portraits.",
+    "Instead of applying a simple vintage filter, the skill extracts only broad visual anchors—how many subjects appear, their pose, clothing, and key props—and redraws everything using a strict style recipe. That recipe enforces shaky black ink outlines, elongated limbs, stiff hands, nervous facial expressions, washed-out watercolor fills on dirty yellowed paper, and generous empty space punctuated by strange little background doodles.",
+    "By default, it also invents a clumsy, imperfectly rhymed two-line English caption rendered in uneven handwritten lettering as part of the page. After generation, it reviews every result against negative constraints and revises or regenerates if the artwork looks too polished, cute, modern, realistic, or cluttered instead of rough and sparse."
+  ],
+  "capabilities": [
+    "Preserves subject count, pose, clothing, and key props while exaggerating anatomy and expressions",
+    "Applies shaky ink linework, faded watercolor washes, dirty paper texture, and off-register print grit",
+    "Keeps backgrounds sparse with large blank areas and crooked, absurd minor doodles",
+    "Writes and embeds a short, confusingly rhymed English caption in uneven handwritten lettering",
+    "Enforces strict checks against glossy, cute, anime, modern vector, or photorealistic results"
+  ],
+  "useCases": [
+    "You have a stiff family photo or pet snapshot and want to turn it into a bizarre, humorous vintage picture-book page.",
+    "You are designing zines, album inserts, or surreal greeting cards and need rough 1980s Eastern European print aesthetics.",
+    "You want a quirky illustrated avatar or social post paired with an absurd handwritten two-line rhyme.",
+    "You tried generic cartoon filters that made your photo look overly cute or Pixar-like and want genuine grotesque charm."
+  ],
+  "howItWorks": [
+    "You upload or attach a source photo and ask to turn it into a grotesque vintage storybook illustration.",
+    "The agent extracts only the essential visual anchors from your photo, such as subjects, poses, clothes, and main props.",
+    "It composes an image-editing prompt combining shaky ink, awkward proportions, muted watercolors, and sparse paper space, plus a short absurd rhyme unless you ask for no text.",
+    "It runs an image-generation or editing tool using your photo as reference, optionally adding handwritten lettering afterward if text rendering needs cleanup.",
+    "The agent checks the output against negative rules and regenerates if the drawing looks too clean, cute, or polished."
+  ],
+  "requirements": [
+    "A source photo or image provided by you",
+    "An image-generation or image-editing tool available to your AI agent"
+  ],
+  "examplePrompts": [
+    "Turn this family dinner photo into an unsettling 1980s Soviet children's book illustration with an absurd rhyme.",
+    "Redraw my cat sitting on the radiator in a shaky ink and faded watercolor grotesque storybook style.",
+    "Transform this street portrait into weird Eastern European cartoon book art, no caption text this time.",
+    "Make this group selfie look like a clumsy old-print picture book page with nervous expressions."
+  ],
+  "tags": [
+    "illustration",
+    "vintage",
+    "watercolor",
+    "photo-to-art",
+    "grotesque"
+  ]
+}

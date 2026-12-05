@@ -1,0 +1,45 @@
+{
+  "tagline": "Diagnoses and removes grid, honeycomb, and grainy ripple artifacts in AI-generated images without blurring real textures.",
+  "overview": [
+    "AI image generators and repeated image-to-image edits often leave behind faint grid patterns, honeycomb cells, repeating scales, or sandy grain. Mi Ripple is built for designers, illustrators, and digital artists who want to diagnose and clean up those artifacts without smearing fine details like hair, fabric, foliage, or natural paper texture.",
+    "Instead of applying a generic blur or denoiser across the whole picture, it first runs a local diagnostic pipeline at the image's full native resolution. It separates isolated periodic grids that can be safely filtered out, unstructured grainy regions that tolerate gentle masked smoothing, and artifacts tangled into complex textures that require human review.",
+    "After local filtering, it generates diagnostic crop boards, whole-frame heat maps, and before-and-after verification boards so you can inspect the result visually rather than trusting a score. If local cleanup cannot safely separate the pattern from real detail, it asks for your explicit approval before running a single paid regeneration pass."
+  ],
+  "capabilities": [
+    "Diagnoses periodic grid, scale, honeycomb, and granular artifacts at full native image resolution.",
+    "Routes each affected area to selective notch filtering, masked grain reduction, or manual review.",
+    "Produces native-pixel diagnostic boards, whole-frame heat maps, and side-by-side verification comparisons.",
+    "Preserves framing, dimensions, color balance, hair strands, and surface textures during local filtering.",
+    "Saves JSON measurement sidecars and an XML provenance trace alongside every processed image.",
+    "Supports one optional cloud regeneration pass only after you inspect the boards and approve."
+  ],
+  "useCases": [
+    "You enlarged or edited an AI illustration multiple times and noticed a faint repeating mesh or honeycomb grid across smooth skies and skin.",
+    "Your generated product photo has sandy digital grain in flat studio backdrops, and standard denoisers turn the product itself waxy.",
+    "You want visual proof that an artifact cleanup kept original framing, color, and hair detail intact before publishing or printing."
+  ],
+  "howItWorks": [
+    "You provide the exact file path to the original image and a separate output folder so the source file is never overwritten.",
+    "The agent checks for the mi-ripple command or installs the Python package into an isolated virtual environment without altering your global setup.",
+    "It runs the local pipeline to measure artifacts, apply safe filtering when appropriate, and generate heat maps, crop boards, and verification images.",
+    "The agent opens and inspects the generated visual boards to confirm hair, foliage, gradients, and textures were not damaged.",
+    "If the artifact overlaps fine image content, it shows you the flagged regions and asks before running a single optional API regeneration."
+  ],
+  "requirements": [
+    "Python 3.11 or newer with permission to create a virtual environment and run shell commands",
+    "Local file access to read the source image and write output files",
+    "Optional MIYANG API key (MIYANG_API_KEY) and internet access only if you approve cloud regeneration"
+  ],
+  "examplePrompts": [
+    "Check /Users/alex/art/portrait.png for AI grid artifacts and save the cleaned output to /Users/alex/art/cleaned.",
+    "My image keeps getting a repeating scale texture after iterative edits; diagnose it without changing the hair or paper grain.",
+    "Run mi-ripple on this PNG at native resolution and show me the heat map and verification board before doing any regeneration."
+  ],
+  "tags": [
+    "image-restoration",
+    "ai-artifacts",
+    "denoising",
+    "python",
+    "quality-control"
+  ]
+}

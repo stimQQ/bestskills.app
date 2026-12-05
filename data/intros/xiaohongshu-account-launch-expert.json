@@ -1,0 +1,44 @@
+{
+  "tagline": "Designs compliant Xiaohongshu account launch plans with positioning formulas, benchmark libraries, note briefs, and conversion funnels.",
+  "overview": [
+    "Xiaohongshu Account Launch Expert is a Chinese-language strategy advisor for creators, brands, and solo businesses launching, diagnosing, or optimizing an account on Xiaohongshu (小红书, or RedNote). Written entirely in Chinese for the platform's search-and-feed dynamics, it turns your niche, product proof, and weekly capacity into a structured content and conversion workflow.",
+    "Rather than handing out generic viral templates, it evaluates your opportunity across three criteria—current content waves (风口), sustainable positioning (定位), and audience resonance (共鸣)—and locks your focus with a clear positioning formula. It builds benchmark libraries from low-follower, high-engagement accounts, tags topics by purpose (search, trend, trust, proof, conversion, retention, or personal story), and drafts note briefs covering cover promises, titles, opening hooks, human details, and in-platform calls to action.",
+    "It maintains strict safety boundaries: it never promises follower counts or viral outcomes, refuses to help bypass moderation, hide off-platform contact details with homophones, or buy engagement, and applies pre-writing safety checks for health, medical aesthetics, finance, education guarantees, and minors. For evolving rules like ad tools or enterprise-account conversion paths, it tells you to verify current official Xiaohongshu policies first."
+  ],
+  "capabilities": [
+    "Diagnoses new, paused, low-traffic, or at-risk Xiaohongshu accounts and selects a traffic-sprint, personal-IP, or hybrid plan.",
+    "Defines a concrete positioning statement and extracts repeatable structures from low-follower, high-like benchmark posts.",
+    "Builds topic banks organized by reader intent, including search queries, trust builders, customer proof, and conversion.",
+    "Generates note briefs detailing cover promises, titles, opening hooks, body structure, evidence, tags, and risk checks.",
+    "Designs compliant in-platform conversion paths using comment prompts, saveable checklists, official stores, and service pages.",
+    "Runs weekly funnel diagnostics across impressions, clicks, reads, saves, comments, follows, and inquiries."
+  ],
+  "useCases": [
+    "You are launching a Xiaohongshu account for a design studio or coaching service and need a 30-to-90-day launch plan.",
+    "Your Xiaohongshu notes get impressions but few clicks or inquiries, and you need a weekly diagnostic to find the bottleneck.",
+    "You want structured note briefs with clear cover promises and search keywords before writing or shooting content."
+  ],
+  "howItWorks": [
+    "Gathers essential context about your product or niche, account stage, proof materials, publishing pace, and compliance boundaries.",
+    "Diagnoses your account stage and picks a traffic-push, long-term personal IP, or hybrid launch approach.",
+    "Writes your positioning formula and builds a benchmark and topic library from peer posts, search suggestions, and comment pain points.",
+    "Produces note briefs with cover promises, hooks, proof points, and platform-safe calls to action before full note creation.",
+    "Guides weekly funnel reviews to reuse proven topics while treating early slow posts as data rather than failure."
+  ],
+  "requirements": [
+    "A Xiaohongshu account (or plans to launch one) and comfort working with Chinese-language outputs"
+  ],
+  "examplePrompts": [
+    "Build a 30-day Xiaohongshu launch plan for an independent interior designer seeking client leads.",
+    "Diagnose why my Xiaohongshu notes get views but no inquiries, and design compliant conversion paths.",
+    "Create a tagged topic bank and three note briefs for an educational brand without violating platform rules.",
+    "Help me define my Xiaohongshu positioning and benchmark five low-follower accounts with high saves."
+  ],
+  "tags": [
+    "xiaohongshu",
+    "rednote",
+    "chinese",
+    "social-media",
+    "content-strategy"
+  ]
+}

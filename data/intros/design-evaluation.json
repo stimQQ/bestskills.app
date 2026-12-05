@@ -1,0 +1,45 @@
+{
+  "tagline": "Scores single designs or approved batches on an evidence-based rubric, separating quality, presentation and risk.",
+  "overview": [
+    "An evaluation skill for designers, educators and jury-prep teams who want a structured, evidence-first critique of a single project or an approved batch of entries. It accepts images, PDFs, portfolio pages, video frames, test logs or project briefs, and evaluates works across design disciplines without pretending to simulate an official award jury or predict winning odds.",
+    "Rather than guessing from polished renders, the skill requires you to state the maturity track first—Student Concept or Mature Work—and never infers maturity on its own. It classifies the discipline and sector, logs an evidence ledger marking each dimension as Verified, Supported, Claimed or Missing, and uses Python scoring scripts to weight seven design dimensions (50 points) and six presentation dimensions (50 points), applying caps when claims lack proof and flagging Critical, Major and Minor issues separately.",
+    "You receive a structured report with track-specific scores, evidence confidence, missing-proof gaps and an optional alignment readout for iF, iF Student, Red Dot or IDEA benchmark profiles that never alters the numeric score. It intentionally excludes award recommendations, full redesigns, submission-file audits and winner retrieval, and refuses to cross-rank student concepts against mature work."
+  ],
+  "capabilities": [
+    "Evaluates images, PDFs, portfolio links, prototype records or structured briefs on a transparent 100-point rubric.",
+    "Enforces separate Student Concept and Mature Work tracks selected explicitly by the user so neither track is inferred or cross-ranked.",
+    "Builds an evidence ledger classifying every criterion as Verified, Supported, Claimed or Missing before scoring.",
+    "Calculates weighted design quality and presentation quality scores via deterministic Python scripts with evidence caps.",
+    "Flags Critical safety, feasibility or logical contradictions separately so high averages never hide deal-breaking flaws.",
+    "Optionally maps findings against bundled iF, iF Student, Red Dot or IDEA reference profiles without changing the base score."
+  ],
+  "useCases": [
+    "You are preparing a product design portfolio piece and want an honest score showing which claims lack testing proof.",
+    "You teach an industrial design studio and need to score a batch of student concepts consistently within one maturity track.",
+    "You want to see how your mature hardware entry compares against iF or Red Dot presentation coverage before submitting.",
+    "You need to spot Critical safety or mechanism contradictions in a prototype brief before pitching stakeholders."
+  ],
+  "howItWorks": [
+    "Confirms the user-selected maturity track (Student Concept or Mature Work) and pauses if it is not specified.",
+    "Classifies the primary design discipline, application sector and available materials without leaking classification assumptions into quality scores.",
+    "Builds an evidence ledger separating directly observed facts from author claims and evaluator inference.",
+    "Scores seven design and six presentation dimensions from 0 to 5, runs Python scripts for weighted totals and optional award-profile context, and isolates Critical findings.",
+    "Presents the complete dimension table, evidence gaps, shortlisted batch ranking if requested, and explicit scoring limitations."
+  ],
+  "requirements": [
+    "Python 3 to run the bundled scoring, batch evaluation and benchmark-profile scripts"
+  ],
+  "examplePrompts": [
+    "Evaluate this Mature Work product design using the attached photos, test summary and brief.",
+    "Score this Student Concept PDF and tell me which claims lack supporting evidence.",
+    "Evaluate this design on the general rubric and include an iF-aligned dimension comparison without predicting award odds.",
+    "Batch-evaluate these approved Student Concept entries and return a shortlist within the student track."
+  ],
+  "tags": [
+    "design evaluation",
+    "critique",
+    "rubric",
+    "design awards",
+    "portfolio"
+  ]
+}

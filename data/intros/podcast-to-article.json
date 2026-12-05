@@ -1,0 +1,42 @@
+{
+  "tagline": "Turns podcast transcripts and subtitles into structured narrative articles while preserving speakers' exact words and facts.",
+  "overview": [
+    "Written in Chinese and aimed at creating long-form Chinese articles—such as 2,500-to-3,000-character WeChat Official Account essays—Podcast To Article transforms multi-speaker roundtables and solo interview transcripts into readable narrative prose. It accepts subtitle files, speech-to-text exports, meeting transcripts, and English podcast logs, shifting the structure from speaker-and-time logs to clear topic-and-argument sections.",
+    "Instead of summarizing away details or inventing dramatic commentary, the skill enforces strict factual fidelity: every claim must appear in the transcript, with zero added facial expressions, guessed vocal tone, or third-person over-paraphrasing. It walks through cleaning subtitles, logging timestamped facts, locking a single-sentence main thesis with your approval, and blending direct quotes with concise transitions.",
+    "Two bundled Python scripts support the workflow: one cleans SRT, VTT, or plain transcripts into readable paragraphs, and another checks the final draft against human-writing benchmarks for quote ratios, sentence openers, and artificial patterns. Before finishing, it calibrates speaker attribution so the piece reads like an engaging article rather than dry meeting minutes."
+  ],
+  "capabilities": [
+    "Cleans raw SRT, VTT, or speech-to-text transcripts into continuous, readable text with a bundled Python script.",
+    "Extracts a source-tagged fact ledger so specific numbers, product details, and arguments never get lost.",
+    "Reorganizes chronological conversations into topic-driven sections around one main thesis you approve.",
+    "Balances direct speaker quotes with brief narrative transitions while preventing fabricated tone or attitude claims.",
+    "Checks finished drafts with a style script and trims off-topic tangents to mobile-friendly paragraph lengths."
+  ],
+  "useCases": [
+    "You recorded a four-person roundtable podcast and want to turn the raw SRT subtitles into a WeChat Official Account article.",
+    "You have an hour-long founder interview transcript and want a sharp narrative essay that keeps the guest's authentic voice.",
+    "You already have a speech-to-text export full of timestamps and typos and need it cleaned, verified, and edited down."
+  ],
+  "howItWorks": [
+    "Runs a Python script to strip timestamps and HTML tags, fix obvious name typos, and merge broken subtitle lines into paragraphs.",
+    "Groups facts, numbers, and claims by topic into a sourced fact ledger, then proposes main-thesis options for you to approve.",
+    "Rewrites the piece by topic using exact speaker quotes for punchy judgments, concise transitions, and minimal speaker name-tags.",
+    "Cuts off-topic tangents to target length, runs an automated style check, and verifies sample quotes directly against the transcript."
+  ],
+  "requirements": [
+    "Python 3 to run the included transcript-cleaning and draft style-checking scripts"
+  ],
+  "examplePrompts": [
+    "Clean this SRT podcast subtitle file and turn the roundtable discussion into a 2,800-character Chinese article.",
+    "Build a topic fact ledger from this interview transcript and suggest three main-thesis angles before drafting.",
+    "Turn this English founder interview transcript into a Chinese narrative article while keeping their direct phrasing.",
+    "Check my finished podcast article draft for AI-sounding transitions, quote density, and overly long paragraphs."
+  ],
+  "tags": [
+    "podcast",
+    "transcript",
+    "writing",
+    "wechat",
+    "editing"
+  ]
+}

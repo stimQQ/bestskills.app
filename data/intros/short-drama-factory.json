@@ -1,0 +1,44 @@
+{
+  "tagline": "Writes and validates Chinese vertical short-drama scripts with episode pacing, hook formulas, and compliance checks.",
+  "overview": [
+    "Screenwriters, story editors, and micro-drama studios producing vertical series for Chinese platforms like Douyin and Hongguo—or adapting proven tropes for overseas markets—can run projects from initial pitch to final script delivery. It supports 10 distinct interactive modes covering commercial pitching, full-series pacing, episode drafting, script doctoring, compliance auditing, and batch writing.",
+    "Rather than generating loose dialogue, it enforces strict micro-drama craft rules across standard (90–120 second), long-form (150–195 second), and animated-comic formats: conflict within 3 seconds, 15-second pacing shifts, visual action markers, and seven hook types. Six Python validation scripts automatically verify episode pacing, continuity ledgers, and compliance rules for domestic or overseas release.",
+    "You end up with formatted episode Markdown scripts, rolling state checkpoints that keep long 30-to-100-episode runs coherent without context loss, a three-state quality-control report, and structured JSON exports for downstream teams. It operates strictly as a screenwriting and validation engine and does not generate storyboards, video prompts, or visual production assets."
+  ],
+  "capabilities": [
+    "Route projects between domestic Chinese compliance rules and overseas genre tracks",
+    "Plan 30-to-100-episode pacing curves, paywalls, and multi-tier emotional arcs",
+    "Draft standard, long-form, or comic-drama episodes with 3-second opening hooks",
+    "Polish existing scripts without altering original titles, character names, or premises",
+    "Run six Python checks for episode pacing, series continuity, and regulatory compliance",
+    "Generate rolling context checkpoints and structured JSON exports for downstream teams"
+  ],
+  "useCases": [
+    "You have a short-drama premise and need a commercial pitch, character bible, and 40-episode paywall beat sheet for Douyin or Hongguo.",
+    "You are writing a 60-episode vertical series in batches and need rolling checkpoints plus automated continuity checks across episodes.",
+    "You already wrote draft episodes and want a script doctor to tighten pacing and check domestic compliance without renaming your characters."
+  ],
+  "howItWorks": [
+    "Locks your target market (domestic Chinese or overseas), episode length format, and genre track before loading only the references needed for your mode.",
+    "Builds or extracts world rules, character profiles, and an episode beat sheet with clear conflict types and opening hooks.",
+    "Drafts or polishes episodes in standardized Markdown format with explicit scene/character headers and strong visual action lines.",
+    "Runs Python validation scripts on individual episodes and the full series ledger to catch pacing, prop, and compliance issues.",
+    "Creates rolling state summaries every five to ten episodes and runs a final three-state quality audit alongside optional JSON export."
+  ],
+  "requirements": [
+    "Python 3 to run the six validation, continuity-ledger, checkpoint, rule-extraction, quality-control, and JSON-export scripts"
+  ],
+  "examplePrompts": [
+    "Build a domestic-market short-drama pitch, character bible, and 40-episode beat sheet from this story idea.",
+    "Write Episode 1 in standard 100-second format with a 3-second opening conflict and run the episode validator.",
+    "Polish my draft short-drama script for tighter 15-second pacing and domestic compliance without changing any character names.",
+    "Run a full quality-control audit across my script folder and continuity ledger and export Episode 1 to JSON."
+  ],
+  "tags": [
+    "screenwriting",
+    "short-drama",
+    "chinese",
+    "storytelling",
+    "compliance"
+  ]
+}

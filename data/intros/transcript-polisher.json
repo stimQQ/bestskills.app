@@ -1,0 +1,42 @@
+{
+  "tagline": "Polishes raw Chinese speech transcripts and subtitle files into readable articles without losing the speaker's voice.",
+  "overview": [
+    "Transcript Polisher is a Chinese-language editing skill designed for podcasters, video creators, journalists, and researchers who need to turn spoken audio or video recordings into readable written text. It accepts plain transcripts, structured video metadata blocks, or raw .txt, .srt, and .vtt subtitle files from solo talks, lectures, meetings, and multi-person interviews.",
+    "Unlike generic prompts that compress a transcript into an abstract summary or bullet-point outline, this skill forbids high-level paraphrasing and preserves the speaker's original phrasing, metaphors, anecdotes, and data. It follows a seven-step editorial routine: stripping subtitle timestamps, identifying solo versus dialogue speakers, removing empty filler sounds while keeping meaningful connectors, fixing Chinese homophone errors from voice recognition, merging scattered points, splitting paragraphs at natural thought shifts, and replacing excess periods with commas.",
+    "For transcripts longer than roughly 5,000 Chinese characters, the skill splits the text into overlapping 4,000-to-5,000-character chunks for parallel cleanup before stitching them back together with a brief introductory note. If an uncertain term or proper noun cannot be verified from context, it flags it for manual confirmation rather than guessing."
+  ],
+  "capabilities": [
+    "Strips sequence numbers, timestamps, and styling tags from SRT and VTT subtitle files automatically.",
+    "Detects solo monologues versus multi-speaker interviews and labels speakers consistently.",
+    "Removes verbal stutters and filler sounds while judging context-dependent words like 其实 and 然后.",
+    "Corrects common Chinese voice-to-text homophone mistakes such as 的/得/地, 在/再, and domain terms.",
+    "Breaks long transcripts into short, readable paragraphs whenever the speaker shifts topics or examples.",
+    "Standardizes full-width Chinese punctuation and joins fragmented spoken clauses with commas."
+  ],
+  "useCases": [
+    "You exported an SRT subtitle file from a 40-minute YouTube or Bilibili talk and want a clean article that still sounds like the speaker.",
+    "You transcribed a podcast interview without speaker labels and need the dialogue neatly separated into host and guest turns.",
+    "You have rough meeting or lecture notes full of 'um', repeated phrases, and broken sentences that need editing without losing any details.",
+    "You are processing a 15,000-character Chinese transcript and need consistent formatting across the entire piece."
+  ],
+  "howItWorks": [
+    "You paste a spoken transcript, provide video metadata plus subtitles, or point the agent to a local TXT, SRT, or VTT file.",
+    "The agent strips any subtitle timing codes, determines whether the recording is a solo talk or dialogue, and identifies the subject domain to spot specialized terminology.",
+    "It cleans filler words, repairs speech-recognition typos, groups related ideas, and divides paragraphs by natural shifts in reasoning rather than fixed sentence counts.",
+    "For texts over 5,000 characters, it processes overlapping chunks in parallel and returns the polished full text beneath a short intro summary."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Polish this Chinese podcast transcript into a readable article while keeping every original story and metaphor.",
+    "Clean up the SRT subtitle file from my interview video, separate the host and guest lines, and fix homophone typos.",
+    "Turn these raw voice-to-text lecture notes into well-punctuated paragraphs without summarizing or cutting any examples.",
+    "Edit this 8,000-character Chinese speech transcript so the flow is smooth and paragraphs follow natural topic shifts."
+  ],
+  "tags": [
+    "transcript",
+    "subtitles",
+    "chinese",
+    "editing",
+    "podcasts"
+  ]
+}

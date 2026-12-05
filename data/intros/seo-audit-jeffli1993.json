@@ -1,0 +1,36 @@
+{
+  "tagline": "Runs fast, script-verified single-page SEO checks and saves a structured HTML audit report with concrete fixes.",
+  "overview": [
+    "SEO Audit gives site owners, marketers, and writers a quick first-pass review of a single web page without setting up a complex site crawler. Given a URL—and optionally raw HTML or a target keyword—it verifies live on-page and site-level signals and writes a formatted HTML audit report straight to a file.",
+    "Instead of guessing from memory, the agent runs four Python scripts to inspect robots.txt, sitemap.xml, 404 responses, HTTP-to-HTTPS and www redirects, canonical tags, international hreflang tags, trust pages (About, Contact, Privacy, Terms), URL slugs, titles, meta descriptions, headings, image alt text, internal links, and JSON-LD structured data. Where automated rules flag semantic checks—such as whether a title or meta description truly matches search intent—the agent performs a structured editorial judgment.",
+    "You end up with a saved HTML report in a reports folder showing passing, warning, and failing items, Evidence/Impact/Fix write-ups, and the top three priority actions. It enforces a strict basic checklist—explicitly excluding deeper technical metrics like Core Web Vitals, social meta tags, or page weight—and notes when findings rely solely on public HTML without search console data."
+  ],
+  "capabilities": [
+    "Runs Python scripts to check robots.txt, XML sitemaps, 404 status codes, HTTPS redirects, and canonical URLs.",
+    "Audits on-page basics including slug, title tag, meta description, H1, heading order, word count, and image alt text.",
+    "Verifies E-E-A-T trust pages (About, Contact, Privacy, Terms) both for live status and footer or navigation links.",
+    "Validates JSON-LD structured data blocks and checks international hreflang symmetry when present.",
+    "Applies editorial judgment to flagged titles, slugs, and meta descriptions and saves a clean HTML report file."
+  ],
+  "useCases": [
+    "You just published a new product landing page and want a quick check of titles, headings, schema, and redirects.",
+    "A client asks what is wrong with their homepage SEO and you need a readable HTML report to share with them.",
+    "You want to verify that trust pages, canonical tags, and sitemap entries are properly wired before a site launch."
+  ],
+  "howItWorks": [
+    "Fetches the target page and infers a primary search keyword from the title, H1, and opening copy if you did not supply one.",
+    "Runs site-level, page-level, and schema validation scripts in Python and records structured pass, warn, or fail results.",
+    "Evaluates trust pages, redirect consistency, 404 handling, and any semantic checks flagged for editorial review.",
+    "Fills the HTML report template with summarized findings and top three fixes, saves it under reports/, and asks whether to open it."
+  ],
+  "requirements": [
+    "Python 3 with the requests library installed (pip install requests)",
+    "Internet access to fetch the target URL, robots.txt, sitemap, and trust pages"
+  ],
+  "examplePrompts": [
+    "Run a quick SEO audit on https://example.com/pricing and save the report.",
+    "Check my blog post SEO for the target keyword 'remote team onboarding' and list the top three fixes.",
+    "Audit this landing page URL for missing trust pages, broken canonicals, and JSON-LD schema errors."
+  ],
+  "tags": ["seo", "seo audit", "html report", "on-page seo", "schema"]
+}

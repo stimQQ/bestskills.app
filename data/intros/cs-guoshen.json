@@ -1,0 +1,40 @@
+{
+  "tagline": "Checks Chinese video drafts, spoken tracks, frames, and captions for platform moderation risks before posting or after rejection.",
+  "overview": [
+    "Cs Guoshen is a pre-publish compliance checker and post-rejection diagnostic tool for creators and teams posting to Xiaohongshu, Douyin, Bilibili, and WeChat Channels. It supports four situations: checking text drafts before filming, auditing finished video files across audio, subtitles, and on-screen text, investigating rejected posts or failed paid boosts, and rechecking edited versions.",
+    "Rather than guessing from memory or making up verdicts, a local Python script assembles a factual evidence package—sampling video frames, reading subtitle files, and reusing local speech recognition or macOS text recognition if available—while flagging any missing tracks or failed scans openly. The AI then reads the full content, verifies current official platform policies online with dates, distinguishes real risks from false alarms like negations, news, or code snippets, and suggests the smallest safe rewrite.",
+    "Every finding is pinned to an exact line number or video timecode and clearly labeled as a confirmed risk, needs review, user-preference edit, or no obvious issue. The skill keeps all media and reports local, lists unverified items when covers or qualifications are missing, refuses to promise pass rates, and never recommends evading filters with homophones or split characters."
+  ],
+  "capabilities": [
+    "Audits spoken scripts, titles, descriptions, tags, subtitles, audio tracks, and video frames across four Chinese platforms.",
+    "Separates regular posts, brand sponsorships, paid boosts, e-commerce selling, courses, and livestreams with tailored rules.",
+    "Verifies findings against current official platform guidelines online and records check dates and missing sources.",
+    "Avoids false alarms on negations, anti-fraud tips, tech tutorials, or code filenames while pinpointing real risk timecodes.",
+    "Delivers minimal text replacements or trim ranges and rechecks only changed segments and nearby context after edits."
+  ],
+  "useCases": [
+    "You finished a sponsored Xiaohongshu script and want to catch risky claims before spending time filming.",
+    "Your Douyin video failed review or paid promotion, and you want to check speech, subtitles, and frames for hidden triggers.",
+    "You edited out a flagged phrase in a video and want a focused recheck to confirm the problem segment is clean.",
+    "Your tech tutorial mentions localhost URLs or foreign AI tools and you want to separate genuine rules from strict personal preferences."
+  ],
+  "howItWorks": [
+    "Records your target platforms, content type (organic, ad, boost, commerce, course, or live), and review date.",
+    "Runs a local Python preparation script to collect draft lines or extract video frames, audio transcripts, and subtitle cues.",
+    "Checks current official platform rules online and reviews the full transcript and frames in context, noting any unverified gaps.",
+    "Outputs a platform-by-platform report with exact timecodes or line numbers, rule references, minimal edits, and recheck criteria."
+  ],
+  "requirements": [
+    "Python 3 (standard library only) to run the local evidence-preparation script",
+    "FFmpeg and ffprobe when checking finished video files (not needed for text-only script checks)",
+    "Optional: local whisper-cli with a multilingual ggml model for speech transcription, and macOS for built-in frame text recognition",
+    "Internet access to verify current official platform guidelines online"
+  ],
+  "examplePrompts": [
+    "Check this Xiaohongshu and Douyin spoken script, title, and caption for moderation risks before I film.",
+    "Audit this finished Bilibili MP4 across audio, subtitles, and frames and list the exact timecodes that need editing.",
+    "My WeChat Channels post failed paid boost review; analyze the video and official notice to see what might have triggered it.",
+    "Recheck this revised script and video cut against our previous review report to verify the flagged items are resolved."
+  ],
+  "tags": ["moderation", "xiaohongshu", "douyin", "bilibili", "compliance"]
+}

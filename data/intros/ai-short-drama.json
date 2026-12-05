@@ -1,0 +1,44 @@
+{
+  "tagline": "Plans, storyboards, generates, and rough-cuts vertical 9:16 AI short dramas for Chinese platforms.",
+  "overview": [
+    "Built for Chinese short-drama creators targeting Hongguo, Fanqie, Douyin, and Kuaishou, this production workflow manages an entire vertical 9:16 micro-drama series from initial market research through episode rough cuts. It supports seven popular Chinese drama genres—from fantasy spectacles to realistic AI-actor dramas—structured around 24- or 72-episode arcs with ~3-minute episodes.",
+    "To stop creators from wasting expensive video credits on inconsistent clips, it separates production into low-cost planning and static keyframe approval before rendering video. It generates character, scene, and prop reference sheets via Jimeng's dreamina CLI, checks asset completeness, produces static candidate frames using eight-part prompts filtered against Jimeng's sensitive-word rules, and auto-selects among four video generation modes.",
+    "Python automation scripts preview credit costs with a dry-run flag, render episode clips, stitch 1080x1920 rough cuts with burned dialogue subtitles and mandatory AI-generated watermarks, and run a 2026 Chinese regulatory compliance checklist. It relies on ByteDance's paid Jimeng CLI (currently limited to 4-15 second clips without real-person references) and optional paid Sonilo music generation."
+  ],
+  "capabilities": [
+    "Researches trending Chinese short-drama rankings and builds IP briefs and story bibles",
+    "Generates character, scene, and prop reference images via the dreamina CLI",
+    "Creates static candidate keyframe images before spending credits on video rendering",
+    "Filters prompts for length limits and Jimeng platform sensitive-word rules",
+    "Auto-selects image-to-video, first-last-frame, multiframe, or multimodal generation per shot",
+    "Assembles 1080x1920 rough cuts with burned subtitles, SRT files, and AI disclosure labels"
+  ],
+  "useCases": [
+    "You want to adapt a Chinese web-novel idea into a 24-episode fantasy micro-drama for Hongguo or Douyin.",
+    "You need to lock character appearance and scene lighting across 36 shots per episode before generating video.",
+    "You want an automated rough cut with subtitles and mandatory 2026 Chinese AI micro-drama labels ready for final editing."
+  ],
+  "howItWorks": [
+    "Scans market trends, locks your genre and episode count, and builds the script, beat map, and character, scene, and prop bibles.",
+    "Generates reference images using the dreamina CLI and runs a six-dimension script and compliance critique before approving Phase 1.",
+    "Writes 36-shot episode storyboards, verifies all referenced assets exist, previews credit usage, and generates static keyframe plates for your selection.",
+    "Renders episode video segments with Jimeng, stitches a 1080x1920 rough cut with subtitles and AI watermarks via Python and ffmpeg, and runs a pre-release compliance check."
+  ],
+  "requirements": [
+    "ByteDance Jimeng CLI (dreamina) installed, logged in, and funded with generation credits",
+    "Python 3 and ffmpeg for asset checks, video batching, and rough-cut assembly",
+    "A Sonilo API key and paid plan if generating optional commercial AI background music or sound effects"
+  ],
+  "examplePrompts": [
+    "Help me plan and produce a 24-episode Chinese fantasy short drama for Hongguo.",
+    "Generate the character bible, reference images, and 36-shot storyboard for episode 1 of my micro-drama.",
+    "Run a dry-run credit check and render the rough cut with AI watermarks for episode 1."
+  ],
+  "tags": [
+    "short-drama",
+    "video-production",
+    "storyboard",
+    "jimeng",
+    "chinese"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "tagline": "Creates, edits, and repairs editable Draw.io research diagrams, system architectures, and flowcharts directly from text, code, or reference images.",
+  "overview": [
+    "Smart Drawio helps researchers, software engineers, and technical writers turn text descriptions, source code, or reference images into editable .drawio diagrams. Written in Chinese, it focuses on research architecture diagrams, system architecture maps, and decision flowcharts that you can keep refining inside Draw.io instead of starting over from a flat image.",
+    "Rather than generating static pictures, the agent builds uncompressed mxGraph XML, the native text format behind Draw.io files, and adapts bundled starter templates for research diagrams and branching flows. When editing an existing diagram, it preserves untouched element IDs, coordinates, connectors, and pages unless you explicitly ask for a full layout reset.",
+    "You receive a validated .drawio file ready to open in Draw.io. If a Smart Drawio MCP server is connected, it uses those validation and styling tools; otherwise it checks XML syntax and page references offline with a built-in Python 3 script. Without a Draw.io renderer installed, you will still need to open the file yourself to visually inspect or export PNG, SVG, or PDF images."
+  ],
+  "capabilities": [
+    "Builds uncompressed, editable .drawio files from plain descriptions, codebases, or readable reference diagrams",
+    "Adapts included templates for academic research architectures and branching decision flowcharts",
+    "Preserves existing IDs, node positions, connectors, and pages when updating existing .drawio diagrams",
+    "Validates XML structure and page references offline using a bundled Python 3 script or optional MCP server",
+    "Recovers truncated XML files or repairs broken diagram structure on a safe copy before overwriting",
+    "Applies domain conventions such as labeled data flows, deployment boundaries, and conditional branch labels"
+  ],
+  "useCases": [
+    "You have a machine learning paper draft and need a clean, editable model architecture figure you can tweak before journal submission.",
+    "You want to document how microservices, databases, and message queues interact in an existing codebase without drawing boxes by hand.",
+    "You exported a broken or half-written .drawio file and need someone to repair its XML structure while keeping the intact layout.",
+    "You have a whiteboard photo or rough flowchart sketch and want it converted into a tidy, standardized Draw.io diagram."
+  ],
+  "howItWorks": [
+    "Reads your description, code, reference image, or existing .drawio file to identify nodes, groups, relationships, and main reading direction.",
+    "Selects and adapts a matching starter template or constructs clean mxGraph XML while keeping existing IDs and positions intact during edits.",
+    "Validates the generated diagram with the Smart Drawio MCP server if available, or runs the bundled Python 3 validation script offline.",
+    "Fixes any XML or reference errors on a separate copy, then saves the finished .drawio file to your workspace and renders a preview if a Draw.io exporter is present."
+  ],
+  "requirements": [
+    "Python 3 to run the bundled offline diagram validation script when no MCP server is connected",
+    "A Draw.io desktop or web editor if you want to visually inspect or export PNG, SVG, or PDF files (optional)",
+    "A Smart Drawio MCP server for extended styling and validation tools (optional)"
+  ],
+  "examplePrompts": [
+    "Turn this Python backend codebase into an editable Draw.io system architecture diagram grouped by service and database.",
+    "Create a research pipeline diagram in Draw.io showing our encoder, attention block, and loss functions from this methods section.",
+    "Check why this broken flowchart.drawio file fails to open and fix a clean copy without moving the working boxes.",
+    "Convert this rough sketch of our user onboarding decision tree into a polished .drawio flowchart."
+  ],
+  "tags": [
+    "drawio",
+    "diagrams",
+    "architecture",
+    "flowchart",
+    "research"
+  ]
+}

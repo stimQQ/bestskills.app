@@ -1,0 +1,46 @@
+{
+  "tagline": "Turns Chinese articles and scripts into clean editorial illustrations in three styles, with optional custom characters.",
+  "overview": [
+    "An editorial illustration skill built for Chinese writers, newsletter authors, Xiaohongshu creators, Notion users and video presenters. Given an article or spoken script, it designs visual metaphors, comparisons, workflows or diagrams and sends structured prompts and reference images to your AI tool's built-in image generator so visuals explain ideas clearly.",
+    "Rather than generating generic decorative art, it chooses a visual structure from a composition library, enforces a clear reading path and supports three distinct styles: default quirky sketch line art with soft blue accents, warm watercolor storybook, and workplace product proposal. You can use the built-in Gimi character, omit characters entirely, or enroll your own custom character by approving a design plan and style calibration sheet before any final artwork is drawn.",
+    "It automatically adapts aspect ratio—16:9 widescreen by default or 3:4 vertical for Xiaohongshu—adds optional handwritten titles, checks each draft against a quality checklist with up to two retries, and saves numbered PNG images alongside a placement plan. Because it relies on your host app's image tool with reference-image support, text-only environments cannot run formal character illustrations."
+  ],
+  "capabilities": [
+    "Designs concept metaphors, flowcharts and visual comparisons tailored to Chinese articles, blogs and spoken scripts.",
+    "Renders in three distinct styles: quirky sketch line art, warm watercolor storybook and product proposal visuals.",
+    "Enrolls custom recurring characters from a reference photo through a step-by-step approval and style calibration flow.",
+    "Supports the built-in Gimi mascot, custom characters or character-free diagrams with optional handwritten titles.",
+    "Defaults to 16:9 widescreen or switches to 3:4 vertical for Xiaohongshu, with optional exact pixel padding.",
+    "Audits generated images against a quality checklist and saves numbered PNGs plus a Markdown insertion guide."
+  ],
+  "useCases": [
+    "You wrote a Chinese blog post about productivity habits and want three quirky sketch illustrations to break up the text.",
+    "You are posting a vertical Xiaohongshu carousel and need 3:4 warm storybook drawings with short handwritten titles.",
+    "You want your personal brand mascot to appear consistently across every newsletter illustration you publish.",
+    "You are preparing a workplace product pitch and want clean diagrams without any cartoon characters."
+  ],
+  "howItWorks": [
+    "Checks whether you are registering a new custom character, which triggers a design-plan and calibration flow before illustration begins.",
+    "Identifies your chosen style, aspect ratio, character setting, title and image count from your prompt.",
+    "Verifies that the required character sheet and style calibration images exist for the selected style.",
+    "Breaks the article into visual beats, designs the composition and reading order, and assembles prompts with reference attachments.",
+    "Calls your AI tool's built-in image generator, checks each image for quality, retries if needed and saves a shot list with PNG files."
+  ],
+  "requirements": [
+    "An AI client with a built-in image generation tool that supports image reference attachments (such as Codex Image Gen or Cursor GenerateImage)",
+    "A reference image of your character if you want to enroll a custom recurring mascot"
+  ],
+  "examplePrompts": [
+    "Create three 16:9 quirky sketch illustrations for this Chinese article on deep work.",
+    "Make a 3:4 warm storybook cover image for Xiaohongshu with the title Morning Routine.",
+    "Enroll my mascot from this portrait photo so I can use it across future illustrations.",
+    "Generate two product proposal diagrams without any character for this feature pitch."
+  ],
+  "tags": [
+    "illustration",
+    "chinese content",
+    "xiaohongshu",
+    "character design",
+    "image generation"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "tagline": "Casts and interprets Traditional Chinese Meihua Yishu (Plum Blossom I Ching) hexagrams with solar-to-lunar conversion and next-step advice.",
+  "overview": [
+    "Meihua Yishu guides users interested in traditional Chinese I Ching divination through casting and interpreting Plum Blossom Numerology (梅花易數) hexagrams in Traditional Chinese. Rooted in Song-dynasty texts attributed to Shao Yong, it frames hexagrams as a practical tool for navigating change and choosing your next move rather than delivering fatalistic fortunes.",
+    "Its bundled Python calculator includes a built-in Gregorian-to-lunar calendar converter covering 1900 through 2099 with zero external dependencies, handling 23:00 day rollovers and seasonal hexagram strength automatically. You can cast hexagrams by current or historical time, reported numbers, character analysis, sounds, colors, measurements, or directional imagery, and optionally describe nearby sights or upload a photo for environmental omen reading.",
+    "Interpretation strictly follows the classical sequence: checking the moving-line Zhouyi text first, identifying Body and Use trigrams with Five-Element interactions and trigram virtues, reviewing mutual and transformed hexagrams for near-, mid-, and long-term outlook, and finishing with one concrete, qualitative next action grounded in common sense. It avoids fixed fortune percentages and explicitly frames every reading as reference guidance rather than medical, legal, or financial advice."
+  ],
+  "capabilities": [
+    "Converts Gregorian dates to the Chinese lunar calendar from 1900 to 2099 using a dependency-free Python calculator.",
+    "Casts hexagrams from timestamps, two or three numbers, Chinese characters, sounds, colors, measurements, or question imagery.",
+    "Computes Body-Use Five-Element interactions, trigram virtues, seasonal strength, mutual hexagrams, transformed hexagrams, and line positions.",
+    "References bundled classical files covering all 64 hexagrams, 384 line texts, 18 topic categories, and timing estimation.",
+    "Extracts environmental omens from user descriptions or uploaded photos using traditional Ten-Responses correspondence tables.",
+    "Delivers a qualitative, actionable next-step recommendation instead of fatalistic labels or numeric fortune scores."
+  ],
+  "useCases": [
+    "You want to cast a Traditional Chinese Meihua Yishu hexagram for a career or relationship question using today's date and time.",
+    "You picked three numbers or a Chinese character and want a full Body-Use, mutual, and transformed hexagram reading.",
+    "You noticed an unusual sight or sound in your surroundings and want to fold environmental omens into an I Ching interpretation.",
+    "You are studying classical Song-dynasty Plum Blossom divination and want line-by-line references plus timing estimates."
+  ],
+  "howItWorks": [
+    "Asks you to choose a casting method—question imagery, lunar/Gregorian time, numbers, or character analysis—when a specific question is raised.",
+    "Runs the Python meihua_calc.py script (or converts dates online if Python is unavailable) to calculate upper, lower, mutual, and changed hexagrams.",
+    "Reads bundled reference guides for the moving line text, Five-Element balance, seasonal strength, and topic-specific divination rules.",
+    "Cross-checks symbolic readings against real-world context and outputs a structured reading ending with one concrete next step."
+  ],
+  "requirements": [
+    "Python 3 to run the built-in lunar calendar and hexagram calculator script (uses standard library only, with web search fallback for lunar dates if Python is unavailable).",
+    "Optional: Uploaded photos or environment descriptions if you want visual outer-response omen analysis."
+  ],
+  "examplePrompts": [
+    "Cast a Meihua Yishu hexagram using the current date and time for whether I should accept a new job offer.",
+    "I picked the numbers 14, 29, and 8—calculate the hexagram, Body-Use relationship, and actionable next step.",
+    "Analyze the Chinese character '安' using Meihua Yishu character divination for my upcoming move.",
+    "Interpret this hexagram for a business partnership using classical line texts and seasonal strength."
+  ],
+  "tags": [
+    "i ching",
+    "divination",
+    "chinese",
+    "meihua yishu",
+    "numerology"
+  ]
+}

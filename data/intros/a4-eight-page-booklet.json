@@ -1,0 +1,47 @@
+{
+  "tagline": "Turns notes, outlines, or PDFs into printable single-sheet A4 eight-page mini booklets, reading PDFs, and editable Word files.",
+  "overview": [
+    "A4 Eight Page Booklet helps writers, teachers, language learners, and zine makers turn raw notes, articles, grids, or existing PDFs into a physical one-sheet paper booklet you print, cut once, and fold into eight pocket-sized A7 pages. Designed around Traditional Chinese and Japanese-learning workflows as well as general zines, it keeps long reference notes in a separate companion file so the paper pages stay crisp and writable.",
+    "Instead of guessing page order or trusting flaky PDF rotation metadata, the skill structures every build through a unified manifest schema and checks the actual rendered pixels of each page. It supports classic zines, seven-route knowledge guides, Mandala grids, daily paper planners, PDF layout repairs, and large-print Japanese textbook listening booklets tailored for Voice Dream Reader and Apple Pages.",
+    "A complete build produces eight upright single-page PDFs, a sequential reading PDF, an editable Word DOCX file, contact-sheet previews, a validation report, and an imposed A4 landscape print sheet arranged in the classic 6-7-8-1 top row and upside-down 5-4-3-2 bottom row. Note that version 2.2 is in alpha while automation scripts are still expanding, so some steps fall back to direct PDF assembly."
+  ],
+  "capabilities": [
+    "Generate eight upright A7 pages, a reading PDF, an editable DOCX, and one A4 print sheet",
+    "Impose pages onto A4 landscape in the 6-7-8-1 and rotated 5-4-3-2 folding layout",
+    "Visually verify page numbers and orientation from rendered PNG contact sheets before imposing",
+    "Build large-print Japanese listening booklets formatted for Voice Dream Reader and Apple Pages",
+    "Repair misplaced, upside-down, or poorly margined pages in existing eight-page booklet PDFs",
+    "Run structural, typography, imposition, visual, and text-fidelity validation checks"
+  ],
+  "useCases": [
+    "You want to turn a study guide or Chinese article into a foldable single-sheet A4 pocket zine with space for handwritten notes.",
+    "You are studying a Japanese textbook lesson and need a 16-point listening booklet in reading PDF, Word, and printable A4 formats.",
+    "You downloaded an eight-page PDF template whose bottom row prints right-side up instead of upside down and need it re-imposed.",
+    "You want to convert a 3x3 Mandala grid or daily planning loop into a printable paper booklet."
+  ],
+  "howItWorks": [
+    "Inspects your text, outline, grid, or PDF sources and selects the right booklet mode and manifest structure.",
+    "Drafts eight focused page blocks while moving long background notes and citations into a companion Markdown file.",
+    "Renders eight upright A7 single-page PDFs, merges them into an eight-page reading PDF, and builds an editable DOCX.",
+    "Renders a contact sheet to visually confirm page numbers and upright orientation, then runs the Python imposition script to lay out the A4 landscape sheet.",
+    "Generates print previews and logs structural, font, margin, and layout checks in a validation report."
+  ],
+  "requirements": [
+    "Python 3 with Pillow, pypdf, and ReportLab libraries to run the A4 imposition script",
+    "Optional PDF and DOCX tools (or Apple Pages / Voice Dream Reader) for inspecting and reading outputs",
+    "A printer capable of actual-size (100% scale) one-sided A4 landscape printing"
+  ],
+  "examplePrompts": [
+    "Turn these study notes into a printable A4 eight-page booklet with fold guides, an upright reading PDF, and a DOCX file.",
+    "Build a large-print Japanese textbook listening booklet from this lesson dialogue formatted for Voice Dream Reader.",
+    "Fix the page order and upside-down bottom row in my existing 8-page booklet PDF and preview the imposed A4 sheet.",
+    "Convert this 3x3 Mandala grid and seven topic routes into an eight-page printable paper zine."
+  ],
+  "tags": [
+    "zine",
+    "booklet",
+    "pdf",
+    "print-layout",
+    "japanese-learning"
+  ]
+}

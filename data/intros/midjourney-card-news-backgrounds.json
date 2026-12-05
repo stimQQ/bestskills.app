@@ -1,0 +1,43 @@
+{
+  "tagline": "Writes tailored Midjourney prompts for clean 600x600 square card-news backgrounds that leave clear space for text overlays.",
+  "overview": [
+    "Midjourney Card News Backgrounds helps social media managers, content creators, and marketers generate square background images designed for Instagram posts, carousels, and Korean-style card news. Instead of producing busy photographic scenes that fight with headlines, it writes Midjourney prompts specifically tailored to sit cleanly behind readable typography at 600x600 pixels.",
+    "What sets it apart from generic prompting is its layout and color discipline. Every prompt follows a fixed structure—subject, style, three to four named colors, texture, and Midjourney v6 square parameters—while keeping the center 60 percent visually uniform, pushing detail toward corners, and matching your topic to six preset style categories such as tech, wellness, finance, or food. If you ask in Korean, it translates your topic into English Midjourney prompts and explains the choices in Korean.",
+    "For each topic, you receive one primary prompt, two distinct style alternatives, and brief notes explaining why each fits your mood, along with optional stylization (--s) and variation (--chaos) flags for fine-tuning. Because it outputs text prompts only without running an image generator directly, you still paste the prompts into Midjourney and check text legibility on the resulting graphics yourself."
+  ],
+  "capabilities": [
+    "Writes concise Midjourney v6 square (--ar 1:1) prompts optimized for 600x600 card news.",
+    "Plans uniform central contrast zones so overlaid headlines and body text stay legible.",
+    "Matches topics to six preset palettes covering tech, health, finance, education, food, and art.",
+    "Delivers a primary prompt plus two distinct mood variations for every topic request.",
+    "Accepts Korean topic requests, explains choices in Korean, and outputs English Midjourney prompts."
+  ],
+  "useCases": [
+    "You are designing a five-slide Instagram carousel on personal finance and need calm, premium backgrounds that keep white text legible.",
+    "You write social media posts in Korean and want ready-to-paste English Midjourney prompts without guessing technical flags.",
+    "Your previous AI background images were too cluttered in the middle, making card-news captions hard to read.",
+    "You want three visual directions—minimal, warm, and bold—for the same wellness topic before generating graphics."
+  ],
+  "howItWorks": [
+    "It extracts the core topic, target mood, and audience from your request in English or Korean.",
+    "It maps your topic to one of six preset visual categories and selects three to four specific color names and textures.",
+    "It builds prompts under 60 words with text-safe negative space in the center and appends --ar 1:1 and --v 6.",
+    "It presents one recommended prompt, two alternative styles, and short explanations of how each suits your topic."
+  ],
+  "requirements": [
+    "A Midjourney account and subscription to run the generated prompts and create the background images."
+  ],
+  "examplePrompts": [
+    "Give me Midjourney card news background prompts for a post about beginner retirement investing.",
+    "I need three 1:1 Instagram post background prompts for a healthy meal prep series.",
+    "Create clean, text-friendly Midjourney background options for an AI productivity carousel.",
+    "Suggest dark and minimal square background prompts for a cybersecurity tips card news set."
+  ],
+  "tags": [
+    "midjourney",
+    "card news",
+    "instagram",
+    "image prompts",
+    "korean"
+  ]
+}

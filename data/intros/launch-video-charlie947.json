@@ -1,0 +1,45 @@
+{
+  "tagline": "Builds a 30-to-45-second SaaS product launch video as a self-contained HTML file ready to export into MP4.",
+  "overview": [
+    "SaaS founders, course creators, and indie makers can create a 30-to-45-second launch-day promo video in code without wrestling with manual video editors. Designed around real product announcements, it turns one clear product sentence, genuine screenshots, and brand colors into an animated sequence aimed at buyers scrolling with the sound off.",
+    "Before writing code, the workflow asks for five concrete inputs: a one-line product summary, one sentence split into three to five beats, real product screenshots or customer proof, exact call-to-action wording, and your brand hex codes, font, and logo. It plans a seven-beat storyboard, tests two or three opening visual styles first, and bans fake metrics, stock people, and typewriter headlines.",
+    "You end up with a single self-contained HTML file powered by deterministic frame-by-frame timing so every moment can be inspected, paused, and captured cleanly. Each finished sequence is checked mid-beat for cut-off text, overlapping elements, and phone readability without audio. Using HyperFrames, you can export the finished piece into 16:9 and 4:5 MP4 videos, provided you supply real screenshots and brand assets."
+  ],
+  "capabilities": [
+    "Collect product pitch, beat sentence, real proof, CTA, and brand assets upfront",
+    "Plan a seven-beat 30-to-45-second storyboard with exact timing windows",
+    "Test multiple visual treatments on the opening 10 seconds before full build",
+    "Build a self-contained HTML video file with frame-accurate seeking controls",
+    "Capture mid-beat frames to catch cut-off text, overlap, or phone legibility issues",
+    "Export finished sequences to 16:9 and 4:5 MP4 files via HyperFrames"
+  ],
+  "useCases": [
+    "You are launching a SaaS tool next week and need a 45-second trailer showing a live typed prompt and real product screens.",
+    "You are announcing a six-week online cohort and want a clean 4:5 promo reel built from your landing-page colors and student results.",
+    "You already have product screenshots and a sales page CTA and want a silent-friendly launch video you can inspect frame by frame."
+  ],
+  "howItWorks": [
+    "Gathers five required inputs from you—product line, split sentence, attached proof files, exact CTA text, and brand colors, font, and logo.",
+    "Drafts a seven-beat timing sheet covering the hook, proof, live product demo, quality check, workflow visual, key metric, and closing CTA for your approval.",
+    "Builds two or three style prototypes for the first 10 seconds so you can pick the direction before the rest is coded.",
+    "Generates a single self-contained index.html file using your local assets with deterministic timing and inspects a screenshot from every beat.",
+    "Asks permission before exporting final 16:9 and 4:5 MP4 cuts through HyperFrames."
+  ],
+  "requirements": [
+    "Real product screenshots or proof images, brand hex colors, font choice, and logo file",
+    "Node.js with npx to install and run HyperFrames when exporting to MP4 video"
+  ],
+  "examplePrompts": [
+    "Make a 45-second launch video for my SaaS product using these attached screenshots and brand colors.",
+    "Create a 1080x1350 promo reel announcing our new cohort with this exact CTA and logo file.",
+    "Lay out a seven-beat launch video storyboard for my tool and show me two opening style options first.",
+    "Check every beat of my launch video HTML file for phone readability and export a 16:9 MP4."
+  ],
+  "tags": [
+    "launch-video",
+    "saas",
+    "motion-graphics",
+    "html",
+    "promo"
+  ]
+}

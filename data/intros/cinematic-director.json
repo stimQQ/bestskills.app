@@ -1,0 +1,43 @@
+{
+  "tagline": "Turns scripts and rough briefs into shot lists, blocking plans, keyframe specs, and model-ready AI video prompts.",
+  "overview": [
+    "Cinematic Director works like an experienced film director and pre-visualization supervisor for filmmakers, commercial creators, and AI video producers. Whether you start from a full script, prose narrative, a one-line brief, or existing images and video clips, it builds practical pre-production plans and model-ready generation prompts in English or Chinese.",
+    "Instead of stuffing prompts with vague buzzwords like 'cinematic' or '8K', it separates directing from prompt writing across thirteen structured stages—covering subtext, beat sheets, a director's book, actor blocking, shot coverage, sound plans, and edit timelines. It ships genre playbooks, a controlled bilingual prompt vocabulary, adapters for major video and image models like Runway, Veo, Kling, Sora, and Seedance, twenty optional director style lenses, and a coded failure-diagnosis manual.",
+    "Depending on what you ask for, you get a single targeted motion prompt, a complete shot plan, a continuity bible, or a step-by-step repair for a failed clip. It intentionally matches output size to your request and stops short of generating video files directly or copying specific scenes from copyrighted films."
+  ],
+  "capabilities": [
+    "Breaks scripts into dramatic beats, subtext, blocking diagrams, and shot lists with camera coverage.",
+    "Builds reusable visual rules and verbatim character identity strings to maintain continuity across shots.",
+    "Adapts keyframe and motion prompts to specific video tools including Runway, Veo, Kling, and Seedance.",
+    "Applies optional directing lenses inspired by twenty filmmakers such as Hitchcock, Kubrick, and Wong Kar-wai.",
+    "Diagnoses failed AI clips using coded failure modes and recommends the cheapest repair step first.",
+    "Designs five-layer sound plans and edit timelines to bridge generated clips into cohesive sequences."
+  ],
+  "useCases": [
+    "You have a two-page short film scene and need a beat sheet, blocking notes, and a shot-by-shot shooting table before generating keyframes.",
+    "You already generated a keyframe image and want a disciplined image-to-video motion prompt with clear body mechanics and an explicit end state.",
+    "Your AI video clip looks like a static slideshow or changes the character's face mid-shot, and you need a diagnosed prompt fix."
+  ],
+  "howItWorks": [
+    "Identifies which production step you need—from beat breakdown to a single shot prompt or failure repair—and states any assumed defaults.",
+    "Loads only the relevant genre playbook, tool adapter, or director style parameters rather than dumping an oversized template.",
+    "Translates dramatic goals into physical blocking, camera movement, lighting invariants, and model-specific prompt shapes with targeted negatives.",
+    "When troubleshooting failed outputs, maps symptoms to failure codes and walks up a cost ladder from prompt edits to keyframe rebuilds or shot re-planning."
+  ],
+  "requirements": [
+    "An external AI image or video generator (such as Runway, Veo, Kling, Luma, or Seedance) if you plan to render the prompts"
+  ],
+  "examplePrompts": [
+    "Turn this keyframe of a detective waiting in a rain-soaked alley into a focused image-to-video motion prompt.",
+    "Break down this three-minute drama script into a beat sheet, blocking plan, and shot list in the style of Wong Kar-wai.",
+    "My generated clip morphs the main character's coat and rushes too many camera moves—diagnose what failed and rewrite the prompt.",
+    "Build a continuity bible and five-layer sound plan for a four-shot vertical product commercial."
+  ],
+  "tags": [
+    "filmmaking",
+    "ai-video",
+    "storyboard",
+    "directing",
+    "prompts"
+  ]
+}

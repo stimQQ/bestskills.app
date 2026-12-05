@@ -1,0 +1,41 @@
+{
+  "tagline": "Applies jaredrhod's 35 marketing principles and channel playbooks to write conversion-focused copy, emails, ads, and funnels.",
+  "overview": [
+    "Jaredrhod Marketing is a direct-response marketing and copywriting reference pack for founders, solo operators, and marketers who want sales assets that sound like an experienced business builder rather than generic AI filler. It covers headlines, opt-in pages, long-form sales letters, email sequences, paid social ads, lead magnets, content libraries, and marketing analytics.",
+    "Instead of writing cold from vague prompts, the skill enforces a strict reading sequence before producing a single word: the agent always loads Jaredrhod's 35 core principles first (such as selling the feeling, leading with the headline, and earning profit after the first sale), loads funnel fundamentals if strategy is involved, and then reads the specific playbook matching your deliverable.",
+    "Because every deliverable draws on one cohesive operator framework—including a 12-step sales letter structure and a five-stage value ladder from content and lead magnets to tripwires, core offers, and profit maximizers—outputs stay focused on concrete offers, measurable conversion metrics, and persuasive structure. It works purely from local Markdown playbooks with read-only access and requires no external tools."
+  ],
+  "capabilities": [
+    "Anchors every deliverable in 35 core direct-response principles loaded before writing.",
+    "Maps overall strategy to a five-stage funnel: content, lead magnet, tripwire, core offer, and profit maximizer.",
+    "Writes headlines, opt-in pages, and conversion copy using dedicated copywriting rules.",
+    "Structures long-form sales letters and sales pages around a proven 12-step framework.",
+    "Crafts email broadcasts, automated sequences, Facebook paid ads, and lead magnet offers.",
+    "Audits content marketing libraries and identifies which marketing metrics actually matter."
+  ],
+  "useCases": [
+    "You are launching a digital product and need a 12-step long-form sales page plus matching opt-in headline variations.",
+    "You want to design a complete funnel from free lead magnet and low-cost tripwire to your core offer and email follow-up sequence.",
+    "Your Facebook ad copy and landing page feel generic and you want a seasoned direct-response rewrite."
+  ],
+  "howItWorks": [
+    "The agent identifies which marketing deliverable or strategy question you are asking for.",
+    "It first reads the 35 core principles in jareds-takes.md, and adds the-fundamentals.md if your request involves funnel design or strategy.",
+    "It opens only the channel playbook you need—covering copywriting, sales letters, emails, Facebook ads, lead magnets, content, or analytics.",
+    "Using those combined principles and structures, it drafts or critiques your copy, ads, emails, or funnel plan."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Write a 12-step sales page for my cohort course on freelance pricing using jaredrhod's framework.",
+    "Plan a full funnel for my SaaS tool: lead magnet, tripwire offer, core offer, and a five-email welcome sequence.",
+    "Rewrite this Facebook ad and opt-in page headline so it sells the outcome instead of listing features.",
+    "Audit our current marketing analytics and tell me which funnel metrics we should track first."
+  ],
+  "tags": [
+    "marketing",
+    "copywriting",
+    "sales funnel",
+    "email",
+    "ads"
+  ]
+}

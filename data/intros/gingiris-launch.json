@@ -1,0 +1,41 @@
+{
+  "tagline": "Maps out a six-week global product launch and Product Hunt playbook with KOL outreach, UGC scripts, and SEO steps.",
+  "overview": [
+    "Gingiris Launch is a go-to-market and launch planning guide built for AI product founders, indie makers, and growth teams preparing to launch globally—especially on Product Hunt and Reddit. Available in Chinese, English, Japanese, and Korean reference guides, it distills launch practices attributed to teams behind products like Manus, Devin, and AFFiNE.",
+    "Instead of high-level marketing platitudes, it structures your launch into an eight-stage timeline starting six weeks before release: setting your ideal customer profile and budget, upgrading website and demo videos, locking in influencers and UGC creators, preparing Reddit and email sequences, executing launch week, running a 24-hour Product Hunt battle plan, and sustaining post-launch momentum.",
+    "It also includes dedicated reference guides for budget allocation, channel copy templates, and SEO plus AI-search visibility—covering pre-launch IndexNow setup for Bing and AI search indexing, schema basics, and post-launch backlink building. Keep in mind that it provides structured playbooks, timelines, and outreach templates rather than automated posting tools or live analytics integrations."
+  ],
+  "capabilities": [
+    "Lays out a week-by-week launch schedule from six weeks before release through four weeks post-launch.",
+    "Provides Product Hunt launch-day checklists covering timing, timezone coordination, and hunter outreach.",
+    "Supplies outreach templates and coordination steps for influencers, UGC video scripts, and Reddit communities.",
+    "Includes budget allocation guidance focused on high-impact channels rather than broad ad spend.",
+    "Covers launch SEO and AI-search setup including IndexNow indexing, schema basics, and post-launch backlinks.",
+    "Supports planning across Chinese, English, Japanese, and Korean reference guides."
+  ],
+  "useCases": [
+    "You built an AI SaaS tool and have six weeks to prepare a coordinated Product Hunt launch from scratch.",
+    "You want practical outreach templates and script briefs for recruiting tech creators and UGC video makers.",
+    "You are planning a global go-to-market rollout and want your launch blog, Reddit posts, and search indexing aligned beforehand."
+  ],
+  "howItWorks": [
+    "Identifies your product stage, target audience, and timeline from pre-launch preparation through launch day.",
+    "Loads the relevant multilingual reference guide for strategy, Product Hunt tactics, channel templates, budget, or SEO.",
+    "Walks you through milestone deliverables—positioning, video assets, creator outreach, community copy, and launch-day scheduling.",
+    "Maps post-launch follow-up actions to turn initial traffic spikes into ongoing search and AI-citation visibility."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Build a 6-week Product Hunt launch timeline and checklist for our new AI coding assistant.",
+    "Draft KOL outreach messages and a short UGC video brief for creators ahead of launch week.",
+    "Help me plan a Reddit and Hacker News launch sequence without sounding spammy.",
+    "Outline the pre-launch SEO and IndexNow steps we should finish before our Product Hunt day."
+  ],
+  "tags": [
+    "product hunt",
+    "product launch",
+    "go to market",
+    "growth",
+    "marketing"
+  ]
+}

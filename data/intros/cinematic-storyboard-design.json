@@ -1,0 +1,43 @@
+{
+  "tagline": "Turns scripts and reference images into 3x3 production storyboards and shot timelines, with optional final keyframes.",
+  "overview": [
+    "Written in Chinese for directors, video producers, ad creatives, and short-drama teams, this skill translates scripts, rough shot lists, and character or set references into production-ready 3x3 grid storyboards and shot-by-shot timeline tables. It works across narrative films, commercials, music videos, and vertical short dramas in 16:9, 3:4, or 9:16 frame ratios.",
+    "Unlike general image prompts that drift into glossy film stills, it enforces a strict visual boundary during storyboarding: pen or ink line drawings paired with bold grayscale marker blocks to communicate camera placement, body mechanics, sightlines, red motion arrows, and graphic light shapes. Reference photos are tagged strictly for continuity—volume, silhouette, and spatial anchors—never for photorealistic rendering or finished character art.",
+    "Every grid goes through three hard visual quality gates (abstract anatomy, graphic lighting blocks, and anti-photorealism) before a timeline table is released, with automatic blank-canvas redraws if the style fails. After delivering the storyboard, it pauses to ask whether you want separate production keyframes mapped to your chosen character, scene, and art-style assets, and also supports single-panel zoom-ins and A/B directorial treatments."
+  ],
+  "capabilities": [
+    "Splits long scripts into balanced 3x3 storyboard beats after confirming aspect ratio and scene scope.",
+    "Draws pen-and-marker production storyboards focused on framing, body posture, red motion arrows, and graphic light blocks.",
+    "Tags uploaded references by role—content, continuity, camera, or style—to block photorealistic style leakage.",
+    "Creates genuinely distinct A/B directorial treatments across camera stance, lensing, pacing, and transition logic.",
+    "Enforces three visual quality checks on generated images before outputting the shot-by-shot timeline table.",
+    "Enlarges individual panels or produces separate final keyframes from your approved art-style and character assets on request."
+  ],
+  "useCases": [
+    "You have a commercial or short-drama script and want a clear 3x3 camera storyboard before a shoot or AI video run.",
+    "You want to test two different directorial approaches—such as handheld subjective framing versus static wide geometry—on the same scene.",
+    "You need to zoom in on a complex action beat for blocking clarity, then later generate finished keyframes using your own character designs."
+  ],
+  "howItWorks": [
+    "Reads your script and references, confirms missing essentials like aspect ratio (16:9, 3:4, or 9:16) and scene range, and tags each attachment's role.",
+    "Breaks the sequence into up to nine dramatic beats, designs camera angles, blocking arrows, and light shapes, and proposes A/B options if requested.",
+    "Generates the 3x3 storyboard grid and inspects the actual image against three strict visual gates, repairing panels or redrawing from scratch on failure.",
+    "Delivers the shot timeline table, pauses to ask if you want production keyframes, and only renders finished keyframes after you confirm shots and asset mappings."
+  ],
+  "requirements": [
+    "An AI agent or image-generation capability able to generate and visually inspect 3x3 storyboard grids and keyframe images"
+  ],
+  "examplePrompts": [
+    "Turn this two-minute commercial script into a 16:9 3x3 production storyboard with a shot-by-shot timeline table.",
+    "Design A and B directorial storyboard options for this hallway chase scene using my character photo only for silhouette continuity.",
+    "Zoom in on panel 4 to clarify the handoff blocking while keeping the ink-and-marker storyboard style.",
+    "Now that the 3x3 storyboard is approved, generate final keyframes for shots 2 and 5 using these character and scene assets."
+  ],
+  "tags": [
+    "storyboard",
+    "filmmaking",
+    "video-production",
+    "keyframes",
+    "chinese"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "tagline": "Turns a prompt or still image into a looping 3D animated icon with true transparency as an animated WebP file.",
+  "overview": [
+    "3dicon helps mobile developers, product designers, and front-end builders create lightweight looping 3D icons with clean transparent edges. You describe an object or supply a flat icon, and the pipeline produces a finished animated WebP file that renders natively in Expo Image, Chrome, and Safari without Lottie conversions or extra app libraries.",
+    "Because video generation costs money and takes several minutes, the skill enforces two mandatory approval stops before rendering. First, it generates a single still image over a mid-grey background and waits for your sign-off. Next, it proposes one physical motion plan—choosing among continuous native motion, one-off events, hinged parts, or surface shimmer—and waits for your confirmation before animating with identical opening and closing frames.",
+    "To avoid green-screen color spill on glossy edges, it mathematically unpremultiplies the known mid-grey backing during background removal, checks that the object actually moves via a motion verifier, and encodes at 24 frames per second. Keep in mind that contact shadows on the floor are removed during matting and animated WebP files cannot respect reduced-motion settings on their own."
+  ],
+  "capabilities": [
+    "Generates one approval-ready 3D still image from a text prompt before spending video credits.",
+    "Translates plain motion requests into physical strategies: native, event, part, or surface with energy levels.",
+    "Animates closed loops by locking the first and last video frames to the approved still.",
+    "Removes backgrounds with exact mid-grey unpremultiplied matting to keep soft, spill-free edges.",
+    "Verifies real pixel motion inside the icon before encoding so static renders are caught early.",
+    "Encodes 24fps animated WebP assets with size and frame-rate sweep options for app and web UIs."
+  ],
+  "useCases": [
+    "You are building a mobile app with Expo Image and want a looping 3D trophy or flame icon with true alpha transparency.",
+    "You have a flat brand icon and want subtle physical motion—such as a stopwatch hand sweeping—without a generic spin.",
+    "You tried turning AI video clips into transparent stickers before and ran into green-screen halos or broken loops."
+  ],
+  "howItWorks": [
+    "Generates one still image on a mid-grey background using GPT Image or Nano Banana via OpenRouter and asks you to approve it.",
+    "Proposes a single physical motion sentence, strategy, energy level, and optional particle emission for your confirmation.",
+    "Renders the loop through Seedance 2.0 (or another supported model) with the same still set as both first and last frame.",
+    "Runs background matting, verifies internal motion thresholds, and encodes the final transparent animated WebP file."
+  ],
+  "requirements": [
+    "Python with Pillow, NumPy, rembg, and ONNX Runtime installed from the skill's requirements file.",
+    "ffmpeg available on your system PATH for video processing and animated WebP encoding.",
+    "An OpenRouter API key in your .env file to run still image and Seedance video generation (or Replicate credentials for fallback)."
+  ],
+  "examplePrompts": [
+    "Make an animated 3D flame icon with soft matte styling and real transparency.",
+    "Animate a 3D sage-green stopwatch whose hand sweeps clockwise while the body rocks gently.",
+    "Turn this flat chest icon into a looping 3D WebP where the lid pops open and sparkles settle back inside.",
+    "Create a pulsing 3D heart icon at 288px ready to drop into an Expo mobile app."
+  ],
+  "tags": [
+    "3d icons",
+    "animated webp",
+    "transparency",
+    "ui assets",
+    "video generation"
+  ]
+}

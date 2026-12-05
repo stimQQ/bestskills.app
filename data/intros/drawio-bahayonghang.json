@@ -1,0 +1,44 @@
+{
+  "tagline": "Builds, edits, replicates, and validates draw.io diagrams offline from YAML specs, codebases, configs, Mermaid, or CSV files.",
+  "overview": [
+    "Drawio is an offline, YAML-first diagramming system for engineers, architects, and designers who build technical visuals in draw.io. It handles software and cloud architectures, AI agent flows, network topologies, UML and entity-relationship charts, flowcharts, org charts, and math-formula diagrams, while intentionally leaving academic paper or journal figures to a separate academic overlay.",
+    "Rather than generating fragile raw XML by hand, the agent normalizes text requests, Mermaid charts, CSV data, Terraform or Kubernetes configs, local code imports, or existing .drawio files into a structured YAML specification. Built-in validators check schema integrity, node overlaps, orthogonal edge routing, and label clarity, and a bundled stencil catalog prevents invented cloud or network icon names.",
+    "By default it delivers a clean .drawio file plus a 300-dpi PNG exported through draw.io Desktop, falling back to a standalone SVG (a vector image format) when Desktop is unavailable, while storing intermediate sidecar specs in a temporary working directory. An optional browser refinement backend can be used on request, while all canonical diagram files stay offline."
+  ],
+  "capabilities": [
+    "Generates architecture, network topology, UML, flowchart, org chart, and formula diagrams from a canonical YAML spec.",
+    "Converts Mermaid, CSV, Terraform, Kubernetes, Compose, SQL DDL, OpenAPI, CI configs, and local source code into diagrams.",
+    "Replicates uploaded screenshots or reference diagrams while preserving source palettes and explicit text placement.",
+    "Imports existing .drawio files into editable YAML sidecars and supports multi-page diagram bundles.",
+    "Validates layout overlaps, edge crossings, orthogonal routing, and bundled cloud or Cisco icon names before export.",
+    "Exports .drawio files alongside 300-dpi PNG, PDF, JPG, embedded draw.io SVG, or fallback standalone SVG files."
+  ],
+  "useCases": [
+    "You have a Terraform and Kubernetes project and want an accurate architecture diagram exported as .drawio and high-res PNG.",
+    "You uploaded a screenshot of an old system diagram and want a clean, editable draw.io version matching its colors and layout.",
+    "You need a colorblind-safe cloud topology diagram with verified AWS or Kubernetes icons and clean orthogonal connectors."
+  ],
+  "howItWorks": [
+    "The agent classifies your diagram request—such as create, edit, config-import, code-import, network-topology, or replicate—and loads the matching design references.",
+    "It translates your prompt, codebase, config files, or imported diagram into a structured YAML specification with semantic shapes, themes, and bound connectors.",
+    "It runs the local Node.js CLI to validate structure, search bundled icon catalogs, detect crossings or overlaps, and build the .drawio file.",
+    "It exports a 300-dpi PNG via draw.io Desktop (or a standalone SVG fallback), visually inspects the rendered output, and fixes any layout issues."
+  ],
+  "requirements": [
+    "Node.js 20 or higher for the YAML validation, import, and rendering CLI",
+    "draw.io Desktop app (optional, required for 300-dpi PNG, PDF, JPG, and embedded .drawio.svg exports; standalone SVG works without it)"
+  ],
+  "examplePrompts": [
+    "Create an AWS microservice architecture diagram from our docker-compose.yml and export a 300-dpi PNG.",
+    "Import legacy-flow.drawio, convert it to an editable YAML bundle, and switch it to a colorblind-safe palette.",
+    "Replicate this uploaded system screenshot as a clean, editable draw.io diagram with crisp orthogonal arrows.",
+    "Generate a Kubernetes network topology diagram with verified provider stencils and check for edge crossings."
+  ],
+  "tags": [
+    "drawio",
+    "diagrams",
+    "architecture",
+    "yaml",
+    "uml"
+  ]
+}

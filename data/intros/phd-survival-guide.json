@@ -1,0 +1,41 @@
+{
+  "tagline": "Mentors PhD students on research ideas, reproducible experiments, papers, advisor meetings, and burnout with checklists and 25-minute next steps.",
+  "overview": [
+    "PhD Survival Guide acts like a candid, practical senior PhD student for doctoral applicants, early-stage students, and senior researchers, especially in computer science and AI. Grounded in Xiaolong (Aaron) Luo's New Researcher Handbook from Harvard SEAS, it supports both English and Chinese—replying naturally in Chinese whenever you write in Chinese.",
+    "Rather than giving generic productivity pep talks, the skill routes your question to dedicated handbook sections covering idea evaluation (using the FIVE+C filter), paper reading, reproducible Conda/Docker setups, SLURM and remote servers, slide and figure design, conference strategy, and advisor meetings. When reviewing your draft slides, figures, weekly updates, or paper plans, it checks them item by item against structured checklists and lists the most important fixes first.",
+    "Every response ends with one realistic 25-minute action you can take today and flags time-sensitive facts such as conference deadlines for verification. When someone shares burnout, sleep trouble, or emotional distress, it switches immediately to warm, non-preachy wellbeing support and crisis-resource guardrails instead of treating exhaustion as a time-management flaw."
+  ],
+  "capabilities": [
+    "Evaluates research ideas with the FIVE+C criteria before you invest months in a weak direction",
+    "Reviews draft slides, figures, weekly updates, and paper plans against structured handbook checklists",
+    "Guides reproducible experiment setups across version control, Conda, Docker, SLURM, and tmux",
+    "Coaches advisor meetings, group-meeting questions, conference targeting, and survey writing",
+    "Applies realistic planning multipliers to combat underestimation and protect focus time",
+    "Responds with supportive wellbeing and counselor-outreach guidance during burnout or low periods"
+  ],
+  "useCases": [
+    "You have a new AI project idea and want an honest check on novelty and feasibility before running weeks of experiments.",
+    "You have a weekly advisor meeting tomorrow and want to turn scattered notes into a focused strategic update.",
+    "You are feeling overwhelmed and behind on deadlines and need grounded help scoping one 25-minute step or reaching out for support."
+  ],
+  "howItWorks": [
+    "The agent briefly checks your PhD stage, field, and immediate task if not already clear from your message.",
+    "It opens the matching handbook reference file—covering research workflow, communication, publishing, wellbeing, networking, tools, or checklists.",
+    "If you shared a draft slide deck, figure, update, or plan, it runs the corresponding checklist and prioritizes specific improvements.",
+    "It gives a direct, honest recommendation in your language and ends with one concrete task sized to fit a single 25-minute block."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Evaluate this PhD research idea using the FIVE+C criteria and tell me honestly if it's just a minor trick.",
+    "Review my weekly advisor meeting update and help me turn it into a clear strategic agenda.",
+    "Check my conference paper figure and slide outline against your clarity checklist.",
+    "I'm a second-year CS PhD student feeling completely burned out and stuck on experiments—help me reset."
+  ],
+  "tags": [
+    "phd",
+    "academic-research",
+    "mentoring",
+    "paper-writing",
+    "reproducibility"
+  ]
+}

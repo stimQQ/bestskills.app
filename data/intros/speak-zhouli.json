@@ -1,0 +1,39 @@
+{
+  "tagline": "Rewrites modern Chinese into deadpan classical-textbook vernacular or translates Zhouli-style text back into plain speech.",
+  "overview": [
+    "Speak Zhouli is a Chinese creative writing and translation skill built for social commenters, content creators, and everyday users who want the viral 'Zhouli' style—polite, solemnly reasoned modern vernacular that reads like a middle-school textbook translation of ancient classics—or who want to decode those posts back into straightforward modern Chinese.",
+    "In 'wenli' mode, it transforms everyday complaints, hot takes, or banter into structured analogies across four tones (gentle persuasion, scholarly debate, tongue-in-cheek excuse-making, or solemn lament) and three lengths from 70-character top comments to 450-character essays. It preserves who is speaking to whom, softens profanity into dignified rebukes without turning complaints into self-blame, and avoids fake classical citations or dense archaic characters.",
+    "In 'shili' mode, it reverses the effect cleanly—explaining what a Zhouli-style passage actually means in plain, direct speech without adding filler lead-ins, inventing new facts, or continuing the parody. The skill works entirely in Chinese and enforces clear safety boundaries against glorifying harm, hate speech, personal attacks, or unauthorized hacking requests."
+  ],
+  "capabilities": [
+    "Converts modern Chinese remarks into readable, textbook-translation-style vernacular rather than unreadable classical Chinese.",
+    "Adapts output across four distinct tones and three length tiers suited for short comments, standard posts, or long arguments.",
+    "Preserves first-person pronouns and target relationships so user complaints stay directly usable as replies.",
+    "Reframes angry outbursts or profanity into composed, ceremonial rebukes without lecturing the speaker or repeating slurs.",
+    "Translates existing Zhouli-style passages directly back into plain, literal Chinese or sharp subtext summaries."
+  ],
+  "useCases": [
+    "You want a witty, dignified comment in textbook-translation style to reply to a friend about splitting a meal or Crazy Thursday fried chicken.",
+    "Your boss told you young people should endure more hardship, and you want a polite yet firm Zhouli-style response you can send.",
+    "You saw a long, solemn Zhouli-style post in a comment section and want a quick plain-Chinese translation of what they actually mean."
+  ],
+  "howItWorks": [
+    "Detects whether you are asking to rewrite modern Chinese into Zhouli style (wenli) or translate Zhouli text back into plain speech (shili).",
+    "Locks the speaker's perspective, target audience, and emotional stance while selecting an appropriate tone and character-count tier.",
+    "For rewrites, opens with a relatable everyday or historical analogy, maps modern roles into ceremonial duties, and lands on a crisp closing turn without fake quotes; for translations, states the literal intent right from the first sentence."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Rewrite 'My boss keeps saying young people should suffer more, how do I push back politely?' in gentle Zhouli style.",
+    "Turn 'Who is treating me to Crazy Thursday fried chicken today?' into a short 100-character Zhouli-style comment.",
+    "Translate this long Zhouli-style reply back into plain modern Chinese so I know what they are actually asking for.",
+    "Write a scholarly-debate Zhouli comeback for someone who borrowed money and now acts like I am being rude for asking."
+  ],
+  "tags": [
+    "chinese",
+    "style transfer",
+    "rewriting",
+    "humor",
+    "translation"
+  ]
+}

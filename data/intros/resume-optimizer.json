@@ -1,0 +1,42 @@
+{
+  "tagline": "Tailors your real experience to a job description so modern Applicant Tracking Systems score it accurately.",
+  "overview": [
+    "Resume Optimizer is designed for job seekers who want to adapt their real background to a specific job description without getting filtered out by automated screening software. While the instructions are written primarily in Chinese, the skill handles both English and Chinese resumes and outputs clean, human-readable text ready for standard Word (.DOCX) layouts.",
+    "Instead of using risky tricks like hidden white text or keyword stuffing that modern NLP-based Applicant Tracking Systems penalize, it focuses on clean structure and natural semantic alignment. It extracts required hard skills, tools, and responsibility phrases from the target job posting, maps your transferable skills, and rewrites bullet points using an Action + Tool/Scope + Result formula with quantified outcomes.",
+    "You provide the target job description and your actual work history, and the agent returns an optimized summary, grouped skills list (showing both acronyms and full names), formatted work experience, education, and relevant certifications. You will still need to paste the text into a single-column document and verify every metric matches your true record."
+  ],
+  "capabilities": [
+    "Extracts core hard skills, tools, and responsibility phrases directly from a target job description.",
+    "Maps your existing background against role requirements to highlight transferable skills and gaps.",
+    "Rewrites work history bullets into Action + Tool/Scope + Result statements with quantified impact.",
+    "Groups technical, methodology, and soft skills using both abbreviations and full terms.",
+    "Formats output for single-column parsing with standard headings, consistent dates, and DOCX readiness.",
+    "Avoids penalized tactics such as hidden text, keyword stuffing, or copying full job postings."
+  ],
+  "useCases": [
+    "You have three years of SQL and Python analytics experience and want to tailor your resume for a Data Analyst posting mentioning Tableau and Scrum.",
+    "You are switching industries and need help reframing your existing project work using the target role's exact terminology.",
+    "Your current resume uses multi-column tables that automated job portals scramble, and you want clean single-column copy.",
+    "You want to turn rough notes about past achievements into concise, quantified bullet points without inventing fake credentials."
+  ],
+  "howItWorks": [
+    "You paste the target job description alongside a plain-text summary of your real skills, roles, and achievements.",
+    "The agent analyzes the posting for must-have tools, methods, and keywords, then compares them against your experience.",
+    "It rewrites your summary, grouped skills section, and work bullets using quantified Action + Tool/Scope + Result phrasing.",
+    "It delivers clean, single-column resume sections with consistent MM/YYYY dates and standard headings ready to save as a DOCX file."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Optimize my work history for this Data Analyst job description while keeping every claim strictly true to my background.",
+    "Compare my resume notes against this Product Manager posting, point out missing keywords, and rewrite my bullet points.",
+    "Turn these rough project notes into an ATS-friendly single-column resume summary, skills block, and experience section.",
+    "Help me include both full names and acronyms from this engineering job description without sounding repetitive."
+  ],
+  "tags": [
+    "resume",
+    "ats",
+    "job-search",
+    "career",
+    "editing"
+  ]
+}

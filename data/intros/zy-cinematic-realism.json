@@ -1,0 +1,36 @@
+{
+  "tagline": "Turns story ideas, scripts, and visual references into structured scene plans, camera setups, and model-native image prompts.",
+  "overview": [
+    "ZY Cinematic Realism (also titled Dream Director, or ZaoMengShi in Chinese) is a visual-direction and prompt-engineering toolkit for filmmakers, illustrators, and AI image creators. Documented in both Chinese and English, it translates casual visual ideas, screenplay excerpts, or reference moodboards into concrete scene plans and tailored prompts for GPT Image 2.5, Midjourney, Seedream, and Nano Banana.",
+    "Rather than stuffing prompts with empty buzzwords like '8K' or 'masterpiece', the skill separates scene reality from visual style and model syntax. It builds a locked Scene Master first—covering character action, physical blocking, spatial layers, and motivated lighting—then optionally applies Capture Design camera and lens choices, Dream Decode style analysis from reference images, or Continuity Bibles for multi-shot sequences.",
+    "You get copy-ready prompts, camera and lighting breakdowns, reference-style capsules, or targeted repair instructions when a generated image drifts off-model. Because it creates plans and text prompts rather than calling image APIs itself, you still run the final prompt inside your chosen image generator, and camera cards serve as creative guidance rather than exact hardware simulation."
+  ],
+  "capabilities": [
+    "Builds grounded scene prompts focused on physical action, spatial depth, and motivated light instead of generic quality buzzwords.",
+    "Translates everyday photography goals or exact camera and lens choices into coherent Capture Design settings and optional JSON briefs.",
+    "Compiles or transcodes a single locked scene into native prompts for GPT Image 2.5, Midjourney, Seedream, and Nano Banana.",
+    "Analyzes reference images via Dream Decode to extract transferable visual grammar while preserving non-photographic media like illustration.",
+    "Develops screenplay passages or oral stories into art concepts, keyframe plans, continuity Bibles, and shot asset packs.",
+    "Diagnoses flawed image generations and writes surgical repair instructions that keep approved details unchanged."
+  ],
+  "useCases": [
+    "You have a short story or screenplay scene and want director-ready visual concepts and keyframe prompts.",
+    "You want to describe a shot in plain language—such as keeping the background recognizable—and get proper lens and framing guidance.",
+    "You have two reference images and want to apply the lighting and palette of the first to the subject of the second.",
+    "An AI-generated image broke character consistency or drifted from your style, and you need a targeted repair prompt."
+  ],
+  "howItWorks": [
+    "Identifies the right workflow mode from your request, such as Create, Capture Design, Story Visual Development, Dream Decode, or Repair.",
+    "Locks fixed scene facts first—characters, setting, action, viewpoint, and lighting—separating them from user-locked choices and flexible defaults.",
+    "Optionally looks up sourced camera, lens, or cinema-shot references, or extracts style rules from your reference images without copying unrelated subjects.",
+    "Compiles the scene through the chosen model adapter (asking once which generator you use if needed) and removes generic AI clichés."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Turn this rainy convenience-store scene into a Midjourney prompt with natural lighting and clear composition.",
+    "Analyze the visual style of this reference illustration and extract reusable rules without copying its characters.",
+    "Look up how an ARRI Signature Prime 35mm behaves and apply it to a forest portrait prompt for Seedream 5.5.",
+    "My generated shot drifted from the reference style; write a repair prompt that fixes only the lighting and framing."
+  ],
+  "tags": ["image prompts", "cinematography", "storyboarding", "midjourney", "chinese"]
+}

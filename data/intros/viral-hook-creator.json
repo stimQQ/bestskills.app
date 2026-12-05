@@ -1,0 +1,41 @@
+{
+  "tagline": "Writes attention-grabbing opening lines for social posts and videos using 18 psychological patterns and categorized trigger words.",
+  "overview": [
+    "Aimed at founders, creators, and social media writers competing for attention in busy feeds, this skill generates three to five distinct opening hooks for posts, threads, or short-form videos. Instead of guessing at catchy phrasing, it tailors each opener to the strict length and style norms of X, LinkedIn, Instagram, or TikTok.",
+    "Before writing a single word, the agent reads two local reference guides: a library of 18 hook patterns with a goal-and-platform selection matrix, and a list of trigger words grouped into Insider, Helper, Thinker, and Amplifier categories. It also checks your workspace for an optional business context file to weave in your real metrics and audience pain points. Each hook option must use a different pattern, integrate one or two trigger words naturally, stick to active voice and specific numbers, and respect platform limits like 120 characters on X or 20 to 30 characters for TikTok on-screen text.",
+    "You get clean, labeled hook options organized by pattern name so you can pick an angle or test variants side by side. The skill focuses strictly on the opening hook—it does not write the rest of your thread or video script—and defaults to three curiosity-driven X openers if you skip platform details."
+  ],
+  "capabilities": [
+    "Draws from 18 documented psychological hook templates matched to your platform and engagement goal.",
+    "Weaves in categorized Insider, Helper, Thinker, and Amplifier trigger words without sounding forced.",
+    "Enforces strict platform lengths, including 120 characters on X and 1-2 line video openers.",
+    "Applies pattern-specific rules like odd numbers for lists, credible metrics for authority, and unexpected outcomes for stories.",
+    "Pulls optional company voice and proof points from a local business context file in your project.",
+    "Verifies every option uses a distinct pattern, active voice, and specific numbers before presenting results."
+  ],
+  "useCases": [
+    "You have a finished LinkedIn post about a customer case study, but your opening line feels flat and needs sharper curiosity within the first 50 characters.",
+    "You are scripting a 45-second TikTok or Reel and want three short on-screen text hooks that stop people from scrolling past.",
+    "You want to launch an X thread sharing lessons from growing a team and need contrarian, data-led, and story-based openers to choose from.",
+    "You have startup metrics in your workspace context file and want hooks tailored to your niche audience instead of generic templates."
+  ],
+  "howItWorks": [
+    "The agent first loads its bundled hook-pattern matrix and trigger-word reference files, then checks for an optional business context file in your project.",
+    "It extracts your topic, target platform, content goal, audience profile, and any available numbers or social proof.",
+    "It picks distinct patterns suited to your goal and drafts three to five hooks, weaving in one or two matching trigger words per hook.",
+    "It checks character limits, active voice, and pattern variety, then outputs each hook labeled with its pattern name."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Write 5 viral hooks for an X thread about mistakes we made hiring our first ten engineers.",
+    "Give me 3 LinkedIn opening lines for a post sharing how we cut cloud costs by 42 percent.",
+    "Create short TikTok on-screen hooks for a 30-second video explaining why most cold emails get ignored.",
+    "Generate Instagram reel hooks for a personal finance post targeting freelancers, using curiosity and contrarian angles."
+  ],
+  "tags": [
+    "social-media",
+    "hooks",
+    "copywriting",
+    "content"
+  ]
+}

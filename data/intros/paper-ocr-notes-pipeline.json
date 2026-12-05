@@ -1,0 +1,44 @@
+{
+  "tagline": "Turns a paper PDF or URL into a self-contained, source-grounded Markdown study package with verified equations, evidence, and limitations.",
+  "overview": [
+    "Paper Ocr Notes Pipeline helps students, researchers, and engineers build durable, teachable study packages from academic papers when they want saved files rather than a quick chat summary. Given a PDF or paper link, it organizes everything into a dedicated folder centered on a detailed Markdown notes document, preserving exact paper metadata, equations, tables, and page or section pointers.",
+    "Rather than running optical character recognition (OCR) blindly on every page, the workflow inspects what kind of source you have. It prefers official HTML or clean embedded PDF text, visually checks tricky formulas, tables, and reading order when accuracy matters, and reserves OCR strictly for scanned or corrupted regions. If a title, author, or version mismatch turns up, it rechecks the source instead of guessing from a wrong paper.",
+    "The default notes follow a nine-part teaching structure covering a short summary, beginner's guide, contributions, technical deep dive, critical analysis, learning path, key equations, and references. It separates paper facts from your own interpretations or follow-up ideas, refuses to invent experiment tables for theory-only papers, and leaves unresolved scan defects plainly disclosed."
+  ],
+  "capabilities": [
+    "Verifies paper title, authors, identifier, and version before writing notes to prevent mismatched summaries.",
+    "Chooses native PDF text or official HTML first, falling back to targeted OCR only for scanned or broken pages.",
+    "Saves a self-contained folder with the source reference, primary notes file, and optional provenance or page-repair logs.",
+    "Writes nine-part teaching notes including beginner prerequisites, deep-dive methods, key equations, and critical analysis.",
+    "Keeps a claim-to-source mapping with page, section, and table pointers for every major technical claim.",
+    "Labels personal interpretations and proposed follow-up experiments separately from results the authors actually ran."
+  ],
+  "useCases": [
+    "You want a complete study folder for a foundational machine learning paper with beginner prerequisites and explained equations.",
+    "You have a scanned older PDF with messy math formulas and want clean Markdown notes that honestly flag unreadable spans.",
+    "You are building a reading archive in your workspace and want standardized notes with exact page and table citations.",
+    "You need a critical breakdown of a paper's assumptions, failure modes, and experimental setup for a reading group."
+  ],
+  "howItWorks": [
+    "The agent confirms the paper's identity and picks the destination folder, defaulting to a slugged directory under papers-articles.",
+    "It extracts text from official HTML or the intact PDF text layer, visually checking complex equations, tables, and figures.",
+    "If scanned or broken pages appear, it applies targeted OCR repair only to disputed regions while keeping page boundaries intact.",
+    "It drafts the teaching notes from verified facts first, checks numbers, symbols, and limitations, and discloses any remaining source gaps."
+  ],
+  "requirements": [
+    "Local PDF reading, rendering, or OCR tools in your agent environment when processing scanned PDFs or inspecting formulas visually."
+  ],
+  "examplePrompts": [
+    "Create a durable paper-notes package from this arXiv PDF and save it under ./papers-articles/.",
+    "Ingest this scanned paper PDF, repair only the garbled equation pages, and write full teaching notes with a beginner's guide.",
+    "Build a source-grounded notes folder for this paper URL with page pointers for every benchmark claim and an assumptions critique.",
+    "Turn this theory paper into structured study notes with key equations explained, without forcing an experiments section."
+  ],
+  "tags": [
+    "paper notes",
+    "academic reading",
+    "pdf",
+    "ocr",
+    "study guide"
+  ]
+}

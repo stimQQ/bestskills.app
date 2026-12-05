@@ -1,0 +1,46 @@
+{
+  "tagline": "Plans, scripts, and builds slide-by-slide HTML web presentations from notes, long documents, or Markdown drafts.",
+  "overview": [
+    "PPT As Code helps creators, educators, and office workers turn rough notes, articles, or Markdown drafts into stage-ready HTML slide decks instead of sprawling web pages. It supports three tracks—quick for fast prototypes, basic for structured planning, and advanced for visual reference matching and optional motion—and can also prepare a handoff for PowerPoint export.",
+    "Instead of jumping straight into messy HTML code, basic and advanced modes enforce step-by-step confirmation gates: brief and theme breakdown first, then style lock, slide-by-slide script, chart and diagram planning, page-level image keyword search, and a pre-HTML quality check. Every slide keeps large, readable type and splits crowded ideas across slides rather than shrinking text.",
+    "When starting from PDFs, Word files, EPUBs, or web articles including WeChat posts, it normalizes sources and maps scenes before scripting, or falls back to manual summarization when converters or web search are unavailable. By default it keeps drafts in chat until you ask to save files, and treats PowerPoint export as an optional static post-process."
+  ],
+  "capabilities": [
+    "Routes decks through quick, basic, or advanced workflows with strict confirmation checkpoints.",
+    "Turns long PDFs, documents, web pages, or Slidev-style drafts into slide scene maps.",
+    "Recommends three to four visual directions with custom navigation and progress styles.",
+    "Plans charts, diagrams, and KPI cards before writing HTML so visuals match the deck theme.",
+    "Extracts page-level image keywords and surfaces manual download links if downloads fail.",
+    "Runs a pre-HTML quality audit and prepares manifests for PowerPoint export or canvas editing."
+  ],
+  "useCases": [
+    "You have a long report or WeChat article and need a clean 12-slide HTML presentation for Monday's meeting.",
+    "You want to approve the slide outline, script, and visual direction step by step before any code is written.",
+    "You sketched a presentation in a Markdown draft file and want it turned into a styled web deck with charts.",
+    "You need a self-contained HTML slide deck for live presenting plus a structured manifest for PowerPoint export."
+  ],
+  "howItWorks": [
+    "Reads your notes, document, web source, or Markdown draft, normalizes long material into scenes, and selects quick, basic, or advanced mode.",
+    "Presents three to four design directions and a slide-by-slide theme breakdown for confirmation before drafting copy.",
+    "Locks the style system and slide script, then plans per-slide charts, diagrams, and thesis-based image searches.",
+    "Runs a quality check for coherence and text density, delivers static HTML slides, and optionally adds subtle motion or prepares PowerPoint export."
+  ],
+  "requirements": [
+    "A modern web browser to open and present the generated HTML slides",
+    "Optional document or web converter scripts if importing PDF, Word, EPUB, LaTeX, or WeChat pages directly",
+    "A compatible PowerPoint export add-on if you request PPTX output after the HTML deck is finished"
+  ],
+  "examplePrompts": [
+    "Turn this product strategy doc into a 10-slide HTML presentation using basic mode.",
+    "Build a quick prototype slide deck from these bullet points and suggest three visual styles.",
+    "Convert my deck.md draft into an HTML presentation with charts and export a PowerPoint version too.",
+    "Update the headline copy on slide 4 and adjust the chart colors across the deck."
+  ],
+  "tags": [
+    "slides",
+    "presentations",
+    "html",
+    "pptx",
+    "charts"
+  ]
+}

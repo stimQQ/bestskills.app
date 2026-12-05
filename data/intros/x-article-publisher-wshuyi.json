@@ -1,0 +1,44 @@
+{
+  "tagline": "Formats Markdown files into rich text and uploads them with images and dividers as drafts in the X Articles editor.",
+  "overview": [
+    "A browser-automation workflow for writers, bloggers, and creators who compose long-form posts in Markdown and want to publish them on X (formerly Twitter) Articles without manual reformatting. It takes a local Markdown document, turns its first heading and opening image into the article title and cover banner, and builds a ready-to-review draft directly inside the X Articles web editor.",
+    "Because X's rich-text editor strips certain Markdown features and shifts cursor positions when images are added, the skill combines local Python preprocessing scripts with Playwright browser automation. It converts Markdown tables and optional Mermaid diagrams into PNG images, copies clean HTML and compressed images through your system clipboard, and inserts body images and section dividers from bottom to top using block indices so earlier placements never drift.",
+    "The workflow finishes by opening the preview view and saving your post as a draft so you can inspect it and click publish yourself—it never posts publicly on its own. Documentation mixes English and Chinese instructions, and it relies on Playwright browser control, macOS or Windows clipboard utilities, and an active X Premium Plus account."
+  ],
+  "capabilities": [
+    "Extracts the main title, cover image, content images, and divider positions from local Markdown files.",
+    "Converts Markdown tables and Mermaid diagrams into PNG images ready for upload.",
+    "Copies formatted HTML and compressed images to the system clipboard for rich-text pasting into X.",
+    "Inserts body images and native dividers in reverse order so block positions stay accurate.",
+    "Opens the preview and saves the finished article as a draft without auto-publishing."
+  ],
+  "useCases": [
+    "You wrote an illustrated technical blog post in Markdown and want to cross-post it to X Articles without re-uploading every image by hand.",
+    "Your Markdown draft contains comparison tables and Mermaid flowcharts that X's native editor cannot render directly.",
+    "You maintain a local writing folder with relative image paths and want a repeatable way to stage formatted drafts in your X account."
+  ],
+  "howItWorks": [
+    "The agent optionally converts any Markdown tables or Mermaid code blocks into PNG images using a Python script or Mermaid CLI.",
+    "It runs a Markdown parser script to extract the title, cover photo, rich-text HTML, and exact block positions for body images and dividers.",
+    "Using Playwright MCP, it opens the X Articles composer, starts a new draft, uploads the cover image, and types the article title.",
+    "It copies the generated HTML to your clipboard with a Python script and pastes the formatted text into the editor.",
+    "Moving from the bottom of the article upward, it pastes each compressed image, inserts native menu dividers, checks the preview, and saves the draft."
+  ],
+  "requirements": [
+    "An X account with an X Premium Plus subscription signed in through your browser",
+    "Playwright MCP server connected for browser automation",
+    "Python 3.9 or later with Pillow and platform clipboard packages (pyobjc-framework-Cocoa on macOS, or pywin32 and clip-util on Windows)",
+    "Optional Mermaid CLI (@mermaid-js/mermaid-cli) installed globally if converting Mermaid diagrams to PNG"
+  ],
+  "examplePrompts": [
+    "Publish my article at ./posts/ai-agents.md as a draft in X Articles.",
+    "Convert the tables in this Markdown post to images and stage it in the X Articles editor.",
+    "Help me format and upload this Markdown blog post to my X Premium articles drafts."
+  ],
+  "tags": [
+    "x-articles",
+    "markdown",
+    "publishing",
+    "playwright"
+  ]
+}

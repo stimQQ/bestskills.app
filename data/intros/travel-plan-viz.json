@@ -1,0 +1,45 @@
+{
+  "tagline": "Turns travel ideas or existing itineraries into a mobile-friendly, single-file HTML guide with an interactive map, timeline, and booking alerts.",
+  "overview": [
+    "Travel Plan Viz (Migo) is built for travelers who want a clean, phone-ready itinerary they can open anywhere instead of juggling scattered notes and map pins. Written primarily in Chinese, it works in two modes: give it just a destination and number of days to research and build a trip from scratch, or drop in an existing plan to visualize it.",
+    "Rather than generating a one-off webpage from a prompt, the skill pairs visual design with reusable JavaScript engines. It fills in opening hours, reference ticket prices, seasonal weather and typhoon advice, candidate flights, neighborhood hotel tiers, point-to-point transit, and daily must-order dishes. It embeds a Leaflet map, a countdown booking checklist, and the raw trip JSON right inside the HTML so you can later ask to move items between days without losing data.",
+    "If you also have official Chinese travel tools installed—such as Fliggy, Amap, Tencent Maps, or Didi—it pulls live data from them and converts GCJ-02 coordinates to WGS-84 so pins stay accurate. It does not look up live ticket prices or book reservations on its own, and map tiles require an internet connection while the text itinerary works offline."
+  ],
+  "capabilities": [
+    "Plans multi-day itineraries from scratch or parses existing notes and previously generated trip HTML files.",
+    "Reviews user-supplied plans to suggest up to three or four practical gap fixes like buffer time or advance bookings.",
+    "Builds a single-file responsive HTML page with an interactive Leaflet map and one-tap Apple, Google, or Amap navigation.",
+    "Calculates pre-trip booking deadlines and displays a top-of-page to-do checklist plus timeline reminder badges.",
+    "Embeds structured trip JSON inside the HTML so future edits update cleanly, and validates coordinates with Node.js."
+  ],
+  "useCases": [
+    "You only know your destination and dates, such as four days in Hong Kong, and want a researched, day-by-day phone guide.",
+    "You already wrote a messy itinerary in notes and want it turned into a map-backed webpage with food and hotel picks.",
+    "You generated a trip HTML file earlier and want to move Tuesday's museum visit to Wednesday without rebuilding the page.",
+    "You are traveling with friends and want one lightweight HTML file everyone can save to their phones."
+  ],
+  "howItWorks": [
+    "You provide either a destination and trip length (triggering an interactive planning draft first) or an existing itinerary or HTML file.",
+    "The agent researches coordinates, photos, opening hours, seasonal weather tips, transit, food, flights, and hotel areas via web search or installed travel tools.",
+    "It structures the trip data, renders a styled single-file HTML page (using external design skills if available, or built-in guidelines), and inlines its map and reminder scripts.",
+    "It runs a Node.js validator to catch missing fields or bad map coordinates, fixes any errors, and saves the HTML file."
+  ],
+  "requirements": [
+    "Node.js installed to run the automated trip validation script on the generated HTML file.",
+    "Internet access during generation to research places, coordinates, and photos (map tiles and images also require internet when viewing; text works offline).",
+    "Optional: Chinese travel tools (such as Fliggy, Amap, Tencent Maps, or Didi) for live bookings/transit links, or design skills (frontend-design or huashu-design) for enhanced styling."
+  ],
+  "examplePrompts": [
+    "Plan a 4-day, 3-night trip to Hong Kong and generate a mobile-friendly HTML travel guide.",
+    "Turn these Kyoto itinerary notes into an interactive HTML page with a map, restaurant picks, and booking reminders.",
+    "Check my draft Singapore itinerary for missing transit or booking steps, then build the travel HTML page.",
+    "Take this existing trip HTML file and move the art museum from Day 2 morning to Day 3 afternoon."
+  ],
+  "tags": [
+    "travel",
+    "itinerary",
+    "html",
+    "maps",
+    "chinese"
+  ]
+}

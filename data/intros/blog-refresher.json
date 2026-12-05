@@ -1,0 +1,37 @@
+{
+  "tagline": "Audits aging blog posts against top search competitors, identifies missing topics, and writes a refreshed draft in your voice.",
+  "overview": [
+    "Blog Refresher is built for content marketers, bloggers, and SEO editors trying to recover slipping search traffic or overtake higher-ranking pages on existing articles. Rather than rewriting blindly from memory, it uses live web search and page-fetching tools to inspect what currently ranks in the top ten search results before changing a single word.",
+    "The skill enforces a six-phase process: auditing your existing post, analyzing five top competitors, building a side-by-side gap table, proposing a refresh outline, pausing for your approval, and writing the updated article. Gaps are ranked by how many competitors cover them, and if Google Search Console is connected, it checks real impressions and falling queries first.",
+    "You receive an approval-ready upgrade plan followed by a refreshed Markdown post complete with a visible last-updated date, sourced statistics, short scannable paragraphs, jump links, FAQ answers, and a publisher summary covering meta descriptions, schema markup, needed images, and internal links. It deliberately avoids promising specific ranking or traffic gains."
+  ],
+  "capabilities": [
+    "Audits your current article for word count, heading structure, outdated data, readability, and quick-win fixes.",
+    "Pulls live search results, featured snippets, and People Also Ask questions instead of guessing rankings from memory.",
+    "Compares your article against five top-ranking competitors in a structured, priority-ranked gap table.",
+    "Proposes three new title options and a Keep, Modified, or New section outline for approval before rewriting.",
+    "Writes a refreshed post preserving your original voice, URL, and winning sections with short, scannable paragraphs.",
+    "Delivers a publisher handoff summary with meta description, schema suggestions, internal link targets, and needed images."
+  ],
+  "useCases": [
+    "An older tutorial that used to bring steady organic traffic has dropped to page two and needs an evidence-backed update.",
+    "You want to see exactly which statistics, FAQs, and subtopics the top five competing articles cover that yours misses.",
+    "Before spending hours rewriting a pillar guide, you want a clear side-by-side refresh plan you can approve first."
+  ],
+  "howItWorks": [
+    "Audits your existing blog post and optionally queries connected Google Search Console data for slipping keywords and impressions.",
+    "Searches the target keyword live, examines the top ten results, and fetches five key competitor pages to record their structure and unique elements.",
+    "Builds a gap comparison table, ranks missing topics by priority, and presents three title ideas plus a revised outline for your approval.",
+    "Writes the refreshed article in your original tone alongside an SEO checklist and publisher summary once you approve the plan."
+  ],
+  "requirements": [
+    "An AI agent with web search and web page fetching tools to inspect live search results and competitor pages.",
+    "Optional: A connected Google Search Console integration (such as the LinkDR MCP server) to pull real impressions and slipping queries."
+  ],
+  "examplePrompts": [
+    "Refresh this blog post so it can compete with the current top five Google results for our main keyword.",
+    "Audit why my article on remote team onboarding dropped in rankings and show me the gap table before rewriting.",
+    "Check the live search results for this guide, propose an updated H2 outline, and wait for my approval before drafting."
+  ],
+  "tags": ["seo", "content refresh", "blogging", "competitor analysis", "copywriting"]
+}

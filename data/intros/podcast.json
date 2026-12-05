@@ -1,0 +1,48 @@
+{
+  "tagline": "Turns articles, tweets, PDFs, or GitHub repos into spoken Korean podcast scripts, OpenAI audio, MP4 videos, and YouTube uploads.",
+  "overview": [
+    "Podcast is an end-to-end Korean audio-episode pipeline for creators, researchers, and newsletter writers who want to turn written sources into listenable episodes or YouTube podcasts. It accepts web articles, X/Twitter posts, PDFs, GitHub repositories, or existing chat notes, and also supports partial runs if you only want the script, the voice audio, or the video upload.",
+    "When given multiple sources, it analyzes them in parallel and writes an 8-to-12-minute conversational Korean script (3,000 to 5,000 characters) designed to sound natural when read aloud—converting tables to prose, spelling out numbers in Korean words, transliterating English names, and keeping sentences under 50 characters. Python scripts then synthesize speech via OpenAI's gpt-4o-mini-tts model, render a 1920x1080 dark title-card MP4 video using ffmpeg, and upload the episode to YouTube (unlisted by default).",
+    "You get four organized files in a dated episode folder—script, MP3 audio, MP4 video, and metadata JSON—plus an unlisted YouTube link by default and immediate audio playback on macOS. Running the full pipeline requires an OpenAI API key, ffmpeg, and Google OAuth credentials, and Linux or Windows users must adjust the font path in the video conversion script for Korean text overlays."
+  ],
+  "capabilities": [
+    "Analyzes web URLs, X/Twitter posts, PDFs, and GitHub repositories in parallel subagents.",
+    "Writes 8-to-12-minute conversational Korean scripts formatted specifically for clean text-to-speech delivery.",
+    "Generates segmented Korean voice audio using OpenAI gpt-4o-mini-tts (marin or cedar voice) via Python.",
+    "Converts MP3 audio into a 1920x1080 MP4 video with a dark title and subtitle card using ffmpeg.",
+    "Uploads finished videos to YouTube via OAuth with configurable title, description, and privacy settings.",
+    "Supports partial execution for script-only, audio-only, upload-only, or privacy-update requests."
+  ],
+  "useCases": [
+    "You saved two long technical blog posts and a GitHub repo and want an 8-minute Korean podcast episode summarizing their overlap.",
+    "You already wrote a Korean script and just need natural OpenAI text-to-speech audio and an MP4 file for YouTube.",
+    "You want to turn an interesting X thread and PDF paper into an unlisted YouTube podcast to listen to on your commute.",
+    "You have an exported podcast MP4 ready and want it uploaded to your YouTube channel with metadata saved locally."
+  ],
+  "howItWorks": [
+    "It fetches and reads your sources—spawning parallel subagents when you supply two or more—and synthesizes their themes.",
+    "It writes script.md in spoken Korean with short sentences, spelled-out numbers, and zero markdown tables or code blocks.",
+    "It runs generate_tts.py with your OpenAI API key to produce episode.mp3 in 1,500-character chunks.",
+    "It runs convert_mp4.py with ffmpeg to render episode.mp4, then upload_youtube.py to publish it and play the audio on macOS."
+  ],
+  "requirements": [
+    "Python 3.10 or later (uses standard library only; no extra pip packages required).",
+    "ffmpeg installed locally to merge audio segments and build the MP4 video.",
+    "An OpenAI API key (OPENAI_API_KEY) for text-to-speech audio generation.",
+    "A Google Cloud OAuth client secret JSON file and browser sign-in on first run if you want to upload to YouTube.",
+    "macOS with AppleSDGothicNeo.ttc for default Korean title-card rendering (on Linux or Windows, update FONT_PATH in convert_mp4.py)."
+  ],
+  "examplePrompts": [
+    "Turn these two AI articles and this GitHub repo into a Korean podcast episode and upload it unlisted to YouTube.",
+    "Just write a 10-minute Korean podcast script comparing these three X threads and this PDF report.",
+    "Generate the MP3 audio and MP4 title-card video from my existing script.md file.",
+    "Upload episode.mp4 to YouTube as unlisted and save the link in metadata.json."
+  ],
+  "tags": [
+    "podcast",
+    "korean",
+    "text to speech",
+    "youtube",
+    "audio"
+  ]
+}

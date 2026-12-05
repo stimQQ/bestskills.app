@@ -1,0 +1,48 @@
+{
+  "tagline": "Turns a single still image into a 5-second looping MP4, GIF, WebP, WeChat sticker, or Apple Live Photo.",
+  "overview": [
+    "Lemo Wake helps creators, social media managers, and everyday users turn any single still picture—a portrait, illustration, product shot, logo, chart, or Xiaohongshu cover—into an animated, continuous looping video or sticker about five seconds long. It works naturally in both English and Chinese and runs completely without paid API keys or AI image-generation services.",
+    "Instead of applying a basic zoom or pan filter, the agent disassembles your picture using local CPU vision models for subject cut-outs, portrait hair matting, depth estimation, and background hole-filling. It then writes custom HTML and JavaScript animation choreography with physics, parallax, and particle effects, renders every frame in a headless browser, and stitches a clean loop.",
+    "From one finished animation, you can export high-resolution MP4s for Douyin or Instagram, size-capped GIFs for WeChat chats, compact WeChat custom stickers, WebP loops for web pages, and Apple Live Photos on macOS. First-time setup requires downloading local dependencies and about 600 MB of optional models with your consent, and it is not built for multi-scene story films."
+  ],
+  "capabilities": [
+    "Cut out people, objects, and depth layers from a single photo and fill the background behind them.",
+    "Choreograph multi-beat looping motion in code with depth parallax, springs, and 49 built-in visual effects.",
+    "Render deterministic frames cleanly via headless Chromium without relying on external video-generation APIs.",
+    "Export MP4, chat-ready GIF, web WebP, WeChat custom sticker GIF, and macOS Apple Live Photo bundles.",
+    "Join end frames back to the start smoothly using custom endings or 27 frame-level loop transitions.",
+    "Adapt one source image cleanly to 9:16, 3:4, 16:9, or 1:1 frames for Xiaohongshu, Douyin, or web posts."
+  ],
+  "useCases": [
+    "You have a Xiaohongshu cover or event poster and want its elements to spring to life as a looping 3:4 MP4.",
+    "You want to turn a pet photo or portrait into a small animated WeChat custom sticker under 500 KB.",
+    "You need an animated Apple Live Photo from a single still image to share to iPhone Photos or Moments.",
+    "You have a UI screenshot, chart, or logo and want a clean looping WebP demo for a GitHub README or landing page."
+  ],
+  "howItWorks": [
+    "Checks local tools with doctor.mjs, asks once for your preferred aspect ratio and output formats, and initializes a workspace folder.",
+    "Runs local CPU segmentation, matting, depth, and inpainting scripts—or falls back to code-based layers if you decline model downloads—to separate movable actors from the background.",
+    "Writes a shot plan (DIRECTOR.md) defining setup, action, payoff, and loop return tailored specifically to your image.",
+    "Builds an HTML/Canvas scene, previews key stills on a contact sheet, and renders all frames in parallel using headless Chrome or Chromium.",
+    "Adds a loop transition if needed, encodes your requested MP4, GIF, WebP, sticker, or .pvt Live Photo files via FFmpeg, and runs automated loop quality checks."
+  ],
+  "requirements": [
+    "Node.js 18 or newer, FFmpeg, and uv (Python package manager)",
+    "A headless Chromium or Chrome browser (~190 MB installed automatically via doctor.mjs --fix if missing)",
+    "Optional ~600 MB of local ONNX models (Depth Anything V2 Small, BiRefNet-lite, MODNet, MobileSAM, LaMa) downloaded from Hugging Face on first use with your consent",
+    "A Mac running macOS if you want to export Apple Live Photo (.pvt) bundles"
+  ],
+  "examplePrompts": [
+    "Animate this product photo into a 5-second looping MP4 and a WeChat chat GIF.",
+    "Turn this illustration into a 3:4 motion cover for Xiaohongshu with depth parallax and a smooth loop.",
+    "Make this cat photo into a WeChat custom sticker GIF under 500 KB.",
+    "Wake up this poster and export it as both a WebP for GitHub and an Apple Live Photo on my Mac."
+  ],
+  "tags": [
+    "animation",
+    "gif",
+    "live-photo",
+    "xiaohongshu",
+    "wechat"
+  ]
+}

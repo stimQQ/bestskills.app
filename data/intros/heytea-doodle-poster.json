@@ -1,0 +1,47 @@
+{
+  "tagline": "Turns your food or product photos into playful ink-doodle posters, flavor-monster characters, and runnable desktop pets.",
+  "overview": [
+    "Heytea Doodle Poster is built for designers, brand lovers, and playful creators who want to turn an everyday food, drink, or object photo into unofficial HEYTEA-inspired rough-ink posters, crayon-and-ink flavor monsters, or animated desktop pets for macOS and Windows. It supports both English and Chinese requests while strictly avoiding official HEYTEA logos or trademarked packaging.",
+    "Unlike full-image cartoon filters, the skill keeps your photographed product crisp and photographic while adding handmade black ink marks, warped hand-lettered titles, or tiny line-art characters interacting with the object. When you upload a photo without specifying a goal, it first verifies a clear single subject and offers three choices: a text poster, a text-free doodle poster, or a static flavor monster.",
+    "For characters and desktop pets, it enforces explicit human visual sign-off at every milestone—reviewing and approving the black-line master before adding dry wax-crayon textures, and approving the colored character before making product fusion posters or running a desktop environment check to pack transparent animated pet files for macOS and Windows."
+  ],
+  "capabilities": [
+    "Creates text or text-free doodle posters while keeping your photographed product crisp and un-cartoonized",
+    "Generates distinct compositions when you request both titled and text-free poster versions",
+    "Builds unique flavor-monster characters from your drink or food's colors, toppings, and textures",
+    "Produces fusion posters where an approved monster interacts physically with the original product photo",
+    "Assembles transparent animated desktop pets for macOS and Windows after explicit motion approval",
+    "Stages clean generation prompt packets transparently if your agent lacks live image-generation tools"
+  ],
+  "useCases": [
+    "You snapped a photo of an iced matcha latte and want a minimalist white-space poster with hand-lettered typography or tiny ink workers.",
+    "You want to turn a signature pastry or beverage into a recurring flavor-monster mascot and approve its line art before coloring it.",
+    "You want an approved monster character to climb onto, hug, or toss flavor bits into your original product photo.",
+    "You want to turn your favorite drink character into a transparent animated pet sitting on your macOS or Windows desktop."
+  ],
+  "howItWorks": [
+    "Upload a sharp, unobstructed photo; if you have not specified an output, the assistant asks you to choose between a text poster, a text-free poster, or a static flavor monster.",
+    "For posters, it builds clean base visuals and composites hand-lettered titles or micro-character scenes using Python and Pillow scripts.",
+    "For flavor monsters, it locks design contracts from your photo, presents the black-line drawing first for your approval, and only then applies dry wax-crayon color.",
+    "Once the monster is approved, you can branch into a product fusion poster or run an environment check with Node.js before generating motion frames and packing a runnable desktop pet."
+  ],
+  "requirements": [
+    "A sharp, well-lit photo featuring an unobstructed product, drink, or food subject",
+    "An AI agent with image-generation capability (otherwise outputs staged prompt packets instead of rendered images)",
+    "Python 3 with Pillow installed for title compositing and asset packaging",
+    "Node.js 22.12.0+ with npm on macOS or Windows (only required if you build the optional runnable desktop pet)"
+  ],
+  "examplePrompts": [
+    "Turn this iced berry tea photo into both a hand-lettered doodle poster and a text-free version.",
+    "Design a static flavor monster inspired by the colors and fruit layers in this drink photo.",
+    "Now that I approved the flavor monster, create a fusion poster where it tosses lemon slices onto the cup.",
+    "Run the preflight check and turn my approved flavor monster into a runnable desktop pet."
+  ],
+  "tags": [
+    "poster-design",
+    "doodle",
+    "character-design",
+    "desktop-pet",
+    "illustration"
+  ]
+}

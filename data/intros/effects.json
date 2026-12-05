@@ -1,0 +1,45 @@
+{
+  "tagline": "Adds 56 face-aware motion graphics, text overlays, and camera effects to talking-head videos with automated timing and rendering.",
+  "overview": [
+    "Designed for creators making vertical talking-head Reels, TikToks, and YouTube Shorts without touching complex video editors, this skill adds 56 starter motion graphics and camera effects directly to your clip. Effects range from spinning reel orbits, frosted glass widgets, and iMessage pop-ups to kinetic typography behind your head, speed ramps, and slow cinematic zooms.",
+    "Behind the scenes, a local Python script uses MediaPipe face detection to track your head so floating text, logos, and widgets sit behind you or stay clear of your face automatically. When you ask for an effect on a specific spoken word, a timing script locates that word's timestamp in your video. Before committing to a full export, the agent writes a JSON effect plan, renders still check-frames at key moments, and inspects them visually to fix clipped text or awkward overlap.",
+    "You get a rendered MP4 video (1080p by default, or optional 4K) that keeps your original audio track intact. The skill handles visuals only—sound effects and burned-in captions still need to be added separately in an app like CapCut, and the creator notes these are starter versions of popular social-video effects."
+  ],
+  "capabilities": [
+    "Applies 56 built-in visual effects including face-tracked cutouts, glass KPI cards, toggles, countdowns, and zooms.",
+    "Keeps text, headlines, and floating graphics behind your head or clear of your face automatically.",
+    "Matches effect start and end times to exact spoken words using a word-timing helper script.",
+    "Generates still PNG preview frames first so layout or cropping issues get fixed before rendering.",
+    "Exports 1080p or 4K MP4 videos while preserving your original audio track and limiting zoom to 2x.",
+    "Combines multiple timed effects in a single editable JSON plan file next to your source clip."
+  ],
+  "useCases": [
+    "You recorded a vertical talking-head clip on your phone and want a giant headline to drop behind your head right when you say a key phrase.",
+    "You want to highlight growth numbers in a 30-second founder update using an over-the-shoulder zoom and animated glass charts.",
+    "You need your past video covers to orbit around you or fan out like playing cards during your intro hook without learning After Effects.",
+    "You want to apply a moody color grade and a before-and-after swipe transition to a short social video while keeping the original voice audio."
+  ],
+  "howItWorks": [
+    "On first use, the agent runs a setup script to create a local Python virtual environment and install MediaPipe, OpenCV, Pillow, and NumPy.",
+    "You share a video file path and describe the effects you want; if you tie an effect to a spoken word, a script finds its timestamp.",
+    "The agent saves a JSON effect plan beside your clip and renders still check images at the midpoint of each effect to verify nothing covers your face.",
+    "Once framing looks right, it runs the Python renderer with ffmpeg to export a new MP4 file with your original audio preserved."
+  ],
+  "requirements": [
+    "ffmpeg and ffprobe installed on your system (e.g., via Homebrew on Mac or winget on Windows)",
+    "Python 3.10 or newer (Python 3.12 recommended) with disk space for a local virtual environment",
+    "Python packages installed automatically by setup: mediapipe, opencv-python, pillow, and numpy"
+  ],
+  "examplePrompts": [
+    "Add a giant backdrop word behind my head saying LAUNCH when I say the word launch in this clip.",
+    "Put a checklist card beside me that ticks off three items as I speak, then end with a confetti slam.",
+    "Add an orbit effect around my head using the covers in my screenshots folder from second 3 to 6.",
+    "Show me the full list of 56 video effects and suggest three that fit a product milestone Reel."
+  ],
+  "tags": [
+    "video-effects",
+    "reels",
+    "talking-head",
+    "motion-graphics"
+  ]
+}

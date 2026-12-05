@@ -1,0 +1,41 @@
+{
+  "tagline": "Plans, scripts, and diagnoses Instagram Reels, TikToks, and YouTube Shorts using a strict 3-second visual hook checklist.",
+  "overview": [
+    "Virality is built for creators, founders, and small-business marketers making short-form vertical videos for Instagram Reels, TikTok, and YouTube Shorts. Modeled on frame-by-frame analysis of 262 real posts totaling 3.5 million views on @jayantcreates.ai, it focuses squarely on why viewers stop scrolling in the first three seconds—or swipe away immediately.",
+    "Instead of generating vague scripts or generic talking-head intros, the agent enforces an eight-point checklist for frames 0 to 3 seconds: immediate motion on frame 0, recognizable subjects instead of abstract backgrounds, a dramatic visual event before three seconds, mute-friendly word-by-word captions, and framing centered on the viewer's own account or problem. It also structures business stories through a nine-box fact sheet that strictly forbids inventing fake revenue or review counts.",
+    "You walk away with three timestamped hook concepts, a line-by-line script paired with exact on-screen visuals, a comment-keyword DM call to action, and a companion caption—or a focused diagnosis of why an existing reel flopped. Because it is a planning and scripting framework, you still film, animate, or edit the video yourself."
+  ],
+  "capabilities": [
+    "Generates three distinct 0-to-3-second hook concepts tested against an eight-point visual retention checklist",
+    "Maps real customer pain points, differentiators, and verified proof into a nine-box story framework without fabricating numbers",
+    "Writes line-by-line scripts where every spoken sentence is paired with a concrete on-screen visual change",
+    "Rotates hook angles across result-first, self-proving, contrarian, pain-first, and visual-break formats",
+    "Builds comment-keyword calls to action paired with matching DM deliverables and structured captions",
+    "Diagnoses underperforming reels by inspecting only the first three seconds and rewriting the failing hook"
+  ],
+  "useCases": [
+    "You run a small business and want a short Instagram Reel script that highlights real customer reviews without sounding like a generic ad.",
+    "Your recent TikTok or YouTube Short stalled under 500 views and you want to pinpoint what went wrong in the first three seconds.",
+    "You need three scroll-stopping visual hook ideas with half-second storyboards before filming or animating a product reel."
+  ],
+  "howItWorks": [
+    "Asks in one sentence who the video is for and what concrete result or resource they will get.",
+    "Drafts three 0-to-3-second visual hooks with half-second breakdowns, checks all eight retention criteria, and picks the strongest one.",
+    "Fills in the nine-box framework using only real facts from your business, leaving out any unverified box.",
+    "Outputs a line-by-line audio-and-visual script, a comment-keyword DM trigger, and a companion caption—or audits the first three seconds of a flopped post."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Write a 30-second Instagram Reel script for my mobile dog grooming business using three visual hook options.",
+    "My last reel only got 300 views after opening on a static title card—diagnose the first 3 seconds and rewrite the hook.",
+    "Create a TikTok storyboard using the numbered-system format to explain how our dental clinic handles same-day bookings.",
+    "Plan a YouTube Short that shows our SaaS dashboard solving a customer problem, complete with a comment keyword CTA and caption."
+  ],
+  "tags": [
+    "short-form-video",
+    "instagram-reels",
+    "tiktok",
+    "hooks",
+    "scripting"
+  ]
+}

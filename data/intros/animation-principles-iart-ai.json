@@ -1,0 +1,41 @@
+{
+  "tagline": "Turns stiff animations into natural, weighty motion using concrete timing numbers, easing curves, and stagger rules.",
+  "overview": [
+    "Animation Principles helps UI designers, front-end developers, and motion artists diagnose why an animation feels robotic, floaty, or cheap and fix it with concrete timing specifications. Instead of tying you to one software tool or framework, it focuses on the underlying craft of how elements should enter, move, settle, and relate to one another across web interfaces and video.",
+    "Before picking numbers, the workflow settles emotional intent, visual narrative, and three simultaneous motion layers—primary action, supporting reactions, and subtle ambient life. It then supplies exact cubic-bezier easing curves, duration ranges scaled by element size and travel distance, spring stiffness and damping presets, list stagger timings, and After Effects Graph Editor speed-curve targets.",
+    "It also maps Disney's twelve classic animation principles to modern motion graphics with numeric examples covering anticipation, follow-through, curved arcs, and musical beat alignment. You receive ready-to-use timing values and diagnostic fixes you can apply directly in CSS, React, or timeline editors like After Effects, without relying on any single animation library."
+  ],
+  "capabilities": [
+    "Diagnoses stiff, sluggish, or mechanical motion and prescribes targeted duration and curve adjustments.",
+    "Provides exact cubic-bezier curves and spring physics values for entrances, exits, moves, and branded pops.",
+    "Scales animation durations proportionally to element size and screen travel distance using clear guidelines.",
+    "Calculates list and grid stagger offsets while keeping reveal totals tight and focal points clear.",
+    "Translates After Effects Graph Editor handle speeds and classic animation principles into concrete numbers."
+  ],
+  "useCases": [
+    "Your modal or card transition feels robotic with default easing and you need natural curve and duration values.",
+    "A grid of dashboard cards pops in all at once and you want a clean stagger delay that does not drag.",
+    "You are keyframing a logo reveal in After Effects and want to shape asymmetric speed graphs with subtle overshoot.",
+    "You are syncing video cuts and title reveals to a 120 BPM music track and need exact beat intervals."
+  ],
+  "howItWorks": [
+    "Defines the emotional tone, micro-story sequence, and primary, secondary, and ambient motion layers for your piece.",
+    "Reviews your current animation behavior or target element size to spot flat curves, mismatched durations, or missing overlap.",
+    "Selects matching cubic-bezier curves, spring settings, stagger delays, or Graph Editor influence targets from the reference tables.",
+    "Returns concrete numeric timing values plus secondary details like anticipation dips, arcs, or follow-through settle delays."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "My slide-over drawer feels stiff and robotic—what duration and cubic-bezier curve should I use for enter and exit?",
+    "How should I stagger a 12-card product grid so it feels lively without taking too long to appear?",
+    "Show me how to adjust After Effects Graph Editor handles to get a snappy launch and soft settle instead of Easy Ease.",
+    "Review this button-press and modal-open sequence and suggest anticipation and follow-through timings."
+  ],
+  "tags": [
+    "animation",
+    "easing",
+    "motion-design",
+    "timing",
+    "ui-motion"
+  ]
+}

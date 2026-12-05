@@ -1,0 +1,38 @@
+{
+  "tagline": "Scores essays, emails, and articles for AI-like writing patterns locally and returns an explainable risk report with clear caveats.",
+  "overview": [
+    "This writing review tool helps teachers, editors, reviewers, and everyday readers check whether a passage shows patterns common in AI-generated text. It connects your AI agent to a lightweight local analyzer designed for essays, emails, articles, reviews, and forum posts, running offline on your own machine without making hidden cloud calls.",
+    "Unlike asking a chatbot to guess if text looks synthetic, the skill enforces strict reporting guardrails and runs a dedicated Python detector script. It rejects samples under roughly 80 words as too noisy, avoids accusing named individuals of misconduct, and presents results in a fixed order: an uncertain one-sentence summary, risk score, confidence level, strongest weighted signals, and practical caveats.",
+    "You receive a cautious preliminary triage report rather than a definitive pass-or-fail verdict. The local analyzer relies on lightweight heuristics and is separate from the project's larger multi-level classification models, so the skill advises pairing any high-stakes review with human judgment and comparisons against known writing samples from the author."
+  ],
+  "capabilities": [
+    "Checks candidate text length and asks for a longer passage when samples fall below about 80 words.",
+    "Runs the local Python detector from a file or standard input and parses its structured JSON output.",
+    "Reports a numeric risk score, verdict, confidence rating, and the strongest weighted writing signals.",
+    "Presents findings in a consistent five-part structure covering conclusion, score, signals, caveats, and next steps.",
+    "Prevents false certainty by framing results as AI-like signals rather than proof of authorship or misconduct."
+  ],
+  "useCases": [
+    "You received a suspiciously generic product review or forum comment and want a quick local signal check.",
+    "You are editing contributed articles and want to flag passages that merit closer human review before publication.",
+    "You want to see which specific phrasing or structural signals make a draft read like machine-written prose.",
+    "You need a cautious preliminary check on an email or essay without uploading sensitive text to a third-party website."
+  ],
+  "howItWorks": [
+    "Checks the length of your pasted or linked text and warns you if fewer than 80 words are available.",
+    "Saves the passage to a temporary file or passes it directly into the local Python detector command.",
+    "Parses the structured JSON output (a plain-text data format) and verifies that score, confidence, verdict, signals, and caveats are present.",
+    "Formats the findings into a clear, cautious summary with evidence signals, limitations, and optional next steps for human comparison."
+  ],
+  "requirements": [
+    "Python 3.9 or later installed on your machine",
+    "The ai-text-detector repository installed locally using its setup script or Python package manager"
+  ],
+  "examplePrompts": [
+    "Check if this essay sounds AI-written and explain which signals stand out.",
+    "Run a cautious AI-likeness check on this customer review.",
+    "Analyze this article draft for AI-like writing patterns and list the caveats.",
+    "Does this email show signs of machine-generated prose?"
+  ],
+  "tags": ["ai detection", "writing review", "prose analysis", "python", "editing"]
+}

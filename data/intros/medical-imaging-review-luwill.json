@@ -1,0 +1,47 @@
+{
+  "tagline": "Plans, audits, and drafts traceable medical imaging AI literature reviews with claim ledgers, stable citations, and human-gate tracking.",
+  "overview": [
+    "Medical Imaging Review supports clinicians, graduate students, and researchers preparing narrative reviews, method surveys, scoping reviews, or qualitative systematic reviews in medical imaging AI (in English or Chinese). It focuses on producing auditable review artifacts where every factual claim traces back to a verified source and unfinished human steps are never hidden.",
+    "Unlike asking an AI to write a literature review from memory, it creates a collision-safe project workspace via a Python script, enforces stable citation keys, and maintains a strict 25-column claim ledger pairing each atomic statement with its exact page, table, or excerpt. For formal scoping and systematic routes, it requires named human reviewers for independent screening, data extraction, and bias checks—refusing to mark AI suggestions as completed human review—and it explicitly blocks statistical meta-analyses.",
+    "You get a structured workspace with configuration files, bibliography, claim ledger, AI-use disclosure log, manuscript draft, and an automated audit report. Exhaustive literature retrieval is handed off to a separate search step or your own reference library, and formal scoping or systematic reviews still depend on named human co-authors for review."
+  ],
+  "capabilities": [
+    "Supports four structured review routes: narrative review, method survey, scoping review, and qualitative systematic review.",
+    "Initializes collision-safe project folders containing configuration, manuscript, bibliography, claim ledger, and AI-disclosure files.",
+    "Imports outputs from exhaustive literature searches and maps conduct, reporting, and risk-of-bias frameworks.",
+    "Links every factual or quantitative claim in an atomic 25-column CSV ledger to verified source excerpts and citekeys.",
+    "Tracks mandatory two-human screening, extraction, adjudication, and bias gates so drafts are never mislabeled as complete.",
+    "Audits manuscripts against route rules and claim ledgers via a bundled Python checker script."
+  ],
+  "useCases": [
+    "You are starting a PRISMA-aligned scoping review on radiology AI and need a traceable protocol and workspace.",
+    "You want to draft a medical imaging method survey where every performance claim links directly to a verified paper table.",
+    "You imported search exports from Zotero or a literature search run and want to track screening and extraction gates cleanly.",
+    "You have a working review manuscript and want to audit unverified claims and disclose AI assistance properly."
+  ],
+  "howItWorks": [
+    "Confirms your review type, clinical scope, target journal, human reviewer roles, and AI disclosure plan during intake.",
+    "Runs a Python initializer script to create a timestamped workspace with configuration, bibliography, claim ledger, and manuscript files.",
+    "Imports candidate literature runs or reference exports and separates conduct, reporting, and bias standards.",
+    "Records human screening and extraction progress while verifying each atomic claim against accessible source text in the claim ledger.",
+    "Drafts the manuscript from verified records and runs a Python audit script to flag critical gaps and remaining human gates."
+  ],
+  "requirements": [
+    "Python 3 installed on your computer to run the project initializer, search-import, and manuscript-audit scripts.",
+    "Named human reviewers (such as co-authors) to complete independent screening, extraction, and bias checks for formal reviews.",
+    "Access to literature sources such as local PDFs, an authorized Zotero library, or literature connectors."
+  ],
+  "examplePrompts": [
+    "Initialize a scoping review project on foundation models in chest CT segmentation and set up the protocol intake.",
+    "Import my literature search output into this review project and prepare the screening log.",
+    "Draft the methods and qualitative synthesis sections from my verified claim ledger without pooling metrics.",
+    "Audit my medical imaging review manuscript and list all unresolved claims and pending human reviewer gates."
+  ],
+  "tags": [
+    "medical imaging",
+    "literature review",
+    "academic writing",
+    "systematic review",
+    "research"
+  ]
+}

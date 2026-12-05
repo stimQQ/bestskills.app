@@ -1,0 +1,43 @@
+{
+  "tagline": "Removes 71 AI-writing patterns locally and rebuilds drafts into natural human prose while keeping every fact, number, and citation intact.",
+  "overview": [
+    "Sloptrim is an editing pass for writers, editors, students, and professionals who want to strip robotic phrasing out of essays, reports, emails, documentation, CVs, or cover letters. It runs locally through a Python script using only standard libraries, so no draft text is uploaded and no external accounts are needed.",
+    "Rather than simply deleting clichés and leaving flat, sterile prose behind, it runs a bundled detector across 62 machine-checked patterns plus 9 judgment-based checks, then rebuilds the text toward a fitting voice—such as clear Zinsser-style nonfiction, 2000s textbook exposition, conversational essay, journalistic AP style, or your own writing sample. Crucially, it separates factual writing from personal opinion so it never invents casual chatter inside technical or academic work.",
+    "It enforces strict accuracy rules: every number, unit, proper noun, citation, hedge, attribution, and merge placeholder stays untouched, word count cannot grow past 1.25 times the original, invisible characters and homoglyphs are scrubbed, and by default it silently returns only the cleaned text without any noisy commentary or status notes."
+  ],
+  "capabilities": [
+    "Detects and removes 71 documented AI-writing tells, filler phrases, formulaic intros, and generic conclusions.",
+    "Rebuilds cleaned prose into four human style profiles or matches a writing sample you provide.",
+    "Distinguishes factual or technical prose from first-person essays so tone stays appropriate.",
+    "Preserves all numbers, units, dates, citations, qualifiers, attributions, and merge placeholders without adding new claims.",
+    "Strips invisible zero-width characters, odd spaces, and mixed-script homoglyphs while protecting Markdown code and TeX math."
+  ],
+  "useCases": [
+    "Your draft cover letter or email sounds overly formal and full of generic AI transitions before you hit send.",
+    "You have an article or README filled with empty adjectives, rule-of-three lists, and repetitive sentence lengths.",
+    "You want to clean up an AI-assisted technical report without altering statistics, hedged claims, or citations.",
+    "You copied text from a chat interface and want hidden tracking links or invisible characters stripped before publishing."
+  ],
+  "howItWorks": [
+    "You paste text directly, give a file path to edit in place, or ask for a pre-delivery polish on a draft.",
+    "The agent silently selects the matching style profile and content mode, then runs the local Python detector script to score AI tells and rhythm.",
+    "It rewrites flagged patterns while locking facts, qualifiers, and length, then runs up to two self-audit passes to avoid over-flattening the prose.",
+    "It cleans stray invisible characters and delivers only the finished text (or updates the file in place)."
+  ],
+  "requirements": [
+    "Python 3.9 or newer (uses only the Python standard library; works fully offline with no API keys)."
+  ],
+  "examplePrompts": [
+    "Trim the AI phrasing from this cover letter without changing any details about my experience.",
+    "Humanize draft.md in place using a plain, clear documentation style.",
+    "Rewrite this blog post so it matches the voice of this earlier essay I wrote.",
+    "Run a quick check on this report and clean up any robotic openers or hidden characters."
+  ],
+  "tags": [
+    "editing",
+    "humanizer",
+    "writing",
+    "copy-editing",
+    "prose"
+  ]
+}

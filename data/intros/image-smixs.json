@@ -1,0 +1,44 @@
+{
+  "tagline": "Crafts structured, production-grade image prompts tailored to Nano Banana and GPT Image 2.5 models.",
+  "overview": [
+    "Visual Skills Image is a specialized prompt-writing system for designers, marketers, and creators using Nano Banana (NB2 and NBP) and GPT Image 2.5 (Flare and Sunburst). It does not generate image files itself; instead, it writes exact, ready-to-copy prompts paired with recommended model, quality, size, and aspect-ratio settings for each task.",
+    "Rather than relying on vague buzzwords or tag soup that hurt output quality, the skill routes every request through model-specific syntax guides and universal rules. For GPT Image 2.5, it builds a structured five-slot template and strips out banned filler words; for Nano Banana, it uses descriptive prose, location grounding, and up to 14 reference images without useless camera-number clutter.",
+    "It also pulls in vertical pattern libraries for e-commerce product shots, fashion editorials, food and beverage ads, cinematic portraits, presentation slides, storyboards, multi-panel grids, and reference-image style transfer. For image edits, it adds explicit Change, Preserve, and Constraints blocks so follow-up iterations modify only what you asked without unwanted drift."
+  ],
+  "capabilities": [
+    "Chooses the best model tier across Nano Banana (NB2/NBP) and GPT Image 2.5 (Flare/Sunburst)",
+    "Formats prompts using model-native syntax: five-slot templates for GPT Image or prose for Nano Banana",
+    "Applies photorealism guides that replace AI-looking buzzwords with real materials, lighting, and imperfections",
+    "Structures multi-panel grids, presentation slides, character turnarounds, and storyboard sheets in one prompt",
+    "Analyzes attached reference photos to extract style DNA and recreate or transfer visual aesthetics",
+    "Outputs explicit Change, Preserve, and Constraints blocks for accurate single-variable image edits"
+  ],
+  "useCases": [
+    "You want an e-commerce product shot or fashion editorial photo that looks naturally photographed rather than overly glossy AI.",
+    "You need to edit one detail in an existing image—such as changing lighting or removing an object—without altering the subject's face or pose.",
+    "You have a reference poster or brand photo and want to decompose its lighting, palette, and layout into a reusable prompt.",
+    "You need a 9-cell storyboard grid, character expression sheet, or clean infographic with legible embedded text."
+  ],
+  "howItWorks": [
+    "You describe the visual you want, attach any reference images, or state an edit you need to make.",
+    "The agent consults a model selector guide to choose between Nano Banana and GPT Image 2.5, then loads that model's rulebook.",
+    "It pulls in matching task guides—such as text rendering, photorealism de-slop rules, multi-panel layouts, or industry pattern libraries.",
+    "The agent outputs a header with model, quality, and size settings, followed by the copy-ready prompt and any preserve-lists for edits."
+  ],
+  "requirements": [
+    "Access to Nano Banana (NB2 or NBP) or GPT Image 2.5 (Flare or Sunburst) to run the generated prompts"
+  ],
+  "examplePrompts": [
+    "Write a GPT Image 2.5 prompt for a matte black ceramic coffee mug ad on wet slate with crisp studio lighting.",
+    "Decompose the visual style of this attached poster and write a Nano Banana Pro prompt to match its look.",
+    "Create an edit prompt that changes the daylight in this portrait to warm dusk while keeping the face and outfit intact.",
+    "Build a prompt for a 2x2 character turnaround and expression sheet in a consistent illustration style."
+  ],
+  "tags": [
+    "image-prompts",
+    "gpt-image",
+    "nano-banana",
+    "photography",
+    "storyboards"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "tagline": "Rewrites existing articles for AI search citations with source-bound evidence, before-and-after scoring, and strict anti-fabrication rules.",
+  "overview": [
+    "This writing tool helps editors, content marketers, and authors adapt existing articles so AI search engines can read, understand, and cite them more easily. Instead of drafting new pieces from scratch, it works strictly on text or local files you already wrote, preserving your original title, facts, examples, and tone. While the instructions accept English and Chinese inputs, the default scoring report, labels, and rewrite templates are structured in Chinese.",
+    "Unlike asking an AI directly to optimize a post, it follows a weighted transformation method with strict evidence discipline. It inventories every claim, number, and quote first, scores the draft across multiple GEO dimensions and risk controls, and rewrites for stronger structure, semantic density, and clarity. Whenever supporting data or sources are missing, it tags them for you to fill in rather than inventing statistics or fake citations.",
+    "You receive the rewritten article, a before-and-after optimization score report, a summary of changes made, a list of points that need your verification or extra evidence, and risk notes, all returned in Markdown or saved to a file on request. It is not meant for brand-new topic drafting, legal compliance audits, competitor attacks, or guaranteeing search rankings."
+  ],
+  "capabilities": [
+    "Accepts pasted article text or local Markdown, plain text, HTML, Word, and PDF files.",
+    "Preserves your original title, core claims, examples, and voice while improving structure and readability.",
+    "Scores articles before and after rewriting across weighted AI-search readiness and risk dimensions.",
+    "Tags every statement by provenance so unverified additions are marked for user confirmation.",
+    "Verifies current laws, platform rules, or market data against primary sources before inserting facts.",
+    "Produces change notes, a follow-up evidence checklist, and optional saved Markdown files."
+  ],
+  "useCases": [
+    "You published a detailed blog post in Chinese or English and want AI assistants to cite it accurately.",
+    "You have a local Markdown or Word draft that reads clearly to humans but lacks structured headings and clear claim support.",
+    "You want to improve a product guide's clarity and authority without letting an AI invent fake numbers or case studies.",
+    "You need a documented before-and-after audit showing exactly what changed in an article rewrite."
+  ],
+  "howItWorks": [
+    "Reads your pasted article or extracts text from a local file, asking for pasted text if a file cannot be parsed.",
+    "Inventories the draft's core claims, numbers, quotes, entities, and reusable passages without altering the meaning.",
+    "Scores the original text conservatively across weighted GEO and risk dimensions, penalizing missing sources.",
+    "Rewrites the article prioritizing evidence alignment, structure, fluency, terminology, and readability while flagging unsupported gaps.",
+    "Delivers the revised article, score comparison, change notes, supplement checklist, and risk warnings in Markdown or a saved file."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Rewrite this pasted article to make it easier for AI search engines to cite without inventing new facts.",
+    "Optimize my draft at ./articles/cloud-guide.md for GEO readiness and show the before-and-after score.",
+    "Audit this Chinese product article for AI-search structure and flag every claim that still needs a source.",
+    "Improve the semantic density and clarity of this HTML post while keeping my original examples and tone."
+  ],
+  "tags": [
+    "geo",
+    "ai search",
+    "article rewriting",
+    "content optimization",
+    "chinese"
+  ]
+}

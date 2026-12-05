@@ -1,0 +1,46 @@
+{
+  "tagline": "Converts Markdown articles into styled, inline-CSS HTML pages ready to copy and paste into the WeChat Official Account editor.",
+  "overview": [
+    "Tailored for Chinese WeChat Official Account writers and editors, this skill transforms plain Markdown files or pasted drafts into visually styled HTML that survives pasting into WeChat's built-in editor. It saves manual formatting time and solves common publishing headaches such as broken code blocks, missing inline styles, and duplicate article titles.",
+    "Instead of outputting generic web HTML, it follows WeChat's platform constraints strictly. It strips the top-level heading so you can enter the title in WeChat's separate title field, maps articles onto bundled specialty HTML templates like blue tech, red-blue comparison, dark geek, or minimalist layouts, and converts code blocks into div, line-break, and non-breaking space tags that WeChat accepts. When no template fits, it runs a Python converter with three CSS themes and supports batch conversion or live browser previews.",
+    "After generating the HTML file, the agent inspects heading styles, code highlighting, table widths, and image paths, opens a local browser preview if requested, and gives you step-by-step instructions for selecting, copying, and pasting into WeChat. Note that any local images referenced in your draft still have to be uploaded manually inside WeChat's editor."
+  ],
+  "capabilities": [
+    "Maps Markdown articles onto specialty WeChat HTML templates including tech, comparison, dark, and minimalist layouts.",
+    "Falls back to a Python Markdown-to-HTML converter supporting tech, minimal, and business inline CSS themes.",
+    "Converts standard code blocks into WeChat-compatible div, line-break, and spacing markup.",
+    "Skips top-level H1 headings automatically so titles do not duplicate inside WeChat's editor.",
+    "Supports batch folder conversion and live browser preview scripts for checking layout before publishing.",
+    "Inspects generated HTML for broken styling, missing code language tags, oversized tables, and local image paths."
+  ],
+  "useCases": [
+    "You wrote a Chinese technical tutorial in Markdown and need styled code blocks and callouts ready for WeChat.",
+    "You drafted a product comparison article and want a red-versus-blue layout with data tables and highlight cards.",
+    "You have a folder of several Markdown posts to convert into consistent HTML files in one pass.",
+    "You pasted Markdown into WeChat before and lost all spacing, so you want inline-styled HTML with publishing guidance."
+  ],
+  "howItWorks": [
+    "Locates your Markdown file, saves pasted text to a file, or detects the newest Markdown draft in the working folder.",
+    "Chooses either a matching prebuilt HTML template or one of the three base inline CSS themes based on your article content.",
+    "Runs the Python formatting and code-block conversion scripts while omitting the main H1 title.",
+    "Checks the top of the resulting HTML for proper styles, syntax highlighting tags, tables, and local image references.",
+    "Opens a browser preview if enabled and provides step-by-step instructions to copy, paste, and re-upload local images in WeChat."
+  ],
+  "requirements": [
+    "Python 3 with markdown, beautifulsoup4, cssutils, lxml, watchdog, and optionally Pygments installed",
+    "A web browser to preview the generated HTML and access to the WeChat Official Account editor for pasting"
+  ],
+  "examplePrompts": [
+    "Format my latest Markdown article into styled WeChat HTML using a clean tech layout.",
+    "Convert this product comparison draft into WeChat-ready HTML with a red-and-blue comparison style and preview it.",
+    "Batch-convert all Markdown files in the articles folder into minimal-style WeChat HTML.",
+    "Turn this Markdown snippet with Python code blocks into HTML I can paste straight into WeChat."
+  ],
+  "tags": [
+    "wechat",
+    "chinese",
+    "markdown",
+    "html formatting",
+    "publishing"
+  ]
+}

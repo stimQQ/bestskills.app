@@ -1,0 +1,42 @@
+{
+  "tagline": "Writes structured, conversion-focused landing page copy using PAS, AIDA, and StoryBrand frameworks.",
+  "overview": [
+    "Made for founders, indie makers, marketers, and copywriters, this tool turns rough product details into complete, ready-to-publish landing page and sales page copy. Instead of staring at a blank page or receiving a generic wall of marketing fluff from an AI, you get structured website sections organized around buyer psychology.",
+    "The agent starts by gathering six essentials: what you are selling, who your audience is, what problem you solve, your competitive edge, the main visitor action, and any testimonials or numbers. It then applies a classic copywriting framework—PAS (Problem-Agitate-Solution), AIDA (Attention-Interest-Desire-Action), or StoryBrand—keeping copy in active voice, focusing on customer benefits over technical features, and writing action-oriented button labels.",
+    "You walk away with an eight-part blueprint covering the hero headline, problem, solution, how-it-works steps, social proof, optional pricing plans, objection-handling FAQs, and a final call to action, plus A/B test headline and button ideas. Because it works purely through text generation, you will still need to plug the copy into your own web builder or design tool."
+  ],
+  "capabilities": [
+    "Gathers product positioning, audience pain points, differentiators, and proof before writing.",
+    "Applies PAS, AIDA, or StoryBrand frameworks tailored to your offer.",
+    "Drafts concise hero headlines under 10 words with supporting subheadlines and trust bars.",
+    "Writes full page sections including problem, benefit-led solution, steps, social proof, and pricing.",
+    "Creates 5-to-7 objection-handling FAQs and risk-reversal guarantees for the final CTA.",
+    "Suggests A/B test variations for headlines and buttons alongside conversion tips."
+  ],
+  "useCases": [
+    "You are launching a new software tool and need full website copy from hero headline to FAQ before designing the page.",
+    "Your current sales page lists technical specs instead of benefits and needs a rewrite using the StoryBrand framework.",
+    "You want several punchy hero headline and call-to-action button variations to A/B test on an existing campaign.",
+    "You are a freelancer putting together a structured marketing draft for a client's product launch."
+  ],
+  "howItWorks": [
+    "The agent asks for six core details about your product, target audience, pain point, advantage, desired action, and social proof.",
+    "It selects or follows your chosen copywriting framework—PAS, AIDA, or StoryBrand.",
+    "It drafts each landing page section in sequence using short, scannable sentences and action-driven button labels.",
+    "It closes with practical optimization notes, including headline and CTA A/B test variations."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Write full landing page copy for my B2B invoicing SaaS tool using the PAS framework.",
+    "Create hero section headlines, subheadlines, and CTA buttons for an online language tutoring service.",
+    "Rewrite my sales page copy with the StoryBrand framework and add an objection-handling FAQ.",
+    "Draft landing page copy for a productivity app and give me A/B test ideas for the final CTA."
+  ],
+  "tags": [
+    "copywriting",
+    "landing-page",
+    "marketing",
+    "conversion",
+    "saas"
+  ]
+}

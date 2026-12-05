@@ -1,0 +1,41 @@
+{
+  "tagline": "Turns raw product specs, packaging photos, and certs into compliant e-commerce visual plans and image prompts.",
+  "overview": [
+    "Ecommerce Visual Copywriting is built for online sellers, brand operators, and designers who need main product images, detail pages, and listing graphics that convert without making unsupported claims. Written primarily in Chinese (with English or bilingual output on request), it covers domestic Chinese marketplaces—Taobao, Tmall, JD, Pinduoduo, Douyin Shop, Xiaohongshu, and WeChat Shop—alongside cross-border platforms including Amazon, Shopify, TikTok Shop, Temu, Shopee, and Lazada.",
+    "Instead of cramming generic pain-point slogans onto every slide, the agent first verifies product naming, records every factual claim in an evidence ledger, and locks visual consistency through a Campaign Style Lock. It maps each image to one buyer decision, checks copy lengths against mobile readability limits, screens Chinese ads against mainland advertising law, and outputs self-contained AI image prompts with negative constraints.",
+    "You receive structured execution cards with scene descriptions, short on-image text, layout notes, copyable image-generation prompts, and a five-dimension self-audit that must score at least 80/100 in every category before delivery. It handles review-and-revision of existing graphics as well as full campaigns, though it does not generate short-video scripts, manage ad spend, publish listings, or replace formal legal counsel."
+  ],
+  "capabilities": [
+    "Builds an evidence ledger separating verified packaging facts from unverified claims before writing any copy.",
+    "Locks product packaging, logo, colors, lighting, and prohibited drifts across an entire image set.",
+    "Plans main image storyboards, detail page flows, and Amazon A+ modules around buyer decisions.",
+    "Generates self-contained image prompts with negative constraints and a choice of blank-space overlay or short model text.",
+    "Screens mainland China product copy for banned absolute terms, medical claims, and missing citation conditions.",
+    "Rewrites cross-border listings for target-market units, idioms, and buying habits rather than translating literally.",
+    "Runs a five-dimension quality gate and attaches an audit log before delivering final drafts."
+  ],
+  "useCases": [
+    "You have packaging photos and a spec sheet for a new kitchen product and need five Taobao main images plus designer briefs.",
+    "You already have an Amazon listing or detail page and want targeted compliance and hierarchy fixes without rebuilding from scratch.",
+    "You are localizing a Chinese SKU for TikTok Shop or Shopee and need compliant, market-adapted visual copy and prompts.",
+    "You want ready-to-paste AI image prompts that keep your real bottle shape and label intact while leaving clean space for text."
+  ],
+  "howItWorks": [
+    "Identifies your task scope and confirms the exact product name—or gets your permission to derive a working name from photos—before asking a single-round optional preference questionnaire.",
+    "Logs all specs, test reports, and certificates into an evidence ledger, downgrading or excluding any claim that lacks primary proof.",
+    "Selects one primary conversion driver, defines a Campaign Style Lock from your reference assets, and plans the storyboard or detail-page narrative.",
+    "Writes each image's execution card with visual role, layout notes, word-counted on-image copy, self-contained image prompt, and negative prompt.",
+    "Runs optional Python copy-counting and placeholder-scanning scripts, checks platform and advertising compliance, and completes a five-dimension self-audit before handing over the final package."
+  ],
+  "requirements": [
+    "Optional Python 3 to run the bundled copy-counting and placeholder-scanning scripts locally",
+    "An AI image generator or graphic designer to render final images from the generated prompts and layout cards"
+  ],
+  "examplePrompts": [
+    "Here are my product photos and spec sheet—plan 5 Taobao main images with designer briefs and image prompts.",
+    "Audit this Chinese detail page copy for Advertising Law risks and tighten the visual hierarchy.",
+    "Localize our existing Tmall hero images and A+ storyboards for an Amazon US launch.",
+    "Review these skincare main image prompts and lock the bottle packaging so the generator stops altering the label."
+  ],
+  "tags": ["ecommerce", "copywriting", "product-images", "prompts", "compliance"]
+}

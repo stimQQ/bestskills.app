@@ -1,0 +1,46 @@
+{
+  "tagline": "Reads scientific papers end to end to produce structured analyses, field maps, and extracted figures.",
+  "overview": [
+    "Made for researchers, students, and technical analysts, this tool reads academic papers and turns them into structured, rigorous breakdowns rather than superficial summaries. It works with original research articles, review papers, surveys, systematic reviews, scoping reviews, and meta-analyses—supporting both English and Chinese workflows, while steering clear of non-academic news or blog posts.",
+    "You can use three independent modes. Mode 1 classifies the paper type first, applying a strict seven-question modified Heilmeier framework (complete with equations, reproduction cost, and separated personal critique) for original research, or an 11-part field-map analysis for review papers. Mode 2 runs a local Python script on PDFs to extract six core insight fields into JSON, Markdown, or CSV. Mode 3 harvests open-access metadata, publisher XML, full text, and high-resolution figures into a folder so the AI reads clean Markdown instead of raw PDFs.",
+    "By separating the faithful source capture from the AI's evaluation and forbidding invented citations or numbers, it keeps paper claims honest. Keep in mind that full text and figures in the harvester require open-access availability; paywalled articles return metadata, abstracts, and an audit trail noting what was unavailable, while Mode 3 targets Chinese-language analysis files."
+  ],
+  "capabilities": [
+    "Classifies original research versus review literature and picks the matching analysis template.",
+    "Applies a seven-question Heilmeier breakdown separating paper claims from the AI's own critique.",
+    "Reconstructs 11-part field maps for reviews covering taxonomies, consensus, controversies, and gaps.",
+    "Batch-extracts structured research insights from local PDF folders into JSON, Markdown, or CSV.",
+    "Harvests open-access paper text, publisher XML, metadata, and high-resolution figures by DOI or ID.",
+    "Crops figures directly from PDF pages when publisher image files are unavailable."
+  ],
+  "useCases": [
+    "You uploaded a dense machine-learning PDF and want a clear breakdown of its core math, assumptions, risks, and compute cost.",
+    "You are reading a systematic review or meta-analysis and need its taxonomy, evidence quality, and unresolved debates mapped out.",
+    "You have a folder of 20 PDFs and want a Python script to extract their problem, method, and key results into a CSV spreadsheet.",
+    "You only have a DOI or arXiv ID and want the full text, figures, and a Chinese-ready analysis folder prepared automatically."
+  ],
+  "howItWorks": [
+    "If you provide a DOI, PMID, PMCID, arXiv ID, or title, the harvester script (harvest_paper.py) fetches metadata, full text (raw.md), and figures from open databases.",
+    "For local PDFs without narrative analysis, the extractor CLI (extract_core_insights.py) parses structured insight fields in JSON, Markdown, or CSV.",
+    "In reading mode, the agent inspects the paper's sections, classifies it as original research or review literature, and selects the matching template.",
+    "It writes the section-by-section analysis with clear markers separating paper facts from AI evaluation, saving analysis.md alongside raw.md in harvester workflows."
+  ],
+  "requirements": [
+    "No extra software required for AI-only reading of pasted text or uploaded PDFs",
+    "Python 3 with PyMuPDF, pdfplumber, and numpy for the local PDF insight extractor (Mode 2)",
+    "Python 3 with requests (and PyMuPDF for PDF figure cropping) for the paper harvester (Mode 3), plus optional API keys in ~/.aut_sci_write/.env for Scopus, Web of Science, Springer, Elsevier, or IEEE"
+  ],
+  "examplePrompts": [
+    "Read this uploaded PDF and give me a structured Heilmeier analysis separating claims from critique.",
+    "Analyze this systematic review paper and map out its taxonomy, consensus findings, and research gaps.",
+    "Harvest paper 10.1038/s41586-020-2649-2 with its figures and prepare the analysis.",
+    "Batch extract core insights from all PDFs in my papers folder into a CSV file."
+  ],
+  "tags": [
+    "research",
+    "papers",
+    "summary",
+    "pdf",
+    "science"
+  ]
+}

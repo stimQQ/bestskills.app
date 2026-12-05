@@ -1,0 +1,46 @@
+{
+  "tagline": "Downloads videos, MP3 audio, subtitles, thumbnails, and playlists from thousands of sites via yt-dlp.",
+  "overview": [
+    "Built for everyday users, researchers, and content creators, this tool turns video links from YouTube, Bilibili, Twitter/X, TikTok, Douyin, Vimeo, Twitch, and thousands of other websites into saved local files. Instead of searching through sketchy web converter sites or memorizing complex terminal flags, you simply paste a link and ask for what you want in English or Chinese.",
+    "The agent constructs and runs the right yt-dlp commands for your goal, defaulting downloads to a tidy ~/Downloads/yt-dlp folder. Because YouTube frequently blocks automated requests with 403 errors, it automatically passes browser cookies from Chrome (or another installed browser) on YouTube links, checks available resolutions when needed, and configures ffmpeg to merge high-definition video with audio or convert streams cleanly into MP3s.",
+    "You end up with local video files, standalone MP3 audio tracks, subtitle files, thumbnails, or numbered playlist folders, along with built-in troubleshooting if a connection drops, a format is missing, or a region-locked stream needs browser cookies. To run downloads, you do need yt-dlp, ffmpeg, and a signed-in desktop browser installed on your machine."
+  ],
+  "capabilities": [
+    "Downloads best-quality video or specific resolutions like 720p and 1080p from thousands of sites.",
+    "Extracts audio tracks from videos and converts them into MP3 files.",
+    "Downloads all available subtitle languages and video thumbnails alongside media.",
+    "Saves entire playlists or selected item ranges into numbered folders.",
+    "Uses browser cookies automatically on YouTube to prevent HTTP 403 blocks.",
+    "Lists available stream formats and handles retries, IPv4 fallback, and yt-dlp updates."
+  ],
+  "useCases": [
+    "You want to save a YouTube tutorial at 1080p with subtitles so you can watch it offline on a flight.",
+    "You found a lecture or podcast on Bilibili and want only the MP3 audio file for your phone.",
+    "You need to archive a clip from Twitter/X or Douyin into a custom project folder.",
+    "You want to download items 1 through 5 of a course playlist with numbered filenames."
+  ],
+  "howItWorks": [
+    "You paste a video or playlist URL and specify whether you want video, MP3 audio, subtitles, or a certain resolution.",
+    "The agent checks that yt-dlp and ffmpeg are installed on your machine.",
+    "It identifies the site—adding browser cookie authentication for YouTube—and builds the matching yt-dlp command.",
+    "It runs the download into ~/Downloads/yt-dlp (or your chosen folder), retries or switches formats on errors, and reports the saved file path."
+  ],
+  "requirements": [
+    "yt-dlp installed on your computer (pip install yt-dlp)",
+    "ffmpeg installed for merging high-resolution video/audio streams and converting audio to MP3",
+    "A desktop web browser (such as Chrome, Firefox, Safari, Edge, Brave, or Opera) for YouTube cookie authentication"
+  ],
+  "examplePrompts": [
+    "Download this YouTube video in 1080p with subtitles.",
+    "Extract the MP3 audio from this Bilibili video link.",
+    "Save the first 5 videos from this playlist into ~/Downloads/yt-dlp.",
+    "List all available video formats for this URL before downloading."
+  ],
+  "tags": [
+    "video",
+    "download",
+    "youtube",
+    "bilibili",
+    "audio"
+  ]
+}

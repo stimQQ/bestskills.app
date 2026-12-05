@@ -1,0 +1,40 @@
+{
+  "tagline": "Builds beat-locked kinetic-typography showreels and WebGL motion videos with synthesized music in code.",
+  "overview": [
+    "Kinetic Reel produces editorial motion-graphics videos—such as portfolio showreels, product promos, and website intro films—entirely in code without After Effects or generative video models. Written in English (with support for small Chinese annotations), it is modeled on an 84-second portfolio example that pairs bold black, cream, and lime aesthetics with technical HUD labels.",
+    "It combines a crisp 2D typography canvas with Three.js generative 3D layers—particle terrains, liquid marble, chrome knots, and condensing particle clouds—plus a WebGL post-processing pass. Unlike template editors, it synthesizes its own musical score in Node from the exact same cue timeline so every cut, counter, and visual impact lands on the beat, and labels illustrative diagrams transparently as schematic.",
+    "The output is a 1080p MP4 video plus an optional compressed web copy and a ready-to-use interactive site-intro player featuring autoplay fallbacks, skip and mute controls, and Cloudflare Worker range-request support. You will also need to review sound balance via generated audio spectrograms since the agent cannot hear the music."
+  ],
+  "capabilities": [
+    "Combines condensed display typography, mono HUD micro-labels, and Three.js generative 3D scenes in a single pipeline.",
+    "Synthesizes an original beat-locked score in Node directly from the video's cue and chapter timeline.",
+    "Joins shots with shape-continuity transitions such as zooming through elements or expanding iris reveals.",
+    "Enforces factual scoping on metrics and automatically marks illustrative diagrams or placeholders as schematic.",
+    "Inspects chapter contact sheets, full-res stills, transition strips, and audio spectrograms before final delivery.",
+    "Bundles an interactive website intro player with sound toggles, reduced-motion handling, and multi-resolution web encodes."
+  ],
+  "useCases": [
+    "You have a resume or list of three engineering projects and want a 60-second motion-design portfolio reel.",
+    "You want a bold, typography-driven intro film that plays fullscreen when visitors land on your personal website.",
+    "You need a fast-paced product launch reel featuring kinetic stats, state-machine animations, and beat-synced audio.",
+    "You want to re-cut or extend an existing code-based work reel with new chapters while keeping the exact visual grammar."
+  ],
+  "howItWorks": [
+    "Scaffolds a new reel project from the template and aligns with you on chapter pacing and which project should lead.",
+    "Writes a storyboard grounding every number in your source facts and defines exact beat and chapter timestamps in a cues file.",
+    "Builds each shot with 2D typography, Three.js backgrounds, and shape transitions, checking contact sheets and transition strips along the way.",
+    "Synthesizes and normalizes the score from the timeline, renders frames in parallel via headless Chrome, and encodes the MP4 and optional web versions."
+  ],
+  "requirements": [
+    "Node.js (for running the build scripts, headless Chrome driver, and audio synthesizer)",
+    "Google Chrome installed for frame-by-frame WebGL and Canvas 2D rendering",
+    "ffmpeg installed for loudness-normalizing the synthesized score and encoding the MP4 and web video copies"
+  ],
+  "examplePrompts": [
+    "Make a 60-second kinetic-typography showreel highlighting the three AI projects in my resume.",
+    "Build a 20-second motion-graphics product intro video with a synthesized beat-locked soundtrack.",
+    "Create a portfolio reel plus the fullscreen site-intro player page for my personal domain.",
+    "Add a new 15-second chapter to our existing work reel without breaking the beat timing."
+  ],
+  "tags": ["motion graphics", "showreel", "kinetic typography", "threejs", "webgl"]
+}

@@ -1,0 +1,44 @@
+{
+  "tagline": "Formats Chinese official materials into print-ready DOCX files compliant with the GB/T 9704-2012 government document standard.",
+  "overview": [
+    "A Chinese official document formatting tool (gongwen paiban) for administrative staff, public-sector teams, and organizations preparing formal Chinese materials that follow China's GB/T 9704-2012 standard. It converts structured Markdown drafts into A4 Word documents configured with the standard 156 mm by 225 mm text area, official Chinese typography, two-character paragraph indents, and strict page-number placement.",
+    "Using bundled Node.js generator and verifier scripts, the tool distinguishes between ordinary drafts—which omit red headers—and formal dispatches supporting either preprinted letterhead spacing or full electronic red headers. It maps four Chinese heading levels to Word and WPS outline styles for updatable tables of contents, supports letters, commands, minutes, horizontal tables, joint issuing agencies, sequential attachments, and bottom-anchored colophons, and rejects malformed document numbers or dates.",
+    "A companion verification script checks DOCX structure, renders pages via LibreOffice when installed, and warns if required XiaobiaoSong or FangSong fonts are missing on the host machine. The tool handles layout only: it does not bundle official seal images, judge institutional authority, or replace a final visual check in Word or WPS before printing."
+  ],
+  "capabilities": [
+    "Generates A4 DOCX files matching GB/T 9704-2012 margins, grid spacing, and standard Chinese typography.",
+    "Separates ordinary drafts from formal dispatches with preprinted letterhead spacing or full digital red headers.",
+    "Supports specialized layouts for letters, commands, meeting minutes, horizontal tables, and joint agency dispatches.",
+    "Maps four Chinese heading levels to Word and WPS outline styles for updatable tables of contents.",
+    "Formats sequential or detached attachments and anchors the colophon cleanly to the final page bottom.",
+    "Validates document numbers and dates and runs an automated DOCX checker for formatting compliance."
+  ],
+  "useCases": [
+    "You drafted a formal Chinese notice in Markdown and need a print-ready DOCX calibrated to line up on preprinted red-header stationery.",
+    "You are preparing a multi-level internal report that needs proper GB/T 9704-2012 fonts and an updatable Word or WPS table of contents without red headers.",
+    "You need to package a formal dispatch together with multiple ordered Markdown attachments and a properly positioned bottom colophon.",
+    "You want to verify that document reference numbers, date formatting, and page-number placement meet official layout rules before sending files to print."
+  ],
+  "howItWorks": [
+    "The agent confirms which document mode you need—ordinary draft, formal preprinted or digital letterhead, letter, command, minutes, or horizontal table—so red headers are never added by mistake.",
+    "It prepares your Chinese Markdown headings, document number, issuer metadata, and any attachment files according to the standard formatting rules.",
+    "It runs the bundled Node.js generator script to build the DOCX with exact millimeter layout anchors, Word and WPS outline styles, and colophon placement.",
+    "It runs the companion Node.js verifier script (and optional LibreOffice PDF conversion) to validate structure and report any missing standard fonts before you inspect the file in Word or WPS."
+  ],
+  "requirements": [
+    "Node.js installed locally to run the DOCX generator and verification scripts",
+    "Microsoft Word or WPS Office with standard Chinese official fonts (FangSong and XiaobiaoSong) installed on the target printing computer",
+    "Optional LibreOffice (soffice) and unzip if running headless PDF conversion and automated visual audits"
+  ],
+  "examplePrompts": [
+    "Format notice.md as a formal Chinese official DOCX formatted for preprinted red-header paper with a 72 mm top margin.",
+    "Convert this Chinese internal report into an ordinary GB/T 9704-2012 DOCX with centered page numbers and no red header.",
+    "Generate a joint-agency official document DOCX with two attached Markdown appendices and verify the layout."
+  ],
+  "tags": [
+    "gongwen",
+    "chinese",
+    "docx",
+    "formatting"
+  ]
+}

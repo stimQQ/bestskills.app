@@ -1,0 +1,40 @@
+{
+  "tagline": "Guides qualitative researchers through building a rigorous theoretical framework for Braun and Clarke Thematic Analysis.",
+  "overview": [
+    "Ta Framework Builder helps qualitative researchers—defaulting to Chinese with English academic terminology—establish a clear theoretical foundation before coding interview or field data. Built specifically around Braun and Clarke's reflexive Thematic Analysis (TA), it addresses a question generic framework tools often skip: what role theory should actually play in your analysis.",
+    "Instead of slapping a theory label onto a paper after themes are written, it walks you through five structured stages. First, you lock in one of three stances: theory-driven, experiential/inductive, or sensitizing concepts, which determines how you code, name themes, and place theory in the final manuscript. Next, it anchors your core phenomenon, evaluates two to four candidate theories on explanatory power and boundary conditions, and checks whether multiple theories can be combined without philosophical contradiction.",
+    "In the final stage, you operationalize three to six core concepts with original scholarly definitions, study-specific adaptations, observable cues to spot in interview transcripts, and clear relationships across concepts. Everything is saved into a structured Markdown framework document ready for thesis or paper writing, with uncertain sources explicitly flagged so you can verify citations before drafting."
+  ],
+  "capabilities": [
+    "Establishes whether your Thematic Analysis is theory-driven, inductive, or guided by sensitizing concepts before coding starts.",
+    "Drafts a focused two-to-three-sentence core phenomenon statement to anchor theory evaluation.",
+    "Evaluates two to four candidate theories across explanatory mechanisms, boundary conditions, TA compatibility, and internal debates.",
+    "Checks multi-theory integration logic to prevent superficial mixing of incompatible epistemological stances.",
+    "Operationalizes core concepts into observable transcript cues and saves a structured Markdown framework document."
+  ],
+  "useCases": [
+    "You finished qualitative interviews and want to compare three candidate sociological theories before beginning Thematic Analysis coding.",
+    "You are unsure whether your theoretical framework belongs in its own chapter, the methods section, or the discussion section.",
+    "You need clear, citation-backed operational definitions so you can consistently identify theoretical concepts inside interview transcripts."
+  ],
+  "howItWorks": [
+    "The agent asks you to select one of three theoretical stances for your Thematic Analysis: theory-driven, inductive, or sensitizing concepts.",
+    "It helps you clarify your research question, key actors, and core phenomenon in a short anchor statement.",
+    "It guides a structured evaluation of your candidate theories, helps select and justify a primary (and optional secondary) theory, and operationalizes three to six core concepts.",
+    "It saves the completed framework, including guidance on where theory fits in your paper, to a Markdown file in your workspace."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Help me build a theoretical framework for a Thematic Analysis study on how gig workers experience algorithmic control.",
+    "Compare Self-Determination Theory and Labor Process Theory as candidate frameworks for my qualitative interview study.",
+    "I want to use sensitizing concepts in my reflexive TA thesis—walk me through choosing and operationalizing four core concepts.",
+    "Help me decide whether my inductive Thematic Analysis needs a standalone theory chapter or theory in the discussion section."
+  ],
+  "tags": [
+    "thematic analysis",
+    "qualitative",
+    "research",
+    "theory",
+    "academic"
+  ]
+}

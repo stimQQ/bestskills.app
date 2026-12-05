@@ -1,0 +1,43 @@
+{
+  "tagline": "Turns any topic into a self-contained, multi-lesson interactive web course with flashcards, quizzes, and source links.",
+  "overview": [
+    "Lesson Generator is built for teachers, self-learners, and content creators who want a structured mini-course they can open directly in a web browser. Instead of dumping a wall of text or requiring a server or database, it packages lessons into three standalone files: an HTML page, a stylesheet, and a JavaScript file that work offline on any computer.",
+    "Rather than writing one long article, the workflow plans a six-to-eight-lesson sequence first, defining goals, key concepts, objectives, flashcards, and knowledge checks for each unit. It builds a warm, readable course workspace with a left-hand lesson sidebar, flipping flashcards, instant-feedback quiz questions, progress indicators, clickable source cards, and a cumulative final review.",
+    "To keep the browser preview fast and easy to study, each lesson stays concise with two to four objectives, two to three flashcards, and one or two quiz questions. You finish with a working local study page rather than raw notes, though it relies on plain static data rather than saving progress to an external account."
+  ],
+  "capabilities": [
+    "Plans a six-to-eight-lesson course structure with progressive objectives and prerequisites",
+    "Builds a standalone browser course in plain HTML, CSS, and JavaScript without a backend",
+    "Adds interactive in-place flipping flashcards and instant-feedback quiz questions per lesson",
+    "Includes a left-hand table of contents, progress cues, and a cumulative final review",
+    "Renders clickable source cards when web search or external references are requested",
+    "Smoke-tests generated JavaScript logic so lesson switching, cards, and quizzes work"
+  ],
+  "useCases": [
+    "You want to turn a technical topic into a compact eight-lesson study guide you can review in your browser.",
+    "You are teaching a workshop and need a lightweight interactive module with objectives, flashcards, and quick quizzes for attendees.",
+    "You asked an AI for help studying an unfamiliar subject and want structured bite-sized lessons instead of a single long summary."
+  ],
+  "howItWorks": [
+    "Outlines the course title, short description, and a six-to-eight-lesson progression with objectives, flashcards, and checks.",
+    "Stores the course content in a structured JavaScript lesson list so navigation, cards, and quizzes stay synchronized.",
+    "Generates index.html, styles.css, and script.js in your workspace root using a warm, study-focused visual layout.",
+    "Checks that the JavaScript parses cleanly and that lesson buttons, flipping flashcards, quiz feedback, and source links work."
+  ],
+  "requirements": [
+    "A web browser to open and study the generated local HTML course files"
+  ],
+  "examplePrompts": [
+    "Build me an interactive 7-lesson mini-course on how DNS works, with flashcards and a quiz.",
+    "Create a standalone study guide web page for learning basic SQL queries with knowledge checks.",
+    "Turn these notes on behavioral economics into a multi-lesson browser course with clickable source cards.",
+    "Make a single-lesson interactive module with flashcards to review Python list comprehensions."
+  ],
+  "tags": [
+    "learning",
+    "courses",
+    "flashcards",
+    "quizzes",
+    "html"
+  ]
+}

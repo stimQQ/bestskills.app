@@ -1,0 +1,46 @@
+{
+  "tagline": "Generates linked collage first-frame image prompts and beat-synced outfit-change video scripts for short-form fashion reels, in Chinese.",
+  "overview": [
+    "Female Outfit Director is designed for short-video creators and AI visual directors making multi-outfit character transformation clips—such as five-look Hanfu, classical Chinese, or modern fashion collages. Operating in Chinese, it turns a character idea or uploaded reference photo into paired deliverables: a structured collage prompt for the opening image and a beat-synced video timeline that transforms the central figure into each surrounding look.",
+    "What sets it apart from writing prompts manually is strict identity and physics continuity across image and video. It locks character anchors (face, ethnicity, hairstyle, hair ornaments, earrings, and proportions), enforces a five-figure layout with dashed white sticker outlines around four smaller cutouts, and chooses transition mechanics from a bundled library—such as full-figure fly-in overlap, long-sleeve wipes, or folding fans—along with cloth physics, sound cues, and camera rules.",
+    "You get locked parameter summaries, a full opening-frame image prompt, a second-by-second video timeline, a concise video prompt, and strict negative constraints. It relies on external AI image and video generators to render the media, skips plain single-outfit shoots, and defaults to a 9:16 vertical, eight-second format unless you specify otherwise."
+  ],
+  "capabilities": [
+    "Locks character face, age, ethnicity, hair, accessories, and wardrobe parameters across five outfits.",
+    "Builds a five-figure collage layout with one central character and four dashed-outline sticker cutouts.",
+    "Extracts appearance, hairpins, outfits, and layout details directly when you supply a reference image.",
+    "Recommends 4 to 8 contrasting parameter presets before generating prompts if you want creative options first.",
+    "Writes an 8-second beat-synced video script with exact outfit-switch timestamps, motion continuity, and fabric physics.",
+    "Swaps transition effects using a bundled transition library without changing your character, outfits, or framing."
+  ],
+  "useCases": [
+    "You want to create a 9:16 short video where clicking four floating sticker outfits transforms a central Hanfu model.",
+    "You have a character reference photo and want to extend it into a five-look fashion collage and matching transition video.",
+    "You want to browse several contrasting styling and camera presets before committing to a full prompt set.",
+    "You already have an outfit-change script and only want to swap in a fan-wipe or sleeve-wipe transition."
+  ],
+  "howItWorks": [
+    "Checks whether you want direct generation, parameter presets, reference-image extraction, or a transition swap.",
+    "Locks every detail you provided and fills low-risk defaults—such as 9:16 framing, studio lighting, and 8-second length—marking any auto-filled items.",
+    "Builds the opening collage prompt in ten ordered steps so the four smaller cutouts align cleanly with the central pose.",
+    "Selects an appropriate transition mechanism from its reference library and maps four beat-synced switch points across the timeline.",
+    "Outputs the locked parameter table, full image prompt, second-by-second video script, condensed video prompt, and negative constraints."
+  ],
+  "requirements": [
+    "An AI image generator and an image-to-video generator to render the final collage frame and transformation clip.",
+    "An AI assistant with vision support if you plan to upload a reference image for appearance and layout extraction."
+  ],
+  "examplePrompts": [
+    "Create a five-outfit Hanfu collage prompt and an 8-second click-to-change video script for a young Chinese woman.",
+    "Recommend 5 contrasting modern and traditional outfit-change parameter presets before writing the prompts.",
+    "Extract the character, hairstyle, and layout from this reference photo and turn it into a beat-synced video script.",
+    "Keep my existing five-look fashion script, but replace the fly-in transition with a folding-fan reveal."
+  ],
+  "tags": [
+    "video prompts",
+    "outfit change",
+    "short video",
+    "fashion",
+    "chinese"
+  ]
+}

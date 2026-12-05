@@ -1,0 +1,42 @@
+{
+  "tagline": "Drafts compliant Traditional Chinese government documents, legal letters, and citizen petitions tailored to Taiwan's official formats.",
+  "overview": [
+    "Built for civil servants, legal assistants, business owners, and residents or foreign nationals dealing with public agencies in Taiwan, this skill writes formal Traditional Chinese documents that follow Taiwanese administrative and legal conventions. It covers four strict categories: statutory government correspondence, other agency records, legal instruments, and citizen-to-government filings, while intentionally excluding business emails, resumes, and academic papers.",
+    "Rather than generating generic polite prose, it identifies the exact document class first and loads category-specific rules grounded in Taiwan's Official Document Formats Act and Document Processing Manual. It checks upward, downward, and parallel phrasing for internal contradictions, refuses to draft official agency letters if you are not an authorized handler, and reminds users not to submit confidential records per Taiwan Executive Yuan AI guidelines.",
+    "If you write in English or another non-Chinese language, the assistant communicates and clarifies details in your preferred language, produces the submission-ready document in standard Traditional Chinese, and adds a clearly separated plain-language translation alongside practical instructions on where to send it, how to file it, and what to prepare."
+  ],
+  "capabilities": [
+    "Classify requests across government correspondence, agency records, legal documents, and citizen petitions",
+    "Draft official letters, memos, meeting minutes, press releases, and administrative notices to Taiwan standards",
+    "Prepare legal attest letters (存證信函), contracts, MOUs, NDAs, affidavits, and powers of attorney",
+    "Write citizen petitions, applications, and administrative appeals with minimal required personal data",
+    "Catch mismatched honorifics, opening phrases, or authority directions before generating a draft",
+    "Support non-Chinese speakers with English communication, Traditional Chinese output, and side-by-side translations"
+  ],
+  "useCases": [
+    "You are a municipal officer in Taiwan drafting an official notice asking factories to submit inspection reports by a deadline.",
+    "You are a resident or small business owner who needs to send a formal post office legal attest letter (存證信函) to a landlord or vendor.",
+    "You are a foreign resident writing in English who needs a compliant Traditional Chinese petition or administrative appeal plus filing instructions.",
+    "You are preparing for Taiwan's civil service exam and want to practice drafting standard official correspondence."
+  ],
+  "howItWorks": [
+    "Identifies which of the four formal document categories fits your request—or asks you to pick one if the prompt is ambiguous.",
+    "Loads the matching formatting and terminology rules and checks for inconsistent hierarchy directions, unauthorized agency impersonation, or confidential content.",
+    "Prompts only for the necessary sender, recipient, subject, and procedural details without requesting unneeded ID numbers.",
+    "Generates the Traditional Chinese formal document with formatting reminders (paper, font, and sealing notes) plus an English translation and submission guide when requested."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Draft a Taiwan official government letter from an environmental agency notifying local factories of next month's inspection deadline.",
+    "Help me write a Traditional Chinese legal attest letter (存證信函) to request a security deposit refund from my landlord.",
+    "I am an English speaker and need to submit a formal citizen petition to a city bureau in Taiwan—draft it and explain how to send it.",
+    "Check this draft Taiwan government memo for errors in upward versus parallel official phrasing."
+  ],
+  "tags": [
+    "taiwan",
+    "formal-writing",
+    "traditional-chinese",
+    "legal",
+    "government"
+  ]
+}

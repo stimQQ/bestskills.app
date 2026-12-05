@@ -1,0 +1,40 @@
+{
+  "tagline": "Generates high-click WeChat Official Account topic angles and formula-backed Chinese headlines.",
+  "overview": [
+    "Created for Chinese writers and WeChat Official Account operators, especially those covering AI tools and productivity, this workflow focuses strictly on topic selection and headline writing. It draws on seven headline formulas and eight topic templates distilled from over 100 high-performing WeChat articles, while keeping the focus on your own subject rather than copying old tool names.",
+    "Rather than writing full articles or throwing out vague clickbait, it routes your request onto one of two tracks. When you provide a draft, summary, or working title, it extracts hook elements and writes six distinct candidate headlines across six different formulas, complete with character counts, click rationale, and a fulfillment requirement stating what the article body must actually deliver.",
+    "When you only have a keyword or no idea yet, it generates four distinct topic angles paired with three formula-varied headlines each, and can search the web for a timely new tool or event if you start completely blank. Every title notes how the body must fulfill the hook, while banning hollow hype words, fabricated metrics, and near-duplicate rewrites."
+  ],
+  "capabilities": [
+    "Routes requests between headline generation for existing drafts and topic discovery for rough ideas",
+    "Writes six non-overlapping Chinese candidate titles across distinct formulas for any draft",
+    "Includes character counts, click psychology notes, and content fulfillment checks per title",
+    "Generates four topic directions with three varied headlines each from keywords or blank prompts",
+    "Searches current news or tool releases when you have no starting topic",
+    "Blocks hollow clickbait words, fabricated download or star counts, and repetitive title rewrites"
+  ],
+  "useCases": [
+    "You finished writing a WeChat Official Account tutorial and need six distinct Chinese headline options before publishing.",
+    "You have a broad keyword like coding agents and want four timely article angles with supporting evidence ideas.",
+    "You have no topic in mind for this week's Chinese tech newsletter and want a current AI angle to write about."
+  ],
+  "howItWorks": [
+    "Checks whether your input is a concrete draft/topic (Path A) or a loose keyword or blank request (Path B).",
+    "For Path A, pulls key hooks—such as target identity, numbers, conflict, and deliverables—and writes six formula-varied headlines with a top pick.",
+    "For Path B, maps your keyword or a fresh web search result onto four distinct topic templates and pairs each with three candidate titles.",
+    "Runs an internal quality checklist to strip banned buzzwords and formats the final Markdown selection with one recommended starter."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Here is my draft on automating weekly reports with AI; give me six WeChat Official Account headline options.",
+    "I want to write something about AI coding assistants for my WeChat blog—suggest four topic angles and titles.",
+    "I don't know what to write about this week for my Chinese AI newsletter; pick a timely topic and headline."
+  ],
+  "tags": [
+    "wechat",
+    "headlines",
+    "copywriting",
+    "topic-ideas",
+    "chinese"
+  ]
+}

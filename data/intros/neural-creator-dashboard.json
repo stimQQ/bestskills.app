@@ -1,0 +1,48 @@
+{
+  "tagline": "Turns Obsidian or Markdown notes and creator metrics into an interactive local neural-network web dashboard.",
+  "overview": [
+    "Neural Creator Dashboard builds a silver-and-glowing-orb personal web app from your Markdown or Obsidian notes and content performance data. Designed for solo creators, writers, and knowledge workers, it organizes your vault into five animated jellyfish modules—Works, Concept Network, Methods, Ideas, and Drafts—that unfurl tentacles to reveal individual entries on screen.",
+    "Unlike generic note visualizers, it parses both Chinese and English note metadata fields such as views, likes, comments, saves, follower gains, click-through rate, and average watch time, alongside wiki-style double-bracket links and shared tags. Clicking any entry opens a right-hand analysis drawer showing performance stats, backlinks, outgoing links, and two-hop connections.",
+    "The finished dashboard is a self-contained React and Vite web app that runs entirely on your own machine with zero internet requests or external AI calls, keeping your private notes out of Git commits by default. Note that current versions carry the PolyForm Noncommercial 1.0.0 license, which covers learning and personal non-commercial use only."
+  ],
+  "capabilities": [
+    "Clone and run a local React and Vite creator dashboard with animated orb and five jellyfish modules.",
+    "Import Obsidian or Markdown folders automatically by directory name or custom folder flags.",
+    "Parse Chinese and English performance metrics including views, likes, saves, shares, CTR, and duration.",
+    "Map wiki-style double-bracket links and shared topic tags into bidirectional and two-hop relationship graphs.",
+    "Customize brand name, center label, avatar, theme colors, and background media locally.",
+    "Verify core animations and build a static dist bundle ready for personal hosting."
+  ],
+  "useCases": [
+    "You track video scripts, published posts, and content metrics in Obsidian and want one visual hub to spot top performers and connected ideas.",
+    "You are a solo creator with notes in Chinese or English who prefers a private local dashboard that never sends your drafts to cloud AI.",
+    "You want to inspect how your creative methods, topic tags, and past works link together before planning next week's posts.",
+    "You want a custom static showcase site for your non-commercial knowledge base and creative archive."
+  ],
+  "howItWorks": [
+    "Clones the neural-creator-dashboard template repository to your chosen folder, installs npm dependencies, and launches a sample preview in your browser.",
+    "Asks permission and the path to your Markdown or Obsidian folder, then runs the local import script to convert notes and metadata into src/data/my-data.js.",
+    "Links double-bracket references and multi-note tags into concept nodes and two-hop connection panels without making any network calls.",
+    "Applies any branding, avatar, color, or media customizations you request in src/config.js and theme files.",
+    "Runs npm run verify and npm run build to confirm the interactive animations pass checks and produce static web files."
+  ],
+  "requirements": [
+    "Git (or downloading the repository ZIP manually from GitHub)",
+    "Node.js 20.19+ or 22.12+ with npm",
+    "A modern desktop web browser to view and interact with the local dashboard",
+    "Non-commercial use only under the PolyForm Noncommercial 1.0.0 license unless you obtain separate commercial licensing"
+  ],
+  "examplePrompts": [
+    "Set up a Neural Creator Dashboard from my Obsidian vault and preview it locally in the browser.",
+    "Import my Chinese works and ideas folders into the dashboard with my account name and follower count.",
+    "Customize the dashboard title, colors, and center avatar for my personal knowledge base.",
+    "Run the verification and build steps so I have a working static creator dashboard."
+  ],
+  "tags": [
+    "obsidian",
+    "dashboard",
+    "knowledge-graph",
+    "creators",
+    "markdown"
+  ]
+}

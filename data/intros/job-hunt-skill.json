@@ -1,0 +1,45 @@
+{
+  "tagline": "Searches public job boards and company career pages to build a deduplicated, searchable HTML job tracker matched to your resume.",
+  "overview": [
+    "Job Hunt Skill turns a resume, career goal, or sample job post into a structured, searchable single-file HTML job list instead of a handful of one-off links. Written in Chinese (while supporting searches across English and international listings like LinkedIn), it is built for job seekers who want a complete, verifiable candidate pool they can filter, inspect, and update over time.",
+    "Rather than running one broad keyword search that misses roles, it builds a profile strictly from evidence in your resume and expands it into 6 to 12 focused queries covering exact titles, adjacent titles, core skills, domains, scope, and target companies. It deduplicates results by job ID or company-title-location, keeps every role that passes hard filters like location and full-time status, and labels each detail as verified, partial, inferred, or unknown so missing facts like salary or visa sponsorship are never invented.",
+    "The output is a local HTML report with search, quick filters, match tiers for full job descriptions, and direct links to each posting, plus an update mode that merges new listings into an older report while tracking first-seen dates. It never auto-applies, asks for passwords, or bypasses login walls, switching to public career pages or clickable search links when blocked."
+  ],
+  "capabilities": [
+    "Extracts a structured search profile from your PDF, Word, HTML, or plain-text resume without fabricating skills.",
+    "Runs 6 to 12 targeted queries across company career pages, public LinkedIn listings, and web search results.",
+    "Deduplicates postings by canonical job ID or normalized company, title, and location.",
+    "Tags every field with its evidence level and marks missing salary, date, or visa details as unverified.",
+    "Generates a single-file HTML report with live search, filters, match ranges, and direct application links.",
+    "Merges newly discovered roles into an existing HTML report while preserving first-seen and last-checked dates."
+  ],
+  "useCases": [
+    "You are starting a job search and want every matching role from the last 30 days organized in one filterable table.",
+    "You pasted a list of LinkedIn job links and want them deduplicated, checked against your resume, and ranked by fit.",
+    "You have one dream job description and want to find similar openings across adjacent titles and target companies.",
+    "You ran a search last week and want to update your saved HTML tracker with only the newly posted roles."
+  ],
+  "howItWorks": [
+    "You share your resume, target role or location, and optionally a sample job description or existing job list.",
+    "The agent drafts a short search profile from your verified experience and generates 6 to 12 complementary search queries.",
+    "It collects public job postings from career pages and search engines, stopping cleanly if a site shows a login wall or rate limit.",
+    "It scores roles with full job descriptions, marks evidence confidence on every field, and writes a searchable HTML file to disk."
+  ],
+  "requirements": [
+    "Web search or browser tools to discover live job postings (without them, the agent can only organize links you supply or generate clickable search queries).",
+    "Local file write access to save and update the HTML job tracker."
+  ],
+  "examplePrompts": [
+    "Use my resume to search for senior product designer roles in San Francisco or remote and build an HTML job list.",
+    "Find open roles similar to this sample job description posted in the last 30 days.",
+    "Deduplicate these LinkedIn job URLs, compare them against my background, and put them in a searchable table.",
+    "Update my existing job-hunt HTML report with new openings from this week."
+  ],
+  "tags": [
+    "job search",
+    "career",
+    "linkedin",
+    "html report",
+    "chinese"
+  ]
+}

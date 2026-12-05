@@ -1,0 +1,40 @@
+{
+  "tagline": "Structures and drafts formal academic papers in IEEE or ACM style with scholarly tone, numbered citations, and iterative section reviews.",
+  "overview": [
+    "Research Paper Writer helps computer science and engineering researchers, graduate students, and technical authors draft formal conference, journal, or survey papers that meet scholarly publication standards. It guides you step by step from clarifying your research scope and audience through outlining, iterative section drafting, citation formatting, and final consistency checks.",
+    "Rather than producing generic essays, it applies a nine-section scholarly structure—covering title, abstract, introduction, related work, methodology, implementation, evaluation, discussion, conclusion, and references—and drafts the core methodology before writing the abstract last. It includes formatting rules for IEEE (two-column A4 layout, Times New Roman sizing, numbered citations) and ACM proceedings (single-column abstract with CCS Concepts and keywords), along with attached PDF layout templates and style guides.",
+    "You remain responsible for supplying the underlying research topic, experimental setup, data, and findings, because the agent structures and writes around your real technical contributions rather than inventing results. For a full paper, it also expects at least 15 to 20 scholarly references and asks clarifying scope questions before starting."
+  ],
+  "capabilities": [
+    "Clarify target venue, paper length, research contribution, and IEEE or ACM formatting preference before drafting.",
+    "Build a nine-section academic outline tailored to experimental studies or literature surveys.",
+    "Draft sections iteratively—starting with methodology and writing the self-contained abstract last—in formal third-person prose.",
+    "Apply IEEE two-column or ACM proceedings layout rules, figure/table caption placement, and numbered citation formatting.",
+    "Review completed drafts for acronym definitions, baseline comparisons, terminology consistency, and stated limitations."
+  ],
+  "useCases": [
+    "You have experimental results for a new detection algorithm and need a complete IEEE-style conference draft built around your data.",
+    "You want to organize a literature survey on a technical topic with a clear taxonomy and explicit comparisons across existing methods.",
+    "You need to reformat a technical report into an ACM-style paper with CCS Concepts, keywords, and consistent numbered references."
+  ],
+  "howItWorks": [
+    "Clarify your main research question, target venue (conference or journal), desired length, and IEEE or ACM format while gathering your notes and data.",
+    "Create a section-by-section outline identifying core points and where tables or figures belong.",
+    "Draft the paper iteratively—methodology first, then introduction, related work, evaluation, discussion, conclusion, and the abstract last.",
+    "Insert numbered in-text citations and build a reference list following IEEE or ACM style conventions.",
+    "Review the full draft for logical flow, defined acronyms, matched abstract claims, and clear discussion of limitations."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Help me draft an 8-page IEEE conference paper on my new algorithm for detecting hallucinations in vision-language models.",
+    "Create a detailed outline for a survey paper on context-aware systems over the last five years in ACM format.",
+    "Turn these experimental notes, baseline metrics, and ablation results into the Evaluation and Discussion sections of an IEEE paper."
+  ],
+  "tags": [
+    "academic",
+    "research-paper",
+    "ieee",
+    "acm",
+    "writing"
+  ]
+}

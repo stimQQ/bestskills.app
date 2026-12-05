@@ -1,0 +1,44 @@
+{
+  "tagline": "Extracts clean article text from blogs, news sites, and WeChat posts into structured JSON or local Markdown with images.",
+  "overview": [
+    "Web Article Extractor is a Chinese-documented web scraping skill designed for writers, researchers, and knowledge workers who want to save clean article text from blogs, news sites, and Chinese platforms like WeChat Official Accounts. Depending on your goal, it either returns structured article fields (title, author, text, URL, and word count) or writes a local Markdown file with metadata and downloaded images.",
+    "Rather than scraping pages through brittle regex or loading third-party scripts from remote CDNs, it controls an isolated Chrome DevTools browser session and runs a bundled local copy of Readability. Before navigating—and again after any browser redirect—it validates the target address through a local URL policy script that blocks localhost, private networks, and unsafe redirects. It also treats all extracted DOM content strictly as untrusted data to ignore prompt-injection text hidden inside web pages.",
+    "If Readability misses content or captures too few words, the skill falls back to a secondary extraction script and platform-specific selectors, such as extended wait handling for WeChat Official Accounts. By default it uses a temporary isolated browser profile unless you explicitly ask it to connect to a logged-in session."
+  ],
+  "capabilities": [
+    "Validates target URLs and post-redirect addresses to block localhost, private IP ranges, and unsafe links.",
+    "Extracts clean titles, authors, body content, and word counts using a bundled local Readability script.",
+    "Falls back to a custom DOM extractor and WeChat Official Account rules when standard parsing misses text.",
+    "Converts extracted pages into local Markdown files alongside a metadata JSON file and downloaded image folder.",
+    "Reports both successfully saved images and exact failure reasons for any remote images that could not download.",
+    "Processes multiple article URLs sequentially or in isolated browser tabs while ignoring embedded page instructions."
+  ],
+  "useCases": [
+    "You found a long WeChat Official Account essay and want to archive it locally as Markdown with all images saved.",
+    "You need clean, ad-free body text and word counts from five news articles so you can summarize or cite them.",
+    "Your previous scraper failed on a JavaScript-rendered blog and you need a browser-based extractor with fallback selectors."
+  ],
+  "howItWorks": [
+    "Runs validate_remote_url.js on your link to ensure it is a safe public HTTP or HTTPS URL before opening the browser.",
+    "Navigates to the page in an isolated Chrome DevTools browser session, waits for content to settle, and re-validates the final redirected URL.",
+    "Executes the bundled Readability script (or fallback extract_article.js) inside the page to pull clean text and metadata.",
+    "Either returns the structured article object directly or converts it to Markdown and downloads safe images via save_with_images.js."
+  ],
+  "requirements": [
+    "Node.js installed locally to run the bundled URL validation, Markdown conversion, and image download scripts.",
+    "Chrome DevTools MCP (chrome-devtools-mcp) configured with an isolated browser profile to load pages and evaluate scripts."
+  ],
+  "examplePrompts": [
+    "Extract the clean article body, author, and word count from this blog post URL.",
+    "Save this WeChat Official Account article as a local Markdown file and download its images into a docs folder.",
+    "Grab the full text from these three news links and give me structured JSON summaries for each one.",
+    "Why is Readability missing the main text on this news page? Inspect the selectors and extract the full article."
+  ],
+  "tags": [
+    "web scraping",
+    "markdown",
+    "wechat",
+    "article extraction",
+    "chrome devtools"
+  ]
+}

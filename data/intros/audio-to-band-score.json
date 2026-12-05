@@ -1,0 +1,47 @@
+{
+  "tagline": "Turns a mixed song recording into a playable five-piece school band score, delivered as MIDI, PDF, and editable MuseScore files.",
+  "overview": [
+    "Audio To Band Score is built for school bands, amateur musicians, and arrangers who have a mixed song recording and need playable sheet music for a five-piece lineup: lead guitar, rhythm guitar, bass, keyboard, and drums. Written in Chinese, it defaults to an amateur-intermediate difficulty level while keeping the original song's harmony, groove, sections, and signature riffs intact.",
+    "Instead of dumping noisy raw transcription onto a page, the skill enforces a multi-stage audio and notation pipeline using only free, open-source local tools. It separates stems with both four-source and six-source Demucs models, keeps vocals out of the band parts, splits lead and rhythm guitar by musical role, and transcribes pitched instruments and drum hits on a unified beat grid.",
+    "It then checks lead guitar and bass lines for real hand-position, string-crossing, and fret playability—automatically simplifying unplayable stretches in up to three repair passes without deleting core notes—audits rhythm timing and pitch fidelity against independent audio evidence, and exports via MuseScore Studio into three fixed deliverables: MIDI, A4 portrait PDF, and editable .mscz."
+  ],
+  "capabilities": [
+    "Separates a mixed song into vocal, drum, bass, guitar, and keyboard stems using four- and six-source Demucs models.",
+    "Arranges five band parts—lead guitar TAB, rhythm guitar TAB, bass TAB, grand-staff keyboard, and drums—aligned to one grid.",
+    "Checks lead guitar and bass fingerings, fret positions, and string crossings, repairing unplayable passages automatically.",
+    "Audits tempo anchors, rhythm timing, and pitch fidelity against independent audio evidence before final export.",
+    "Customizes difficulty, tuning, key, capo, or cut length while running entirely on free local tools without paid APIs."
+  ],
+  "useCases": [
+    "Your campus band wants to cover a pop or rock track for a concert and has only the original MP3 recording.",
+    "You need simplified intermediate TABs for rhythm guitar and bass while keeping the song's iconic intro riff intact.",
+    "A music club needs both printable PDF sheet music for rehearsal and an editable MuseScore file to tweak voicings later.",
+    "You want to transpose an arrangement or add a guitar capo so your vocalist and guitarist can play it comfortably."
+  ],
+  "howItWorks": [
+    "You share a song recording and any preferences for difficulty, key, tuning, capo, or song length.",
+    "The agent runs Demucs to split the audio into stems, detects beats, meter, and chords, and extracts note and drum candidates.",
+    "It assigns playable parts across the five instruments, runs playability and rhythm audits, and repairs awkward fingerings.",
+    "It builds deterministic MusicXML from compact event data and uses MuseScore Studio to export .mscz, .pdf, and .mid files."
+  ],
+  "requirements": [
+    "Python 3 (Python 3.11 recommended) with Demucs, NumPy, SoundFile, and PyTorch for stem separation.",
+    "Optional Python music tools such as Basic Pitch, librosa, pretty_midi, mido, and music21 for note and beat detection.",
+    "FFmpeg (system binary or imageio-ffmpeg) for audio handling.",
+    "MuseScore Studio installed locally to compile and export .mscz, PDF, and MIDI files.",
+    "Internet access on first run to download open-source Demucs model weights."
+  ],
+  "examplePrompts": [
+    "Turn this MP3 song into a playable 5-piece school band arrangement in MIDI, PDF, and MSCZ",
+    "Transcribe this track for our campus band at intermediate difficulty with a capo on fret 2 for rhythm guitar",
+    "Create a simplified bass and dual-guitar band score from this live recording, keeping the main chorus riff",
+    "Arrange just the first verse and chorus of this song for our 5-person student band and export the MuseScore file"
+  ],
+  "tags": [
+    "sheet music",
+    "music transcription",
+    "band arrangement",
+    "musescore",
+    "chinese"
+  ]
+}

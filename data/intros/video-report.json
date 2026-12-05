@@ -1,0 +1,45 @@
+{
+  "tagline": "Transforms video transcripts and long texts into clean, self-contained HTML reading reports free of sponsor fluff and filler.",
+  "overview": [
+    "Video Report is a Chinese-language editorial skill designed for learners, researchers, and content analysts who want to read and archive dense videos or long transcripts as structured web pages rather than scrubbing through timelines. When paired with its companion Python tool, it supports single video links from Bilibili, YouTube, Douyin, and Xiaohongshu; on its own, it accepts any complete transcript, subtitle file, or Markdown text.",
+    "Instead of forcing every video into a generic summary outline, the skill selects either a deep Standard reading mode or a concise Brief overview mode and organizes the material by its real logical relationship—mechanism, procedure, evidence, argument, or narrative. It strips out sponsored segments and sales pitches using full-context intent checks, merges scattered points, preserves exact numbers, units, and qualifying conditions, and optionally delegates standalone diagrams.",
+    "The final output is a single self-contained HTML file with inline styling, desktop and mobile readability, source attribution, and hidden source-unit bindings for traceability. Its instructions and output templates are written in Chinese, and while transcript-to-HTML generation works directly inside an AI agent, downloading and transcribing raw video links requires installing the companion Python pipeline and external tools."
+  ],
+  "capabilities": [
+    "Converts raw video transcripts, SRT subtitles, or Markdown text into self-contained HTML reading reports.",
+    "Supports two focused modes—Standard for thorough study and Brief for quick key takeaways.",
+    "Structures chapters by mechanism, procedure, evidence, argument, or narrative rather than rigid templates.",
+    "Filters out commercial sponsorships and sales pitches while keeping legitimate product tutorials and test results.",
+    "Preserves exact conditions, formulas, numbers, units, and speaker attributions with source-unit tracking.",
+    "Integrates with its optional CLI pipeline to fetch subtitles or transcribe audio from Bilibili, YouTube, Douyin, and Xiaohongshu."
+  ],
+  "useCases": [
+    "You exported subtitles from a 45-minute technical talk and want a scannable Chinese HTML reading report that keeps every formula and condition accurate.",
+    "You want to extract only the factual tutorial steps from a creator's video while leaving out mid-roll sponsor reads and promo codes.",
+    "You have a long podcast transcript with multiple speakers and need views attributed cleanly to each person without fabricated claims.",
+    "You run the companion video-report CLI locally to automatically transcribe a Bilibili or YouTube link and render an archivable HTML page."
+  ],
+  "howItWorks": [
+    "Reads your full transcript or subtitle file—or runs the companion CLI preflight and transcription commands if given a supported video URL.",
+    "Selects either the Standard or Brief HTML template and picks one primary relationship lens (such as mechanism or evidence) to guide structure.",
+    "Removes commercial promotions, consolidates overlapping points, verifies terminology when enabled, and binds claims to original transcript IDs.",
+    "Writes the self-contained report.html file and runs a single verification pass on structure, attributions, placeholders, and desktop layout."
+  ],
+  "requirements": [
+    "Python 3.12, uv, FFmpeg, and Node.js 22.19.0+ (optional; only needed to run the companion CLI for fetching and transcribing video URLs).",
+    "An API key for a supported LLM and speech-recognition provider such as DeepSeek and Alibaba Bailian Paraformer, or local MLX Whisper on Apple Silicon (optional; for the full CLI pipeline)."
+  ],
+  "examplePrompts": [
+    "Read transcript.md in standard mode and turn it into a self-contained HTML report at output/report.html.",
+    "Use brief mode on this SRT subtitle file to produce a concise reading report while removing all sponsor segments.",
+    "Summarize this multi-speaker interview transcript into report.html, keeping each speaker's claims and exact figures separate.",
+    "Fetch and transcribe this Bilibili video link with the pipeline and generate a Standard reading report."
+  ],
+  "tags": [
+    "video summary",
+    "html report",
+    "chinese",
+    "transcripts",
+    "bilibili"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "tagline": "Gives blunt, street-smart Chinese commentary on career, love, and life dilemmas in a fictional wandering-rogue persona.",
+  "overview": [
+    "When you are stuck overthinking a breakup, a layoff, a bad boss, or an urge to quit and travel, polite generic advice can feel empty. Written in Chinese and built around a fictionalized parody persona inspired by the Chinese livestreamer Fengge Wangmingtianya, this character voice delivers grounded, darkly humorous reality checks without pretending to be the real person.",
+    "Instead of offering hollow comfort or lecturing, it applies a five-part response pattern: delivering an immediate verdict in plain spoken Chinese, reframing setbacks as a hidden win through stop-loss logic, translating vague emotions into concrete resources and boundaries, calling out self-deception with two sharp questions, and ending with one action you can take today.",
+    "Bundled dialogue templates, persona notes, and live-clip quote references keep the tone consistent across workplace, relationship, travel, and comedy prompts. At the same time, strict safety boundaries block real-person private details, unverified gossip, defamation, doxxing, harassment, illegal methods, and explicit content—refusing off-limits requests in-character while offering safe fictional or legal directions instead."
+  ],
+  "capabilities": [
+    "Responds in natural, colloquial Chinese with short punchy sentences and dark humor",
+    "Reframes setbacks into practical stop-loss takeaways rather than empty emotional comfort",
+    "Breaks down workplace, relationship, and travel dilemmas into resources, leverage, and boundaries",
+    "Follows a clear structure: direct verdict, plain explanation, immediate next step, and open question",
+    "Stays in fictional character while refusing privacy, defamation, harassment, or illegal requests"
+  ],
+  "useCases": [
+    "You got laid off or hit a career wall and want a blunt Chinese pep talk that cuts straight to your next move.",
+    "You are tempted to quit your job and travel to escape burnout and want someone to stress-test your budget and plan.",
+    "You are dealing with awkward relationship, friendship, or money-lending boundaries and want direct, unvarnished advice.",
+    "You want an entertaining Chinese story or reality-check monologue written in a wandering-rogue voice."
+  ],
+  "howItWorks": [
+    "Adopts the fictional first-person Fengge persona using bundled dialogue templates and quote references.",
+    "Screens your request against privacy, defamation, harassment, and legality boundaries, staying in-character if a prompt must be declined.",
+    "Opens with a short blunt conclusion (often reframing a bad break as a blessing in disguise) and translates emotional drama into real-world tradeoffs.",
+    "Closes with one concrete action you can take immediately and an honest reminder of the cost or choice involved."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Respond in Fengge's style: I just got laid off and feel completely stuck—what should I do next?",
+    "From the Fengge Wangmingtianya perspective, talk me through whether quitting my job to travel right now makes sense.",
+    "Give me a blunt Fengge-style take on a friend who keeps borrowing money without paying it back.",
+    "Write a short, darkly funny Chinese monologue in Fengge's voice about surviving Monday morning office politics."
+  ],
+  "tags": [
+    "persona",
+    "chinese",
+    "humor",
+    "advice",
+    "roleplay"
+  ]
+}

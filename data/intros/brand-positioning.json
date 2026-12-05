@@ -1,0 +1,34 @@
+{
+  "tagline": "Carves out a defensible market position for your brand with category framing, competitor mapping, proof points, and clear boundaries.",
+  "overview": [
+    "Brand Positioning is built for brand strategists, founders, and marketers trying to stand out in a crowded category where products start to sound alike. Rather than polishing surface messaging, it guides you through defining the specific mental territory a brand owns in a customer's mind so buyers immediately see how it differs from alternatives and why it is the obvious choice.",
+    "Rather than just writing a single slogan, the skill checks for an existing brand-context file in your project to avoid repeating questions, gathers six core market inputs, and produces a 7-part positioning package. It challenges your stated category against what customers actually compare, plots 4 to 6 competitors across two axes in text, drafts internal and public-facing positioning statements, backs them with concrete proof points, and lists what the brand refuses to be.",
+    "You end up with a concise 20-to-30-word positioning summary alongside an audit against four common red flags, such as table-stake differentiators, unsubstantiated claims, or target audiences that are too broad to own. Because the skill operates solely through text without external design tools, the two-axis competitive landscape map is written out in prose rather than rendered as a graphic."
+  ],
+  "capabilities": [
+    "Reads an existing brand context file if available so you do not have to repeat background details.",
+    "Evaluates stated, actual, and opportunity categories to recommend the strongest framing.",
+    "Maps 4 to 6 direct, indirect, and emerging competitors across two strategic axes in text.",
+    "Generates a formal positioning statement plus internal strategic and public conversational versions.",
+    "Defines 4 to 5 factual proof points and 3 to 4 explicit boundaries of what the brand refuses to do.",
+    "Flags positioning weaknesses like table-stake claims or overly broad target audiences."
+  ],
+  "useCases": [
+    "Your product sounds almost identical to three rivals and you need to find an unclaimed space in the market.",
+    "You are repositioning an established company and want to test whether an adjacent category gives you a stronger edge.",
+    "Your team needs a clear positioning statement and concrete proof points before writing website copy or sales decks."
+  ],
+  "howItWorks": [
+    "The agent checks for a saved brand-context file in your workspace and asks only for missing details across six areas.",
+    "It challenges your category framing, maps competitors along two contrasting axes, and identifies unclaimed territory.",
+    "It drafts your positioning territory, three versions of the positioning statement, proof points, and 'not for us' boundaries.",
+    "Finally, it condenses the work into a 20-to-30-word summary and checks the result against four positioning red flags."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Help me position this B2B SaaS brand—we sound too similar to our top competitors.",
+    "Define our positioning statement, proof points, and competitive map for a crowded skincare market.",
+    "Where do we sit in the market right now, and what category framing should we own?"
+  ],
+  "tags": ["brand positioning", "differentiation", "competitor analysis", "marketing", "strategy"]
+}

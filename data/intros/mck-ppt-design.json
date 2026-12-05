@@ -1,0 +1,40 @@
+{
+  "tagline": "Generates McKinsey-style PowerPoint decks through a gated five-stage workflow with 62 layouts and overflow checks.",
+  "overview": [
+    "Mck PPT Design is a Chinese-documented presentation skill for consultants, analysts, and executives building strategy decks, pitch decks, quarterly reviews, and board presentations in PowerPoint. It wraps python-pptx in a custom engine called MckEngine that provides 62 active layout methods across eight categories, from frameworks and comparisons to data dashboards.",
+    "Rather than generating an entire deck in one uncontrolled pass, it enforces a five-stage pipeline: brief, outline, content JSON, rendering, and delivery. Two mandatory Python gate scripts validate argument schemas, text budgets, spacing, legend consistency, and visual overlaps before the agent is allowed to declare a deck complete or move forward.",
+    "You get a clean, editable .pptx file with native circular charts (donuts, pies, gauges), consistent action titles, source citations, and optional AI-generated cover artwork via Tencent Hunyuan 2.0. Because every slide must fit predefined layout limits and pass automated checks, freeform decorative slides are restricted, though a fast-track skips early gates for short text decks."
+  ],
+  "capabilities": [
+    "Builds editable .pptx presentations using 62 MckEngine layouts covering frameworks, comparisons, timelines, dashboards, and charts.",
+    "Renders circular donut, pie, and gauge charts using native PowerPoint shapes to avoid broken chart XML or corruption.",
+    "Enforces a structured five-stage pipeline from audience brief and outline through content validation and final QA.",
+    "Runs automated S3 content and S4 PowerPoint gate scripts to catch text overflow, font mismatches, and parameter errors.",
+    "Supports checkpoint recovery so interrupted multi-slide deck projects can resume from the last completed stage.",
+    "Adds optional Tencent Hunyuan 2.0 cover images with cutout styling, cool grey-blue tinting, and ribbon accents."
+  ],
+  "useCases": [
+    "You need a 15-slide board strategy review with action-sentence titles, 2x2 matrices, donut charts, and source footnotes.",
+    "You have quarterly business data and want a consultant-style presentation that passes strict spacing and overflow checks.",
+    "You started a large deck earlier and want the agent to inspect project files and resume from the exact unfinished stage.",
+    "You need a quick five-slide summary deck without charts using the skill's fast-track mode while still passing final QA."
+  ],
+  "howItWorks": [
+    "Gathers audience, presentation goal, duration, key messages, and data sources into a project brief.",
+    "Designs a slide-by-slide outline matching duration limits (roughly one slide per minute) with action-sentence titles and approved layouts.",
+    "Populates slide copy and chart numbers into content.json and runs gate_check_s3.py to verify character budgets and API formats.",
+    "Generates the .pptx via MckEngine Python code, runs gate_check.py to inspect errors, and fixes any flagged user-code layout issues.",
+    "Delivers the verified .pptx file and logs any repeatable layout or CJK rendering lessons for future decks."
+  ],
+  "requirements": [
+    "Python 3 with python-pptx and lxml installed (plus the mck-ppt package or skill directory on Python's path).",
+    "Optional: Tencent Hunyuan 2.0 image generation access if you want AI-generated cover artwork."
+  ],
+  "examplePrompts": [
+    "Build a 12-slide board presentation summarizing our Q1 strategy review with timelines, 2x2 matrices, and KPI charts.",
+    "Turn this market research report into a consulting-style PowerPoint deck for a 15-minute executive briefing.",
+    "Make a fast 5-slide text-only pitch deck from these notes and run the final QA check.",
+    "Continue building the PowerPoint project in this folder from where we left off."
+  ],
+  "tags": ["powerpoint", "consulting slides", "mckinsey", "presentations", "python-pptx"]
+}

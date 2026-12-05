@@ -1,0 +1,33 @@
+{
+  "tagline": "Matches Chinese one-person companies and early startups with verified national and local subsidies, compute vouchers, and grant checklists.",
+  "overview": [
+    "OPC Policy Navigator helps one-person companies and early-stage founders in China figure out which government grants, subsidies, compute vouchers, free incubator spaces, and talent support programs they can apply for. Working in Chinese, it answers three practical questions: what you qualify for, what paperwork you need, and how to structure your application copy.",
+    "Rather than guessing or inventing benefits from memory, the skill checks a verified national policy database first and then matches local programs for Beijing, Shanghai, Guangzhou, Shenzhen, and Hangzhou (plus Guangdong provincial policy). Every matched policy is sorted into three honest buckets—likely eligible, needs condition verification, or not applicable—and includes official document numbers, issuing agencies, government URLs, and verification dates.",
+    "You receive a structured policy match report, a three-state document checklist, and an application writing framework, while optionally feeding policy highlights into companion business-plan or pitch workflows. If your city or district is outside its database, it tells you plainly and links official government search portals instead of making up local rules. It does not offer legal or tax advice or submit applications."
+  ],
+  "capabilities": [
+    "Matches verified national policies alongside local programs in Beijing, Shanghai, Guangzhou, Shenzhen, and Hangzhou.",
+    "Sorts every policy into likely eligible, needs verification, or not applicable based on your stage and founder profile.",
+    "Cites official document numbers, issuing bodies, funding caps, verification dates, and direct government links.",
+    "Generates a tailored materials checklist distinguishing documents you have from items still missing.",
+    "Produces an application copy outline aligned with policy language and flags uncovered cities honestly."
+  ],
+  "useCases": [
+    "You are an AI solo founder in Shenzhen Nanshan looking for compute vouchers or free OPC community office space.",
+    "You have not registered your company yet and want to see which national and Beijing talent subsidies require incorporation first.",
+    "You need a clean list of required certificates and an application outline before submitting for a Shanghai district startup grant."
+  ],
+  "howItWorks": [
+    "The agent collects your city and district, industry track, registration and funding status, and founder eligibility details.",
+    "It cross-checks your profile against verified national policies first, then loads the matching city and district database.",
+    "It classifies each policy into three eligibility tiers with official links and flags any missing details rather than assuming you qualify.",
+    "It outputs a complete policy report, a three-status materials checklist, and a structured application copy outline."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "I'm an AI application solo founder in Shenzhen Nanshan—which subsidies and compute vouchers can I apply for?",
+    "Check national and Shanghai Yangpu policies for an unregistered early-stage hardware startup.",
+    "Build a policy match report, document checklist, and application outline for Hangzhou."
+  ],
+  "tags": ["china", "startup policies", "subsidies", "one-person company", "grants"]
+}

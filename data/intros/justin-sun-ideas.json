@@ -1,0 +1,41 @@
+{
+  "tagline": "Plan career, learning, and business moves with side-by-side path comparisons and a reversible first experiment in Chinese.",
+  "overview": [
+    "This Chinese-language career and opportunity planning skill applies 19 core viewpoints distilled from two interviews with crypto entrepreneur Justin Sun (a four-hour conversation with Alan Shao and a 47-minute talk with Jin Ming). It is built for users weighing career changes, skill investments, side projects, or asset positioning who want blunt, practical trade-offs.",
+    "Instead of offering abstract motivation, the skill follows a structured decision template. It opens with one sentence defining your choice and main bottleneck—such as time, cash, location, or family—and compares two or three realistic paths in a table showing required actions, expected upside, and the biggest uncertainty. It also explicitly separates which interview idea inspired the framing from the tailored plan built around your reality.",
+    "You walk away with one recommended direction, a small reversible experiment sized to your actual time and money with clear continue-or-pivot signals, and one immediate first step. When your own constraints conflict with a viewpoint from the interviews, your reality wins, and for investment questions it clarifies reasoning rather than telling you what to buy or sell."
+  ],
+  "capabilities": [
+    "Pinpoints your core decision and primary real-world constraint in a single opening line",
+    "Compares two or three concrete paths in a table of actions, upside, and uncertainty",
+    "Designs a low-cost, reversible test with clear signals to keep going or switch",
+    "Attributes each strategic point accurately to the specific interview it came from",
+    "Overrides interview viewpoints whenever they clash with your actual budget or obligations"
+  ],
+  "useCases": [
+    "You want to pivot into an AI-related business or side hustle with limited evenings and a tight budget and need testable options.",
+    "You are deciding whether to relocate for better opportunities or build cross-border skills using AI tools first.",
+    "You want to organize personal health, fitness, or learning routines into machine-readable tracking habits without overcommitting.",
+    "You have questions about portfolio positioning or market cycles and want structured risk reasoning rather than a buy-or-sell call."
+  ],
+  "howItWorks": [
+    "Asks what problem you want to solve and how much weekly time and money you can commit if you have not shared them yet.",
+    "Maps your constraints against 19 interview principles covering AI workflows, global price arbitrage, low-commitment exploration, and risk separation.",
+    "Builds a concise comparison table of viable paths, selects one recommended option, and crafts a reversible starter experiment with clear pass/fail criteria.",
+    "Checks current prices or job requirements online when available, notes anything you should verify yourself, and gives your immediate next step."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "I have 10 hours a week and a small budget—help me plan a path to build an AI-powered cross-border side project.",
+    "Compare staying in my current city job versus testing remote global freelance work over the next few months.",
+    "Use Justin Sun's interview ideas to help me design an AI-tracked fitness and study routine without burning out.",
+    "Help me separate my long-term views from my current portfolio positioning without giving me direct buy or sell orders."
+  ],
+  "tags": [
+    "career-planning",
+    "decision-making",
+    "side-project",
+    "chinese",
+    "strategy"
+  ]
+}

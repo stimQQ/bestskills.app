@@ -1,0 +1,35 @@
+{
+  "tagline": "Translates English PDF books into natural, fluent Chinese prose sentence by sentence across Quick, Normal, and Refined editing modes.",
+  "overview": [
+    "Cuimao Translator helps Chinese readers, editors, and translators turn English PDF books, articles, and technical documents into natural Chinese without losing meaning. It offers three depth modes—Quick for fast checks, Normal for standard chapter translation, and Refined for publication-grade delivery—alongside five voice presets covering literal technical prose, storytelling, literary elegance, academic writing, and conversational tone.",
+    "Rather than producing stiff machine translation, it pairs strict sentence-by-sentence fidelity with a pre-translation analysis that builds a shared terminology table and flags idioms, puns, and cultural references. A native Chinese checklist actively removes six common signs of Europeanized translation phrasing, such as overused passive markers, stacked modifiers, and redundant connectives, while keeping code, math formulas, tables, and footnotes intact.",
+    "For full books, it splits long chapters into manageable chunks of roughly 3,000 English words and can resume interrupted work from saved files. Refined mode runs a five-stage pipeline of analysis, drafting, critical diagnosis, revision, and final polishing. You receive clean Chinese-only Markdown without English source text, though text inside PDF images is noted for manual localization rather than edited automatically."
+  ],
+  "capabilities": [
+    "Translates every English sentence faithfully into natural Chinese without summarizing, skipping, or adding claims.",
+    "Supports Quick, Normal, and five-step Refined modes with optional one-step upgrades after Normal drafts.",
+    "Applies five style presets: literal, storytelling, elegant, academic, and conversational.",
+    "Builds a persistent terminology glossary and cultural adaptation notes before translating book chapters.",
+    "Detects and rewrites six common Chinese translation-ese patterns while preserving character dialogue voices.",
+    "Chunks long PDF books by chapter and resumes interrupted translations from existing Markdown files."
+  ],
+  "useCases": [
+    "You have an English non-fiction PDF book you want translated chapter by chapter into readable Chinese storytelling prose.",
+    "You need a publication-quality Chinese translation of a key essay, complete with a critique pass and polished revision.",
+    "You want to save custom glossary terms in a project configuration file so technical names stay consistent across chapters."
+  ],
+  "howItWorks": [
+    "Selects Quick, Normal, or Refined mode and detects or confirms one of the five Chinese style presets.",
+    "Scans the opening pages and table of contents to create a reusable analysis file with key terms, tone notes, and tricky passages.",
+    "Reads the PDF in chunks, translates paragraph by paragraph while checking against the glossary, and writes clean Chinese Markdown.",
+    "In Refined mode, runs separate draft, critique, revision, and final polish passes before delivering the finished chapter."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Translate this English PDF book chapter into natural Chinese using Normal mode and storytelling style.",
+    "Do a Refined five-step Chinese translation of this essay and flag any cultural references.",
+    "Quickly translate pages 12 to 20 of this PDF manual in literal style while keeping code blocks untouched.",
+    "Resume translating my PDF book from Chapter 4 using the existing glossary."
+  ],
+  "tags": ["translation", "pdf", "chinese", "books", "editing"]
+}

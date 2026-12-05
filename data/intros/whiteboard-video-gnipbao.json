@@ -1,0 +1,46 @@
+{
+  "tagline": "Generates hand-drawn whiteboard explainer videos locally from scripts, photos, or SVG artwork.",
+  "overview": [
+    "Designed for educators, storytellers, and video creators who want hand-drawn sketch-and-fill whiteboard animations locally without cloud editors like Canva, this tool acts as a command-line wrapper for the separate whiteboard-video-engine Python package. It turns text scripts, uploaded photos, color storyboards, line-art PNGs, or SVG vector drawings into animated MP4 clips.",
+    "Unlike simple edge-detection filters, it keeps a full-color image source paired with locally extracted neural line art using Informative Drawings or Anime2Sketch, then groups strokes into natural coarse and fine drawing blocks guided by a moving hand or pen-tip cursor. It includes 30 built-in visual styles, custom JSON recipe support, block-by-block or full-scene color reveals, and optional Doubao Voice 2 or Edge TTS narration whose word timestamps pace the drawing speed.",
+    "You get a clean MP4 video plus an editable SRT subtitle file (with optional FFmpeg subtitle burn-in). Generating new scripts and color storyboards automatically requires an OpenAI API key and local neural line-art model wrappers, though supplying your own clean SVGs or pre-made storyboards works locally without calling OpenAI APIs."
+  ],
+  "capabilities": [
+    "Converts scripts into scene plans, color storyboards, and narrated whiteboard animations",
+    "Extracts clean line art locally from photos or illustrations using neural models",
+    "Animates natural object blocks with a selectable hand cursor and color-fill reveal",
+    "Applies 30 built-in visual recipes or custom JSON style configurations",
+    "Syncs drawing pace to Doubao Voice 2 or Edge TTS narration timestamps",
+    "Outputs silent or narrated MP4s alongside editable or burned-in SRT subtitles"
+  ],
+  "useCases": [
+    "You have a short story script and want an illustrated crayon- or pencil-style whiteboard video with voiceover.",
+    "You want to animate an uploaded photograph or illustration so a hand appears to sketch the outlines and paint in the color.",
+    "You already have clean SVG diagrams or pre-generated storyboards and need smooth stroke-by-stroke assembly into an MP4."
+  ],
+  "howItWorks": [
+    "Recommends or applies one of 30 visual styles and, for script jobs, plans scenes and generates color storyboard frames via GPT Image 2 unless you provide your own.",
+    "Extracts pixel-aligned line art locally using Informative Drawings or Anime2Sketch, then decomposes shapes into coarse outlines and fine detail blocks.",
+    "Synthesizes optional Doubao Voice 2 or Edge TTS narration, using phrase timestamps to pace drawing pauses and generate a synchronized SRT subtitle file.",
+    "Renders the hand-drawn animation and color reveals frame by frame, then composes the final MP4 (with optional burned-in subtitles) through FFmpeg."
+  ],
+  "requirements": [
+    "Python 3 with the whiteboard-video-engine package installed from GitHub",
+    "FFmpeg (with libass if burning subtitles into MP4)",
+    "Local Informative Drawings or Anime2Sketch model wrappers configured to extract line art from photos or storyboards",
+    "An OpenAI API key for automatic scene planning and GPT Image 2 storyboards (optional when providing your own frames)",
+    "Doubao TTS credentials or internet access for Edge TTS (optional for silent videos)"
+  ],
+  "examplePrompts": [
+    "Turn this six-scene story script into a 1080p warm-crayon whiteboard video with subtitles.",
+    "Extract line art from this photo and render a 15-second hand-drawn color-fill whiteboard clip.",
+    "Recommend the best whiteboard visual styles for this explainer script before rendering a preview."
+  ],
+  "tags": [
+    "whiteboard",
+    "animation",
+    "line-art",
+    "storytelling",
+    "video"
+  ]
+}

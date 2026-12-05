@@ -1,0 +1,45 @@
+{
+  "tagline": "Writes structured Qwen-Image prompts, plans aspect ratios and reference roles, connects to your Qwen workflow, and verifies finished images.",
+  "overview": [
+    "Qwen Image Gen is a Chinese-language prompt engineering and workflow companion built specifically for the Qwen-Image generation and editing model. It helps creators, designers, and developers turn rough visual ideas into clear prompts, reference-image role assignments, and exact aspect-ratio or pixel decisions without having to deploy a separate prompt-rewriter model locally.",
+    "Instead of inflating simple ideas with generic beauty buzzwords, the skill separates tasks into four strict modes: prompt-only writing, text-to-image, targeted image editing, and subject-referenced creation. For character series, it splits multi-action requests into single-action prompts anchored to one verified reference image so visual drift does not compound across frames, and it keeps aspect ratios synchronized between text and API parameters.",
+    "When you ask to generate images rather than just write prompts, the agent connects to your existing Qwen-Image workflow and inspects the raw output pixels for text accuracy, anatomy, identity, and alpha transparency. It also includes an optional offline workbench request script and supports controlled A/B tests, without bundling servers, API keys, or model weights."
+  ],
+  "capabilities": [
+    "Rewrites rough visual ideas into clear Qwen-Image prompts without generic filler words",
+    "Separates targeted photo edits from reference-subject creation to prevent contradictory instructions",
+    "Splits multi-action character series into individual prompts anchored to one reference image",
+    "Matches aspect ratios and pixel dimensions across prompt text and downstream API parameters",
+    "Connects to your existing authorized Qwen-Image workflow when generation is requested",
+    "Audits raw generated images for text leaks, limb errors, identity drift, and alpha edges"
+  ],
+  "useCases": [
+    "You want to edit a character's pose or outfit in Qwen-Image without accidentally changing their face or background.",
+    "You are building a multi-panel character series and need consistent prompts anchored to a single reference portrait.",
+    "You noticed text glitches, square-crop mismatches, or rough transparent edges in Qwen-Image outputs and want structured A/B fixes."
+  ],
+  "howItWorks": [
+    "The agent classifies your request as prompt-only, text-to-image, local image editing, or subject-referenced creation.",
+    "If reference images are supplied, it inspects them first and assigns explicit roles for identity, clothing, or background.",
+    "It drafts concise prompts and pairs them with explicit aspect-ratio or pixel parameters (or JSON payloads for automated pipelines).",
+    "If you ask it to generate and have a Qwen-Image workflow connected, it submits the request, checks the unedited output pixels, and logs settings for targeted revisions."
+  ],
+  "requirements": [
+    "Your own existing Qwen-Image endpoint or workflow with active authorization if you want the agent to generate images instead of only writing prompts",
+    "Vision support in your AI agent when working with reference images or inspecting generated outputs",
+    "Python (optional) only if you use the included offline prepare_workbench_request.py adapter"
+  ],
+  "examplePrompts": [
+    "Rewrite this scene description into a clean 9:16 Qwen-Image prompt without extra filler.",
+    "I want to change this character's jacket to red while keeping their face and pose intact—write the edit prompt.",
+    "Split this five-scene story into separate single-action Qwen-Image prompts referencing my approved character sheet.",
+    "Inspect this generated PNG for transparent edge artifacts and suggest a controlled A/B fix."
+  ],
+  "tags": [
+    "qwen-image",
+    "image-prompts",
+    "image-editing",
+    "character-consistency",
+    "visual-qa"
+  ]
+}

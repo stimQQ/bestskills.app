@@ -1,0 +1,48 @@
+{
+  "tagline": "Reverse-engineers any reference video shot by shot to identify how it was made and plan a remake.",
+  "overview": [
+    "Designed for video creators, editors, and AI filmmakers, this tool analyzes a reference video shot by shot to explain how every visual and audio layer was produced. It classifies each shot across 11 production types—including live-action, film clips, AI video, digital humans, 3D renders, 2D animation, stop-motion, code-template motion graphics, screen recordings, animated stills, and freeze frames—and checks live-action footage for AI edits such as face swaps or lip-syncing.",
+    "Rather than guessing from metadata, which social platforms often strip during transcoding, it combines deterministic signal analysis with vision-language review and visual frame inspection. It maps timestamped subtitles, decorative text, stickers, picture-in-picture layers, embedded user media, vocals, background music, sound effects, lighting setups, and editing pacing, and can isolate magic tricks or plot twists into frame-by-frame explainers.",
+    "It outputs an interactive HTML report, a printable PDF option, and a layered Markdown breakdown package, along with an actionable remake plan tailored to AI video models, live-action shoots, code-based animation frameworks, or editor workflows. You can also swap presenters or products while adapting actions that no longer fit the new subject. Both Chinese and English reports are built in, and replies automatically match your language."
+  ],
+  "capabilities": [
+    "Classifies every shot across 11 visual production methods and detects AI modifications",
+    "Extracts timestamped subtitles, decorative text, stickers, and picture-in-picture overlays",
+    "Separates vocals and music tracks to identify sound effects, beat cuts, and audio sources",
+    "Distinguishes embedded user footage from reference props needed for an AI remake",
+    "Documents camera framing, lighting setups, color grading, and shot pacing for live-action shoots",
+    "Isolates magic trick reveals, plot twists, and highlights into frame-by-frame visual explainers",
+    "Builds shot-grouped remake plans and prompts for AI video models, code renderers, or manual shoots"
+  ],
+  "useCases": [
+    "You found a viral short video online and want to know which shots are real footage, 3D renders, or AI-generated.",
+    "You need a shot-by-shot breakdown of subtitles, sound effects, and cut timing to recreate a similar video with your own product.",
+    "You want a frame-by-frame slow-motion breakdown showing how a magic trick or visual twist in a clip was pulled off."
+  ],
+  "howItWorks": [
+    "Runs a local analysis pipeline on your video file to detect shot cuts, extract keyframes, separate vocal and music stems, and run OCR on text overlays.",
+    "Prompts an image-capable model or guides visual inspection of contact sheets to verify uncertain shots, characters, props, and lighting details.",
+    "Merges visual review notes back into the analysis and generates an HTML report, Markdown shot package, and optional PDF summary.",
+    "Builds a tailored remake plan with production steps, filming specs, or model-specific video prompts, and optionally assembles replacement clips back onto the original timeline."
+  ],
+  "requirements": [
+    "Python 3.10 or newer and ffmpeg installed locally",
+    "The rea-video CLI package installed (with optional OCR and sherpa-onnx speech-recognition extras)",
+    "A multimodal vision-language API key (such as GEMINI_API_KEY) for automated shot and audio verification",
+    "Google Chrome, Chromium, or Microsoft Edge if exporting the report to PDF",
+    "Optional Node.js or external remake tools (ChatCut or capsule-cinema) if rendering replacement shots"
+  ],
+  "examplePrompts": [
+    "Break down this reference video shot by shot and tell me which parts are AI-generated.",
+    "Analyze the subtitles, sound effects, and editing rhythm of ref.mp4 and give me a remake plan.",
+    "Replace the presenter and product in this video with my product photo and draft the AI remake prompts.",
+    "Find the trick moment in this magic clip and generate a frame-by-frame explainer."
+  ],
+  "tags": [
+    "video-analysis",
+    "reverse-engineering",
+    "storyboard",
+    "ai-video",
+    "remake"
+  ]
+}

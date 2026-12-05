@@ -1,0 +1,33 @@
+{
+  "tagline": "Prepares founders in China for 3- or 5-minute government park, incubator, and startup competition roadshows with timed scripts and judge Q&A.",
+  "overview": [
+    "AI Pitch Coach helps early-stage founders in China prepare live speeches and oral defenses for government startup parks, one-person company communities, incubator admissions, and entrepreneurship competitions across preliminary, semifinal, and final rounds. Working in Chinese, it focuses on what public-sector and competition panels actually score rather than venture-capital fundraising decks.",
+    "From your business plan, slide copy, or spoken overview, the skill builds a timed 3-minute or 5-minute verbatim script mapped page by page to your slides. It asks you to read a passage aloud at your natural pace so word counts fit your real speaking speed—cutting material rather than telling you to talk faster if it runs long—and weaves in traction, roadmap, or verified local-policy story modules without adding extra runtime.",
+    "You also get 8 to 15 categorized judge questions drawn from a competition question bank and any prior plan feedback, followed by one-at-a-time mock Q&A coaching or reference answers. Every number, customer, award, and policy claim must come from verified inputs; missing facts are marked as placeholders and weaknesses follow an honest acknowledge-and-next-step structure."
+  ],
+  "capabilities": [
+    "Writes timed 3-minute or 5-minute verbatim roadshow scripts mapped to specific presentation slides.",
+    "Calibrates script word counts to your measured reading pace and trims content instead of rushing delivery.",
+    "Builds 8 to 15 categorized judge Q&A prompts tailored to park admissions, incubators, or competition rounds.",
+    "Runs interactive one-question-at-a-time mock defense sessions with feedback on accuracy, timing, and relevance.",
+    "Enforces factual discipline by marking unverified metrics as placeholders and grounding policy claims in official sources."
+  ],
+  "useCases": [
+    "You have a startup competition final coming up and need a strict 5-minute script plus answers to tough judge questions.",
+    "You are applying to enter a government incubator or OPC community and want to tie verified local policies into your landing plan.",
+    "You only have rough bullet points or a business plan and want to rehearse live Q&A before pitching to park reviewers."
+  ],
+  "howItWorks": [
+    "The agent gathers your business plan, slide text, or spoken pitch along with target duration, venue type, and any scoring rubric.",
+    "It generates a timed verbatim script mapped to slides and optionally calibrates word counts to a timed reading sample.",
+    "It compiles 8 to 15 judge questions from its question bank and your review notes, using only verified facts in answer outlines.",
+    "It walks through mock Q&A one question at a time, critiques your answers for clarity and timing, and outputs a rehearsal checklist."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Turn my business plan into a 5-minute script and 12 judge Q&A prompts for a startup competition.",
+    "Prepare a 3-minute OPC community admission pitch and rehearse the Q&A with me one question at a time.",
+    "Adapt this rough product summary into a timed government park defense script with a rehearsal checklist."
+  ],
+  "tags": ["pitch coaching", "roadshow", "startup competition", "china", "public speaking"]
+}

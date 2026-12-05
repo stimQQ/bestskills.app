@@ -1,0 +1,41 @@
+{
+  "tagline": "Searches Y Combinator's library of 443 essays, lectures, and founder interviews to give cited startup advice.",
+  "overview": [
+    "Founders, aspiring entrepreneurs, and early startup employees frequently wrestle with co-founder splits, pivoting, fundraising terms, and finding product-market fit. Instead of relying on vague startup clichés, this advisor draws directly from Y Combinator's bundled archive of 443 resources, including essays by Paul Graham, Startup School lectures, and interviews with founders of companies like Airbnb, Stripe, and Coinbase.",
+    "Rather than answering from brief summaries alone, the assistant follows a tiered retrieval method. It first clarifies your company stage, business model, and founder role, then scans a topic index, curated learning paths, and decision frameworks to locate matching source codes before reading the full original essays or transcripts in depth.",
+    "Every recommendation cites the exact author and title, quotes key passages where helpful, and openly highlights tradeoffs or disagreements across YC partners and founders. It covers everything from AI startup moats, B2B pricing, and enterprise sales to SAFEs, hiring your first engineers, managing boards, handling rejection, and applying to Y Combinator."
+  ],
+  "capabilities": [
+    "Draws on 443 bundled Y Combinator essays, podcasts, and Startup School transcripts",
+    "Reads full original source texts rather than relying on short summaries",
+    "Applies structured decision frameworks for co-founders, fundraising, pivoting, and quitting",
+    "Cites specific authors and article titles while noting differing viewpoints",
+    "Provides curated multi-step learning paths for first-time founders, AI builders, and fundraising"
+  ],
+  "useCases": [
+    "You are deciding whether to launch solo or wait for a technical co-founder and want balanced arguments from YC essays.",
+    "You have built an MVP with flat retention and need concrete YC guidance on whether to iterate or pivot.",
+    "You are preparing to raise a seed round and want clear explanations of SAFEs, valuation caps, and investor pitching.",
+    "You want a structured reading sequence to learn startup fundamentals from idea validation through hiring."
+  ],
+  "howItWorks": [
+    "Clarifies your startup stage (pre-idea to scaling), business type, and founder role for broad questions.",
+    "Scans a lightweight topic index, decision frameworks, and curated learning paths to pinpoint 2 to 5 relevant YC resources.",
+    "Loads and reads the full text of the matched essays or transcripts in the bundled archive.",
+    "Synthesizes practical advice with direct quotes, author and title citations, and clear tradeoffs."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Should I bootstrap my B2B SaaS or raise a seed round right now? Cite YC perspectives.",
+    "How do YC partners recommend splitting equity between a technical and non-technical co-founder?",
+    "Walk me through a structured YC learning path for building an AI startup.",
+    "What are the clearest signs it is time to pivot versus keep pushing on my current product?"
+  ],
+  "tags": [
+    "startups",
+    "y-combinator",
+    "fundraising",
+    "founders",
+    "advice"
+  ]
+}

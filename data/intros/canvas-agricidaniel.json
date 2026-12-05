@@ -1,0 +1,43 @@
+{
+  "tagline": "Builds and arranges structured Obsidian Canvas boards, slide decks, flowcharts, and knowledge graphs from plain-English descriptions.",
+  "overview": [
+    "Canvas is designed for Obsidian users, designers, writers, and researchers who want rich visual boards without dragging dozens of cards into alignment by hand. Describe a topic or point to existing vault notes, and the agent builds a structured .canvas JSON file ready to open, navigate, and present inside Obsidian.",
+    "Instead of dropping unformatted text boxes onto an empty board, the skill supports 12 built-in template archetypes—including presentations, flowcharts, mind maps, mood boards, storyboards, timelines, dashboards, and knowledge graphs—and applies six layout algorithms with 20px grid snapping. It enforces z-index ordering so zone backgrounds sit behind cards, supports 1200x675 slide decks for Advanced Canvas plus native Mermaid diagrams and PNG, SVG, or PDF export, and runs a Python validator to eliminate placeholder text and overlapping nodes."
+  ],
+  "capabilities": [
+    "Creates Obsidian .canvas boards from 12 templates including presentations, flowcharts, mind maps, and storyboards.",
+    "Arranges cards and edge connections with six layout algorithms: dagre, grid, radial, force-directed, linear, and auto.",
+    "Populates nodes with markdown text, images, PDFs, vault notes, web links, and native Mermaid diagrams.",
+    "Builds 1200x675 slide decks compatible with the Advanced Canvas presentation plugin and exports to PNG, SVG, or PDF.",
+    "Snaps coordinates to a 20px grid, prevents overlaps, and checks for placeholder text via canvas_validate.py."
+  ],
+  "useCases": [
+    "You want to turn rough project notes into an organized Obsidian presentation canvas with linked 1200x675 slides.",
+    "You need a clean flowchart or knowledge graph inside your Obsidian vault without manually aligning nodes and arrows.",
+    "You have a visual mood board or design canvas that grew messy and want it automatically re-laid out and exported to PDF."
+  ],
+  "howItWorks": [
+    "Detects whether you are working inside an Obsidian vault folder or a standalone .canvases directory.",
+    "Selects a template archetype or adds nodes, colored group zones, Mermaid diagrams, and labeled edges with unique timestamped IDs.",
+    "Applies the matching layout algorithm and 20px grid snapping while keeping node counts within Obsidian performance limits.",
+    "Runs canvas_validate.py to confirm zero overlaps, valid vault-relative paths, and real content before saving or exporting."
+  ],
+  "requirements": [
+    "Obsidian (plus the optional Advanced Canvas plugin for slide-presentation navigation) to open and view .canvas files",
+    "Python 3 to run the layout and validation scripts (canvas_validate.py)",
+    "Optional companion image, SVG, or GIF generation tools if adding AI-generated media directly to a board"
+  ],
+  "examplePrompts": [
+    "Create an Obsidian presentation canvas from my Q3 launch notes with linked 1200x675 slides.",
+    "Build a flowchart canvas mapping our onboarding process and arrange it with a hierarchical dagre layout.",
+    "Turn these research links and Mermaid diagrams into a grouped knowledge graph in my Obsidian vault.",
+    "Re-layout my messy main.canvas file so nothing overlaps, validate it, and export it as a PDF."
+  ],
+  "tags": [
+    "obsidian",
+    "canvas",
+    "diagrams",
+    "presentations",
+    "visual-boards"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "tagline": "Challenges your assumptions one question at a time using 150+ mental models to sharpen high-stakes decisions and plans.",
+  "overview": [
+    "Thinking Partner is for founders, product builders, writers, and anyone facing an ambiguous or high-stakes choice who wants more than an agreeable AI answer. Rather than lecturing or validating whatever you already lean toward, it runs a focused sparring session to surface hidden assumptions, spot blind spots, and test your reasoning.",
+    "What sets it apart is a structured diagnostic loop. Before suggesting frameworks, it assesses your thinking orientation—spotting when you are rushing out of anxiety, defending prior analysis, or seeking rubber-stamping—and selects two or three fitting tools from a catalog of over 150 mental models spanning decisions, systems, risk, negotiation, and game theory.",
+    "You work through one diagnostic question at a time, then stress-test your emerging conclusion with inversion, pre-mortem, blind-spot, and skin-in-the-game checks. Sessions adapt from quick five-minute gut checks to deep explorations, model tutorials, or decision audits, ending with a clear synthesis of key insights, next steps, and assumptions to watch."
+  ],
+  "capabilities": [
+    "Diagnoses hidden reasoning traps like validation-seeking, urgency bias, or over-attachment to prior analysis.",
+    "Selects 2-3 relevant frameworks from a catalog of over 150 mental models across 13 disciplines.",
+    "Walks through one focused question at a time instead of overwhelming you with lists or lectures.",
+    "Stress-tests plans using inversion, pre-mortem failure analysis, blind-spot probes, and confidence calibration.",
+    "Adapts session depth across Quick Gut-Check, Deep Exploration, Model Tutorial, and Decision Audit modes."
+  ],
+  "useCases": [
+    "You are torn between two job offers and want to apply regret minimization and reversibility tests before deciding.",
+    "Your team has a product launch plan that feels solid, and you want someone to run a pre-mortem to catch failure modes.",
+    "You notice yourself rationalizing a major financial or strategic move and want your core assumptions challenged.",
+    "You want to learn and immediately apply a specific framework like First Principles or Second-Order Thinking to a real problem."
+  ],
+  "howItWorks": [
+    "You describe the decision, plan, or dilemma you are wrestling with, including what is at stake.",
+    "The agent asks at most one clarifying question if needed, quietly reads your reasoning posture, and recommends two or three mental models.",
+    "You talk through each model step by step while the agent pushes back on weak evidence or contradictions.",
+    "It runs targeted stress-tests on your conclusion and closes with key insights, next actions, and assumptions to monitor."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Help me decide whether to leave my job and start consulting full time",
+    "Play devil's advocate and run a pre-mortem on our Q3 product launch plan",
+    "I keep going in circles on this pricing change—challenge my assumptions",
+    "Walk me through Second-Order Thinking and Inversion on our hiring strategy"
+  ],
+  "tags": [
+    "mental models",
+    "decision making",
+    "critical thinking",
+    "strategy",
+    "problem solving"
+  ]
+}

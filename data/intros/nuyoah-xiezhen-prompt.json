@@ -1,0 +1,37 @@
+{
+  "tagline": "Crafts detailed Chinese AI portrait photography prompts and rebuilds reference shoots around a new subject with visual consistency.",
+  "overview": [
+    "Nuyoah Xiezhen Prompt is built for photographers, AI image creators, and art directors working in Chinese on portrait and editorial photography ('xiezhen' or 写真). It compiles creative ideas or reference sets into practical Chinese prompts—keeping English photography terms only where image models understand them better—and can run full subject-swap reshoots when you ask to generate images.",
+    "Rather than leaning on vague buzzwords like 'cinematic' or 'high-end', the method spells out real light sources, direction, falloff, and observable camera behavior such as white balance, exposure, contrast, highlights, grain, and depth of field. It keeps clothing separate from props, manages foreground and background detail hierarchy, and routes requests into distinct modes: single detailed prompts, reusable series templates, variation keyword chains, short six-to-eight-line batch-rolling keywords, objective photo breakdowns, or full shoot replication.",
+    "By default, it delivers only the prompts or visual breakdowns without generating images or adding default watermarks. When you supply reference photos—and optionally a separate identity photo—and explicitly request generation, it recreates the lighting and framing around an adult original character or your chosen subject via Codex Image, checking each round against the original shoot and optionally archiving to Eagle if available."
+  ],
+  "capabilities": [
+    "Writes detailed Chinese portrait prompts grounded in physical lighting, lens behavior, and skin texture rather than buzzwords.",
+    "Routes requests into six prompt modes, from full single-frame prompts and series templates to short batch keywords.",
+    "Dissects reference photos objectively by separating common visual DNA, per-shot differences, and uncertain observations.",
+    "Rebuilds an entire reference shoot around a new person while keeping camera angles, lighting, and styling consistent.",
+    "Preserves raw, underexposed, or flash-heavy aesthetics when matching gritty source shoots instead of over-polishing them."
+  ],
+  "useCases": [
+    "You have a set of editorial portrait references and want to recreate the same lighting and shoot plan with a different model.",
+    "You want to break down a portrait photo into reusable Chinese AI prompts without guessing camera brands or photographers.",
+    "You need a cohesive series template or six-to-eight-line short keyword set for fast batch image generation."
+  ],
+  "howItWorks": [
+    "Identifies your intent mode—such as a single prompt, series master template, short keywords, photo breakdown, or full reshoot.",
+    "Clarifies whether any supplied person photo defines the subject's identity or only inspiration, keeping identity and styling separate.",
+    "Translates lighting, camera perspective, clothing, props, and skin reflection into structured Chinese prompt rules.",
+    "Delivers the prompts or breakdown directly; if you explicitly request image generation and a generator tool is available, runs generation and checks fidelity against the reference."
+  ],
+  "requirements": [
+    "An image generation tool (such as Codex Image) in your agent environment if you ask it to render photos rather than output prompts",
+    "Eagle asset manager with a local sync integration (optional, only used for archiving when already configured)"
+  ],
+  "examplePrompts": [
+    "Break down the lighting, lens feel, and styling of these three editorial portrait photos into reusable Chinese prompts.",
+    "Use these reference shoot photos to recreate the same photography plan with the person in my identity photo, and generate four shots.",
+    "Write a series master prompt and six short batch-generation keyword lines for a sunlit summer studio portrait set.",
+    "Rewrite this portrait prompt in Chinese so the skin texture and direct flash highlights look natural instead of overly polished."
+  ],
+  "tags": ["ai photography", "portrait prompts", "chinese", "editorial", "image generation"]
+}

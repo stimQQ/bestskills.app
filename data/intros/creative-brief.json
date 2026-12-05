@@ -1,0 +1,36 @@
+{
+  "tagline": "Turns rough project ideas into tight, two-page creative briefs that align founders, designers, and developers before work begins.",
+  "overview": [
+    "A project-kickoff tool for founders, marketing leads, product managers, and freelancers who need to turn a vague idea like 'we need a new website' into concrete direction. Instead of letting teams jump straight into design or code with mismatched expectations, it translates goals, audience details, and boundaries into a focused creative brief that any designer, developer, or AI agent can execute against.",
+    "Rather than generating generic filler, the skill checks what you have already shared, identifies missing essentials out of ten core inputs, and asks three to five targeted follow-up questions. It pushes back on empty buzzwords like 'modern and clean' or overly broad audiences like 'everyone 18 to 65', asking instead for concrete reference sites, measurable outcomes, and clear trade-offs.",
+    "The output is a structured, under-1500-word markdown document saved to your project folder with ten tight sections—from a 30-second snapshot and key message to tone pairings, exact deliverables, constraints, and sign-off rules. If a project is especially large, it keeps the core brief readable and moves detailed research into linked appendices."
+  ],
+  "capabilities": [
+    "Interviews you with 3 to 5 targeted questions to fill gaps instead of dumping a blank questionnaire.",
+    "Pushes back on vague buzzwords, unmeasured awareness goals, and overly broad audience definitions.",
+    "Structures briefs into ten concise sections covering objectives, key message, scope, constraints, and approval.",
+    "Pairs voice attributes with explicit boundaries, such as confident rather than arrogant.",
+    "Grounds visual direction in specific liked and disliked reference URLs rather than abstract adjectives.",
+    "Keeps the main brief under 1500 words and splits sprawling detail into linked appendices when needed."
+  ],
+  "useCases": [
+    "You are hiring a freelance designer for a website redesign and need a clear scope before kickoff.",
+    "Your team keeps debating homepage copy and visuals because nobody agreed on the single key message.",
+    "You want to brief an AI coding or design agent on a new product launch page without writing ten pages of notes.",
+    "You have twenty pages of messy discovery notes and need a two-page summary stakeholders can approve."
+  ],
+  "howItWorks": [
+    "Reviews what you already said in conversation against ten essential brief inputs.",
+    "Asks a short batch of targeted questions to clarify audience, success metrics, scope, and visual references.",
+    "Challenges vague phrasing and drafts a concise markdown brief using its ten-section template.",
+    "Checks the draft against common failure patterns and saves the finished creative brief to your project root."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Help me write a creative brief for a new website for my independent specialty coffee shop.",
+    "Turn these messy meeting notes into a two-page brief I can hand to a web designer and developer.",
+    "We are rebranding our B2B analytics tool; interview me and build a clear kickoff brief.",
+    "Audit our draft design brief and tighten any vague goals, audience definitions, or scope items."
+  ],
+  "tags": ["creative brief", "kickoff", "planning", "branding", "design"]
+}

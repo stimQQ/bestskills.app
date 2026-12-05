@@ -1,0 +1,47 @@
+{
+  "tagline": "Builds code-driven motion graphics, animated explainers, and product promos in MP4 after letting you pick from three planned visual previews.",
+  "overview": [
+    "Xilo Opus Video is for creators, product teams, and educators who want bespoke animated videos, kinetic typography, UI demos, or math explainers generated with code. Written in Chinese and supporting both Chinese and English requests, it builds scenes using web technologies like HTML, CSS, SVG, Canvas, WebGL shaders, or Three.js, as well as Remotion, HyperFrames, or Manim.",
+    "Instead of gambling on a single opaque prompt, the agent follows a structured studio workflow. It checks your inputs or extracts beat timestamps from music and frame sheets from reference videos, pitches three genuinely different creative directions, and renders a keyframe image or short preview clip for each before committing to full production.",
+    "Once you approve a direction, it writes a reusable brief.md specification, builds every shot around deterministic frame rendering so any section can be re-rendered cleanly, mixes synthesized sound effects and audio normalized to -14 LUFS, and runs visual quality checks to deliver a finished MP4. It does not generate raw camera footage or edit inside Premiere or CapCut."
+  ],
+  "capabilities": [
+    "Turns a short idea, article, product URL, codebase, or reference video into a scripted motion-graphic video",
+    "Proposes three distinct visual and narrative plans with rendered keyframe PNG or 2-to-4-second MP4 previews",
+    "Detects music beats and downbeats with an audio helper script to synchronize shot cuts and animations",
+    "Builds deterministic time-driven scenes in HTML/Canvas/WebGL, Three.js, Remotion, HyperFrames, or Manim",
+    "Synthesizes sound effects, normalizes audio mixes to -14 LUFS, and composites green-screen character clips",
+    "Runs automated contact-sheet visual reviews and exports a finished MP4 alongside a reusable brief.md prompt"
+  ],
+  "useCases": [
+    "You launched a new developer tool and want a crisp 30-second product demo animated directly from your codebase and brand colors.",
+    "You found a motion-design reel you admire and want to recreate its pacing and visual structure in code for your own topic.",
+    "You have a background music track and want a kinetic-typography video whose cuts and text reveals hit every beat.",
+    "You generated green-screen AI character clips and want code-built animated backgrounds, titles, and sound effects around them."
+  ],
+  "howItWorks": [
+    "Runs an environment check script to verify Python 3, FFmpeg, Playwright, and browser support before starting.",
+    "Collects your idea, source files, music track, or reference video, extracting beat maps or reference frame sheets as needed.",
+    "Presents three distinct video plans and renders a still keyframe or short preview clip for each so you can pick or remix a direction.",
+    "Writes a structured brief.md file, builds each shot with deterministic frame rendering, mixes audio, runs frame-by-frame quality checks, and exports the final MP4."
+  ],
+  "requirements": [
+    "Python 3 installed locally",
+    "FFmpeg installed for encoding frames and mixing audio",
+    "Playwright with a compatible headless browser such as Chromium",
+    "Remotion, HyperFrames, or Manim installed only if you request those specific frameworks (optional)"
+  ],
+  "examplePrompts": [
+    "Make a 30-second 16:9 product promo video in code based on our landing page copy and color palette.",
+    "Analyze this reference video and propose three animated explainer directions with preview frames before rendering.",
+    "Create a 9:16 kinetic-typography short synced to the beat map of my background track.",
+    "Build a code-animated Manim or Canvas scene around these green-screen presenter clips."
+  ],
+  "tags": [
+    "video",
+    "motion-graphics",
+    "animation",
+    "ffmpeg",
+    "remotion"
+  ]
+}

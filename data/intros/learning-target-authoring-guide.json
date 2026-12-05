@@ -1,0 +1,36 @@
+{
+  "tagline": "Decomposes broad school competencies into clear, assessable learning targets across developmental bands.",
+  "overview": [
+    "Learning Target Authoring Guide is an English-language curriculum design skill for educators, instructional coaches, and school leaders building competency-based programs. It encodes Gareth Manning's Purpose-Driven Learning Target Authoring Guide (v4.0), extending backwards design with an upstream check on why a competency serves your school's mission before any targets are written.",
+    "To prevent schools from grading personal dispositions with mismatched rubrics, the workflow enforces a mandatory knowledge-type classification before drafting. It separates hierarchical content (Type 1) and horizontal reasoning (Type 2)—written as clean 'I can' statements across developmental bands using observable action verbs and progression levers—from dispositional habits (Type 3), which are routed to third-person observation indicators, student self-reflection prompts, and multi-informant records without rubrics.",
+    "You receive a competency review, knowledge-type routing, two or three decomposed learning targets, full band progressions or observation indicators, and a multi-point self-audit checking for compound statements, banned examples, and unobservable verbs. Because it is a practitioner methodology rather than an experimental trial, applying the resulting targets still relies on teacher judgment and school observation systems."
+  ],
+  "capabilities": [
+    "Reviews whether a proposed competency is a genuine capability tied to school mission rather than a disguised topic list.",
+    "Classifies emerging strands into hierarchical (Type 1), reasoning (Type 2), or dispositional (Type 3) knowledge before drafting.",
+    "Splits compound targets that mix reasoning and dispositional habits into separate, properly assessed learning targets.",
+    "Writes present-tense 'I can' band progressions using observable verbs and clear levers without inline examples.",
+    "Builds third-person observation indicator sets and band-calibrated self-reflection prompts for Type 3 dispositions.",
+    "Audits every target against format, single-construct, coherence, and assessment-route checklists before finalizing."
+  ],
+  "useCases": [
+    "You need to break a broad competency like Critical Thinking into assessable A-F band statements for project reporting.",
+    "Your team wants to revise existing 'I can' targets that use vague verbs like 'understand' or bundle two skills into one rubric.",
+    "You are designing a Self-Regulation framework and want longitudinal observation indicators instead of grading habits on a rubric.",
+    "You want to audit a draft competency set to check vertical progression across age bands without escalating topic lists."
+  ],
+  "howItWorks": [
+    "Collects your competency name, one-sentence definition, target developmental band range, school mission purpose, and any existing draft.",
+    "Reviews mission fit and classifies each emerging strand into Type 1, Type 2, or Type 3 knowledge, splitting any mixed strands and naming prerequisites.",
+    "Decomposes the competency into two or three distinct learning targets and drafts either 'I can' band tables or Type 3 observation indicator sets.",
+    "Runs a multi-step pre-submission audit for single-construct clarity, banned inline examples, verb precision, and assessment-route alignment."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Author a complete set of learning targets across Bands A-D for Critical Thinking aligned to our school mission.",
+    "Design learning targets for Self-Regulation, separating knowledge prerequisites from Type 3 observation indicators.",
+    "Audit and rewrite our existing Scientific Investigation 'I can' statements to remove compound constructs and inline examples.",
+    "Decompose Collaborative Problem-Solving into Type 2 reasoning targets and Type 3 dispositional indicators for Bands B-E."
+  ],
+  "tags": ["curriculum-design", "learning-targets", "competency-based", "assessment", "education"]
+}

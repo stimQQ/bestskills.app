@@ -1,0 +1,45 @@
+{
+  "tagline": "Gathers trending topics across international and Chinese platforms, scores relevance and formats a prioritized digest.",
+  "overview": [
+    "A trending-topic and news monitoring skill for content creators, researchers and tech watchers who track fast-moving developments across English and Chinese platforms. It runs lightweight Python scripts to fetch current search results from Bing, Google, DuckDuckGo, HackerNews, Sogou, Bilibili, Weibo and optionally X (Twitter), with no database or background server required.",
+    "Instead of dumping raw search links, the skill expands keywords into English-Chinese translations, abbreviations and related terms, and can check a specific Bilibili creator's latest uploads. The agent then evaluates every collected item for authenticity to filter clickbait, assigns a relevance score from 0 to 100, and classifies urgency across four priority tiers.",
+    "You receive a structured Markdown report written in Chinese with one-sentence summaries, source labels, relevance percentages and direct links sorted from urgent to low priority. Most sources work with no keys at all, though X search requires a Twitter API key and individual platforms may rate-limit or block repeated scraping runs."
+  ],
+  "capabilities": [
+    "Fetches trending results from Bing, Google, DuckDuckGo and HackerNews using built-in Python scripts with no API keys.",
+    "Searches Chinese platforms including Sogou, Bilibili and Weibo, and pulls recent uploads for named Bilibili creators.",
+    "Queries X (Twitter) posts with author metadata when a Twitter API key is provided.",
+    "Expands topics across English and Chinese variants, abbreviations and related product names for broader coverage.",
+    "Evaluates authenticity, scores relevance from 0 to 100 and sorts findings into urgent, high, medium and low tiers."
+  ],
+  "useCases": [
+    "You write a weekly AI newsletter and want a morning digest combining HackerNews, Bing and Weibo discussions.",
+    "You want to track recent announcements around a specific model release across both English and Chinese platforms.",
+    "You follow several tech creators on Bilibili and want a quick check of their newest videos alongside web news.",
+    "You need to filter out rumor and clickbait before turning today's trending tech news into a video script."
+  ],
+  "howItWorks": [
+    "Determines whether you want broad topic discovery, targeted keyword tracking or a full daily hotspot report.",
+    "Expands your query into bilingual variants and runs the bundled Python search scripts across international and Chinese sources.",
+    "Collects JSON results from each platform, logging any source that returned empty results or failed.",
+    "Scores every item for authenticity, relevance and importance, and writes a one-sentence Chinese summary.",
+    "Formats the sorted items into a four-tier Markdown report with source attributions and links."
+  ],
+  "requirements": [
+    "Python 3 with the requests and beautifulsoup4 packages installed",
+    "Optional: TWITTER_API_KEY environment variable for searching X (Twitter)"
+  ],
+  "examplePrompts": [
+    "What are the hottest AI coding topics today across HackerNews, Bing, Bilibili and Weibo?",
+    "Monitor the latest news on Claude and Anthropic across Chinese and English sources.",
+    "Generate today's prioritized hotspot report for humanoid robotics.",
+    "Check the latest Bilibili videos and web news about local open-source models."
+  ],
+  "tags": [
+    "trend monitoring",
+    "news digest",
+    "chinese platforms",
+    "bilibili",
+    "research"
+  ]
+}

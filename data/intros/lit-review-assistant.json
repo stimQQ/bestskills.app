@@ -1,0 +1,40 @@
+{
+  "tagline": "Structures economics literature searches, standardizes paper summaries, and maps consensus and research gaps for your paper.",
+  "overview": [
+    "Created for economists, graduate students, and policy researchers writing introductions or survey sections, this skill brings structure to literature reviews. Instead of leaving you with scattered PDFs and disconnected notes, it turns your reading into organized search plans, uniform paper breakdowns, and a synthesis of what the field knows and where gaps remain.",
+    "It starts by clarifying your research question, scope, relevant timeframe, seminal anchor papers, and accessible databases like EconLit, JSTOR, Google Scholar, or NBER. From there, it builds targeted search strings with Boolean operators, Google Scholar filters, and causal-method keywords such as instrumental variables, randomized trials, or difference-in-differences. For each study, it fills out a standardized summary template capturing citation, dataset, sample size, identification strategy, findings, limitations, and direct link to your project, plus forward and backward citation tracing tips.",
+    "At the end, you get a clean Markdown review with a search strategy log, paper-by-paper summaries, a consensus-and-evidence table, and a numbered list of open gaps your study can address. On its own, the skill organizes what you supply or search—it does not bypass paywalls to read subscription-only journal PDFs."
+  ],
+  "capabilities": [
+    "Builds reproducible search strategies with Boolean terms, method filters, and Google Scholar search operators.",
+    "Summarizes papers using a consistent template for data, sample, identification strategy, findings, and limitations.",
+    "Synthesizes multiple studies into a table rating evidence quality and level of scholarly consensus.",
+    "Pinpoints unanswered mechanisms, long-run gaps, and regional blind spots to frame your paper's contribution.",
+    "Guides forward and backward citation-network tracing starting from two or three seminal papers."
+  ],
+  "useCases": [
+    "You are drafting the literature review section of an economics paper and need a reproducible search plan across NBER, EconLit, and Google Scholar.",
+    "You have ten empirical papers on minimum wage or trade shocks and want consistent summaries comparing their datasets, methods, and limitations.",
+    "You need to map where scholars agree, where results clash, and which causal mechanisms are still open so you can justify your thesis topic.",
+    "You are starting in a new subfield with two classic papers and want a structured plan to trace recent follow-up citations."
+  ],
+  "howItWorks": [
+    "The agent asks about your research question, review scope, accessible databases, relevant date range, and any seminal starting papers.",
+    "It designs structured search strings combining core concepts, causal-inference method filters, and outcome terms.",
+    "It summarizes key studies into a standardized Markdown card covering data, identification strategy, main magnitudes, limitations, and relevance.",
+    "It compiles a synthesis table of consensus findings and lists specific research gaps showing how your project fits in."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Design a search strategy and literature review outline for recent difference-in-differences studies on remote work and urban housing prices.",
+    "Summarize these three development economics papers using your standard template and highlight how they disagree.",
+    "Build a consensus table and research-gaps section comparing classic and recent studies on minimum wage employment effects.",
+    "Help me map forward and backward citations starting from two seminal papers on teacher value-added."
+  ],
+  "tags": [
+    "economics",
+    "literature-review",
+    "citations",
+    "research"
+  ]
+}

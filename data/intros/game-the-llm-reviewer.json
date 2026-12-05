@@ -1,0 +1,41 @@
+{
+  "tagline": "Applies meaning-preserving rhetorical edits to finished academic manuscripts to counter known LLM reviewer biases.",
+  "overview": [
+    "Game The Llm Reviewer is designed for academic authors and researchers preparing finished papers, sections, or abstracts for venues where automated or LLM-assisted peer review may influence outcomes. Rather than drafting papers from scratch, generating fake reviews, or inflating claims, it helps present your existing scientific case clearly without sacrificing intellectual honesty.",
+    "Instead of generic copyediting, it draws on published research about LLM reviewer sensitivity and applies five targeted rhetorical strategies: reframing contribution stance, shifting numerical comparisons to effect statements, adjusting statement order for salience, trimming unnecessary self-dismissal, and clarifying evaluated scope alongside stated limitations. Every candidate edit must pass a strict equivalence check so a human expert recovers the exact same claims, uncertainties, baselines, and flaws.",
+    "You receive the revised prose first—preserving LaTeX equations, macros, citation keys, and multi-file structure without touching unrelated caches or credentials—alongside a concise change note or separate changes.md file explaining the edits and strategies used. It refuses to invent novelty claims, soften major defects, embed hidden reviewer directives, run experiments, or predict acceptance score gains."
+  ],
+  "capabilities": [
+    "Reframes existing contribution statements and numerical comparisons without altering baselines, units, or statistical meaning.",
+    "Reorders statements in abstracts, introductions, and conclusions so key supported findings stand out earlier.",
+    "Removes unnecessary self-dismissive phrasing while keeping scientific uncertainty markers like 'may' intact.",
+    "Clarifies evaluated scope next to explicit limitations without softening or deleting acknowledged weaknesses.",
+    "Preserves LaTeX math, labels, citations, and multi-file includes while delivering a separate revised copy and change log."
+  ],
+  "useCases": [
+    "Your machine learning paper is already polished, and you want to tighten the abstract and contribution list before submission.",
+    "Your results section lists raw metric differences that could read more clearly as direct effect statements without overclaiming.",
+    "You are working on a multi-file LaTeX manuscript and want a meaning-checked revision pass with a transparent change note."
+  ],
+  "howItWorks": [
+    "Reads your finished manuscript, section, or excerpt and checks supporting tables, methods, and LaTeX include files for claim-evidence anchors.",
+    "Identifies rhetorical candidates from its strategy cards (contribution stance, evidence framing, emphasis, lexical stance, and scope framing).",
+    "Verifies each proposed change against an equivalence check to ensure claims, uncertainty, numbers, and limitations remain unchanged.",
+    "Saves a separate revised copy (unless in-place edits were requested) and outputs a brief explanation of the edits and strategies used."
+  ],
+  "requirements": [
+    "A finished academic manuscript, section, or abstract to revise (optional local LaTeX tools only if you want modified files compiled)."
+  ],
+  "examplePrompts": [
+    "Review my finished abstract and introduction using meaning-preserving edits to sharpen the contribution framing.",
+    "Reframe the numerical comparisons in Section 4 as clearer effect statements while keeping all baselines and caveats intact.",
+    "Do a careful rhetorical pass on main.tex without changing any LaTeX citations, equations, or limitations, and log changes in changes.md."
+  ],
+  "tags": [
+    "academic writing",
+    "peer review",
+    "latex",
+    "editing",
+    "research"
+  ]
+}

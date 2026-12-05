@@ -1,0 +1,50 @@
+{
+  "tagline": "Turns a single What-If question into a 15-to-25-second voiced, sound-mixed, stick-figure animated episode.",
+  "overview": [
+    "This tool helps creators, educators, and short-form video makers produce 15-to-25-second animated explainers in a dusk-lit stick-figure style from a single premise, such as asking what would happen if you could rewind ten seconds. Instead of drawing frames by hand or improvising a loose script, you get a structured production pipeline that outputs a broadcast-ready MP4 video and a captioned storyboard image.",
+    "Rather than generating generic AI video clips, the agent follows a seven-beat storytelling formula, checks YouTube so you do not remake an existing title, and sources a real fact with verified numbers for the final twist. It generates voice narration with word-level timing and sound effects through ElevenLabs, builds scenes in code using Remotion and SVG (Scalable Vector Graphics) on a reusable rig of original characters, and checks every storyboard still before animating.",
+    "You end up with a complete project folder containing the script, shot list, animated React components, audio stems mixed so effects stay clear of spoken words, and a final video mastered to standard YouTube loudness (-14 LUFS). Because every voice line and sound clip calls ElevenLabs, each new episode consumes paid account credits, which the pipeline tracks and reports back to you."
+  ],
+  "capabilities": [
+    "Writes tight 45-to-65-word scripts following a seven-beat formula with sourced science facts.",
+    "Generates ElevenLabs voice narration with word timestamps and trims pauses to genre pace.",
+    "Builds a 9-to-14-shot edit timeline targeting fast opening cuts and varied camera angles.",
+    "Renders a full storyboard sheet of still frames for visual review before any animation.",
+    "Animates original stick-figure characters, lamps, windows, and perspective rooms in Remotion and SVG.",
+    "Creates and syncs custom ElevenLabs sound effects, ambience, and music beds around speech.",
+    "Masters the final MP4 video to -14 LUFS loudness and logs ElevenLabs credit costs."
+  ],
+  "useCases": [
+    "You run a faceless YouTube Shorts or TikTok channel and want to turn a weird hypothetical prompt into a complete 20-second cartoon.",
+    "You are a science communicator who wants a short, fast-paced animated story built around one real, verifiable calculation.",
+    "You want to inspect a full visual storyboard and approve every camera framing before spending time rendering full motion and audio.",
+    "You already have a studio folder set up and want to produce a new episode while reusing shared room sets and sound clips."
+  ],
+  "howItWorks": [
+    "You give a single What-If topic line, and the agent writes a seven-beat script with a sourced scientific fact in episode.json.",
+    "The voice script (voice.py) calls ElevenLabs to generate narration and word timestamps, then cuts pauses to fit a 15-to-25-second runtime.",
+    "The planner script (plan.py) maps 9 to 14 shots to specific spoken words and checks pacing before any drawing begins.",
+    "The agent writes React/SVG shot components in Remotion, renders one still per shot (stills.mjs and board.py), and checks the storyboard.",
+    "Once stills pass inspection, the agent animates character poses and camera moves, generates sound effects (sfx.py), and checks voice clarity (mixcheck.py).",
+    "The mastering script (master.py) renders the final -14 LUFS MP4 video and prints total runtime and ElevenLabs credits spent."
+  ],
+  "requirements": [
+    "Node.js 18 or newer for running Remotion and rendering video frames",
+    "Python 3.9 or newer with the numpy and Pillow packages installed",
+    "ffmpeg and ffprobe installed and available on your system PATH",
+    "An ElevenLabs account and API key (ELEVENLABS_API_KEY) with available credits for voice and sound effects"
+  ],
+  "examplePrompts": [
+    "Make a What-If animated episode about what would happen if you could pause time for five seconds.",
+    "Create a 20-second stick-figure cartoon asking: What if gravity turned off every Tuesday?",
+    "Script and storyboard a What-If video on having a real-life undo button, and show me the stills before animating.",
+    "Finish the sound mix and master the final video for my rewind episode."
+  ],
+  "tags": [
+    "animation",
+    "remotion",
+    "video",
+    "elevenlabs",
+    "storytelling"
+  ]
+}

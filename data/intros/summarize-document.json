@@ -1,0 +1,40 @@
+{
+  "tagline": "Distills long PDFs, reports, and contracts into a role-specific summary with citations, key numbers, and gap checks.",
+  "overview": [
+    "Summarize Document is designed for professionals, researchers, and decision-makers who need to extract what actually matters from a lengthy PDF, business report, or contract before committing time to every page. Instead of returning a one-size-fits-all recap, it tailors the entire digest to your exact role, reading purpose, and upcoming decision.",
+    "Before analyzing the text, it confirms who you are, why you are reading the document, and what decision or action depends on it. For very long files, it reads in passes—scanning headings, tables, and executive sections first before diving into relevant details—and grounds every key bullet with a section or page reference.",
+    "You receive five ordered sections: a short executive summary, five to ten cited key points, implications specifically for your role, decision-critical numbers or thresholds, and a list of topics the document fails to cover. Direct quotes are kept minimal, and if a file is truncated or unreadable, it reports the exact limitation rather than summarizing a fragment silently."
+  ],
+  "capabilities": [
+    "Tailors analysis to your role and intended use, such as presenting, deciding, or sharing.",
+    "Supports multi-pass reading across headings, tables, and deep sections for lengthy documents.",
+    "Provides five to ten key takeaways with section or page references where available.",
+    "Separates source findings from reader-specific implications so inferences are clearly labeled.",
+    "Highlights critical dates, thresholds, and figures alongside what the document omits."
+  ],
+  "useCases": [
+    "You were sent a 50-page vendor proposal or contract before an afternoon meeting and need to know the risks and key numbers.",
+    "You want to decide whether an industry whitepaper is worth reading in full for your product strategy deck.",
+    "You need a faithful briefing for your team that separates what a policy report states from what it leaves unanswered."
+  ],
+  "howItWorks": [
+    "Confirms the target file along with your role, reading goal, and how you plan to use the summary.",
+    "Reads the entire document, using structural passes on long files to cover headings, tables, and relevant chapters.",
+    "Drafts an executive summary, cited key points, role-specific implications, key figures, and coverage gaps.",
+    "Re-scans the document to verify no major section was missed silently and ensures direct quotes stay minimal."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Summarize this quarterly report for me as a product lead deciding next quarter's budget.",
+    "Give me the key points and contract thresholds from this vendor agreement—do I need to read every page?",
+    "Digest this policy PDF into an executive briefing I can share with my leadership team, noting any gaps.",
+    "Extract the critical numbers, deadlines, and role implications from this project proposal."
+  ],
+  "tags": [
+    "summarization",
+    "documents",
+    "reading",
+    "research",
+    "office"
+  ]
+}

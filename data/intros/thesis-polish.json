@@ -1,0 +1,44 @@
+{
+  "tagline": "Writes and polishes Chinese STEM graduate theses to match real human academic prose and your reference thesis style without AI phrasing.",
+  "overview": [
+    "Thesis Polish is designed for Chinese graduate students in engineering, science, computer science, and biomedical fields who are writing or revising master's or doctoral dissertations in Chinese. Rather than relying on generic proofreading, it enforces a strict style charter so chapters, abstracts, methods, and experiment descriptions read like authentic human-written Chinese theses instead of stiff translations or formulaic AI prose.",
+    "The workflow operates in three modes: writing new sections directly under rule constraints, auditing existing drafts or LaTeX files with line-by-line diagnostics or restrained rewrites, and running a fast 20-rule final checklist. Its signature feature extracts a compact style fingerprint from one or more reference theses you provide (such as a senior labmate's dissertation), sampling chapter openings, figure captions, and formula transitions so edits match your department's voice without reloading huge PDFs every turn.",
+    "When editing LaTeX source files, it leaves commands, cross-references, citations, figure environments, and math blocks untouched while polishing only the surrounding Chinese text. Output quality depends on supplying at least one reference thesis so the phrasing matches your field and degree level, though a rules-only fallback mode is available when no sample dissertation is provided."
+  ],
+  "capabilities": [
+    "Generates new Chinese thesis sections, abstracts, and chapter summaries directly inside strict academic phrasing rules.",
+    "Audits completed paragraphs or LaTeX files with line-numbered severity reports or restrained, minimal-diff rewrites.",
+    "Extracts a compact 5-to-10 KB style fingerprint from your chosen reference PDF or TeX dissertation for ongoing tone matching.",
+    "Eliminates telltale AI phrasing, em-dash chains, colon-heavy trailing clauses, bolded subheadings, and bloated verb nominalizations.",
+    "Protects LaTeX commands, cross-references, citations, and math environments while polishing surrounding Chinese text.",
+    "Runs a 20-item hard-rule checklist for final pre-submission checks on sentence length, figure captions, and chapter conclusions."
+  ],
+  "useCases": [
+    "You drafted a methods or experiments chapter in Chinese and want to strip out robotic AI transitions without weakening technical rigor.",
+    "You have a senior graduate's approved thesis PDF from your lab and want your own chapters to match its structure, captions, and phrasing.",
+    "You are revising a LaTeX dissertation chapter and need line-by-line suggestions that will not break equations or citation tags.",
+    "You are close to submission and want a quick hard-rule pass over your abstract and chapter conclusions."
+  ],
+  "howItWorks": [
+    "Asks whether you want to draft new text, audit existing work, or run the quick 20-rule checklist, and checks for a configured reference thesis.",
+    "Builds a compact style fingerprint from your reference thesis's chapter introductions, figure captions, section titles, and formula wording if one is provided.",
+    "Routes only the rule modules relevant to your section—such as vocabulary, syntax, layout, math narration, or abstract structure—to save context.",
+    "Produces clean Chinese prose or a severity-graded diagnostic table, then runs a deletion test and reference-fit check before returning results."
+  ],
+  "requirements": [
+    "Optional: One or more reference Chinese master's or doctoral thesis files (PDF, TeX, or text) to build a local style fingerprint."
+  ],
+  "examplePrompts": [
+    "Use my labmate's thesis at ~/docs/senior_thesis.pdf as the style reference and audit chapter3.tex for AI-sounding Chinese phrasing.",
+    "Polish this Chinese master's thesis abstract so it follows strict graduate dissertation style without changing any technical claims.",
+    "Write a concise chapter summary in Chinese for my ablation experiments, matching our reference thesis structure.",
+    "Run the fast 20-rule checklist on my introduction section and list only hard violations."
+  ],
+  "tags": [
+    "thesis",
+    "academic writing",
+    "chinese",
+    "latex",
+    "proofreading"
+  ]
+}

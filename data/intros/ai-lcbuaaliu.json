@@ -1,0 +1,49 @@
+{
+  "tagline": "Transcribes talking-head videos, flags spoken mistakes and filler words, and exports timeline cuts for Jianying or Final Cut Pro.",
+  "overview": [
+    "AI Jian Koubo is a Chinese-language video editing assistant built for creators who record talking-head clips and want faster rough cuts or clean transcripts. It connects to Volcengine speech recognition to transcribe your video word by word, then guides you through either removing retakes and filler words or producing a proofread Markdown script.",
+    "Unlike generic subtitle tools, it splits cleanup into strict script-assisted and judgment steps. Automated scripts catch obvious vocal fillers such as pauses and repeated Chinese transition words while protecting short sentences from over-cutting. The AI then scans sentence by sentence for mid-sentence restarts and redundant phrases, launching a local review web app so you can listen and toggle cuts before exporting.",
+    "For rough-cut editing, clicking export in the browser generates an FCPXML timeline file (an XML project format used by video editors) that drops straight into Jianying or Final Cut Pro, while logging your edits so the tool can learn your cutting preferences over time. Audio files must stay under 2 hours and 100 MB."
+  ],
+  "capabilities": [
+    "Extracts audio and transcribes Chinese talking-head videos with word-level timestamps using Volcengine speech recognition.",
+    "Flags full-sentence retakes, stumbles, and fragmented lines for removal while avoiding aggressive over-cutting.",
+    "Automatically marks common Chinese filler words and sentence-ending particles using bundled Node.js scripts.",
+    "Opens a local browser review page where you can play clips and uncheck or add cuts.",
+    "Exports an FCPXML timeline file ready to import into Jianying or Final Cut Pro.",
+    "Offers a subtitle mode that fixes transcription typos and formats clean line-broken Markdown without timestamps.",
+    "Learns personal editing rules from your manual review changes when you explicitly ask it to."
+  ],
+  "useCases": [
+    "You recorded a 20-minute Chinese talking-head video full of retakes and pauses and want a clean rough cut fast.",
+    "You want to review every suggested cut visually with audio playback before sending the timeline to Jianying.",
+    "You need a clean, typo-corrected Markdown transcript of a spoken video without timestamps."
+  ],
+  "howItWorks": [
+    "On first run, a setup checker verifies local tools and tests your Volcengine speech recognition key.",
+    "You share a video path and choose either rough-cut mode or clean subtitle-text mode.",
+    "A shell pipeline extracts MP3 audio with ffmpeg and transcribes words using Volcengine APIs.",
+    "Bundled Node.js scripts and the AI identify bad sentences and filler words, then build a local review page.",
+    "You adjust selections in your browser and export an FCPXML cut file for Jianying or Final Cut Pro."
+  ],
+  "requirements": [
+    "A Volcengine (ByteDance) Speech Recognition API key with both Standard and Flash 1.0 audio-file transcription resources enabled",
+    "ffmpeg installed locally to extract audio from video files",
+    "Node.js installed locally to run analysis scripts and the browser review server",
+    "Python 3 and curl available on your system",
+    "Jianying (CapCut desktop) or Final Cut Pro if you plan to import the exported FCPXML timeline"
+  ],
+  "examplePrompts": [
+    "Clean up the pauses and retakes in this talking-head video and open the review page",
+    "Transcribe my Chinese monologue video into a corrected, formatted Markdown script",
+    "Check my Volcengine setup and process this MP4 for rough-cut editing",
+    "I exported the timeline from this project; learn from the edits I changed"
+  ],
+  "tags": [
+    "video editing",
+    "chinese",
+    "transcription",
+    "jianying",
+    "fcpxml"
+  ]
+}

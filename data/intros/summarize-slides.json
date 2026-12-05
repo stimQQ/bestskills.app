@@ -1,0 +1,40 @@
+{
+  "tagline": "Turns long lecture slide PDFs into exam-focused Chinese LaTeX cheat sheets and compiled PDFs with page citations.",
+  "overview": [
+    "Summarize Slides is a study skill for university students who want to turn dense lecture slide PDFs into concise, exam-ready review sheets. Although its instructions are written in English, it produces Chinese-first study guides by default, keeping important technical terms, theorem names, and distributions alongside their original English in parentheses.",
+    "Instead of summarizing a 200-page deck in one hurried pass and dropping later chapters, it acts as a strict controller: it maps out lecture boundaries first, processes each topic segment separately, drafts a single-column cheat sheet with formulas, solving patterns, and page citations, and sends a fresh verification pass to check accuracy against the source slides.",
+    "You get a reproducible LaTeX source file and a compiled PDF saved neatly inside a dedicated folder beside your slides, complete with TikZ or PGFPlots diagrams when a concept needs visual clarity. It requires a working xelatex setup and a companion PDF reading skill, and refuses to treat a chat-only summary as finished."
+  ],
+  "capabilities": [
+    "Maps long lecture slide decks by chapter or topic before summarizing so late sections are never quietly skipped.",
+    "Extracts exam points, definitions, formulas, typical example patterns, and common pitfalls with exact slide page citations.",
+    "Writes Chinese-first review notes while preserving key technical concepts and theorems in English parentheses.",
+    "Draws clean explanatory diagrams in LaTeX using TikZ or PGFPlots instead of pasting blurry slide screenshots.",
+    "Runs a separate verification pass against the original PDF to confirm coverage, page numbers, and formula accuracy.",
+    "Organizes all extracted notes, LaTeX source, and the compiled PDF inside a single Summary folder."
+  ],
+  "useCases": [
+    "You have a 300-slide university lecture PDF and need a page-cited Chinese exam cheat sheet before finals.",
+    "You want a bilingual formula and concept quick-reference PDF where every theorem links back to the original slide page.",
+    "You have OCR text or page-by-page lecture notes and want them organized into a clean, readable single-column LaTeX PDF.",
+    "You need circuit, pole-zero, or transform sketches redrawn cleanly in LaTeX alongside your course review points."
+  ],
+  "howItWorks": [
+    "Creates a dedicated output folder next to your PDF and checks that xelatex is installed locally.",
+    "Reads the PDF globally using the companion pdf skill to build a page-by-page lecture and topic segmentation map.",
+    "Extracts exam points, formulas, bilingual terms, and examples per segment, then merges them into one structured draft.",
+    "Adds minimal TikZ or PGFPlots figures where needed and runs an independent verifier check against the source slides.",
+    "Writes the single-column .tex file, compiles the final PDF with xelatex, and checks spacing, math, and Chinese rendering."
+  ],
+  "requirements": [
+    "The companion pdf skill installed in your agent environment for reading and extracting slide PDFs.",
+    "A local TeX distribution with xelatex (plus tikz, pgfplots, and Chinese font support) to compile the output PDF."
+  ],
+  "examplePrompts": [
+    "Summarize this 200-page signals and systems lecture PDF into an exam-oriented Chinese cheat sheet PDF with page numbers.",
+    "Extract all key formulas, concepts with English terms, and solving pitfalls from these course slides into a LaTeX study sheet.",
+    "Turn these lecture slides into a concise single-column review PDF and redraw the key block diagrams in TikZ.",
+    "Create a formula quick-reference sheet from this course PDF and organize all files in a Summary folder."
+  ],
+  "tags": ["study guide", "cheat sheet", "lecture slides", "latex", "exam prep"]
+}

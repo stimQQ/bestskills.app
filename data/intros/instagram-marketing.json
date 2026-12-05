@@ -1,0 +1,41 @@
+{
+  "tagline": "Plans, drafts, humanizes, and schedules Instagram captions, carousels, and weekly content calendars with optional media auto-posting.",
+  "overview": [
+    "Instagram Marketing is a bundle of nine focused workflows for creators, solo founders, and social media managers who want sharper Instagram posts without generic AI phrasing. It covers caption writing, slide-by-slide carousel planning, viral hook extraction, modern hashtag sizing, weekly content planning, cross-platform repurposing, profile audits, and niche audience insights.",
+    "Rather than writing bloated posts with 30 hashtags, the skill enforces current Instagram practices: putting the hook inside the first 125 characters before the fold, sticking to one idea per caption, replacing vague adjectives with concrete numbers, choosing 3 to 5 sized hashtags, and banning telltale AI words like leverage or delve. It also includes an audit mode to strip robotic phrasing from existing drafts.",
+    "Out of the box, it works in draft-only mode with zero setup, handing you copy-ready captions and shot or slide plans so you can attach your own image or video in the app. If you want automated scheduling, you can connect a free Publora account or wire up your own Instagram Graph API poster."
+  ],
+  "capabilities": [
+    "Writes captions with hooks placed inside the first 125 characters before Instagram's fold and one clear call to action.",
+    "Plans multi-slide carousels from opening hook slide to final payoff, and adapts LinkedIn posts, blogs, X threads, or video scripts.",
+    "Extracts repeatable hook structures from viral Reels or carousels given an Instagram URL or pasted example.",
+    "Selects 3 to 5 niche, mid-tier, and broad hashtags instead of bloated 30-tag blocks.",
+    "Rewrites or audits existing captions to remove AI vocabulary, excessive em dashes, and unnatural phrasing.",
+    "Audits your bio, name field, highlights, pinned posts, and first-nine grid, and schedules approved posts with media via Publora."
+  ],
+  "useCases": [
+    "You have a long LinkedIn post or YouTube script and want to turn it into an 8-slide Instagram carousel with a punchy caption.",
+    "Your drafted captions sound stiff and robotic, so you want an audit that strips AI buzzwords and tightens the opening hook.",
+    "You want a balanced weekly content calendar mixing Reels, carousels, and Stories around one product launch.",
+    "You already have finished product photos or Reel clips and want the agent to upload and schedule them after you approve the copy."
+  ],
+  "howItWorks": [
+    "Tell the agent what you need—a caption, carousel plan, profile audit, repurposed post, or weekly schedule—and share any reference Instagram URLs.",
+    "If you provide a link, a built-in Python helper extracts the username and shortcode, then the matching workflow drafts content using its voice and hook rules.",
+    "In draft-only mode, it presents the finished copy and slide plan for you to review and post with your media in Instagram.",
+    "If you configured Publora or a custom poster, once you approve the draft and supply local image or video files, it creates a draft, uploads up to 10 carousel items, and schedules the post."
+  ],
+  "requirements": [
+    "No extra setup required for draft-only copy, carousel planning, auditing, or scheduling prep.",
+    "For automated publishing (optional): a free Publora account with PUBLORA_API_KEY and INSTAGRAM_PLATFORM_ID in a .env file, or a custom Instagram Graph API poster script.",
+    "For automated publishing (optional): an Instagram Business or Creator account (personal accounts are not supported by Instagram's API).",
+    "For automated publishing (optional): Python with the requests and python-dotenv packages installed, plus your own image or video files."
+  ],
+  "examplePrompts": [
+    "Write an Instagram caption for this product launch photo with a strong first-125-character hook and 4 sized hashtags.",
+    "Turn this blog post into a 7-slide Instagram carousel plan, slide by slide.",
+    "Audit and humanize this Instagram caption draft so it sounds natural and removes AI phrasing.",
+    "Plan a week of Reels, carousels, and Stories for my coffee roasting brand."
+  ],
+  "tags": ["instagram", "social media", "copywriting", "carousels", "marketing"]
+}

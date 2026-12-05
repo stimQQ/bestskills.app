@@ -1,0 +1,44 @@
+{
+  "tagline": "Transcribes MP3, WAV, M4A, and FLAC audio into cleanly timed SRT subtitle files with custom line lengths.",
+  "overview": [
+    "Audio to SRT Converter turns spoken audio files into ready-to-use SRT subtitle files for video editors, content creators, and educators. It accepts common audio formats including MP3, WAV, M4A, and FLAC, and handles Chinese as well as multilingual speech recordings locally on your machine without requiring any manual timestamp entry.",
+    "Instead of outputting raw, unformatted transcripts, the workflow validates your local Python environment first, runs OpenAI Whisper for speech recognition, and formats subtitle lines around word boundaries and Chinese character counts. By default, it caps lines at 22 characters (with a minimum of 4) and merges silence gaps shorter than 0.3 seconds so captions flow naturally.",
+    "The included Python conversion script generates sequentially numbered caption blocks with standard HH:MM:SS,mmm timestamps and saves the final output as origin.srt. A standalone environment-checker script is also provided to verify dependencies ahead of time. Because speech recognition runs locally through OpenAI Whisper and ffmpeg, processing speed depends on your computer's hardware."
+  ],
+  "capabilities": [
+    "Transcribes MP3, WAV, M4A, FLAC, and other audio formats using OpenAI Whisper.",
+    "Splits captions to a configurable maximum line length, defaulting to 22 characters.",
+    "Counts Chinese characters accurately and respects word boundaries when breaking subtitle lines.",
+    "Merges gaps shorter than 0.3 seconds by extending the previous subtitle end time.",
+    "Checks Python version, Whisper, pydub, and ffmpeg availability before processing audio."
+  ],
+  "useCases": [
+    "You recorded a Mandarin or multilingual podcast episode as an MP3 and need timed subtitles before editing the video.",
+    "You have a WAV voiceover track and want short, readable 15-character caption lines for vertical social videos.",
+    "You want to transcribe an interview recording into a standard origin.srt file locally without uploading audio to a web service."
+  ],
+  "howItWorks": [
+    "Checks that Python 3.7 or newer, openai-whisper, pydub, and ffmpeg are installed and that your audio file is readable.",
+    "Runs the audio_to_srt.py script to transcribe speech and extract segment timestamps from the recording.",
+    "Breaks the transcript into subtitle lines respecting your character limit, minimum 4-character threshold, and word boundaries.",
+    "Merges any subtitle gaps shorter than 0.3 seconds and writes the sequentially numbered captions to origin.srt."
+  ],
+  "requirements": [
+    "Python 3.7 or higher installed on your machine.",
+    "Python packages openai-whisper and pydub installed via pip.",
+    "ffmpeg installed on your system PATH (for example via Homebrew on macOS)."
+  ],
+  "examplePrompts": [
+    "Convert lecture.mp3 into an SRT subtitle file.",
+    "Generate subtitles from interview.wav with a maximum of 18 characters per line.",
+    "Check my environment and transcribe this M4A voiceover into origin.srt.",
+    "Create timed SRT captions from podcast.flac for video editing."
+  ],
+  "tags": [
+    "subtitles",
+    "srt",
+    "transcription",
+    "whisper",
+    "audio"
+  ]
+}

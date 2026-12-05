@@ -1,0 +1,43 @@
+{
+  "tagline": "Builds a reusable cartoon character guide from your photo and draws consistent 2D or 3D illustrations for your articles.",
+  "overview": [
+    "Ip Cartoon Guide solves a common headache for creators, educators, and personal brands: one-off AI illustrations rarely look like the same character from post to post. Starting from a single face or half-body photo, it creates a reusable personal cartoon persona and maintains that character across future article and project illustrations, supporting both Chinese and English creator branding.",
+    "The workflow runs in two distinct stages. Stage 1 lets you choose from six visual styles—four 2D options (bold hand-drawn, cute cartoon, clean line art, watercolor) and two 3D options (soft 3D and workplace 3D)—then generates a candidate character for approval before delivering a three-part brand kit: a multi-view character sheet PNG, a visual usage manual PNG, and a structured Markdown guide.",
+    "Once your character guide exists, Stage 2 jumps straight into generating standalone scene illustrations from your articles or milestones without repeating setup questions. During multi-image batches, it treats the first image as an internal quality check for identity and style consistency before finishing the set, never inventing personal facts or swapping in a generic mascot. A built-in demo mode using a sample 3D character also lets you preview illustrations before sharing a photo."
+  ],
+  "capabilities": [
+    "Turns a face or half-body photo into a confirmed cartoon persona across six 2D and 3D rendering styles.",
+    "Delivers a three-part character kit: standard multi-view sheet, visual usage guide poster, and Markdown reference file.",
+    "Extracts key narrative moments from articles or project updates and illustrates them with the same confirmed character.",
+    "Skips setup in later sessions via a fast path when you provide the saved Markdown guide and character image.",
+    "Includes a ready-to-run demo mode with a bundled sample character so you can test article illustrations first."
+  ],
+  "useCases": [
+    "You are launching a newsletter or social channel and want a consistent cartoon avatar plus a visual brand guide.",
+    "You wrote a blog post or project recap and need three matching illustrations starring your already-confirmed character.",
+    "You want to preview how article scenes look in this workflow using the built-in sample character before uploading your own photo."
+  ],
+  "howItWorks": [
+    "The agent asks whether you want to create a new character IP (Stage 1) or illustrate content with an existing one (Stage 2).",
+    "For a new character, it collects your photo, optional poster text, and your pick from a six-style reference board, then produces a candidate image for your approval.",
+    "After you confirm, it generates the character sheet PNG, usage manual PNG, and Markdown guide with locked visual anchors.",
+    "In Stage 2, it breaks your text into physical visual metaphors, generates each scene separately, and checks the first image for character consistency before finishing the batch."
+  ],
+  "requirements": [
+    "An AI agent with image generation and image editing tools enabled.",
+    "A clear face or half-body photo of yourself (only needed for Stage 1 when creating a custom character)."
+  ],
+  "examplePrompts": [
+    "Create a new personal cartoon IP character from my photo in the clean 2D line-art style for my tech blog.",
+    "Use my saved usage-guide.md and character sheet to draw three illustrations for this article draft.",
+    "Preview how content illustration works with the built-in demo character using this short project update.",
+    "Turn these five product launch milestones into standalone illustrations starring my confirmed 3D character."
+  ],
+  "tags": [
+    "character design",
+    "illustration",
+    "personal brand",
+    "cartoon",
+    "avatar"
+  ]
+}

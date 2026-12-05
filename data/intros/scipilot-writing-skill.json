@@ -1,0 +1,45 @@
+{
+  "tagline": "Writes, translates, polishes, and lint-checks English and Chinese academic papers with transparent change logs and reviewer audits.",
+  "overview": [
+    "Created in Chinese for researchers writing English or Chinese SCI journal articles and top-tier conference papers, this copilot handles the full academic writing workflow. It covers translation, condensing, expanding, polishing, de-AI humanizing, logic checking, section-by-section drafting (from Title and CARS-model Introduction through Discussion and Limitations), figure and table captions, cover letters, and point-by-point reviewer rebuttals.",
+    "Unlike open-ended rewrite prompts, it enforces seven strict rules: never alter numbers, directions, citations, or experimental claims; preserve clean LaTeX commands and escapes or plain-text Word formatting with zero stray Markdown; match claim strength to evidence; and always return three transparent parts—the revised text, a literal back-translation check, and a detailed change log. Stage 0 explicitly confirms your task, file format, target venue, discipline, and edit conservatism before touching text.",
+    "Every revision passes a two-layer verification loop before delivery. First, its Python script writing_lint.py checks deterministic signals such as AI fingerprint words, dangling participles, excessive em dashes, unescaped LaTeX characters, stray Markdown in Word text, full-width Chinese punctuation, and passive voice ratios. Then the agent re-reads the text as a strict reviewer for up to three refinement rounds, flagging any remaining items for your review."
+  ],
+  "capabilities": [
+    "Confirms task type, document format (.tex, .docx, .md, or plain text), target venue, and edit conservatism upfront.",
+    "Drafts and polishes all manuscript sections, figure captions, results analyses, cover letters, and point-by-point rebuttals.",
+    "Protects LaTeX commands, math spans, citations, and special character escaping while keeping Word outputs free of Markdown.",
+    "Outputs every edit in three transparent parts: revised prose, literal back-translation check, and a change log.",
+    "Runs writing_lint.py to check AI fingerprints, passive voice, sentence rhythm, LaTeX escapes, and Chinese punctuation.",
+    "Performs up to three reviewer-style self-audits to catch logic leaps, overclaiming, and terminology drift without inventing citations."
+  ],
+  "useCases": [
+    "You have a Chinese draft or rough notes and need a Nature-, IEEE-, or NeurIPS-ready English section with a back-translation to verify meaning.",
+    "You are editing a .tex manuscript and want AI phrasing removed without breaking \\cite commands, math formulas, or character escaping.",
+    "You received tough peer-review comments and need structured, evidence-matched rebuttal responses and a cover letter.",
+    "You are preparing a Chinese journal paper in Word and need full-width punctuation, plain text formatting, and an automated lint report."
+  ],
+  "howItWorks": [
+    "Collects and confirms six parameters—task, file carrier, target journal or conference, language direction, field, and conservatism level—before starting.",
+    "Extracts the target passage while locking formulas, citations, and format rules, then loads matching section, journal, or rebuttal playbooks.",
+    "Drafts or revises the text in three-part format (revised text, back-translation check, and change log) without altering numbers or facts.",
+    "Runs writing_lint.py (plus latex_clean.py for TeX), performs up to three reviewer-perspective logic and tone checks, and delivers a summary report."
+  ],
+  "requirements": [
+    "Python 3 (standard library only for writing_lint.py, latex_clean.py, and text_stats.py)",
+    "Optional: python-docx (pip install python-docx) only when reading or writing .docx Word files"
+  ],
+  "examplePrompts": [
+    "Polish the Discussion section of paper.tex for NeurIPS with moderate edits, preserving all LaTeX citations and math.",
+    "Translate and polish these Chinese Methods notes into academic English and show the back-translation and change log.",
+    "Draft a point-by-point response to these three reviewer comments without overclaiming beyond our experimental results.",
+    "Run writing_lint.py on my Chinese Word abstract, remove AI-sounding phrasing, and fix any stray Markdown."
+  ],
+  "tags": [
+    "academic-writing",
+    "scientific-papers",
+    "latex",
+    "rebuttal",
+    "chinese"
+  ]
+}

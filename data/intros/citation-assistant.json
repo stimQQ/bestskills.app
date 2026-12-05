@@ -1,0 +1,45 @@
+{
+  "tagline": "Finds verified academic papers to fill citation placeholders, checks journal rankings and author H-index, and outputs ready-to-use BibTeX.",
+  "overview": [
+    "Citation Assistant helps academic researchers and graduate students locate real, citable papers to fill [CITE] placeholders or replace weak references in academic manuscripts. While its interface, prompts, and recommendation reports are written primarily in Chinese, it searches English scholarly databases and supports research writing across many scientific and technical disciplines.",
+    "Instead of relying on general web search or risking invented references, the skill restricts lookups to dedicated shell scripts backed by Semantic Scholar, CrossRef, and local databases for CCF rankings, JCR quartiles, CAS partitions, and Impact Factors. It frames queries semantically around the exact claim in your sentence, checks whether arXiv preprints have enough citations to cite safely, and evaluates author H-index.",
+    "You receive a structured Chinese recommendation report comparing candidate papers, venue tiers, citation counts, and ready-to-paste BibTeX entries for each placeholder. When API rate limits trigger the CrossRef fallback, it clearly marks unavailable metrics such as author H-index as unknown, and it never modifies your manuscript without your explicit confirmation."
+  ],
+  "capabilities": [
+    "Searches Semantic Scholar and automatically falls back to CrossRef during API rate limits",
+    "Translates [CITE] placeholders and sentence context into targeted semantic literature queries",
+    "Looks up CCF rankings, JCR quartiles, CAS partitions, and Impact Factors from local data",
+    "Queries author H-index, total citations, and paper counts via author IDs",
+    "Flags arXiv preprints based on citation count thresholds and prioritizes peer-reviewed versions",
+    "Converts DOIs into formatted BibTeX entries ready for LaTeX manuscripts"
+  ],
+  "useCases": [
+    "Your draft paper has several [CITE] markers next to background claims and you need authoritative, peer-reviewed sources for each.",
+    "You want to replace a low-citation arXiv preprint in your related-work section with a formally published journal or conference paper.",
+    "You need to quickly check a journal's Impact Factor, JCR quartile, or CCF tier and grab a clean BibTeX entry."
+  ],
+  "howItWorks": [
+    "The agent reads your manuscript context around each [CITE] placeholder or citation request and determines the claim's intent.",
+    "It runs bundled bash scripts (such as search_papers.sh or s2_bulk_search.sh) to query Semantic Scholar, falling back to CrossRef if rate limits hit.",
+    "It evaluates candidate papers using venue_info.sh for CCF and Impact Factor data, author_info.sh for H-index, and citation thresholds for arXiv preprints.",
+    "It calls doi2bibtex.sh to fetch exact BibTeX entries and presents a Chinese-language recommendation report for you to review and apply."
+  ],
+  "requirements": [
+    "Bash, curl, jq, and sqlite3 (with JSON support) installed on your system",
+    "Internet access for Semantic Scholar searches, CrossRef fallback, author lookups, and DOI-to-BibTeX conversion",
+    "A free Semantic Scholar API key (S2_API_KEY in a local .env file) strongly recommended to avoid shared rate limits"
+  ],
+  "examplePrompts": [
+    "Find strong peer-reviewed citations to fill the [CITE] placeholders in this Introduction section and give me BibTeX.",
+    "Check the CCF ranking, JCR quartile, and Impact Factor for Nature Medicine.",
+    "Look for a high-citation published version of this arXiv paper or suggest a better alternative.",
+    "Convert DOI 10.1038/s41591-020-0792-9 into a BibTeX entry and check the first author's H-index."
+  ],
+  "tags": [
+    "citations",
+    "bibtex",
+    "academic-writing",
+    "literature-search",
+    "research"
+  ]
+}

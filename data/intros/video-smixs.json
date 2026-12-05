@@ -1,0 +1,45 @@
+{
+  "tagline": "Directs storyboards, shot lists, and model-ready prompts for AI video tools like Seedance, Kling, Veo, and Sora.",
+  "overview": [
+    "Visual Skills Video acts as an AI director, screenwriter, and editor for creators working with AI video generators such as Seedance, Kling, Veo, Runway, Luma, Pika, and Sora. Rather than writing vague, decorative prompts that produce pretty wallpaper with no story, it structures every shot around dramatic purpose, camera motivation, and visual continuity.",
+    "The skill enforces a mandatory step-by-step reading workflow across dedicated reference guides covering dramaturgy, universal directing rules, genre pacing, and model-specific syntax. Every shot is audited against a three-detail check—requiring environmental pressure, physical micro-action, and a visual or sound motif—before any prompt is delivered, with tailored formatting for Seedance multi-shot arcs, Kling character labels, or Veo JSON scenes.",
+    "It outputs single prompts, multi-clip prompt sequences with locked identity blocks, compressed 14-field storyboard tables, director treatments, or prompt audits. While final AI video prompts are written in English for best model accuracy, it understands requests in English and Russian and focuses strictly on directing and prompting rather than editing existing video footage."
+  ],
+  "capabilities": [
+    "Translates scripts or scene ideas into single-clip or multi-clip AI video generation prompts",
+    "Applies model-specific syntax and parameters for Seedance, Kling, Veo, Runway, and Sora",
+    "Builds structured storyboard tables with timing, camera moves, lighting, sound, and emotional beats",
+    "Protects character and wardrobe continuity across multi-clip sequences using identity anchor blocks",
+    "Audits broken user prompts to diagnose continuity drift, missing direction, and model mismatches",
+    "Writes full director treatments defining emotional arc, visual motifs, pacing, and ending image"
+  ],
+  "useCases": [
+    "You have a short commercial script and need a multi-shot Seedance or Kling 3.0 prompt sequence that keeps the lead character consistent.",
+    "Your Veo or Runway prompt keeps generating stiff, generic shots and you want a director-level rewrite with real camera and lighting direction.",
+    "You need a clean storyboard table with shot timings, lens choices, sound cues, and emotional beats to pitch a music video or ad.",
+    "You want to adapt a tense chase or racing sequence into detailed animatic frames and kinetic video prompts."
+  ],
+  "howItWorks": [
+    "You share a script, scene concept, or broken video prompt and specify your target AI video platform if you have one.",
+    "The agent reads internal directing guides on dramaturgy and universal shot rules before choosing the matching model reference file.",
+    "When needed, it loads specialized guides for storyboards, genres, race sequences, camera vocabulary, or continuity fixes.",
+    "It runs a dramaturgy and three-detail check on every shot to ensure clear action, environmental pressure, and motivated camera movement.",
+    "The agent delivers ready-to-copy prompts, a storyboard table, a director treatment, or a structured prompt audit."
+  ],
+  "requirements": [
+    "Access to an external AI video generator (such as Seedance, Kling, Veo, Runway, Luma, Pika, or Sora) if you want to render the prompts into video"
+  ],
+  "examplePrompts": [
+    "Turn this 30-second coffee commercial script into a multi-shot Kling 3.0 prompt sequence with consistent character anchors.",
+    "Audit my Seedance prompt and fix why the camera movement and character face keep drifting between cuts.",
+    "Break this rainy alley chase scene into a storyboard table with shot lengths, lens choices, lighting, and sound design.",
+    "Write a director treatment and Veo JSON scene breakdown for a suspenseful product reveal."
+  ],
+  "tags": [
+    "video-prompts",
+    "storyboard",
+    "seedance",
+    "kling",
+    "veo"
+  ]
+}

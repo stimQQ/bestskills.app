@@ -1,0 +1,37 @@
+{
+  "tagline": "Grades IELTS essays across all four official criteria with sentence-level fixes and target-band rewrites.",
+  "overview": [
+    "Ielts Writing is a Chinese-language IELTS exam coaching skill built for test-takers preparing for Academic or General Training Task 1 and Task 2 writing. It evaluates English essays and task prompts while delivering feedback, scoring breakdowns, explanations, and improvement priorities in Chinese so learners can quickly grasp where marks are lost.",
+    "Rather than writing essays for you, it acts like a strict examiner across three modes: prompt analysis, full essay grading, and timed topic practice. For grading, it checks word counts and task coverage, scores all four official criteria in 0.5 increments, flags sentence-by-sentence errors, and rewrites your draft one band higher while keeping your original arguments intact.",
+    "You finish with a structured diagnostic report showing bolded wording upgrades, reasons for each change, updated four-criterion band scores, and your top three score-boosting priorities. It honestly warns that AI grading tends to score about 0.5 band higher than real examiners and that memorized essay templates cap scores below Band 6."
+  ],
+  "capabilities": [
+    "Scores essays from Band 0 to 9 in 0.5 steps across Task Response, Coherence, Vocabulary, and Grammar.",
+    "Breaks down Task 2 essay prompts by question type, qualifiers, and off-topic traps with a PEEL paragraph outline.",
+    "Analyzes Task 1 charts, tables, maps, and diagrams, highlighting required units, timeframes, and key comparisons.",
+    "Annotates weak sentences individually with specific vocabulary upgrades, collocation fixes, and grammar corrections.",
+    "Rewrites your essay to a higher target band while preserving your original structure and ideas for side-by-side study.",
+    "Generates practice prompts across high-frequency IELTS topics and grades your completed response."
+  ],
+  "useCases": [
+    "You wrote an IELTS Task 2 practice essay and want an honest band estimate with exact sentence-level corrections before test day.",
+    "You keep getting stuck at Band 5.5 or 6.0 and want to see how your own ideas look when rewritten to Band 6.5 or 7.0.",
+    "You have an unfamiliar essay prompt or Task 1 chart and want help planning arguments and avoiding common traps before writing.",
+    "You want a fresh IELTS practice question on technology or environment and immediate diagnostic feedback once you finish."
+  ],
+  "howItWorks": [
+    "Identifies whether you want prompt breakdown, essay grading, or a new practice prompt.",
+    "Checks basic constraints first, including Task 1 versus Task 2 format, minimum word counts (150 or 250 words), and whether every part of the question is answered.",
+    "Evaluates the draft against official IELTS descriptors for Task Response, Coherence and Cohesion, Lexical Resource, and Grammatical Range and Accuracy.",
+    "Produces a sentence-by-sentence error breakdown followed by a higher-band rewrite with bolded edits and brief explanations.",
+    "Closes with a ranked list of three priorities to fix next and reminds you to cross-check scores with dedicated IELTS tools."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Grade my IELTS Task 2 essay and show me how to raise it from Band 6.0 to 7.0.",
+    "Help me analyze this IELTS writing prompt and build a paragraph outline before I start drafting.",
+    "Give me a Task 1 bar chart or Task 2 technology prompt to practice, then review my answer.",
+    "Check every sentence of this essay for copied prompt phrases, weak collocations, and repetitive linking words."
+  ],
+  "tags": ["ielts", "writing coach", "essay grading", "exam prep", "english"]
+}

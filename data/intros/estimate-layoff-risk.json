@@ -1,0 +1,47 @@
+{
+  "tagline": "Estimates 3-, 6-, and 12-month involuntary job-loss risk intervals by tracing company profit pools, role dependencies, and interview signals.",
+  "overview": [
+    "Estimate Layoff Risk helps employees, interns, contractors, and managers assess their 3-, 6-, and 12-month risk of involuntary job loss using public company records and structured self-reported facts. Rather than guessing from rumors or generic news sentiment, it separates competing outcomes such as mass layoffs, business-unit closures, role redundancies, contract non-renewals, performance exits, and internal redeployment.",
+    "The workflow runs an adaptive two-round interview of 12 to 25 objective questions about budget, workload, hiring freezes, and reporting changes, then conducts an eight-pass public search across financial filings, margin targets, product roadmaps, job postings, and leadership capital-allocation history. It maps company profit pools down to critical processes and role families, runs Python modeling scripts to compute probability ranges, and flags what observable events would raise or lower risk.",
+    "You receive an auditable case folder with structured evidence files and a formatted PDF report comparing favorable, base, and adverse scenarios alongside public versus self-reported facts. It explicitly refuses to request confidential company documents, private coworker data, or protected personal traits, and frames every result as decision support rather than legal advice or a guarantee."
+  ],
+  "capabilities": [
+    "Separates mass layoffs, unit closures, role cuts, contract non-renewals, and redeployment into distinct competing risks.",
+    "Conducts a focused 12-to-25 question adaptive interview centered on observable budget, roadmap, and staffing shifts.",
+    "Runs eight structured public-research passes across filings, cash runway, unit margins, hiring freezes, and leadership history.",
+    "Maps company profit pools to critical business processes and role families to weigh avoidable payroll costs against replacement risk.",
+    "Calculates 3-, 6-, and 12-month probability bands and sensitivity drivers using bundled Python modeling scripts.",
+    "Generates a formatted PDF report and JSON evidence ledger with candidate-controlled redaction notes."
+  ],
+  "useCases": [
+    "You work in a division whose product roadmap slowed down and want an evidence-based estimate of restructuring exposure over the next year.",
+    "You are on a fixed-term contract or internship and need to distinguish contract non-renewal odds from broader company layoffs.",
+    "Your employer announced margin targets after an acquisition and you want to see which teams carry the highest redundancy risk.",
+    "You are comparing two job offers or internal transfers and want to evaluate which business unit has stronger profit-pool protection."
+  ],
+  "howItWorks": [
+    "Defines the legal employer, business unit, location, employment type, and 3-, 6-, and 12-month horizons inside a new case directory.",
+    "Runs an adaptive interview using bundled role playbooks and logs each voluntary answer with its date and consent status.",
+    "Searches public sources in eight passes and builds profit-pool and process-dependency maps linking revenue drivers to your role family.",
+    "Executes Python risk-estimation and validation scripts to produce probability intervals across favorable, base, and adverse scenarios.",
+    "Renders a structured PDF report via python-docx and LibreOffice, checks page layout visually, and delivers the complete case bundle."
+  ],
+  "requirements": [
+    "Python 3 with the python-docx package for running case initialization, risk modeling, and document generation scripts.",
+    "LibreOffice (soffice) installed on the system to convert the generated DOCX report into PDF.",
+    "Internet access to gather public financial filings, product news, job postings, and jurisdiction-specific labor notice records."
+  ],
+  "examplePrompts": [
+    "Estimate my 6- and 12-month layoff risk as a senior backend engineer in the cloud storage unit of a public enterprise software company.",
+    "Analyze reorganization and non-renewal risk for a six-month product marketing contractor role at a biotech startup.",
+    "Compare layoff exposure between our core payments team and the experimental AI lab ahead of next quarter's cost-cut announcement.",
+    "Walk me through the layoff risk interview for my supply chain operations role in Germany and generate a redacted PDF report."
+  ],
+  "tags": [
+    "career",
+    "layoff risk",
+    "financial analysis",
+    "job security",
+    "risk modeling"
+  ]
+}

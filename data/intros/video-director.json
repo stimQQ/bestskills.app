@@ -1,0 +1,46 @@
+{
+  "tagline": "Directs, builds, and verifies code-rendered short videos from timeline plans to frame-accurate MP4s and quality audits.",
+  "overview": [
+    "Video Director helps creators, developers, and marketers turn even a one-line prompt into a polished, code-rendered short video—such as a product launch clip, explainer, kinetic typography piece, data story, or social loop—rendered frame by frame to MP4 or a live interactive web page. It focuses strictly on coded animation using HTML, Canvas, SVG, Three.js, GSAP, or Remotion rather than editing camera footage or prompting generative video models.",
+    "Instead of producing generic drifting slideshows, it enforces a gated eight-phase production pipeline: writing a creative treatment, locking every visual and audio beat into a single timeline JSON file, inspecting look-proof stills, building deterministic frame-by-frame code, syncing sound, and measuring the final output. Built-in Python scripts validate that opening hooks are readable on muted feeds within three seconds, measure contrast and text sizes for phones, verify audio loudness, and dispatch a fresh critic agent to review rendered frames.",
+    "You finish with a reproducible MP4 video or live page, contact sheets, and a transparent delivery report listing creative decisions and automated measurements. Because it avoids fabricating product screens or unverified statistics, it relies on real screenshots or sourced facts you provide—or clearly labels illustrative stand-ins—and requires a local media rendering stack."
+  ],
+  "capabilities": [
+    "Turns one-line requests into creative treatments with hooks, visual constants, and pacing arcs.",
+    "Synchronizes visuals, voiceover, sound effects, and music from one deterministic timeline JSON file.",
+    "Supports HTML, Canvas 2D, SVG, Three.js, GSAP, and Remotion without random frame drift.",
+    "Validates opening hooks, phone readability, contrast, cuts, loop seams, and loudness via Python scripts.",
+    "Runs an independent critic pass on rendered frames followed by a targeted pixel-preserving fix round.",
+    "Audits existing coded videos to diagnose slow pacing, illegible text, or out-of-sync audio."
+  ],
+  "useCases": [
+    "You want a 15-second looping launch video for your software tool using real product screenshots and muted-friendly opening captions.",
+    "You need a 30-second narrated explainer on a technical concept with visuals timed directly to measured voiceover timestamps.",
+    "You already have a coded promo reel that feels sluggish or hard to read on mobile and want concrete measurements and targeted fixes."
+  ],
+  "howItWorks": [
+    "Clarifies audience, platform aspect ratio, and visual register in at most one round of questions—or logs creative defaults autonomously.",
+    "Drafts a treatment document and a timestamped timeline JSON file, then verifies hook legibility and timing rules with a timeline checker script.",
+    "Renders sample still frames of key beats to confirm look and pacing before writing and encoding the full deterministic sequence.",
+    "Runs automated video and audio quality checks for flashes, frozen frames, phone legibility, and loudness, followed by an independent critic review and one fix pass."
+  ],
+  "requirements": [
+    "FFmpeg and ffprobe for encoding video and measuring audio loudness",
+    "Python 3 with the numpy and Pillow packages for timeline and video quality checks",
+    "Node.js with Playwright and Chromium (or Remotion) to render HTML and Canvas films",
+    "Optional faster-whisper and a text-to-speech tool if building and verifying narrated explainers"
+  ],
+  "examplePrompts": [
+    "Make a 15-second looping launch video for our command-line tool using the screenshots and copy in our README.",
+    "Build a 30-second 16:9 animated explainer showing how a bloom filter works, with key terms shown clearly on screen.",
+    "Create a 20-second vertical Reel from this subscriber CSV while keeping every on-screen number strictly sourced.",
+    "Review my existing coded promo MP4, flag why the opening feels slow, and fix the worst three issues."
+  ],
+  "tags": [
+    "video",
+    "motion-graphics",
+    "remotion",
+    "html-canvas",
+    "quality-assurance"
+  ]
+}

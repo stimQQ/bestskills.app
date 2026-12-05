@@ -1,0 +1,38 @@
+{
+  "tagline": "Guides creators through selecting, building, and launching original digital products and shop notes on Xiaohongshu with built-in compliance checks.",
+  "overview": [
+    "XHS Virtual Product is a Chinese-language playbook for creators and solo sellers building digital products on Xiaohongshu (RED), such as Notion-style templates, study guides, web-based self-tests, IELTS vocabulary storybooks, or language-shadowing libraries. Because Xiaohongshu strictly polices piracy and off-platform links, it enforces compliance checks before any product creation, listing, or post drafting begins.",
+    "The skill walks through a structured seven-step path: understanding digital solution framing, picking product niches with a selection scorecard and seven-day action plan, tearing down low-follower high-sales competitor accounts, shipping an initial product from worked case studies, configuring store listings and delivery, drafting covers, titles, bodies, and comment replies from templates, and reviewing metrics every three days.",
+    "It also includes an account-teardown workflow with optional Python scripts that fetch public profile first pages or individual notes when you supply a note link and access token. Those scripts do not scrape search results, comments, shop sales, or profit figures, and the skill marks unavailable numbers honestly rather than inventing estimates or storing private account data."
+  ],
+  "capabilities": [
+    "Runs mandatory compliance checks against copyright infringement, watermarked assets, off-platform diversion, and exaggerated income claims.",
+    "Scores product opportunities and maps a seven-day execution schedule using bundled selection checklists.",
+    "Dissects low-follower, high-sales competitor notes and accounts using structured teardown templates and evidence ledgers.",
+    "Provides worked blueprints for launching web-based personality tests, IELTS vocabulary PDFs, AI coding guides, and shadowing sites.",
+    "Drafts Xiaohongshu shop notes, cover concepts, title variations, topic tags, and comment-section conversion replies.",
+    "Optionally runs local Python scripts to capture public first-page profile data and token-authenticated note details."
+  ],
+  "useCases": [
+    "You want to sell original study templates or interactive quiz tools on Xiaohongshu but do not know how to pick a safe niche.",
+    "You found a small creator selling digital guides well and want to analyze their post structure without copying their material.",
+    "You built a digital product MVP and need Xiaohongshu-ready note titles, body copy, and comment replies that follow platform rules.",
+    "You want a structured seven-day launch plan and three-day review routine for a new Xiaohongshu digital store."
+  ],
+  "howItWorks": [
+    "Screens your product idea against Xiaohongshu compliance rules using the bundled compliance guide and checklist.",
+    "Steps through product selection, competitor teardown, and seven-day planning, optionally fetching public note data with Python scripts.",
+    "Adapts one of the reference product blueprints to shape your minimum viable digital product and store delivery setup.",
+    "Produces copy-ready titles, note bodies, comment scripts, and three-day review metrics structured around bundled templates."
+  ],
+  "requirements": [
+    "Optional: Python 3.9 or newer and curl to run the Xiaohongshu profile and note fetching scripts"
+  ],
+  "examplePrompts": [
+    "Help me pick an original digital product niche for Xiaohongshu and build a 7-day launch plan.",
+    "Analyze this low-follower Xiaohongshu account's notes and turn the findings into my own product brief.",
+    "Write three Xiaohongshu note titles, body copy, and comment replies for my IELTS vocabulary story PDF.",
+    "Run a compliance check on my planned digital template store before I publish my first listing."
+  ],
+  "tags": ["xiaohongshu", "digital-products", "ecommerce", "social-media", "chinese"]
+}

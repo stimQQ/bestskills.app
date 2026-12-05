@@ -1,0 +1,43 @@
+{
+  "tagline": "Directs appetizing food and beverage images and videos while enforcing label accuracy, allergen safety, and ad compliance.",
+  "overview": [
+    "Food Beverage Content Production helps marketers, brand teams, recipe creators, and ecommerce sellers direct food and drink photography, retouching, and short-form video without sacrificing product truth. It works across any image or video generation tool and covers restaurant menus, packaged grocery products, beverage pours, recipe reels, packaging mockups, and paid social ads.",
+    "Beyond standard food-styling advice on lighting, condensation, steam, and liquid physics, the skill enforces strict factual and regulatory guardrails. It prevents AI tools from inventing nutrition panels, adding unapproved allergens like nuts or sesame as garnish, altering serving sizes, or sneaking in unsubstantiated health claims, while reminding you to composite real packshots rather than regenerating labels.",
+    "Its compliance checks reference U.S. frameworks including FTC advertising and influencer disclosure rules, FDA food and allergen labeling, USDA food-safety cues, and TTB or industry alcohol advertising codes. It clearly flags high-risk subjects such as alcohol, supplements, health claims, child-directed content, and missing packaging artwork for legal, regulatory, or client approval before publication."
+  ],
+  "capabilities": [
+    "Build food image and video prompts that lock exact ingredients, portions, and packaging references",
+    "Direct realistic texture, steam, condensation, foam, and timed liquid-pour video beats",
+    "Prevent hallucinated Nutrition Facts panels, allergen garnishes, or misleading serving sizes",
+    "Apply FTC, FDA, USDA food-safety, and alcohol advertising guardrails to copy and visuals",
+    "Tailor framing and safe zones for Amazon packshots, recipe reels, menu boards, and paid social",
+    "Write functional accessibility alt text without adding unverified nutritional or flavor claims"
+  ],
+  "useCases": [
+    "You are creating an Amazon main image and lifestyle set for a snack bar and must keep exact package art while excluding nuts from the scene.",
+    "You need a 20-second vertical recipe video shot list that compresses cook time honestly and respects platform caption safe zones.",
+    "You generated a menu thumbnail for a sesame-free chicken bowl, but the model added sesame seeds and oversized the portion, so you need a targeted repair prompt.",
+    "You are directing a 6-second adult whiskey pour ad and need responsible creative constraints and compliance review notes."
+  ],
+  "howItWorks": [
+    "The agent runs an intake check to capture the deliverable type, exact SKU or recipe facts, excluded allergens, allowed claims, target market, and rights details.",
+    "It separates verified product facts from unapproved client claims and flags regulated triggers such as health copy, alcohol, or missing packshots.",
+    "It translates your brief into a structured prompt or shot list combining product locks, appetite cues, camera and lighting direction, and explicit negative constraints.",
+    "For packaged goods, it instructs compositing approved photography instead of letting generative models rewrite logos or regulated label text.",
+    "Before export, it runs a four-part quality check across product truth, claims and disclosures, visual craft, and platform delivery specs."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Write an ecommerce lifestyle image prompt for our 6-count dark chocolate oat bar using our packshot, with no nuts or protein claims.",
+    "Create a 20-second vertical recipe video shot breakdown for a creamy tomato pasta kit with wheat and milk allergen guardrails.",
+    "Draft a repair prompt to remove sesame seeds and fix the oversized portion in this generated chicken bowl menu thumbnail.",
+    "Outline a compliant 6-second whiskey highball pour prompt and compliance escalation checklist for adult paid social."
+  ],
+  "tags": [
+    "food-photography",
+    "ecommerce",
+    "advertising",
+    "compliance",
+    "video"
+  ]
+}

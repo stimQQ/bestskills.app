@@ -1,0 +1,45 @@
+{
+  "tagline": "Build beat-synced wedding and photo films from reusable templates or recreate reference videos as editable projects.",
+  "overview": [
+    "Made for couples, video creators, and studios who want polished photo films—with a starter template library focused on wedding stories—without editing timelines manually. You can start from an existing template, brainstorm a fresh concept, continue an earlier project, or recreate the pacing and style of a reference clip using your own photos, copy, and music.",
+    "Rather than producing one-off AI clips you cannot tweak, it builds editable Remotion video projects in code that arrange your photos along emotional sections, group outfits by page, and lock cuts to the musical beat so the chorus lands on the climax. It handles both Chinese and English workflows, accepting local photos or Baidu Netdisk share links and analyzing reference videos from files or Douyin, Xiaohongshu, Kuaishou, and TikTok links.",
+    "Before rendering the full 1080p film, it produces a half-scale sample and runs automated checks for audio loudness, frozen frames, format layout (16:9 widescreen or 9:16 vertical), and beat timing. You get the finished video plus a portable .vvv project package that you or another agent can reopen and edit later."
+  ],
+  "capabilities": [
+    "Turn local folders or Baidu Netdisk photo links into beat-synced films using wedding templates.",
+    "Tag photos by mood, subject, and outfit so pages stay cohesive and shift outfits naturally.",
+    "Fit a chosen song to the template timeline so the chorus opens the climax page.",
+    "Measure reference clips from files or Douyin, Xiaohongshu, Kuaishou, and TikTok links to rebuild their pacing.",
+    "Check rendered samples automatically for beat alignment, audio headroom, framing, and static stretches.",
+    "Package templates, effects, or finished projects into portable .vvv files for handoff and future edits."
+  ],
+  "useCases": [
+    "You have a folder of engagement and childhood photos and want a beat-matched wedding reception film or vertical phone short.",
+    "You found a Xiaohongshu or TikTok video whose editing rhythm you like and want to rebuild its structure with your own photos and copy.",
+    "You produce multiple client films and want to save a custom opening rule, music style, and credit line as a reusable preset."
+  ],
+  "howItWorks": [
+    "Runs an environment check to locate Python, Node.js, FFmpeg, and headless Chrome, setting up the Remotion project workspace automatically.",
+    "Selects a matching template or inspects your reference video every tenth of a second to document its beat timing and page layout.",
+    "Reviews and tags your photos by mood and outfit, arranges them along the story arc, and fits your music track to the climax.",
+    "Renders a quick sample, runs automated beat-sync and visual checks, applies your feedback, and exports the full film alongside the editable project."
+  ],
+  "requirements": [
+    "Python 3.9 or newer, Node.js, and npm installed locally for project helpers and Remotion rendering",
+    "FFmpeg and Chrome Headless Shell (detected locally or downloaded automatically by Remotion)",
+    "Optional credentials or tools only if pulling photos or saving outputs via Baidu Netdisk, fetching social share links via TikHub, or using an image-generation bridge for custom artwork"
+  ],
+  "examplePrompts": [
+    "Use vvv to make a 9:16 wedding short from the photos in ./photos and show me a checked sample first.",
+    "Recreate the pacing and style of this reference.mp4 video with our own photos, logo, and copy.",
+    "List the available wedding film templates and tell me which text fields appear on screen.",
+    "Fit our chosen song so the chorus opens the climax page, then render a preview sample."
+  ],
+  "tags": [
+    "video",
+    "wedding",
+    "templates",
+    "remotion",
+    "editing"
+  ]
+}

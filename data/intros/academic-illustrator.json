@@ -1,0 +1,44 @@
+{
+  "tagline": "Converts papers and method descriptions into structured visual blueprints and publication-style academic diagrams using built-in image generation.",
+  "overview": [
+    "Written primarily in Chinese, Academic Illustrator helps researchers, students, and technical writers turn paper abstracts, PDFs, and method descriptions into scientific diagrams, system architectures, technical roadmaps, and graphical abstracts. Instead of prompting an image generator blindly, it guides the AI to act as a scientific diagram architect before drawing anything.",
+    "The workflow separates planning from rendering. First, it reads your text, PDF pages, or style reference images and writes a structured visual blueprint (schema.md) that locks down spatial zones, arrow directions, exact text labels, and visual consistency checks. It then converts that blueprint into a prompt for Codex's built-in image generator, inspects the output against the blueprint, and runs up to two targeted edit passes to fix text or arrow errors.",
+    "By default it produces one raster diagram on a clean white background along with the blueprint, prompt file, and a quality review note, keeping labels in your paper's language and preserving technical abbreviations. It does not call external text or image APIs, and turning the image into an editable PowerPoint deck requires a separate slide-reconstruction skill and the editppt tool."
+  ],
+  "capabilities": [
+    "Extract methods, modules, and relationships from text, abstracts, PDFs, links, or reference figures without inventing claims.",
+    "Draft a visual blueprint specifying spatial layout, exact text labels, arrows, and color roles before generating images.",
+    "Generate raster academic diagrams with Codex's built-in image generator while keeping labels in the paper's original language.",
+    "Check rendered images against the blueprint and run up to two targeted edit passes to fix errors.",
+    "Save traceable blueprint, prompt, and quality-check files, and optionally hand off final images for PowerPoint reconstruction."
+  ],
+  "useCases": [
+    "You have written the methods section of a machine learning paper and need a clear system architecture diagram for your manuscript.",
+    "You want to turn a dense research abstract into a graphical abstract for a journal submission or conference poster.",
+    "You have a generated diagram with messy arrows or misspelled labels and want targeted edits without redrawing the whole figure."
+  ],
+  "howItWorks": [
+    "Read your text, PDF sections, links, or reference images to identify the core contribution, diagram type, label language, and desired aspect ratio.",
+    "Build and save a visual blueprint (schema.md) defining every module, exact label, arrow direction, and self-check rule.",
+    "Convert the blueprint into a rendering prompt (render-prompt.txt) and generate the diagram using Codex's built-in image generator.",
+    "Inspect the generated image for readable text, accurate arrows, and clean layout, running up to two targeted fix passes if needed.",
+    "Save the final image and a quality-check log (qa.md), or hand off the image to an editable PowerPoint workflow if requested."
+  ],
+  "requirements": [
+    "Codex environment with the built-in image_gen image generation tool enabled",
+    "Optional: Lark CLI (lark-cli) if reading private Feishu or Lark documents",
+    "Optional: image-to-editable-ppt skill and editppt tool if converting generated diagrams into editable PowerPoint slides"
+  ],
+  "examplePrompts": [
+    "Turn this paper abstract into a clean 16:9 method architecture diagram with English labels.",
+    "Design the visual blueprint only for our multimodal training pipeline so I can review it before generating the image.",
+    "Create a graphical abstract from this PDF methods section, then convert the final diagram into an editable PowerPoint slide."
+  ],
+  "tags": [
+    "academic",
+    "diagrams",
+    "research",
+    "illustrations",
+    "scientific"
+  ]
+}

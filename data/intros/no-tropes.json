@@ -1,0 +1,40 @@
+{
+  "tagline": "Revises AI-drafted prose, documentation, and blog posts to strip out repetitive patterns, filler transitions, and predictable phrasing.",
+  "overview": [
+    "No Tropes helps writers, developers, and editors make drafted text sound human, varied, and direct across everyday writing tasks. Based on the tropes.fyi catalog of common AI writing tells, it targets the word choices, sentence templates, and formatting habits that give away machine-generated prose across blog posts, READMEs, pull request descriptions, technical documentation, comments, and essays.",
+    "Rather than rewriting your ideas from scratch, it runs a targeted self-revision pass against a structured reference list. It flags stacked cliches such as overused words like delve, tapestry, or landscape, contrast templates like 'It's not X — it's Y', repetitive three-item lists, tacked-on participle clauses, inflated stakes, excessive em-dashes, bold-first bullet lists, and hollow transitions like 'It's worth noting'.",
+    "You get tighter, plain-spoken prose built on simple verbs such as 'is' instead of 'serves as', concrete nouns, and varied sentence lengths while keeping your original meaning intact. Because any single pattern might look harmless once, the workflow focuses on breaking repetitive structures, cutting hollow transitions, and removing stacked filler before finalizing any non-code text."
+  ],
+  "capabilities": [
+    "Scans drafts against a detailed catalog of common AI writing tells and stacked structural patterns.",
+    "Replaces padded verbs and buzzwords such as serves as, leverage, delve, and tapestry with plain words.",
+    "Breaks up formulaic sentence templates including contrast flips, rhetorical mini-questions, and repetitive tricolons.",
+    "Cuts filler transitions like It's worth noting, Importantly, and In conclusion that add length without meaning.",
+    "Reduces overused formatting habits such as frequent em-dashes, unicode arrows, and bold-lead bullet lists.",
+    "Varies paragraph rhythm and eliminates repetitive structural patterns appearing three or more times."
+  ],
+  "useCases": [
+    "You drafted a product announcement or engineering blog post and want to remove recognizable AI phrasing before publishing.",
+    "Your project README or pull request description leans heavily on bold-first bullets and inflated claims that need toning down.",
+    "You edited a long essay several times and want a final pass that catches repetitive contrast sentences and filler transitions."
+  ],
+  "howItWorks": [
+    "Reads the complete draft and compares it against the bundled tropes reference checklist.",
+    "Flags stacked word-choice, sentence-structure, tone, formatting, and composition tells across the text.",
+    "Rewrites only the flagged passages using plain verbs, concrete nouns, and varied sentence structures while trimming filler transitions."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Edit this blog post draft to remove AI writing tropes, filler transitions, and repetitive sentence structures.",
+    "Review our new README and rewrite any overblown phrasing or bold-first bullet lists into plain, direct English.",
+    "Clean up these release notes so they read like a human wrote them without losing any technical facts.",
+    "Check this essay for repetitive contrast patterns and excessive em-dashes, then give me a tighter revision."
+  ],
+  "tags": [
+    "editing",
+    "writing",
+    "proofreading",
+    "prose",
+    "style"
+  ]
+}

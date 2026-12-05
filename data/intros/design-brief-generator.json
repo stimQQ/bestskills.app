@@ -1,0 +1,44 @@
+{
+  "tagline": "Structures clear design briefs with goals, personas, scope, accessibility criteria, and stakeholder sign-off checklists.",
+  "overview": [
+    "Design Brief Generator helps UX/UI designers, product designers, design leads, and brand teams organize new projects before wireframing begins. It replaces scattered Slack threads and vague requests with a concise two-to-three-page brief covering why the work matters, who it serves, what is out of scope, and how success will be measured.",
+    "The skill defines an eight-part brief framework—project overview, design goals and metrics, target personas, design principles, scope and constraints, user flows, deliverables and timeline, and quantitative plus qualitative success criteria—and adapts it for new features, redesigns, design systems, and brand work. It also includes optional shell scripts to interactively generate and validate brief sections alongside reference checklists for WCAG accessibility and user research.",
+    "Rather than letting teams jump straight into visual mockups, it pairs stakeholder discovery questions with review checklists for product managers and engineers so feasibility, technical constraints, edge cases, and accessibility targets like color contrast, keyboard navigation, screen reader support, and touch-target sizing are agreed upon early before visual design exploration starts."
+  ],
+  "capabilities": [
+    "Structure eight-part design briefs covering goals, personas, principles, flows, timeline, and metrics",
+    "Tailor brief sections for new features, redesigns, design systems, or brand identity projects",
+    "Define explicit in-scope, out-of-scope, budget, timeline, and engineering constraints early",
+    "Embed WCAG compliance targets, contrast ratios, keyboard navigation, and testing plans from day one",
+    "Run interactive shell scripts to assemble a starter brief and validate section completeness",
+    "Align product, design, and engineering leads with discovery questions and sign-off checklists"
+  ],
+  "useCases": [
+    "You are kicking off an analytics dashboard redesign and need product, design, and engineering to agree on metrics and scope first.",
+    "A stakeholder asked to make the app look cleaner, and you need a structured discovery brief to pin down user problems and constraints.",
+    "You are launching a design system initiative and want to document component inventory, governance, and accessibility testing up front.",
+    "You drafted a project brief and want to verify that no critical sections or WCAG requirements are missing before sign-off."
+  ],
+  "howItWorks": [
+    "The agent gathers your project type, business objectives, user pain points, target audience, timeline, and technical or resource constraints.",
+    "It organizes those inputs into a structured Markdown brief with measurable success criteria, key user flows, and explicit out-of-scope boundaries.",
+    "It appends accessibility requirements—such as target WCAG level, keyboard support, and automated testing—and cross-functional review checklists.",
+    "When working in a terminal environment, it can also run the bundled bash scripts to prompt through sections interactively or validate an existing brief file."
+  ],
+  "requirements": [
+    "A Unix-like shell (bash) on macOS or Linux if running the optional interactive generation and validation scripts"
+  ],
+  "examplePrompts": [
+    "Create a design brief for adding 1-to-1 in-app messaging to our fitness app with a 6-week timeline and clear scope boundaries.",
+    "Structure a redesign brief for our analytics dashboard that improves mobile traffic and defines measurable usability criteria.",
+    "Draft a design system project brief including governance, component inventory scope, and WCAG AA accessibility checkpoints.",
+    "Review this draft design brief against standard stakeholder, engineering feasibility, and accessibility checklists."
+  ],
+  "tags": [
+    "design-brief",
+    "ux-design",
+    "product-design",
+    "accessibility",
+    "planning"
+  ]
+}

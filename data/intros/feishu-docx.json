@@ -1,0 +1,47 @@
+{
+  "tagline": "Exports, creates, updates, and manages Feishu and Lark cloud documents, spreadsheets, wikis, and WeChat articles in Markdown.",
+  "overview": [
+    "Feishu DOCX helps teams, knowledge-base maintainers, and researchers working in Feishu (China) or Lark (international) move content cleanly between cloud workspaces and local Markdown files. Whether you need to read company wikis, archive meeting notes, or publish fresh documents from local drafts, it bridges cloud collaboration docs with local AI editing and backup workflows.",
+    "Unlike pasting screenshots or copying broken HTML, it drives the feishu-docx command-line tool to export cloud docs, spreadsheets, multidimensional Bitable databases, and entire wiki spaces into structured Markdown with local images and attachments. It can also export WeChat Official Account articles, create or append cloud documents from Markdown or WeChat URLs, manage cloud drive folders and permissions, and embed hidden block IDs so the AI can surgically update specific sections later. A browser-based mode handles public share links and browser-only pages.",
+    "You end up with local Markdown files, optional PDF copies, or updated Feishu and Lark pages without having to re-authenticate on every session because access tokens refresh automatically. API commands require Feishu or Lark app credentials or OAuth authorization, while browser-session export and PDF generation require installing optional Python extras."
+  ],
+  "capabilities": [
+    "Exports Feishu and Lark docs, spreadsheets, Bitable databases, and wiki nodes to clean Markdown with local images.",
+    "Batch-exports entire wiki spaces with configurable depth limits and dumps Bitable database schemas.",
+    "Captures public or browser-only Feishu and Lark links using a Playwright Chromium session with saved login state.",
+    "Imports and exports WeChat Official Account articles directly to Markdown or into new Feishu documents.",
+    "Creates new cloud docs, appends Markdown sections, and updates individual blocks using exported block IDs.",
+    "Lists cloud drive files, inspects public or member permissions, and clears app or personal drive documents."
+  ],
+  "useCases": [
+    "You need to back up an entire Feishu wiki space into local Markdown files for AI search or documentation migration.",
+    "You want to turn a WeChat Official Account article into a formatted Feishu cloud document inside a specific team folder.",
+    "You only have browser view access to a shared Lark wiki page and want a local Markdown copy with its embedded images.",
+    "You exported a long Feishu spec with block IDs and want the agent to update just one outdated section without touching the rest."
+  ],
+  "howItWorks": [
+    "You share a Feishu, Lark, or WeChat URL (or a target folder token) and say whether you want to export, create, append, or update.",
+    "The agent checks your feishu-docx configuration and picks standard API export, browser-based export for public/view-only links, or write commands.",
+    "It runs the matching feishu-docx CLI command—downloading images locally, resolving wiki trees, or tagging blocks with HTML comment IDs.",
+    "It delivers the resulting Markdown file, stdout text, PDF, or updated cloud document link."
+  ],
+  "requirements": [
+    "Python with the feishu-docx package installed via pip.",
+    "A Feishu or Lark Open Platform App ID and App Secret (or OAuth login) configured for API reading, writing, and drive access.",
+    "Optional: Playwright and Chromium (feishu-docx[browser]) for exporting public or browser-readable links.",
+    "Optional: the feishu-docx[pdf] extra for generating PDF exports alongside Markdown."
+  ],
+  "examplePrompts": [
+    "Export this Feishu wiki space to ./wiki_backup with a max depth of 3 levels.",
+    "Use browser mode to export this public Lark link to ./docs with all images saved locally.",
+    "Export this Feishu doc with block IDs so we can update the timeline section afterward.",
+    "Create a new Feishu document in folder fldcnXXXXXX from this WeChat article URL."
+  ],
+  "tags": [
+    "feishu",
+    "lark",
+    "markdown",
+    "wechat",
+    "wiki"
+  ]
+}

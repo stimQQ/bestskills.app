@@ -4,7 +4,7 @@
  *
  * Numbers here must stay verifiable:
  * - 7 million: GitHub code search total_count for `filename:SKILL.md` (checked 2026-11-06: 7,045,120).
- * - 1,399 / 20,539: repos and distinct skills in .cache/skills-pipeline/pool.json (pnpm fetch-skills pool --repos=1600, 2026-11-06).
+ * - 3,937 / 42,660: repos and distinct skills in .cache/skills-pipeline/pool.json (pnpm fetch-skills pool --repos=4500, 2026-12-05).
  */
 
 export const HOME_FAQ: Array<{ question: string; answer: string }> = [
@@ -62,7 +62,7 @@ const PAIN_POINTS = [
 const PICKING_STEPS = [
   {
     title: 'Start where people vote with stars',
-    body: 'We only look at skills in GitHub repositories with 100 or more stars. That still leaves tens of thousands: the 1,399 most-starred skill repositories alone hold 20,539 distinct skills.',
+    body: 'We only look at skills in GitHub repositories with 100 or more stars. That still leaves tens of thousands: the 3,937 most-starred skill repositories alone hold 42,660 distinct skills.',
   },
   {
     title: 'Keep the original, drop the copies',

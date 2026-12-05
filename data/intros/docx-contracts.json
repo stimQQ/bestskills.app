@@ -1,0 +1,45 @@
+{
+  "tagline": "Extracts variables from your Word contract templates, asks for missing details, and outputs filled DOCX files ready to send.",
+  "overview": [
+    "DOCX Contracts is built for legal, operations, HR, and administrative teams that regularly generate agreements or standard forms from reusable Word templates. Instead of manually hunting for bracketed placeholders across long documents, you supply a .docx template containing Jinja2-style variable tags and the details you want filled in for your agreement.",
+    "Rather than guessing or rewriting your document layout by hand, the skill runs dedicated Python scripts using the docxtpl library. First it extracts the template's exact variable list and JSON schema without altering formatting, maps details from your message to those fields, and pauses to ask you directly whenever a required value is missing or unclear.",
+    "Once every required field is confirmed, it writes a structured JSON data file and populates a finished Word document saved to your outputs folder while preserving the original template's typography, tables, and styling. It never invents missing client names, dates, or figures, though your templates must already use double-curly-brace variable syntax."
+  ],
+  "capabilities": [
+    "Inspects uploaded Word templates to extract every placeholder variable and build a field schema.",
+    "Maps names, dates, amounts, and clauses from your conversation text into matching template fields.",
+    "Asks you directly for missing or ambiguous required details instead of fabricating values.",
+    "Generates a filled .docx contract or form while preserving the template's original layout and styles.",
+    "Handles repeating contract or form workflows consistently through deterministic Python script execution."
+  ],
+  "useCases": [
+    "You have a standard NDA template in Word and need a signed-ready copy filled out from an email thread with a new vendor.",
+    "HR needs to issue five employment offer letters using the company template without accidentally leaving an old candidate's name behind.",
+    "You maintain a client service agreement with twenty fields and want to dictate the deal terms in chat to get a clean draft back.",
+    "An operations manager wants to fill out an internal onboarding or procurement form by pasting raw notes into a conversation."
+  ],
+  "howItWorks": [
+    "You provide a .docx template containing {{VARIABLE_NAME}} placeholders along with the contract or form details in chat.",
+    "The agent runs a schema-extraction script on the template to list every required variable.",
+    "It extracts matching values from your message and asks you to supply any missing or uncertain fields.",
+    "It saves the confirmed data as JSON and runs a template-filling script with docxtpl to produce the final .docx file for download."
+  ],
+  "requirements": [
+    "Python 3 installed in the execution environment.",
+    "The docxtpl Python library (installed via pip install docxtpl).",
+    "A Word (.docx) template formatted with Jinja2 {{VARIABLE_NAME}} placeholders."
+  ],
+  "examplePrompts": [
+    "Fill this NDA template using the company details and effective date from my message",
+    "Extract the required fields from contract-template.docx and tell me what information you still need",
+    "Generate a completed service agreement from master-msa.docx for Acme Corp starting June 1",
+    "Use this Word intake form template and populate it with the client notes below"
+  ],
+  "tags": [
+    "docx",
+    "contracts",
+    "word templates",
+    "forms",
+    "docxtpl"
+  ]
+}

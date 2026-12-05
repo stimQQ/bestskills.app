@@ -1,0 +1,44 @@
+{
+  "tagline": "Builds a compliant WeChat Official Account launch system covering positioning, benchmark breakdowns, topic banks, article briefs, and weekly reviews.",
+  "overview": [
+    "WeChat Account Launch Expert is a Chinese-language strategy skill for creators, consultants, and businesses starting, auditing, or reviving a WeChat Official Account (公众号). Written entirely in Chinese for the WeChat publishing ecosystem, it replaces vague growth tips with an end-to-end operating system covering positioning, profile setup, topic planning, article briefs, and review loops.",
+    "Instead of promising follower milestones or guaranteed traffic-pool entry, it matches the plan to your account model—IP trust, ad-revenue content (流量主), product conversion, or newsletter—and your current stage. It walks you through a concrete positioning sentence, aligns your name, bio, auto-replies, and collection tags, dissects five to ten peer accounts for reusable structure without copying text or visuals, and builds detailed article briefs before drafting full articles.",
+    "It also enforces strict compliance and verification standards: it refuses to provide instructions for fake reads, mutual-click groups, bypassing originality checks, or hiding banned contact links, and adds expression-safety checks for sensitive sectors such as health, finance, education promises, and law. Rapidly changing rules like ad-revenue thresholds or platform penalties are treated as unverified assumptions until checked against official WeChat notices."
+  ],
+  "capabilities": [
+    "Audits new, dormant, drifting, low-read, or at-risk WeChat Official Accounts and selects a tailored launch or repair mode.",
+    "Writes a clear positioning statement and aligns your account name, bio, auto-reply, welcome message, and collection tags.",
+    "Breaks down five to ten benchmark accounts to extract reusable article structures without copying text or images.",
+    "Creates topic banks and pre-draft article briefs with title sets, opening hooks, story beats, proof points, and calls to action.",
+    "Plans sustainable publishing schedules and weekly funnel reviews tracking impressions, opens, completion rates, and conversions.",
+    "Flags copyright, sensitive-industry, and compliance risks while replacing gray-hat tactics with compliant alternatives."
+  ],
+  "useCases": [
+    "You are starting a new WeChat Official Account for your B2B consulting practice and need a 30-day launch plan and profile copy.",
+    "Your existing WeChat account has drifted across unrelated topics with falling reads, and you need an audit with seven concrete fixes.",
+    "You want to analyze mid-sized peer accounts in your niche and turn their winning structures into original article briefs."
+  ],
+  "howItWorks": [
+    "Collects only the missing details on your niche, monetization path, account stage, existing proof assets, and weekly writing capacity.",
+    "Determines the right launch or repair mode and turns your positioning statement into consistent profile and menu elements.",
+    "Builds a benchmark analysis table and topic bank from five to ten small-to-mid-sized accounts in your field.",
+    "Drafts structured article briefs—titles, hooks, outlines, evidence, calls to action, and risk checks—before full writing.",
+    "Sets up a weekly review cadence to drop weak topic hypotheses and scale formats showing steady reader signals."
+  ],
+  "requirements": [
+    "A WeChat Official Account (or plans to register one) and comfort working with Chinese-language outputs"
+  ],
+  "examplePrompts": [
+    "Plan a 30-day launch strategy for a new WeChat Official Account focused on HR consulting.",
+    "Audit my dormant WeChat Official Account and give me a prioritized seven-step recovery plan.",
+    "Create a topic bank and three article briefs for an ad-revenue WeChat account in personal finance.",
+    "Break down five benchmark WeChat accounts in my niche and show me how to adapt their structure legally."
+  ],
+  "tags": [
+    "wechat",
+    "chinese",
+    "content-strategy",
+    "account-launch",
+    "social-media"
+  ]
+}

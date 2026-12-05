@@ -1,0 +1,44 @@
+{
+  "tagline": "Rewrites and polishes Chinese and English drafts into clear, natural prose without rigid templates or filler.",
+  "overview": [
+    "Oil Tone is a bilingual writing and editing rulebook for writers, product builders, speakers, and content creators working in Chinese or English. It applies to articles, video voiceovers, speeches, slide copy, product introductions, personal bios, WeChat Official Account posts, and social updates whenever clear, everyday expression matters more than corporate or academic polish.",
+    "Instead of compressing sentences into stiff headlines or stuffing in dramatic transitions, the rules prioritize natural word order, logical progression, and strict fidelity to provided facts. In Chinese drafts, it explicitly protects necessary function words like \"de\" and \"le\" so prose still sounds natural when read aloud, avoids fabricated reader pain points or hype words, and eliminates translated-manual phrasing.",
+    "The output is a clean, readable draft that preserves your original facts, links, and personal voice while removing repetition between prose, lists, and comparison tables. It is designed solely for writing and style improvement rather than factual research or code changes, and includes an optional Python check script to flag clichés in Chinese text."
+  ],
+  "capabilities": [
+    "Draft or polish Chinese and English articles, speeches, slide copy, and product pages in plain, natural language.",
+    "Preserve necessary Chinese grammar particles and natural spoken rhythm rather than over-shortening sentences.",
+    "Keep every claim grounded in source material without inventing user reactions, numbers, or dramatic scenarios.",
+    "Clean up interview transcripts or rough notes while keeping unconfirmed details and factual boundaries intact.",
+    "Eliminate repetitive definitions across sections and prevent tables and bullet lists from restating the exact same points.",
+    "Check finished Chinese files with a bundled lint script that flags stiff translation phrasing and promotional clichés."
+  ],
+  "useCases": [
+    "You wrote a Chinese product announcement or README translation that still reads like stiff English technical documentation.",
+    "You have a rough interview transcript or voice memo and want it turned into a tidy article without invented examples.",
+    "You are drafting a speech or short-video script and want every paragraph to flow smoothly when read aloud.",
+    "You want an existing blog post tightened for clarity while keeping all original numbers, citations, and personal tone."
+  ],
+  "howItWorks": [
+    "Identifies what question the piece must answer, what facts are backed by your notes, and what the reader needs to know first.",
+    "Organizes sections so each concept is explained once in its clearest spot, keeping paragraphs short and transitions grounded in logic rather than filler phrases.",
+    "Replaces promotional exaggeration, translated jargon, and robotic sentence templates with direct, everyday Chinese or English phrasing.",
+    "Reviews headings, first sentences, and read-aloud flow for missing logical steps, and optionally runs scripts/tone_lint.py on Chinese files to spot leftover clichés."
+  ],
+  "requirements": [
+    "Python 3 only if you choose to run the optional scripts/tone_lint.py wording checker on Chinese text files (no extra software is needed for writing and editing)"
+  ],
+  "examplePrompts": [
+    "Polish this Chinese product introduction so it sounds natural and direct without losing any technical facts or numbers.",
+    "Rewrite this translated README into plain, everyday Chinese for regular users instead of stiff documentation prose.",
+    "Clean up these messy interview notes into a readable article, and ask me about any missing details instead of guessing.",
+    "Tighten this English and Chinese speech draft so it flows naturally when read aloud."
+  ],
+  "tags": [
+    "writing",
+    "editing",
+    "chinese",
+    "copywriting",
+    "clarity"
+  ]
+}

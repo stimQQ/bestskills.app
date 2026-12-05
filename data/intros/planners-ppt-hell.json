@@ -1,0 +1,45 @@
+{
+  "tagline": "Builds slide decks in an interactive SVG visual workbench for live layout editing, spatial annotations, and PPTX or PDF export.",
+  "overview": [
+    "Designed for strategists, marketers, and planners creating Chinese or English business decks, client proposals, and strategy reports. Instead of generating static slides that break when you edit a word, it builds each page in SVG (a scalable vector format) inside a browser-based visual workbench where you and the agent co-edit slides directly.",
+    "You can start from scratch, import page-by-page outlines, pick from three built-in visual templates, or extract brand colors, fonts, and reusable layout families from your own legacy PowerPoint or PDF files. Every page goes through automated Python geometry, contrast, and text-overflow checks plus a rendered PNG review before appearing in the workbench.",
+    "Inside the workbench, you can drag elements, edit text in place, swap images, draw spatial comment boxes on specific regions, and roll back through saved revisions. When the deck is approved, it freezes a snapshot and exports an editable PowerPoint file with speaker notes or a vector PDF without font substitution."
+  ],
+  "capabilities": [
+    "Creates slide pages as editable SVG files inside a persistent browser-based visual workbench.",
+    "Extracts color palettes, typography, and layout families from existing PowerPoint or PDF files.",
+    "Provides three built-in templates covering social proposals, strategy reports, and dark executive layouts.",
+    "Supports direct canvas editing, spatial comment pins, reference image attachments, and version history.",
+    "Runs automated checks for clipped text, low contrast, overlapping elements, and copy consistency.",
+    "Exports frozen snapshots to editable PowerPoint files with speaker notes or crisp vector PDFs."
+  ],
+  "useCases": [
+    "You have a client strategy proposal due and want to review and tweak slide spacing in a live browser canvas before exporting to PowerPoint.",
+    "You inherited an old company PDF or PowerPoint deck and want to extract its brand colors and layouts into a reusable template.",
+    "You want to circle specific areas on a draft slide and leave visual notes for the agent to fix without regenerating the whole deck.",
+    "You need final slides exported as both an editable PPTX file and a PDF that keeps exact fonts intact."
+  ],
+  "howItWorks": [
+    "The agent initializes a project workspace from your raw materials or page-by-page outline and maps each slide to a tracked record.",
+    "It helps you select a built-in template or runs scripts to extract styles and layouts from an existing PPTX or PDF file.",
+    "It builds each slide as an SVG, checks layout bounds and text density with Python scripts, and inspects rendered PNG previews.",
+    "It launches the local visual workbench in your browser so you can edit elements directly, switch layouts, or leave spatial annotations.",
+    "Once you approve the revisions, it freezes the selected version and exports an editable PowerPoint deck or vector PDF."
+  ],
+  "requirements": [
+    "Python 3 with python-pptx, lxml, Pillow, Playwright, and PyMuPDF installed from the included requirements list",
+    "Playwright Chromium browser for PNG preview rendering and vector PDF export"
+  ],
+  "examplePrompts": [
+    "Start a strategy deck from these project notes using the consulting template and open the visual workbench for review.",
+    "Extract the colors and slide layouts from this client PDF so we can reuse them as a template.",
+    "Fix the spatial annotations I left on slides 3 and 5 in the workbench, then export an editable PPTX and PDF."
+  ],
+  "tags": [
+    "presentations",
+    "svg",
+    "pptx",
+    "pdf",
+    "slides"
+  ]
+}

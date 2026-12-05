@@ -1,0 +1,45 @@
+{
+  "tagline": "Builds a consistent hand-drawn personal IP character and pairs it with helper agents to illustrate articles, knowledge cards, and slides.",
+  "overview": [
+    "Creators, educators, and solo founders who write articles, knowledge posts, or presentation decks can turn an authorized photo, profile screenshot, or bio into a reusable minimalist hand-drawn mascot. Primarily written in Chinese for social content formats like knowledge cards, mobile posters, and illustrated slide decks, it treats your persona as the lead narrator.",
+    "Rather than generating random portraits each time, it locks in three fixed character reference sheets first—a main anchor pose, a style-rule sheet, and a small-scale action expansion—before breaking down any content. In knowledge-card and slide modes, it surrounds your character with smaller helper agents that carry cards, test ideas, flag risks, and act out mistakes on a clean white background.",
+    "You finish with either directly rendered images when your agent has an image generator, or copy-ready generation and revision prompts if it does not. Every deliverable passes through structured confirmation cards and a nine-point quality checklist for visual consistency and legible text, while refusing unauthorized photos of other people's faces."
+  ],
+  "capabilities": [
+    "Extracts visual traits, props, and boundaries from an authorized photo, screenshot, or short bio",
+    "Creates three consistent reference assets covering main pose, style rules, and small-scale group actions",
+    "Breaks long articles into shot lists for white-background illustrations, mobile posters, or knowledge cards",
+    "Assigns helper agent characters to demonstrate workflows, errors, risk warnings, and feedback loops",
+    "Plans full 16:9 hand-drawn presentation decks using director planning cards and sample slides before batch output"
+  ],
+  "useCases": [
+    "You write a newsletter or WeChat post and want a consistent stick-figure-like persona starring in four explanatory illustrations.",
+    "You have a photo and bio and need three reusable character reference sheets before creating social knowledge cards.",
+    "You are preparing a livestream workshop and want cohesive hand-drawn 16:9 slide graphics featuring your personal mascot.",
+    "Your current AI environment lacks an image tool, so you need structured prompts and repair prompts to paste elsewhere."
+  ],
+  "howItWorks": [
+    "The agent checks whether your environment can read images and generate pictures directly or should output copyable prompts.",
+    "If you do not yet have a character, it extracts your traits into a character card and produces three anchor reference sheets for approval.",
+    "Once your character is locked in, it analyzes your article, transcript, or topic to recommend an illustration, knowledge card, or slide mode.",
+    "It presents a confirmation card—or a full director plan for slide decks—detailing titles, on-image text, metaphors, and helper agent roles.",
+    "After generating images or prompts, it runs a nine-point check for character consistency, legible text, and restrained white space."
+  ],
+  "requirements": [
+    "An authorized personal photo, profile screenshot, bio, or existing character sheet to base the persona on",
+    "An image-generation tool such as GPT Image 2 for direct rendering (otherwise the agent outputs copy-ready prompts)"
+  ],
+  "examplePrompts": [
+    "Build a personal IP character sheet from my profile photo and short bio before we make any article graphics.",
+    "Break this long blog post into four hand-drawn white-background illustrations featuring my character and helper agents.",
+    "Turn my workshop outline into a director plan and sample slide graphics in 16:9 hand-drawn presentation mode.",
+    "I don't have image generation here—give me the confirmation card and copyable prompts for a knowledge card about burnout."
+  ],
+  "tags": [
+    "illustration",
+    "personal-brand",
+    "knowledge-cards",
+    "slides",
+    "chinese"
+  ]
+}

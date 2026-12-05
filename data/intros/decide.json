@@ -1,0 +1,43 @@
+{
+  "tagline": "Guides you through 6 to 8 high-impact questions to reach a clear decision and archives the rationale with a revisit date.",
+  "overview": [
+    "Decide helps founders, makers, and professionals work through tough calls without getting stuck in endless pros-and-cons lists or vague gut feelings. Adapted from the 37signals Guide to Making Decisions plus an opportunity-cost check, it serves as both an interactive sounding board and a permanent decision log stored safely on your computer.",
+    "Instead of rubber-stamping what you already want to hear or forcing you through all 38 questions, it screens out cases where you have already decided or have no options yet, then triages down to six to eight load-bearing questions tailored to stakes, reversibility, and time pressure. It captures your first gut instinct before analysis, pushes back on vague answers like 'should be fine,' and refuses to recommend deciding now when key facts are still missing.",
+    "Every session ends with a clear call — decide now, decide smaller, wait, don't decide, or hand off to the right person — alongside the rejected alternative, accepted downside, weak spots, expected outcome, and a 30-to-180-day revisit date written into an indexed local Markdown archive you can search and review months later."
+  ],
+  "capabilities": [
+    "Screens out already-made decisions for quick retroactive logging and refuses pure validation-seeking without honest scrutiny.",
+    "Triages a 38-plus question bank down to 6 to 8 tailored questions based on stakes, reversibility, and context.",
+    "Captures your initial gut instinct first so later reasoning can be checked against hindsight rationalization.",
+    "Challenges vague hopes and tags unresolved answers so missing facts cannot hide behind false confidence.",
+    "Enforces naming the rejected alternative and accepted downside before finalizing any choice.",
+    "Saves an indexed Markdown decision record with expected outcomes and a 30-to-180-day revisit date."
+  ],
+  "useCases": [
+    "You are debating whether to drop a major client or pricing tier and want a structured go/no-go walkthrough.",
+    "You feel pulled toward a big career or product move and want someone to test whether your reasons hold up.",
+    "You already signed a lease or shipped a change and want a retroactive log with a revisit check.",
+    "You want a searchable personal archive of past decisions so you can review which instincts were right months later."
+  ],
+  "howItWorks": [
+    "Checks the archive for any unfinished decision to resume, then screens whether you have real options and haven't already decided.",
+    "Captures the one-sentence decision, stakes, reversibility, deadline, and context, writing an in-progress working file.",
+    "Selects 6 to 8 relevant questions from its reference list, starting with your gut instinct, necessity, and reversibility.",
+    "Walks through each question using your specific facts, pushing back on vague answers and flagging unresolved gaps.",
+    "Commits a clear call with rejected alternatives, downsides, and a revisit date, then updates the archive index."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Help me decide whether to quit my consulting retainers and focus full-time on my product.",
+    "Should I hire a full-time designer now or keep working with freelancers for another quarter?",
+    "I'm stuck deciding between two job offers and need a structured walkthrough.",
+    "Log a decision I already made yesterday to switch our team billing tool so I can revisit it in 30 days."
+  ],
+  "tags": [
+    "decision making",
+    "productivity",
+    "journaling",
+    "strategy",
+    "frameworks"
+  ]
+}

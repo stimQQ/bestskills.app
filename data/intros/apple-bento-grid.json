@@ -1,0 +1,45 @@
+{
+  "tagline": "Generates Apple-style bento grid HTML cards for stats, milestones, and release updates ready for crisp screenshot export.",
+  "overview": [
+    "Made for product builders, marketers, and presenters who want clean Apple-style bento grid graphics without opening Figma or Keynote. It turns project metrics, milestones, timelines, quotes, and version updates into self-contained HTML files with inline CSS that are ready to capture as sharp presentation slides, report visuals, or social media carousels.",
+    "Rather than generic boxes, it enforces zero-gap CSS grids across five layouts: 4-column and 3-column widescreen decks, a 2-column vertical stack, and two 1080 by 1440 portrait formats tailored for Xiaohongshu and Instagram. It includes seven card types, light and dark themes, subtle brand-tinted gradients, and small product UI vignettes.",
+    "It supports English and Chinese typography, loading Noto Sans SC 900 for heavy CJK headlines, and inspects every generated page in a browser to catch orphan pill tags, sparse cards, or clipped edges. Note that the output is static HTML designed for screenshot export rather than an interactive live dashboard."
+  ],
+  "capabilities": [
+    "Builds self-contained HTML bento grids with zero-gap layouts and inline CSS.",
+    "Supports light Apple gray and dark black themes with up to four restrained accent colors.",
+    "Provides seven card types including hero, stat, category pills, bar chart, badge, quote, and highlight.",
+    "Includes 3:4 portrait and cover templates tailored for Xiaohongshu and Instagram carousels.",
+    "Incorporates custom logos, product screenshots, and mini UI vignettes for version-update announcements.",
+    "Exports 2x PNG images via an optional Playwright script matched to exact grid widths."
+  ],
+  "useCases": [
+    "You shipped a major app update and need a 3:4 bento cover and feature breakdown grid for Xiaohongshu or Instagram.",
+    "You want a dark-themed 4-column summary slide showing annual project metrics, growth bars, and team milestones.",
+    "You are putting together a white-background report and need a light bento card graphic that matches document pages.",
+    "You have five key numbers and a mission quote to share in a clean 2-column vertical card."
+  ],
+  "howItWorks": [
+    "The agent gathers your stats, milestones, quotes, and optional logo or product images.",
+    "It recommends a light or dark theme and selects one of five horizontal or vertical grid templates.",
+    "It composes balanced cards while enforcing zero-gap rules, tight pill wrapping, and high visual density.",
+    "It builds a single self-contained HTML file and views it in a browser to verify fonts, spacing, and card balance.",
+    "Optionally, it runs a Playwright script at matching viewport dimensions to export crisp PNG screenshots."
+  ],
+  "requirements": [
+    "Internet access to load Sora, DM Sans, and Noto Sans SC fonts from Google Fonts (falls back to system fonts offline)",
+    "Node.js and Playwright with Chromium (optional, only if you want automated PNG screenshot export instead of manual browser capture)"
+  ],
+  "examplePrompts": [
+    "Build a dark 4-column Apple-style bento grid showcasing our annual product stats, milestones, and customer quote.",
+    "Create a 3:4 portrait bento grid and cover card in light theme for our app v1.5 launch on Xiaohongshu.",
+    "Turn these five engineering metrics and three category tags into a vertical bento card HTML ready for screenshot export."
+  ],
+  "tags": [
+    "bento-grid",
+    "infographics",
+    "html",
+    "xiaohongshu",
+    "presentation"
+  ]
+}

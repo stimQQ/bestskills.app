@@ -1,0 +1,42 @@
+{
+  "tagline": "Generates PNG illustrations, UI mockups, icons, and diagrams from text prompts using Google Gemini's image model and saves them to your project.",
+  "overview": [
+    "Imagen is a lightweight image-generation skill for developers, designers, and writers who need custom visuals during an AI coding or writing session. Whether you are building a landing page, mocking up an app screen, creating placeholder avatars, or illustrating documentation, it turns plain-English descriptions directly into PNG files inside your project.",
+    "Under the hood, the skill runs a cross-platform Python script that uses only Python's built-in standard library—no extra third-party packages required—to call Google Gemini's image generation endpoint (defaulting to gemini-3-pro-image-preview). You can choose a custom output file path and select from three output resolutions: 512, 1K (the default), or 2K.",
+    "Because the script writes the finished PNG straight to disk and returns the saved path, your agent can immediately reference the image in HTML, CSS, or Markdown files. It works across Windows, macOS, and Linux, though you must supply your own Google Gemini API key and billed Gemini API access."
+  ],
+  "capabilities": [
+    "Generate PNG images from natural-language descriptions via Google Gemini's image API",
+    "Save images to any specified project path or default to the current directory",
+    "Choose output image sizes between 512, 1K, and 2K resolution",
+    "Produce UI mockups, app icons, architecture visuals, concept art, and placeholder photos",
+    "Run across Windows, macOS, and Linux using only Python's standard library"
+  ],
+  "useCases": [
+    "You are building a web landing page and need an abstract hero illustration saved straight into your assets folder.",
+    "You want a minimalist music-player app icon generated at 1K resolution for a mobile prototype.",
+    "You are writing technical documentation and want a quick conceptual diagram or user-profile placeholder image."
+  ],
+  "howItWorks": [
+    "The agent takes your visual description and determines the target file path and resolution.",
+    "It runs the bundled Python script, which reads your GEMINI_API_KEY from the environment and sends the prompt to the Gemini API.",
+    "Once Gemini returns the generated image data, the script writes the PNG file to disk and prints the resulting path for use in your project."
+  ],
+  "requirements": [
+    "A Google Gemini API key set in the GEMINI_API_KEY environment variable",
+    "Python 3.6 or newer (uses standard library only, no extra packages needed)"
+  ],
+  "examplePrompts": [
+    "Generate a minimalist app icon for a music player and save it to ./assets/icons/music-icon.png.",
+    "Create a 2K futuristic city skyline at sunset for our homepage wallpaper.",
+    "Make an abstract tech-focused hero illustration for my landing page.",
+    "Generate a clean placeholder avatar image for the user profile card."
+  ],
+  "tags": [
+    "image-generation",
+    "gemini",
+    "icons",
+    "mockups",
+    "illustrations"
+  ]
+}

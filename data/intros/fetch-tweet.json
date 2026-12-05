@@ -1,0 +1,38 @@
+{
+  "tagline": "Extracts full post text, author profiles, media, and engagement stats from any X or Twitter link.",
+  "overview": [
+    "Fetch Tweet lets researchers, writers, and analysts pull the complete text, author details, and engagement numbers from any X (formerly Twitter) post without logging in or running a headless browser. Its instructions are written in Korean with built-in Korean translation workflows, though anyone can use it to read, archive, or analyze posts in any language.",
+    "Instead of trying to scrape JavaScript-heavy web pages, the skill rewrites x.com, twitter.com, fxtwitter.com, and fixupx.com links to query the open-source FxEmbed API (api.fxtwitter.com). It includes a lightweight Python script with zero external dependencies that returns either clean formatted text or structured JSON, along with a web-fetch fallback when running scripts is not an option.",
+    "You get the expanded post body, author handle, bio, follower count, likes, retweets, replies, bookmarks, views, timestamps, attached photos or videos, and any quoted post. Because it relies on the public FxEmbed service, it cannot retrieve posts from private accounts or deleted posts, and heavy batch usage remains subject to public API server rate limits."
+  ],
+  "capabilities": [
+    "Extracts full post text with expanded URLs from X, Twitter, fxtwitter, and fixupx links.",
+    "Retrieves author name, handle, bio, follower count, and post language code.",
+    "Collects engagement metrics including views, likes, retweets, replies, and bookmarks.",
+    "Captures attached photo or video links along with nested quoted post data.",
+    "Outputs readable summaries or structured JSON for downstream scripts and pipelines.",
+    "Translates fetched posts into Korean alongside engagement figures on request."
+  ],
+  "useCases": [
+    "You want to read and translate an English or Japanese X post into Korean without opening a browser.",
+    "You are collecting research links from X and need clean post text and view counts saved as JSON.",
+    "You pasted an X link into a chat and want to analyze both the main post and its quoted post."
+  ],
+  "howItWorks": [
+    "Extracts the username and numeric status ID from the X or Twitter URL you provide.",
+    "Runs the bundled Python script to query the FxEmbed API endpoint without needing browser automation.",
+    "Falls back to a direct web-fetch request to the same API endpoint if local script execution is unavailable.",
+    "Displays the post text, author metadata, media, and engagement counts, translating the text when requested."
+  ],
+  "requirements": [
+    "Python 3 (standard library only; optional if your agent uses a web-fetch tool instead)",
+    "Internet access to reach the public FxEmbed API (api.fxtwitter.com)"
+  ],
+  "examplePrompts": [
+    "Fetch the text and engagement stats from this X link: https://x.com/garrytan/status/2020072098635665909",
+    "Read this Twitter post and translate it into Korean along with its like and view counts.",
+    "Pull the raw JSON data for these three X posts so I can summarize the quoted commentary.",
+    "Check what this post says and extract the author bio and attached media links."
+  ],
+  "tags": ["x", "twitter", "scraping", "translation", "social"]
+}

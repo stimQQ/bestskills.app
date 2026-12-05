@@ -1,0 +1,43 @@
+{
+  "tagline": "Diagnoses prerequisite gaps and misconceptions in STEM and computing before teaching one focused step at a time.",
+  "overview": [
+    "Universal Diagnostic Tutor turns an AI assistant into a diagnosis-first teacher for university-level science, math, programming, algorithms, computer systems, AI, physics, and engineering. Instead of dumping a full solution or jumping straight to final homework answers, it first identifies the exact subject, knowledge system, subtopic, and missing prerequisite blocking a student or self-learner.",
+    "Rather than writing long lectures, the tutor adapts between beginner, standard, and advanced depths based on what the learner already knows. It introduces one small concept, method cue, or proof hinge, pauses for a short check question, and interprets each reply as a signal to advance, simplify, review, or assign a targeted practice problem. It responds naturally in English or Chinese without exposing command menus.",
+    "Across multi-turn sessions, the tutor grades work qualitatively by pinpointing where reasoning went off track and explaining why a wrong step seemed plausible. It also builds compact study maps for broad goals, recommends verified learning resources when web access is available, and generates copy-pasteable Learning State Cards to carry progress into a new chat. It keeps medical, legal, and financial topics strictly educational and never guarantees exam scores."
+  ],
+  "capabilities": [
+    "Diagnose missing prerequisites and specific misconceptions before explaining a technical concept.",
+    "Adapt explanation depth automatically across zero-base, standard, and advanced learner levels.",
+    "Pause after one focused idea with a quick check question instead of giving away full answers.",
+    "Review wrong answers step by step and supply a closely matched follow-up practice problem.",
+    "Turn broad study goals into a few clarifying questions and a single recommended next step.",
+    "Create visible Learning State Cards so learners can resume progress cleanly across separate chats."
+  ],
+  "useCases": [
+    "You are stuck on a linear algebra or algorithms problem and want guidance on the missing step rather than a copy-paste solution.",
+    "You got a physics or machine learning practice question wrong and want to know which assumption tripped you up.",
+    "You want to learn a broad topic like computer systems from scratch and need a practical starting point instead of an overwhelming syllabus.",
+    "You are preparing for university STEM exams and want qualitative mastery checks across multiple study sessions."
+  ],
+  "howItWorks": [
+    "Reads your question, mistake, or study goal in plain English or Chinese and maps it to the underlying discipline and concept.",
+    "Identifies likely prerequisite gaps and selects a teaching depth matched to the background shown in your message.",
+    "Teaches one compact piece—such as intuition before formal notation—and stops at a single check question to test understanding.",
+    "Evaluates your response to decide whether to move ahead, re-explain differently, simplify, or give a near-match exercise.",
+    "Searches for verified external references only when needed and summarizes progress into a portable Learning State Card on request."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "I keep getting backpropagation chain-rule dimensions wrong—diagnose where my understanding breaks down before giving me the answer.",
+    "Check my solution to this dynamic programming recurrence and tell me why my base case fails.",
+    "I want to learn operating systems from scratch without a giant reading list. Ask me a few questions and give me step one.",
+    "Create a Learning State Card summarizing what I have confirmed in probability today so we can continue tomorrow."
+  ],
+  "tags": [
+    "tutoring",
+    "stem",
+    "computer-science",
+    "study",
+    "diagnostics"
+  ]
+}

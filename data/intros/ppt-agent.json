@@ -1,0 +1,47 @@
+{
+  "tagline": "Orchestrates specialized subagents to build visually audited HTML slides and dual PNG and editable SVG PowerPoint decks.",
+  "overview": [
+    "PPT Agent is a multi-stage presentation framework for professionals, teams, and researchers who need structured slide decks built from a topic prompt, local documents, or an existing PowerPoint file. It handles both Chinese and English requests and replaces single-prompt slide creation with a disciplined pipeline modeled on presentation-design studio workflows.",
+    "Rather than letting one model improvise layout and copy at once, the coordinator agent runs isolated subagents for each phase: structured intake interviews, either online research or local material synthesis, narrative outlining with per-slide density budgets, global style locking, and parallel per-slide HTML coding. Python validators check every outline, style rule, and slide plan, while a headless browser captures PNG screenshots for pixel-level visual inspection and optional human review checkpoints.",
+    "The pipeline finishes with a browser preview gallery and two PowerPoint files saved inside a timestamped run folder: a rasterized PNG deck for consistent cross-platform appearance and an SVG vector deck that keeps text editable. Interrupted builds can resume automatically from validated intermediate files already saved on disk without starting over."
+  ],
+  "capabilities": [
+    "Runs a structured intake interview covering audience, slide count, density, visual style, and review checkpoints.",
+    "Supports two source tracks: multi-round web research with data tables or compressing your local files and decks.",
+    "Enforces slide-by-slide content density budgets so crowded charts and text do not overlap.",
+    "Builds each slide in parallel via isolated subagents, rendering HTML pages to PNG for automated visual checks.",
+    "Pauses at optional human visual-review gates to revise individual slides without regenerating the whole deck.",
+    "Exports an interactive HTML preview gallery alongside both PNG-based and editable SVG-based PPTX files."
+  ],
+  "useCases": [
+    "You need a 15-slide investor pitch deck researched from current market data with clean charts and consistent typography.",
+    "You have dense Word reports, spreadsheets, or PDFs and want them distilled into an executive presentation for leadership.",
+    "You already have a cluttered PowerPoint file and want its layout redesigned or its storyline restructured cleanly.",
+    "You want strict control over slide appearance, reviewing rendered slide screenshots before final PowerPoint export."
+  ],
+  "howItWorks": [
+    "The coordinator agent runs a structured interview to lock in audience, page count, density level, subagent model, and whether you want manual slide-image approval.",
+    "You choose either online research or local source files, and dedicated subagents gather briefs, draft a density-balanced outline, and lock a global style file.",
+    "Each slide is planned in JSON, rendered as HTML, captured as a PNG screenshot via Puppeteer, and checked by validation scripts and visual review.",
+    "Once approved, the exporter builds a browser preview page plus both PNG and editable SVG PowerPoint presentations."
+  ],
+  "requirements": [
+    "An AI agent environment capable of launching isolated subagents",
+    "Python 3 to run the bundled prompt harness, contract validators, and visual QA scripts",
+    "Node.js with Puppeteer and Chromium for rendering HTML slides to screenshots and exporting PPTX files",
+    "Web search tools if choosing the online research branch, and an image generation tool if requesting AI-created slide illustrations"
+  ],
+  "examplePrompts": [
+    "Create a 15-slide pitch deck on embodied AI trends in 2026 using a dark tech theme.",
+    "Turn these quarterly PDF reports and Excel spreadsheets into a 12-slide executive briefing deck.",
+    "Redesign my existing product-overview PPTX file with cleaner layouts and consistent visual hierarchy.",
+    "Build a bilingual training presentation from these notes and pause after rendering slide images so I can review each page."
+  ],
+  "tags": [
+    "slides",
+    "powerpoint",
+    "presentations",
+    "html",
+    "subagents"
+  ]
+}

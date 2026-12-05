@@ -1,0 +1,41 @@
+{
+  "tagline": "Guides you through deep study sessions by assessing your knowledge gaps and teaching step by step through targeted questions rather than lectures.",
+  "overview": [
+    "Socratic Learning is designed for learners who want to genuinely master a subject over one or more study sessions instead of reading a quick summary. It turns your AI assistant into a focused tutor that opens each turn with an owl marker and skips conversational filler so you spend your attention on thinking.",
+    "Unlike standard Q&A where the AI explains everything upfront, this skill follows a structured six-stage method. It captures your goal and background, builds and verifies a real knowledge base from varied sources, runs a roughly ten-question diagnostic to map your gaps, designs a tailored learning path, and teaches strictly one question at a time without lecturing.",
+    "When you guess wrong, the tutor states it plainly in one sentence and asks a follow-up question that leads you to discover why. It sketches brief text diagrams when visuals help, checks what you remember when resuming across sessions, and optionally helps you capture mastered material into lean flashcards or notes."
+  ],
+  "capabilities": [
+    "Frames your learning goal and background before selecting study materials",
+    "Gathers and verifies varied reference sources rather than relying on ungrounded memory",
+    "Runs a cross-cutting diagnostic quiz to pinpoint strengths, gaps, and priorities",
+    "Builds a tailored learning path and adapts question difficulty as you improve",
+    "Teaches strictly one question at a time, prompting you to reason before revealing answers",
+    "Offers lean flashcards and structured notes after key concepts land"
+  ],
+  "useCases": [
+    "You want to truly understand distributed systems or economics instead of skimming a surface-level explanation.",
+    "You have a textbook chapter, repo, or video transcript and want a tutor to quiz you until you can reason through it.",
+    "You are returning to a complex topic after a break and want recall-first practice before learning new material."
+  ],
+  "howItWorks": [
+    "The tutor captures your learning goal and current background, keeping questions concise and scannable.",
+    "It gathers and verifies actual source material—from web searches, repositories, transcripts, or files you provide.",
+    "It runs a short diagnostic assessment of around ten questions to identify what you already know and where gaps remain.",
+    "Using those gaps, it builds a learning path and guides you step by step with one focused question per turn, sketching small diagrams when helpful.",
+    "After you master a section, it offers optional flashcards or notes to consolidate what you learned."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Tutor me on how database indexing works—ask me questions instead of lecturing.",
+    "I want to study this research paper deeply. Quiz me to find my gaps and guide me through it.",
+    "Help me learn Python async programming using Socratic questioning over multiple sessions."
+  ],
+  "tags": [
+    "tutoring",
+    "socratic",
+    "study",
+    "active-recall",
+    "education"
+  ]
+}

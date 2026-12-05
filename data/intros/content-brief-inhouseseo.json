@@ -1,0 +1,42 @@
+{
+  "tagline": "Build a writer-ready SEO content brief with outlines, metadata, and gap analysis from live Google search results.",
+  "overview": [
+    "Content Brief helps writers, editors, and marketing teams plan new articles that match what actually ranks on Google today, without paying for keyword software or exporting spreadsheets. You simply supply a target keyword and optional business context about your audience or tone, and the agent handles all competitive research and outline planning.",
+    "The skill examines the top ten search results to classify search intent, estimate a realistic word count from the top five pages, and pick the best format from 23 content types such as how-to guides, comparisons, or buying guides. It identifies topics covered by multiple competitors that others miss, avoids arbitrary keyword-density targets, and marks where concise featured-snippet answers and reader questions belong.",
+    "You receive a complete brief covering keyword difficulty proxies, top-three competitor breakdowns, a structured heading outline, internal linking architecture, title tag and meta description specs, schema recommendations, and effort estimates. If search tools hide People Also Ask boxes or authority scores, it relies only on pages actually fetched rather than inventing data."
+  ],
+  "capabilities": [
+    "Searches the target keyword and analyzes formats, headings, and angles across top-ranking pages.",
+    "Classifies search intent and selects the best structure from 23 content-type frameworks.",
+    "Pinpoints specific subtopic gaps covered by leading competitors that thin articles omit.",
+    "Builds a writer-ready H1-to-H3 outline with featured-snippet targets and reader FAQ sections.",
+    "Provides character-counted title tags, meta descriptions, schema guidance, hub-and-spoke linking plans, and effort estimates."
+  ],
+  "useCases": [
+    "You are planning a new blog post around a keyword and want a structured outline based on current top results.",
+    "You need to brief a freelance writer with clear sections, target angles, and sources to cite without buying an SEO suite.",
+    "You want to know whether a keyword calls for a comparison page, a buying guide, or a short how-to tutorial."
+  ],
+  "howItWorks": [
+    "You give the agent a target keyword and any relevant details about your business or audience.",
+    "The agent searches Google for that keyword and reads the top-ranking pages to inspect their format, length, and headings.",
+    "It determines dominant search intent and selects the matching template from its built-in content-type table.",
+    "It maps competitor gaps, real reader questions, and core semantic entities rather than padded keyword lists.",
+    "It compiles a complete brief with an outline, metadata specs, expertise requirements, and a realistic difficulty assessment."
+  ],
+  "requirements": [
+    "An AI agent with web search and web page fetching capabilities"
+  ],
+  "examplePrompts": [
+    "Create a writer-ready SEO content brief for the keyword project management software for architects.",
+    "Research what is ranking for cold brew coffee ratio and give me an article outline and title ideas.",
+    "Build a content brief for comparing standing desk converters, tailored to a home-office brand."
+  ],
+  "tags": [
+    "seo",
+    "content-brief",
+    "outline",
+    "serp-analysis",
+    "writing"
+  ]
+}

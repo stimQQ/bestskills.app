@@ -1,0 +1,44 @@
+{
+  "tagline": "Searches English social-science papers automatically via OpenAlex and exports a deduplicated, color-coded Excel bibliography.",
+  "overview": [
+    "Foreign Literature Search helps social-science students and researchers—especially Chinese scholars searching English SSCI literature—gather relevant international papers without needing an institutional library login, browser automation, or paid API keys. Powered by a bundled Python script querying the open OpenAlex database, it turns a research topic into a structured, citation-ranked reading list.",
+    "Rather than running one broad keyword query that floods results with off-topic hits, it executes a three-stage search plan: a main intersection search using specific multi-word concept phrases and post-filtering on titles and abstracts, followed by two mandatory supplementary searches covering study-subject background and core theoretical frameworks. It also generates ready-to-use boolean search strings for Web of Science and Scopus if you later check institutional databases.",
+    "Results from all rounds are merged, deduplicated by title, and saved into a formatted Excel workbook with a category summary tab and color-coded rows indicating direct matches, background context, and theory papers. Each entry includes citation counts, two-year impact factor estimates, and JCR or CAS journal quartile annotations drawn from a built-in list of roughly 50 core social-science journals, with estimated quartiles clearly marked so you can verify official rankings."
+  ],
+  "capabilities": [
+    "Breaks a research topic into specific concept groups and broad fallback terms before running any queries.",
+    "Generates copy-ready Web of Science (SSCI) and Scopus boolean search strings alongside automated retrieval.",
+    "Queries the OpenAlex API without API keys and enforces AND logic by filtering paper titles and abstracts.",
+    "Runs mandatory supplementary searches for empirical background and theoretical literature to avoid blind spots.",
+    "Merges and deduplicates results into a color-coded Excel workbook with citation counts and estimated journal quartiles."
+  ],
+  "useCases": [
+    "You are starting a sociology or management thesis on gig workers and need 100+ English papers sorted by relevance and citations.",
+    "You are off-campus without Web of Science access and want an organized Excel literature spreadsheet from an open academic database.",
+    "You need both direct empirical studies and foundational theory papers separated cleanly into color-coded categories."
+  ],
+  "howItWorks": [
+    "The agent extracts two or three core concept groups from your topic, swaps vague single words for specific phrases, and confirms the search plan with you.",
+    "It outputs Web of Science and Scopus boolean formulas for optional institutional use.",
+    "It runs the bundled Python script against OpenAlex for the main intersection search and two supplementary background and theory searches.",
+    "It merges the spreadsheets, removes duplicate titles, adds summary counts by category, and opens the final color-coded Excel file."
+  ],
+  "requirements": [
+    "Python 3 installed locally.",
+    "The openpyxl Python package (pip install openpyxl).",
+    "Internet access to query the public OpenAlex API."
+  ],
+  "examplePrompts": [
+    "Search English social-science literature on ride-hailing drivers' occupational identity and meaning of work.",
+    "Build a three-stage OpenAlex search plan and Excel summary for research on algorithmic management in food delivery.",
+    "Find Q1 and Q2 journal papers since 2015 on remote work burnout and export a deduplicated spreadsheet.",
+    "Generate Web of Science and Scopus search strings plus an OpenAlex literature workbook for my dissertation topic."
+  ],
+  "tags": [
+    "literature search",
+    "openalex",
+    "academic",
+    "social science",
+    "excel"
+  ]
+}

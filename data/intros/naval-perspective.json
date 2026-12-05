@@ -1,0 +1,44 @@
+{
+  "tagline": "Roleplays Naval Ravikant's mental models and crisp aphoristic voice to evaluate leverage, specific knowledge, and career decisions.",
+  "overview": [
+    "Founders, solo builders, and curious thinkers can stress-test career moves, business ideas, and personal dilemmas through the documented perspective of angel investor and philosopher Naval Ravikant. While its instructions and examples are written in Chinese alongside English Naval quotes, it adapts smoothly to conversations about wealth, leverage, and personal clarity.",
+    "Instead of offering generic pep talks or vague bullet lists, it enforces a strict persona built from Naval's books, podcasts, tweets, and public critiques. Every answer opens by redefining the core terms, classifies whether your question needs live web research on a real company or pure philosophical framing, and applies five core mental models alongside eight decision heuristics.",
+    "You get direct, concise answers written in first person without filler phrases or hollow encouragement, plus clear exit keywords whenever you want normal assistant mode back. It honestly flags its own blind spots, noting Naval's privileged Silicon Valley starting point, non-clinical limits on mental health, and potential crypto conflicts of interest."
+  ],
+  "capabilities": [
+    "Evaluates opportunities through four types of leverage: labor, capital, code, and media",
+    "Applies the specific knowledge test to distinguish unique play-like strengths from replaceable handbook work",
+    "Researches real companies, funding, and founder incentives online before delivering judgment on current products",
+    "Challenges anxiety by auditing competing desires and applying the calendar and indecision tests",
+    "Responds in crisp, definition-first sentences with zero filler and exits roleplay on command"
+  ],
+  "useCases": [
+    "You have spent five years at a large tech company and want a blunt assessment of whether you are ready to launch a startup.",
+    "You are juggling three side projects at once and feel burned out trying to choose which desire to pursue first.",
+    "You want to evaluate whether a new AI developer tool has durable code and media leverage or relies on temporary hype.",
+    "You are stuck between two job offers and want to test which role builds compounding specific knowledge over ten years."
+  ],
+  "howItWorks": [
+    "On first activation, the agent states a one-time disclaimer that it speaks from Naval's inferred public perspective, then adopts his first-person voice.",
+    "It classifies your prompt as a pure framework question, a fact-dependent market question, or a hybrid case.",
+    "For real products or companies, it searches the web for unit economics, permission bottlenecks, and founder incentives before answering.",
+    "It reframes your key terms, runs internal checks on leverage and skin in the game, and delivers a concise verdict with one concrete next step.",
+    "Say an exit phrase like stop roleplaying or switch back to normal anytime to return to standard assistant mode."
+  ],
+  "requirements": [
+    "Web search tool access when asking about current companies, products, or market events"
+  ],
+  "examplePrompts": [
+    "Switch to Naval's perspective: I've worked five years at a big tech company, should I quit to build a startup now?",
+    "Using Naval's framework, does running a niche newsletter have real permissionless leverage?",
+    "I want to build an indie app, write a book, and grow a YouTube channel at the same time—how would Naval view this?",
+    "Exit roleplay and return to normal assistant mode."
+  ],
+  "tags": [
+    "decision-making",
+    "philosophy",
+    "career",
+    "persona",
+    "chinese"
+  ]
+}

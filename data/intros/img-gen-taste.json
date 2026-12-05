@@ -1,0 +1,40 @@
+{
+  "tagline": "Turns a subject or reference image into structured art direction and copy-ready prompts using 39 curated style cards.",
+  "overview": [
+    "Img Gen Taste acts as an art-direction layer before you generate an image, built for designers, creators, and marketers who want consistent visual taste instead of guessing random prompt keywords. It draws on 39 curated style cards distilled from the Open Image Prompts archive across ten distinct visual categories, from product photography to graphic design.",
+    "When your visual direction is open-ended, it proposes two or three visibly distinct style cards with short tradeoffs and waits for you to choose before committing. Once a direction is picked, it builds a structured creative spec covering composition, physical materials, motivated lighting, color palette, mood, hard invariants, and failure modes to avoid—making sure style cards never silently add unwanted props or change your product geometry.",
+    "You get a clean YAML creative spec followed by ready-to-paste prompts in English and, for Chinese-speaking users, Simplified Chinese, keeping any required in-image text quoted verbatim. It focuses strictly on art direction and structured prompt design rather than rendering images itself, leaving the final image generation to whatever generator you prefer."
+  ],
+  "capabilities": [
+    "Routes requests across 39 style cards in ten categories, from product photography to sci-fi concepts.",
+    "Compares two or three distinct visual directions with clear tradeoffs when your brief is open.",
+    "Builds a structured creative spec detailing framing, materials, lighting, palette, and constraints.",
+    "Preserves user rules on aspect ratio, brand elements, product geometry, and exact quoted text.",
+    "Outputs copyable image generation prompts in both English and Simplified Chinese."
+  ],
+  "useCases": [
+    "You need studio-style product shots for a skincare bottle and want to compare editorial lighting directions before generating.",
+    "You have a vague blog-cover idea and want a poster or graphic style card that keeps your title text legible and clean.",
+    "You already tried an image prompt that produced cluttered props and want a tighter creative spec with clear avoid rules."
+  ],
+  "howItWorks": [
+    "Identifies your literal subject, deliverable format, mood, aspect ratio, and any strict visual constraints.",
+    "Reads up to two relevant category reference files from the 39 curated style cards based on the visual grammar needed.",
+    "Proposes two or three contrasting card options for exploratory briefs, then locks in one primary card once you decide.",
+    "Generates a structured creative_spec block plus copyable English and Simplified Chinese prompts tailored to your constraints."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Give me three distinct art-direction options for a minimalist ceramic coffee mug commercial photo at 4:5 aspect ratio.",
+    "Turn this rough prompt for a cyberpunk ramen shop poster into a structured creative spec and polished English and Chinese prompts.",
+    "Suggest a tactile printmaking or paper-craft style card for a children's book illustration about a fox in winter.",
+    "Refine my prompt for a clean SaaS web-hero abstract 3D visual without adding cluttered background elements."
+  ],
+  "tags": [
+    "image-prompts",
+    "art-direction",
+    "design",
+    "visual-style",
+    "generative-ai"
+  ]
+}

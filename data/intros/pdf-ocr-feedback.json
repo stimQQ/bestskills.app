@@ -1,0 +1,44 @@
+{
+  "tagline": "Repairs defective OCR and scanned PDF transcriptions page by page with visual checks, targeted retries, and explicit uncertainty tags.",
+  "overview": [
+    "PDF Ocr Feedback helps researchers, archivists, analysts, and students clean up messy text transcriptions from scanned PDFs, damaged pages, or garbled equations and tables. Rather than re-running optical character recognition (OCR) blindly on clean digital PDFs, it focuses strictly on the specific pages and spans where extraction actually broke down.",
+    "To keep transcriptions faithful to the source, the agent preserves page markers, original reading order, multi-column layouts, captions, footnotes, equations, and table structure. It inspects high-risk spans around math operators, numbers, and column boundaries directly against rendered page images, and scores substantial transcriptions across structure, completeness, character accuracy, layout, and noise to prioritize repairs.",
+    "When a symbol or table cell remains ambiguous after re-reading or cropping, it can compare up to three to five independent OCR reads at the smallest unit—a single line, symbol, or cell—while letting clear visual evidence override majority votes. Unreadable spans stay explicitly marked with uncertainty tags rather than being silently dropped or guessed from context, and repairs stop after bounded retry rounds."
+  ],
+  "capabilities": [
+    "Transcribes defective pages while preserving page markers, reading order, columns, captions, footnotes, and code.",
+    "Scores large transcriptions on structure, completeness, accuracy, layout, and noise to target repairs where needed.",
+    "Crops and visually checks disputed math operators, numbers, tables, and column boundaries against page images.",
+    "Resolves persistent errors using consensus across three to five independent OCR reads at cell or symbol level.",
+    "Marks genuinely illegible text with explicit uncertainty tags instead of guessing plausible words from context.",
+    "Caps retries by default to two targeted repair rounds and documents processed pages and remaining gaps."
+  ],
+  "useCases": [
+    "You extracted text from a scanned paper PDF, and multi-column layouts and math equations came out scrambled.",
+    "You have a financial or technical table from a scanned report where numbers and cell alignments look suspicious.",
+    "You want a clean page-by-page transcription of pages 4 through 7 of an archival PDF with honest uncertainty markers.",
+    "You ran OCR on a document and need a repair report showing exactly which spans were fixed and what remains illegible."
+  ],
+  "howItWorks": [
+    "The agent checks your requested page scope and confirms which regions actually have OCR defects instead of re-scanning clean text.",
+    "It transcribes defective pages with explicit page headers and compares high-risk areas like tables and equations against the page image.",
+    "For disputed spans, it crops or re-reads the region and optionally cross-checks up to three to five independent OCR candidates.",
+    "It delivers the repaired page-faithful text—leaving verified text untouched and tagging any still-unreadable spots—plus a repair log if requested."
+  ],
+  "requirements": [
+    "Local PDF rendering, image cropping, vision, or OCR tools available in your agent environment to inspect and transcribe defective pages."
+  ],
+  "examplePrompts": [
+    "Clean up the garbled OCR transcription for pages 5 to 8 of this scanned PDF, keeping exact page markers and table structure.",
+    "Inspect the equations and multi-column text on page 3 against the source PDF and tag anything still illegible.",
+    "Repair only the broken numerical cells in this scanned table transcription and give me a brief report of what changed.",
+    "Transcribe this scanned appendix page-for-page using targeted retries without guessing damaged symbols."
+  ],
+  "tags": [
+    "ocr",
+    "pdf",
+    "transcription",
+    "document repair",
+    "scanning"
+  ]
+}

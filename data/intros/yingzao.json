@@ -1,0 +1,44 @@
+{
+  "tagline": "Turn real Chinese architecture and cultural travel photos into art-directed editorial posters with bespoke display typography.",
+  "overview": [
+    "Created for designers, cultural storytellers, photographers, and travel creators working with real photographs of Chinese historic buildings, vernacular streets, traditional shops, warm interiors, handicrafts, and local food. Operated primarily in Chinese, it directs an image-editing model to turn raw photos into cohesive editorial posters and integrated multi-photo scenes rather than applying generic filters or pasted labels.",
+    "Before pulling any visual reference, it inspects each photo for framing issues, separates verified place facts from unconfirmed guesses, and writes a four-part creative plan covering subject treatment, active background, Chinese display lettering morphology, and text-image occlusion. Python scripts then verify Chinese font coverage, prevent layout collisions, build a sparse spatial guide sheet, and bundle the corrected photo, one curated reference plate, and the guide into a locked prompt.",
+    "You receive finished posters—plus optional original-versus-poster comparison strips or a nine-panel video storyboard prompt—followed by a single visual check of obvious issues so you can request targeted revisions. It is built specifically for real Chinese cultural places and is not intended for generic product ads, routine retouching, or invented locations."
+  ],
+  "capabilities": [
+    "Inspect photo composition, fix roll or framing issues, and enforce verified location facts.",
+    "Select one compatible visual recipe and reference plate without stuffing generic style buzzwords.",
+    "Design Chinese display glyph briefs and sparse layout guides with subject-overlap zones.",
+    "Merge multiple photos of the same place into one scene with shared lighting and perspective.",
+    "Run Python preflight checks for font character coverage, alignment, margins, and overlaps.",
+    "Create optional before-and-after comparison strips or a 3x3 video storyboard prompt on request."
+  ],
+  "useCases": [
+    "You photographed an ancient temple or historic Chinese street and want an editorial poster with custom display lettering.",
+    "You took five night photos of a teahouse and its dishes and want them fused into one unified horizontal poster instead of a collage grid.",
+    "You want a cultural travel cover where a building silhouette physically overlaps and interacts with the Chinese title typography."
+  ],
+  "howItWorks": [
+    "Checks Python dependencies, screens your source photos for framing or orientation fixes, and locks in verified factual text.",
+    "Defines a four-domain creative brief for subject, background, typography, and interaction, then selects one matching recipe and reference plate.",
+    "Runs Python layout scripts to verify Chinese font character coverage, design display glyphs, and generate a neutral spatial guide sheet.",
+    "Sends the corrected photo, reference plate, and guide sheet together to your agent's image-editing tool and performs one quick visual check."
+  ],
+  "requirements": [
+    "An AI agent that can read local images and call an image generation or editing tool",
+    "Python 3.10 or newer with Pillow, NumPy, OpenCV (opencv-python-headless), and fontTools installed",
+    "Real source photographs and verified location or subject details (geared toward Chinese typography and cultural places)"
+  ],
+  "examplePrompts": [
+    "Use Yingzao to turn this photo of Datong ancient city into a 3:4 editorial poster without a comparison strip.",
+    "Fuse these five night photos from the same traditional teahouse into one cohesive horizontal poster.",
+    "Create a cultural poster for this historic temple ceiling where the title respects the main decorative pattern."
+  ],
+  "tags": [
+    "poster-design",
+    "chinese",
+    "architecture",
+    "typography",
+    "image-editing"
+  ]
+}

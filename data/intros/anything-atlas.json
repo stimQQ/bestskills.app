@@ -1,0 +1,46 @@
+{
+  "tagline": "Turns any unfamiliar topic into a verified learning guide, curated resource map, and timed study plan in Markdown and HTML.",
+  "overview": [
+    "Whether you are picking up a new hobby, entering an unfamiliar industry, or starting an academic subject, this skill maps out the landscape before you waste hours on outdated tutorials. It is built for self-learners, researchers, and busy professionals who want an actionable orientation rather than a generic reading list.",
+    "Instead of dumping unverified links from memory, it follows a strict curation and planning workflow. It clarifies your goal, available minutes per week, and preferred media formats first, then searches across appropriate channels and checks that every book, course, paper, tool, or creator actually exists. Each claim separates verified facts from interpretations, and every resource is ranked into clear tracks with exact chapters or sections to cover.",
+    "Both a clean Markdown document and a matching self-contained HTML file are generated from one shared JSON content model and checked for parity before delivery. The HTML page includes text search and priority or medium filters for larger resource libraries, plus five visual themes—Atlas, Scholar, Archive, Signal, and Workshop—matched to the subject."
+  ],
+  "capabilities": [
+    "Clarify your goals, background, weekly time budget, and preferred learning formats upfront",
+    "Build a dependency-aware concept map highlighting prerequisites, key figures, and common misconceptions",
+    "Discover and verify real books, papers, courses, videos, tools, and communities with live URLs",
+    "Separate required starter paths from optional deep dives, alternatives, and update channels",
+    "Create timed roadmap sessions with concrete outputs, self-checks, and fallback minimum paths",
+    "Render synchronized Markdown and self-contained, searchable HTML guides from one shared model",
+    "Select an appropriate HTML theme such as Atlas, Scholar, Archive, Signal, or Workshop"
+  ],
+  "useCases": [
+    "You have 45 minutes a day for six weeks to learn the foundations of classical music or museum art history before a trip.",
+    "You are moving into a fast-changing technical field and need verified primary docs, tools, and accounts to follow rather than hype.",
+    "You want an immediate first-session checklist you can complete tonight alongside a longer two-month study roadmap.",
+    "You need a shareable, searchable HTML study guide for your team that stays in sync with a plain Markdown copy."
+  ],
+  "howItWorks": [
+    "Asks a compact batch of clarifying questions about your goal, prior knowledge, weekly schedule, and preferred formats only where key details are missing.",
+    "Classifies the topic and designs a tailored source plan before searching broadly and verifying every title, creator, date, access rule, and link.",
+    "Ranks verified resources into role-based collections and user-fit tracks, then builds staged roadmap sessions that fit inside your real time budget with 10 to 20 percent buffer.",
+    "Writes a structured JSON content model and runs local Python scripts to build and validate the synchronized Markdown and self-contained HTML deliverables."
+  ],
+  "requirements": [
+    "Python 3 to run the bundled atlas builder and deliverable validation scripts",
+    "Web search access so the agent can discover and verify current books, courses, tools, and URLs"
+  ],
+  "examplePrompts": [
+    "Build me an AnythingAtlas guide to get started with audio engineering in 30 minutes a day over eight weeks.",
+    "Create a verified field map and first-session kit for understanding modern battery supply chains.",
+    "Curate a balanced learning roadmap for behavioral economics with books, lectures, and papers I can verify.",
+    "I need a practical workshop-style orientation for self-hosting home servers using only free, current resources."
+  ],
+  "tags": [
+    "learning",
+    "curriculum",
+    "research",
+    "roadmap",
+    "curation"
+  ]
+}

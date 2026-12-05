@@ -1,0 +1,44 @@
+{
+  "tagline": "Creates compliant Douyin short-video launch systems with three-second hooks, search keyword mapping, nine-video tests, and weekly reviews.",
+  "overview": [
+    "Douyin Account Launch Expert is a Chinese-language strategy skill for creators, educators, local businesses, and brands launching or repairing a short-video account on Douyin (抖音). Written in Chinese and tailored to Douyin's feed and search mechanics, it converts your niche, available footage, and on-camera comfort into a practical system for positioning, scripting, playlists, and audience interaction.",
+    "Before writing a single script, the skill forces every video to establish why a stranger should watch to the end and remember the creator. It extracts one main tag alongside scenario and pain-point terms from five to ten small-to-mid-sized benchmark accounts, weaves search keywords into titles, opening lines, and comments, designs three-second hooks tied directly to the payoff, adds visual escalation, and plans seven-to-nine-video small-sample tests before organizing winning topics into playlists.",
+    "It makes no guarantees about views or rapid follower growth and refuses to provide instructions for fake engagement, mutual-follow rings, re-uploading scraped clips, or covert off-platform redirects. Sensitive categories such as health, finance, legal advice, minors, and income claims trigger expression-safety checks first, while fast-changing platform rules—such as AI-content labeling or local-life lead generation—are flagged for verification against current Douyin policies."
+  ],
+  "capabilities": [
+    "Audits new, low-view, drifting, or dormant Douyin accounts and picks an IP-trust, search-traffic, or conversion strategy.",
+    "Sharpens flat video ideas by adding a clear watch reason, genuine personality contrast, and visual escalation.",
+    "Builds search keyword maps placing core, scenario, and long-tail phrases into titles, opening lines, hashtags, and comments.",
+    "Writes video briefs covering three-second hooks, script beats, visual evidence, subtitle highlights, and playlist placement.",
+    "Designs seven-to-nine-video small-sample experiments and structures related clips into beginner-to-advanced collections.",
+    "Reviews weekly metrics across impressions, clicks, completion rates, comments, and search traffic while blocking risky growth hacks."
+  ],
+  "useCases": [
+    "You are launching a new Douyin knowledge account and want a nine-video experiment to test different angles before scaling.",
+    "Your Douyin videos stall at low views and you need help strengthening your three-second hooks and search keywords.",
+    "You have posted scattered clips and want an account audit, playlist structure, and 30-day publishing plan."
+  ],
+  "howItWorks": [
+    "Clarifies your target audience, account goal, current stage, available proof or footage, on-camera willingness, and compliance limits.",
+    "Chooses a launch or recovery mode and turns your positioning statement into profile copy, pinned posts, and playlist names.",
+    "Extracts tags and structural patterns from five to ten small-to-mid-sized peer accounts and builds a search keyword map.",
+    "Generates video briefs with matched three-second hooks, visual proof, value-first comment prompts, and a nine-video test plan.",
+    "Runs weekly data diagnostics so you refine covers, hooks, or topics from multi-video trends rather than single-post swings."
+  ],
+  "requirements": [
+    "A Douyin account (or plans to start one) and comfort working with Chinese-language outputs"
+  ],
+  "examplePrompts": [
+    "Design a nine-video test and 30-day launch plan for a new Douyin account teaching home coffee brewing.",
+    "Audit my low-view Douyin account and show me how to fix my positioning, tags, and three-second hooks.",
+    "Build a search keyword map and three video briefs for a local dental clinic on Douyin.",
+    "How should I organize my first Douyin playlist and comment prompts without breaking platform rules?"
+  ],
+  "tags": [
+    "douyin",
+    "short-video",
+    "chinese",
+    "social-media",
+    "content-strategy"
+  ]
+}

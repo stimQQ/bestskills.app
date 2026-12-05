@@ -1,0 +1,41 @@
+{
+  "tagline": "Turns a LaTeX paper into an exact-size, print-ready academic conference poster checked by automated layout gates.",
+  "overview": [
+    "Posterly helps researchers and students turn a LaTeX paper into a print-ready HTML/CSS conference poster for venues like ICML, NeurIPS, ICLR, or CVPR, then export it as an exact-dimension PDF. Written in English, it supports both designing new posters from scratch and making targeted local edits to an existing poster without throwing away your chosen look.",
+    "Rather than leaving layout alignment to guesswork, it reads numbers and claims directly from your LaTeX source, renders two or three distinct visual directions as thumbnails for you to pick from, and enforces strict automated checks through print-emulated Chromium. Its measurement gates check column alignment within five pixels, card spacing, LaTeX math rendering, missing assets, and final PDF page dimensions.",
+    "You get a self-contained HTML poster, design token file, preview PNG, and print-ready PDF verified for exact page size and count. Direct PDF paper input without LaTeX source is untested, and the author notes you should cap reasoning models at high effort rather than maximum so the agent follows the gates reliably."
+  ],
+  "capabilities": [
+    "Generates two or three contrasting poster layout and palette thumbnails from your LaTeX source before locking a design.",
+    "Supports exact print dimensions in landscape or portrait templates using shared CSS design tokens.",
+    "Verifies column alignment within five pixels, card spacing, and MathJax equation centering in print-emulated Chromium.",
+    "Audits text against your source paper to catch ungrounded numbers, leftover LaTeX syntax, or missing images.",
+    "Supports local edits to text, figures, or numbers without regenerating the overall poster design.",
+    "Exports a print-ready PDF and thumbnail PNG and verifies final page count and physical dimensions."
+  ],
+  "useCases": [
+    "Your paper was accepted to ICML or NeurIPS and you need a 60-by-36-inch print-ready poster built directly from your LaTeX files.",
+    "You want to compare three different visual styles—such as grid, hero-split, or editorial—for your paper before committing to one.",
+    "You already generated a conference poster and need to update two result figures and a table without breaking card alignment.",
+    "You want automated preflight checks to guarantee equations are centered and no text overflows before sending the PDF to print."
+  ],
+  "howItWorks": [
+    "Reads your LaTeX paper, venue rules, logos, and QR target, then renders two or three design direction thumbnails for you to choose from.",
+    "Scaffolds a single HTML poster using locked CSS tokens, inserts real figures and grounded text, and runs a content audit.",
+    "Runs automated Chromium print-emulation gates to measure column alignment, spacing, style compliance, and visual polish, fixing issues within a step budget.",
+    "Exports the print-ready PDF and preview thumbnail and verifies final page size and count with pdfinfo."
+  ],
+  "requirements": [
+    "Python 3.10 or newer inside a dedicated non-base virtual environment with playwright (1.40+) and Chromium installed",
+    "Poppler (pdfinfo) installed on your system path for verifying the exported PDF dimensions and page count",
+    "Your paper's LaTeX (.tex) source files (direct PDF-only paper input is untested)",
+    "Optional: PyMuPDF and Pillow if using the real-figure extraction and provenance checking tools"
+  ],
+  "examplePrompts": [
+    "Create an ICML 60x36 landscape conference poster from the LaTeX project in ~/papers/my-paper/.",
+    "Render three design direction thumbnails for my NeurIPS paper using our lab logos and this GitHub QR link.",
+    "Update the accuracy numbers and swap Figure 2 on my existing poster.html without changing the layout style.",
+    "Run all measurement and polish gates on poster.html and export the final print-ready PDF."
+  ],
+  "tags": ["academic poster", "latex", "conference", "pdf export", "design"]
+}

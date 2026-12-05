@@ -1,0 +1,41 @@
+{
+  "tagline": "Coordinates nine specialized creative roles—from brief analyst to brand designer and social strategist—across your campaign workflow.",
+  "overview": [
+    "Tailored for solo founders, marketers, content creators, and small studio teams, this skill structures complex creative projects as a coordinated multi-role team rather than a single generic brainstorm. It defines nine distinct specialists covering brief analysis, AI tool and competitor research, content planning, scriptwriting, video direction, brand design, marketing materials, social media, and project coordination.",
+    "Instead of jumping straight to final copy or ad ideas before the goal is clear, it routes tasks through a logical sequence of roles matched to where your project stands. Unclear collaboration requests start with the brief analyst, market-dependent tasks begin with the researcher, creative angles flow from planner to scriptwriter and video director, and finished concepts hand off to brand, marketing, social, and project management roles.",
+    "Because it operates purely through structured role definitions and clear sequencing principles rather than external scripts or third-party APIs, you can run either a full end-to-end creative campaign pipeline or call on just the specialists needed for a single stage—keeping strategy, copy, visual direction, and delivery aligned without extra setup."
+  ],
+  "capabilities": [
+    "Analyze messy client briefs to extract requirements, deliverables, risks, and missing details",
+    "Compare AI creative tools, scan trends, and summarize competitor positioning before planning",
+    "Develop campaign themes, content angles, and structured publishing plans",
+    "Write video scripts, spoken hooks, persuasive copy, and platform-ready captions",
+    "Plan shot breakdowns, storyboard pacing, visual identity systems, and campaign posters or banners",
+    "Break multi-stage creative work into organized tasks, timelines, and delivery sequences"
+  ],
+  "useCases": [
+    "You received a vague campaign brief from a partner and need requirements, risks, and a step-by-step production plan.",
+    "You are launching a new product and want one cohesive flow from competitor research and brand color direction to short-form video scripts and social posts.",
+    "You have a finished video concept and need a shot breakdown, visual asset checklist, and platform-specific launch captions.",
+    "You are managing a small creative project alone and want clear role handoffs and timeline organization."
+  ],
+  "howItWorks": [
+    "Assesses your request to determine which stage of the creative workflow you are starting from and which specialist roles are needed.",
+    "Sequences roles in order—starting with brief analysis and research when context is missing, then moving through content planning, scripting, and visual or video direction.",
+    "Produces stage-specific outputs for brand identity, marketing materials, social extensions, and project timelines without skipping foundational steps."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Act as the AI design team to break down this client brief, spot missing information, and propose a campaign timeline.",
+    "Research competitors for an eco-friendly coffee brand, plan three content angles, and write a 30-second launch video script.",
+    "Define visual identity direction and poster concepts for our upcoming design workshop, then write social media captions.",
+    "Take this product video script and create a shot-by-shot storyboard plus a launch checklist across roles."
+  ],
+  "tags": [
+    "design",
+    "creative-workflow",
+    "branding",
+    "marketing",
+    "content-strategy"
+  ]
+}

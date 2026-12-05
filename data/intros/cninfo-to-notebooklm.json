@@ -1,0 +1,43 @@
+{
+  "tagline": "Downloads five years of Chinese A-share and Hong Kong stock reports from CNinfo and loads them into a NotebookLM analyst workspace.",
+  "overview": [
+    "Cninfo to Notebooklm is built for equity researchers, individual investors, and finance students analyzing Chinese A-share or Hong Kong listed companies. Instead of manually searching disclosure portals, filtering filing dates, and uploading dozens of large PDFs one at a time, you can give the agent a Chinese company name or a 5-digit or 6-digit ticker code.",
+    "Using bundled Python scripts, it automatically identifies whether the ticker belongs to the mainland A-share market or the Hong Kong exchange, fetches the last five years of annual reports plus current-year Q1, semi-annual, and Q3 filings from cninfo.com.cn, and creates a dedicated Google NotebookLM notebook configured with a custom Financial Analyst system prompt.",
+    "Once finished, it removes temporary local files and hands back the NotebookLM notebook ID, the detected market type, and a count of uploaded filings so you can immediately ask financial questions grounded in the official disclosures. It relies on an unofficial NotebookLM command-line client and requires completing browser authentication before any uploads can succeed."
+  ],
+  "capabilities": [
+    "Resolves Chinese company names as well as 6-digit A-share and 5-digit Hong Kong stock codes automatically",
+    "Downloads the past five years of annual reports plus current-year quarterly and semi-annual filings from cninfo.com.cn",
+    "Creates a new NotebookLM notebook and configures it with a custom Financial Analyst persona prompt",
+    "Uploads all fetched PDF financial statements into the notebook and cleans up temporary local downloads",
+    "Reports the market type, uploaded report count, and ready-to-open NotebookLM notebook ID"
+  ],
+  "useCases": [
+    "You want to research a mainland Chinese company like Kweichow Moutai across five years of annual filings without downloading PDFs one by one.",
+    "You are comparing Tencent or Alibaba's recent quarterly disclosures in Hong Kong and want all filings searchable inside one NotebookLM workspace.",
+    "You are preparing an investment memo on a Chinese listed firm and want an analyst-configured notebook ready for Q&A in minutes."
+  ],
+  "howItWorks": [
+    "Checks that Python dependencies and browser authentication for NotebookLM are set up, prompting you to sign in if needed.",
+    "Looks up the stock name or ticker code you provided, detects whether it is an A-share or Hong Kong listing, and downloads the periodic PDFs from cninfo.com.cn.",
+    "Creates a NotebookLM notebook, applies the bundled financial analyst prompt, uploads all downloaded PDFs as sources, removes temporary files, and returns the notebook ID."
+  ],
+  "requirements": [
+    "Python 3.8 or newer",
+    "The httpx, notebooklm-py, and playwright Python packages (installed via the included setup script)",
+    "A Google account signed in to NotebookLM through the notebooklm login browser flow",
+    "Internet access to reach cninfo.com.cn and Google NotebookLM"
+  ],
+  "examplePrompts": [
+    "Download the latest financial reports for 600519 and upload them to a new NotebookLM notebook.",
+    "Set up a NotebookLM financial analysis workspace for Tencent Holdings (00700).",
+    "Fetch the last five years of annual reports and this year's quarterly filings for Ping An Bank so I can analyze them."
+  ],
+  "tags": [
+    "finance",
+    "notebooklm",
+    "china-stocks",
+    "pdf",
+    "research"
+  ]
+}

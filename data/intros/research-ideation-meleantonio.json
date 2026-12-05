@@ -1,0 +1,40 @@
+{
+  "tagline": "Helps economists turn real-world puzzles, policies, and datasets into testable research questions ranked by feasibility and identification.",
+  "overview": [
+    "Built for economics researchers, graduate students, and policy analysts starting a new paper or dissertation, this skill guides you from a broad topic, puzzle, or dataset to concrete, testable research questions. Rather than throwing out vague ideas, it focuses on empirical and theoretical questions that hold up to modern economics standards.",
+    "The skill walks you through four structured lenses: spotting puzzles that contradict standard models, finding under-evaluated policies or natural experiments, mining newly available or linkable datasets, and extending seminal papers across fields. It also uses diagnostic tools like a 5-Whys causal drill-down and cross-field method transfer—such as applying industrial-organization pricing tools to labor markets. Each candidate question is scored in an evaluation matrix for data feasibility, causal identification strength, scholarly contribution, and policy relevance.",
+    "You walk away with ranked research ideas, concrete empirical approaches, a comparison table, and recommended starting points while avoiding common traps like overly broad or untestable questions. Keep in mind it is a structured brainstorming guide rather than a live database search tool, so you will still verify existing literature yourself."
+  ],
+  "capabilities": [
+    "Generates research angles across four structured lenses: puzzles, unstudied policies, new datasets, and paper extensions.",
+    "Drills down from broad observations to testable causal hypotheses using an economics 5-Whys framework.",
+    "Proposes cross-field method transfers, such as applying finance or industrial-organization techniques to labor and education questions.",
+    "Scores every idea in an evaluation matrix covering data feasibility, causal identification, and policy relevance.",
+    "Flags common early-stage traps like unidentifiable causal claims, overly broad topics, or missing data."
+  ],
+  "useCases": [
+    "You are a PhD student with access to a new labor or platform dataset and need four distinct, publishable dissertation angles.",
+    "You noticed an unexpected economic trend and want to trace it down to a single testable hypothesis with a credible identification strategy.",
+    "You want to extend a classic paper in development or public economics by borrowing a quasi-experimental method from another subfield.",
+    "You have three rough policy evaluation ideas and want a clear feasibility and identification comparison before committing weeks of work."
+  ],
+  "howItWorks": [
+    "The agent asks four intake questions about your starting puzzle or dataset, economics subfield, preferred method (theory, empirical, or structural), and any data or timeline limits.",
+    "It applies the puzzle, policy, data, and extension frameworks—along with 5-Whys and what-if prompts—to brainstorm concrete research questions.",
+    "For each idea, it outlines the underlying puzzle, candidate datasets or instruments, and expected scholarly contribution.",
+    "It compares the ideas in a feasibility and identification matrix and highlights which option offers the cleanest starting path."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "I study labor economics and have access to LinkedIn job-posting data; help me brainstorm four testable research questions.",
+    "Use the 5 Whys framework to turn my observation about slowing regional productivity into a causal hypothesis.",
+    "I need dissertation ideas in environmental economics that exploit a recent policy change as a natural experiment.",
+    "Compare these three public-finance research ideas on data feasibility, causal identification, and policy relevance."
+  ],
+  "tags": [
+    "economics",
+    "research",
+    "ideation",
+    "academia"
+  ]
+}

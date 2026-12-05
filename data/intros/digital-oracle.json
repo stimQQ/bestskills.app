@@ -1,0 +1,47 @@
+{
+  "tagline": "Answers geopolitical, economic, and market probability questions using real-money trading data across 14 financial sources instead of news.",
+  "overview": [
+    "Digital Oracle is an analytical tool for investors, researchers, and curious readers who want probability estimates grounded in market prices rather than media commentary. When you ask about recession odds, gold trends, war risks, or whether a stock's options are expensive, it looks exclusively at where traders are putting real money across prediction markets, stocks, options, bonds, commodities, and crypto.",
+    "Instead of summarizing headlines or guessing percentages, the skill runs bundled Python data providers in parallel and enforces strict analytical rules. It selects at least three independent signal categories matched to your question's time horizon, cross-validates agreements and divergences, and separates short-term positioning from multi-year capital trends. It also supports Mainland China A-shares with institutional versus retail fund-flow data from Eastmoney.",
+    "Every query finishes with a structured multi-signal report containing layered data tables, resonance and contradiction analysis, probability scenarios, concrete trigger levels to watch, and fetch timestamps. Honest limits apply: prediction markets can have thin liquidity, central-bank and GDP data lag significantly, and mainland Chinese single stocks lack direct prediction-market pricing."
+  ],
+  "capabilities": [
+    "Fetches live contracts from Polymarket and Kalshi to read real-money event probabilities.",
+    "Pulls Treasury yield curves, central bank policy rates, CFTC institutional positioning, and SEC insider filings.",
+    "Analyzes US options chains for implied volatility, put-call ratios, max pain, and expected price moves.",
+    "Tracks Mainland China A-share quotes, sector rotation, and institutional versus retail order flows via Eastmoney.",
+    "Cross-validates at least three independent signal dimensions separated by short, medium, and long time horizons.",
+    "Outputs a standardized report with signal tables, divergence explanations, probability scenarios, and watch thresholds."
+  ],
+  "useCases": [
+    "You want to know what real-money markets say about the odds of a US recession over the next year.",
+    "You are considering buying gold or tech stocks and want options, insider-trading, and futures signals checked together.",
+    "You want to see whether institutional money or retail traders are driving a recent move in a Chinese A-share stock.",
+    "You want a structured breakdown of whether AI hardware stocks look overheated across short-term options and upstream equipment orders."
+  ],
+  "howItWorks": [
+    "Breaks your question down into the core event or trend, the target time window, and whether tradable markets price it.",
+    "Selects at least three complementary signal sources whose pricing horizons match your timeframe.",
+    "Runs its bundled Python providers in parallel, using DuckDuckGo web search for supplementary figures like VIX or credit spreads.",
+    "Interprets price meaning, checks where signals agree or conflict across timeframes, and weights liquid real-money markets higher.",
+    "Formats the findings into the required synthesis report with data layers, probability scenarios, risks, and trigger levels."
+  ],
+  "requirements": [
+    "Python with the uv package runner installed on your computer.",
+    "The yfinance Python package (installed via uv) for Yahoo Finance stock prices and US options chains.",
+    "An email address set in the EDGAR_USER_EMAIL environment variable for SEC insider-filing lookups."
+  ],
+  "examplePrompts": [
+    "What is the market-implied probability of a US recession in the next 12 months?",
+    "Is Nvidia options premium currently overpriced compared to realized volatility?",
+    "Is gold pricing in geopolitical tail risk right now, or just rate cuts?",
+    "Check institutional vs retail fund flows for Chinese A-share 600519 and its sector."
+  ],
+  "tags": [
+    "prediction markets",
+    "market data",
+    "macro",
+    "options",
+    "finance"
+  ]
+}

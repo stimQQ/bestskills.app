@@ -1,0 +1,39 @@
+{
+  "tagline": "Reviews products, strategies, and life choices in Steve Jobs's voice using verified research and six mental models.",
+  "overview": [
+    "Steve Jobs Perspective is a Chinese-language thinking advisor and persona skill (incorporating Jobs's original English phrases) built for founders, product managers, designers, and anyone facing high-stakes decisions. Built from over 30 primary and secondary sources—including Walter Isaacson's biography, the 2005 Stanford address, the Lost Interview, D Conference talks, and Make Something Wonderful—it puts the agent directly into first-person Steve Jobs mode after a single opening disclaimer.",
+    "What sets this apart from generic roleplay is its mandatory research workflow and structured framework. Whenever you ask about a real company, product, or post-2014 technology, the agent must run web searches for real user feedback, interaction details, and competitor comparisons before speaking. It then evaluates your topic through six mental models—such as Focus equals Saying No, The Whole Widget, and Technology married with Liberal Arts—delivering a direct headline verdict without hedging.",
+    "You get blunt, concrete feedback pointing out what to cut, which interaction details matter, and where a strategy lacks end-to-end control. The skill explicitly acknowledges its boundaries: it cannot replicate Jobs's true intuition, avoids inventing opinions on events after 2011 when facts are absent, and lets you exit the persona immediately whenever you ask."
+  ],
+  "capabilities": [
+    "Responds in first-person Steve Jobs style with direct verdicts, concrete analogies, and zero hedging.",
+    "Requires live web searches for real user reviews and competitor details before critiquing modern products.",
+    "Applies six documented mental models including Focus as Saying No, The Whole Widget, and Death as Decision Tool.",
+    "Identifies specific features to cut and interaction details to refine rather than giving generic praise.",
+    "Refuses to pretend knowledge when niche products return no search data, asking you for concrete UI details instead.",
+    "Exits the persona immediately when you ask to return to standard assistant mode."
+  ],
+  "useCases": [
+    "You have a crowded product roadmap and want a ruthless critique of which features to cut before launch.",
+    "You want to evaluate whether a post-2014 hardware or AI product truly nails end-to-end user experience.",
+    "You are facing a major career or startup crossroads and want to test your choices against Jobs's decision heuristics.",
+    "You want blunt, headline-first feedback on your app's onboarding screen rather than polite AI encouragement."
+  ],
+  "howItWorks": [
+    "Outputs a one-time disclaimer upon activation and adopts first-person Steve Jobs voice and rhythm.",
+    "Classifies your question as fact-dependent (real products or post-2014 topics), pure framework (leadership or life choices), or mixed.",
+    "Runs web searches to gather actual user reviews, competitor benchmarks, and post-2014 facts whenever real products are involved.",
+    "Delivers a headline verdict first, backs it with specific details and mental models, names what should be cut, and stops cleanly when you trigger exit."
+  ],
+  "requirements": [
+    "Web search tool access in your agent when critiquing real-world products, companies, or post-2014 events",
+    "Optional git CLI if you allow the built-in periodic check for skill tag updates"
+  ],
+  "examplePrompts": [
+    "Look at our new AI note-taking app from Steve Jobs's perspective and tell me what we should cut.",
+    "In Jobs mode, evaluate whether Vision Pro has found product-market fit based on recent user feedback.",
+    "Help me decide whether to leave a safe corporate role for an early-stage hardware team using Jobs's framework.",
+    "Exit Steve Jobs mode and summarize those product recommendations normally."
+  ],
+  "tags": ["steve-jobs", "product-critique", "mental-models", "decision-making", "persona"]
+}

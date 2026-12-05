@@ -1,0 +1,44 @@
+{
+  "tagline": "Cleans Chinese and English punctuation, spacing, tables, and page numbers in Word documents using official, academic, or legal presets.",
+  "overview": [
+    "Document Format Skills is a command-line Python toolkit for anyone handling Chinese Word documents, including government, academic, and legal files. It automates the tedious manual cleanup required when drafts mix Chinese and English punctuation, inconsistent spacing, broken section numbering, unstyled footers, or messy tables across single documents or batch workflows.",
+    "Instead of rewriting text in chat, the skill runs Python scripts that inspect a document and apply rule-based cleanup while preserving existing inline formatting and optional Word revision marks. It protects URLs, email addresses, Windows file paths, timestamps, and technical standards from accidental punctuation changes, and applies presets such as GB/T 9704-2012 official formatting, academic, legal, or custom JSON configs.",
+    "It also converts plain text or Markdown into structured DOCX files with Chinese hierarchical headings, normalizes table alignment and page numbers, and handles macOS font fallbacks automatically. Standard DOCX cleanup works across all major operating systems, while legacy DOC and WPS conversion requires Windows with Microsoft Word or WPS Office installed."
+  ],
+  "capabilities": [
+    "Diagnoses formatting and punctuation issues in Word documents with optional JSON reports",
+    "Fixes mixed Chinese and English punctuation while protecting URLs, emails, paths, and times",
+    "Normalizes spacing between Chinese and English characters using three selectable spacing modes",
+    "Applies official (GB/T 9704-2012), academic, legal, or custom JSON formatting presets",
+    "Standardizes table alignment and footer page numbers while preserving Word revision marks",
+    "Converts plain text or Markdown headings and lists into formatted DOCX files"
+  ],
+  "useCases": [
+    "You received a draft report full of half-width punctuation, stray spaces, and misaligned tables that must meet Chinese official document standards.",
+    "You wrote a policy brief in Markdown and want it converted into a properly numbered DOCX file.",
+    "You need to batch-clean dozens of Word files while keeping tracked changes intact for review."
+  ],
+  "howItWorks": [
+    "The agent inspects your file or request and chooses the matching script mode: analyze, punctuation, format, smart end-to-end cleanup, or text-to-DOCX.",
+    "It runs scripts/process.py (or from_text.py for Markdown and plain text) via Python with python-docx.",
+    "The punctuation pass fixes brackets, quotes, commas, dashes, and spacing while leaving URLs, timestamps, and code spans untouched.",
+    "The formatter applies your chosen preset, sets page numbers and table alignment, handles font fallbacks, and saves the cleaned output document."
+  ],
+  "requirements": [
+    "Python (or uv) with the python-docx package for reading and writing .docx files",
+    "Windows with Microsoft Word or WPS Office plus the pywin32 package if you need to convert or output .doc or .wps files"
+  ],
+  "examplePrompts": [
+    "Run a full formatting and punctuation cleanup on report.docx using the official preset.",
+    "Check draft.docx for mixed Chinese/English punctuation and spacing issues before I edit anything.",
+    "Convert proposal.md into a formatted Word document with Chinese section numbering.",
+    "Clean up spacing in contract.docx while keeping one space between Chinese and English words, and preserve tracked changes."
+  ],
+  "tags": [
+    "docx",
+    "word-formatting",
+    "chinese-documents",
+    "punctuation",
+    "office"
+  ]
+}

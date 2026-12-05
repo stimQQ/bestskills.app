@@ -1,0 +1,35 @@
+{
+  "tagline": "Builds a positioning-anchored LinkedIn content system with pillars, post templates, and a dated four-week calendar.",
+  "overview": [
+    "LinkedIn Authority Builder helps consultants, founders, and B2B professionals turn LinkedIn into a steady inbound lead channel without chasing empty viral metrics. Rather than optimizing for broad views, it designs a sustainable publishing system aimed at building authority and being remembered by the right 500 buyers who actually need your expertise.",
+    "Before generating any ideas, the skill enforces a positioning gate: it checks your one-line value proposition, target job titles, weekly time budget, and business goal, pausing to clarify vague positioning before building pillars. It supports three depth modes—quick, standard, and deep—and structures three to five content pillars on a 70 percent core expertise, 20 percent adjacent insights, and 10 percent personal mix, paired with Story, Framework, and Hot Take templates.",
+    "Every plan delivers a real-date four-week content calendar (never generic Day 1 placeholders), five ready-to-write opening hooks, an engagement routine, a built-in self-critique flagging weak pillars, and a 30-day review checklist. Deep mode expands to a 90-day calendar and ten written posts, though all outputs depend on genuine expertise rather than generic filler."
+  ],
+  "capabilities": [
+    "Validates your positioning one-liner, target titles, weekly hours, and revenue goals before writing.",
+    "Creates 3 to 5 content pillars balanced across core expertise, adjacent insights, and personal stories.",
+    "Maps weekly posting mixes across Story, Framework, Case Study, Hot Take, and Behind-the-Scenes formats.",
+    "Generates a four-week content calendar populated with real calendar dates and five starter hooks.",
+    "Runs a required self-critique pass and provides a 30-day data-driven iteration protocol.",
+    "Scales from a quick one-week starter plan up to a 90-day build with ten drafted posts."
+  ],
+  "useCases": [
+    "You are a B2B consultant with three hours a week who wants inbound leads instead of chasing random viral posts.",
+    "You keep staring at a blank screen on LinkedIn and need clear pillars plus a dated month of hooks ready to draft.",
+    "Your current LinkedIn posts get polite likes from peers but zero inquiries from actual decision-makers."
+  ],
+  "howItWorks": [
+    "Checks your positioning one-liner, target LinkedIn audience, past posting history, goals, and realistic weekly hours.",
+    "Selects quick, standard, or deep mode and builds three to five pillars tied directly to your business outcome.",
+    "Maps post formats and templates to your weekly schedule and populates a dated four-week calendar with five starter hooks.",
+    "Critiques the draft plan against strict clarity and feasibility checks and includes a 30-day review guide."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Build a standard LinkedIn content system for a fractional CFO targeting Series A SaaS founders with 3 hours per week.",
+    "I just need a quick starter plan—help me lock three content pillars and my first week of LinkedIn posts.",
+    "Create a deep 90-day LinkedIn authority plan with a dated calendar, 10 written posts, and an engagement routine.",
+    "Audit my vague positioning and turn it into four focused LinkedIn pillars with five scroll-stopping starter hooks."
+  ],
+  "tags": ["linkedin", "thought leadership", "content calendar", "b2b", "marketing"]
+}

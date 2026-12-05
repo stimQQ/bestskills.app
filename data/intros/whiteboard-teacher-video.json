@@ -1,0 +1,40 @@
+{
+  "tagline": "Turns explainer scripts into animated whiteboard videos drawn stroke by stroke in local Chrome, with zero image-generation API costs.",
+  "overview": [
+    "Built for Chinese and English educators, science communicators, and open-source maintainers, Whiteboard Teacher Video turns a spoken explanation into an animated whiteboard video where shapes are drawn stroke by stroke and words appear right as the narrator speaks them. Instead of paying for AI image or video generation, it writes deterministic JavaScript scenes rendered locally in Chrome or Edge using the frametell engine and rough.js.",
+    "The workflow stops for your approval on a storyboard before generating voiceover audio, timed subtitles, and page scripts across five visual styles and 29 built-in components such as charts, flow diagrams, terminals, gauges, and 3D views. Because every frame is a pure function of time, unchanged pages stay cached by content hash, automated layout lint checks and page contact sheets catch overlapping text, and a fast rough cut ships before final polish.",
+    "It produces horizontal or vertical videos from 20 seconds to 10 minutes, defaults to free Microsoft Edge text-to-speech, and includes dedicated 8-page templates for GitHub project demos. It cannot generate photorealistic footage or automatic background music, and first-time setup downloads roughly 16 MB of engine files plus 130 MB of packages including ffmpeg and Chinese fonts."
+  ],
+  "capabilities": [
+    "Syncs stroke-by-stroke drawings and text reveals to exact spoken words in the narration.",
+    "Offers five visual themes including whiteboard, chalkboard, parchment, warm illustration, and dark tech.",
+    "Includes 29 reusable diagram, chart, terminal, gauge, and 3D components with LaTeX math support.",
+    "Generates voiceover audio and SRT subtitles using free Microsoft Edge TTS or an optional paid backend.",
+    "Caches unchanged pages and renders 12 segments in parallel in local Chrome for fast single-page edits.",
+    "Runs automated layout lint checks, NaN geometry checks, and contact-sheet previews before rendering."
+  ],
+  "useCases": [
+    "You want a 90-second animated explainer on a science topic or math proof with formulas drawn as you speak.",
+    "You built an open-source tool or skill on GitHub and want a concise demo video ending with your repository URL.",
+    "You need a short educational video for Bilibili or YouTube and want to tweak one slide without re-rendering everything."
+  ],
+  "howItWorks": [
+    "Designs a five-part storyboard for your topic and pauses for your approval before writing code.",
+    "Scaffolds a project directory and writes timed narration cues, then generates audio and SRT subtitles via Python scripts.",
+    "Builds each scene as JavaScript page modules using semantic colors, rough-drawn shapes, and word-synced cues.",
+    "Runs lint and visual contact-sheet checks, renders a fast 24 fps rough cut for feedback, then outputs the polished MP4."
+  ],
+  "requirements": [
+    "Node.js 22.19 or newer and Python 3.9 or newer",
+    "Git (or manual download of the frametell engine repository) for initial setup",
+    "Google Chrome or Microsoft Edge installed locally for headless frame rendering",
+    "Roughly 150 MB of disk space for the frametell engine, ffmpeg-static, roughjs, playwright-core, and Chinese fonts",
+    "Optional apiz-cli account if you choose the paid voiceover backend instead of free Edge TTS"
+  ],
+  "examplePrompts": [
+    "Create a 90-second whiteboard explainer video on how GPS trilateration works.",
+    "Make an animated intro video for my GitHub repository with a dark tech theme.",
+    "Turn this short lesson script into a vertical Chinese explainer video with subtitles."
+  ],
+  "tags": ["video", "whiteboard", "explainer", "animation", "education"]
+}

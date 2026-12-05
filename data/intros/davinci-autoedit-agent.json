@@ -1,0 +1,48 @@
+{
+  "tagline": "Reviews your raw footage, writes a script, builds a shot-by-shot edit blueprint, and assembles an audited DaVinci Resolve timeline.",
+  "overview": [
+    "DaVinci AutoEdit Agent guides video editors and creators from scattered raw clips to a finished, audited DaVinci Resolve timeline without touching original source files. It works with any accessible video, audio, or image folders—regardless of camera, date, or topic—and supports optional narration, custom pacing rules, or blueprint-only delivery when Resolve is not connected.",
+    "Unlike one-shot auto-editors that guess what you want, it enforces up to nine explicit approval gates covering the brief, media scan, clip review, story script, optional text-to-speech voiceover, edit blueprint, Resolve timeline assembly, and delivery checks. Bundled Python scripts catalog media with FFprobe, sample frames for visual review, validate timecode bounds, and verify the final timeline.",
+    "At the end, it compares your approved script, finished timeline, and unused footage to produce a prioritized pickup-shot report showing exactly what missing scenes would strengthen the story. It can connect through DaVinci Resolve MCP tools or the official Resolve Python API, or fall back to manual worksheets and JSON blueprints if external APIs are unavailable."
+  ],
+  "capabilities": [
+    "Scans video, audio, and image folders with FFprobe while keeping every original source file untouched.",
+    "Extracts representative frames for scene-by-scene review using either a multimodal LLM API or built-in inspection.",
+    "Develops story angles, hooks, and full scripts grounded strictly in your actual reviewed footage.",
+    "Optionally plans, generates, and audits text-to-speech narration tracks before assembling the edit.",
+    "Builds and validates a source-grounded JSON edit blueprint with exact timecodes and audio rules.",
+    "Constructs a DaVinci Resolve timeline via MCP or Python API and audits tracks for gaps or overlaps.",
+    "Generates a prioritized pickup-shot report flagging missing footage needed to support script claims."
+  ],
+  "useCases": [
+    "You have a folder of unorganized event clips and want an AI partner to review them and draft an edit plan.",
+    "You want to turn raw travel or product footage into a scripted DaVinci Resolve timeline while approving each step.",
+    "You already edited a cut and want an objective audit plus a list of missing pickup shots to film next."
+  ],
+  "howItWorks": [
+    "You share your media paths, target platform, duration, aspect ratio, and whether you want voiceover or Resolve assembly.",
+    "Python scripts scan the folders, extract sample frames, and compile a chronological review of strong and weak clips.",
+    "After you approve a story direction and script, optional scripts generate and check text-to-speech audio files.",
+    "The agent writes and validates a shot-by-shot JSON blueprint matching your pacing rules or its best-practice profile.",
+    "It builds a new Resolve timeline, audits track boundaries and source ranges, and lists any missing pickup shots."
+  ],
+  "requirements": [
+    "Python 3.10 or newer with ffmpeg and ffprobe installed locally",
+    "DaVinci Resolve Studio 18.5 or newer with external scripting enabled (plus Node.js 18.17+ if using the davinci-resolve-mcp server) for timeline assembly",
+    "Optional OpenAI-compatible multimodal LLM API key (LLM_API_KEY) for batch frame analysis",
+    "Optional TTS API credentials (TTS_API_KEY) if you choose to generate synthetic voiceover"
+  ],
+  "examplePrompts": [
+    "Scan my raw footage folder and build an edit blueprint for a 90-second vertical product recap",
+    "Review these camera clips, propose three story structures, and assemble a DaVinci Resolve timeline",
+    "Check my current Resolve timeline against the approved script and tell me what pickup shots are missing",
+    "Create a shot-by-shot editing plan from this travel folder without generating voiceover"
+  ],
+  "tags": [
+    "video editing",
+    "davinci resolve",
+    "storyboarding",
+    "ffmpeg",
+    "timeline"
+  ]
+}

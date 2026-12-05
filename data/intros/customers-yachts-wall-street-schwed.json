@@ -1,0 +1,40 @@
+{
+  "tagline": "Spot conflicts of interest in financial advice, market forecasts, complex products, and broker fees using Fred Schwed's framework.",
+  "overview": [
+    "This analytical skill applies the skeptical Wall Street framework from Fred Schwed Jr.'s Where Are the Customers' Yachts? to financial advice, market predictions, complex investment products, trading tips, and broker behavior. It helps everyday investors, savers, and financial readers test whether a sales pitch serves them or the person selling it.",
+    "Rather than accepting confident sales narratives at face value, the skill routes your question to one of five focused diagnostic checklists: adviser conflicts, forecasting illusions, complexity traps, speculator psychology, or broker churn incentives. Its core rules always ask who earns money if you act, separate long-term investing from speculation, and require verifiable track records before trusting predictions.",
+    "You get a concise breakdown identifying who gets paid, which Schwed test applies, a simpler lower-cost alternative, and a clear verdict—aligned, partially aligned, or misaligned—along with optional short excerpts from two bundled quote files. All output is framed strictly as analytical checks and general education rather than personalized financial advice."
+  ],
+  "capabilities": [
+    "Identifies hidden commissions, fee structures, and who profits when you follow financial advice",
+    "Routes queries to five targeted checklists covering advisers, forecasts, complexity, speculation, and churn",
+    "Separates disciplined long-term investing from short-term speculation and momentum chasing",
+    "Challenges opaque products like structured notes, annuities, or hedge funds with simpler alternatives",
+    "Rates incentive alignment clearly as aligned, partially aligned, or misaligned"
+  ],
+  "useCases": [
+    "A wealth adviser recommended a high-fee structured product or annuity and you want to see whose interest it serves.",
+    "You saw a confident stock target or macro forecast in a newsletter and want to test whether it holds up.",
+    "A broker keeps suggesting frequent trades in your account and you want to check for commission incentives.",
+    "You are tempted by a hot tip or momentum trade and want an objective check before risking savings."
+  ],
+  "howItWorks": [
+    "Routes your scenario to the matching checklist—conflict diagnostic, forecasting illusion, complexity racket, speculator psychology, or broker activity.",
+    "Follows five execution rules: trace who earns fees, separate investing from speculation, favor simple low-cost paths, and demand forecast accountability.",
+    "Returns an incentive summary, the applied Schwed check, a lower-conflict alternative, and an alignment verdict, citing bundled quotes if requested."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "My financial adviser is pitching a complex structured note with principal protection—can I trust this recommendation?",
+    "An analyst newsletter predicts a 40% market rally in six months; how reliable is this kind of forecast?",
+    "My broker calls every few weeks recommending new swaps and trades—check if our incentives are aligned.",
+    "Friends in a group chat are piling into a hot momentum stock; help me separate investing from speculation here."
+  ],
+  "tags": [
+    "investing",
+    "conflicts-of-interest",
+    "financial-literacy",
+    "personal-finance",
+    "risk"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "tagline": "Fetches daily AI news from smol.ai, sorts stories by category, and optionally turns briefings into styled HTML pages or shareable cards.",
+  "overview": [
+    "AI Daily News is built for readers who want a quick, structured briefing on daily artificial intelligence updates without scrolling through long newsletters. It pulls issues from the smol.ai RSS feed for today, yesterday, or a specific date, and works naturally with Chinese queries as well as English topic filters.",
+    "Rather than summarizing a single pasted link, the skill runs a bundled Python script to fetch and check available dates from the feed, then organizes stories into six consistent categories: Model Releases, Product Updates, Research Papers, Tools and Frameworks, Funding and M&A, and Industry Events. Each digest includes three to five core takeaways and topic keywords.",
+    "You get a clean Markdown briefing by default, with two optional extras when requested: a standalone HTML webpage saved to a local docs folder in one of three visual themes (Apple Style, Deep Sea Blue, or Autumn Warm Sun), or a condensed 3:4 portrait PNG share card generated via the Firefly Card service."
+  ],
+  "capabilities": [
+    "Fetches daily AI news issues from the smol.ai RSS feed by exact or relative date",
+    "Checks available date ranges and suggests valid dates when a requested day is missing",
+    "Summarizes each issue into three to five concise takeaways and topic keywords",
+    "Categorizes items into Model Releases, Product Updates, Research, Tools, Funding, and Events",
+    "Generates standalone themed HTML webpages saved to a local docs folder on request",
+    "Creates condensed 3:4 PNG summary cards for social sharing through Firefly Card API"
+  ],
+  "useCases": [
+    "You missed yesterday's AI updates and want a categorized summary with key takeaways before starting work.",
+    "You only care about recent model releases or research papers from a specific date and want the rest filtered out.",
+    "You want to publish a clean, dark-themed HTML digest of the day's AI news for your team or personal archive.",
+    "You need a portrait summary card image to share daily AI highlights in a group chat or social post."
+  ],
+  "howItWorks": [
+    "The agent interprets your requested date (such as today, yesterday, or YYYY-MM-DD) and any category filter.",
+    "It runs the bundled fetch_news.py Python script to download and parse the smol.ai RSS feed into structured data.",
+    "If the requested date is missing, the agent reports the available date range so you can pick another day.",
+    "The agent extracts the full issue, writes three to five key takeaways, sorts items into six categories, and formats a Markdown briefing.",
+    "If you ask for a webpage or share card, it either builds a themed HTML file under docs/ or sends a condensed summary to the Firefly Card API to save a PNG image."
+  ],
+  "requirements": [
+    "Python installed to run the bundled fetch_news.py RSS script",
+    "Internet access to read the smol.ai RSS feed and, if card images are requested, call the Firefly Card API"
+  ],
+  "examplePrompts": [
+    "Get yesterday's AI news from smol.ai and organize it by category.",
+    "Show me only the model releases and research papers from 2026-01-13.",
+    "Summarize today's AI updates and generate an Apple-style HTML webpage.",
+    "Turn yesterday's AI briefing into a shareable PNG card image."
+  ],
+  "tags": [
+    "ai-news",
+    "rss",
+    "daily-digest",
+    "markdown",
+    "html-cards"
+  ]
+}

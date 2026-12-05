@@ -1,0 +1,45 @@
+{
+  "tagline": "Turns Markdown writeups into clean, Nordic-style PDF briefings, analysis reports, or slide-style documents using bundled templates.",
+  "overview": [
+    "Elegant Reports helps analysts, consultants, and team leads turn plain Markdown documents into polished PDFs with a minimalist Scandinavian editorial look. Instead of spending hours fighting slide software or default developer styling, you can write structured Markdown and generate executive briefings, long-form analysis reports, or presentation-style pages with clean typography.",
+    "The skill brings a local Node.js generator paired with bundled HTML templates and light or dark visual themes. Using simple YAML settings at the top of your Markdown file, you choose a layout—compact executive, narrative report, or one-idea-per-page presentation—and the tool renders preview HTML before converting it to PDF via Nutrient DWS.",
+    "You end up with a print-ready PDF plus optional intermediate HTML saved via the debug flag so you can inspect page breaks and adjust template or theme pairs. Because PDF rendering relies on the external Nutrient DWS service, avoid sending sensitive source documents unless you explicitly accept that third-party network transfer."
+  ],
+  "capabilities": [
+    "Converts Markdown files with YAML header metadata into styled PDF reports",
+    "Offers executive, narrative report, and presentation-style templates with light and dark themes",
+    "Saves intermediate HTML files alongside PDFs for quick layout inspection and tuning",
+    "Supports custom visual variants by extending bundled templates and spacing tokens",
+    "Lists available templates and runs verification checks before finalizing outputs"
+  ],
+  "useCases": [
+    "You wrote a quarterly competitive analysis in Markdown and need a board-ready executive PDF.",
+    "You want a slide-like presentation PDF where each major idea gets its own clean page without opening PowerPoint.",
+    "You need a reusable dark-theme report template for recurring client or leadership briefings."
+  ],
+  "howItWorks": [
+    "You provide your Markdown content along with header metadata such as title, subtitle, author, template, and theme.",
+    "The agent selects the closest bundled template and refines the source Markdown if needed.",
+    "It runs the local generate.js Node script to render HTML and send it to Nutrient DWS for PDF creation.",
+    "If layout adjustments are needed, the agent saves and inspects the emitted HTML, tweaks the template or theme, and regenerates the PDF.",
+    "Before finishing, it verifies the output file exists and runs the built-in checks."
+  ],
+  "requirements": [
+    "Node.js 18 or newer and npm with the pinned dependencies installed",
+    "A Nutrient DWS API key stored in the NUTRIENT_DWS_API_KEY environment variable for PDF generation",
+    "Internet access to call Nutrient DWS and load hosted fonts used by the bundled templates"
+  ],
+  "examplePrompts": [
+    "Turn this Markdown analysis into an executive PDF report using the light theme.",
+    "Create a dark-theme presentation PDF from my project summary notes.",
+    "Render this report with the intermediate HTML saved so we can inspect page breaks.",
+    "List the available report templates and generate a sample briefing."
+  ],
+  "tags": [
+    "pdf",
+    "reports",
+    "markdown",
+    "executive-briefing",
+    "templates"
+  ]
+}

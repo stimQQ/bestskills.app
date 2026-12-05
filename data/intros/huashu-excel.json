@@ -1,0 +1,49 @@
+{
+  "tagline": "Turns messy Excel and CSV exports into audited, reconciled calculations and verified HTML, Word, or Excel reports.",
+  "overview": [
+    "Huashu Excel is a Chinese-language data analysis and reporting workflow built for analysts, operations teams, and business owners working with Excel spreadsheets, CSVs, and messy system exports. It handles everything from quick pivot formulas to full decision-grade reports, with special attention to the formatting quirks common in Chinese backend exports.",
+    "Rather than loading a sheet blindly and guessing totals, the skill runs bundled Python scripts to inspect table structure, detect merged cells or broken headers, log every cleaning step with row counts, and scan for analytical traps. Before running full calculations, it stops to confirm metric definitions with you and checks industry benchmarks. It applies strict statistical habits like using medians for skewed data and verifying calculations against source totals or an independent code path.",
+    "For final delivery, it writes custom HTML reports from scratch, builds Word or Excel files with automated layout checks to prevent clipped text, and requires an independent reviewer pass to challenge assumptions and time windows. Slide decks and PowerPoint presentations are outside its scope, as it hands off verified charts and definitions rather than building slides itself."
+  ],
+  "capabilities": [
+    "Inspects raw Excel and CSV files to flag merged cells, false headers, and hidden formatting issues.",
+    "Cleans messy tables while generating a replayable Python script that tracks affected row counts.",
+    "Pauses to confirm metric definitions and look up industry benchmarks before running full analysis.",
+    "Scans datasets for statistical traps, skewed distributions, missing time periods, and derived-column illusions.",
+    "Reconciles calculated numbers against source summary rows or an independent second calculation path.",
+    "Generates custom HTML reports, Word documents, or formatted Excel workbooks with automated layout checks.",
+    "Routes completed findings to an independent quality-check pass to test time windows and edge cases."
+  ],
+  "useCases": [
+    "You exported a messy sales spreadsheet from a Chinese ERP system and need clean totals that match the original summary row.",
+    "Two departments are reporting different conversion numbers and you need to trace which definition or denominator caused the mismatch.",
+    "You have raw transaction CSVs and need a board-ready HTML or Excel report with charts that have been checked for visual overlap.",
+    "You run a monthly reconciliation and want a reusable formula or script template instead of rebuilding figures by hand."
+  ],
+  "howItWorks": [
+    "Checks your Python environment and inspects the spreadsheet with profile_table.py before touching any business numbers.",
+    "Cleans the data via clean_table.py, verifying sample outputs against raw cells and logging every removed or transformed row.",
+    "Summarizes early findings, checks external benchmarks if web access is available, and confirms metric definitions with you.",
+    "Runs trap scanning and cross-checks all calculations using verify_numbers.py before drafting charts or custom HTML, Word, or Excel outputs.",
+    "Runs format-specific visual checks and triggers an independent review pass (or lists key assumptions clearly if parallel review is unavailable)."
+  ],
+  "requirements": [
+    "Python 3 installed locally to run the bundled inspection, cleaning, reconciliation, and report scripts.",
+    "The openpyxl Python library if you need to read, generate, or layout-check .xlsx Excel workbooks (pandas is optional for custom analysis).",
+    "Playwright installed if you want automated visual overlap checks on generated HTML reports.",
+    "LibreOffice, poppler, and Pillow if you want the Word checker to inspect rendered pages for blank pages automatically."
+  ],
+  "examplePrompts": [
+    "Inspect this messy sales Excel export, clean the rows, and tell me how many records were dropped and why.",
+    "Why do these two revenue spreadsheets disagree by 12 percent? Check the definitions and reconcile them.",
+    "Analyze this monthly order CSV and build a verified HTML report with charts and clear metric definitions.",
+    "Audit these five key metrics and tell me which conclusion relies on the weakest assumption."
+  ],
+  "tags": [
+    "excel",
+    "data analysis",
+    "spreadsheets",
+    "reporting",
+    "data cleaning"
+  ]
+}

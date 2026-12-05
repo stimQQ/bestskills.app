@@ -1,0 +1,41 @@
+{
+  "tagline": "Guides children's book illustration from character design and color palettes to storyboard pacing and print-ready specs.",
+  "overview": [
+    "Book Illustrator is an art-direction and planning guide for authors, illustrators, and indie publishers creating children's books for ages 0 to 12. Whether you are sketching in Procreate, painting with watercolor, or directing a freelance illustrator, it helps you plan consistent characters, readable spreads, and age-appropriate visual storytelling from manuscript to finished artwork.",
+    "Rather than offering generic art tips, the skill breaks children's book work into concrete design rules backed by four dedicated reference guides on character design, color theory, composition, and illustration styles. It specifies age tiers from high-contrast board books for toddlers to detailed chapter books, enforces character silhouette clarity and a three-to-four-color limit per character, and pairs mood-based color harmonies with camera angles, page-turn reveals, and a six-phase production schedule.",
+    "You get structured checklists, storyboard and color-sample workflows, diversity and cultural-research reminders, and exact print and digital specifications such as 300 DPI CMYK files, bleed margins, and half-inch center gutter safe zones. Note that this skill provides creative direction, critique, and technical planning—it does not draw or generate image files on its own."
+  ],
+  "capabilities": [
+    "Matches visual complexity and detail levels to four reader age groups, from 0–2 board books to 9–12 chapter books.",
+    "Guides memorable character design using distinct silhouettes, expressive eyes, turnaround sheets, and a three-to-four-color palette limit.",
+    "Recommends color moods, contrast pairings, and harmony schemes like complementary or analogous palettes to support story emotion.",
+    "Plans page-turn pacing, eye-level or bird's-eye perspectives, white space for text, and half-inch binding gutter safe zones.",
+    "Checks print and e-book deliverables against standard trim sizes, 300 DPI CMYK print specs, bleed margins, and file formats."
+  ],
+  "useCases": [
+    "You wrote a bedtime picture book for ages 3 to 5 and want to plan character sheets, soft color palettes, and spread pacing before hiring an illustrator.",
+    "You are illustrating your first board book and need simple shapes, high-contrast colors, and print-ready bleed and resolution settings.",
+    "Your draft pages feel cluttered where text sits over artwork, and you want composition adjustments that leave calm space for words.",
+    "You want to choose between watercolor, cut-paper collage, minimalist, or mixed-media styles while keeping characters consistent across every spread."
+  ],
+  "howItWorks": [
+    "Reviews your manuscript or scene idea along with the target reader's age range and whether you are publishing in print, digital, or both.",
+    "Consults its built-in reference guides for character design, color theory, composition, and illustration styles to match the story's tone and developmental level.",
+    "Produces concrete art direction such as character checklists, spread-by-spread thumbnail plans, color-mood palettes, and perspective choices.",
+    "Walks through a six-phase production plan and verifies technical layout details like trim size, gutter clearance, resolution, and color mode."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Plan the character design and color palette for a picture book about a shy fox aimed at ages 3 to 5.",
+    "Give me a spread-by-spread storyboard and page-turn pacing plan for my 32-page children's manuscript.",
+    "Review my illustration brief to make sure the print dimensions, bleed, and gutter safe zones are set correctly.",
+    "Which illustration style and color harmony work best for a calm bedtime story versus an outdoor adventure?"
+  ],
+  "tags": [
+    "illustration",
+    "childrens books",
+    "character design",
+    "color theory",
+    "storyboarding"
+  ]
+}

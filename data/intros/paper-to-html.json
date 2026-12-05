@@ -1,0 +1,39 @@
+{
+  "tagline": "Transforms academic papers from arXiv links or PDFs into self-contained, mobile-friendly Chinese HTML study pages with math rendering.",
+  "overview": [
+    "Paper To HTML is built for researchers, graduate students, and engineers who read dense academic papers and want clear Chinese study notes in a single shareable web page. Given an arXiv link, paper URL, or PDF, it produces a standalone HTML file with embedded warm-stone styling and responsive mobile layout.",
+    "Rather than writing a generic summary, the skill structures every analysis into seven fixed sections: a jargon-free problem statement, an everyday analogy for the core idea, technical architecture with ASCII diagrams and concept cards, benchmark result tables, a balanced verdict, a candid PhD-supervisor review across five grading axes, and a one-line summary. It writes prose in Chinese while keeping technical terms in their original language and renders LaTeX equations with KaTeX."
+  ],
+  "capabilities": [
+    "Converts arXiv links, web URLs, or PDFs into standalone HTML files with embedded responsive CSS.",
+    "Structures papers into seven sections including real-world analogies, architecture diagrams, result tables, and verdicts.",
+    "Adds a candid PhD-supervisor review scoring topic selection, method maturity, experiments, writing, and impact.",
+    "Renders inline and display LaTeX formulas cleanly using KaTeX scripts in the HTML header.",
+    "Saves and embeds extracted paper figures from a local assets folder with descriptive captions."
+  ],
+  "useCases": [
+    "You have a new arXiv paper to read before lab meeting and want a plain-language Chinese breakdown with a clear analogy.",
+    "You want a standalone HTML page with properly rendered math equations and benchmark tables to archive in your study notes.",
+    "You want an honest critique of whether a paper's experiments and topic choice are worth building on."
+  ],
+  "howItWorks": [
+    "Reads the provided arXiv link, paper URL, or PDF to extract metadata, problem framing, methods, and experimental numbers.",
+    "Translates the core idea into an accessible Chinese analogy before detailing the technical architecture and concept cards.",
+    "Evaluates the paper's strengths, limitations, and five PhD-supervisor review axes with a clear accept or reject verdict.",
+    "Outputs a timestamped standalone HTML file with embedded CSS, KaTeX math support, and any linked paper figures."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Analyze this arXiv paper link and generate a self-contained Chinese HTML breakdown with KaTeX formulas.",
+    "Read this research PDF and create an HTML study page including an analogy and a supervisor-style review.",
+    "Turn this paper into a mobile-friendly HTML summary with benchmark tables and architecture diagrams.",
+    "Review this paper's experimental setup and write up a structured Chinese HTML analysis."
+  ],
+  "tags": [
+    "papers",
+    "arxiv",
+    "html",
+    "chinese",
+    "research"
+  ]
+}

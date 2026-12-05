@@ -1,0 +1,46 @@
+{
+  "tagline": "Turns verified facts and timelines into animated Chinese visual cards packaged as Apple Live Photos.",
+  "overview": [
+    "Chinese content creators, analysts, and educators can convert a short prompt, comparison, or full report into 3-second animated visual cards exported as Apple Live Photos. Instead of relying solely on plain line charts, it builds 1080x1440 silent motion stories combining product photos, custom icons, emojis, timelines, and scene transitions that remain readable even as a still cover image.",
+    "Rather than inventing numbers or writing generic marketing copy, it searches and verifies real-world data first, saves original sources, and writes direct fact-based Chinese headlines. Scenes are coded inside Remotion, a programmatic video framework, with frame-accurate animation, a matching still cover frame, and validation scripts checking date ranges, missing values, and source citations before any rendering begins.",
+    "You receive an organized project directory containing verified source records, an editable Remotion setup, a cover image, an MP4 preview, and a packaged .pvt Apple Live Photo bundle. Creating .pvt packages works cross-platform via Python or macOS Swift tools, though native iPhone playback still requires opening the package on a supported Apple device."
+  ],
+  "capabilities": [
+    "Verify real facts, dates, and comparisons before designing visual cards",
+    "Combine objects, photos, emojis, timelines, and charts in 1080x1440 Remotion scenes",
+    "Write concise Chinese headlines and captions grounded in named data sources",
+    "Render deterministic 30 fps H.264 video alongside a matching still cover frame",
+    "Pair JPEG covers and silent videos into Apple Live Photo metadata",
+    "Package verified outputs into ready-to-share .pvt Live Photo bundles"
+  ],
+  "useCases": [
+    "You want to turn a company's three-year market cap comparison into two stylistically unified Chinese Live Photo cards.",
+    "You have a full year of Beijing monthly temperature data and want an animated Live Photo with a clean static cover.",
+    "You want an animated brand expansion story combining coffee cup PNGs, store cards, and verified numbers."
+  ],
+  "howItWorks": [
+    "Extracts subjects, time ranges, and comparisons from your request or article, then searches and logs verified data sources.",
+    "Plans the visual storyboard, selecting scene objects, icons, layouts, and concise Chinese copy free of filler phrases.",
+    "Copies the starter Remotion project into a working folder, adds local media and verified JSON data, and renders MP4 and cover frames.",
+    "Inspects rendered frames for font rendering, clipping, and readability, then runs metadata pairing via Swift on macOS or Python cross-platform.",
+    "Bundles the paired image and video into a .pvt archive alongside preview files and a verification report."
+  ],
+  "requirements": [
+    "Node.js and npm to install dependencies and render the Remotion video project",
+    "Python 3 with Pillow and FFmpeg/ffprobe (or macOS with Xcode Command Line Tools for swiftc) to pair and package .pvt Live Photos",
+    "A Chromium browser (bundled with Remotion or configured locally) and Chinese fonts installed on the rendering machine"
+  ],
+  "examplePrompts": [
+    "Make a unified pair of Live Photo motion cards comparing Apple and Xiaomi market cap over the last three years.",
+    "Turn Beijing's monthly average temperatures from last year into a 3-second Chinese Live Photo card with a clean cover.",
+    "Build a Live Photo motion card tracing China's high-speed rail expansion using train graphics and verified milestone years.",
+    "Convert this product comparison report into three animated Chinese cards and package them as .pvt Live Photos."
+  ],
+  "tags": [
+    "live-photo",
+    "remotion",
+    "infographics",
+    "chinese",
+    "animation"
+  ]
+}

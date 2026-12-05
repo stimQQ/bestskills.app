@@ -1,0 +1,45 @@
+{
+  "tagline": "Scans long videos to extract expressive frames, padded face crops, and transparent background-removed cutouts for thumbnails.",
+  "overview": [
+    "Thumbnail Extraction helps video creators, podcasters, and marketers pull the strongest visual moments out of long recordings without scrubbing frame by frame. Point it at a local MP4 file—or download a YouTube video first—and it automatically picks your top candidate frames for thumbnail design, prioritizing expressive faces, big smiles, multi-person shots, and clear presentation slides.",
+    "To keep memory usage low on long videos such as hour-long Zoom gallery calls, the script runs in two passes. First, OpenCV scans one frame every ten seconds across equal time segments, scoring faces, smiles, visual contrast, and slide edges so picks come from across the whole timeline. Second, DeepFace scores emotional expressions on the top twelve candidates.",
+    "Finally, the tool saves four outputs for each winning moment: a 95-percent-quality JPG full frame, a generously padded face crop, a background-removed transparent PNG cutout created with rembg, and a manifest JSON recording timestamps and emotion scores. You can adjust sampling intervals and candidate counts directly in the script if needed."
+  ],
+  "capabilities": [
+    "Scans long MP4 recordings efficiently by sampling frames at intervals and skipping opening and closing minutes.",
+    "Ranks candidate frames by face count, smile size, visual variety, presentation slides, and DeepFace emotions.",
+    "Enforces time-segment spread so extracted candidates represent different moments across the entire video.",
+    "Exports full-frame JPGs, padded face crops, transparent background-removed PNG cutouts, and a metadata manifest.",
+    "Supports custom output folders, candidate counts, and downloadable online videos via yt-dlp."
+  ],
+  "useCases": [
+    "You finished recording an hour-long video podcast and need four expressive guest reactions for your episode thumbnail.",
+    "You want clean, background-removed speaker cutouts from a Zoom gallery recording to layer onto a graphic.",
+    "You recorded a webinar or talk and want to pull the sharpest presentation slide screenshots automatically."
+  ],
+  "howItWorks": [
+    "Samples frames every ten seconds across the video with OpenCV—skipping the first and last minute—and scores faces, smiles, variance, and slides.",
+    "Selects twelve time-spread candidates and runs DeepFace emotion analysis to rank happy, surprised, and expressive reactions higher.",
+    "Picks the final top frames across separate time segments, saves full JPGs and padded face crops, and runs rembg for transparent PNG cutouts.",
+    "Writes a manifest JSON summarizing timestamps, detected emotions, face counts, and output file paths."
+  ],
+  "requirements": [
+    "Python 3.10 or newer and ffmpeg installed on your machine",
+    "Python packages: opencv-python, scenedetect, deepface, pillow, numpy, and rembg",
+    "Internet access on first run to download the DeepFace (~1 MB) and rembg u2net (~176 MB) models",
+    "Optional: yt-dlp if downloading YouTube videos before extracting frames"
+  ],
+  "examplePrompts": [
+    "Extract the four most expressive thumbnail frames and transparent face cutouts from my interview MP4.",
+    "Scan this 75-minute Zoom gallery recording and save six thumbnail candidates to a thumbs folder.",
+    "Download this YouTube talk and pull the best smiling frames and slide screenshots with a metadata JSON.",
+    "Grab transparent PNG guest cutouts from this recorded webinar so I can composite them onto a background."
+  ],
+  "tags": [
+    "thumbnails",
+    "video",
+    "face-detection",
+    "background-removal",
+    "youtube"
+  ]
+}

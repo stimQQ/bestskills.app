@@ -1,0 +1,45 @@
+{
+  "tagline": "Typesets sourced poetry collections, historical chronicles, and Markdown essays into Song-inspired Simplified Chinese PDF books.",
+  "overview": [
+    "Poetry Book is built for writers, editors, historians, and educators who want to turn sourced literary texts, chronological biographies, or technical Markdown articles into finished, print-ready Simplified Chinese horizontal-layout PDFs. Inspired by Song-dynasty literati aesthetics, it ships with six complete visual themes—including Song Mist, Celadon, Ink Zen, Cinnabar Seal, Moon River, and Bamboo—rather than leaving you with loose layout advice.",
+    "Instead of inventing dates or smoothing over gaps, the workflow separates raw source records from the editorial manuscript and structures entries into a validated JSON schema. Dated works sort chronologically, approximate dates keep their uncertainty labels, undated items go into an appendix, and every entry requires a stable identifier and cited source; Markdown technical articles can also be rendered directly with code blocks, tables, and verified HTTPS images.",
+    "Once compiled with LuaLaTeX, a built-in validator checks far more than a clean build code: it inspects metadata, page dimensions, font embedding, rare-character fallbacks, text overflow, blank pages, Ghostscript page rendering, and generates contact-sheet preview images. Output must go into a fresh empty folder so existing files are never overwritten."
+  ],
+  "capabilities": [
+    "Compiles sourced poetry, prose, or Markdown articles into print-ready Simplified Chinese PDFs",
+    "Includes six Song-aesthetic templates: Song Mist, Celadon, Ink Zen, Cinnabar Seal, Moon River, and Bamboo",
+    "Enforces chronological ordering, approximate-date markers, appendices for undated works, and source citations",
+    "Converts Markdown articles with headings, lists, fenced code, tables, quotes, and verified HTTPS images",
+    "Validates finished PDFs with Ghostscript parsing, font checks, overflow detection, and preview contact sheets"
+  ],
+  "useCases": [
+    "You collected classical poems and historical notes with citations and want a chronological, proofread PDF book.",
+    "You wrote a long technical blog post in Markdown with diagrams and code blocks and want a book-style sample PDF.",
+    "You are preparing course handouts in Simplified Chinese and want clean typography with automatic verification previews."
+  ],
+  "howItWorks": [
+    "Confirms the book scope, output language, and one of six visual themes while keeping original source records separate.",
+    "Organizes literary entries into the structured book JSON format or converts a Markdown article directly into blocks.",
+    "Compiles the manuscript into a horizontal Simplified Chinese PDF using Python scripts and LuaLaTeX.",
+    "Runs automated PDF checks with Ghostscript and generates preview page images and a validation report."
+  ],
+  "requirements": [
+    "Python 3 with fontTools, PyMuPDF, and Pillow installed (plus PyYAML for Markdown article mode)",
+    "TeX distribution with latexmk, LuaLaTeX, and packages fancyvrb, booktabs, and tabularx",
+    "Ghostscript installed for full-page PDF verification",
+    "System fonts: Source Han Serif SC VF, Early Summer Serif, and LXGW WenKai (rare-character fallback fonts are bundled)"
+  ],
+  "examplePrompts": [
+    "Typeset these sourced classical poems and notes into a chronological PDF book using the Celadon theme.",
+    "Turn my Markdown technical article and its images into a Song Mist styled PDF handout.",
+    "List the six available Poetry Book templates and compile book.json into a new output directory.",
+    "Render this collection into a Cinnabar Seal PDF and check the validation report and preview pages."
+  ],
+  "tags": [
+    "pdf",
+    "latex",
+    "chinese",
+    "typesetting",
+    "publishing"
+  ]
+}

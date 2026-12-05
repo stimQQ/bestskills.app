@@ -1,0 +1,41 @@
+{
+  "tagline": "Runs evidence-backed SEO, AI search, and GitHub repository audits, delivering scored reports and prioritized fix plans.",
+  "overview": [
+    "A comprehensive search-optimization suite for marketers, site owners, web developers, and open-source maintainers who want structured audits of websites, articles, or GitHub repositories. It covers traditional Google search, technical site health, schema markup, Core Web Vitals, international hreflang tags, AI search readiness (GEO and AEO), and public GitHub repository discoverability.",
+    "Rather than guessing from memory, the skill pairs AI analysis with 16 specialized sub-workflows, 10 specialist reviewer roles, and 89 Python evidence-gathering scripts. When script execution is available, it fetches raw HTML, inspects robots.txt and llms.txt files, queries the PageSpeed Insights API, checks security headers and broken links, traces redirects, and filters raw findings through a verification script. It also enforces modern standards—using INP instead of retired FID and avoiding deprecated FAQ or HowTo schemas.",
+    "For full site or page audits, you receive two markdown deliverables—a detailed FULL-AUDIT-REPORT.md and a prioritized ACTION-PLAN.md—plus an optional self-contained HTML dashboard report or GitHub repository audit report. If network limits block any script, the skill labels those gaps clearly as environment limits instead of halting early or fabricating evidence."
+  ],
+  "capabilities": [
+    "Audits full websites, single pages, articles, or GitHub repositories across 16 specialized SEO workflows.",
+    "Checks robots.txt, llms.txt, security headers, redirect chains, broken links, and Open Graph tags via Python scripts.",
+    "Pulls mobile and desktop Core Web Vitals from the free PageSpeed Insights API.",
+    "Evaluates AI search optimization (GEO), Answer Engine Optimization (AEO), and E-E-A-T content quality.",
+    "Validates JSON-LD structured data and provides industry templates for SaaS, e-commerce, local, and media sites.",
+    "Audits GitHub repositories for README quality, topics, community health, and competitor benchmarks.",
+    "Produces detailed audit reports, prioritized action plans, and optional interactive HTML dashboards."
+  ],
+  "useCases": [
+    "You are launching a new SaaS site and want a technical, schema, and AI-search audit before release.",
+    "Your blog traffic dropped and you need an evidence-backed check of Core Web Vitals, broken links, and readability.",
+    "You maintain an open-source GitHub repo and want to improve its search visibility, README structure, and topics.",
+    "You need a shareable HTML SEO report and prioritized fix list for a client or engineering sprint."
+  ],
+  "howItWorks": [
+    "Routes your request to the matching workflow—full site audit, single-page deep dive, article optimization, or GitHub repo review.",
+    "Reads page content and runs bundled Python scripts to collect HTML structure, headers, links, readability, and PageSpeed data.",
+    "Applies quality gates and runs a finding-verification script to remove duplicates and rank confirmed issues by impact.",
+    "Writes FULL-AUDIT-REPORT.md, ACTION-PLAN.md, and an optional standalone HTML dashboard to your working folder."
+  ],
+  "requirements": [
+    "Python 3.8 or newer with requests and beautifulsoup4 for running the evidence-gathering scripts",
+    "Optional: Playwright with Chromium installed for desktop and mobile screenshot and visual layout checks",
+    "Optional: a GitHub token (or signed-in gh CLI) for GitHub repository audits, and API keys in .env if using authenticated PageSpeed or Google Search Console features"
+  ],
+  "examplePrompts": [
+    "Perform a full SEO analysis on https://example.com and generate an HTML report.",
+    "Audit our GitHub repository owner/repo for discoverability, README quality, and competitor benchmarks.",
+    "Check this blog post for AI search readiness, E-E-A-T signals, and JSON-LD schema errors.",
+    "Run technical SEO, broken-link, redirect, and Core Web Vitals checks on our pricing page."
+  ],
+  "tags": ["seo", "geo", "audits", "github", "marketing"]
+}

@@ -1,0 +1,44 @@
+{
+  "tagline": "Turns Chinese articles and career stories into crisp white-studio illustrations pairing the Xiaohei character with real-world objects.",
+  "overview": [
+    "Chinese writers, bloggers, product builders, and creators can turn article arguments, workplace situations, and project journeys into relatable editorial illustrations. Instead of flat slide diagrams or generic clip art, each image features the Xiaohei character physically interacting with real everyday objects against clean white studio space, capturing moments like meeting overload or late-night alerts in Chinese.",
+    "Rather than generating cluttered scenes from loose prompts, the workflow extracts the reader's core conflict first, plans a shot list, and locks each image to a curated visual reference master. Standard frames enforce a strict element budget—one physical action, one main object, at most two small props, and two to four short handwritten Chinese labels—followed by a visual quality check.",
+    "You get either 16:9 pure-white article visuals or an extra-wide horizontal scroll timeline (around 2.6:1 to 3:1) with five to eight object nodes tracing personal growth or product evolution. Each deliverable stays saved in a numbered topic folder for clean reuse. It is designed for editorial storytelling rather than editable vector files, software interface mockups, or dense instructional flowcharts."
+  ],
+  "capabilities": [
+    "Extract reader conflicts and physical metaphors from Chinese drafts or outlines",
+    "Build structured shot lists matching content to seven reference layout masters",
+    "Generate 16:9 pure-white studio scenes combining Xiaohei with real objects",
+    "Create extra-wide horizontal scroll timelines with five to eight milestone nodes",
+    "Keep named brands, projects, and personal facts strictly grounded in user inputs",
+    "Audit candidate images against quality gates and save numbered PNG sets"
+  ],
+  "useCases": [
+    "You wrote a Chinese blog post about workplace burnout or AI anxiety and want 16:9 editorial illustrations with real-object metaphors.",
+    "You are publishing a product retrospective or personal career story and want an extra-wide horizontal timeline showing five to eight milestones.",
+    "You have an article draft and need a clear shot list of visual metaphors before committing to generating final images."
+  ],
+  "howItWorks": [
+    "Reads your Chinese draft, topic, or milestone list and identifies the core emotional tension, physical action, and two to four short Chinese labels.",
+    "Anchors any people, brand, or project names strictly to details you supplied so nothing is invented.",
+    "Outputs a shot list or locks onto the closest reference master layout while varying the object, angle, and character action.",
+    "Generates each illustration individually in 16:9 or ultra-wide scroll format with clean white backgrounds and restrained color accents.",
+    "Inspects each candidate image against visual quality checks, regenerates weak drafts, and saves approved files into a topic folder."
+  ],
+  "requirements": [
+    "An AI agent with image-generation and image-viewing capabilities"
+  ],
+  "examplePrompts": [
+    "Read this Chinese article draft about remote work fatigue and propose a 4-image Xiaohei scene shot list.",
+    "Generate a 16:9 white-background Xiaohei scene showing production alerts pulling an engineer back from leaving work.",
+    "Turn my 6-step product journey notes into a wide horizontal Xiaohei scroll illustration using only the dates I gave you.",
+    "Review this candidate Xiaohei illustration and regenerate it with fewer objects and clearer Chinese labels."
+  ],
+  "tags": [
+    "illustration",
+    "chinese",
+    "editorial",
+    "storytelling",
+    "articles"
+  ]
+}

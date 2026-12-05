@@ -1,0 +1,44 @@
+{
+  "tagline": "Guides complex inquiries with Kit, a thinking companion that pairs questions with diagnostic tools, field logs, and structured workflows.",
+  "overview": [
+    "Field Lab is for researchers, writers, strategists, and everyday problem-solvers tackling messy questions, disputed concepts, high-stakes decisions, or draft essays where a single chat answer glosses over what matters. Guided by a companion persona named Kit, it handles simple factual questions directly, while turning open-ended or interpretive inquiries into deliberate examinations where you pick the tools and decide what the findings mean.",
+    "Instead of jumping straight to conclusions or unrequested advice, the skill brings a bench of dozens of named analytical instruments—such as Term Scan to untangle repeated words with competing meanings, Substrate Map to separate observed events from motives, Fracture Scan to test whether an argument breaks under its own rules, and Hostile Assay for blind failure testing. It uses a local Node.js search script to shortlist fitting instruments, runs only what you select, and returns bounded readings that disclose what the check might have missed or distorted.",
+    "When findings start piling up, it offers to keep dated records in a structured Field Log or group related inquiries in a shared Expedition index via bundled CLI scripts. It also includes three multi-stage workflows you can invoke explicitly: Essay for developing source-grounded articles from logs, Rubric Builder for uncovering criteria from contrasting examples, and the Electric Monk dialectic for adversarial thesis testing."
+  ],
+  "capabilities": [
+    "Answers stable facts directly while asking one focused question at a time when your goal changes the best analytical approach.",
+    "Shortlists and runs dozens of bounded analytical instruments—from term scans and stake maps to blind failure tests.",
+    "Keeps raw observations, source claims, inferences, and value judgments separate while naming potential distortions.",
+    "Maintains dated Field Logs and shared Expedition indexes through bundled Node.js scripts when you approve saving notes.",
+    "Guides multi-stage workflows for building rubrics from examples, developing source-grounded essays, and running adversarial dialectics.",
+    "Waits for explicit permission before synthesizing, ranking, recommending, deciding, or advancing workflow phases."
+  ],
+  "useCases": [
+    "You and your partner or team keep talking past each other using the same word and want to separate the competing meanings.",
+    "You are investigating a complex technical or business decision over several weeks and want a structured Field Log of sources and open gaps.",
+    "You want to stress-test a strong thesis with an adversarial dialectic or turn completed research notes into a grounded essay."
+  ],
+  "howItWorks": [
+    "Reads your prompt and either answers simple factual requests directly or asks one clarifying question to lock your aim.",
+    "Searches its instrument bench (using a bundled Node.js helper when needed) and proposes one to four distinct tools suited to your question.",
+    "Runs only the instrument you choose and returns a bounded reading alongside its limits and possible blind spots.",
+    "Offers to create a persistent Field Log or linked Expedition index when evidence worth revisiting begins to accumulate.",
+    "Enters the multi-stage Essay, Rubric Builder, or Electric Monk dialectic workflows only when you explicitly choose them."
+  ],
+  "requirements": [
+    "Node.js (used by the bundled instrument-search and Field Log CLI scripts)"
+  ],
+  "examplePrompts": [
+    "My cofounder and I mean different things by 'product quality'—help us examine where our standards differ.",
+    "Kit, I'm trying to decide whether to reorganize our team. Which instruments might help?",
+    "Keep a Field Log for three weeks of customer interview observations and open questions.",
+    "Test our product strategy thesis through the full Electric Monk dialectic workflow."
+  ],
+  "tags": [
+    "thinking",
+    "research",
+    "decision-making",
+    "dialectic",
+    "analysis"
+  ]
+}

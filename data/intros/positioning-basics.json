@@ -1,0 +1,43 @@
+{
+  "tagline": "Guides founders and marketers through customer interviews, competitor mapping, and sharp, differentiated product positioning.",
+  "overview": [
+    "Positioning Basics helps startup founders, product marketers, and small teams articulate who their product is for, what urgent problem it solves, and why buyers should pick it over real alternatives. You can choose a quick one-liner mode for elevator pitches, a standard mode for websites and sales decks, or a deep mode for full go-to-market planning and brand refreshes.",
+    "Instead of letting the AI invent flattering marketing slogans from a two-line prompt, the skill blocks output until you provide real inputs: paying customers, prior copy, status-quo hacks, and three named competitors. It forces specific answers to five core questions—Who, What, How, Why, and So What—and rejects vague claims like 'we use AI' or 'better results' that any rival could copy.",
+    "Next, it maps your offer honestly against named competitors (running a web search if needed), including where each rival wins and what tradeoff your customer accepts. Finally, it drafts a structured positioning statement, a short tagline, and a 75-word pitch, then checks every line against a five-point test and a self-critique pass."
+  ],
+  "capabilities": [
+    "Adapts output depth across quick one-liner, standard marketing foundation, and deep go-to-market modes.",
+    "Blocks generic drafts until you supply real customer data, status-quo alternatives, and named competitors.",
+    "Presses for specific answers across five positioning questions, including a defensible 'only we' differentiator.",
+    "Builds a side-by-side competitive table using real company names and honest tradeoffs where rivals win.",
+    "Generates a structured positioning statement, sub-10-word one-liner, and 75-word elevator pitch.",
+    "Runs a five-criteria positioning check and a plain-language self-critique to flag copycat phrasing."
+  ],
+  "useCases": [
+    "You are launching a B2B tool and keep rewriting your homepage hero because visitors cannot tell how you differ from incumbents.",
+    "Your sales team pitches the product differently on every call and needs a shared target customer profile and elevator pitch.",
+    "You are preparing for a rebrand or new market entry and want an honest map of where competitors beat you and where you win."
+  ],
+  "howItWorks": [
+    "Selects quick, standard, or deep mode and checks whether you have supplied real customers, prior messaging, and named competitors.",
+    "Walks through five required questions about your buyer, trigger event, mechanism, unfair advantage, and measurable customer outcome.",
+    "Maps your product against real competitors (searching the web if needed) to pinpoint where each alternative wins and what tradeoff your buyer accepts.",
+    "Drafts your positioning statement, one-liner, and pitch, validates them against five quality checks, and asks which section needs iteration."
+  ],
+  "requirements": [
+    "Web search access in your agent if you want it to look up real competitors automatically when you do not name them."
+  ],
+  "examplePrompts": [
+    "Help me nail the positioning for my time-tracking app using standard mode; here are our paying customers and top three rivals.",
+    "I just need a quick positioning statement and 10-word one-liner for a developer security tool.",
+    "Audit our current homepage pitch and build a deep competitive differentiation map against our main enterprise competitors.",
+    "Walk me through the five positioning questions so I can clearly define our ideal customer profile."
+  ],
+  "tags": [
+    "positioning",
+    "messaging",
+    "marketing",
+    "go-to-market",
+    "competitive analysis"
+  ]
+}

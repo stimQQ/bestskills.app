@@ -1,0 +1,46 @@
+{
+  "tagline": "Routes your YouTube tasks across 14 growth workflows covering channel audits, retention scripts, SEO, thumbnails, and Shorts.",
+  "overview": [
+    "Built for YouTube creators, channel managers, and video teams looking to grow systematically, this skill acts as an all-in-one YouTube consultant with 14 specialized workflows. It handles channel audits, keyword and video SEO, retention-focused scripting, opening hooks, thumbnail briefs, content calendars, Shorts plans, analytics diagnosis, competitor research, cross-platform repurposing, upload metadata, video ideation, and monetization planning.",
+    "Before running any workflow, it asks for your niche, subscriber tier, and primary goal, then classifies your channel into one of nine format templates—such as tutorial, review, vlog, or Shorts-first—to apply relevant benchmarks. Heavy tasks like full channel audits and competitor breakdowns spawn four parallel analysis passes, while scripts and SEO pull from nine bundled reference playbooks. When available, it integrates with DataForSEO for live search volume, NanoBanana for generating thumbnail images, and optional Python scripts using YouTube API keys or OAuth.",
+    "Without external APIs or MCP servers, the skill still works using live web search, manually pasted YouTube Studio numbers, and detailed text briefs ready for a designer. Outputs include structured Markdown reports, copy-paste upload metadata blocks, and calendar tables, always passing three quality checks for specificity, benchmark grounding, and completeness."
+  ],
+  "capabilities": [
+    "Runs 14 specialized workflows from channel audits and competitor research to upload metadata and monetization plans.",
+    "Tailors advice using nine channel-type templates and benchmarks matched to your exact subscriber tier.",
+    "Writes retention-engineered video scripts, five-angle opening hooks, and Shorts packages with visual cue markers.",
+    "Generates detailed thumbnail briefs—or 16:9 images when the optional NanoBanana MCP server is configured.",
+    "Fetches live channel stats, transcripts, or analytics via bundled Python scripts when YouTube credentials exist.",
+    "Falls back to web search and manual YouTube Studio metrics when optional SEO or API tools are absent."
+  ],
+  "useCases": [
+    "Your channel growth has stalled and you want a four-part audit covering SEO, analytics funnels, algorithm fit, and revenue options.",
+    "You have a video idea and need keyword-researched titles, three A/B thumbnail concepts, and a retention-focused script.",
+    "You publish weekly long-form tutorials and want to turn each video into Shorts scripts, an X thread, and a newsletter outline.",
+    "You want a monthly upload calendar timed to seasonal ad rates along with copy-paste titles, chapters, and tags."
+  ],
+  "howItWorks": [
+    "The orchestrator matches your request to one of 14 sub-skills and collects your specific niche, subscriber tier, and primary goal.",
+    "It detects your channel format from nine templates and loads only the reference guides needed for that task.",
+    "If DataForSEO, NanoBanana, or YouTube API scripts are configured, it pulls live search, analytics, or image assets; otherwise it uses web search and your pasted stats.",
+    "For deep channel audits or competitor reviews, it runs four parallel analysis tracks covering SEO, performance, strategy, and monetization.",
+    "It checks every draft against specificity, data-grounding, and completeness gates before delivering your report and next-step recommendation."
+  ],
+  "requirements": [
+    "Optional: A YouTube Data API v3 key (YOUTUBE_API_KEY) and OAuth credentials to run the bundled Python channel and analytics scripts",
+    "Optional: DataForSEO MCP server configuration for live YouTube search volume, keyword difficulty, and trend lookups",
+    "Optional: NanoBanana MCP server (Gemini image generation) to render actual 16:9 thumbnail images instead of text-only briefs"
+  ],
+  "examplePrompts": [
+    "Audit my 5K-subscriber tech review channel and tell me why impressions and retention are dropping.",
+    "Write a retention-engineered YouTube script and five opening hook variants for a tutorial on home espresso dialing.",
+    "Create a YouTube SEO package and thumbnail brief with three A/B concepts for my budget laptop comparison.",
+    "Repurpose this 15-minute video transcript into three Shorts scripts, a LinkedIn post, and a community poll."
+  ],
+  "tags": [
+    "youtube",
+    "video-seo",
+    "creator",
+    "content-strategy"
+  ]
+}

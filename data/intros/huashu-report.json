@@ -1,0 +1,39 @@
+{
+  "tagline": "Produces institution-grade research reports, white papers, 16:9 consulting decks, and LaTeX papers with built-in chart and layout checks.",
+  "overview": [
+    "Written in Chinese for researchers, analysts, and strategy teams, Huashu Report turns source material into institution-grade industry reports, white papers, annual surveys, 16:9 consulting decks, narrative explainers, and English arXiv papers. Its rules are reverse-engineered from 41 real 2026 reports by organizations including Stanford HAI, McKinsey, BCG, OpenAI, PwC, and the World Bank, guiding the agent through four roles: researcher, editor, information designer, and data visualizer.",
+    "Instead of stitching notes into a summary document, it enforces strict research and design standards: picking one of six report archetypes first, building a verified data table where every figure carries a denominator and source, writing conclusion-first chart titles, adding causal mechanisms and literature positioning, and dedicating a section to counterarguments. Its production toolkit provides a CSS layout base, an eight-chart inline SVG generator handling negative values, and a renderer with automatic table-of-contents page numbers and geometric margin audits.",
+    "You get a publication-ready PDF or LaTeX paper plus a verified data table and a concise bibliography capped at ten percent of body length, free of behind-the-scenes work logs. Single articles and pure slide decks are outside its scope, its empirical baseline leans toward AI and tech reports, and PDF rendering requires Python with Playwright/Chromium and Poppler."
+  ],
+  "capabilities": [
+    "Adapts structure across six archetypes: academic reports, 16:9 consulting decks, surveys, equity briefs, arXiv papers, and explainers.",
+    "Enforces denominator-backed statistics, external benchmarks, causal mechanism analysis, literature positioning, and explicit self-rebuttals.",
+    "Generates eight inline SVG chart types including negative-value visuals with conclusion-led titles and source lines.",
+    "Renders multi-page PDFs with automated table-of-contents page numbering, margin geometry audits, and blank-space detection.",
+    "Checks long multi-chapter drafts for consistent bolding, chapter length balance, and punctuation spacing.",
+    "Supports an IMRaD LaTeX pipeline tailored to arXiv academic paper requirements."
+  ],
+  "useCases": [
+    "You have survey data and industry findings and need a 40-page white paper with verified tables and clean SVG charts.",
+    "You need a 16:9 consulting deck where every slide states a single clear conclusion backed by denominators and sources.",
+    "You want to turn technical research into a narrative explainer for general readers without sacrificing methodological rigor."
+  ],
+  "howItWorks": [
+    "Clarifies the reader's goal, selects one of six report archetypes, defines a one-sentence thesis, and checks for external benchmarks.",
+    "Builds a verified data table with denominators and sources before drafting body text, causal mechanisms, and literature context.",
+    "Creates conclusion-titled SVG charts with chart.py and lays out pages using base.css or the LaTeX paper workflow.",
+    "Runs render.py for automated layout and margin checks, then inspects every rendered page as PNGs via pdftoppm before final delivery."
+  ],
+  "requirements": [
+    "Python 3.11+ (virtual environment recommended) for SVG charting and PDF rendering scripts",
+    "Chromium via Playwright and Poppler utilities (pdfinfo, pdftotext, pdftoppm) for PDF rendering and visual page inspection",
+    "A LaTeX distribution when using the arXiv academic paper workflow"
+  ],
+  "examplePrompts": [
+    "Write an industry white paper on enterprise AI adoption using this dataset and include methodology and limitations.",
+    "Create a 16:9 consulting deck report where each page proves one conclusion with charts and external benchmarks.",
+    "Turn our research findings into an accessible long-form explainer report for non-technical readers.",
+    "Draft an arXiv-ready LaTeX research paper from these experiment logs and references."
+  ],
+  "tags": ["reports", "research", "white papers", "data visualization", "pdf"]
+}

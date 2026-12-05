@@ -1,0 +1,45 @@
+{
+  "tagline": "Structures AI image and video projects with model-agnostic prompts, continuity tracking, and failure diagnosis.",
+  "overview": [
+    "Hell Grind Aigc Skill provides a disciplined production framework for AI video directors, prompt writers, and creative teams managing multi-shot AIGC projects. It supports both English and Chinese production terminology and works across photorealistic live action, stylized animation, illustration, and product visuals without tying your workflow to one specific generation tool or provider.",
+    "Rather than stuffing every idea into a single messy prompt, the skill keeps approved project facts, creative instructions, provider adapters, generation attempts, and review decisions cleanly separated. You can choose Compact, Standard, or Director richness depending on shot complexity, and its failure-diagnosis workflow inspects reference assets and shot contracts before blindly piling on negative keywords.",
+    "For prompt requests, it returns a complete eight-part package with a model-independent master prompt, an isolated platform adapter, quality scoring, and test recommendations. Bundled Python scripts handle offline project initialization, validation, and prompt auditing, while the skill strictly avoids spending paid credits, generating media, or uploading files unless you separately ask."
+  ],
+  "capabilities": [
+    "Craft or polish model-agnostic image and video prompts across Compact, Standard, and Director detail levels.",
+    "Separate core creative prompts from provider-specific settings using isolated platform adapters.",
+    "Manage multi-shot continuity across characters, props, spatial blocking, lighting, camera moves, and dialogue.",
+    "Diagnose failed generations by tracing defects to assets, shot specs, or adapters instead of adding random negative words.",
+    "Initialize, validate, and audit local AIGC project directories offline using bundled Python scripts.",
+    "Score prompt quality with explicit deductions, risk notes, and first-test recommendations."
+  ],
+  "useCases": [
+    "You are directing a multi-shot AI short film and need consistent character appearance, eyelines, and lighting across every cut.",
+    "Your video generator keeps drifting away from a reference character, and you want to pinpoint whether the asset sheet or prompt contract is broken.",
+    "You want one clean master video prompt that can be adapted cleanly to different AI video tools without rewriting your story facts.",
+    "You want to set up a structured local folder for shots, assets, and generation attempts with strict validation checks."
+  ],
+  "howItWorks": [
+    "Classifies your request by workflow (production management, prompt crafting, or failure diagnosis), medium, and detail level.",
+    "Loads only the relevant reference guides for spatial blocking, camera language, physics, continuity, or diagnosis.",
+    "Builds or revises a model-independent master prompt while preserving exact counts, timing, dialogue, and visual constraints.",
+    "Places tool-specific parameters into a separate platform adapter and scores the prompt against its quality rubric.",
+    "Runs read-only Python validation or initialization scripts when managing a local project folder on disk."
+  ],
+  "requirements": [
+    "Python 3.10 or newer only if you run the bundled local project initialization, validation, or prompt-auditing scripts (writing and polishing prompts needs no extra software)"
+  ],
+  "examplePrompts": [
+    "Write a Director-level, model-agnostic video prompt for a two-character dialogue scene in a rainy alley.",
+    "Diagnose why my character's jacket and face keep drifting across shots in this AIGC project before I spend more credits.",
+    "Initialize a local AIGC project folder for my 6-shot product commercial and validate its structure.",
+    "Polish this rough AI image prompt into a structured master prompt with spatial blocking and a quality score."
+  ],
+  "tags": [
+    "aigc",
+    "video-prompts",
+    "continuity",
+    "ai-video",
+    "production"
+  ]
+}

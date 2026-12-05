@@ -1,0 +1,44 @@
+{
+  "tagline": "Converts lecture slides, PDFs, notes, and images into dense, color-coded LaTeX exam cheatsheets ready for Overleaf.",
+  "overview": [
+    "Cheatsheet Generator helps university students turn folders of lecture slides, textbook PDFs, Markdown notes, and screenshots into compact, multi-column LaTeX exam reference sheets. Instead of summarizing files one by one in plain prose, it reorganizes everything by topic hierarchy so related definitions, formulas, algorithms, and theorems sit together cleanly on the page.",
+    "The workflow runs in three distinct phases. First, it opens a local browser setup page where you pick which course files to include and choose paper size, margins, font, two to six columns, detail level, and one of five print-friendly color schemes. Next, it extracts text, speaker notes, and embedded images from PowerPoint decks and renders PDF pages as images so the agent can read diagrams and handwritten formulas before writing a dense cheatsheet formatted with color-coded macros and abbreviations.",
+    "Finally, it launches a browser-based live editor where you can ask for revisions in plain English or upload screenshots of extra formulas and diagrams to fold in. The output is a standalone LaTeX file designed to compile with XeLaTeX in Overleaf, followed by automatic cleanup of all temporary extraction folders."
+  ],
+  "capabilities": [
+    "Scan a course folder for PDF, PPTX, Markdown, plain text, and image study files",
+    "Launch a browser form to configure paper size, margins, font, columns, and color schemes",
+    "Extract PowerPoint text, tables, speaker notes, and embedded media alongside rendered PDF diagrams",
+    "Organize topics hierarchically with color-coded tags for concepts, processes, categories, and formulas",
+    "Prioritize exam-focus topics and pack full theorem statements without wasting bottom-page space",
+    "Run a live browser editing loop supporting natural-language requests and uploaded formula images"
+  ],
+  "useCases": [
+    "You have 12 lecture slide decks and a PDF textbook chapter and need a 5-column letter-size formula sheet for Friday's exam.",
+    "Your professor's slides contain hand-drawn diagrams and equation screenshots that plain text extraction would miss.",
+    "You generated a first draft of your reference sheet and want to upload a screenshot of one extra proof to squeeze into the remaining corner."
+  ],
+  "howItWorks": [
+    "The agent scans your working folder for supported study materials and starts a local Python web form for layout and file selection.",
+    "Once you submit your preferences, it reads the generated configuration file and extracts text plus visual pages or embedded media from PDFs, slides, and images.",
+    "It populates a LaTeX base template with your chosen typography and color palette, organizing content by concept and highlighting critical formulas.",
+    "It launches a local live-editor server so you can iteratively ask for changes or attach images until the sheet looks right, then cleans up temporary extraction folders."
+  ],
+  "requirements": [
+    "Python 3 with the flask, python-pptx, and pymupdf packages installed",
+    "A web browser for the local configuration and live-editing screens",
+    "Overleaf or a local XeLaTeX installation to compile the generated .tex file into a PDF"
+  ],
+  "examplePrompts": [
+    "Generate a dense 5-column exam cheatsheet from the lecture PDFs and PowerPoint slides in this folder.",
+    "Make an Ocean-themed LaTeX reference sheet from my machine learning notes and prioritize backpropagation and optimization.",
+    "Condense these three slide decks and textbook screenshots into a detailed exam cheatsheet with proofs included."
+  ],
+  "tags": [
+    "cheatsheet",
+    "latex",
+    "overleaf",
+    "exam-prep",
+    "study"
+  ]
+}

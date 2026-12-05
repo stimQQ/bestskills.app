@@ -1,0 +1,46 @@
+{
+  "tagline": "Reconstructs how a paper's authors actually thought, unpacks every formula, and delivers adaptive Markdown or annotatable HTML guides.",
+  "overview": [
+    "Paper Xray is built for researchers, engineers, and graduate students who want far more than a surface-level paper summary. Supporting both Chinese and English—automatically switching specifications based on your prompt language—it breaks down single research papers or deep technical topics the way an experienced peer explains them at a whiteboard.",
+    "Rather than repeating a paper's abstract, it reconstructs the problem that stumped earlier work, walks through naive attempts and why they broke, explains formulas geometrically with concrete small-number examples, and adds bench-level notes on hidden hyperparameters, diagnostics, and unstated implementation traps. When official code exists, it clones and cross-checks it against the paper.",
+    "On first use it asks four brief questions to build a local reader profile tracking your math comfort, hands-on research background, and field familiarity. You can choose Markdown with generated matplotlib plots or a self-contained HTML page with interactive diagrams where your highlights and feedback notes adapt future explanations automatically."
+  ],
+  "capabilities": [
+    "Analyzes local PDFs, arXiv or OpenReview links, pasted text, or broad technical topics in Chinese or English.",
+    "Clones official repositories when available to spot discrepancies between published equations and actual training or setup code.",
+    "Translates dense math into geometric intuition, small worked examples, and step-by-step comparisons against failing baselines.",
+    "Includes skeptical peer-review checks and lab-bench diagnostics exposing unstated hyperparameters, variance, and patch trade-offs.",
+    "Tracks your math level, mastered concepts, and stuck points in a local profile to tailor future guides.",
+    "Exports either Markdown with matplotlib figures or an interactive HTML page supporting inline highlights and feedback notes."
+  ],
+  "useCases": [
+    "You need to reproduce a machine learning or chemistry paper and want to know which hyperparameters and preprocessing tricks are actually load-bearing.",
+    "You are presenting a paper at a lab group meeting and want clear geometric intuition and worked toy examples for every equation.",
+    "You want an interactive HTML walkthrough of a transformer or diffusion paper where you can flag confusing parts for the next session.",
+    "You want a source-backed deep dive into a broad topic like LLM pretraining decisions or lithium-metal battery bottlenecks."
+  ],
+  "howItWorks": [
+    "You share a PDF path, arXiv link, pasted text, or technical topic and choose Markdown or HTML output.",
+    "The agent checks your local reader profile (running a short four-question calibration on first use) and reads any saved HTML notes from past guides.",
+    "It reads the full paper including appendices, optionally crops PDF figures and clones official code, and reconstructs the authors' design reasoning and failure modes.",
+    "It writes the complete guide—either Markdown with generated matplotlib charts or an interactive HTML page—and logs your reading history."
+  ],
+  "requirements": [
+    "Python 3 with matplotlib if generating custom figures for Markdown output.",
+    "PyMuPDF (optional) if you want the agent to render and crop original figures from local PDF files.",
+    "git and curl (optional) for cloning official paper repositories and checking arXiv or version updates."
+  ],
+  "examplePrompts": [
+    "Explain this arXiv paper in depth as an interactive HTML page so I can annotate parts I get stuck on",
+    "Read /path/to/paper.pdf including the appendix and code, and deliver a Markdown breakdown with worked examples",
+    "Give me a skeptical deep dive on RoPE positional embeddings, starting from why earlier encodings failed",
+    "Walk through the full pretraining pipeline for modern base language models with real numbers and citations"
+  ],
+  "tags": [
+    "research papers",
+    "deep reading",
+    "math intuition",
+    "interactive html",
+    "learning"
+  ]
+}

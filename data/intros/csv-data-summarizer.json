@@ -1,0 +1,36 @@
+{
+  "tagline": "Automatically inspects CSV files with Python and pandas to produce complete statistics, missing-data checks, and charts in one pass.",
+  "overview": [
+    "Csv Data Summarizer is built for analysts, students, and office workers who want immediate insights from a spreadsheet without writing Python code or answering setup questions. Whenever you share or reference a CSV file, it inspects the data directly and adapts its analysis to the domain, whether sales orders, customer demographics, financial transactions, operational logs, or survey responses.",
+    "Instead of pausing to ask what you want to explore, it runs an automated analysis right away using Python, pandas, matplotlib, and seaborn. It detects column types, date fields, numeric metrics, and categories, then generates only the charts that fit your dataset—such as time-series plots when date columns exist, correlation heatmaps across multiple numeric fields, and category or distribution charts.",
+    "You receive one comprehensive report containing dataset dimensions, key summary statistics, missing-value counts, relevant chart visuals, and concrete takeaways tied to patterns in your file. Because the analysis runs through the bundled Python script, your environment needs Python 3.8 or newer along with the pandas, matplotlib, and seaborn packages installed locally."
+  ],
+  "capabilities": [
+    "Detects data domain and column types automatically across numeric, categorical, and date fields.",
+    "Computes dataset dimensions, summary statistics, and missing-data percentages in one automated pass.",
+    "Generates time-series plots only when date or timestamp columns are present in the file.",
+    "Creates correlation heatmaps, category breakdowns, and numeric histograms tailored to the table structure.",
+    "Delivers complete findings and visualizations immediately without asking follow-up scoping questions."
+  ],
+  "useCases": [
+    "You exported a sales CSV with order dates and revenue and want trends, averages, and charts right away.",
+    "You received a messy survey export and need missing-value checks and response breakdowns before a meeting.",
+    "You want to spot correlations and outliers in an operational log or financial transactions CSV."
+  ],
+  "howItWorks": [
+    "Loads your CSV file into a pandas DataFrame via the bundled Python analysis script without asking scoping questions.",
+    "Inspects column names and types to identify dates, numbers, categories, and likely dataset domain.",
+    "Calculates summary statistics, missing-data counts, and domain-appropriate metrics while building only applicable charts.",
+    "Returns the full text summary, insights, and generated visualizations in a single response."
+  ],
+  "requirements": [
+    "Python 3.8 or newer",
+    "Python packages: pandas (>=2.0.0), matplotlib (>=3.7.0), and seaborn (>=0.12.0)"
+  ],
+  "examplePrompts": [
+    "Summarize sales_data.csv and show key revenue trends and charts.",
+    "Analyze this customer survey CSV and highlight missing data and response patterns.",
+    "What insights and correlations can you find in orders.csv?"
+  ],
+  "tags": ["csv", "data analysis", "pandas", "charts", "spreadsheets"]
+}

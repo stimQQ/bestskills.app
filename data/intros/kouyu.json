@@ -1,0 +1,43 @@
+{
+  "tagline": "Runs structured English speaking role-play for Chinese learners with preview cards, gentle intent hints, feedback reports, and progress tracking.",
+  "overview": [
+    "Kouyu is designed for Chinese-speaking learners who want focused English conversation practice during short 5- to 40-minute breaks. Rather than jumping into unstructured free chat, it runs a full five-step loop: pick a scenario, study a tailored preview card, act out the role-play, review your phrasing, and save progress for future practice.",
+    "Before the scene starts, it builds a preparation card scaled to your session length, offering 15 to 40 topic-specific vocabulary words alongside phrases, sentence patterns, and an achievable mission. During the role-play, the agent stays in character in English and offers three support modes—immersion, guided, or learning—using concise Chinese intent hints that point toward what to say without giving away the answer.",
+    "When you wrap up, it avoids vague praise and compares what you actually typed against natural English, separating independent usage from prompted phrases. When local file access is available, it saves each session to a Python-backed review workbench so you can revisit target expressions later, though text chats cannot evaluate spoken pronunciation."
+  ],
+  "capabilities": [
+    "Builds duration-scaled preview cards with 15 to 40 topic words, phrases, sentence patterns, and likely questions.",
+    "Supports immersion, guided, and learning hint modes with concise Chinese meaning prompts instead of spoilers.",
+    "Tracks target expressions across modeled, prompted, independent, and mastered stages during role-play.",
+    "Fixes blocking or recurring mistakes briefly in-scene and logs minor phrasing notes for the final review.",
+    "Generates post-session reports with natural repairs, up to three focus items, and one follow-up drill.",
+    "Archives session history to a local JSON workbench and serves a browser review interface."
+  ],
+  "useCases": [
+    "You have 10 minutes before a coffee break and want to practice handling a hotel check-in issue at an intermediate level.",
+    "You are preparing for an English job interview or technical standup and need topic-specific vocabulary before role-playing.",
+    "You want to review your past speaking sessions and see which expressions you used independently versus with hints."
+  ],
+  "howItWorks": [
+    "You choose a topic, session length (5 to 40 minutes), proficiency level, and hint mode (immersion, guided, or learning).",
+    "The agent creates a scenario preview card with vocabulary and sample patterns and waits until you say you are ready.",
+    "It plays its role in English, weaving in target expressions and adding Chinese intent hints only when needed.",
+    "When you say you want to wrap up, the agent exits character and presents side-by-side phrasing repairs and next-step drills.",
+    "If local file tools are available, it runs the bundled Python script to save your session and optionally launch the review UI."
+  ],
+  "requirements": [
+    "Python 3 and local file access if you want to save sessions and run the local review workbench UI"
+  ],
+  "examplePrompts": [
+    "Let's do a 10-minute intermediate English role-play in guided mode about negotiating a project deadline with a client.",
+    "Prepare a 20-minute advanced speaking preview card for an engineering system design interview.",
+    "Let's wrap up this session, give me my phrasing review report, and open my review workbench."
+  ],
+  "tags": [
+    "english-speaking",
+    "role-play",
+    "language-learning",
+    "chinese-learners",
+    "study-workbench"
+  ]
+}

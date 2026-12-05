@@ -1,0 +1,41 @@
+{
+  "tagline": "Turns vague or clear article ideas in Chinese into structured outlines and ~1,000-character drafts in your own voice.",
+  "overview": [
+    "Writing Assistant is a staged Chinese writing workflow for creators, professionals, and essayists who want help turning raw thoughts into finished articles without losing their own voice. Rather than generating a generic draft from a one-line prompt, it adapts its path to how clear your thinking already is before any drafting begins.",
+    "It begins with a quick three-to-five-question diagnosis. If you already know your angle, it skips straight to refining your article outline and writing the draft. If your thoughts are scattered, it inserts two earlier stages: emptying raw ideas into structured insights and locking down a single core topic and thesis line before any outlining starts.",
+    "Each stage follows dedicated step guides and templates that test why a reader should care and check logical flow, while keeping your original tone and phrasing intact in the roughly 1,000-character Chinese draft. You stay in charge of moving forward or stopping at any step, and no external software or API keys are required."
+  ],
+  "capabilities": [
+    "Diagnoses viewpoint clarity in three to five quick questions so clear ideas skip unnecessary brainstorming.",
+    "Extracts scattered thoughts into structured insights when your topic is still fuzzy.",
+    "Distills messy notes into one focused topic and core thesis sentence before outlining.",
+    "Refines article structure around reader motivation and logical flow using reusable outline templates.",
+    "Drafts roughly 1,000 Chinese characters from the approved outline while preserving your natural tone."
+  ],
+  "useCases": [
+    "You have a clear opinion you want to publish and just need help tightening the structure and writing the draft.",
+    "You have half a dozen disconnected observations in your head and need help finding the one topic worth writing about.",
+    "You want an AI writing partner that checks why readers would care before generating paragraphs.",
+    "You prefer approving an outline step by step so the final Chinese article sounds like you."
+  ],
+  "howItWorks": [
+    "You share a rough topic, scattered thoughts, or an article idea in Chinese.",
+    "The agent runs Stage 00 diagnosis with three to five questions to check whether your core viewpoint is already clear.",
+    "For fuzzy ideas, it guides you through Stage 01 idea mining and Stage 02 topic selection to lock in a thesis.",
+    "In Stage 03, it collaborates with you on a logical outline using the framework template.",
+    "Once you approve the outline, Stage 04 writes a roughly 1,000-character article matching your phrasing and tone."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "I want to write an article about why small teams ship faster, help me diagnose my angle and build an outline.",
+    "I have lots of messy thoughts on AI tools in daily work—walk me through mining them into one clear topic.",
+    "Help me turn this approved outline into a 1,000-character Chinese article in my conversational tone."
+  ],
+  "tags": [
+    "writing",
+    "outlining",
+    "chinese",
+    "content-creation",
+    "drafting"
+  ]
+}

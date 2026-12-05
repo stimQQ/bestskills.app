@@ -1,0 +1,40 @@
+{
+  "tagline": "Rewrites confusing, jargon-heavy technical explanations into clear, precise English readers understand on the first pass.",
+  "overview": [
+    "Built for engineers, technical writers, product managers, and students, this writing guide turns dense or ambiguous technical prose into clear Standard Technical English that readers follow on the first pass without losing technical accuracy. Use it whenever system documentation, incident summaries, architecture notes, or troubleshooting guides feel confusing or buried under jargon.",
+    "The method enforces strict sentence-level discipline rather than vague advice to simplify. It starts by stating what a component does and why it matters, limits each sentence to one idea, uses active voice that names the exact actor performing each step, defines necessary technical terms and expands acronyms on first use, and orders instructions chronologically. It also keeps confirmed facts, assumptions, and recommendations separate and explicitly states what is unknown and how to verify it.",
+    "It pairs short concrete examples with abstract concepts, formats parallel steps as lists while keeping interdependent ideas in prose, and confirms that every pronoun referent is clear and each step states what changes and why. It follows general clear technical communication goals and notes plainly that it does not certify formal ASD-STE100 compliance."
+  ],
+  "capabilities": [
+    "Restructures technical explanations to lead with purpose and practical impact before diving into details.",
+    "Rewrites passive or ambiguous sentences into active voice that names the specific component taking action.",
+    "Splits multi-clause sentences into single-idea statements while expanding acronyms and defining specialized terms.",
+    "Separates verified behavior, assumptions, recommendations, and open questions that need testing.",
+    "Cuts filler words, vague intensifiers, and decorative jargon without sacrificing technical accuracy."
+  ],
+  "useCases": [
+    "You wrote an architecture overview or API guide that new teammates keep misunderstanding on their first read.",
+    "You need to explain a production incident to non-specialist stakeholders without losing precision about what failed.",
+    "You want to turn rough engineering notes into step-by-step troubleshooting instructions with clear cause and effect."
+  ],
+  "howItWorks": [
+    "Reads your draft explanation, notes, or technical topic and identifies missing actors, undefined jargon, or tangled steps.",
+    "Reorganizes the content to open with what the system does, group parallel items into lists, and order sequential actions chronologically.",
+    "Rewrites each sentence around one main idea in active voice, separating confirmed facts from assumptions and recommendations.",
+    "Checks every pronoun, acronym, and cause-and-effect claim before returning the revised explanation."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Rewrite this architecture note in clear Standard Technical English so new hires can follow it on the first pass.",
+    "Explain how OAuth token refresh works in plain, precise technical language without vague buzzwords.",
+    "Clean up this incident postmortem so confirmed facts, assumptions, and next steps are clearly separated.",
+    "Turn these rough deployment notes into chronological steps that name what each script changes and why."
+  ],
+  "tags": [
+    "technical writing",
+    "editing",
+    "plain english",
+    "documentation",
+    "clarity"
+  ]
+}

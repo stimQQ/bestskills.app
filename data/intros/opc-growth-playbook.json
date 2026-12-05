@@ -1,0 +1,46 @@
+{
+  "tagline": "Builds a realistic growth funnel, experiment backlog, content calendar, and weekly review for solo AI founders in China.",
+  "overview": [
+    "OPC Growth Playbook helps solo founders and one-person businesses in China plan cold-start user acquisition on Xiaohongshu, Douyin, and WeChat Channels. Instead of offering generic marketing theory, it narrows the work down to five practical pieces: positioning confirmation, funnel metrics, prioritized experiments, content calendars with talking-head scripts, and weekly data reviews.",
+    "The workflow uses structured templates and strict data-honesty rules. It builds a six-stage funnel from exposure to repeat purchases using only numbers you provide, explicitly refuses to invent industry-average engagement or conversion rates, and scores experiment ideas with an ICE rubric while capping concurrent weekly tests at two or three.",
+    "You finish with a complete growth plan document, a two-to-four-week publishing calendar, spoken-script outlines, a compliance checklist for advertising and AI-generated content labels, and a weekly review sheet. If you already validated an idea or wrote a business plan, it reuses those winning points and updates progress with actual numbers. It does not automate posting, teach fake traffic tricks, fabricate benchmarks, or provide legal advice."
+  ],
+  "capabilities": [
+    "Aligns your one-line positioning, target buyer profile, three content pillars, and account persona.",
+    "Maps a six-stage funnel from exposure to referral with clear metric definitions and data sources.",
+    "Ranks growth tests by impact, confidence, and ease while avoiding conclusions from tiny samples.",
+    "Builds a two-to-four-week calendar across Xiaohongshu, Douyin, and WeChat Channels with clear calls to action.",
+    "Outlines spoken short-video scripts from hook and pain point through demo, real proof, and action.",
+    "Checks drafts against advertising disclosure, truthful claims, and AI-generated content labeling rules.",
+    "Generates a weekly review table that logs actual numbers without estimating missing cells."
+  ],
+  "useCases": [
+    "You are a solo developer launching an AI tool in China and need a structured first-month plan for Xiaohongshu and Douyin.",
+    "You already have a business plan or product validation notes and want your social content pillars and funnel metrics to match them.",
+    "You publish posts irregularly without tracking results and want a simple weekly test-and-review routine using your own numbers.",
+    "You need short-video script outlines for a product demo that follow disclosure rules for promotions and AI-generated media."
+  ],
+  "howItWorks": [
+    "You share your product summary, target audience, chosen Chinese platforms, weekly time budget, conversion path, and any existing account metrics.",
+    "The agent checks your positioning and flags any conflicts with earlier validation notes or business plans so you can choose one direction.",
+    "It maps your funnel metrics and creates a scored experiment pool using suggested ICE ratings when you are not scoring live.",
+    "It drafts a two-to-four-week content calendar and five-part talking-head script outlines tailored to each platform.",
+    "It runs a compliance checklist covering ad labels and AI disclosures, then sets up a weekly review template for real data."
+  ],
+  "requirements": [
+    "Creator accounts on Xiaohongshu, Douyin, or WeChat Channels if you plan to publish content and pull weekly platform analytics"
+  ],
+  "examplePrompts": [
+    "Build a cold-start growth plan for my AI note-taking app on Xiaohongshu and WeChat Channels.",
+    "Set up a growth funnel, ICE experiment list, and two-week content calendar for my solo consulting service.",
+    "Turn these positioning notes into a Douyin talking-head script outline and compliance checklist.",
+    "Review my first week of Xiaohongshu numbers and update next week's growth experiments without inventing targets."
+  ],
+  "tags": [
+    "growth",
+    "xiaohongshu",
+    "douyin",
+    "wechat-channels",
+    "solo-founder"
+  ]
+}

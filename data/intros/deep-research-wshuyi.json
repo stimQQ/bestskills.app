@@ -1,0 +1,43 @@
+{
+  "tagline": "Turns broad topics into fact-checked, source-ranked research reports using a structured eight-step workflow.",
+  "overview": [
+    "Built for analysts, product managers, writers, and researchers working in Chinese, this methodology transforms open-ended or vague questions into thorough, traceable research reports. Rather than dumping a quick summary, it organizes every investigation into saved intermediate Markdown files under your Downloads folder so every fact and conclusion can be audited later.",
+    "The workflow classifies your question type and time sensitivity first—applying strict recent-date filters for fast-moving fields like AI or frontend frameworks—then ranks evidence from official documentation and papers down to community forums. It extracts verifiable fact cards, builds comparison matrices, writes explicit reasoning chains that never overstate certainty, and mandates an independent second-agent audit before drafting.",
+    "You receive a one-sentence executive takeaway, three to five key findings, a structured Markdown report with verifiable source links, and a compressed .tar.gz archive of all intermediate notes and raw materials. It focuses purely on written analysis rather than visual diagrams, and relies on live web search for current topics."
+  ],
+  "capabilities": [
+    "Classifies research questions by goal and enforces time windows for fast-changing topics",
+    "Ranks sources into four trust tiers from official specifications to community threads",
+    "Builds reusable fact cards that separate confirmed official claims from speculation",
+    "Requires an independent second-agent check to verify numbers and logic before drafting",
+    "Flags unconfirmed theoretical risks separately from documented real-world outcomes",
+    "Packages the final report and all intermediate research files into a .tar.gz archive"
+  ],
+  "useCases": [
+    "You need an objective comparison of two fast-evolving AI frameworks or developer tools for a team decision.",
+    "You want to investigate a technical outage or policy change without mixing confirmed consequences with rumor.",
+    "You have a vague industry question and want a clean, citation-backed report you can hand directly to leadership."
+  ],
+  "howItWorks": [
+    "Classifies your topic's question type and time sensitivity, then breaks it into two to four bounded sub-questions saved in a project folder.",
+    "Searches prioritized official sources and community discussions, logging URLs, dates, and structured fact cards while pruning off-topic material.",
+    "Aligns comparison criteria, writes out step-by-step fact-to-conclusion derivations, and triggers an independent subagent review to double-check statistics and logic.",
+    "Runs a sanity check against a real example, drafts the final structured Chinese report with verified citations, and bundles the workspace into an outcome archive."
+  ],
+  "requirements": [
+    "Web search and web page fetching enabled in your AI agent for gathering live sources",
+    "Agent support for launching an independent subagent check during the verification step"
+  ],
+  "examplePrompts": [
+    "Run deep research comparing the latest coding agent tools and give me a source-backed report.",
+    "Research the real-world impact and confirmed scope of this recent cloud pricing change.",
+    "Help me systematically investigate emerging local LLM deployment options for small teams."
+  ],
+  "tags": [
+    "research",
+    "analysis",
+    "fact-checking",
+    "reports",
+    "methodology"
+  ]
+}

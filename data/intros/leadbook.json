@@ -1,0 +1,45 @@
+{
+  "tagline": "Researches, structures, writes, and builds standalone 30-to-50-page Chinese business short books and whitepapers without hard sales pitches.",
+  "overview": [
+    "Leadbook is an end-to-end production workflow for writing 30-to-50-page Chinese business short books, whitepapers, methodology guides, and operating playbooks. It keeps the main book completely independent—banning hard sales pitches, QR-code hooks, or course promotions inside the pages—so readers gain real value on its own while allowing separate promotional and onboarding materials outside the PDF.",
+    "To prevent long books from turning into hollow summaries, it splits work into six checkpointed phases: defining the book brief and expert voice anchor, building multi-layer evidence ledgers backed by verifiable URLs, generating a reader-focused outline, writing chapters incrementally, running three-tier quality gates (draft, review-ready, publish-ready), and exporting HTML, SVG diagrams, and page-audited PDFs.",
+    "Core project scaffolding, chapter syncing, Markdown export, and quality-gate checks rely strictly on the standard Python 3.10+ library without external accounts. Optional tools add Xiaohongshu or WeChat article research, SVG information diagrams, bitmap cover art, and PDF rendering with page-by-page visual audits, plus separate worksheets, distribution notes, and private-domain welcome packs."
+  ],
+  "capabilities": [
+    "Scaffolds a structured book repository with resumable phase checkpoints so long sessions never lose progress.",
+    "Tracks factual, demand, behavior, and transaction claims in verifiable ledgers linked to real URLs.",
+    "Separates reader-facing prose from internal research notes while enforcing a consistent book profile and expert voice.",
+    "Blocks hard sales calls to action inside the book while optionally generating separate distribution and onboarding packs.",
+    "Exports unified Markdown, HTML, SVG diagrams, and print-ready PDFs with page-by-page visual audit checklists.",
+    "Enforces three progressive quality gates before marking a book draft, review-ready, or publish-ready."
+  ],
+  "useCases": [
+    "You want to publish a credible 40-page Chinese industry whitepaper or methodology book that stands on its own value.",
+    "You are creating an executive playbook as a lead magnet and need research ledgers, diagrams, and a separate distribution guide.",
+    "You tried generating a long book in one prompt before and lost consistency, so you want chapter-by-chapter checkpoints and quality checks."
+  ],
+  "howItWorks": [
+    "A Python scaffolding script creates a dedicated book repository with templates and checkpoint tracking.",
+    "In Phases 1 and 2, the agent drafts the book brief, reader profile, voice anchor, and multi-layer URL-backed evidence ledgers.",
+    "In Phases 3 and 4, it builds the outline, syncs chapter folders, and writes one chapter at a time while updating state logs.",
+    "In Phase 5, it exports the combined Markdown and runs automated checks to verify evidence links, voice consistency, and zero hard sales pitches.",
+    "In Phase 6, it generates SVG diagrams, HTML, and PDF outputs, renders page images for visual inspection, and optionally writes off-book distribution notes."
+  ],
+  "requirements": [
+    "Python 3.10 or newer for the core scaffolding, syncing, export, checkpoint, and quality-gate scripts",
+    "Optional for PDF output and visual audits: WeasyPrint or Chrome/Chromium, Poppler (pdftoppm), and ImageMagick (montage)",
+    "Optional for extended research and visuals: local Xiaohongshu or WeChat search tools and image-generation capability for covers"
+  ],
+  "examplePrompts": [
+    "Scaffold a new 40-page Chinese whitepaper project on enterprise AI adoption and draft the book brief and evidence plan.",
+    "Resume our leadbook project from the last checkpoint and write Chapter 3 using its refs and cases files.",
+    "Run the review-ready quality gate, export HTML and PDF, and prepare the page-by-page visual audit checklist."
+  ],
+  "tags": [
+    "ebook",
+    "whitepaper",
+    "chinese",
+    "publishing",
+    "pdf"
+  ]
+}

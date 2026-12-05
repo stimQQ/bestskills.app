@@ -1,0 +1,44 @@
+{
+  "tagline": "Extracts reusable visual style locks and generates cohesive slide images and image-only PowerPoint decks using Image 2.5.",
+  "overview": [
+    "Visual Style PPT is designed for creators, presenters, and teams who want cohesive, magazine-style slide decks, Xiaohongshu infographics, or article illustrations built around a repeatable visual aesthetic. By default it produces Chinese-first slide titles, section labels, captions, and planning documents while keeping technical terms, model names, and product names in English.",
+    "Instead of building editable text-box slides or using HTML workarounds—which it strictly forbids—the skill treats every page as a full-bleed artwork generated exclusively by the Image 2.5 model. It extracts visual keywords from reference slides or images into reusable style files with a strict Style Lock covering color hexes, typography mood, card borders, and low text density, and includes a default terminal-tech magazine style.",
+    "For multi-page decks, it creates an outline and per-slide prompt list for your confirmation first, optionally builds a matching-aspect thumbnail contact sheet to lock cross-page visual rhythm, renders each slide individually as its own image, and packages approved pages into an image-only PowerPoint deck and zip archive saved to your downloads folder."
+  ],
+  "capabilities": [
+    "Extracts color palettes, typography hierarchy, grid geometry, and border systems from reference images into saved style files.",
+    "Maintains a reusable library of style files with strict style isolation so decks never mix unrelated aesthetics.",
+    "Converts documents, Markdown files, or outlines into Chinese-first slide plans and sparse per-page image prompts.",
+    "Generates a matching-aspect-ratio thumbnail board first to align layout rhythm before rendering full-size slide images.",
+    "Assembles approved single-slide Image 2.5 outputs into a full-bleed, image-only PowerPoint deck and zip package."
+  ],
+  "useCases": [
+    "You have a long Markdown article in Chinese and want an 8-slide visual presentation in a consistent tech-magazine aesthetic.",
+    "You found a presentation screenshot whose layout and colors you love and want to save its style for future decks.",
+    "You need cohesive 3:4 visual information cards for Xiaohongshu or blog illustrations without manually laying out every page.",
+    "You want to review and approve the slide outline and prompts before spending image generations on the full deck."
+  ],
+  "howItWorks": [
+    "You provide a document, outline, topic, or reference image and confirm slide count, aspect ratio, and whether you want images only or a PowerPoint file.",
+    "The agent selects a saved style or extracts a new style file with a shared Style Lock, then writes outline.md and prompts.md for your review.",
+    "Once approved, it optionally renders a thumbnail contact sheet first, then calls Image 2.5 one slide at a time to produce separate high-resolution images.",
+    "After you review and approve every slide image, it assembles the image-only deck.pptx and bundles everything into a downloadable zip package."
+  ],
+  "requirements": [
+    "Access to an Image 2.5 image-generation model in your agent environment (HTML or local rendering fallbacks are not permitted).",
+    "PowerPoint (.pptx) assembly capability in the environment when exporting an image-only presentation file."
+  ],
+  "examplePrompts": [
+    "Extract the visual style from this slide screenshot and save it as a reusable PPT style.",
+    "Turn this Markdown article into an 8-slide 16:9 image-only PPT using the terminal-tech magazine style.",
+    "Create the slide outline and Image 2.5 prompts for this report first so I can review them before generating.",
+    "List all currently saved PPT styles and use one to design four 3:4 Xiaohongshu info cards."
+  ],
+  "tags": [
+    "slides",
+    "pptx",
+    "visual-style",
+    "image-generation",
+    "chinese"
+  ]
+}

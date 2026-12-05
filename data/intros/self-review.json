@@ -1,0 +1,42 @@
+{
+  "tagline": "Evaluates draft academic papers from three reviewer perspectives using the NeurIPS rubric to deliver scores, critiques, and revision suggestions.",
+  "overview": [
+    "Self Review is a pre-submission peer-review skill for researchers and graduate students preparing academic manuscripts, especially in machine learning and computer science. Given either a PDF manuscript or a LaTeX (.tex) source file, it runs a structured mock review modeled on the NeurIPS review form before you submit to a conference or journal.",
+    "Instead of giving a single generic critique, the skill evaluates your paper independently through three distinct reviewer personas: a harsh-but-fair reviewer focused on solid experiments, a harsh-and-critical reviewer looking for major field impact, and an open-minded reviewer looking for novel ideas. Each persona refines its review over up to three self-reflection rounds before an aggregator combines scores using AgentLaboratory weights, checks for missing core sections, and synthesizes a consensus meta-review.",
+    "You receive an overall accept or reject assessment, averaged and weighted scores across every rubric dimension, consensus strengths and weaknesses, likely reviewer questions, and page-specific improvement suggestions. While modeled on the NeurIPS rubric, the multi-persona critique works well for many technical papers, though it cannot verify experimental correctness beyond what is written in your draft."
+  ],
+  "capabilities": [
+    "Extract full text or structured sections from PDF drafts using bundled Python scripts, or read .tex files directly",
+    "Run three independent reviews using harsh-but-fair, critical, and open-minded reviewer personas",
+    "Refine each reviewer's assessment across up to three reflection rounds for soundness and accuracy",
+    "Check for required paper sections (Abstract, Introduction, Methods, Experiments, Discussion) and penalize gaps",
+    "Compute averaged and AgentLaboratory-weighted scores across the NeurIPS review rubric",
+    "Output consensus strengths, weaknesses, author questions, and section-and-page revision advice"
+  ],
+  "useCases": [
+    "You finished a conference paper draft in LaTeX or PDF and want to catch missing baselines, unclear claims, or structural gaps before the submission deadline.",
+    "You want to see how both a strict experimentalist reviewer and a novelty-focused reviewer might score and question your manuscript.",
+    "You are preparing a revision or rebuttal and want a prioritized list of weaknesses pinned to specific sections and pages."
+  ],
+  "howItWorks": [
+    "If you provide a PDF, the agent runs the bundled Python extraction or section-parsing script; if you provide a .tex file, it reads the LaTeX source directly.",
+    "The agent verifies that all required academic sections are present, noting any missing sections that lower the score.",
+    "Three independent reviews are drafted using the NeurIPS review rubric and the skill's three reviewer personas, with up to three reflection passes each.",
+    "Finally, it aggregates the three scorecards, computes weighted averages, and writes a consensus meta-review with specific section-and-page edits."
+  ],
+  "requirements": [
+    "Python with pymupdf (plus optional pymupdf4llm or pypdf) if reviewing PDF files; no extra tools needed for .tex files"
+  ],
+  "examplePrompts": [
+    "Review my draft paper.pdf using the NeurIPS rubric and give me section-by-section suggestions.",
+    "Run a three-persona self-review on main.tex and tell me the top weaknesses reviewers would flag.",
+    "Check whether my manuscript is missing any expected sections and estimate an overall accept or reject score."
+  ],
+  "tags": [
+    "academic",
+    "peer-review",
+    "neurips",
+    "papers",
+    "latex"
+  ]
+}

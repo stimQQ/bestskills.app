@@ -1,0 +1,44 @@
+{
+  "tagline": "Designs scientific figures, stippled plots, technical plates, and redacted-document graphics in a crisp monochrome engraved-paper style.",
+  "overview": [
+    "Engraved Figures helps researchers, technical writers, and designers create scientific diagrams, quantitative charts, multi-figure plates, and editorial posters modeled on classic engraved-paper publishing. Instead of modern dashboard cards, drop shadows, or neon gradients, it uses black and neutral gray ink on white or warm paper, hairline rules, stippled point clouds, curved wireframes, and serif typography such as STIX Two Text.",
+    "The workflow inspects bundled reference plates and charts first to match their visual density and layout grammar, then adapts the output to your requested medium—producing editable SVG (a vector image format) for technical documentation, clean paper-style charts with smoothed trend lines and shaded windows, or raster artwork when an image-generation workflow is asked for. It distinguishes measured data encodings from illustrative schematics so speculative models never masquerade as empirical measurements.",
+    "When redacted-document aesthetics are requested, it places sharp opaque black rectangles over chosen words and labels while warning that genuine confidentiality requires stripping underlying hidden text and metadata before export. It honors your requested medium directly instead of turning an image request into a web app, keeps originals intact during revisions, and verifies output dimensions and label readability before finishing."
+  ],
+  "capabilities": [
+    "Produces editable SVG technical diagrams with real text labels, clear axis meanings, and accessible titles.",
+    "Draws paper-style quantitative charts using thin lines, moving averages, shaded intervals, and dashed event markers.",
+    "Renders monochrome wireframes, point clouds, neighborhood graphs, and multi-figure academic plates on clean white or warm paper.",
+    "Applies restrained serif typography, italic annotations, hairline rules, and leader lines outside dense geometry.",
+    "Supports editorial redacted-document styling with opaque black bars and explicit warnings when true data removal is needed.",
+    "Verifies rendered label contrast, line intersections, and raster dimensions across browser and PDF views."
+  ],
+  "useCases": [
+    "You want an engraved monochrome SVG diagram explaining a system architecture without rounded UI cards or bright gradients.",
+    "You need a multi-panel technical plate with stippled scatter fields and hairline borders for a print monograph or research poster.",
+    "You are designing a quantitative time-series chart with shaded windows and dashed event markers that looks like an academic print figure.",
+    "You want an understated redacted-document poster or schematic illustration built around authentic geometric forms."
+  ],
+  "howItWorks": [
+    "Reviews bundled showcase plates, multi-figure examples, and chart guidelines to match visual density and layout proportions.",
+    "Selects the right format—editable SVG for technical documentation, paper-style quantitative plots, raster art via image generation, or interactive scenes.",
+    "Composes monochrome wireframes, stippled drawings, and STIX Two Text or Times serif labels while keeping annotations clear of dense geometry.",
+    "Inspects the rendered output at final display or print size for clipping, overlapping labels, contrast, and redaction coverage."
+  ],
+  "requirements": [
+    "Optional: An image-generation tool or workflow if you ask for standalone raster posters or illustrative artwork rather than SVG diagrams."
+  ],
+  "examplePrompts": [
+    "Create an editable monochrome SVG technical plate showing how our queue scheduler routes jobs across three stages.",
+    "Plot this daily latency dataset as a paper-style engraved chart with a moving average, shaded outage window, and dashed release markers.",
+    "Design a five-figure monochrome research poster explaining neighborhood graph clustering in an engraved-paper layout.",
+    "Make a redacted-document style schematic graphic for an article header with opaque black bars over specific labels."
+  ],
+  "tags": [
+    "scientific figures",
+    "svg",
+    "monochrome",
+    "diagrams",
+    "editorial design"
+  ]
+}

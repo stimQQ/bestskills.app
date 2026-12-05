@@ -1,0 +1,44 @@
+{
+  "tagline": "Turns a prompt, repo, footage, or data file into finished videos, edited clips, and live web figures rendered locally.",
+  "overview": [
+    "Showtime is a local video production studio that runs inside your coding agent for creators, engineers, and product teams. From a single prompt, codebase, website, pull request, CSV, or raw camera clip, it directs and renders launch promos, repo explainers, animated data stories, tutorials, social shorts, X-ray machine breakdowns, and interactive web diagrams right on your computer.",
+    "Instead of guessing whether a render looks right, the skill tracks every project in a resumable SHOWTIME.md ledger, writes timed storyboards synced to voiceover durations, and generates early preview frames ('first look') to catch visual defects early. Once rendered, it runs automated quality assurance—measuring audio loudness (LUFS) and true peak—and triggers a critic inspection pass on actual video frames before declaring the video done.",
+    "It also handles hands-on footage cleanup such as cutting filler words and silences, reframing widescreen clips to vertical, burning in captions, and re-voicing into other languages. Everything renders locally on your computer with no user files uploaded to external servers, though a one-time setup step requires internet access to download tools and models."
+  ],
+  "capabilities": [
+    "Produces launch promos, codebase or paper explainers, PR changelogs, tutorials, and animated data stories from local inputs.",
+    "Cuts filler words and silences from talking-head footage, reframes clips to vertical, and adds timed captions or voiceover.",
+    "Generates synced internal machine or instrument X-ray clips and interactive living diagrams for web pages.",
+    "Inspects early preview frames and runs automated audio-loudness, true-peak, and frame-by-frame critic verification.",
+    "Tracks every assumption, asset, and render in SHOWTIME.md so interrupted projects resume cleanly without losing hand edits."
+  ],
+  "useCases": [
+    "You just shipped a new release and want a 30-second product promo and changelog video generated directly from your repository.",
+    "You recorded a rambling 10-minute interview and want silences and filler words trimmed, vertical framing applied, and captions burned in.",
+    "You have a CSV of quarterly metrics and need an animated data story with verified numbers and broadcast-safe audio levels."
+  ],
+  "howItWorks": [
+    "Initializes a job folder with SHOWTIME.md, checks local tool readiness, and inspects your repo, URL, data file, or raw footage.",
+    "Plans the narrative, tone, voice script, and scene timings, then builds a template or footage edit and inspects early preview frames.",
+    "Renders the full video locally on your machine—starting in quick mode by default or pausing for concept boards in studio mode.",
+    "Runs automated QA for audio loudness and frame health plus a visual critic pass, then delivers the final video, share text, and credits."
+  ],
+  "requirements": [
+    "macOS, Linux, or Windows with shell command access.",
+    "Python 3.8+ (or uv) and Node.js 20+ installed locally.",
+    "Internet access during the one-time showtime setup step to download local tools and models into ~/.showtime."
+  ],
+  "examplePrompts": [
+    "Make a 20-second launch promo video for this repository with upbeat pacing and crisp UI callouts.",
+    "Trim silences and filler words from interview.mp4, reframe it to 9:16 vertical, and add burned-in captions.",
+    "Turn metrics.csv into an animated 30-second data story with a calm background track and verified chart labels.",
+    "Create an interactive living diagram for my web page explaining how our request queue works."
+  ],
+  "tags": [
+    "video production",
+    "video editing",
+    "local render",
+    "motion graphics",
+    "captions"
+  ]
+}

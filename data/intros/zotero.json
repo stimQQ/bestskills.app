@@ -1,0 +1,46 @@
+{
+  "tagline": "Searches your local Zotero library, exports BibTeX citations, and extracts text from stored PDFs right from your desk.",
+  "overview": [
+    "Built for researchers, graduate students, and academic writers, this skill connects your AI assistant directly to Zotero Desktop running on your computer. It lets you inspect collections, look up papers by keyword, export BibTeX reference files, and read stored PDFs without manually switching windows or copying citation keys by hand.",
+    "Rather than relying on cloud logins or guessing citation details from memory, the skill talks to Zotero's built-in local HTTP server on port 23119 or runs a standard-library Python helper script. It checks that Zotero is open and ready, inspects item attachments to locate PDFs inside your local Zotero storage folder, and asks for your confirmation before importing new BibTeX or RIS entries.",
+    "You get verified titles, authors, years, Zotero item keys, ready-to-paste BibTeX files for LaTeX or Markdown drafts, and structured PDF summaries covering research questions, methods, results, and conclusions. If a connection blocker occurs—such as Zotero being closed or the local API disabled—it pinpoints the exact setting or port to fix."
+  ],
+  "capabilities": [
+    "Verify that Zotero Desktop is running and enable or test its local HTTP API",
+    "List library collections, tags, and top-level papers with item counts and keys",
+    "Search across your local Zotero library by keyword, author, or topic",
+    "Export items or entire collections directly into a BibTeX references file",
+    "Insert matching citation keys into LaTeX or Markdown writing drafts",
+    "Locate attachment files in local Zotero storage and extract PDF text with pdfplumber",
+    "Import BibTeX or RIS records into Zotero after asking for your confirmation"
+  ],
+  "useCases": [
+    "You are drafting a paper in LaTeX or Markdown and need a BibTeX file exported from one specific Zotero collection.",
+    "You want to search a folder of saved papers in Zotero and summarize their research questions, methods, and conclusions.",
+    "You need exact citation keys and publication metadata pulled directly from your library instead of typing them manually.",
+    "You have new BibTeX or RIS entries from a publisher and want them added to your local Zotero library."
+  ],
+  "howItWorks": [
+    "Checks whether Zotero Desktop is running and probes the local API on port 23119 using curl, PowerShell, or the bundled Python helper script.",
+    "Queries collections, tags, or search endpoints to retrieve matching item keys, titles, authors, years, and BibTeX keys.",
+    "When you ask to read a paper, looks up the item's child attachments to locate the PDF file inside your local Zotero storage directory and extracts text with Python's pdfplumber.",
+    "Exports formatted BibTeX output to a local file or prepares BibTeX and RIS imports after confirming any write action with you."
+  ],
+  "requirements": [
+    "Zotero Desktop installed and running locally with 'Allow other applications on this computer to communicate with Zotero' enabled in Preferences",
+    "Python 3 with the pdfplumber package if you want the agent to extract and read text from local PDF attachments"
+  ],
+  "examplePrompts": [
+    "Check if my local Zotero API is enabled and list all collections in my library.",
+    "Search my Zotero library for transformer papers and export them to references.bib.",
+    "Summarize the research question, method, and results from the PDFs in my Literature Review collection.",
+    "Find the citation keys for these three papers in Zotero and insert them into my Markdown draft."
+  ],
+  "tags": [
+    "zotero",
+    "citations",
+    "bibtex",
+    "academic-writing",
+    "pdf"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "tagline": "Turns your career history into ATS-friendly, single-column resumes scored out of 100 and formatted across six export types.",
+  "overview": [
+    "Job seekers across software engineering, finance, design, and academia can turn raw career history into clean, recruiter-ready resumes. Guided by the strict principle that automated parser compatibility comes first, human readability second, and decorative visual flair never, it converts your career details into crisp single-column layouts built with standard typography.",
+    "Rather than writing generic objective statements or duty lists, it follows a structured protocol that rewrites bullets around measurable outcomes, tailors summaries to target roles, and avoids parser traps like tables, skill bars, or photos. It evaluates every draft using a 100-point ATS—applicant tracking software—scoring rubric covering formatting, structure, content metrics, and job-description keyword coverage, aiming for 85 or higher.",
+    "You get tailored versions in Modern Minimalist, Traditional, Creative Hybrid, or Academic CV styles exported across PDF, DOCX, LaTeX, JSON Resume, HTML, and Markdown, strictly capped at one or two pages maximum. It stays focused on resumes and intentionally leaves out cover letters, portfolio websites, LinkedIn optimization, and interview prep."
+  ],
+  "capabilities": [
+    "Formats career narratives into single-column templates tailored for tech, finance, hybrid design, or academic roles",
+    "Scores resumes on a 100-point ATS rubric covering formatting, structure, quantified content, and keywords",
+    "Matches target job descriptions to surface missing keywords and trim irrelevant outdated skills",
+    "Rewrites passive job duties into outcome-focused bullets with concrete metrics and impact",
+    "Exports resumes into PDF, editable DOCX, LaTeX, JSON Resume, responsive HTML, and Markdown",
+    "Enforces strict one-to-two-page length limits and standard ATS-safe fonts and section headings"
+  ],
+  "useCases": [
+    "You have ten years of engineering experience in messy notes and need a tight two-page resume scoring over 85 for ATS parsers.",
+    "You are applying for a specific senior backend posting and want your summary and top 15 skills aligned with its keywords.",
+    "You need your academic CV maintained in Markdown and exported to both LaTeX and editable Word DOCX for recruiters."
+  ],
+  "howItWorks": [
+    "The agent gathers your structured career history, optional positioning notes, and any target job title or posting text.",
+    "It selects one of four role-appropriate templates, drafts an achievement-focused summary, and limits bullet points to measurable outcomes.",
+    "It simulates ATS parsing and calculates a 100-point score across formatting, structure, content, and keyword coverage.",
+    "After applying fixes for low keyword matches or page overflow, it formats your resume in your requested file formats."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Build a Modern Minimalist resume for senior backend engineer roles from my work history and check its ATS score.",
+    "Tailor my current resume to this Google product manager job description and highlight missing keywords.",
+    "Convert my academic publication and teaching list into a two-page Academic CV in LaTeX and PDF.",
+    "Export my updated resume as both an editable DOCX file and a JSON Resume for my portfolio."
+  ],
+  "tags": [
+    "resume",
+    "cv",
+    "ats",
+    "career",
+    "job-search"
+  ]
+}

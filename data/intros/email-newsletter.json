@@ -1,0 +1,42 @@
+{
+  "tagline": "Turns a topic brief into a paste-ready HTML email newsletter with inline styles, subject line options, and a plain-text fallback.",
+  "overview": [
+    "Built for founders, marketers, and creators who send regular updates to subscribers, this skill drafts and designs complete HTML email newsletters from a short brief. Instead of handing you modern web code that breaks inside Gmail or Outlook, it builds every layout with HTML tables and inline styles so your email renders reliably across desktop and mobile inboxes.",
+    "The workflow guides you through a structured intake covering topic, audience, primary call to action, brand colors, visual tone, and target email tool. Before writing code, it proposes a modular section outline for your approval, then drafts crisp copy using subject-line formulas and strict anti-cliche rules. It picks a dark or light editorial starter template—or generates custom HTML—and enforces spacing rhythms, contrast checks, and dual background attributes tailored for Loops, Mailchimp, Beehiiv, or Resend.",
+    "After running a multi-point rendering and copy check, it saves both the final HTML file and a matching plain-text fallback to a local newsletters folder, plus React Email code if you request it. You still need to swap in your actual logo, link URLs, and brand details, and send a test email through your provider before launching."
+  ],
+  "capabilities": [
+    "Gathers topic, audience, call to action, and brand styling through a structured two-step intake.",
+    "Proposes an editable section outline covering hero, story, stat pull quotes, product callouts, or quick links.",
+    "Writes scannable newsletter copy alongside three subject line options built with curiosity, benefit, and numbered formulas.",
+    "Outputs table-based HTML with inline styles and dual background attributes so layouts survive Outlook and Gmail.",
+    "Tunes unsubscribe tags and first-name merge variables for Loops, Mailchimp, Beehiiv, Resend, or generic tools.",
+    "Generates a clean plain-text fallback file and optional React Email component alongside a pre-send checklist."
+  ],
+  "useCases": [
+    "You run a software startup and need to turn product updates into a weekly dark-mode newsletter ready to paste into Loops or Resend.",
+    "You are launching a webinar or guide on Beehiiv and want three tested subject line angles plus a high-contrast call-to-action card.",
+    "You send a monthly company digest in Mailchimp and keep running into broken layouts because modern web CSS gets stripped by Outlook.",
+    "You have a topic and target link in mind but need help structuring an editorial issue with a pull-quote stat and plain-text backup."
+  ],
+  "howItWorks": [
+    "It collects three essentials first—your topic, target readers, and main call to action—followed by optional preferences for length, tone, colors, fonts, and email platform.",
+    "It proposes a numbered section plan from its modular library and waits for you to confirm or adjust the layout before writing.",
+    "It drafts the copy section by section and generates three subject line options, avoiding em dashes and overused marketing buzzwords.",
+    "It selects a dark or light editorial template (or builds custom HTML), applies your brand accent in at most three spots, and injects platform-specific merge and unsubscribe tags.",
+    "It checks the markup against email-client rules and saves the finished HTML and plain-text files locally with a quick pre-send checklist."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Draft an HTML email newsletter about our new Q3 pricing changes for SaaS founders using Beehiiv.",
+    "Write a brief, conversational newsletter for Mailchimp subscribers inviting them to our Thursday live workshop.",
+    "Create a dark editorial email newsletter summarizing our annual benchmark report, with a plain-text version.",
+    "Design a clean HTML email for my subscribers on Loops announcing our mobile app beta."
+  ],
+  "tags": [
+    "newsletter",
+    "email-html",
+    "marketing",
+    "copywriting"
+  ]
+}

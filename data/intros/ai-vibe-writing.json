@@ -1,0 +1,45 @@
+{
+  "tagline": "Revises academic manuscripts, audits systems-paper logic, and drafts reviewer response letters while preserving your own writing voice.",
+  "overview": [
+    "AI Vibe Writing is a modular academic writing and paper-review suite built for researchers and graduate students, especially those authoring computer systems papers. Its instructions are written in Chinese for bilingual scholars drafting English or Chinese manuscripts, covering grammar fixes, style matching, section drafting, sentence flow, literature notes, and formal rebuttal letters.",
+    "Rather than rewriting your prose into generic AI boilerplate or hedging every claim, it splits tasks across eighteen specialized prompts and workspace templates. It separates high-level paper positioning from strict experimental evidence, tracks claim-to-proof alignment using structured logic tables, and keeps your technical terms, LaTeX commands, and equations completely intact.",
+    "You can invoke a light pass for pure grammar and punctuation, audit whether your design sections match your evaluation results, or analyze strong published papers for transferable writing techniques. It is a prompt-and-template toolkit rather than an automated server, so compiling LaTeX or checking external submission rules remains up to you."
+  ],
+  "capabilities": [
+    "Extracts your personal writing tone from sample paragraphs and applies it across new or edited sections.",
+    "Fixes grammar, spelling, and punctuation minimally without rewriting sound sentence structure or technical meaning.",
+    "Repairs paragraph flow and topic transitions while preserving intentional subject shifts, passive voice, and LaTeX markup.",
+    "Tracks systems-paper claims, challenges, designs, and evidence in a structured logic table to expose unsupported gaps.",
+    "Balances bold contribution framing against defensive over-hedging and moves engineering limits to discussion sections.",
+    "Maps reviewer comments to point-by-point response letters and verifies what manuscript edits were actually completed.",
+    "Breaks down published PDFs to document evidence and extract reusable argumentation patterns across 14 evaluation dimensions."
+  ],
+  "useCases": [
+    "You are submitting a systems paper and want to audit whether your experiments actually prove every claim in your introduction.",
+    "You received harsh reviewer comments and need a structured response letter that tracks each requested edit.",
+    "Your draft reads choppily between sentences, and you want it smoothed out in your own voice without adding AI fluff.",
+    "You want to study how a top-conference paper frames its motivation and apply that structure to your own draft."
+  ],
+  "howItWorks": [
+    "You point the agent to your manuscript, reviewer comments, or reference PDF and state whether you need light edits or full review.",
+    "A router selects only the needed prompts and workspace templates, saving project-specific style notes in a local .ai_context folder.",
+    "The agent edits prose or audits claim-to-evidence alignment while keeping formulas, citations, and unverified numbers strictly factual.",
+    "It delivers the revised text along with a separate list of factual inconsistencies or unverified items for you to confirm."
+  ],
+  "requirements": [
+    "Optional Python 3 with the pypdf package installed if you use the bundled PDF text-extraction script for literature reading"
+  ],
+  "examplePrompts": [
+    "Fix only the grammar and punctuation in this LaTeX section without changing technical terms",
+    "Audit my systems paper draft to check if the evaluation section backs up every design claim",
+    "Help me draft a point-by-point response letter for these three conference reviewer reports",
+    "Learn my writing tone from these two sample paragraphs and polish the introduction to match"
+  ],
+  "tags": [
+    "academic writing",
+    "research papers",
+    "latex",
+    "peer review",
+    "chinese"
+  ]
+}

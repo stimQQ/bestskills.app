@@ -1,0 +1,36 @@
+{
+  "tagline": "Writes, edits, and audits economics papers using rules distilled from 50+ guides by Nobel laureates and leading economists.",
+  "overview": [
+    "Econ Write is an academic writing and editing assistant for economics PhD students, faculty, and researchers working on applied empirical, theoretical, structural, or mixed papers, as well as job market papers and three-essay dissertations. It translates practical writing advice from over fifty guides by economists such as John Cochrane, Deirdre McCloskey, Jesse Shapiro, Claudia Goldin, and Marc Bellemare into concrete drafting rules.",
+    "Instead of generating generic academic prose, it enforces economics-specific conventions: putting the main finding on page one in triangular newspaper style, limiting abstracts to 100-150 concrete words, weaving a 5-10 paper story into the introduction rather than writing a separate literature section, and pairing every theoretical proposition with plain-English intuition before proofs.",
+    "It also guides empirical identification explanations, table and figure formatting, null-result framing, AEA replication package standards, and referee responses. When auditing a paper, it scores each section out of 100 from three perspectives—methodologist, field expert, and writing critic—strips out common AI phrasing clichés, and directs you to dedicated sub-guides for LaTeX, presentations, and grant proposals."
+  ],
+  "capabilities": [
+    "Drafts and tightens abstracts, introductions, data, model, empirical results, and conclusion sections by subfield.",
+    "Adapts length, structure, and exhibit conventions for applied micro, macroeconomics, trade, finance, and theory papers.",
+    "Eliminates throat-clearing, passive voice, buried leads, and telltale AI clichés while enforcing concrete numerical results.",
+    "Applies empirical credibility standards covering identification narratives, clustering, multiple testing, and null results.",
+    "Audits full manuscripts from methodologist, field expert, and writing critic viewpoints with section scores and prioritized fixes.",
+    "Supports referee responses, job market paper formatting, LaTeX tables, grant proposals, and policy briefs via reference guides."
+  ],
+  "useCases": [
+    "You are preparing your economics job market paper and need the introduction and abstract to state the central finding clearly on page one.",
+    "Your draft reads like a chronological travelogue with a long separate literature list and needs restructuring into standard journal style.",
+    "You want a strict pre-submission audit checking your empirical identification narrative, table captions, and AEA replication readiness.",
+    "You need to rewrite a theoretical model section so readers grasp the economic intuition before reading formal proofs."
+  ],
+  "howItWorks": [
+    "Identifies your paper type (applied empirical, theory, structural, or mixed), subfield, and specific task such as drafting, rewriting, or auditing.",
+    "Applies section-specific formulas and style rules while marking missing numbers or author inputs with explicit placeholders.",
+    "Loads specialized reference guides when needed for identification strategies, LaTeX formatting, presentations, grants, or referee responses.",
+    "Runs a 25-point revision checklist—or a three-perspective scored audit—to catch buried leads, weak tables, and overclaiming."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Rewrite this introduction in triangular economics style so the main finding appears on the first page.",
+    "Audit my applied micro draft as a methodologist, field expert, and writing critic, and list the top three fixes.",
+    "Draft a 130-word concrete abstract for my difference-in-differences paper using these key estimates.",
+    "Turn this separate literature review into a 2-page story that fits at the end of my introduction."
+  ],
+  "tags": ["economics", "academic writing", "research paper", "editing", "latex"]
+}

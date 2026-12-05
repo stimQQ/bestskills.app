@@ -1,0 +1,34 @@
+{
+  "tagline": "Designs organic-first marketing and mobilization plans for underfunded startups, NGOs, and solo brands competing against big ad budgets.",
+  "overview": [
+    "Insurgent Campaign helps startups, nonprofits, civic groups, and solo brands build marketing, launch, and mobilization plans when competitors have far larger ad budgets. Grounded in empirical advertising benchmarks and a 2026 Hungarian campaign case study, it treats paid media strictly as an amplifier for proven organic messages rather than a standalone way to buy trust.",
+    "Rather than outputting generic ad playbooks, it runs seven strict stages: capturing your brief, generating five distinct campaign concepts without fabricating competitor names, scoring your spend asymmetry and six grassroots preconditions, and applying a three-signal Message-Market-Fit gate that halts the rollout if demand is not yet proven. It then layers a sector-specific channel stack with a 70/30 or 80/20 organic-to-paid split, maps what competitors saturate, and asks you to pick one of three campaign shapes before building a 30-day plan.",
+    "You end up with a weekly schedule trimmed to fit your actual available hours, a 24-to-48-hour organic traction rule before boosting posts, a concrete incremental lift test instead of vanity ROAS, and a tracking dashboard. Under severe or categorical budget gaps, it refuses broad cold paid ads outright and directs effort toward community, earned media, or search capture."
+  ],
+  "capabilities": [
+    "Generates five distinct campaign concepts across archetypes such as founder stories, counter-narratives, coalitions, and referrals.",
+    "Audits competitor spend asymmetry and scores six preconditions needed for organic momentum to beat ad saturation.",
+    "Enforces a Message-Market-Fit gate that routes unproven offers to customer discovery instead of wasting launch energy.",
+    "Builds a channel stack and 70/30 or 80/20 organic-to-paid split tailored to SaaS, consumer, NGO, education, or civic sectors.",
+    "Produces a 30-day action plan cut to your real weekly hours, plus lift-test experiments and anti-vanity metrics."
+  ],
+  "useCases": [
+    "You run a bootstrapped startup competing against an enterprise incumbent that dominates paid search and social ads.",
+    "You are planning an NGO fundraising or civic turnout drive with almost zero ad budget and falling social reach.",
+    "You are debating whether to boost social posts or spend on ads and want to verify demand and incremental lift first."
+  ],
+  "howItWorks": [
+    "Captures your goal, target audience, sector, and budget via a full brief, guided interview, or four quick questions plus flagged assumptions.",
+    "Presents five distinct campaign concepts, then audits your spend asymmetry, grassroots preconditions, and Message-Market-Fit signals.",
+    "Builds your channel stack, maps what competitors saturate, and offers three campaign shapes so you can choose one direction.",
+    "Generates a capacity-capped 30-day schedule, boost rules if paid applies, a lift-test template, and a track-versus-ignore metric list."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Build a launch campaign plan for my bootstrapped B2B SaaS competing against a well-funded incumbent.",
+    "We have under 1,000 euros a month and our organic reach is dropping; should we buy ads or focus elsewhere?",
+    "Interview me to design a grassroots fundraising and volunteer mobilization campaign for our nonprofit.",
+    "Audit whether our cohort course is ready for a campaign or needs validation first, then map our channels."
+  ],
+  "tags": ["marketing", "campaigns", "growth", "grassroots", "strategy"]
+}

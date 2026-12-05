@@ -1,0 +1,38 @@
+{
+  "tagline": "Plans, drafts, and audits Chinese web novels across ten story modules backed by a searchable trope corpus.",
+  "overview": [
+    "Webnovel Writing is a Chinese-language fiction toolkit built for online serial authors who want to turn a short story premise into viable outlines, gripping opening chapters, and consistent serial installments. Rather than focusing on literary prose alone, it addresses commercial web-fiction realities: whether a hook will hold readers past the opening 300 characters, how a story engine sustains 10 to 20 chapters, and how to end each chapter with forward pull.",
+    "Instead of giving broad writing advice, the agent routes each request through ten specialized modules arranged in three stages: pre-planning (concept, opening, volume outline), drafting (plot causality, character continuity, transitions, dialogue, chapter endings, and anti-AI voice), and a mandatory six-point consistency review before delivery. It also runs a bundled Python script to search a local corpus of Chinese web-novel profiles and excerpts so new scenes borrow proven structural beats.",
+    "You receive only the layer you need right now—such as a concept diagnosis, a 15-chapter outline, a revised opening, or a reviewed chapter draft—with structural problems fixed before surface wording. It is tailored specifically to Chinese web-fiction tropes, commercial pacing, and reader-retention conventions rather than literary fiction or English novels."
+  ],
+  "capabilities": [
+    "Evaluates a short premise for commercial hook, core conflict, story engine, and ideal serial length.",
+    "Structures openings to establish hooks within 300-500 characters and core selling points within 3,000 characters.",
+    "Maps golden-three-chapter arcs and 10-to-20-chapter volume outlines to prevent mid-story drift.",
+    "Queries a bundled Chinese web-novel corpus via Python script to inspect structural patterns for openings, dialogue, and cliffhangers.",
+    "Strips repetitive AI summaries, explanatory dialogue, and uniform character voices from chapter drafts.",
+    "Audits every finished chapter across six consistency checks—plot logic, goals, emotion, physical state, transitions, and endings."
+  ],
+  "useCases": [
+    "You have a two-sentence Chinese web-novel idea and want to test if its core conflict can sustain a long serial.",
+    "Your first three chapters feel slow to readers, and you need to pull the inciting hook into the opening 500 characters.",
+    "You are stuck mid-volume with drifting character motivations and want a 15-chapter outline that restores causal momentum.",
+    "You drafted a high-tension confrontation chapter and want to strip robotic phrasing and sharpen the chapter-ending hook."
+  ],
+  "howItWorks": [
+    "Extracts genre, selling points, conflict, and story engine from your premise and determines which stage—planning, drafting, or review—you need.",
+    "Searches the bundled local CSV corpus via Python for matching trope, opening, or dialogue examples and distills their shared structure.",
+    "Routes your task to the deepest applicable module, fixing plot causality and character continuity before polishing dialogue or style.",
+    "Applies anti-AI voice constraints during drafting and runs a six-part consistency check before delivering the chapter or outline."
+  ],
+  "requirements": [
+    "Python 3 to run the bundled corpus search script against the included CSV excerpt library"
+  ],
+  "examplePrompts": [
+    "Here is my Chinese web-novel premise—diagnose the hook and map out a 15-chapter Volume 1 outline.",
+    "Rewrite this slow opening chapter so the crisis lands in the first 500 Chinese characters.",
+    "Search the corpus for high-tension breakup dialogue structures and help me draft Chapter 12.",
+    "Run a six-point consistency check on this finished chapter and remove any robotic summary lines."
+  ],
+  "tags": ["webnovel", "chinese-fiction", "story-outlining", "creative-writing", "editing"]
+}

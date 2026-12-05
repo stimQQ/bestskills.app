@@ -1,0 +1,46 @@
+{
+  "tagline": "Creates platform-sized Chinese article covers and portrait-led video thumbnails with baked-in titles and local edit controls.",
+  "overview": [
+    "Built for Chinese-language writers and video creators, this workflow turns finished articles or spoken scripts into ready-to-use covers for WeChat Official Accounts, X, X Articles, Xiaohongshu, Douyin, WeChat Channels, and YouTube. Rather than generating blank backgrounds and overlaying text afterward, the image model renders both the artwork and Chinese lettering in a single pass.",
+    "It separates article covers and video covers into distinct creative tracks. Article covers pair one visual metaphor with three non-repeating copy layers across 31 MIT-licensed Punk styles. Video covers combine an approved photo of the creator with oversized two-line Chinese headlines designed to stay legible at 420-pixel feed thumbnail sizes.",
+    "Before generating, it checks an author profile for brand colors, banned hues, and photo consent rules, and never swaps in another person's face without permission. When a layout works except for one detail, targeted edit and OpenCV text-erasure scripts adjust local areas or swap the portrait without rerolling the whole composition. It stops at verified local image files and leaves platform publishing or body illustrations to separate tools."
+  ],
+  "capabilities": [
+    "Drafts three-layer Chinese cover copy for articles and high-contrast two-line hooks for video thumbnails.",
+    "Outputs exact pixel dimensions for WeChat, X, X Articles, Xiaohongshu, Douyin, WeChat Channels, and YouTube.",
+    "Applies 31 MIT-licensed visual styles while enforcing brand palette rules and banned-color exclusions.",
+    "Edits local elements or swaps creator portraits without regenerating the approved layout.",
+    "Erases unwanted text lines on smooth backgrounds using an automated OpenCV inpainting script.",
+    "Inspects generated covers against 420-pixel thumbnails to catch typos, extra AI text, or clipped edges."
+  ],
+  "useCases": [
+    "You finished a long Chinese essay and need matching covers formatted for WeChat Official Accounts, X, and X Articles.",
+    "You recorded a talking-head video and want a 3:4 Xiaohongshu cover and 9:16 Douyin thumbnail using your own photo.",
+    "You like the generated cover composition except for a stray subtitle or microphone clip and want to remove only that detail."
+  ],
+  "howItWorks": [
+    "Reads your finished article or video script alongside your author profile for brand colors, default style, and photo consent.",
+    "Writes primary and backup Chinese cover copy options and confirms whether you want to preview text before image generation.",
+    "Builds platform-specific visual prompts using the selected style blueprint, safe-zone rules, and exact Chinese wording.",
+    "Runs gen_cover.py to generate images via the OpenAI Images API or Codex CLI, verify aspect ratios, and export thumbnails.",
+    "Reviews every output visually for accurate Chinese characters and readable contrast, running local edits or text erasure if needed."
+  ],
+  "requirements": [
+    "Python 3 with Pillow and NumPy installed (plus OpenCV for optional local text erasure).",
+    "An OpenAI API key (OPENAI_API_KEY) for OpenAI Images API generation, or a logged-in Codex CLI with image_generation enabled.",
+    "An author profile copied from author-profile.template.md and explicit subject consent before sending portrait photos for video covers."
+  ],
+  "examplePrompts": [
+    "Make Chinese article covers for WeChat, X, and X Article from this finished blog draft.",
+    "Create a 3:4 Xiaohongshu video cover and a 9:16 vertical cover from my script using my approved reference photo.",
+    "Show me three Chinese cover headline options for this essay before generating any images.",
+    "Keep the current cover composition, but remove the small subtitle line at the bottom."
+  ],
+  "tags": [
+    "cover design",
+    "thumbnails",
+    "chinese",
+    "wechat",
+    "xiaohongshu"
+  ]
+}

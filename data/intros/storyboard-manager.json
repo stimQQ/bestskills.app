@@ -1,0 +1,44 @@
+{
+  "tagline": "Organizes fiction projects with character arcs, plot frameworks, scene drafting, and automated Python scripts for timeline and continuity checks.",
+  "overview": [
+    "Storyboard Manager is designed for novelists, screenwriters, and serialized fiction authors who keep their story notes, character sheets, and chapters in local markdown folders. It scans your project directory—adapting to common folder names like characters, chapters, and story-planning—to help you plan plots, deepen characters, draft new scenes, and keep long narratives coherent.",
+    "Rather than generating disconnected chapters, the agent reads existing character profiles, story outlines, and recent chapters before writing so voice, point of view, and character arcs stay aligned. It draws on reference guides for Three-Act Structure, the Hero's Journey, and Save the Cat beat sheets, and formats chapters with scene-and-sequel pacing and explicit timeline headers.",
+    "Beyond drafting, it includes two Python scripts that scan your markdown files automatically: a timeline tracker that sequences events and flags unmarked time jumps, and a consistency checker that catches age, physical description, and post-death appearance errors. Automated checks catch explicit factual contradictions well, though subtle thematic or emotional continuity still needs human review."
+  ],
+  "capabilities": [
+    "Detect existing character, chapter, and planning folders automatically or recommend a clean project layout.",
+    "Build detailed character profiles covering personality, formative wounds, want-versus-need arcs, and speech patterns.",
+    "Structure story outlines using Three-Act, Hero's Journey, Save the Cat, and genre-specific beat frameworks.",
+    "Draft chapters and multi-POV scenes aligned with prior chapters, character voices, and explicit timeline markers.",
+    "Run Python scripts to map chronological timelines and flag age, naming, and plot contradictions by severity."
+  ],
+  "useCases": [
+    "You are 15 chapters into a fantasy novel and want to verify that no character ages, eye colors, or travel timelines contradict earlier scenes.",
+    "You have rough premise notes and need a beat-by-beat Act 2 outline that ties your protagonist's internal arc to external plot twists.",
+    "You want to draft the next chapter from a secondary character's point of view while staying true to their established voice and knowledge."
+  ],
+  "howItWorks": [
+    "Scan the project root for character, chapter, planning, and summary files, loading only the context needed for your request.",
+    "Read existing character sheets, outlines, and at least one or two recent chapters before proposing changes or drafting prose.",
+    "Apply character-development or story-structure reference guides to create profiles, outlines, or scene-by-scene chapters with timeline headers.",
+    "Run timeline_tracker.py or consistency_checker.py on the project folder to generate markdown or JSON reports of missing markers and contradictions.",
+    "Review flagged issues against authoritative character profiles and update affected chapter files after you confirm."
+  ],
+  "requirements": [
+    "Python 3 to run the included timeline_tracker.py and consistency_checker.py scripts (uses standard library modules only)",
+    "A local folder of markdown story files (such as characters/, chapters/, and story-planning/)"
+  ],
+  "examplePrompts": [
+    "Scan my novel folder and check for any timeline gaps or character age contradictions.",
+    "Help me outline Act 2 of my mystery novel using a Three-Act structure with a midpoint reversal.",
+    "Develop a character profile and backstory for my antagonist that fits the existing cast.",
+    "Write Chapter 8 from Maya's point of view, matching her voice and picking up from Chapter 7."
+  ],
+  "tags": [
+    "writing",
+    "fiction",
+    "storytelling",
+    "continuity",
+    "outlining"
+  ]
+}

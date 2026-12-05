@@ -1,0 +1,45 @@
+{
+  "tagline": "Builds non-generic AI image prompt variants by combining curated entries from a 620-style visual library in Chinese.",
+  "overview": [
+    "Rare Style Explorer helps designers, illustrators, and AI image creators move past generic words like cyberpunk, cinematic, or minimalism. Given any subject—such as a product, character, poster, or scene—it generates multiple ready-to-use image prompt variants built from specific, lesser-known visual sub-styles. Its output prompts are written in Chinese by default, while keeping English tokens available as metadata.",
+    "Rather than inventing adjectives on the spot, the skill runs a bundled Python script against a curated 620-entry style library covering film genres, fashion subcultures, analog photography defects, regional crafts, retro software UI, and tactile materials. It pairs one strong base style with restrained surface, lighting, or format layers and adds anti-drift rules so subjects keep clean silhouettes and readable details.",
+    "You get analysis dimensions, selected style logic, structured prompt variants, variable slots you can swap, negative constraints tailored to products, characters, or posters, and a reusable template. It delivers text prompts for external image generators rather than rendering pictures itself, and it avoids Midjourney style-reference codes unless you explicitly request them."
+  ],
+  "capabilities": [
+    "Combines entries from a bundled 620-style library into cohesive, non-generic image prompt variants.",
+    "Tailors prompt structure and negative constraints for products, characters, posters, scenes, or material series.",
+    "Filters base styles across ten concrete families including film, fashion, photography, illustration, craft, and digital.",
+    "Uses a freshness setting to favor newer, lower-frequency, visually specific sub-styles over common clichés.",
+    "Supports reproducible random seeds, fixed base style IDs, and Markdown or JSON script output.",
+    "Looks up style failure modes and rescue tips when you want to curate combinations manually."
+  ],
+  "useCases": [
+    "You are designing packaging or blind-box toys and want six fresh visual directions beyond standard studio renders.",
+    "You need character portrait prompts with distinctive subculture fashion and lighting instead of generic anime phrasing.",
+    "You want to test the same app icon or poster concept across multiple tactile surfaces and print textures.",
+    "You want to look up why a specific retro photographic look breaks in generation and how to fix it."
+  ],
+  "howItWorks": [
+    "Identifies your subject and selects the right generation mode, such as product, character, poster, scene, or minimal.",
+    "Runs the bundled Python style-explorer script with your chosen count, freshness level, or style family filter.",
+    "Reviews the selected style IDs to remove combinations that clash with your brand, platform, or subject recognizability.",
+    "Assembles Chinese prompt variants with one base style, light supporting layers, and category-specific anti-drift constraints.",
+    "Presents the style logic, prompt variants, swappable slots, negative constraints, and a reusable template."
+  ],
+  "requirements": [
+    "Python 3 installed on your computer to run the bundled style exploration script."
+  ],
+  "examplePrompts": [
+    "Explore 8 rare visual prompt variants for a ceramic cat perfume bottle.",
+    "Generate 5 fashion-focused character prompts for a martial arts heroine without generic cyberpunk tropes.",
+    "Show me a material series of prompts for a retro cafe mascot using style ID S008.",
+    "Search the style library for giallo horror lighting and tell me its common failure modes."
+  ],
+  "tags": [
+    "image prompts",
+    "visual styles",
+    "aigc",
+    "creative direction",
+    "chinese"
+  ]
+}

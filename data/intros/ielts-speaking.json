@@ -1,0 +1,40 @@
+{
+  "tagline": "Turns 50 IELTS Speaking Part 2 topics into five reusable core stories with natural Band 7 phrasing and Part 3 follow-ups.",
+  "overview": [
+    "Ielts Speaking is a practical test-prep generator designed for Chinese-speaking IELTS candidates who want maximum topic coverage with minimal memorization. Instead of writing 50 separate scripts, it follows a pragmatic rule: five adaptable core stories can cover more than 80 percent of Part 2 cue cards when you learn how to pivot each story smoothly.",
+    "Explanations and coaching notes are delivered in Chinese, while all sample answers and expressions are written in natural, spoken English suitable for a Band 7 target. It operates in three modes: clustering a full topic bank into five themes with a coverage map, generating timed 200 to 250 word Part 2 answers paired with four to six predicted Part 3 follow-up questions, and upgrading your own draft answers without making them sound stiff or overly written.",
+    "Every response includes pacing cues, a reusable bank of conversational openers and transitions, and concrete study habits such as recording yourself and shadowing TED talks for fifteen minutes daily. By design, it focuses strictly on generating spoken-ready study material—reminding you to use external voice tools like Gemini Live or ChatGPT Voice for live speaking practice, while leaving essay grading and reading analysis out of scope."
+  ],
+  "capabilities": [
+    "Clusters large IELTS Part 2 topic lists into five core story themes with a coverage mapping table.",
+    "Generates 200 to 250 word spoken-style Part 2 answers paced for a two-minute speaking slot.",
+    "Predicts four to six Part 3 follow-up questions with structured stance, reason, and example frameworks.",
+    "Upgrades your existing spoken drafts with more natural idioms and connectors while explaining each edit in Chinese.",
+    "Provides reusable spoken phrase banks for openings, elaboration, contrast, and wrapping up."
+  ],
+  "useCases": [
+    "You have an upcoming IELTS exam with a 50-topic Part 2 bank and want to cover most cards using just five personal stories.",
+    "You are stuck at Band 6 and want to replace textbook-sounding sentences with natural spoken English for a specific cue card.",
+    "You already wrote a Part 2 answer and want targeted vocabulary upgrades plus likely Part 3 follow-up questions to practice."
+  ],
+  "howItWorks": [
+    "You share a topic list, a single Part 2 cue card, or your own draft speaking answer.",
+    "The agent selects Topic Grouping, Story Generation, or Expression Upgrade mode based on your request.",
+    "It builds five-group coverage tables or drafts 200 to 250 word conversational scripts with annotated phrase swaps and Part 3 response frameworks.",
+    "It finishes with concrete rehearsal steps, recommending live voice practice in tools such as Gemini Live or ChatGPT Voice."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Group these 40 IELTS Speaking Part 2 topics into five reusable core stories and show how each topic maps to them.",
+    "Prepare a Band 7 Part 2 answer and five Part 3 follow-up questions for Describe a skill you learned recently.",
+    "Upgrade my draft IELTS Part 2 answer so it sounds more natural when spoken aloud and explain what you changed.",
+    "Give me a reusable story about a trip that can adapt to city, happy experience, and friend-activity cue cards."
+  ],
+  "tags": [
+    "ielts",
+    "speaking",
+    "english prep",
+    "study",
+    "storytelling"
+  ]
+}

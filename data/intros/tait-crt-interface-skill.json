@@ -1,0 +1,46 @@
+{
+  "tagline": "Transforms photos or themes into 1980s bitmap caricatures framed inside retro CRT computer windows.",
+  "overview": [
+    "Illustrators, designers, and anyone looking for offbeat editorial artwork can turn a portrait, group photo, creature, object, or described theme into a single 1980s-style bitmap computer illustration. The finished piece places an angular, exaggerated editorial caricature behind early Macintosh or French Minitel-inspired desktop windows complete with CRT scanlines, subtle signal jitter, and curved monitor edges.",
+    "Before generating an image, it collects your color palette choice (eight named cards or a two-to-five-color palette pulled from your upload) and aspect ratio across two short questions. It keeps three to five recognizable subject traits while discarding photographic folds, shading, and textures, locking characters, interface windows, French bitmap labels, and cursors onto one shared pixel grid.",
+    "You receive one complete retro computer screen image with unequal zoom-in detail windows, optional non-skin checkerboard shading, outer-edge barrel curvature, and an upper-right title-bar signature. In local setups with Python and Pillow, an optional post-processing script locks the exact palette and CRT edge warp into the final PNG without altering or retrying the original composition."
+  ],
+  "capabilities": [
+    "Run a two-step intake to lock a named or image-derived palette and aspect ratio",
+    "Re-author uploaded subjects as angular 1980s bitmap caricatures using key anchors",
+    "Preserve multi-subject rosters, spatial order, and plausible hand poses without merging figures",
+    "Snap character shapes, windows, cursors, and French bitmap labels to one pixel grid",
+    "Add unequal feature-extraction windows, scanlines, and outer-edge CRT barrel curvature",
+    "Apply optional named Chinese style presets when explicitly requested"
+  ],
+  "useCases": [
+    "You want to turn a portrait or team photo into an angular 1980s retro-terminal caricature behind overlapping desktop windows.",
+    "You have a product or creature photo and want a limited-palette bitmap poster with CRT scanlines and curved screen edges.",
+    "You want to derive a custom two-to-five-color palette directly from an atmospheric reference image."
+  ],
+  "howItWorks": [
+    "Checks available image tools, asks for your color palette choice (or image-derived mood colors) first, and asks for your aspect ratio next.",
+    "Identifies every main subject in your reference, extracts three to five defining traits, and plans an angular caricature built from flat geometric blocks.",
+    "Composes three to six overlapping retro windows, one menu bar, unequal detail-zoom windows, and the fixed upper-right title signature on one shared pixel grid.",
+    "Generates a single native-resolution image incorporating dense scanlines, slight signal jitter, and outer-edge CRT curvature.",
+    "Optionally runs a local Python and Pillow script (when supported by your environment) to finalize the exact palette and edge warp before returning the image."
+  ],
+  "requirements": [
+    "An AI agent or tool environment with image-generation capability",
+    "An uploaded reference image when creating subject portraits or using image-derived palettes",
+    "Python 3 with Pillow if running in a local workspace profile that uses the CRT finalizer script"
+  ],
+  "examplePrompts": [
+    "Turn this portrait photo into a 1980s CRT computer-interface caricature.",
+    "Generate a retro bitmap interface illustration of my cat using the classic palette and a 3:4 ratio.",
+    "Re-author this two-person group photo as a retro Minitel-style screen illustration with colors sampled from the photo.",
+    "Create a 16:9 CRT interface illustration of a vintage coffee machine with an angular terminal caricature style."
+  ],
+  "tags": [
+    "retro",
+    "pixel-art",
+    "caricature",
+    "crt",
+    "illustration"
+  ]
+}

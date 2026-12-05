@@ -1,0 +1,45 @@
+{
+  "tagline": "Inspects, edits, OCRs, merges, redacts, and verifies PDF documents while preserving source files and layout integrity.",
+  "overview": [
+    "Designed for office workers, legal and compliance teams, and anyone handling sensitive or complex PDF files. Instead of blindly running a converter that breaks layouts or leaks hidden data, it follows a preserve-first workflow that hashes originals, checks what local tools are installed, and writes all changes to new output files.",
+    "It covers inspecting document metadata, extracting text and tables, running OCR on scanned pages, merging, splitting, rotating, filling forms, compressing, encrypting, and performing true object-level redaction rather than drawing black boxes over text. For untrusted PDFs, it requires a strict sandbox profile with scripts, launch actions, and external links disabled.",
+    "Every finished job includes a structured audit trail comparing source and output SHA-256 hashes, page counts, and rendered page inspections to catch missing glyphs or shifted tables. Note that actual PDF editing, OCR, and rendering rely on local tools such as qpdf, Poppler, PyMuPDF, or OCRmyPDF already on your machine."
+  ],
+  "capabilities": [
+    "Inspects PDF structure and metadata safely using a dependency-free Python byte scanner before parsing.",
+    "Extracts text, tables, images, bookmarks, and form fields while tracking physical page numbers and OCR confidence.",
+    "Merges, splits, reorders, rotates, compresses, and secures PDFs into new files without altering sources.",
+    "Applies true object-level redactions and rewrites the file cleanly to strip hidden text and revision history.",
+    "Enforces sandbox rules on untrusted PDFs by disabling embedded JavaScript, launch actions, and external fetches.",
+    "Verifies finished files with independent readers, SHA-256 hashes, and rendered page visual checks."
+  ],
+  "useCases": [
+    "You have a 38-page scanned contract and need searchable OCR text with page citations while keeping the original image layer.",
+    "You need to combine five separate PDFs in agenda order, add bookmarks, and confirm no pages were rotated or clipped.",
+    "You must permanently redact customer account numbers from a PDF before sharing it publicly, with verification that no hidden text remains.",
+    "You received an untrusted PDF from outside your organization and want to inspect its structure safely before opening it."
+  ],
+  "howItWorks": [
+    "The agent hashes your source PDF, checks its structure with the bundled Python inspector, and works only on a copy.",
+    "It inventories available local PDF tools such as qpdf, PyMuPDF, pdfplumber, Poppler, or OCRmyPDF without installing software unasked.",
+    "It captures a visual and structural baseline of page counts, fonts, forms, and encryption status.",
+    "It applies the requested edit, OCR, merge, or full-rewrite redaction to a temporary file.",
+    "It verifies the output with an independent parser, inspects rendered pages, and delivers the new file with hashes and an operation log."
+  ],
+  "requirements": [
+    "Python 3 to run the included raw-byte PDF inspection script",
+    "Local PDF tools matching your task, such as qpdf, Poppler, PyMuPDF, pdfplumber, OCRmyPDF, Tesseract, or ReportLab"
+  ],
+  "examplePrompts": [
+    "Extract text with page citations from this scanned 30-page PDF contract using OCR without overwriting the original.",
+    "Merge these five PDF files in order, add bookmarks for each section, and verify the page count and hashes.",
+    "Permanently redact all customer account numbers from this PDF and confirm they cannot be searched or recovered."
+  ],
+  "tags": [
+    "pdf",
+    "ocr",
+    "redaction",
+    "documents",
+    "office"
+  ]
+}

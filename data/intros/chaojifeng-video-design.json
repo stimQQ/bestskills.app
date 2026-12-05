@@ -1,0 +1,46 @@
+{
+  "tagline": "Directs product promos, knowledge explainers, and music videos from concept and storyboard down to rendered clips and edit files.",
+  "overview": [
+    "Chaojifeng Video Design is a Chinese-language video directing and production methodology built for creators making product promos, software source-code walkthroughs, rap knowledge explainers, foreign-interview commentaries, and 3D music videos. It defaults to 9:16 vertical framing for short-video feeds while also supporting 16:9 widescreen, 1:1 square, or other custom aspect ratios you request.",
+    "Instead of jumping straight to random visual effects, it breaks production into audience takeaway, story beats, shot timing, subtitle rhythm, and synchronized audio events. It ships with cataloged style packs, scene recipes, product-fact ledgers, and verification scripts that check plan integrity, audio sync, and real video playback before anything is marked complete.",
+    "You can ask for a storyboard plan only, a targeted edit to one shot, or a full end-to-end video with voiceover and music. Because the repository provides the directing system, templates, and audit scripts rather than a built-in renderer, your environment must supply the underlying code, TTS, or video-rendering tools needed for actual export."
+  ],
+  "capabilities": [
+    "Directs product promos, source-code explainers, rap knowledge videos, interview breakdowns, and music-driven 3D scenes.",
+    "Queries a library of style packs and scene recipes to match visual grammar to the video topic.",
+    "Audits product claims against real source code, screenshots, or recordings before writing promo scripts.",
+    "Coordinates bilingual Chinese-English subtitles, dynamic typography, and event-mapped sound effects on a unified timeline.",
+    "Guides optional setup of local audio tools such as Qwen3-TTS, Whisper, ACE-Step, and HTDemucs when needed.",
+    "Runs Python validation and delivery probe scripts to verify plans, audio sync, and exported video files."
+  ],
+  "useCases": [
+    "You built a software tool and want a 30-second vertical promo video grounded in real app screenshots and code.",
+    "You have a song track and want a 3D music video whose camera moves and lyrics hit every musical beat.",
+    "You want to turn a foreign-language podcast clip into a Chinese commentary video with quote cards and voiceover.",
+    "You only want a fact-checked storyboard and shot plan for a technical concept before filming or coding."
+  ],
+  "howItWorks": [
+    "You specify your video goal, aspect ratio, source material, and whether you want a full render or just a plan.",
+    "The agent selects a matching recipe and style pack, verifies product or topic facts, and designs the storyboard and timeline.",
+    "When narration, alignment, or music cues are needed, it uses available local or host audio and rendering tools.",
+    "Python validation scripts probe the exported video, subtitle placement, and audio events before delivering the final files."
+  ],
+  "requirements": [
+    "Python 3 installed locally to run the catalog lookup, plan validation, and delivery check scripts",
+    "Host video rendering, screen-capture, or animation tools (such as Remotion, ffmpeg, or 3D engines) to produce actual video files",
+    "Optional audio tools such as Qwen3-TTS, Whisper, ACE-Step 1.5, or HTDemucs if generating voiceover, aligning lyrics, or separating stems"
+  ],
+  "examplePrompts": [
+    "Direct and produce a 30-second vertical promo video for my app using screenshots in this folder",
+    "Build a Chinese ink-wash 3D music video synced to this audio track in one continuous run",
+    "Write a rap-style knowledge explainer storyboard and full production plan about AI history",
+    "Turn this foreign interview clip into a Chinese commentary video with quote cards and narration"
+  ],
+  "tags": [
+    "video production",
+    "storyboarding",
+    "chinese",
+    "product promo",
+    "music video"
+  ]
+}

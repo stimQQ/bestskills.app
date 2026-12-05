@@ -1,0 +1,44 @@
+{
+  "tagline": "Reads your local VCF genetic file, cross-checks published SNP studies, and turns raw variants into a clear trait and risk report.",
+  "overview": [
+    "Genome Analyzer is designed for people who have raw genetic variant data in a VCF file and want to explore inherited traits, caffeine or alcohol metabolism, medication responses, athletic predispositions, nutrition, or disease risk factors. Written in Russian, it guides an AI agent to analyze your local file directly on your machine.",
+    "Instead of guessing from memory, the skill follows a structured evidence workflow. It locates your VCF file in the current directory, runs targeted web searches across SNPedia, the GWAS Catalog, and published scientific papers to gather relevant rsID markers and risk or protective allele effects, and searches your local file for those exact variants.",
+    "It then decodes each genotype—homozygous reference, heterozygous, or homozygous alternative—and compiles a visual Russian report with summary tables, key strengths, areas to watch, practical lifestyle recommendations, and reference links. It clearly states that genetic findings represent probabilities rather than certainties, and that environment and habits matter alongside genes rather than replacing medical advice."
+  ],
+  "capabilities": [
+    "Finds local *.vcf genetic files in your working folder and asks which to use if several exist.",
+    "Researches relevant SNP rsIDs and risk or protective alleles via SNPedia, GWAS Catalog, and scientific articles.",
+    "Searches your VCF file directly for matched rsID markers without uploading the whole genome.",
+    "Decodes 0/0, 0/1, and 1/1 genotypes into plain-language trait and metabolism interpretations.",
+    "Produces a structured Russian report with comparison tables, key takeaways, actionable habits, and source links."
+  ],
+  "useCases": [
+    "You exported a VCF file from a DNA sequencing service and want to check how your genes affect caffeine or alcohol metabolism.",
+    "You are curious about genetic factors linked to endurance versus strength training before adjusting your workout routine.",
+    "You want to look up known pharmacogenetic markers related to how your body processes common medications.",
+    "You want an organized, plain-language summary of nutrition-related variants such as lactose or vitamin absorption traits."
+  ],
+  "howItWorks": [
+    "You place your *.vcf file in the current folder and ask a question about a trait, nutrient, medication, or health topic.",
+    "The agent locates the VCF file and launches a web-research step to gather relevant rsIDs and allele effects from genetic databases.",
+    "It searches your VCF file for those rsIDs and translates 0/0, 0/1, and 1/1 genotype codes into reference and alternative alleles.",
+    "It compares your genotypes against published findings and writes a structured Russian report with recommendations and a medical disclaimer."
+  ],
+  "requirements": [
+    "A local genetic data file in VCF (*.vcf) format stored in the working directory.",
+    "Web search access in the agent to look up SNP references on SNPedia, GWAS Catalog, and scientific literature."
+  ],
+  "examplePrompts": [
+    "Check my VCF file to see how my genes affect caffeine and alcohol metabolism",
+    "Analyze my genetic file for variants related to endurance sports and recovery",
+    "Look up lactose intolerance and vitamin D markers in my local genome file",
+    "What pharmacogenetic variants in my VCF file could affect common medication sensitivity?"
+  ],
+  "tags": [
+    "genetics",
+    "vcf",
+    "health",
+    "bioinformatics",
+    "russian"
+  ]
+}

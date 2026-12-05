@@ -1,0 +1,42 @@
+{
+  "tagline": "Turns deep-dive Chinese articles into character-driven editorial illustrations and diagrams using 31 original IP mascots.",
+  "overview": [
+    "Xiaohu IP Studio is an open-source illustration workflow and character library built for Chinese authors writing long-form essays, tutorials, and product teardowns, especially for mobile reading on WeChat Official Accounts. Instead of generating generic decorative art, it designs clear explanatory visuals anchored to a single recurring character throughout each published piece.",
+    "The skill audits every section of an article to decide where a visual genuinely helps readers grasp a tough concept, extracts exact factual components from the text, and assigns each shot to an emotional hook, explanatory diagram, four-panel comic, or single-page overview poster. You pick from 31 original characters and 11 drawing styles via an interactive browser gallery before generating images, and a Python script defaults to GPT-image-2 for accurate Chinese labels while keeping all outputs as local image files."
+  ],
+  "capabilities": [
+    "Audits every article section to create a structured shot list with visual track, ratio, and factual anchors.",
+    "Offers 31 built-in characters split between 15 workplace-mood figures and 16 minimalist pun-based doodles.",
+    "Lets you choose characters and 11 drawing styles interactively via a local visual gallery before generating images.",
+    "Creates explanatory diagrams, emotional metaphor scenes, four-panel comics, and single-page overview posters.",
+    "Generates consistent character images via OpenAI-compatible image APIs and runs an anti-PPT self-check on every batch."
+  ],
+  "useCases": [
+    "You wrote a technical Chinese WeChat article and need clear explanatory diagrams starring one consistent mascot.",
+    "You want to turn complex product workflows into mobile-friendly 3:4 and 4:3 illustrations with crisp Chinese labels.",
+    "You want to pick an expressive doodle character that fits an article about burnout, office life, or AI anxiety."
+  ],
+  "howItWorks": [
+    "Reads your article section by section to list which abstract concepts need illustrations and drafts a detailed shot list.",
+    "Opens the local character gallery page and asks you to confirm the shot list, pick a character, and choose a drawing style.",
+    "Generates one benchmark image first to lock visual consistency, then renders each shot using character reference images.",
+    "Checks all outputs for text accuracy, layout clarity, and character proportions before saving the final PNGs locally."
+  ],
+  "requirements": [
+    "Python 3 to run the setup, self-check, and image generation scripts",
+    "An OpenAI-compatible image generation API key (configured for GPT-image-2 by default, or Gemini as an alternative)"
+  ],
+  "examplePrompts": [
+    "Read this Chinese deep-dive article, plan a shot list, and let me pick a mascot to illustrate the key concepts.",
+    "Generate a consistent set of explanatory diagrams and a lead emotional image for my WeChat post.",
+    "Show me candidate characters for an article about developer burnout and create a four-panel comic strip.",
+    "Build a single-page overview poster summarizing the five-step workflow in this tutorial."
+  ],
+  "tags": [
+    "illustration",
+    "chinese",
+    "wechat",
+    "diagrams",
+    "characters"
+  ]
+}

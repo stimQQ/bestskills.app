@@ -1,0 +1,38 @@
+{
+  "tagline": "Adapts explanations of papers, articles, and codebases to your background, checks comprehension with quizzes, and schedules spaced-repetition reviews.",
+  "overview": [
+    "Explain This is a personal learning companion built for anyone trying to genuinely understand research papers, PDFs, essays, code diffs, or entire repositories rather than skimming a quick summary. On your first session, it runs a ten-minute onboarding interview to build a persistent learner profile stored on your computer, recording what you already know, which domains you understand deeply, and how you prefer to learn.",
+    "Every explanation follows a structured five-part spine: why the work exists, the single core idea, how it works using analogies drawn from your familiar fields while skipping basics you already know, what new capability you gain, and a comprehension quiz. You can dial the depth from a five-minute orientation up to a deep walkthrough detailed enough to re-derive or rebuild the work.",
+    "Quiz questions are written directly from the source material rather than the explanation itself to prevent false confidence, and the agent grades your free-text answers strictly against the source. Missed or completed concepts enter a local spaced-repetition card deck powered by a bundled SM-2 scheduling script, with output saved as Markdown or optional interactive HTML."
+  ],
+  "capabilities": [
+    "Interviews you once to build a persistent learner profile that shapes analogies, depth, and skipped prerequisites.",
+    "Handles research papers, PDFs, articles, essays, code diffs, and software repositories with type-specific reading workflows.",
+    "Adjusts explanation depth across three levels: five-minute orientation, colleague-ready working knowledge, or deep re-derivation.",
+    "Generates comprehension quizzes directly from the source artifact and grades your free-text answers strictly as hit, partial, or miss.",
+    "Schedules follow-up review sessions using a bundled SM-2 spaced-repetition TypeScript script and local card history.",
+    "Outputs clean Markdown by default or adds interactive quiz blocks for HTML and Obsidian workflows."
+  ],
+  "useCases": [
+    "You want to understand a dense machine learning paper using analogies from software engineering rather than pure math.",
+    "You joined a new codebase and want a guided walkthrough of a complex pull request followed by questions to test your grasp.",
+    "You read technical articles often but forget key mechanisms a week later and want spaced-repetition flashcards built automatically.",
+    "You have ten minutes before a meeting and want a quick orientation pass on an unfamiliar technical document."
+  ],
+  "howItWorks": [
+    "Checks for your local learner profile file and, on first run, interviews you to create and save it.",
+    "Reads your target paper, article, or code diff using the matching adapter and sets the explanation depth you requested.",
+    "Builds a five-part explanation tailored to your existing knowledge, linking new mechanisms to domains you know well.",
+    "Quizzes you from the source artifact, grades your answers against a rubric, and logs review cards with the SM-2 scheduling script."
+  ],
+  "requirements": [
+    "Optional: Node.js 22 or newer, or Bun, to run the SM-2 spaced-repetition review scheduling script"
+  ],
+  "examplePrompts": [
+    "Explain this research paper to me and quiz me afterward so I know I actually got it.",
+    "Walk me through this code diff at working depth so I can explain it to a teammate.",
+    "Just orient me on this repository in five minutes before I start reading the source.",
+    "Review my due cards from earlier explanations."
+  ],
+  "tags": ["learning", "spaced-repetition", "quizzes", "code-reading", "papers"]
+}

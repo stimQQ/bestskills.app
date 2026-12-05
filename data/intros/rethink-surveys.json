@@ -1,0 +1,45 @@
+{
+  "tagline": "Designs, critiques, and turns research surveys into runnable web apps using behavioral question methods instead of checkbox guesswork.",
+  "overview": [
+    "Rethink Surveys helps startup founders, product builders, event organizers, and user researchers write questionnaires that uncover real past behavior instead of polite guesses. Grounded in established survey-design methods from Caroline Jarrett, Don Dillman, and Roger Tourangeau, it works primarily in English and includes bilingual English-Chinese question patterns for diverse respondents.",
+    "Instead of generating generic rating scales and demographic checklists, it enforces seven design rules and a four-part hybrid structure covering open discovery, structured diagnosis, intent prioritization, and segmentation. It replaces vague Likert scales with concrete behavioral anchors, cuts leading or double-barreled questions, and matches the survey format to respondent attention—from quick tap forms to optional voice notes or AI interviews.",
+    "It also includes an intent-scoring rubric to rank interview candidates and cluster open-ended pain points, plus code scaffolding to ship finalized questions as a TanStack Start, Next.js, or static HTML app backed by Supabase or JSON. It works standalone from reference guides or with its bundled MCP server for deterministic linting and templates, though it does not run statistical analytics."
+  ],
+  "capabilities": [
+    "Guides interactive survey creation from a one-sentence research goal to questions, modality choice, and database schema.",
+    "Critiques existing surveys to catch leading phrasing, double-barreled items, missing behavioral anchors, and dishonest time estimates.",
+    "Provides starter templates tailored for event organizers, startup customer discovery, and gig-economy worker research.",
+    "Supplies bilingual English and Chinese question patterns organized into discovery, diagnostic, intent, and segmentation stages.",
+    "Scores and clusters open-ended survey responses to rank high-value follow-up interview candidates.",
+    "Generates runnable survey app scaffolds in TanStack Start, Next.js, or static HTML with Supabase or JSON storage."
+  ],
+  "useCases": [
+    "You are a startup founder running customer discovery and want Mom-Test-style questions that avoid pitching your idea.",
+    "You drafted an event feedback form and want a strict critique with concrete rewrites before sending it out.",
+    "You collected dozens of open-ended responses and want to cluster recurring pain points and rank who to interview first.",
+    "You finalized your question list and want ready-to-deploy web app code with voice-input support."
+  ],
+  "howItWorks": [
+    "You choose whether to design a new survey, critique a draft, score collected responses, or generate an app.",
+    "When the bundled rethink-survey-mcp-server is active, deterministic tools run template loading, linting, and scoring rubrics.",
+    "If the server is disconnected, the agent follows the same seven principles, templates, and scoring guides manually.",
+    "For app handoff, it generates frontend and storage starter code in your chosen web framework."
+  ],
+  "requirements": [
+    "Optional bundled rethink-survey-mcp-server connection for deterministic linting, session wizard, and scoring tools (falls back to built-in guides if absent)",
+    "Node.js and a Supabase account if you choose to deploy the generated TanStack Start or Next.js survey app scaffold"
+  ],
+  "examplePrompts": [
+    "Help me design a 60-second customer discovery survey for my startup",
+    "Critique this draft questionnaire and rewrite any leading or double-barreled questions",
+    "Score and cluster these open-ended user responses to pick our top five interview candidates",
+    "Turn this finalized question set into a Next.js survey app with JSON storage"
+  ],
+  "tags": [
+    "surveys",
+    "user research",
+    "customer discovery",
+    "questionnaires",
+    "web apps"
+  ]
+}

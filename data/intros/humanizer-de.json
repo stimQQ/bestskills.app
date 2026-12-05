@@ -1,0 +1,46 @@
+{
+  "tagline": "Audits and edits German text across 72 AI writing patterns while preserving your facts, citations, numbers, and natural voice.",
+  "overview": [
+    "Written in German for authors, editors, academics, and B2B communicators working with German drafts, this skill removes robotic AI phrasing without flattening your message or fabricating details. It acts strictly as an editorial audit and targeted revision pass for existing German prose rather than a text generator or detector-evasion tool.",
+    "Rather than blindly rewriting every sentence, it follows a strict five-pass sequence across three register modes: casual (Locker), factual (Sachlich), and formal (Formal). It checks a catalog of 72 German AI tells—such as filler connectors, nominalized abstractions, false anglicisms, repetitive sentence lengths, and suspect citations—while applying false-positive carve-outs and locking facts, numbers, quotes, and narrator perspective so nothing is invented. If a text shows no real pattern clusters, it leaves it untouched.",
+    "You can choose a findings-only audit, targeted before-and-after rewrites, or direct file edits, supported by optional local Python scripts that measure rhythm, register, typography, and pattern counts. When needed, optional follow-up passes adjust sentence-length variation, address remaining clusters, or verify external sources, and every run ends with a concise summary of findings, edited passages, and citation checks."
+  ],
+  "capabilities": [
+    "Audit German drafts against 72 documented AI-style, structure, vocabulary, and evidence patterns",
+    "Adapt editing intensity across casual blog, factual B2B, and formal academic or legal registers",
+    "Protect original numbers, named sources, direct quotes, code, and speaker perspective during edits",
+    "Flag vague, mismatched, or invented-looking citations instead of smoothing them over",
+    "Vary sentence openings and sentence lengths only where clusters sound mechanical",
+    "Run local Python preflight scripts for typography, rhythm burstiness, register, and pattern checks",
+    "Deliver either a findings-only audit, targeted before-and-after pairs, or direct file edits"
+  ],
+  "useCases": [
+    "You drafted a German blog post or newsletter with AI help and want stiff phrases and repetitive sentence rhythms cleaned up without losing your voice.",
+    "You are editing a B2B website or technical report in German and need factual clarity preserved while removing inflated filler words.",
+    "You want an objective audit of an academic or legal German manuscript that flags questionable citations without rewriting technical terminology.",
+    "You want to run automated local rhythm and pattern diagnostics across your Markdown drafts before publishing."
+  ],
+  "howItWorks": [
+    "Selects your target register (Locker, Sachlich, or Formal) and working mode (audit only, targeted rewrite, or direct file edit), optionally running local Python diagnostic scripts on the file.",
+    "Executes five ordered passes: checking technical artifacts and citations first, then vocabulary clusters, structural tropes, sentence rhythm, and a final self-audit against your facts and voice.",
+    "Applies false-positive carve-outs to avoid breaking code, HTML, quotes, or legitimate technical prose, leaving clean text untouched if no clusters remain.",
+    "Outputs a concise summary listing mode, detected patterns, edited before-and-after pairs, citation statuses, and any remaining minor tells."
+  ],
+  "requirements": [
+    "Existing German text (pasted in chat or saved as a local file) to audit or revise",
+    "Python 3 to run the included local audit, rhythm, register, and typography checking scripts (optional if relying solely on the agent's editorial review)"
+  ],
+  "examplePrompts": [
+    "Audit this German article draft in Sachlich mode and list the AI patterns without rewriting the whole text.",
+    "Humanize this German newsletter in Locker mode while keeping all product numbers and quotes unchanged.",
+    "Edit draft-de.md directly to fix repetitive sentence openings and mechanical connectors, and flag any weak citations.",
+    "Run a formal German style check on this research abstract without adding casual filler."
+  ],
+  "tags": [
+    "german",
+    "editing",
+    "writing",
+    "style-audit",
+    "humanizer"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "tagline": "Searches and downloads stock photos, stock clips, and trimmed YouTube videos from plain English or Chinese requests.",
+  "overview": [
+    "Media Downloader helps video editors, content creators, bloggers, and presenters quickly gather visual assets without browsing multiple stock websites or running separate command-line downloaders. It accepts plain requests in both English and Chinese and saves downloaded images, video clips, or audio tracks directly to a local folder on your computer.",
+    "Under the hood, it routes requests through a Python CLI helper (media_cli.py) connected to Pexels, Pixabay, Unsplash, and YouTube. For stock photos and short B-roll clips, it searches free commercial-use libraries; for general video requests or URLs, it prioritizes YouTube via yt-dlp because no API key is needed and content variety is wider.",
+    "You can also ask for exact time ranges (such as 1:30 to 2:00 of a video), audio-only extracts, or trims on local video files, which it processes with FFmpeg. To keep setup simple, it does not ask for stock photo API keys up front—it guides you through adding a free Pexels key only the first time you download images."
+  ],
+  "capabilities": [
+    "Searches and downloads high-resolution, free commercial-use images from Pexels, Pixabay, and Unsplash.",
+    "Finds and downloads stock video B-roll clips filtered by keyword, count, and maximum duration.",
+    "Downloads YouTube videos or audio-only tracks directly from a URL without requiring an API key.",
+    "Trims YouTube downloads or local video files automatically to specific start and end timestamps using FFmpeg.",
+    "Understands both English and Chinese prompts and saves assets to a default folder or any custom path."
+  ],
+  "useCases": [
+    "You are putting together a slide deck or blog post and want five starry-sky or coffee-shop photos saved to your Desktop.",
+    "You need a 15-second ocean wave background clip for a video edit without hunting through stock sites.",
+    "You want to grab just the segment between 1:30 and 2:00 from a YouTube tutorial for reference.",
+    "You have a local video clip on disk and want it trimmed down to a specific 20-second window."
+  ],
+  "howItWorks": [
+    "You describe the photos, stock clips, or YouTube URL and time range you want in English or Chinese.",
+    "For your first stock image download, the agent checks for a Pexels API key and walks you through registering and saving one if missing.",
+    "It runs its Python CLI tool to search stock libraries or invoke yt-dlp for YouTube streams, applying FFmpeg when trimming is requested.",
+    "It saves the finished image, video, or audio files to the skill's downloads folder or the custom directory you specified."
+  ],
+  "requirements": [
+    "Python 3 to run the bundled media_cli.py command-line helper.",
+    "yt-dlp (pip install yt-dlp) for YouTube downloads, plus browser cookie configuration if YouTube triggers bot verification.",
+    "FFmpeg (such as brew install ffmpeg on macOS) for trimming YouTube segments or local video files.",
+    "A free Pexels API key (and optionally Pixabay or Unsplash keys) for searching and downloading stock images; YouTube downloads need no API key."
+  ],
+  "examplePrompts": [
+    "Download 5 high-resolution coffee shop photos to my Desktop.",
+    "Find me a 15-second ocean wave video clip I can use as background B-roll.",
+    "Download minute 1:30 to 2:00 of this YouTube video and save it in my project folder.",
+    "Check my media-downloader status and help me configure a Pexels API key."
+  ],
+  "tags": [
+    "media",
+    "youtube",
+    "stock-photos",
+    "video-clips",
+    "ffmpeg"
+  ]
+}

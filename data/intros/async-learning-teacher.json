@@ -1,0 +1,42 @@
+{
+  "tagline": "Turns saved links, papers, videos, and reading lists into chapter-style study guides or interactive comprehension-checked tutoring.",
+  "overview": [
+    "Async Learning Teacher helps learners, students, and busy professionals save interesting links, papers, blog posts, tweet threads, videos, and documentation now and study them later without hitting a wall of dense prose. It turns raw reading captures or collections of five to ten links into structured, approachable teaching notes tailored to what you already know.",
+    "Instead of giving a quick bullet summary, the skill selects between two teaching modes based on your request. Quick Teaching produces a complete chapter-style Markdown study guide with prerequisites, step-by-step explanations from first principles, worked examples, key takeaways, and follow-up questions; Interactive Tutor teaches one step at a time and refuses to move on until you explain the concept back or answer validation questions.",
+    "The skill keeps original links and citations intact so you can revisit sources later, clearly separates source facts from inferred explanations, and lists paywalled, inaccessible, or uncertain claims under Validation Gaps rather than guessing. It avoids reproducing long copyrighted passages, flags sensitive medical or legal topics for verification, and adapts to your local notes app or Markdown folder."
+  ],
+  "capabilities": [
+    "Convert single links, papers, videos, or pasted excerpts into chapter-style Markdown teaching notes",
+    "Synthesize collections of five to ten or more reference links into a step-by-step curriculum",
+    "Switch between one-shot Quick Teaching guides and checkpointed Interactive Tutor sessions",
+    "Test understanding at each step and reteach with new examples before advancing",
+    "Adapt explanations to your stated baseline knowledge while defining technical jargon early",
+    "Preserve source links and flag inaccessible, paywalled, or unverified claims in Validation Gaps"
+  ],
+  "useCases": [
+    "You bookmarked a dense research paper during the workday and want chapter-style notes waiting for evening study.",
+    "You gathered eight articles on a new engineering topic and want a tutor to walk you through them step by step and quiz you along the way.",
+    "An article sits behind a paywall or broken link, so you paste key excerpts and want honest notes that clearly mark what could not be verified.",
+    "You want to save study guides directly into your local Markdown notes folder or knowledge base with links intact."
+  ],
+  "howItWorks": [
+    "The agent parses your URLs or pasted text, topic, current baseline knowledge, desired save location, and whether you want a full guide or interactive tutoring.",
+    "It fetches readable source content where available, falling back to titles, abstracts, or pasted excerpts and noting anything it cannot access.",
+    "For single sources, it writes a complete chapter-by-chapter guide with prerequisites, subtle points, concrete examples, takeaways, and follow-up questions.",
+    "For multi-link or quiz-based study, it outputs a checkpointed tutoring plan, presents Step 1 with validation questions, and waits for your explanation before advancing or reteaching."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Turn this research paper link into chapter-style teaching notes for someone who knows basic Python but not transformers.",
+    "Teach me distributed consensus from these seven saved articles step by step, and quiz me before moving to each new concept.",
+    "I pasted excerpts from a paywalled essay here; create study notes and clearly mark any gaps where the full text is missing.",
+    "Here is my explanation of Step 1 from our last session—check my understanding and either reteach it or move to Step 2."
+  ],
+  "tags": [
+    "learning",
+    "tutoring",
+    "study-notes",
+    "reading-list",
+    "education"
+  ]
+}

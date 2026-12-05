@@ -1,0 +1,41 @@
+{
+  "tagline": "Builds editable personal homepages, portfolios, resumes, and fixed 16:9 HTML slide decks with built-in live editing and export.",
+  "overview": [
+    "Personal Homepage Skill is built for creators, job seekers, researchers, and professionals who need either a responsive personal website—such as a portfolio, resume, or project showcase—or a fixed 16:9 HTML slide presentation. It strictly separates web page mode from presentation mode so websites reflow naturally on mobile while slide decks keep fixed page navigation and presenter notes.",
+    "Instead of defaulting to generic dark developer templates or inventing fake testimonials, it picks from curated style presets and starter layouts—standalone single HTML files or React and Tailwind projects—tailored to your content, portraits, and CJK-capable typography. Standalone HTML deliverables bundle a lightweight editing runtime so you can tweak text directly in the browser, save locally, and export a clean updated HTML file.",
+    "After building, it verifies layout hierarchy, desktop and mobile rendering, horizontal overflow, link targets, image loading, and interactive editing before handing over the finished files along with usage notes and any material limitations. Publishing the finished website or presentation to a live web host remains a separate step you handle yourself when ready."
+  ],
+  "capabilities": [
+    "Builds responsive personal homepages, portfolios, resumes, and project showcases as standalone HTML or React/Tailwind sites",
+    "Creates fixed 16:9 HTML slide decks with page-by-page playback, speaker notes, and a separate presenter window",
+    "Bundles in-browser text editing, local saving, and HTML export inside standalone deliverables",
+    "Preserves your real facts, links, screenshots, portraits, and uncropped QR codes without inventing metrics",
+    "Supports readable Chinese, Japanese, Korean, and Latin typography across curated design presets",
+    "Checks desktop and mobile rendering, overflow, asset loading, and interactive editing before delivery"
+  ],
+  "useCases": [
+    "You want a clean personal portfolio website with real project screenshots and a contact section that you can edit later in your browser.",
+    "You are preparing a talk or portfolio review and want a portable 16:9 HTML presentation with speaker notes and a presenter window.",
+    "You already have a single-file HTML homepage and want to update your bio and projects without breaking its layout or export controls."
+  ],
+  "howItWorks": [
+    "Identifies whether you want a responsive homepage or a 16:9 presentation, then loads only the matching workflow and design rules.",
+    "Selects a layout and visual preset based on your audience, content, and supplied portraits or screenshots, keeping missing facts honestly marked.",
+    "Builds the standalone HTML file (with the bundled edit-and-export runtime) or React/Tailwind project with CJK-friendly typography.",
+    "Inspects desktop and mobile views, link integrity, and editing/export behavior before delivering the ready-to-use files."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Build a standalone HTML personal portfolio website for my product design projects with built-in text editing and export.",
+    "Create a fixed 16:9 HTML presentation summarizing my research career with speaker notes and a presenter window.",
+    "Update this existing resume.html page to add my two newest projects while keeping its editing toolbar working.",
+    "Turn my CV and three project screenshots into a bilingual Chinese and English personal homepage."
+  ],
+  "tags": [
+    "portfolio",
+    "homepage",
+    "html",
+    "presentations",
+    "resume"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "tagline": "Transcribes audio, video, and online links into formatted text or subtitles with optional speaker labels.",
+  "overview": [
+    "Transcribe Anything converts audio recordings, video files, and online media links into clean Markdown transcripts, subtitles, timestamped JSON, or plain text using your choice of local or cloud speech-to-text engines. Whether you are processing a short voice memo or an eight-hour conference recording, it adapts the pipeline to your available hardware, privacy preferences, and budget.",
+    "Before transcribing, it always preprocesses media with ffmpeg to extract mono 16kHz audio, filter low rumble and high hiss, normalize volume, and detect or trim long silences so local models do not get stuck repeating phrases on multi-hour files. For cloud APIs with 25-megabyte upload caps, it compresses speech to Opus and splits files into chunks while preserving accurate timestamps.",
+    "When you need speaker labels, it routes between native cloud diarizers like Deepgram and AssemblyAI, Hugging Face pyannote or WhisperX, and local NVIDIA NeMo on GPU, followed by an automated check to catch single-speaker collapse. It also supports custom vocabulary hints to keep technical terms, product names, and personal names spelled accurately."
+  ],
+  "capabilities": [
+    "Extracts, filters, and loudness-normalizes audio from local media files or downloaded online videos via ffmpeg and yt-dlp.",
+    "Prevents hallucination loops and API size errors on long recordings using silence trimming and timestamped chunking.",
+    "Supports local engines like MLX Whisper, faster-whisper, and whisper.cpp plus OpenAI, Groq, Deepgram, AssemblyAI, and Gemini.",
+    "Adds speaker labels and verifies speaker alternation to catch failed multi-speaker detection before delivery.",
+    "Applies custom vocabulary prompts so technical jargon, acronyms, and proper names are transcribed accurately.",
+    "Outputs Markdown transcripts with periodic timestamps alongside SRT, VTT, JSON, plain text, or TSV formats."
+  ],
+  "useCases": [
+    "You have a three-hour podcast MP4 and want a clean Markdown transcript with periodic timestamps and no repeated phrases.",
+    "You recorded a four-person panel discussion and need speaker-labeled dialogue without manually sorting voices.",
+    "You want SRT subtitle files for a product demo full of specialized acronyms and brand names.",
+    "You have an online video URL and want the audio downloaded and converted into plain text locally on a Mac."
+  ],
+  "howItWorks": [
+    "Checks which transcription tools and cloud API keys are installed, then downloads online media with yt-dlp if given a URL.",
+    "Preprocesses audio with ffmpeg into normalized mono 16kHz WAV, trimming intro music or silences and chunking if needed for cloud limits.",
+    "Selects and runs the best matching local or cloud engine based on file length, hardware, and whether speaker labels are needed.",
+    "Validates speaker separation when diarizing, aligns timestamps across chunks, and formats the output as Markdown, subtitles, or JSON."
+  ],
+  "requirements": [
+    "ffmpeg installed on your system for audio extraction, filtering, and chunking",
+    "At least one speech-to-text backend: a local engine (such as openai-whisper, mlx-whisper, faster-whisper, or whisper.cpp) or a cloud API key (OpenAI, Groq, Deepgram, AssemblyAI, or Gemini)",
+    "Optional: yt-dlp if transcribing directly from video or audio URLs",
+    "Optional for speaker diarization: A Deepgram or AssemblyAI API key, a Hugging Face token with pyannote model access (GPU recommended), or NVIDIA NeMo on a CUDA GPU"
+  ],
+  "examplePrompts": [
+    "Transcribe this two-hour interview MP4 into a Markdown document with timestamps every few minutes and speaker labels.",
+    "Convert this voice memo into an SRT subtitle file and make sure names like Kubernetes and Terraform are spelled right.",
+    "Download the audio from this video link and transcribe it locally using the fastest option for Apple Silicon.",
+    "Process this noisy Zoom recording with silence removal so the transcript stays clean."
+  ],
+  "tags": [
+    "transcription",
+    "whisper",
+    "audio",
+    "subtitles",
+    "diarization"
+  ]
+}

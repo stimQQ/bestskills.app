@@ -1,0 +1,51 @@
+{
+  "tagline": "Turn hard drives and Apple Photos libraries of raw video clips and photos into a searchable plain-text archive.",
+  "overview": [
+    "Video editors, filmmakers, and photographers often accumulate thousands of unorganized clips and photos across multiple external drives or Apple Photos libraries. Framedex builds a portable, searchable knowledge base directly alongside your media without altering or moving original files. Every video clip and still photo gets a plain-text description file containing location names, spoken transcripts, quality ratings, and scene details.",
+    "Instead of relying on a single cloud catalog, the skill runs a multi-stage local and AI pipeline on each file. It reads camera metadata and GPS coordinates, converts coordinates into place names, extracts key frames and audio, transcribes and translates speech with speaker labels, detects faces into a shared local database, and asks a vision model to rate sharpness, lighting, exposure, and stability while writing a prose scene description.",
+    "You finish with human-readable description files next to your originals (or in a separate mirror folder for Apple Photos), folder summaries, a drive-level index, and optional Lightroom rating exports or live agent query tools. Face detection saves numeric embeddings for now, as the name-labeling tool is not yet built, and downloading cloud-only Apple Photos items requires turning off storage optimization in macOS settings."
+  ],
+  "capabilities": [
+    "Extracts GPS coordinates, camera settings, and reverse-geocoded place names for clips and still photos across multiple drives.",
+    "Transcribes multi-language audio with speaker labels and automatically translates non-English speech into English.",
+    "Rates clips and photos as keep, review, or cull based on focus, exposure, stability, and motion blur.",
+    "Groups photo bursts and RAW-plus-JPEG pairs so each burst shares a single vision analysis pass.",
+    "Detects faces into a shared cross-drive SQLite database for future person searches without re-indexing footage.",
+    "Indexes Apple Photos libraries directly into a safe mirror folder filtered by album, date, person, or keyword.",
+    "Generates folder summaries, master drive indexes, Lightroom XMP rating files, and an MCP query server."
+  ],
+  "useCases": [
+    "You have several external hard drives of unlabelled camera and drone footage and need to find golden-hour landscape shots quickly.",
+    "You want to separate sharp, usable clips from blurry or shaky takes before starting a video edit.",
+    "You have interview or travel clips in Spanish or other languages and need searchable transcripts with English translations.",
+    "You keep years of family videos in Apple Photos and want plain-text descriptions and ratings without modifying the library bundle."
+  ],
+  "howItWorks": [
+    "You point the tool at a folder, an external drive, or your local Apple Photos library.",
+    "Local utilities read camera metadata and GPS tags, convert coordinates to place names, and sample sharp video frames.",
+    "Audio is extracted and processed with WhisperX to produce speaker-labeled transcripts and English translations.",
+    "Face detection records face coordinates and embeddings into a central database stored in your home folder.",
+    "Your chosen vision model—Claude via subscription or API, or a local LM Studio model—writes ratings, keywords, and scene descriptions.",
+    "Companion commands let you filter results, generate folder and drive summaries, or export ratings to Lightroom."
+  ],
+  "requirements": [
+    "Python 3.10 or newer with uv or pip package manager",
+    "ffmpeg, ffprobe, and exiftool installed on your system",
+    "A Claude subscription, an Anthropic API key, or LM Studio running a local vision model",
+    "A free Hugging Face token with accepted terms for pyannote speaker diarization",
+    "macOS if indexing directly from an Apple Photos library"
+  ],
+  "examplePrompts": [
+    "Index this external drive of drone and camera clips and build a searchable video knowledge base.",
+    "Test the video indexer on the first five clips in my travel folder using a local model.",
+    "Find all keep-rated clips filmed during golden hour in California with no people in the shot.",
+    "Index the videos in my Apple Photos library from my Yosemite 2024 album."
+  ],
+  "tags": [
+    "video",
+    "archive",
+    "transcription",
+    "photos",
+    "indexing"
+  ]
+}

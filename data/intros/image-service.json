@@ -1,0 +1,48 @@
+{
+  "tagline": "Generates, edits, and analyzes Chinese-labeled graphics across eight visual scenarios, from infographics and covers to comics and long images.",
+  "overview": [
+    "Image Service is a Python-based image generation, editing, and analysis toolkit designed for Chinese-language content creators, marketers, and editors. It handles single images as well as multi-image projects—including infographics, article covers, vertical long images, slide decks, knowledge comics, article illustrations, Xiaohongshu card sets, and marketing materials—while also supporting image-to-image edits and visual text recognition.",
+    "Instead of sending unguided prompts to an image model, the skill routes every request into one of eight specialized scenario scripts offering thousands of preset layout, style, and color combinations. Multi-image formats require you to confirm a slide-by-slide plan first and generate sequentially using each previous image as a style reference; prompts and in-image labels default to Chinese with dedicated text-rendering rules.",
+    "After generating images, the toolkit automatically runs optical character recognition (OCR) through its vision model to verify that Chinese text rendered cleanly, and repairs distorted characters via image-to-image passes if needed. Because it relies on external OpenAI-compatible image and vision APIs configured in a settings file, image quality and cost depend on your connected model provider."
+  ],
+  "capabilities": [
+    "Routes requests into eight visual workflows: infographics, covers, long images, slide decks, comics, article illustrations, Xiaohongshu cards, and marketing assets.",
+    "Offers preset combinations across scenarios, including 20 infographic layouts, 16 slide presets, 5 comic art styles, and 9 Xiaohongshu styles.",
+    "Maintains visual consistency across comics, Xiaohongshu carousels, and long images by generating frames sequentially from the previous image.",
+    "Stitches sequential vertical screens into vertical WeChat-style long images with configurable overlap blending.",
+    "Checks Chinese text inside generated images using vision OCR and iteratively fixes garbled labels via image-to-image editing.",
+    "Analyzes existing photos, charts, products, or scenes with six image-to-text inspection modes."
+  ],
+  "useCases": [
+    "You wrote a Chinese blog post or WeChat article and want a matching 16:9 cover image plus illustrations for each section.",
+    "You need a vertical 3:4 series of Xiaohongshu knowledge cards or a multi-panel educational comic that keeps the same style across every page.",
+    "You want to turn structured notes into a clear pyramid, flowchart, or comparison infographic with legible Chinese labels.",
+    "You have multiple generated vertical panels and want to stitch them into one continuous long image with smooth transitions."
+  ],
+  "howItWorks": [
+    "Identifies the visual scenario—such as infographic, cover, comic, Xiaohongshu set, or single edit—and loads that scenario's rules and aspect ratio.",
+    "For multi-image projects, presents a numbered content and layout plan for your approval before generating any visuals.",
+    "Calls the scenario or core Python script using Chinese prompts and preset style parameters, generating frames sequentially when consistency across pages is needed.",
+    "Runs OCR on images containing Chinese text via the vision API and repairs any unreadable characters with an image-to-image pass.",
+    "Stitches long images if requested and shows you the finished PNG files so you can ask for individual frame regenerations."
+  ],
+  "requirements": [
+    "Python 3 with the httpx, Pillow, and numpy packages installed",
+    "An OpenAI-compatible image generation API key (configured for models like dall-e-3 in config/settings.json)",
+    "An OpenAI-compatible vision API key (configured for models like gpt-4o in config/settings.json) for image analysis and OCR verification",
+    "Chinese prompts and Chinese image labels are required by the skill's rules"
+  ],
+  "examplePrompts": [
+    "Create a 16:9 Chinese infographic comparing three database architectures using a clean editorial style.",
+    "Plan and generate a 5-card vertical Xiaohongshu series summarizing these productivity notes.",
+    "Turn this article into a set of matching Chinese section illustrations and a cover banner.",
+    "Check the Chinese text on this generated poster with OCR and fix any garbled characters."
+  ],
+  "tags": [
+    "image generation",
+    "infographics",
+    "xiaohongshu",
+    "chinese",
+    "ocr"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "tagline": "Builds interactive, citation-backed isometric biology and pharmacology web figures with live readouts and verified geometric audits.",
+  "overview": [
+    "Science educators, medical illustrators, and technical writers can create interactive isometric browser explanations of neurons, receptors, cellular pathways, molecular structures, and drug mechanisms. Rather than drawing loose boxes-and-arrows diagrams, it emphasizes literal biological anatomy paired with clearly labeled mechanical metaphors only when an analogy helps clarify how the process works.",
+    "Every displayed voltage, concentration, half-life, or rate must come from cited primary or authoritative sources, and figures explicitly separate established facts from leading models or animal studies. Behind the scenes, it uses a zero-dependency Node.js isometric drawing kit with organic shapes, depth sorting, optional WebGL shaders or 3D turning views, and automated geometry audits.",
+    "You receive a standalone HTML page, standalone dark or light SVG, React components, or a portable scientific document complete with keyboard controls, pause buttons, hover explanations, and reduced-motion fallbacks. Because it focuses strictly on educational clarity and sourced science, it refuses to invent unsupported anatomy or offer medical dosing advice."
+  ],
+  "capabilities": [
+    "Creates interactive isometric SVG biology explainers driven by a single mathematical truth model",
+    "Attaches primary citations, species scope, uncertainty notes, and educational disclaimers to every figure",
+    "Ships eight reference biology builds including neurons, dopamine synapses, GLP-1 signaling, and CRISPR-Cas9",
+    "Adds optional WebGL shaders or beta turning 3D parts for rotating molecules and fluid effects",
+    "Runs automated depth-order, clearance, and line-ending audits before inspecting desktop and 360px phone screenshots",
+    "Outputs standalone HTML, light and dark SVGs, React components, or declarative scientific documents"
+  ],
+  "useCases": [
+    "You want an interactive explainer showing how cocaine and amphetamine differ at a dopamine transporter with toggles and sourced numbers.",
+    "You are writing a pharmacology post and need a GLP-1 receptor figure that makes glucose-dependent insulin secretion manipulable.",
+    "You teach neurobiology and want a standalone webpage demonstrating action potentials with hover labels and a pause button."
+  ],
+  "howItWorks": [
+    "The agent sizes your request as a single Figure, dense Hero, or multi-system Epic and gathers cited biological structures and numbers first.",
+    "It chooses literal anatomy or a labeled mechanical metaphor, builds a parts list, and connects controls to one pure model.",
+    "Using the bundled Node.js isometric kit, it constructs layered paths, runs depth-sorting and biological scale audits, and frames the figure in a card.",
+    "Headless Chrome scripts check line endings, 4x close-up junctions, light and dark themes, and mobile layouts before delivery."
+  ],
+  "requirements": [
+    "Node.js 20.10 or later for running the bundled isometric build kit and geometry audits",
+    "Local Chrome or Chromium if running the headless screenshot and line-ending verification scripts"
+  ],
+  "examplePrompts": [
+    "Create an interactive isometric figure showing how semaglutide activates GLP-1 receptors on a pancreatic beta cell.",
+    "Build a standalone HTML biology explainer comparing cocaine blockade and amphetamine efflux at a dopamine synapse.",
+    "Make an interactive CRISPR-Cas9 R-loop zippering diagram with an on-target versus seed-mismatch toggle."
+  ],
+  "tags": [
+    "biology",
+    "pharmacology",
+    "svg",
+    "interactive",
+    "illustration"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "tagline": "Reviews, tailors, scores, and rewrites IT and cybersecurity resumes with strict factual accuracy and styled PDF reports.",
+  "overview": [
+    "Cyber Resume Reviewer is built for IT professionals, security engineers, analysts, managers, and career changers who want candid, grounded feedback on their resume or a tailored rewrite for a specific job posting. It evaluates resumes through four lenses—machine readability, human first skim, technical evidence, and target role alignment—without ranking candidates or predicting hiring odds.",
+    "Unlike general resume improvers that pad bullets with hollow claims, this skill enforces strict evidence rules. It preserves exact employers, dates, and whether you operated, built, led, or advised on a system, separates lab or volunteer work from production roles, checks security metrics and frameworks for accuracy, and covers niche paths like federal cleared roles, military transitions, and BISO or CISO leadership.",
+    "Depending on your request, it delivers quick five-point feedback, a full Markdown-and-PDF review report, a job-description fit table, a complete resume rewrite, an anchored rubric score, or interview stories. Bundled Python tools assist with text signal analysis, schema validation, and print-ready PDF rendering, though only verified candidate facts are ever included."
+  ],
+  "capabilities": [
+    "Critiques IT and cybersecurity resumes across parsing, skimmability, evidence, and role alignment.",
+    "Maps job-description requirements to verified resume evidence without inventing missing experience.",
+    "Rewrites bullets and summaries while preserving exact dates, titles, and ownership levels.",
+    "Supports security specialties including federal cleared roles, military transitions, and leadership.",
+    "Scores documents with an anchored rubric while refusing to rank people or guess ATS odds.",
+    "Generates both editable Markdown and styled PDF review reports from a single source."
+  ],
+  "useCases": [
+    "You are applying for a Senior Detection Engineer role and want your resume tailored honestly to the job description.",
+    "You are transitioning from military or general IT support into cybersecurity and need help framing lab and operational work.",
+    "You want a candid critique of why your security architect resume fails the 10-second recruiter skim.",
+    "You need a formatted PDF review report with exact before-and-after bullet replacements."
+  ],
+  "howItWorks": [
+    "Reads your resume (PDF, Word, image, or pasted text) and any target job description, noting layout limits if only plain text is supplied.",
+    "Triages critical issues, builds a fact-checked evidence map, and optionally runs the bundled Python text analyzer.",
+    "Evaluates role scope, technical claims, and parser risks, then writes exact supported replacements or a full rewrite.",
+    "Outputs the requested format directly or saves a Markdown report and renders a matching styled PDF outside the skill folder."
+  ],
+  "requirements": [
+    "Python 3 to run the optional text analysis, JSON validation, and PDF rendering scripts",
+    "Python packages BeautifulSoup4, Markdown, PyYAML, and WeasyPrint (or pandoc with wkhtmltopdf) to render styled PDF reports",
+    "Python jsonschema package (optional) only if validating structured JSON report exports"
+  ],
+  "examplePrompts": [
+    "Review my cybersecurity engineer resume and tell me the top five fixes to make first.",
+    "Tailor my resume to this SOC Lead job description without adding tools I haven't used.",
+    "Give me a complete rewrite of my IT sysadmin resume for a cloud security role.",
+    "Score my resume against a GRC Manager target and generate a PDF review report."
+  ],
+  "tags": [
+    "resume",
+    "cybersecurity",
+    "career",
+    "it-jobs",
+    "pdf-report"
+  ]
+}

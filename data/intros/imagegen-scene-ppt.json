@@ -1,0 +1,46 @@
+{
+  "tagline": "Routes Chinese business presentations across full-slide image generation, element-rebuilt editable PPTX decks, or clean SVG layouts.",
+  "overview": [
+    "Imagegen Scene PPT is built for consultants, product managers, presales teams, and business analysts creating Chinese B2B presentations and reports. Written in Chinese, it cleanly separates three different deliverables that are often confused: image-based slides for fast visual polish, genuinely editable PowerPoint files rebuilt element by element, and lightweight SVG diagrams.",
+    "When building a new deck from notes or documents, Path A writes a slide-by-slide outline and prompts to generate 16:9 slide images, overlays real logos or QR codes in post-processing, and packages everything into PPTX, PDF, and PNG previews. When you already have slide images or screenshots and need to edit text or icons in PowerPoint, Path B runs an element-rebuild pipeline.",
+    "Instead of embedding cropped screenshots or tracing crude shapes, Path B inventories every text box, card, and icon, generates clean isolated graphics on solid backgrounds, slices them into transparent PNGs, and rebuilds native PowerPoint text and shapes alongside those assets—complete with rendered diff heatmaps, overflow validation, and detailed layout quality checks."
+  ],
+  "capabilities": [
+    "Routes each request to the right track: image-based slide generation, element-rebuilt editable PPTX, or SVG structural export.",
+    "Generates 16:9 Chinese business slide images and packages them into PPTX, PDF, PNGs, and contact sheets with post-processed logos.",
+    "Rebuilds existing slide images into editable PowerPoint decks using native text boxes, shapes, and isolated transparent PNG icons.",
+    "Slices multi-icon image grids into clean transparent PNG assets and logs every element in an asset manifest.",
+    "Renders rebuilt decks and runs automated layout overflow, collision, and visual diff heatmap checks against the reference slide.",
+    "Converts clean infographic or process slide images into native SVG files for web or document reuse."
+  ],
+  "useCases": [
+    "You have a Chinese project proposal document and need a polished 16:9 image-based slide deck ready for tomorrow's client pitch.",
+    "You generated great-looking slide mockups as images, and now your team needs to edit the Chinese text and swap icons inside PowerPoint.",
+    "You have a screenshot of an old architecture or roadmap slide and want it reconstructed as a clean, editable PPTX without blurry crops.",
+    "You want to turn a presentation process diagram into a lightweight SVG graphic to embed in documentation or a webpage."
+  ],
+  "howItWorks": [
+    "You share your source document, slide images, or screenshots and clarify whether you need visual-only slides, editable PPTX, or SVG.",
+    "For new image decks, the agent outlines each slide, generates 16:9 visuals, overlays real brand logos, and runs package_image_deck.py.",
+    "For editable PPTX rebuilds, it inventories elements, generates isolated asset grids, slices transparent PNGs with grid_cut.py, and compiles native PPTX objects with build_semantic_deck.py.",
+    "It renders the output, compares it against the reference via diff heatmaps, runs validation scripts, and reports editability scope and any remaining issues."
+  ],
+  "requirements": [
+    "Python 3 with Pillow (PIL) and python-pptx installed for packaging, slicing grids, building decks, and validating PPTX files.",
+    "Access to an AI image generator (such as Codex imagegen or a specified image API) for slide images and isolated visual assets.",
+    "LibreOffice (soffice) or PowerPoint installed if rendering rebuilt PPTX slides to PDF/PNG for visual comparison checks."
+  ],
+  "examplePrompts": [
+    "Turn this Chinese product launch brief into a 10-slide 16:9 image-based PPTX deck with a PDF preview",
+    "Rebuild these three slide screenshots into a genuinely editable PowerPoint file with native text and transparent icons",
+    "Convert this roadmap slide image into a clean SVG file and PNG preview for our web documentation",
+    "Audit this PPTX file to check whether its slides are editable objects or flattened images"
+  ],
+  "tags": [
+    "presentations",
+    "pptx",
+    "slides",
+    "svg",
+    "chinese"
+  ]
+}

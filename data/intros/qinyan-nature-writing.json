@@ -1,0 +1,38 @@
+{
+  "tagline": "Drafts and restructures Nature-tier research manuscripts as auditable argument chains anchored to verified evidence.",
+  "overview": [
+    "Qinyan Nature Writing is a Chinese-language academic drafting skill built for researchers preparing manuscripts in Chinese or English for Nature, Nature Communications, and comparable multidisciplinary journals. Rather than polishing sentences to sound prestigious, it treats a research paper as an auditable chain of reasoning where every claim must point directly to verified figures, tables, datasets, or experimental records.",
+    "Before writing prose, the agent constructs a six-part foundation: your central claim, evidence set, scope boundaries, cross-disciplinary audience hook, a unified terminology ledger, and unresolved factual gaps marked for author input. It then builds a claim-evidence matrix, assigns one job to each paragraph, calibrates verb strength to match observational, correlational, predictive, or mechanistic evidence, and runs a bundled Python audit script to flag unsupported superlatives and placeholders.",
+    "You end up with a paragraph map, paste-ready manuscript sections or first-submission materials (cover letter, title page, and declarations), a claim-risk check, and a clear list of factual inputs only the authors can supply. It will never fabricate results, statistics, mechanisms, or references, and leaves pure prose polishing, statistical verification, and figure drawing outside its scope."
+  ],
+  "capabilities": [
+    "Extracts your central claim, evidence set, scope limits, and terminology ledger before drafting.",
+    "Maps every major scientific claim to specific figures, tables, or datasets and flags unsupported assertions.",
+    "Structures titles, abstracts, introductions, results, methods, discussions, and conclusions around journal expectations.",
+    "Calibrates verb strength to distinguish observation, correlation, prediction, intervention, and causal mechanism.",
+    "Prepares first-submission packages including cover letters, title pages, and author declarations.",
+    "Runs a local Python audit script to catch placeholders, overclaims, and missing evidence pointers."
+  ],
+  "useCases": [
+    "You have verified experimental figures and lab notes and need a coherent Results and Discussion draft for Nature Communications.",
+    "Your draft introduction makes claims that outrun your statistics, and you need a claim-evidence audit to tighten boundaries.",
+    "You are moving from a Chinese working draft to an English manuscript structure and want consistent terminology across sections.",
+    "You have a finished paper and need a structured cover letter and submission checklist without inventing reviewer or author details."
+  ],
+  "howItWorks": [
+    "Clarifies the manuscript type, target section, target journal, source language, and length limits.",
+    "Builds a one-sentence argument spine, a terminology ledger, and a claim-evidence matrix from your uploaded results and notes.",
+    "Drafts or restructures sections in evidence-first order—typically Results and Methods before Discussion, Abstract, and Title—matching verb strength to your data.",
+    "Executes the bundled Python manuscript audit script on text files to detect overclaims and unresolved author inputs, then delivers the draft alongside a risk and gap report."
+  ],
+  "requirements": [
+    "Python 3 to run the bundled manuscript structural and overclaim audit script (standard library only)"
+  ],
+  "examplePrompts": [
+    "Turn these verified figure summaries and experiment notes into a Results section for Nature Communications.",
+    "Build a claim-evidence map for my manuscript draft and flag any statements that overreach the data.",
+    "Restructure this Chinese draft abstract and introduction into a clear Nature-style argument spine.",
+    "Draft a first-submission cover letter and title page template from this finalized manuscript summary."
+  ],
+  "tags": ["academic-writing", "nature", "manuscripts", "scientific-editing", "research"]
+}

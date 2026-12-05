@@ -1,0 +1,48 @@
+{
+  "tagline": "Recreate viral short videos with a new host and product while preserving the original shot structure, pacing, and script.",
+  "overview": [
+    "This Chinese-documented video replication pipeline lets short-video creators and e-commerce sellers remake an existing clip with a new presenter and product while keeping the original shot cuts, rhythm, action timing, and script. Instead of redrawing frames from the source video, it generates fresh scenes anchored to your new character and product reference images.",
+    "Everything runs from a single storyboard file, plan.json, with each step logged to disk for debugging. First, a Python script uploads the reference video (up to 40 MB and 120 seconds) to GLM to capture continuous motion timing and pairs it with speech alignment for accurate lines. Next, you supply or generate matching character and product photos via the apiz tool. Then Pippit generates each shot, enforcing mandatory user approval of per-second credit quotes before any paid call runs. Finally, ffmpeg trims, matches formats, and stitches the shots with optional subtitles and music.",
+    "You end up with a ready-to-review MP4 in the output folder alongside extracted comparison frames, audio tracks, and subtitle files, while keeping every paid call gated behind your price approval. Because the AI agent cannot listen to audio tracks or inspect continuous motion directly, you must play the final video to verify sound, dialogue sync, and movement yourself."
+  ],
+  "capabilities": [
+    "Extracts continuous shot timing, camera moves, and action sequences from a reference video via GLM",
+    "Generates consistent host and product reference photos using the apiz image tool",
+    "Produces individual video shots via Pippit using your character and product photos as anchors",
+    "Requires explicit user confirmation of credit pricing before running any paid generation step",
+    "Trims, normalizes, and concatenates shots with ffmpeg, adding optional subtitles and background music",
+    "Aligns spoken lines to word-level SRT subtitles and generates voiceovers via apiz"
+  ],
+  "useCases": [
+    "You found a winning product-demo TikTok or Douyin clip and want to reshoot the same pacing with your own brand item.",
+    "You need a new presenter to deliver an existing viral script across multiple cuts without losing character consistency.",
+    "One generated shot in a five-cut ad looks off and you want to regenerate only that single shot while keeping the rest.",
+    "You want to add word-timed subtitles and a cloned or synthesized voiceover to an assembled short promo video."
+  ],
+  "howItWorks": [
+    "Runs a local Python script to analyze the reference clip with GLM, extract comparison frames and audio, and draft an editable plan.json storyboard with your swapped subject and product.",
+    "Creates or inspects your new host portrait and product close-up so lighting and style match across every cut.",
+    "Runs a dry run to check your Pippit credit balance and quotes exact costs—such as 20 credits per second with a 4-second minimum—before submitting shot generation on your confirmation.",
+    "Trims each generated clip to the storyboard durations with ffmpeg, merges them into out/final.mp4, checks keyframe stills, and asks you to verify playback audio and motion."
+  ],
+  "requirements": [
+    "ffmpeg installed locally for frame extraction, trimming, and video assembly",
+    "Python 3 (standard library only, no extra packages needed)",
+    "A GLM API key saved in ~/.glm_api_key for video scene understanding",
+    "The apiz CLI authenticated with an API key for uploads, subtitle alignment, TTS, and reference image generation",
+    "The pippit-tool-cli installed via npm and logged into a Pippit account with credits for video generation"
+  ],
+  "examplePrompts": [
+    "Clone the structure and pacing of this reference skincare video, swapping in a young Chinese host and our new lipstick.",
+    "Analyze this 20-second demo clip and draft a storyboard plan so I can review the shots before spending credits.",
+    "Regenerate only shot D in our current video plan and reassemble the final MP4 with subtitles.",
+    "Generate word-level SRT subtitles and a fresh voiceover for our assembled product clip."
+  ],
+  "tags": [
+    "video-cloning",
+    "short-video",
+    "ecommerce",
+    "ffmpeg",
+    "chinese"
+  ]
+}

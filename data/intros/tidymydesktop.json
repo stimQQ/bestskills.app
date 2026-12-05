@@ -1,0 +1,45 @@
+{
+  "tagline": "Sorts cluttered desktops and folders into categorized subfolders, flags older app versions for removal, and writes a cleanup summary report.",
+  "overview": [
+    "Tidymydesktop is a Chinese-language file organization skill designed for anyone whose desktop or downloads folder has filled up with screenshots, documents, installers, and scattered project files. Triggered by requests to tidy the desktop or a chosen folder, it scans everything in place and builds a clear folder structure without touching protected system files or editing file contents.",
+    "The skill uses dedicated Node.js scripts to inventory files, compare software version numbers in installer names, and classify items into structured folders such as Applications, Documents, Images, Videos, Audio, Archives, and CodeProjects. When it encounters unfamiliar software, it uses web search to identify what the app does before sorting it, and always previews changes in dry-run simulation mode before asking your permission to move or delete anything.",
+    "After you approve the plan and it moves the files, the skill saves a timestamped Markdown cleanup report summarizing file counts, version deduplication records, and any unknown items left for manual review. Note that automated version detection can occasionally misread unusual filenames, large directories over 1,000 files take longer, and macOS-specific handling applies to .app application bundles."
+  ],
+  "capabilities": [
+    "Scan the desktop or a user-confirmed directory using a Node.js inventory script",
+    "Sort apps, documents, photos, screenshots, videos, archives, and code into subfolders",
+    "Detect multiple versions of software installers and flag older versions for review",
+    "Look up unfamiliar applications via web search before placing them or marking them uncategorized",
+    "Preview every planned file move in dry-run mode and require confirmation before deleting files",
+    "Generate a timestamped Markdown cleanup report listing moved, kept, and deleted items"
+  ],
+  "useCases": [
+    "Your Mac desktop is buried under months of screenshots, PDFs, zip archives, and old .dmg app installers you want sorted cleanly.",
+    "You want to tidy a messy Downloads directory while reviewing old duplicate installer versions before anything gets deleted.",
+    "You see an unfamiliar application file in a shared folder and want the agent to look up what it is before deciding where to file it."
+  ],
+  "howItWorks": [
+    "The agent confirms whether you want to organize your desktop or another directory, asking you to verify the exact folder path first.",
+    "It runs the bundled Node.js scanning script to list all files, extensions, and detected software version numbers.",
+    "A classification step groups files into category subfolders, searches the web for unknown software names, and marks older duplicate installers.",
+    "The organize script runs in dry-run preview mode so you can inspect the planned folder moves and explicitly approve any file deletions.",
+    "Once confirmed, it executes the moves and writes a Markdown cleanup report inside the organized directory."
+  ],
+  "requirements": [
+    "Node.js 14 or newer with npm packages installed in the skill folder (fs-extra, glob, semver, commander)",
+    "Web search access if you want the agent to look up unfamiliar software names",
+    "macOS if relying on .app application bundle recognition"
+  ],
+  "examplePrompts": [
+    "Tidy up my desktop and organize everything into clean folders.",
+    "Scan my Downloads folder, preview a cleanup plan, and flag any older duplicate app installers.",
+    "Organize the current directory into Documents, Images, Archives, and CodeProjects after confirming the path."
+  ],
+  "tags": [
+    "desktop",
+    "files",
+    "organization",
+    "cleanup",
+    "macos"
+  ]
+}

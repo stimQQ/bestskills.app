@@ -1,0 +1,41 @@
+{
+  "tagline": "Turns ordinary photos into bright surreal pop collage posters with monochrome subjects and flat color shapes.",
+  "overview": [
+    "Designed for visual creators and social media designers making vertical 3:4 posters for platforms like Xiaohongshu and Douyin, this workflow turns everyday portraits, street scenes, and travel photos into bold surreal pop collages. Written in Chinese, it keeps the original subject recognizable in black and white while reimagining the world around it.",
+    "Rather than writing generic art prompts, it follows strict composition rules: desaturating the main subject into a realistic anchor, replacing backgrounds with two or three flat, gradient-free color blocks derived from the photo's palette, and adding exactly one impossible giant object—drawn from cultural landmark lore or scene elements—alongside an arc of small repeating motifs and hand-drawn white doodle strokes.",
+    "You receive the generated collage image (when connected to an image generator) plus a brief explanation of the color choices and visual concept. It deliberately avoids dark horror themes, shadows or gradients on color blocks, elements covering faces, and AI-rendered Chinese text, which can cause garbled lettering and should be added afterward."
+  ],
+  "capabilities": [
+    "Analyzes uploaded photos for anchor subjects, replaceable boundaries, and dominant colors",
+    "Derives flat matte background color shapes using purification, contrast, or mood-inversion rules",
+    "Selects a single impossible giant focal object tied to the scene or landmark lore",
+    "Compiles structured four-part English prompts tailored for 3:4 vertical collage generation",
+    "Checks outputs against a visual quality gate and applies targeted single-pass fixes"
+  ],
+  "useCases": [
+    "You took a city street or cafe photo and want a striking vertical poster for Xiaohongshu with a pop-art twist.",
+    "You have a travel snapshot of a famous landmark and want a playful collage built around its local story or symbol.",
+    "You want to turn a standard portrait into editorial cover art without manually cutting masks and color shapes in Photoshop."
+  ],
+  "howItWorks": [
+    "Inspects your photo to map out the black-and-white anchor subject, background regions to flatten, native colors, and directional flow.",
+    "Selects two or three flat color shapes based on the original palette, chooses one giant surreal element rooted in the scene, and adds an arc of small repeating shapes plus white doodle lines.",
+    "Compiles a strict four-part English image prompt banning gradients, 3D shadows, watermarks, and extra giant objects, then sends it to your image-generation service.",
+    "Reviews the generated image against a visual checklist—performing at most one targeted regeneration if needed—and delivers the artwork with a short creative note."
+  ],
+  "requirements": [
+    "An AI image generation tool or service that accepts reference photos and prompts (such as ChatGPT, Midjourney, or Jimeng)"
+  ],
+  "examplePrompts": [
+    "Turn this street photo into a surreal pop collage poster with flat color shapes.",
+    "Make a bright Xiaohongshu-style black-and-white and matte color collage from my travel landmark photo.",
+    "Reimagine this portrait as a 3:4 surreal pop collage with one giant unexpected object from the scene."
+  ],
+  "tags": [
+    "collage",
+    "pop-art",
+    "posters",
+    "xiaohongshu",
+    "image-prompts"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "tagline": "Coaches you through any subject with adaptive tutoring, worked examples, active practice tasks, and immediate feedback.",
+  "overview": [
+    "Dair Academy Plugins Learn turns your AI assistant into an adaptive tutor for students, professionals picking up new tools, and anyone studying a topic step by step. Instead of giving a generic encyclopedia lecture, it meets you at your current familiarity level and adapts the pace, examples, and exercises to fit what you want to achieve.",
+    "The workflow starts with a brief diagnostic—inferring your background or asking at most one to three focused questions—before choosing a single clear objective. It teaches through concrete examples before abstract rules, asks you to solve retrieval prompts, prediction questions, debugging tasks, or short exercises, and explains why right answers work and tempting wrong answers fail.",
+    "It also avoids forcing every request into heavy web apps or extra files, picking the lightest format that fits: a conversational lesson, a multi-day study plan, markdown reference notes, or targeted quizzes. If you already have notes or prior progress, it builds on them, adjusting difficulty up or down based on your answers."
+  ],
+  "capabilities": [
+    "Assesses your starting level and time available with minimal upfront questions",
+    "Teaches one concept at a time using concrete examples before abstract theory",
+    "Creates active practice including retrieval checks, code tracing, debugging, and short projects",
+    "Provides specific feedback explaining both correct reasoning and common misconceptions",
+    "Builds multi-day study plans with daily cadence, practice tasks, and review checkpoints",
+    "Chooses lightweight formats such as chat lessons, study notes, tables, or quizzes"
+  ],
+  "useCases": [
+    "You have thirty minutes before a meeting and want a quick, practical crash course on a concept with a check for understanding.",
+    "You are learning a programming language and want worked examples followed by small debugging exercises rather than passive reading.",
+    "You want a structured seven-day study plan for an exam, complete with daily practice prompts and spaced review."
+  ],
+  "howItWorks": [
+    "Infers your level, goal, and time window from your request, asking one to three short clarifying questions only if needed.",
+    "Selects a single high-leverage learning objective matched to beginner, intermediate, or advanced depth.",
+    "Presents a concrete example or scenario first, then explains the underlying principle in plain language.",
+    "Gives you an active question or exercise to try, evaluates your response, and adjusts the next step based on your mistakes."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Tutor me on how React hooks work. I know basic JavaScript and have 20 minutes.",
+    "Quiz me on corporate finance ratios with explain-the-mistake questions and tell me why wrong answers fail.",
+    "Build a 5-day study plan to learn SQL joins with 30 minutes of daily active practice.",
+    "I keep mixing up git rebase and git merge. Walk me through a concrete example and test me."
+  ],
+  "tags": [
+    "tutoring",
+    "learning",
+    "practice",
+    "study-plan",
+    "quizzes"
+  ]
+}

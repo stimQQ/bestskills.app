@@ -1,0 +1,45 @@
+{
+  "tagline": "Supports humanities scholars from research questions to reviewer responses while preserving their voice, conceptual precision, and citation rigor.",
+  "overview": [
+    "Tailored for researchers, graduate students, and writers in history, philosophy, literature, art, religion, linguistics, and related argumentative fields. Available in both English and Chinese workflows, it adapts to whatever stage you are in, whether you are refining a research question, mapping primary sources, drafting chapters, revising a manuscript, or answering peer-review feedback.",
+    "Unlike generic editing tools that flatten academic prose, this skill organizes work into 12 targeted modes and a four-layer critique covering foundation, structure, paragraph logic, and sentence rhythm. It forbids inventing quotations, page numbers, or source support, attaching verification markers whenever attribution needs checking. Supporting scripts scan drafts for unfinished markers, AI cliché patterns, and citation format consistency, and can look up bibliography metadata via Crossref and OpenAlex.",
+    "You get focused line edits, structural chapter diagnoses, blind promise-versus-delivery audits, stress-tested counterarguments, or tracked reviewer response plans tailored to your own writing samples. It is not built for commercial copywriting or standalone large-scale literature discovery, and external metadata lookup always asks your permission before querying online registries or sending citation data."
+  ],
+  "capabilities": [
+    "Switches across 12 writing modes from sharpening research questions to integrating peer-reviewer comments.",
+    "Critiques manuscripts on four layers: foundation, argument structure, paragraph logic, and sentence voice.",
+    "Preserves your original writing rhythm, claim strength, and conceptual distinctions using supplied voice samples.",
+    "Flags unverified attributions and missing locators instead of fabricating citations or page numbers.",
+    "Runs local scripts to detect pending markers, cliché phrasing, and citation formatting mismatches.",
+    "Audits whether a chapter delivers on its promises without biasing the check with author notes."
+  ],
+  "useCases": [
+    "You have a thesis chapter in history or philosophy and want rigorous feedback on argument gaps without rewriting your personal style.",
+    "You received peer-review or thesis-defense comments and need to map each critique to a concrete manuscript edit and response.",
+    "You feel stuck staring at reading notes and want help turning your primary sources into a structured chapter outline.",
+    "You want to check a bilingual English or Chinese academic draft for unverified quotes and repetitive AI-like transitions before submission."
+  ],
+  "howItWorks": [
+    "You share a draft, reading notes, reviewer comments, or a rough research idea in English or Chinese.",
+    "The agent picks the matching working mode and reads only the relevant discipline and methodology guides.",
+    "It reviews or edits at the requested level while protecting your phrasing and marking any unverified quotations or sources.",
+    "When helpful, it runs bundled zsh and Python scripts to check pending markers, scan style clichés, or verify citation metadata online with your approval."
+  ],
+  "requirements": [
+    "Python 3 to run the citation consistency, format conversion, and metadata lookup scripts",
+    "zsh shell (such as on macOS or Linux) to run the bundled pending-marker and style-scan shell scripts",
+    "Internet access if you choose to verify citation metadata against Crossref or OpenAlex"
+  ],
+  "examplePrompts": [
+    "Review this philosophy journal draft for argument gaps and structural promises without changing my writing voice.",
+    "Help me respond to these three peer-reviewer objections and track every change across my chapter.",
+    "Map these primary source notes into a chapter outline and flag any claims that still need page citations."
+  ],
+  "tags": [
+    "academic-writing",
+    "humanities",
+    "editing",
+    "citations",
+    "research"
+  ]
+}

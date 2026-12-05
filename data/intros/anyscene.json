@@ -1,0 +1,49 @@
+{
+  "tagline": "Builds photorealistic, script-driven Blender 3D scenes with generated props, physics-checked placement, grime, lighting, and graded video shots.",
+  "overview": [
+    "Anyscene turns a short one-paragraph location brief—such as a rainy 1 AM electronics repair shop in Tokyo—into a fully dressed, lit Blender 3D environment with graded camera shots and a behind-the-scenes breakdown video. Built for 3D artists, technical directors, and filmmakers using autonomous agents, it treats every scene as a reproducible build pipeline of Python scripts rather than hand-edited Blender files.",
+    "After generating concept art and an object manifest, the skill creates clean product-style reference images and sends every hero and clutter prop to both Tripo H3.1 and Meshy 7.1 via fal so you can compare clay renders and pick the better mesh. Automated Blender scripts then build the room shell, drop props from large to small using raycasts, enforce collision and grounding checks under 1 cm, apply ambient-occlusion grime and de-branding, and expose ten live scene dials including wear, wetness, weather, power, and warmth.",
+    "Camera shots are blocked, checked for wall clearance, rendered in Blender Cycles, and color-graded in FFmpeg into individual clips, a reel, and a compressed review copy. Running a full 90-prop scene takes roughly a day of agent work, 1 to 2 GPU hours on a 12 to 16 GB GPU, and around $150 in fal API generation credits."
+  ],
+  "capabilities": [
+    "Generates concept art and 3D prop assets via fal, testing both Tripo H3.1 and Meshy 7.1 side by side under identical lighting.",
+    "Normalizes picked 3D models to real-world meter scale, bottom-center origins, consistent front orientation, and capped polygon and texture budgets.",
+    "Dresses rooms from furniture down to clutter using automated Blender raycasts, overlap validation, and vertex-level grounding checks.",
+    "Applies procedural grime, edge wear, emissive screens, real glass, and automated texture de-branding without regenerating meshes.",
+    "Exposes ten scene-wide dials—including wear, wetness, time of day, weather, atmosphere, power, and look—through a single JSON configuration.",
+    "Renders Cycles camera walkthroughs and dolly shots, color-grades them in FFmpeg, and optionally assembles a behind-the-scenes breakdown video."
+  ],
+  "useCases": [
+    "You want to turn a one-paragraph setting description into a detailed, film-ready 3D interior with dozens of realistic props.",
+    "You need to compare Tripo and Meshy 3D outputs objectively across dozens of assets before placing them in a scene.",
+    "You want a reusable Blender environment where changing weather, wetness, lighting power, or wear updates the whole scene cleanly.",
+    "You want graded 2.39:1 cinematic camera walkthroughs plus a time-lapse behind-the-scenes reel showing layout, dressing, and lighting."
+  ],
+  "howItWorks": [
+    "Writes a room spec and prop manifest from your brief, then generates wide and detail concept images via fal.",
+    "Creates clean reference images for each prop, generates 3D models with both Tripo H3.1 and Meshy 7.1, and renders clay comparison sheets to pick winners.",
+    "Preps winning meshes, scripts the room architecture in Blender, and places furniture, hero props, and clutter with automated collision and grounding checks.",
+    "Adds procedural grime, decals, de-branding, practical lights, volumetric haze, and a ten-dial control rig.",
+    "Blocks and path-checks camera moves, renders Cycles frames on GPU via a queue script, and grades the final shots and reel in FFmpeg."
+  ],
+  "requirements": [
+    "Blender 5.0 or newer (run in background CLI mode)",
+    "Node.js 20 or newer to run the fal generation script",
+    "FFmpeg with H.264 encoding (libx264 or h264_nvenc) plus curves, hue, vignette, noise, and xfade filters",
+    "A fal API key (FAL_KEY) for image and 3D model generation (about $150 per 90-prop scene)",
+    "A GPU with 12 to 16 GB of VRAM for Cycles rendering and a single-job GPU queue"
+  ],
+  "examplePrompts": [
+    "Build a rainy 1 AM Tokyo electronics repair shop in Blender with 80 props and cinematic handheld walkthrough shots.",
+    "Create a Lisbon tram depot 3D scene using the AnyScene pipeline, with wet floors and warm practical lighting.",
+    "Adjust the wear, wetness, and time_of_day dials on this existing scene and re-render the hero shots.",
+    "Generate the behind-the-scenes breakdown video showing clay layout, prop dressing, grime, and lighting passes."
+  ],
+  "tags": [
+    "blender",
+    "3d scene",
+    "video",
+    "ai 3d",
+    "cinematography"
+  ]
+}

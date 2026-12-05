@@ -1,0 +1,44 @@
+{
+  "tagline": "Checks every citation in a manuscript or bibliography against PubMed, CrossRef, and OpenAlex to catch fabricated or mismatched references.",
+  "overview": [
+    "Verify Refs is an audit-only citation checker designed for academic authors, medical researchers, and editors who want to confirm that every reference in a draft is real and accurate before submission. It reads Markdown, Word (.docx), BibTeX (.bib), plain text, and TSV files without ever modifying your bibliography or inventing replacement citations.",
+    "Instead of trusting an AI model's memory, it runs a bundled Python verification script that checks PubMed IDs, CrossRef DOIs, the doi.org handle registry, OpenAlex conference records, and title similarity. It compares full author lists index by index, catches duplicate identifiers, flags placeholder page numbers like 'in press' or 'e000-e000', and can even check quoted claims against downloaded full texts.",
+    "It saves a structured audit report at qc/reference_audit.json classifying every reference as OK, MISMATCH, FABRICATED, or UNVERIFIED, and summarizes findings in chat without modifying your files. Any reference that cannot be confirmed—including offline runs, non-standard DOIs, placeholder page numbers, or abstract-only full-text checks—stays clearly flagged for manual human confirmation before you submit to a journal."
+  ],
+  "capabilities": [
+    "Audits .md, .docx, .bib, .txt, and .tsv reference lists without modifying your source bibliography",
+    "Verifies DOIs, PubMed IDs, and titles across PubMed, CrossRef, doi.org, and OpenAlex",
+    "Compares cited author names and author counts against official records to catch hallucinated co-authors",
+    "Detects duplicate PMID or DOI entries and flags placeholder pagination such as 'forthcoming' or 'e000-e000'",
+    "Checks quoted text and ordinal claims against locally stored full-text papers using a bundled fidelity script",
+    "Supports an offline mode to parse and classify citations without making external network requests"
+  ],
+  "useCases": [
+    "You drafted a biomedical paper with AI assistance and want hard proof that every DOI, PMID, and author list actually exists.",
+    "You inherited a large BibTeX file from co-authors and need to catch duplicate citations, swapped DOIs, or 'in press' placeholders.",
+    "You want to double-check that direct quotes and numeric claims in your introduction match the downloaded source PDFs."
+  ],
+  "howItWorks": [
+    "Identifies your manuscript or bibliography file and runs the bundled verify_refs.py script (or verify_cli.sh with strict or offline flags).",
+    "Queries PubMed, CrossRef, doi.org, and OpenAlex to validate identifiers, titles, and full author lists, plus duplicate or placeholder entries.",
+    "Optionally runs check_claim_fidelity.py against your local full-text folder to flag unsupported quotes or count claims.",
+    "Reads qc/reference_audit.json and reports fabricated, mismatched, duplicate, and unverified references for you to resolve."
+  ],
+  "requirements": [
+    "Python 3 installed locally to run the verification and claim-fidelity scripts",
+    "Internet access to query PubMed, CrossRef, doi.org, and OpenAlex (unless running in offline mode)"
+  ],
+  "examplePrompts": [
+    "Audit all citations in manuscript/manuscript.md and list any fabricated or mismatched references.",
+    "Run a strict pre-submission reference check on our .bib file and tell me which DOIs or author lists fail.",
+    "Check our manuscript offline for duplicate identifiers, placeholder page numbers, and malformed DOIs.",
+    "Verify whether the direct quotes and cited claims in our paper match the PDFs in our fulltext folder."
+  ],
+  "tags": [
+    "citations",
+    "pubmed",
+    "bibliography",
+    "fact-checking",
+    "academic-writing"
+  ]
+}

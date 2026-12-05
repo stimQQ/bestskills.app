@@ -1,0 +1,40 @@
+{
+  "tagline": "Builds, converts, and compiles LaTeX resumes, papers, posters, cheat sheets, charts, and fillable forms into finished PDFs.",
+  "overview": [
+    "LaTeX Document Skill is an all-in-one typesetting and PDF automation toolkit for students, researchers, job seekers, and office teams who want publication-grade PDFs without writing LaTeX code themselves. It covers 27 ready-to-compile templates—including five ATS-friendly resumes, STEM homework and lab reports, theses, academic CVs, IEEE two-column papers, Beamer slides, conference posters, multi-column cheat sheets, fillable forms, and mail-merge letters.",
+    "Beyond generating documents, the skill bundles 27 helper scripts and 26 reference guides. It auto-detects pdflatex, XeLaTeX (for Chinese, Japanese, Korean, and right-to-left scripts), or LuaLaTeX, generates matplotlib or pgfplots charts and Mermaid or TikZ diagrams, converts Markdown, Word, and HTML via Pandoc, diffs document revisions with latexdiff, and splits long PDFs into parallel batches to OCR handwritten notes or scanned pages back into LaTeX.",
+    "You receive compiled PDF files along with PNG page previews, plus tools to fill PDF forms, encrypt, merge, or compress existing PDFs and produce archival PDF/A files. Full compilation and conversion features depend on local system packages such as TeX Live and Poppler, which the included setup and compile scripts can install on supported machines."
+  ],
+  "capabilities": [
+    "Creates and compiles 27 document types from resumes, exams, and IEEE papers to Beamer slides and conference posters.",
+    "Converts scanned or handwritten PDFs into LaTeX using parallel page batching and specialized math, business, or legal profiles.",
+    "Generates data charts with matplotlib or pgfplots and diagrams via TikZ, Mermaid, Graphviz, or PlantUML.",
+    "Builds fillable PDF forms, conditional toggle documents, CSV/JSON mail merges, and color-highlighted latexdiff comparisons.",
+    "Fills existing fillable or image-based PDF forms, extracts text and tables, encrypts, merges, and runs OCR.",
+    "Converts between Markdown, Word, HTML, and LaTeX using Pandoc and checks citations, packages, and lint rules."
+  ],
+  "useCases": [
+    "You want an ATS-safe technical resume compiled to PDF with PNG previews to inspect the layout.",
+    "You have 40 pages of handwritten math lecture notes in a PDF and want them converted into clean, color-coded LaTeX notes.",
+    "You need to condense a long course textbook into a dense two-page exam formula sheet.",
+    "You want to batch-generate 200 personalized offer letters from a CSV spreadsheet and merge them into one PDF."
+  ],
+  "howItWorks": [
+    "The agent identifies your document type or PDF task, asks which charts, diagrams, citations, or watermarks to include, and picks a matching template.",
+    "It populates the template or runs conversion, chart, or PDF form scripts from the bundled toolkit.",
+    "A compile script automatically picks pdflatex, XeLaTeX, or LuaLaTeX, handles bibliography passes and PDF/A output, and builds the PDF.",
+    "It converts finished pages into PNG previews so you can verify the visual layout immediately."
+  ],
+  "requirements": [
+    "TeX Live (pdflatex, xelatex, lualatex, latexmk, biber) and Poppler (pdftoppm) for compiling LaTeX and generating PNG previews; the bundled setup and compile scripts can auto-install these on supported Linux and macOS systems.",
+    "Python 3 with packages such as matplotlib, pdfplumber, pypdf, reportlab, and Jinja2 for charts, PDF form filling, and mail merge.",
+    "Optional: Pandoc, ImageMagick, qpdf, Graphviz, PlantUML, and Tesseract OCR for format conversion, PDF merging, external diagrams, and scanned-document OCR."
+  ],
+  "examplePrompts": [
+    "Create an ATS-friendly software engineering resume in LaTeX and show me PNG previews.",
+    "Convert this handwritten calculus PDF into color-coded LaTeX lecture notes.",
+    "Build a landscape NeurIPS conference poster with a QR code and three columns.",
+    "Fill this PDF application form using my details and export a password-protected copy."
+  ],
+  "tags": ["latex", "pdf", "resumes", "academic writing", "documents"]
+}

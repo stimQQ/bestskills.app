@@ -1,0 +1,44 @@
+{
+  "tagline": "Finds and ranks matching Chinese court precedents from real legal databases and builds a structured similarity report.",
+  "overview": [
+    "Case Retrieval is a legal research guide for lawyers, paralegals, and law students working with Mainland China's statute-based court system. Instead of pulling random summaries, it helps you identify relevant court judgments, Supreme People's Court Guiding Cases, Case Library entries, and Gazette precedents to support legal arguments, evaluate litigation risk, or draft briefs.",
+    "Rather than guessing precedents from memory, the skill enforces a strict verification rule: if a case-database tool such as PKULaw MCP is connected, it submits real queries and relies solely on returned records; if not, it builds your search plan and marks case slots for manual lookup. It scores matches across five weighted dimensions—legal relationship, disputed issues, key facts, rule usefulness, and procedure—and resolves conflicting rulings by court level, specialty division, and recency.",
+    "You receive an eight-part case-retrieval report organized into Group A core matches, Group B important references, Group C background cases, and Group D opposite-outcome rulings, complete with rule summaries and strategy notes. It prioritizes recent rulings from the past three to five years and flags outdated pre-Civil Code reasoning. Results are reference material only, not legal advice, and must be reviewed by a licensed legal professional."
+  ],
+  "capabilities": [
+    "Extracts statutory, factual, and limiting search elements from case materials and evidence.",
+    "Builds keyword pairs combining formal legal terms with everyday factual phrases.",
+    "Queries connected legal databases such as PKULaw MCP without inventing fake citations.",
+    "Scores retrieved precedents across five weighted similarity dimensions totaling 100 percent.",
+    "Screens judgments for court authority, effective status, retrial risk, and adverse wording.",
+    "Groups matching and opposite-outcome cases into an eight-section structured retrieval report."
+  ],
+  "useCases": [
+    "You are preparing a civil litigation brief in China and need Supreme People's Court Guiding Cases that match your disputed legal issue.",
+    "You want to spot adverse court rulings early so you can anticipate opposing counsel's arguments and address factual differences.",
+    "You need a repeatable query plan to run manually on Faxin, PKULaw, or China Judgments Online when no database integration is connected.",
+    "Your legal team has conflicting local and provincial judgments and needs a clear ranking of which precedent carries more weight."
+  ],
+  "howItWorks": [
+    "It reviews your case facts, evidence, and legal goal to distill the core retrieval question and keyword combinations.",
+    "It checks whether a case-database tool is available; if connected, it submits queries there, otherwise it prepares queries with blank case placeholders.",
+    "It evaluates returned judgments across five weighted dimensions and verifies effectiveness, hierarchy, and potential adverse remarks.",
+    "It ranks conflicting precedents by court proximity, specialized division, and judgment date, then compiles the final eight-section report."
+  ],
+  "requirements": [
+    "Optional: a connected Chinese case-retrieval MCP server or API (such as PKULaw MCP, which requires a PKULaw account and API token) to fetch real judgments automatically."
+  ],
+  "examplePrompts": [
+    "Find similar Chinese court cases on whether affiliated companies share joint liability due to financial confusion.",
+    "Extract legal search keywords and query groups for this construction subcontracting payment dispute.",
+    "Compare these three judgments against my client's facts and group them by similarity and opposite outcomes.",
+    "Draft a structured like-case retrieval report for a one-person company shareholder liability defense."
+  ],
+  "tags": [
+    "legal research",
+    "case law",
+    "china law",
+    "litigation",
+    "precedents"
+  ]
+}

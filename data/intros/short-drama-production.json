@@ -1,0 +1,48 @@
+{
+  "tagline": "Coordinates AI short drama production from script to rough cut with dependency tracking, approvals, and rework control.",
+  "overview": [
+    "Producing a multi-shot AI short drama often breaks down when one character or scene edit invalidates dozens of generated clips. Written in Chinese for AI video directors and producers, this production coordinator acts as a central project manager rather than a scriptwriter or artist, tracking stages, asset hashes, approvals, and paid video jobs across a 16:9 pipeline.",
+    "Instead of firing off expensive video prompts blindly, it stores project state in a production.json file, enforces human sign-off before paid MiniMax H3 or CompShare H3 video batches, and propagates stale flags whenever upstream files change. It also generates free offline HTML storyboards for shot-by-shot review, runs realism audits on functional sets, and separates Fish Audio voice cloning from final masters.",
+    "You finish with auditable job manifests, sequential rough-cut edit plans assembled with local FFmpeg, and clear rework logs tied to each episode and shot. It stays focused on orchestration rather than replacing specialized writing or art tools, does not handle lip-sync repair, color grading, or multi-track editing, and requires your own accounts for paid video or voice generation."
+  ],
+  "capabilities": [
+    "Tracks dependencies and file hashes in production.json to flag stale downstream assets",
+    "Builds free offline HTML storyboards and multi-grid images for shot-by-shot review",
+    "Runs preflight realism audits to verify functional props and set layouts before rendering",
+    "Enforces explicit user approval and test pilots before submitting paid video batches",
+    "Connects to MiniMax official H3, CompShare H3, and Fish Audio voice workflows",
+    "Creates sequential rough-cut edit plans and assembles video via local FFmpeg"
+  ],
+  "useCases": [
+    "You are producing a multi-episode AI short drama and changed a character design, so you need to know which shots must be re-approved.",
+    "You want to review an episode's shot plan, reference images, and generated clips in a visual HTML storyboard before spending credits on a batch run.",
+    "You already have a finished script or storyboard package and want to manage H3 sample clips, Fish Audio voiceovers, and a rough cut.",
+    "You want to test a complete offline production tracking demo before connecting any paid video or audio API keys."
+  ],
+  "howItWorks": [
+    "Initializes a project tracking file (production.json) at 16:9 (1920x1080, 24 fps) or inherits your existing script and storyboard specs.",
+    "Registers creative files by stage, hashes their dependencies, and marks downstream items stale whenever an upstream file changes.",
+    "Generates an interactive HTML storyboard or multi-grid review sheet and pauses at approval gates until you confirm scope and budget.",
+    "Dispatches approved pilot or batch jobs to MiniMax H3, CompShare H3, or Fish Audio using keys from your local environment.",
+    "Plans and executes a sequential rough cut with FFmpeg and records quality-control notes for any needed rework."
+  ],
+  "requirements": [
+    "Node.js 18 or higher for state management scripts and HTML storyboard generation",
+    "Python 3.10 or higher if using the CompShare H3 job adapter",
+    "FFmpeg and ffprobe installed locally for rough-cut video assembly",
+    "API keys/accounts for MiniMax H3, CompShare, or Fish Audio if generating paid video or voice assets (optional for offline planning)"
+  ],
+  "examplePrompts": [
+    "Initialize a 16:9 AI short drama production project from this script and show me the status.",
+    "Generate an offline HTML storyboard for episode 1 so I can review the shots and mark rework notes.",
+    "I updated the scene 2 art reference—check which downstream tasks are stale and need re-approval.",
+    "Prepare a single H3 pilot video job for shot E01-03 and wait for my cost confirmation before submitting."
+  ],
+  "tags": [
+    "short-drama",
+    "ai-video",
+    "production",
+    "storyboard",
+    "chinese"
+  ]
+}

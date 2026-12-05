@@ -1,0 +1,45 @@
+{
+  "tagline": "Converts Markdown files into print-ready typeset PDFs with mixed Chinese-Latin fonts, tables, callouts, formulas, covers, and bookmarks.",
+  "overview": [
+    "Lov Any2pdf helps writers, researchers, and technical teams turn Markdown documents into polished, print-ready PDF reports without struggling with LaTeX setup or broken Asian character boxes. Built around Python's ReportLab library and tested heavily on Chinese technical reports, it cleanly handles mixed Chinese, Japanese, Korean, and Latin text alongside fenced code blocks, wide tables, and callout boxes.",
+    "Before generating the PDF, the agent presents an interactive multiple-choice setup menu (prompted in Chinese by default) so you can pick from ten visual themes—such as Warm Academic, Classic Thesis, Tufte, IEEE Journal, Chinese Red, Ink Wash, GitHub, and Nord—plus optional frontispiece art, watermarks, and back-cover branding. Behind the scenes, its conversion script manages automatic font switching, preserves code indentation, scales local or remote images, and creates clickable sidebar bookmarks.",
+    "You get a finished A4 or Letter PDF complete with an optional cover page, clickable table of contents, page headers and footers, and rendered math formulas when Matplotlib is available. It relies on system fonts already installed on macOS or standard font packages on Linux, and supports custom theme JSON files when brand colors are needed."
+  ],
+  "capabilities": [
+    "Converts Markdown files into styled A4 or Letter PDFs using ten built-in academic, editorial, and technical color themes.",
+    "Automatically switches fonts between Latin and CJK text so mixed Chinese, Japanese, Korean, and English paragraphs wrap cleanly.",
+    "Preserves indentation and line breaks in fenced code blocks and adjusts table column widths proportionally.",
+    "Renders Obsidian-style callouts, blockquotes, local or remote images, emoji fallbacks, and LaTeX-style math formulas.",
+    "Adds cover pages, clickable tables of contents, PDF sidebar bookmarks, custom watermarks, and back-cover disclaimers.",
+    "Generates an optional AI-illustrated or local frontispiece image to sit right after the cover page."
+  ],
+  "useCases": [
+    "You wrote a bilingual Chinese-English technical whitepaper in Markdown and need a clean PDF with proper Songti and Palatino typography.",
+    "You have Obsidian notes containing callout blocks, code snippets, and embedded diagrams that you want to share as a formatted client report.",
+    "You want to add a cover page, confidential watermark, and back-cover contact banner to a project specification before sending it out."
+  ],
+  "howItWorks": [
+    "Prompts you with a single interactive choice menu to select one of ten color themes, optional frontispiece art, watermarks, and back-cover details.",
+    "Generates a custom frontispiece illustration first if you choose AI artwork, then maps your selections to command-line options.",
+    "Preprocesses the Markdown to normalize headings, wraps mixed CJK and Latin segments in matching fonts, and builds styled ReportLab flowables.",
+    "Compiles the PDF with clickable bookmarks, headers, footers, and optional Matplotlib-rendered math formulas."
+  ],
+  "requirements": [
+    "Python 3.8 or newer with the reportlab library installed.",
+    "Optional: matplotlib installed for rendering display math formulas as embedded images.",
+    "Linux users need system CJK, monospace, and emoji fonts such as Noto CJK, DejaVu, and Noto Color Emoji (macOS uses pre-installed Palatino, Songti SC, and Menlo)."
+  ],
+  "examplePrompts": [
+    "Convert report.md into a professionally typeset PDF using the warm-academic theme with a cover page and table of contents.",
+    "Turn my bilingual Chinese and English architecture notes in Markdown into an A4 PDF with an internal-only watermark.",
+    "Format this research summary from Markdown into a clean Tufte-style PDF with clickable sidebar bookmarks.",
+    "Generate a Chinese Red themed PDF from whitepaper.md and create a matching frontispiece image for the cover."
+  ],
+  "tags": [
+    "markdown",
+    "pdf",
+    "typesetting",
+    "cjk",
+    "reports"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "tagline": "Expands a one-sentence Chinese cultivation story idea into full season plans, asset prompts, scripts, and video handbooks.",
+  "overview": [
+    "Xuanhuan Manju is a Chinese-language production template built for solo creators and small studios making Eastern dark-fantasy and cultivation AI motion comics. Starting from a single sentence, it walks you through five structured stages to produce everything needed for a vertical 9:16 series—defaulting to thirty four-minute episodes in a dark 2.5D animated style aimed at fast-paced action viewers.",
+    "Rather than generating loose plot summaries, the template enforces production-grade consistency across every stage. It creates a season plan with power tiers, foreshadowing tables, and paid-episode cliffhangers; builds copy-ready image prompts for character turnarounds, injury states, props, empty sets, and black-background effects; writes dialogue-timed scripts; and outputs per-episode director handbooks pairing static storyboard frame prompts with multi-image-anchored video generation blocks.",
+    "Because a full season is huge, it works in labeled batches on chat platforms—waiting for your go-ahead to continue—or writes organized markdown folders when file tools are available. It also builds in strict continuity checklists, content-rating guardrails, and social release packs with cover prompts and teaser plans, though actual image, video, and voice rendering still happens in your external AI tools."
+  ],
+  "capabilities": [
+    "Turns a one-line cultivation premise into a 13-part season plan covering worldbuilding, power tiers, and episode hooks.",
+    "Generates copy-ready AI image prompts for a master style card, character turnarounds, outfits, injuries, props, and empty scenes.",
+    "Writes episode scripts of 4 to 7 scenes with strict dialogue word counts, cold opens, and cliffhanger beats.",
+    "Produces director handbooks with exact shot timelines, static storyboard frame prompts, and image-anchored video prompts.",
+    "Checks shot continuity across lighting direction, screen axis, character positions, injury progression, and 4-character-per-second lip sync.",
+    "Assembles per-episode release packs with 3:4 and 4:3 cover prompts, end cards, teasers, titles, tags, and AI-disclosure notes."
+  ],
+  "useCases": [
+    "You have a one-sentence cultivation revenge idea and want a complete 30-episode vertical motion-comic production blueprint.",
+    "You are generating AI comic episodes and keep losing character consistency, so you need structured reference cards and shot anchors.",
+    "You already finished episode planning and want shot-by-shot storyboard image prompts and paste-ready video prompts for Episode 1."
+  ],
+  "howItWorks": [
+    "Takes your one-sentence story idea, fills in sensible vertical-drama defaults in a project card, and drafts the season plan in batches.",
+    "Builds the full-season asset prompt library in order—characters, props, scenes, and effects—anchored to one master style image.",
+    "Writes episode scripts with counted spoken dialogue and progress tracking matching the season outline.",
+    "Outputs per-episode director handbooks with storyboard and video prompts, continuity checks, and platform release packs."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "An expelled outer-sect servant finds a cracked bronze bell that devours spiritual energy—start the cultivation motion-comic plan.",
+    "Continue to the next batch of character and prop asset prompts for my cultivation series.",
+    "Write the Episode 1 director handbook with storyboard image prompts and anchored video prompts.",
+    "Create the release pack for Episode 3, including 3:4 and 4:3 cover prompts and teaser copy."
+  ],
+  "tags": [
+    "ai manju",
+    "cultivation",
+    "vertical video",
+    "storyboarding",
+    "chinese"
+  ]
+}

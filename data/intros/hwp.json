@@ -1,0 +1,47 @@
+{
+  "tagline": "Reads, creates, edits, fills forms, stamps seals, and previews Korean Hangul (.hwp and .hwpx) documents.",
+  "overview": [
+    "Designed for anyone working with Korean official documents, business plans, contracts, or government forms, this tool lets an AI read, build, and edit both legacy binary .hwp (HWP 5.0) files and modern XML-based .hwpx files. It handles Hangul Word Processor documents natively rather than Microsoft Word (.docx) files, and supports Korean and English workflows.",
+    "Instead of converting files back and forth—which often breaks Korean tables and layouts—the bundled Node.js and Python scripts edit each format directly in place using a vendored WebAssembly engine (rhwp WASM) and XML tools. It includes 15 visual themes with Hancom-verified fonts, cell-by-cell table editing, chart and equation insertion, a privacy-first Secure Fill mode that populates personal data forms without exposing sensitive details to the AI's chat history, and a seal stamper for adding transparent signature PNGs or generating red Korean name stamps.",
+    "After editing, it launches a local browser viewer or shares a static browser drop-in viewer for quick visual feedback. Note that PDF and DOCX conversion are not supported yet, adding images to existing 50-plus-page .hwp forms can cause compatibility issues, and final layout verification still requires opening the file in Hancom Docs (web) or Hancom Office (desktop)."
+  ],
+  "capabilities": [
+    "Extracts plain text, structured Markdown, and table cell layouts from .hwp and .hwpx files.",
+    "Creates formatted .hwp and .hwpx documents from scratch using 15 built-in Hancom-compatible themes.",
+    "Edits existing .hwp and .hwpx files in place, preserving tables, borders, styles, and margins.",
+    "Fills personal-data forms via Secure Fill so private values bypass the AI chat context.",
+    "Stamps transparent signature or seal PNGs onto anchor text or generates red four-character stamps.",
+    "Inserts charts, math equations, shapes, text boxes, headers, footers, footnotes, and multi-column layouts.",
+    "Previews documents visually via a local web viewer or static browser drag-and-drop page."
+  ],
+  "useCases": [
+    "You received a Korean government .hwp application form and need to fill out table cells accurately without breaking its layout.",
+    "You want to extract text and budget tables from an old .hwp report into Markdown for translation or summary.",
+    "You need to draft a new Korean business plan or official notice in .hwpx format with styled headings, tables, and a footer.",
+    "You want to stamp your signature or company seal image onto a contract's signature line and preview the result."
+  ],
+  "howItWorks": [
+    "The agent inspects the file's header bytes and structure with extract_text.js to distinguish .hwp from .hwpx and map table cells.",
+    "For new files or .hwp edits, it batches all changes into one JSON payload piped to create.js; for .hwpx files, it runs hwpx-edit.js directly on the XML.",
+    "When filling personal data forms, it runs secure-fill.mjs so values are read directly from your profile file without entering the conversation.",
+    "It opens the bundled preview server (preview-server.js) or gives a browser viewer link for quick inspection before you verify in Hancom Docs or Hancom Office."
+  ],
+  "requirements": [
+    "Node.js 18 or newer (required libraries are bundled; no npm install needed)",
+    "Python 3.9 or newer for .hwpx XML validation/packing (plus Pillow only if generating a red Korean seal image)",
+    "Hancom Docs (web) or Hancom Office (desktop) recommended for final compatibility verification"
+  ],
+  "examplePrompts": [
+    "Extract the text and tables from this Korean .hwp report as Markdown.",
+    "Create a new monthly business report in .hwpx format using the corporate theme.",
+    "Fill in the company name and budget cells in this .hwp application form without breaking the table.",
+    "Stamp my signature PNG onto the signature marker in this .hwpx contract and preview it."
+  ],
+  "tags": [
+    "hwp",
+    "hwpx",
+    "korean",
+    "documents",
+    "forms"
+  ]
+}

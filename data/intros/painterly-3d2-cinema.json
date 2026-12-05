@@ -1,0 +1,46 @@
+{
+  "tagline": "Turns a one-sentence film idea into Chinese Midjourney V8.1 and Seedance prompt packages for 3D-to-2D animated shorts.",
+  "overview": [
+    "Aimed at indie animators, directors, and AI video creators, this skill expands a single sentence into a full Chinese prompt pipeline for painterly 3D-to-2D cel-shaded animated shorts. Whether you need a complete 15-to-45-second action short or just a character sheet or storyboard, it structures every stage from story direction to final video beats.",
+    "What sets it apart from ad-hoc prompting is its strict style and continuity system. It locks a hand-brushed comic look (blocky flat color planes, exaggerated 6.5-to-8-head proportions, geometric creature masks, and warm focal accents), keeps Midjourney V8.1 prompts under character limits with zero parameter flags, splits longer films into 15-second segments, and outputs 15-panel black-and-white action storyboards before translating every panel in order into Seedance video prompts.",
+    "You get ready-to-copy Chinese prompts for Midjourney V8.1 and Seedance at each creative checkpoint, unless you specify another video tool. By design it never calls image or video tools itself; you generate each asset externally and upload the results back so the agent can check continuity before moving to the next stage."
+  ],
+  "capabilities": [
+    "Expand a one-line premise into three story directions and a 15-second segmented timeline.",
+    "Write character concept and 16:9 study-sheet prompts in Chinese under Midjourney V8.1 length limits.",
+    "Design restrained foreground, midground, and background scene prompts matching a cel-shaded film look.",
+    "Generate 15-panel black-and-white action storyboard prompts with varied camera angles per 15-second segment.",
+    "Produce panel-by-panel Seedance video prompts locked to your storyboard references and sound cues.",
+    "Review uploaded Midjourney renders for style consistency and issue targeted revision prompts."
+  ],
+  "useCases": [
+    "You have a one-sentence idea for a stylized fantasy fight short and need a full production prompt pipeline.",
+    "You only want consistent Chinese Midjourney V8.1 character and scene prompts in a rough painted 3D-to-2D style.",
+    "You need a 15-panel action storyboard that keeps continuity across a 30-second or 45-second sequence.",
+    "You have a finished storyboard image and want structured, shot-by-shot Seedance video prompts."
+  ],
+  "howItWorks": [
+    "Turns your initial premise into three story direction cards and waits for you to pick one.",
+    "Locks the logline, conflict, ending shot, and a 15-second-per-segment breakdown table.",
+    "Outputs Chinese Midjourney V8.1 prompts for characters, optional character sheets, and scenes while pausing for your renders.",
+    "Generates one 15-panel black-and-white storyboard prompt per 15-second segment, linking each end state to the next.",
+    "Compiles final Seedance video prompts that map every storyboard panel to camera motion, action beats, and audio."
+  ],
+  "requirements": [
+    "A Midjourney account (V8.1) to generate character, scene, and storyboard images from the prompts",
+    "A Seedance account (or another video generator you specify) to render the segmented video prompts"
+  ],
+  "examplePrompts": [
+    "Turn this one-line idea into a 30-second painterly 3D-to-2D action short prompt package.",
+    "Design a stylized courier character in a rough cel-shaded look and give me a Midjourney V8.1 prompt.",
+    "Create a 15-panel black-and-white action storyboard prompt for Segment 01 of our rooftop chase.",
+    "I uploaded the storyboard image; write the matching Seedance video prompt for Segment 01."
+  ],
+  "tags": [
+    "animation",
+    "midjourney",
+    "seedance",
+    "storyboard",
+    "chinese"
+  ]
+}

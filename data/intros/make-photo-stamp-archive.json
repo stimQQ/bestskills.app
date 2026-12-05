@@ -1,0 +1,42 @@
+{
+  "tagline": "Pair any photograph with a warm-white archival paper panel and a custom hand-pressed ink seal.",
+  "overview": [
+    "Make Photo Stamp Archive turns ordinary photographs into clean, two-panel archival composites for photographers, designers, and visual storytellers. One side preserves your original photo untouched, while the adjacent side displays quiet, warm off-white paper stamped with a custom graphic seal inspired by the subject and paired with a small typewriter caption.",
+    "Rather than pasting a shrunken thumbnail onto a textured background, the skill follows strict visual rules. It inspects the photo first, locks every person, expression, building, and sign against alterations, chooses a seal silhouette suited to the subject (circle, square, arch, panoramic ridge, or custom outline), and renders the stamp with dry-ink wear, halftone grain, and muted spot colors derived from the original scene.",
+    "You receive one flat composite image per source photo, joined by a crisp straight seam with generous blank paper around the stamp. Both English and Chinese revision requests are supported, allowing you to adjust the seal shape, border, scale, corner placement, paper aging, or horizontal versus vertical split without changing the photograph itself."
+  ],
+  "capabilities": [
+    "Pairs a faithfully preserved photo with a warm-white archival paper panel across a straight edge-to-edge seam.",
+    "Selects subject-matched seal shapes including circles, square frames, arches, panoramic ridges, and custom silhouettes.",
+    "Renders stamps with tactile dry-ink texture, worn halftone edges, and subtle color echoes from the original photo.",
+    "Adds a compact faded typewriter title and three-word subtitle neatly beside the seal without covering it.",
+    "Supports targeted English and Chinese revision commands to tweak seal scale, corner position, border, or split direction."
+  ],
+  "useCases": [
+    "You want to turn a series of travel or street photographs into cohesive, gallery-style archival print layouts.",
+    "You have a favorite portrait or architectural shot and want a matching hand-pressed ink stamp beside it.",
+    "You generated a stamp composite and want to move the seal to another corner, shrink it slightly, or switch to a square border."
+  ],
+  "howItWorks": [
+    "You share one or more source photos along with any preferences for seal shape, split direction, or corner placement.",
+    "The agent inspects each photo to lock key details like faces, poses, signs, and colors so nothing gets altered.",
+    "It chooses an appropriate seal silhouette, ink palette, and short typewriter caption, then fills out its image-generation prompt.",
+    "It calls your agent's built-in image generation or editing tool once per photo and checks the output for fidelity.",
+    "If you ask for tweaks—in English or Chinese—it edits the latest composite while keeping the photo panel unchanged."
+  ],
+  "requirements": [
+    "An AI agent equipped with built-in image viewing and image generation or editing tools"
+  ],
+  "examplePrompts": [
+    "Turn this street photo into a left-and-right archival stamp composite with a worn square ink border.",
+    "Create a top-and-bottom photo stamp archive image for each of these three travel photos.",
+    "Make the seal 10 percent smaller, move it to the bottom-right corner, and keep the paper cleaner."
+  ],
+  "tags": [
+    "image",
+    "photography",
+    "archival",
+    "stamp",
+    "design"
+  ]
+}

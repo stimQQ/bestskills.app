@@ -1,0 +1,43 @@
+{
+  "tagline": "Produces structured fundamental and valuation reports for US stocks with Piotroski F-Scores, ROIC vs. WACC, DCF checks, and signal footers.",
+  "overview": [
+    "Stock Eval helps individual investors and equity researchers evaluate US-listed companies through a repeatable, institutional-style fundamental and valuation review. You can generate reports in English by default or switch to Traditional Chinese with Taiwan financial terminology using --lang zh-TW, while keeping core signal labels and machine-readable fields standardized for tools.",
+    "Before calculating anything, the skill requires verifying live prices and latest SEC filing figures via web retrieval or user-pasted data, opening every report with a Data & Sources provenance block and explicitly flagging stale estimates. Its framework covers competitive moat and Porter's Five Forces checks, 3-factor and 5-factor DuPont ROE decomposition, working-capital cycles, 9-point Piotroski F-Scores, ROIC vs. WACC economic value spread, a quick 10-year DCF sensitivity check, management capital allocation, and analyst estimate revisions—plus five sector KPI packs (--sector) for banks, insurers, REITs, biotech, and SaaS.",
+    "Every report finishes with concrete thesis-invalidation triggers, recommended re-run conditions, a visual Investment Signal box (BULLISH, NEUTRAL, or BEARISH with Buy, Hold, or Sell ratings), and a structured JSON footer for downstream tools. All outputs are strictly educational rather than financial advice, and accuracy depends on providing or retrieving live market data."
+  ],
+  "capabilities": [
+    "Verifies live stock quotes and SEC filing metrics upfront, recording as-of dates, sources, and confidence levels.",
+    "Scores financial strength using the 9-point Piotroski F-Score, accruals quality, and 3- or 5-factor DuPont ROE.",
+    "Calculates ROIC vs. WACC value creation spreads alongside a quick 10-year DCF sensitivity table.",
+    "Swaps generic ratios for dedicated sector KPI packs across banks, insurers, REITs, biotech, and SaaS.",
+    "Evaluates management guidance beat rates, insider ownership, analyst consensus revisions, and business/macro risks.",
+    "Outputs thesis-invalidation triggers, a standardized Investment Signal box, and a machine-readable JSON footer."
+  ],
+  "useCases": [
+    "You are researching a US SaaS stock and want NRR, Rule of 40, and CAC payback evaluated instead of generic retail ratios.",
+    "You want a complete fundamental check on a company—including Piotroski F-Score, working capital trends, and ROIC vs. WACC—before buying.",
+    "You need an educational US stock report written in Traditional Chinese with Taiwan financial terminology and clear invalidation triggers."
+  ],
+  "howItWorks": [
+    "You name a US ticker (and optionally pass --sector or --lang zh-TW) and share any latest quotes or filings you already have.",
+    "The agent retrieves or confirms current market price, 52-week range, and recent financial statements, logging them in the Data & Sources header.",
+    "It evaluates company moat, financial health, sector-specific KPIs, DuPont drivers, Piotroski F-Score, ROIC vs. WACC, quick DCF, management track record, and risk matrix.",
+    "It delivers the structured thesis summary, price targets, invalidation rules, Investment Signal box, and JSON footer."
+  ],
+  "requirements": [
+    "Web search access or pasted current market quotes and SEC filing figures (10-K/10-Q) so prices and financials are not estimated from memory."
+  ],
+  "examplePrompts": [
+    "Run a full fundamental evaluation on MSFT using the latest 10-K and current price.",
+    "Evaluate CRWD with --sector saas and show me the key risks and thesis invalidation triggers.",
+    "Analyze Realty Income (O) using the REIT sector pack and check its AFFO payout and debt coverage.",
+    "Evaluate AAPL in Traditional Chinese (--lang zh-TW) with Piotroski F-Score and ROIC vs. WACC."
+  ],
+  "tags": [
+    "stocks",
+    "valuation",
+    "fundamental-analysis",
+    "finance",
+    "dcf"
+  ]
+}

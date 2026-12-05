@@ -1,0 +1,44 @@
+{
+  "tagline": "Researches academic papers online to compile a 6-to-20-page LaTeX literature survey PDF with 60+ verified citations and topic figures.",
+  "overview": [
+    "Graduate students, researchers, and grant writers can produce a structured academic literature survey complete with a classified bibliography table, visual taxonomy diagrams, and compiled PDF output. It communicates in Chinese by default unless asked otherwise and writes the formal paper in English using standard LaTeX—a document typesetting system common in science.",
+    "Unlike ordinary chatbots that invent plausible-sounding references from memory, it enforces an incremental workflow backed by live web searches and fetched abstract pages. Every BibTeX entry must trace back to a URL read during the session, with at least 60 verified citations (100 or more recommended) and strict recency rules for fast-moving fields before any prose drafting begins.",
+    "You end up with a reproducible LaTeX project folder, a compiled main PDF spanning 6 to 20 pages, and a markdown table categorizing surveyed papers, checked against zero undefined citations or margin overflows. It warns honestly when a niche topic lacks enough real papers and always adds a disclosure recommending human expert review."
+  ],
+  "capabilities": [
+    "Plans 12 to 20 targeted search angles tailored to historical depth or recent fast-moving research",
+    "Verifies every citation from fetched arXiv, Semantic Scholar, OpenReview, or publisher URLs with zero memory fabrication",
+    "Builds a classified markdown literature table alongside a 60-to-150-entry BibTeX bibliography",
+    "Creates 6 to 10 evidence-backed survey figures such as taxonomies, timelines, and coverage matrices",
+    "Drafts survey sections in recommended order, writing the abstract last and checking layout margins",
+    "Compiles a reproducible LaTeX and BibTeX project into a verified 6-to-20-page PDF"
+  ],
+  "useCases": [
+    "You are starting a PhD thesis chapter on federated learning in healthcare and need a thorough, citation-verified field map.",
+    "You need a structured 100-citation related-work foundation with a taxonomy diagram for a grant proposal.",
+    "You want to survey recent papers from the past two years in a fast-moving AI subfield without hallucinated references."
+  ],
+  "howItWorks": [
+    "The agent confirms your specific research topic, scope, citation budget, and preferred conversation language, then sets up a timestamped LaTeX run directory.",
+    "It picks a recency posture and incrementally runs web searches and page fetches across 12 to 20 angles until at least 60 verified BibTeX entries are saved.",
+    "Once bibliography freshness passes, it generates 6 to 10 topic-specific diagrams and writes survey sections across turns, persisting progress after each batch.",
+    "Finally, it runs pdflatex and bibtex multiple times, verifies zero undefined citations or overfull layout boxes, and delivers the compiled PDF and literature table."
+  ],
+  "requirements": [
+    "A LaTeX distribution with pdflatex, bibtex, and standard packages such as booktabs installed",
+    "Python 3 for directory setup and bibliography freshness checks",
+    "Web search and web fetch tool access to retrieve and verify real paper metadata"
+  ],
+  "examplePrompts": [
+    "Write a comprehensive literature survey on federated learning in healthcare with at least 80 verified citations and a taxonomy figure.",
+    "Survey recent 2024 to 2026 papers on test-time scaling in reasoning models and compile a full LaTeX PDF.",
+    "Build a focused 6-page survey and classified literature table on protein language models for enzyme design."
+  ],
+  "tags": [
+    "research",
+    "latex",
+    "literature-review",
+    "academic",
+    "citations"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "tagline": "Convert Markdown notes and reports into formatted Word documents with headings, tables, images, code blocks, and page numbers.",
+  "overview": [
+    "Built for writers, analysts, consultants, and developers who draft notes, technical specifications, or analytical reports in Markdown (a lightweight plain-text format) and need to share them as formatted Microsoft Word (.docx) files. It converts headings, data tables, nested lists, code blocks, block quotes, horizontal rules, and local images in one clean export.",
+    "Rather than relying on messy copy-paste from a preview window, it runs a local Node.js script powered by the docx package to build native Word formatting. Headings stay paired with the paragraph below them so titles never dangle at a page break, numbered lists keep their starting numbers, internal anchor bookmarks work alongside web links, and images scale automatically to fit the page.",
+    "You receive a ready-to-open .docx document saved next to your source file or at a custom path, complete with a header title, footer page numbers, and optional author metadata, justified body text, or unshaded code blocks. If an image file cannot be found, the converter inserts a clear red text placeholder instead of failing silently."
+  ],
+  "capabilities": [
+    "Convert Markdown files into native Microsoft Word (.docx) documents with styled headings.",
+    "Preserve tables with shaded headers, horizontal rules, block quotes, and nested lists.",
+    "Keep original starting numbers on numbered lists, including lists inside block quotes.",
+    "Render inline code and code blocks in monospace font with optional gray shading.",
+    "Maintain nested bold, italic, code, and clickable external or internal bookmark links.",
+    "Embed and proportionally scale local images while marking missing files with red placeholders.",
+    "Add document author metadata, header titles, footer page numbers, and optional justified text."
+  ],
+  "useCases": [
+    "You drafted a technical specification or analytical memo in Markdown and need to send it to colleagues as a Word file.",
+    "You want to turn meeting notes containing tables, screenshots, and links into a polished handout with page numbers.",
+    "You need a formatted report with your name in the file properties, a custom header title, and justified body paragraphs."
+  ],
+  "howItWorks": [
+    "Takes your input Markdown path along with optional settings for output path, author, title, code shading, and text justification.",
+    "Installs the pinned Node.js docx dependency inside the skill directory if it is not already set up.",
+    "Runs the local Node.js conversion script to parse Markdown blocks, inline formatting, relative image files, and bookmark anchors.",
+    "Saves the generated .docx file with headers and page-numbered footers, then reports the output file size and block count."
+  ],
+  "requirements": [
+    "Node.js and npm installed locally to run the conversion script and install the docx library"
+  ],
+  "examplePrompts": [
+    "Convert notes.md into a Word document with page numbers.",
+    "Export report.md to deliverables/report.docx with author I. Ivanov and title Analytical Note.",
+    "Generate a .docx file from spec.md with justified body text and no gray shading on code blocks."
+  ],
+  "tags": [
+    "markdown",
+    "docx",
+    "word",
+    "conversion",
+    "documents"
+  ]
+}

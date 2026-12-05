@@ -1,0 +1,43 @@
+{
+  "tagline": "Designs high-click Xiaohongshu and WeChat covers with anchor layouts, HEX palettes, and complete AI image prompts.",
+  "overview": [
+    "Cover Anchor System is made for content creators, marketers, and writers publishing on Chinese social platforms, especially Xiaohongshu (Little Red Book) and WeChat Official Accounts. Written mostly in Chinese, it treats cover design as a click-through decision made in three seconds, balancing clear benefit messaging with a single dominant visual focal point.",
+    "Instead of returning generic layout advice or empty background prompts, the skill picks from six structured templates—Conflict, Number, Screenshot, Emotion, Doodle-Outline Fresh, and Sunlit Scrapbook Cutout—and specifies exact anchor placement, HEX color palettes, font-weight hierarchy, and exact platform ratios such as 3:4 for Xiaohongshu or 3:1 for WeChat article headers.",
+    "It delivers a ready-to-paste prompt for ChatGPT Image 2 or DALL-E designed to generate a finished cover with crisp Chinese title text, tags, and subject in one pass—without hard-coding any author watermarks. It can also score an existing cover on thumbnail readability at 80px width and propose three concrete fixes."
+  ],
+  "capabilities": [
+    "Matches your topic to six cover templates: Conflict, Number, Screenshot, Emotion, Doodle-Outline Fresh, and Sunlit Scrapbook.",
+    "Specifies exact anchor placement, HEX primary and contrast colors, and headline-to-badge weight hierarchy.",
+    "Writes complete ChatGPT Image 2 or DALL-E prompts containing Chinese title text, layout, and platform aspect ratios.",
+    "Supports platform standards including 3:4 and 1:1 Xiaohongshu covers plus 3:1 and 1:1 WeChat Official Account images.",
+    "Diagnoses existing covers on information density, visual anchor, and 80px thumbnail readability, with three fixes and a replacement prompt."
+  ],
+  "useCases": [
+    "You wrote an AI tutorial for Xiaohongshu and need a 3:4 cover prompt with bold numbers and high contrast that reads clearly in a feed.",
+    "Your WeChat Official Account article is getting low open rates and you want a 3:1 header cover anchored around a strong face or screenshot.",
+    "You are posting a travel vlog or lifestyle diary and want a sunlit scrapbook photo-collage or hand-drawn doodle-outline cover.",
+    "You already made a draft cover and want a quick score on why it looks cluttered at thumbnail size plus a replacement prompt."
+  ],
+  "howItWorks": [
+    "You describe your post topic, target platform, audience, and working title—or share an existing cover you want diagnosed.",
+    "The agent selects the matching template from its six-style matrix and loads the corresponding style and measurement rules.",
+    "It outputs a concise design plan with template choice, anchor coordinates, HEX color palette, and type hierarchy.",
+    "It provides a finished-cover prompt with Chinese text and platform dimensions (or a scored critique with a replacement prompt) to run in your image generator."
+  ],
+  "requirements": [
+    "Access to an AI image generator such as ChatGPT Image 2 or DALL-E to render the cover prompts into finished images."
+  ],
+  "examplePrompts": [
+    "Design a Xiaohongshu 3:4 cover plan and ChatGPT Image 2 prompt for my post on 5 free AI study tools",
+    "Diagnose this draft WeChat article cover, score its thumbnail readability, and write a replacement prompt",
+    "Give me a sunlit scrapbook cutout style cover prompt for a weekend Kyoto citywalk vlog",
+    "Create a conflict-style cover layout with HEX colors and headline hierarchy for a productivity comparison post"
+  ],
+  "tags": [
+    "xiaohongshu",
+    "wechat",
+    "cover design",
+    "image prompts",
+    "chinese"
+  ]
+}

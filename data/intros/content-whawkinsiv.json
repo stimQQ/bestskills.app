@@ -1,0 +1,45 @@
+{
+  "tagline": "Helps solo founders pick one high-signal channel, sharpen an authentic angle, and publish voice-matched posts that win customers.",
+  "overview": [
+    "Content is written for solo founders and indie builders who want writing to bring in real customers rather than empty vanity metrics. Instead of churning out generic articles across five networks at once, it guides you through choosing a single platform where your buyers already talk about their problem and committing to it.",
+    "Before a single paragraph is drafted, the skill enforces an angle gate: you must state one clear takeaway and why your piece deserves to exist—such as first-person lessons, real metrics, or an experience-backed counterpoint. It provides structured shapes and word-count targets for social posts, build-in-public updates, blog posts, founder essays, About pages, and newsletter intros.",
+    "After drafting in your voice, it applies three focused editing passes to cut throat-clearing openings, vague filler phrases, and weak wrap-up summaries. It avoids inventing customer stories or fake numbers and expects you to shape drafts with your real experience; it also looks for an ABOUT-ME.md profile if you keep one."
+  ],
+  "capabilities": [
+    "Select one high-potential platform by checking where target customers discuss their problems",
+    "Generate authentic build-in-public topics around launches, tough product decisions, and failures",
+    "Gate every draft on a single clear takeaway and a defensible reason to exist",
+    "Structure drafts for social posts, build-in-public updates, blogs, essays, About pages, and newsletters",
+    "Tighten writing by cutting warm-up paragraphs, vague transitions, and repetitive endings",
+    "Repurpose one strong article into platform-native threads, posts, and newsletter blurbs"
+  ],
+  "useCases": [
+    "You built a niche B2B tool and cannot decide whether to focus your limited writing time on LinkedIn, X, or Reddit.",
+    "You just turned down a big feature request from a customer and want to turn that decision into an honest build-in-public post.",
+    "Your product's About page sounds like generic corporate copy, and you want it rewritten around the real problem you faced.",
+    "You wrote a 1,200-word blog post and want to adapt its best insight into a punchy social thread and newsletter intro."
+  ],
+  "howItWorks": [
+    "Reads your founder background file (ABOUT-ME.md) if available, then identifies the single platform where your audience is most active.",
+    "Chooses a concrete angle from real progress, product decisions, lessons from failure, or problem-solving guides—aiming for 80% standalone value and 20% product tie-in.",
+    "Requires a one-sentence takeaway and original perspective before outlining 3 to 5 beats and writing a specific opening line.",
+    "Drafts in the target format's length and structure, then edits out warm-up intros, filler transitions, and summary conclusions.",
+    "Pairs the finished piece with a specific destination link and suggests how to adapt it across secondary formats."
+  ],
+  "requirements": [
+    "Optional ABOUT-ME.md founder profile file in your workspace if you want drafts matched closely to your background and voice"
+  ],
+  "examplePrompts": [
+    "Help me pick one social platform to focus on for the next three months to reach freelance bookkeepers.",
+    "Turn these real launch numbers and the bug that almost broke onboarding into a 300-word build-in-public update.",
+    "Rewrite our About page in a founder voice so it explains why existing tools failed us and who our product is built for.",
+    "Take this blog post draft, cut the weak intro and ending, and adapt it into a short LinkedIn post."
+  ],
+  "tags": [
+    "founder-marketing",
+    "build-in-public",
+    "copywriting",
+    "content-strategy",
+    "social-media"
+  ]
+}

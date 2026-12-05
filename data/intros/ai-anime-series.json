@@ -1,0 +1,47 @@
+{
+  "tagline": "Writes silent 3D-style animated comedy episodes and aligns character sheets, storyboards, and video prompts for Jimeng Seedance.",
+  "overview": [
+    "This workflow helps video creators build a recurring, dialogue-free animated comedy series starring original characters in a Pixar-like 3D style. Written in Chinese and designed for the Jimeng canvas (or its international version, Dreamina), it turns a one-line episode idea into a complete production package for 15-second, 30-second, or 1-minute shorts.",
+    "Instead of guessing prompts one clip at a time, it locks in character silhouettes, colors, and signature gags inside a series config file, then runs Python scripts to align reference image numbers, storyboard grid panels, and shot timings. It strictly enforces original characters and uses black-and-white sketch storyboards so the video generator animates the action rather than copying static grid panels.",
+    "You still click generate inside the Jimeng canvas yourself, starting with 480p previews before upscaling to high resolution later. Built-in review and editing scripts then let you inspect extracted video frames for character drift or visual errors, reshoot single panels, splice patched clips, and stitch multi-part episodes or longer compilations."
+  ],
+  "capabilities": [
+    "Develops original character rosters with distinct silhouettes, color palettes, and signature comedy abilities",
+    "Scripts 15-second, 30-second, or two-part 60-second silent comedy plots with beat-by-beat shot lists",
+    "Generates aligned prompts for character reference sheets, black-and-white grid storyboards, and Seedance video clips",
+    "Validates shot durations, reference image limits, and grid layouts automatically with Python scripts",
+    "Extracts frame contact sheets from rendered clips to spot visual glitches or off-model characters",
+    "Patches individual storyboard panels or mid-episode clips and stitches full episodes into compilations"
+  ],
+  "useCases": [
+    "You want to launch a recurring short-video animation channel featuring two original animal characters getting into slapstick trouble.",
+    "You already have character reference sheets in Jimeng and need a fresh 30-second episode script with matching storyboard and video prompts.",
+    "Your generated episode looks great overall, except one middle gag fell flat and you want to reshoot and splice just those few seconds.",
+    "You have finished several standalone shorts and want to track used plots to avoid repetition while merging clips into a compilation."
+  ],
+  "howItWorks": [
+    "The agent runs a setup check script to create your series folder, reference library, and episode log.",
+    "You collaborate on original characters and scenes, then generate character turnaround sheets in Jimeng using tailored prompts and save them locally.",
+    "For each episode, the agent checks your log to avoid repeating gags, writes a silent slapstick shot list, and saves the timing structure.",
+    "A Python prompt builder maps character reference numbers to storyboard grid panels and writes aligned Seedance 2.5 omni-reference video prompts.",
+    "After you render clips in Jimeng at 480p, scripts extract review frames for visual inspection and merge or patch final videos with ffmpeg."
+  ],
+  "requirements": [
+    "Python 3.9 or later with the Pillow library installed",
+    "ffmpeg and ffprobe installed for extracting review frames and stitching videos",
+    "A Jimeng or Dreamina account with access to Seedance 2.5 omni-reference image and video generation"
+  ],
+  "examplePrompts": [
+    "Help me start a new AI animated comedy series starring a chubby hamster and a long dachshund in a bakery.",
+    "Write a 30-second silent episode where our cat and mouse fight over a giant watermelon, and build the storyboard prompts.",
+    "Check the rendered video clips for episode 2 and tell me if any frames show broken anatomy or character drift.",
+    "Panel 6 of episode 3 feels slow, so rewrite that gag and give me a patch prompt to replace just that clip."
+  ],
+  "tags": [
+    "animation",
+    "storyboard",
+    "jimeng",
+    "video",
+    "chinese"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "tagline": "Builds a practical brand voice guide with tone shifts, word lists, grammar rules, and 15+ before-and-after copy examples.",
+  "overview": [
+    "A writing-system builder for brand teams, marketers, founders, and content leads who want everyone—and every AI assistant—to sound like the same company. Whether you are defining a brand's personality from scratch or fixing existing copy that feels inconsistent across marketing pages, product screens, and customer support, it organizes how your brand writes into one reference document.",
+    "Instead of stopping at generic adjectives like 'friendly and professional', the skill builds a four-layer system. It defines three to five core voice traits paired with what they are not (such as direct, not blunt), maps how tone adapts across 8 to 15 situations like onboarding, pricing, error messages, and cancellations, sets specific vocabulary and grammar choices, and builds a library of 15 to 25 before-and-after copy examples.",
+    "You end up with a structured markdown voice guide saved to your project folder, ready to plug into CMS templates or AI prompts. To verify the guide actually works, the skill stress-tests it on a fresh writing task and scores each attribute from 1 to 5, flagging gaps in the guidelines before you hand them to your team."
+  ],
+  "capabilities": [
+    "Defines 3 to 5 distinct voice traits paired with clear boundaries on what to avoid.",
+    "Maps context-specific tone shifts across onboarding, pricing, errors, support, legal, and crisis updates.",
+    "Establishes concrete vocabulary rules, banned phrases, jargon stance, and grammar preferences.",
+    "Builds a library of 15 to 25 nuanced before-and-after copy rewrites across key content types.",
+    "Audits existing marketing or product writing to spot off-voice patterns and inconsistencies.",
+    "Stress-tests the finished guide against a fresh brief and scores adherence on a 1 to 5 scale."
+  ],
+  "useCases": [
+    "Your marketing site sounds witty while your in-app error messages sound robotic, and you want one unified system.",
+    "You are hiring freelance writers or using AI tools and need concrete rules plus examples they can follow.",
+    "Your startup is moving upmarket and needs to evolve its casual early voice into something more authoritative.",
+    "You want to audit ten existing landing pages and emails to pin down why the copy feels off."
+  ],
+  "howItWorks": [
+    "Reviews your brand positioning, audience, reference brands, and any existing writing samples you provide.",
+    "Establishes core voice attributes with explicit guardrails and maps tone shifts across real user contexts.",
+    "Sets vocabulary preferences, grammar habits, and anti-patterns, then writes at least 15 paired copy examples.",
+    "Stress-tests the rules on a sample prompt, scores each trait, and saves the complete guide as a markdown file."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Create a brand voice and tone guide for our developer-focused cloud backup startup.",
+    "Audit these six onboarding emails and product error messages to figure out why our voice feels inconsistent.",
+    "Turn our rough brand values into a practical voice guide with word lists and 15 before-and-after examples.",
+    "Adapt our brand voice guidelines so our tone stays respectful during account cancellation and outage updates."
+  ],
+  "tags": ["brand voice", "copywriting", "tone", "style guide", "writing"]
+}

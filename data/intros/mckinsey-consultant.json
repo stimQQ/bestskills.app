@@ -1,0 +1,44 @@
+{
+  "tagline": "Guides business research into structured McKinsey-style issue trees, Excel workbooks, and polished slide decks.",
+  "overview": [
+    "Mckinsey Consultant is a Chinese-language strategic research and slide-building system designed for business analysts, product managers, and management consultants tackling complex commercial questions. Starting from an explicit scope definition, it breaks problems into mutually exclusive issue trees, builds testable hypotheses, and turns verified findings into executive-ready PowerPoint decks and spreadsheets.",
+    "To keep long decks accurate without overwhelming the assistant's memory, the skill loads reference specs on demand and generates a complete Dummy Pages blueprint first—explicitly tagging each slide as independent, forward-dependent, or backward-dependent so summaries wait for supporting data. During slide creation, it runs a strict page-by-page loop: searching web sources, logging raw numbers and source URLs in Excel, building the slide, running a six-point check, and clearing temporary search clutter before moving on.",
+    "It also lets you pause and resume multi-slide projects across separate chat sessions using your saved Dummy Pages file, Excel workbook, and partial presentation, and can produce an accompanying Word report on request. The full workflow is written in Chinese and relies on web search plus Python presentation and spreadsheet tools."
+  ],
+  "capabilities": [
+    "Frames business questions with explicit in-scope and out-of-scope boundaries before launching research.",
+    "Builds MECE issue trees and hypothesis trees backed by targeted web searches and full source URLs.",
+    "Creates a resumable Dummy Pages blueprint mapping slide layouts, chart types, data needs, and inter-page dependencies.",
+    "Generates slides one page at a time alongside structured raw-and-final data sheets in Excel.",
+    "Applies iterative visual fixes for color contrast, text density limits, sharp-corner boxes, and chart label spacing.",
+    "Supports resuming unfinished decks across new conversations and optionally exporting a matching Word summary."
+  ],
+  "useCases": [
+    "You need a 20-slide market entry deck on China's electric vehicle sector with every chart tied to a verifiable source URL.",
+    "You want to structure a messy growth strategy question into a clean issue tree and slide storyboard before collecting data.",
+    "You built slides 1 through 8 yesterday and need to continue generating the remaining dependent summary pages in a fresh chat."
+  ],
+  "howItWorks": [
+    "Clarifies your core business question, scope, and deliverable format with one or two focused questions.",
+    "Decomposes the problem into an issue tree and hypotheses using quick web searches, then outputs a full Dummy Pages blueprint with page dependency tags.",
+    "Loops slide by slide: checks dependencies, runs targeted searches, logs raw figures and URLs in Excel, generates the PowerPoint slide, runs a self-check, and pauses for your go-ahead.",
+    "Refines any visual overflow or contrast issues through iterative checks and optionally produces a companion Word report."
+  ],
+  "requirements": [
+    "Web search capability to gather current market data and verifiable source URLs for each slide.",
+    "Python with python-pptx and Excel or Word document tools to generate and edit the deliverable files."
+  ],
+  "examplePrompts": [
+    "Analyze growth opportunities in China's specialty coffee market and build a McKinsey-style research deck.",
+    "Create an issue tree and Dummy Pages blueprint for evaluating our B2B software expansion into Southeast Asia.",
+    "Here is my DummyPages.md, Excel workbook, and partial deck—please continue generating from slide 9.",
+    "Review slides 4 through 7 for text density and color contrast issues, then also prepare a Word executive summary."
+  ],
+  "tags": [
+    "consulting",
+    "slides",
+    "strategy",
+    "research",
+    "powerpoint"
+  ]
+}

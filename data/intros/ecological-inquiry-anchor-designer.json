@@ -1,0 +1,42 @@
+{
+  "tagline": "Turns a local pond, garden, or tree into a sustained science or geography inquiry unit.",
+  "overview": [
+    "Ecological Inquiry Anchor Designer is built for primary and secondary teachers who want students to learn science or geography directly from a real living system outside their classroom. Instead of teaching abstract textbook biomes, it anchors an entire unit in one specific place students can revisit, such as a school pond, a mature oak tree, raised garden beds, or even an overgrown patch of ground behind a fence.",
+    "Rather than just brainstorming generic outdoor activities, the skill applies place-based education frameworks from David Sobel, David Orr, Robin Wall Kimmerer, and Louise Chawla. It avoids starting with frightening global crises that trigger disengagement, and instead structures a four-phase sequence—meeting the ecosystem, investigating with real measurements, connecting findings to curriculum concepts, and acting as stewards.",
+    "You give the agent your local ecosystem and curriculum goal, plus optional details like student age, timeframe, or local experts. It returns a driving question, week-by-week field investigations, data-collection tables, curriculum mappings, ecological literacy goals, and a practical stewardship plan. A single inquiry works best when teachers can protect regular outdoor observation time across a term."
+  ],
+  "capabilities": [
+    "Generates a driving inquiry question rooted in real observations of your chosen local ecosystem.",
+    "Structures four sequential phases from silent first encounter to long-term stewardship.",
+    "Designs weekly fieldwork activities with concrete data-collection tasks and simple tools.",
+    "Maps direct ecosystem observations onto required science or geography curriculum objectives.",
+    "Builds a stewardship plan so students give practical care back to the site they study.",
+    "Scales down to small spaces like window boxes or compost bins when grounds are limited."
+  ],
+  "useCases": [
+    "You teach Year 7 science and want students to learn food webs and interdependence using your algae-heavy school pond.",
+    "You want to turn a 150-year-old oak tree visible from your classroom window into a term-long seasonal observation project.",
+    "Your school lacks woodland or wetlands, so you need a real ecological investigation built around three herb beds or a small courtyard.",
+    "You are planning a geography unit on human impact and want students to test water quality and design a natural fix."
+  ],
+  "howItWorks": [
+    "You describe the specific local ecosystem—including size, species, and any visible changes—alongside the curriculum objective and optional grade level or schedule.",
+    "The agent identifies what makes that living system educationally rich and frames a curiosity-driven central question that avoids fear-based messaging.",
+    "It lays out a multi-week plan across four phases: initial observation, structured sampling and testing, concept synthesis, and student-led care.",
+    "It formats the complete plan with an activity-by-week table, explicit curriculum links, broader systems-thinking outcomes, and ongoing monitoring steps."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Design a 12-week ecological inquiry around our 2m by 3m school pond with frogspawn and algae buildup for Year 7 science on food webs.",
+    "Create a 6-week place-based science unit anchored in three raised vegetable beds at our primary school for ages 8 to 9.",
+    "Help me build a geography inquiry around an overgrown patch behind our school fence covering habitats and human impact.",
+    "Turn a single mature oak tree in our courtyard into a term-long observation and stewardship project for Year 5 students."
+  ],
+  "tags": [
+    "education",
+    "ecology",
+    "curriculum",
+    "place-based",
+    "science"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "tagline": "Turns any topic, article, or script into a narrated hand-drawn explainer video with stroke-by-stroke sketching and handwriting.",
+  "overview": [
+    "A complete production pipeline for educators, storytellers, and short-form video creators who want whiteboard-style hand-drawn explainer videos. Written in Chinese and defaulting to a 2:3 vertical format at 1280 by 1920 pixels and 30 frames per second, it also supports English scripts, speech recognition, and custom aspect ratios. You start with a topic, an article, or a finished narration draft, and the skill handles narrative planning, art direction, voice generation, illustration, animation, and final verification.",
+    "Unlike tools that fade in whole images, this skill builds narration first, measures exact speech timestamps, and budgets every drawing to fit the spoken window. It generates black-ink line art before coloring, maps out body parts or regions, draws strokes in natural order, erases construction lines, colors with marker sweeps, and writes Chinese characters in standard stroke order. Automated lint checks block overlapping ink, silent blank pages, audio hum, or duplicate subtitles.",
+    "You get a rendered MP4 video with a 1-second cover, synced subtitles, optional hand styles holding a pen or brush, subtle drawing sounds, and built-in instrumental background music options. Because it relies on your host AI's image generator alongside local Python audio and rendering tools, it cannot run if your agent lacks image generation, and you still need to watch and listen to the final cut yourself."
+  ],
+  "capabilities": [
+    "Converts topics, articles, or locked scripts into spoken narration, storyboards, and finished MP4 videos.",
+    "Generates voice-overs paragraph by paragraph and checks every clip for hum, noise, and clipping.",
+    "Calculates drawing time budgets from real audio timestamps before generating any artwork.",
+    "Draws line art stroke by stroke, fills color with marker sweeps, and writes Chinese characters in stroke order.",
+    "Includes six selectable hand-and-pen styles plus a pen-only mode and automatic watermark placement.",
+    "Enforces visual, layout, and subtitle-safety checks before assembling the final video."
+  ],
+  "useCases": [
+    "You wrote a popular-science article and want to turn it into a vertical hand-drawn explainer for social media.",
+    "You have a short fable or story and want an illustrated whiteboard video with synchronized voice-over and subtitles.",
+    "You want to explain a complex mechanism step by step using tables, flowcharts, and progressive board drawings.",
+    "You already approved the artwork and audio for an earlier draft and only want to adjust captions or camera timing."
+  ],
+  "howItWorks": [
+    "Shapes your topic or article into a causal narration script, plans a 5-second opening hook, and confirms format options.",
+    "Generates segmented voice-overs via local VoxCPM2, VoiceStudio, or optional cloud speech services and records exact word timing.",
+    "Calculates per-scene drawing budgets, generates clean line art first, adds color, and maps drawing order by region.",
+    "Compiles camera moves, transitions, pen-tip paths, handwriting, and subtitles into a multi-process Python render.",
+    "Runs audio, framing, and single-subtitle checks before delivering the final MP4 and verification records."
+  ],
+  "requirements": [
+    "An AI host with image generation capability (or Codex CLI image support)",
+    "macOS or Linux with Python 3.9+, Pillow, NumPy, SciPy, requests, fontTools, and FFmpeg",
+    "A voice source: local VoxCPM2 (mlx-audio), local VoiceStudio server, your own recordings, or optional Volcengine or Gemini TTS API keys",
+    "Chinese handwriting and regular system fonts (such as macOS Hannotate or Noto CJK on Linux)"
+  ],
+  "examplePrompts": [
+    "Turn this article about Murphy's Law into a 2-minute vertical hand-drawn explainer video.",
+    "Make a narrated whiteboard video in English explaining how compound interest works.",
+    "Create a hand-drawn story video from this script using a brush pen and warm watercolor style.",
+    "Update the subtitles and camera zoom on my existing hand-drawn video project without regenerating the artwork."
+  ],
+  "tags": ["handdrawn", "whiteboard", "explainer", "video", "narration"]
+}

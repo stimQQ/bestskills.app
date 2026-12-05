@@ -1,0 +1,48 @@
+{
+  "tagline": "Turns math concepts, algorithms, and equations into 3Blue1Brown-style animated videos with synced voiceover and subtitles.",
+  "overview": [
+    "Educators, students, and technical creators often want clean visual explainers for mathematical equations, proofs, or code algorithms without learning complex video editing timelines from scratch. This tool produces multi-scene animations using Manim Community Edition, a Python animation engine popularized by 3Blue1Brown, complete with optional spoken narration and timed closed captions.",
+    "Rather than generating disconnected clips, the assistant follows a six-stage production loop: writing spoken lines, generating local speech audio, measuring exact clip durations, coding scene timing to match each sentence, checking subtitle sync with a linter script, and combining video and audio into a single MP4. All project files stay inside a dedicated session folder so your own workspace stays untouched.",
+    "After rendering, it launches a local browser-based video viewer where you can pause on any frame, capture timestamped feedback notes, and paste them back to request targeted fixes. Because each scene lives in its own Python class, only the scenes you revise need to be re-rendered and merged into the updated video."
+  ],
+  "capabilities": [
+    "Generates multi-scene mathematical and algorithmic animations in Python using Manim",
+    "Creates local voiceover audio using Kokoro text-to-speech with no API key needed",
+    "Syncs animation durations and closed captions to measured narration clip lengths",
+    "Supports silent videos as well as 16:9, 9:16 vertical, and 1:1 square formats",
+    "Verifies subtitle timing and audio-video sync before producing the final MP4",
+    "Launches a local browser player with frame-capture notes for scene-by-scene revisions"
+  ],
+  "useCases": [
+    "You are a teacher or student explaining a calculus proof or linear algebra concept and want a narrated 16:9 explainer video.",
+    "You want to visualize how an algorithm in your own codebase works without cluttering your project repository with temporary render files.",
+    "You need a short vertical 9:16 math animation with synced subtitles for social media.",
+    "You reviewed a draft animation, spotted overlapping labels at the 7-second mark, and want just that scene fixed and re-rendered."
+  ],
+  "howItWorks": [
+    "Creates an isolated session folder outside your working directory and writes spoken narration lines if voiceover is enabled.",
+    "Runs a local Kokoro text-to-speech script to generate voiceover audio and exact per-line timestamps.",
+    "Writes a Python Manim script with one class per scene, matching animation run times and subtitle calls to the audio timestamps.",
+    "Lints subtitle timing, renders each scene, merges the clips with FFmpeg, and verifies the final MP4 with ffprobe.",
+    "Opens a local browser video viewer where you can timestamp feedback on specific frames for quick scene updates."
+  ],
+  "requirements": [
+    "Python with Manim Community Edition installed (plus Cairo and pkg-config)",
+    "A LaTeX distribution such as MacTeX for rendering formatted math equations",
+    "FFmpeg and ffprobe installed for combining scenes and audio",
+    "Optional local Kokoro and soundfile Python packages for built-in voiceover generation (no API key required)"
+  ],
+  "examplePrompts": [
+    "Create a narrated 16:9 Manim animation explaining how Bayes' theorem works.",
+    "Animate the sorting algorithm in my Python file as a silent 1:1 square video.",
+    "Make a 3Blue1Brown-style explainer of eigenvalues and eigenvectors with voiceover.",
+    "At 0:07 in Scene 3 the equation overlaps the axis—fix that scene and update the video."
+  ],
+  "tags": [
+    "manim",
+    "animation",
+    "math",
+    "video",
+    "voiceover"
+  ]
+}

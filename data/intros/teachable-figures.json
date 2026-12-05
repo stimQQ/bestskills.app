@@ -1,0 +1,44 @@
+{
+  "tagline": "Turns lessons, technical concepts, and mechanisms into interactive predict-try-explain web figures that challenge learner misconceptions.",
+  "overview": [
+    "Educators, parents, and curriculum designers can turn static lessons, articles, chapters, or technical concepts into interactive browser experiments. Instead of building passive illustrations or plain charts, it creates working figures where learners predict an outcome, adjust a cause, observe the immediate effect, and explain what changed in their own words.",
+    "Rather than jumping straight into code, it runs a short guided interview to clarify the audience, core claim, and target misconception, then separates the underlying truth model from the visual renderer. Depending on the subject, it selects a 2D SVG diagram, an isometric clickable device, a cutaway mechanical assembly, or a turning 3D view while preserving host app accessibility and keyboard controls.",
+    "You receive a standalone offline HTML page or a drop-in component tailored to your existing teaching platform, along with an optional local markdown workspace to track lessons, learning plans, and learner observations. It explicitly avoids plain data dashboards, static posters, full courses, or claims of clinical and engineering-grade simulation accuracy."
+  ],
+  "capabilities": [
+    "Designs predict-try-explain learning widgets around one specific causal claim and likely misconception",
+    "Supports presenter mode for live teaching and self-learner mode with prerequisite diagnostic questions",
+    "Selects between 2D SVG, isometric devices, mechanical cutaways, and turning 3D views",
+    "Tracks learner progress, lesson plans, and misconceptions in optional markdown workspace files",
+    "Verifies keyboard access, 360px mobile layouts, reduced-motion fallbacks, and visual fidelity with browser scripts"
+  ],
+  "useCases": [
+    "You are explaining gear ratios or transformer attention in a blog post and want readers to test predictions before seeing the rule.",
+    "You teach a live class and need a clean classroom figure with step-by-step focus highlights and minimal on-screen clutter.",
+    "You are studying a complex biological or mechanical system solo and want an interactive cutaway that probes your assumptions first.",
+    "You already shipped a teaching widget and want to evolve it based on exported records of where learners got stuck."
+  ],
+  "howItWorks": [
+    "The agent checks your project for an existing learner workspace or host lesson framework and reads its conventions.",
+    "Unless you request direct generation, it asks up to five focused questions about your audience, misconception, visual fidelity, and controls.",
+    "It drafts a teaching specification mapping the claim, wrong predictions, focus steps, and a single pure-function model.",
+    "It builds the interactive HTML, SVG, or React component using bundled isometric and mechanical kits when needed.",
+    "Verification scripts inspect mobile widths, keyboard navigation, reduced-motion states, and geometry overlaps before delivery."
+  ],
+  "requirements": [
+    "Node.js and a local Chrome or Chromium browser if running the optional screenshot and interaction verification scripts"
+  ],
+  "examplePrompts": [
+    "Turn this explanation of how a four-stroke engine works into a standalone interactive cutaway figure for high school students.",
+    "Create a self-learner widget showing why changing sampling temperature alters token probabilities, starting with a prediction question.",
+    "Build a presenter-mode isometric cache simulator I can step through while lecturing, with minimal on-screen text.",
+    "Just build a direct standalone HTML figure demonstrating Moon phases in 3D without asking setup questions."
+  ],
+  "tags": [
+    "education",
+    "interactive",
+    "visualization",
+    "learning",
+    "svg"
+  ]
+}

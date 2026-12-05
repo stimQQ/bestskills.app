@@ -1,0 +1,43 @@
+{
+  "tagline": "Reviews contracts in English or Chinese to flag hidden risks, spot missing clauses, and suggest practical edits.",
+  "overview": [
+    "Contract Review helps employees, freelancers, founders, and small business teams spot trouble before signing employment agreements, NDAs, service contracts, or leases. Working in both English and Chinese, it checks your draft against common legal traps and regional rules across the United States (including California, Texas, and New York nuances), the European Union, China, and the United Kingdom.",
+    "Instead of giving a vague skim, it asks which side of the table you are on and which jurisdiction applies, then scans for fifteen specific red, yellow, and low-priority flags—such as unlimited liability, overly broad intellectual property assignment, one-sided termination, missing GDPR data clauses, auto-renewal traps, and unenforceable non-competes—while verifying fifteen standard elements from payment schedules to signature blocks.",
+    "You receive a structured Contract Analysis Report with an overall risk rating, exact clause quotes, plain-English explanations of what could go wrong, and prioritized negotiation points grouped by must-change and nice-to-have. It clearly states that it provides general guidance rather than formal legal advice and recommends consulting a qualified attorney for major deals."
+  ],
+  "capabilities": [
+    "Scans employment contracts, NDAs, service agreements, and leases in English or Chinese for 15+ risk patterns.",
+    "Sorts issues into high, medium, and low severity—covering unlimited liability, broad IP grabs, auto-renewals, and non-competes.",
+    "Checks 15 standard completeness items including party names, scope, payment terms, governing law, and execution blocks.",
+    "Applies jurisdiction-specific context for the US (CA, TX, NY), EU (GDPR, notice periods), China (Labor Contract Law), and UK.",
+    "Quotes exact problematic sections and gives plain-English impact notes plus specific replacement wording to propose.",
+    "Answers follow-up questions about individual clauses, worst-case scenarios, or industry norms as you negotiate revisions."
+  ],
+  "useCases": [
+    "You received a new job offer with an intellectual property and non-compete clause and want to know what is standard in California.",
+    "A client sent a 12-page service agreement with net-90 payment terms and broad indemnification, and you need a negotiation list.",
+    "You are drafting a vendor contract and want to make sure essential clauses like force majeure and termination notice are not missing."
+  ],
+  "howItWorks": [
+    "Takes your uploaded PDF, Word document, or pasted contract text along with your role, contract type, and jurisdiction.",
+    "Extracts the document text and checks each section against built-in risk patterns, completeness rules, and regional law notes.",
+    "Grades findings by severity, quotes the exact clauses at issue, and drafts practical edits tailored to your side of the deal.",
+    "Outputs a structured Contract Analysis Report with a must-change negotiation priority list and a standard non-legal-advice disclaimer."
+  ],
+  "requirements": [
+    "Document text extraction support (such as the optional office-mcp tools or native PDF/DOCX reading) if reviewing binary files rather than pasted text."
+  ],
+  "examplePrompts": [
+    "Review this employment contract—I am the employee and the company is based in California.",
+    "Check this freelance service agreement for hidden liability or IP risks and list what I should negotiate first.",
+    "Is a 3-year non-compete clause normal in China or the US, and what compensation rules apply?",
+    "Explain Section 8 of this NDA in plain English and tell me the worst-case risk if I sign it as written."
+  ],
+  "tags": [
+    "contracts",
+    "legal review",
+    "risk analysis",
+    "negotiation",
+    "office"
+  ]
+}

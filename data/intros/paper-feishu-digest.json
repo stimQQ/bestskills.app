@@ -1,0 +1,45 @@
+{
+  "tagline": "Fetches recent arXiv papers, ranks them by keyword relevance, builds a Chinese digest, and optionally posts it to Feishu.",
+  "overview": [
+    "Paper Feishu Digest helps Chinese-speaking researchers and AI teams stay current with daily preprints on arXiv, the open academic archive. Out of the box, it monitors computer science categories such as AI and Computation and Language over a 24-hour window, filtering for topics like agents, reasoning, retrieval-augmented generation, and safety reviews to produce a ranked Chinese top-10 reading digest.",
+    "Instead of letting the AI improvise search queries, the agent runs a bundled Python script against the official arXiv Atom API and formats results using a standard message template. Each paper entry lists its title, link, abstract, core contribution, limitations, and a brief reading verdict. It evaluates contributions and caveats conservatively from the abstract alone and labels the digest as an abstract-based quick filter rather than a full-paper review.",
+    "You can keep the digest local as Markdown or JSON files, or push it directly to a group chat in Feishu (ByteDance's workplace messaging platform, known globally as Lark) by passing a webhook URL. Webhook posting is strictly opt-in, and local files are still saved safely if a push fails."
+  ],
+  "capabilities": [
+    "Fetches recent arXiv preprints via a built-in Python script using customizable categories and time windows.",
+    "Ranks papers conservatively by keyword match score and recency, keeping the top results.",
+    "Generates Chinese digests listing each paper's title, link, abstract, core contribution, limitation, and reading note.",
+    "Saves clean Markdown and JSON digests locally for offline reading or archiving.",
+    "Sends formatted digest messages to a Feishu group webhook only when explicitly requested.",
+    "Marks every evaluation clearly as an abstract-only screening rather than a full-text review."
+  ],
+  "useCases": [
+    "You want a daily Chinese summary of the top 10 arXiv papers on AI agents and reasoning posted to your team's Feishu channel.",
+    "You need an offline Markdown watchlist of the last 48 hours of retrieval-augmented generation papers without sending any chat notifications.",
+    "You want to track a custom set of arXiv categories and keywords and export structured JSON for your personal reading tracker."
+  ],
+  "howItWorks": [
+    "The agent reads your requested arXiv categories, hour window, keywords, result count, and optional Feishu webhook settings, or applies defaults.",
+    "It executes the bundled Python fetcher script to query the arXiv Atom API and score matching papers.",
+    "It formats the ranked list using the built-in Chinese message template, keeping judgments grounded strictly in abstracts.",
+    "It delivers local Markdown or JSON output and pushes to your Feishu webhook only if you supplied the URL and asked to post."
+  ],
+  "requirements": [
+    "Python 3 installed locally to run the arXiv fetching and formatting script.",
+    "Internet access to query the arXiv Atom API.",
+    "A Feishu incoming webhook URL if you want to push digests to a Feishu group chat."
+  ],
+  "examplePrompts": [
+    "Fetch the top 10 arXiv papers in cs.AI and cs.CL from the last 24 hours about agents and RAG, and write a Chinese digest.",
+    "Run a 48-hour arXiv scan for safety review and reasoning papers and save the output as digest.md and digest.json.",
+    "Generate today's Chinese arXiv paper watchlist and post it to my Feishu webhook.",
+    "Filter the latest cs.CL submissions for multi-agent planning papers and tell me which abstracts look worth reading."
+  ],
+  "tags": [
+    "arxiv",
+    "feishu",
+    "paper digest",
+    "chinese",
+    "research"
+  ]
+}

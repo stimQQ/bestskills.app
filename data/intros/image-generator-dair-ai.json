@@ -1,0 +1,47 @@
+{
+  "tagline": "Generates and edits images from text or up to 14 reference photos using Google's Gemini Nano Banana Pro model.",
+  "overview": [
+    "Image Generator connects your AI agent directly to Google's Gemini Nano Banana Pro model (gemini-3-pro-image-preview) so you can create new visuals and edit existing photos from your terminal or code. Designed for creators, marketers, and developers, it handles logos, studio product mockups, infographics with crisp embedded text, artistic style transfers, and multi-image compositions.",
+    "Rather than just passing short keyword lists, the skill guides the agent to write descriptive, natural-language prompts specifying lighting setups, camera angles, typography, and exact preservation rules for edits. It avoids terminal command-length crashes by writing large base64-encoded image payloads to temporary JSON files before calling the Gemini REST API, and includes ready-to-run Python and JavaScript SDK patterns.",
+    "It supports 1K, 2K, and 4K resolutions across ten aspect ratios from 1:1 square to 21:9 ultrawide, accepts up to 14 reference images in one composition, and can ground visuals with live Google Search data. All generated images carry Google's SynthID watermark and must be saved locally since the API does not store outputs."
+  ],
+  "capabilities": [
+    "Generates photorealistic scenes, logos, diagrams, and infographics with legible embedded text",
+    "Edits existing photos, adds or removes objects, and transfers artistic styles while preserving composition",
+    "Combines up to 14 reference images into unified multi-element compositions",
+    "Outputs 1K, 2K, or 4K PNG or JPEG files across ten aspect ratios from 1:1 to 21:9",
+    "Supports optional Google Search grounding to visualize real-time information like weather forecasts",
+    "Provides file-based curl commands alongside Python and JavaScript Google GenAI SDK examples"
+  ],
+  "useCases": [
+    "You want to create a clean minimalist brand logo or a studio-lit product mockup of a ceramic mug in 2K resolution.",
+    "You have a photo and want to swap its background to a sunset beach or add an accessory while keeping the rest unchanged.",
+    "You want to place a dress from one reference image onto a model in another image.",
+    "You need a colorful educational infographic explaining a concept like photosynthesis with readable labels."
+  ],
+  "howItWorks": [
+    "You describe the image to generate or provide file paths to one or more existing images you want edited or combined.",
+    "The agent checks that your GEMINI_API_KEY environment variable is configured before sending any request.",
+    "For edits or multi-image tasks, it detects image formats, encodes images to base64, and writes the full request to a temporary JSON file.",
+    "It calls the Gemini gemini-3-pro-image-preview endpoint with your prompt, aspect ratio, and resolution settings.",
+    "The agent decodes the returned image data from the response and saves the finished PNG or JPEG file locally."
+  ],
+  "requirements": [
+    "A Google Gemini API key from Google AI Studio exported as the GEMINI_API_KEY environment variable",
+    "curl, base64, and Python 3 (or jq) for the built-in shell workflow",
+    "Optional for SDK scripts: Python with google-genai and pillow, or Node.js with @google/genai"
+  ],
+  "examplePrompts": [
+    "Generate a 16:9 2K studio product photograph of a matte black coffee mug on polished concrete.",
+    "Edit ~/Pictures/portrait.png to change the background to a sunset beach while keeping the person unchanged.",
+    "Combine dress.png and model.png to put the dress onto the model in a 3:4 photo.",
+    "Create a colorful kids-cookbook style infographic explaining photosynthesis with clear labels."
+  ],
+  "tags": [
+    "image-generation",
+    "gemini",
+    "photo-editing",
+    "infographics",
+    "api"
+  ]
+}

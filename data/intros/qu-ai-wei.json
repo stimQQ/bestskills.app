@@ -1,0 +1,42 @@
+{
+  "tagline": "Rewrites stiff, AI-sounding Simplified Chinese prose into natural writing while keeping every fact, logic link and author voice intact.",
+  "overview": [
+    "A Simplified Chinese editing skill for writers, researchers and editors whose drafts sound stiff, repetitive or noticeably machine-written. It works on short paragraphs, full articles and long-form manuscripts, and is explicitly not meant for translation, writing new text from scratch, simple spellchecking, Traditional Chinese or erasing a human author's real voice.",
+    "Instead of swapping a few synonyms, it first runs a security check for leaked passwords or API keys and checks whether the text already reads like an authentic human voice without edit authorization. When authorized, it inventories every fact, number, citation, causal link and protected quote, scans eight AI writing pattern families—including mechanical symmetry, vague abstraction and bolted-on conclusions—and restructures sentences and paragraphs without inventing examples or stretching claims.",
+    "By default it outputs an editorial gate check, the full revised Simplified Chinese text, a short polish report and a separate section flagging any logical leaps that need the author's confirmation; you can also request clean body text alone. It deliberately avoids adding fake typos, slang or emojis, and will pause and ask if your intended publication venue is unclear."
+  ],
+  "capabilities": [
+    "Detects leaked passwords, API keys or tokens before editing and halts immediately without repeating sensitive values.",
+    "Preserves human-written prose when no edit was requested, and protects quotes, code, formulas, legal clauses and citation keys.",
+    "Builds a fact and reasoning inventory first so numbers, rankings, exclusions and claim strength never drift during rewriting.",
+    "Rebuilds sentence structure, paragraph flow and section headings across eight AI-pattern families rather than swapping surface words.",
+    "Outputs a gate summary, revised text, polish report and logic-risk notes, or clean final text in embedded mode."
+  ],
+  "useCases": [
+    "Your Simplified Chinese article is packed with stiff transitions and three-part parallel templates that you want rewritten naturally.",
+    "You drafted a technical blog post with AI help and need to ensure every claim, number and citation stays strictly accurate.",
+    "You want to polish a long essay for publication without turning formal prose into casual internet slang.",
+    "You are running an automated writing pipeline and need clean rewritten Chinese prose without editorial commentary."
+  ],
+  "howItWorks": [
+    "Scans the input for exposed credentials and checks whether the text shows an authentic human voice with explicit permission to edit.",
+    "Confirms the target publication context and freezes all facts, numbers, terms, quotes and logical dependencies in an internal ledger.",
+    "Audits the draft against eight Simplified Chinese pattern families covering truthfulness, evidence strength, structure, syntax and tone.",
+    "Rewrites sentences and reorganizes paragraphs for natural Chinese flow while keeping causal claims within the original evidence.",
+    "Runs a full verification pass against the fact ledger and delivers the final text plus a brief polish report and any author-confirmation flags."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Remove the AI tone from this Simplified Chinese article while keeping all data and citations intact.",
+    "Rewrite this Chinese product announcement so it sounds natural for a company blog, and only give me the final text.",
+    "Polish this Mandarin essay for better flow without making it overly casual.",
+    "Check if this Chinese draft sounds machine-written and restructure the stiff paragraphs."
+  ],
+  "tags": [
+    "chinese writing",
+    "humanizer",
+    "editing",
+    "rewriting",
+    "simplified chinese"
+  ]
+}

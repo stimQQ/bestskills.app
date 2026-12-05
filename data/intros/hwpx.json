@@ -1,0 +1,39 @@
+{
+  "tagline": "Creates, edits, and validates Korean Hangul HWPX documents at the XML level while preserving exact layouts.",
+  "overview": [
+    "Hwpxskill Hwpx is a Korean-language document skill for office workers, administrators, and developers who create, read, validate, or update Hancom Office Hangul (.hwpx) files. It works directly at the XML level with the modern ZIP-based OWPML container format and explicitly refuses to create, save, fill, or directly edit legacy binary .hwp files.",
+    "When you provide an existing .hwpx form or template, the agent extracts editable paragraph and table-cell slots, maps new text into those slots, and swaps only the modified XML entry without recompressing untouched ZIP assets. It then runs automated layout, character-budget, page-count, and content-completeness checks so your document stays at the exact same page count without leftover template names or placeholders.",
+    "When starting from scratch without a reference file, it builds new documents using built-in Korean templates for blank pages, official letters (gonmun), reports, meeting minutes, and proposals with color headers. To work on a legacy .hwp file, you must first open it in Hancom Office and save it as .hwpx."
+  ],
+  "capabilities": [
+    "Extracts editable paragraph and table-cell slots from existing .hwpx forms while locking fonts, margins, and table spans.",
+    "Builds new Korean documents from built-in base, official letter (gonmun), report, meeting minutes, and proposal templates.",
+    "Preserves exact ZIP metadata and binary assets so Hancom Office opens edited files without corruption warnings.",
+    "Enforces character budgets and structural fingerprints to prevent text overflow or unintended extra pages.",
+    "Checks finished documents for leftover placeholders, old organization names, and Korean official-document date and amount formatting.",
+    "Extracts plain text, tables, or Markdown from .hwpx files and validates OWPML XML integrity."
+  ],
+  "useCases": [
+    "You have a multi-page Korean government or corporate .hwpx template and need to fill in new content without changing its exact page count.",
+    "You need to adapt an existing press release or policy report for a different organization and verify no old contacts remain.",
+    "You want to generate a clean Korean official letter, meeting minutes, or proposal with colored section headers in .hwpx format.",
+    "You need to pull text and structured table data out of a collection of .hwpx files into Markdown."
+  ],
+  "howItWorks": [
+    "Checks that the target is .hwpx rather than binary .hwp; if only .hwp is provided, asks you to re-save it as .hwpx in Hancom Office.",
+    "Analyzes an attached reference .hwpx file to record its styles, editable slots, per-cell character budgets, and ZIP structure fingerprint.",
+    "Applies slot-based or paragraph-based text replacements (or assembles a new document from a built-in template when no reference exists).",
+    "Strips stale line-layout caches, repairs XML namespaces, and runs structural, page-drift, content-guard, and official-style lint checks."
+  ],
+  "requirements": [
+    "Python 3 with a virtual environment containing the lxml library.",
+    "Hancom Office Hangul (or a compatible .hwpx viewer) to inspect final page rendering or convert legacy .hwp files to .hwpx."
+  ],
+  "examplePrompts": [
+    "Fill in this Korean .hwpx application form with our company details while keeping the exact same page count.",
+    "Rewrite this .hwpx report template for our new project and verify none of the original organization names remain.",
+    "Create a new Korean official letter (gonmun) .hwpx document from this draft text and check date and attachment formatting.",
+    "Extract all text and tables from this .hwpx file into Markdown."
+  ],
+  "tags": ["hwpx", "hangul", "korean", "office documents", "xml"]
+}

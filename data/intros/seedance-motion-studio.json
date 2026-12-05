@@ -1,0 +1,44 @@
+{
+  "tagline": "Turns product, science, news, and brand video ideas into structured Seedance 2.0 production plans, shot cards, and QA checklists.",
+  "overview": [
+    "Seedance Motion Studio is designed for video producers, marketers, and explainers working with Seedance 2.0 to create multi-shot product demos, news explainers, science breakdowns, or brand films. Rather than jumping straight to one long prompt and hoping for usable footage, it organizes the entire project like a real studio pipeline.",
+    "The skill separates factual research, story beats, asset tracking, and shot-by-shot prompt compilation into modular stages with built-in approval gates. It maps explicit responsibilities to every reference image or clip, limits each shot to one main action, and recommends compositing exact text, logos, and diagrams in post-production instead of trusting AI lettering.",
+    "You get structured project files—from creative directions, asset manifests, and shot lists to compiled prompts and quality-assurance reports—written in English or Chinese depending on how you communicate. Note that it coordinates planning and prompting only, and never claims to invoke Seedance automatically unless your environment exposes a verified, authorized generation route."
+  ],
+  "capabilities": [
+    "Route projects into dedicated workflows for product, news, science, or brand videos",
+    "Produce briefs, claim registers, creative directions, beat sheets, and shot lists",
+    "Map reference images, keyframes, and audio with clear rules to avoid conflicting instructions",
+    "Compile structured shot cards into generation prompts with camera, timing, and acceptance criteria",
+    "Diagnose failed clips by timestamp and revise only the smallest responsible shot or clause",
+    "Run multi-point quality checks across continuity, motion, sound, facts, and post-production overlays"
+  ],
+  "useCases": [
+    "You are launching a hardware product and need a 45-second explainer plan with verified specs, consistent product angles, and clean logo overlays.",
+    "You want to turn a dense scientific topic into a clear multi-shot visual storyboard before spending credits generating clips.",
+    "Several generated shots broke character or product continuity, and you need a structured failure diagnosis and targeted prompt fixes.",
+    "You only want a creative treatment and shot list today without generating prompts until your team signs off."
+  ],
+  "howItWorks": [
+    "Identifies your mode (plan only, prompt pack, production support, review/repair, or end-to-end) and loads the matching video category module.",
+    "Establishes project constraints, verifies facts and claims when needed, and proposes three distinct creative directions for approval.",
+    "Builds a treatment, beat sheet, shot list, and continuity asset manifest defining what each reference image controls.",
+    "Compiles shot cards into model-ready prompts, guides a high-risk pilot shot test first, and logs candidate takes and fixes through final QA."
+  ],
+  "requirements": [
+    "Access to a Seedance 2.0 interface to run the compiled shot prompts (unless an authorized generation tool is connected in your environment)"
+  ],
+  "examplePrompts": [
+    "Plan a 30-second Seedance 2.0 product explainer for our new wireless microphone, starting with three creative directions and a shot list.",
+    "Create a prompt pack and reference asset map for a 40-second science explainer about how mRNA vaccines work.",
+    "Review these three failed Seedance clips where the presenter's jacket and lighting drift, and tell me what to fix in each shot prompt.",
+    "Help me build a news-explainer storyboard in Chinese with clear post-production caption and chart overlay notes."
+  ],
+  "tags": [
+    "seedance",
+    "video-production",
+    "storyboarding",
+    "prompt-engineering",
+    "explainer-video"
+  ]
+}

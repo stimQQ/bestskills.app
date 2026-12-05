@@ -1,0 +1,46 @@
+{
+  "tagline": "Breaks local short-form videos into transcripts, keyframes, and timelines so AI can analyze hooks and render 9:16 TikTok edits.",
+  "overview": [
+    "Bggg TikTok Readvideo is made for video editors, cross-border e-commerce sellers, and social media marketers who work with TikTok, Reels, YouTube Shorts, or UGC ad clips. Instead of guessing what happens inside a raw MP4, MOV, or WebM file, it turns local video into structured, searchable evidence your AI assistant can inspect accurately.",
+    "A bundled Python pipeline uses ffprobe and ffmpeg to log metadata, detect scene cuts, extract timestamped keyframes, build a visual contact sheet, and measure silence or volume shifts. When local Whisper and Tesseract tools are installed, it also transcribes speech into SRT subtitles, captures on-screen text, and compiles everything into a readable timeline—or runs standalone batch transcription across whole folders.",
+    "From those outputs, the assistant can pinpoint strong opening hooks, spot dead air, cite exact timestamps, and write a structured JSON edit plan. A companion render script uses ffmpeg to assemble and export vertical 1080x1920 TikTok edits with burned-in captions, though speech transcription and on-screen OCR require optional local binaries."
+  ],
+  "capabilities": [
+    "Extracts video metadata, scene cuts, audio silence events, and timestamped keyframes",
+    "Builds a visual contact sheet and Markdown timeline so AI inspects real scenes instead of guessing",
+    "Transcribes single videos or entire folders recursively into text, SRT subtitles, and JSON manifests",
+    "Captures on-screen text from keyframes when Tesseract OCR is installed locally",
+    "Creates structured edit plans targeting 9:16 vertical framing, strong hooks, and proof shots",
+    "Renders final 1080x1920 vertical videos with optional burned-in captions via ffmpeg"
+  ],
+  "useCases": [
+    "You have raw product UGC footage and want the AI to find the strongest two-second hook and cut dead air.",
+    "You downloaded a folder of TikTok videos and need batch speech-to-text transcripts and SRT subtitle files.",
+    "You want to turn a horizontal product demo into a captioned 9:16 TikTok ad with an editable cut plan."
+  ],
+  "howItWorks": [
+    "Runs a Python analysis script with ffmpeg and ffprobe to extract scenes, keyframes, audio levels, and a contact sheet.",
+    "Optionally runs local whisper-cpp for timestamped speech transcripts and tesseract for on-screen text.",
+    "Reads the generated timeline, transcripts, and contact sheet to analyze hooks, pacing, and visual proof.",
+    "Writes an edit plan JSON file and optionally renders a 9:16 vertical MP4 with burned-in captions."
+  ],
+  "requirements": [
+    "Python 3 installed locally",
+    "ffmpeg and ffprobe installed on your system (e.g. via Homebrew on macOS)",
+    "Optional: whisper-cli or whisper-cpp with a local Whisper model file for speech transcription",
+    "Optional: tesseract installed locally for on-screen text OCR"
+  ],
+  "examplePrompts": [
+    "Analyze this product UGC video, inspect the timeline and contact sheet, and tell me the best opening hook.",
+    "Batch transcribe all MP4 videos in my downloads folder recursively and export SRT subtitles.",
+    "Create a 20-second 9:16 TikTok edit plan from this footage, remove dead air, and dry-run validate it.",
+    "Render the approved edit plan with burned-in captions into a vertical TikTok MP4."
+  ],
+  "tags": [
+    "video",
+    "tiktok",
+    "transcription",
+    "ffmpeg",
+    "editing"
+  ]
+}

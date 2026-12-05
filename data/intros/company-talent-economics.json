@@ -1,0 +1,48 @@
+{
+  "tagline": "Reconstructs a company's pay bands, compensation distribution, and career paths from public filings into a PDF report.",
+  "overview": [
+    "Built for compensation analysts, investors, founders, and job candidates, this tool estimates how much a company pays across levels and functions, how many employees exceed a high-pay threshold, and how internal promotions and hiring work. It covers companies across 49 countries and writes the finished report in your language or the language of the company name—including English, Chinese, Japanese, Korean, German, Spanish, and Arabic.",
+    "Instead of averaging anonymous salary-site posts, the agent follows a strict ten-phase pipeline enforced by bundled Python scripts. It runs a bilingual six-pass search across official filings and charters, rebuilds the company's profit pools and total payroll envelope, runs a 50,000-sample Monte Carlo simulation to estimate high-earner counts, compares market replacement cost against what the company can economically afford, and keeps a claim-level evidence ledger tagging every number as observed, derived, or inferred.",
+    "The final deliverable is a localized, typeset PDF report (built via DOCX) covering 11 analytical sections, plus audit files like the evidence ledger and source manifest. For unlisted private companies lacking payroll disclosures, it labels estimates clearly as provisional rather than inventing numbers, and it never infers any private individual's exact pay."
+  ],
+  "capabilities": [
+    "Runs a 10-phase gated research pipeline backed by validation scripts and an evidence ledger.",
+    "Searches public filings bilingually across 49 jurisdictions with local filing venues and social-tax priors.",
+    "Reconstructs segment profit pools, payroll envelopes, and equity incentive dilution from primary filings.",
+    "Estimates workforce count above local high-compensation thresholds using 50,000-sample simulations.",
+    "Compares market replacement, economic justification, and internal equity pay bands per critical role.",
+    "Maps observed internal promotions, external hires, and typical tenure from public career histories.",
+    "Generates a localized, typeset PDF report in 12 full locale packs or any target language."
+  ],
+  "useCases": [
+    "You are benchmarking executive and engineering pay at a listed Japanese or Chinese tech company from its annual filings.",
+    "You want to estimate how many employees at a public firm earn above a threshold like USD 250,000 or CNY 1,000,000.",
+    "You are an investor assessing whether a company's profit pools can sustainably afford the market cost of its critical roles.",
+    "You want a structured breakdown of a company's share-based compensation, promotion paths, and internal level pyramid."
+  ],
+  "howItWorks": [
+    "The initialization script (init_run.py) sets up a run folder, detects language and jurisdiction from the company name, and records the high-pay threshold.",
+    "Guided by check_phase.py across 10 phase gates, the agent runs a six-pass bilingual search across official filings, job postings, and public profiles.",
+    "Python models rebuild the payroll ceiling, run Monte Carlo population estimates (estimate_population.py), diagnose role pay bands, and summarize career transitions.",
+    "After checking payroll and equity identities, compile_report.py and render_report.py validate the evidence bundle and produce a localized PDF report."
+  ],
+  "requirements": [
+    "Python 3 with the python-docx package installed",
+    "LibreOffice installed for converting the generated DOCX layout into a final PDF (optional if using --docx-only)",
+    "System fonts installed for the report's target script (such as Chinese, Japanese, Korean, or Arabic)",
+    "Web search and page-fetch access so the agent can read full public company filings"
+  ],
+  "examplePrompts": [
+    "Analyze Xiaomi's talent economics, compensation distribution, and role pay bands for FY2025.",
+    "Estimate how many employees at Sony Group earn over 20 million yen and generate a Japanese PDF report.",
+    "Reconstruct Siemens AG's payroll envelope, equity incentives, and promotion paths from its latest annual report.",
+    "Build a compensation and career-path report for a US semiconductor firm using a 300,000 USD threshold."
+  ],
+  "tags": [
+    "compensation",
+    "economics",
+    "finance",
+    "research",
+    "pdf"
+  ]
+}

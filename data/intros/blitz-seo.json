@@ -1,0 +1,33 @@
+{
+  "tagline": "Builds a focused 30-day SEO sprint plan to push one high-value web page from page two into the top three search results.",
+  "overview": [
+    "Blitz SEO is designed for founders, marketers, and indie product teams whose search efforts are spread too thin across dozens of blog posts and landing pages. Instead of chasing hundreds of low-intent keywords, it concentrates thirty days of optimization on a single commercial page and one revenue-driving keyword—three at the absolute maximum.",
+    "The skill inspects your existing project context if present, checks whether your target page already sits in positions five through twenty, and confirms whether weaker competitors currently outrank you. It then pairs a page-level rewrite checklist with a repeatable daily ritual covering internal links, backlinks, competitor-driven tweaks, Google Search Console resubmissions, and social sharing.",
+    "You walk away with a target keyword recommendation, a concrete on-page overhaul checklist, a 30-day calendar, and a daily rank-tracking log template with day 14-to-20 movement benchmarks. It explicitly advises against running this focused sprint on brand-new domains with zero authority or on informational keywords with no clear revenue link."
+  ],
+  "capabilities": [
+    "Evaluates candidate commercial keywords and identifies pages stuck on page two with strong revenue potential.",
+    "Creates a custom on-page checklist covering headlines, title tags, URLs, trust signals, and internal navigation links.",
+    "Generates a 30-day sprint calendar built around six repeatable daily SEO actions.",
+    "Defines a simple daily tracking table to log every page change alongside search rank movements.",
+    "Sets realistic timeline expectations, targeting initial page-one movement around days fourteen to twenty."
+  ],
+  "useCases": [
+    "Your main product landing page sits at position eleven on Google while weaker competitors take the top three clicks.",
+    "You are launching a key feature page on an established domain and want one focused month of search pressure behind it.",
+    "Your team has dozens of scattered blog posts ranking poorly and needs a disciplined plan to back one money page."
+  ],
+  "howItWorks": [
+    "Reads any existing project-context file in your workspace or asks about your core offering, current rankings, and link resources.",
+    "Selects one high-intent keyword that directly drives signups or sales and pairs it with one target page.",
+    "Builds a tailored on-page rewrite checklist covering headings, metadata, speed, and visual proof such as screenshots or testimonials.",
+    "Produces a 30-day daily action calendar and a simple rank-change log you can update each day."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Our pricing comparison page is stuck at #12 on Google—build a 30-day Blitz SEO sprint plan to push it into the top 3.",
+    "Help me pick one high-intent money keyword from our product pages and map out a daily SEO sprint.",
+    "Create an on-page optimization checklist and 30-day backlink and internal-linking calendar for our main landing page."
+  ],
+  "tags": ["seo", "growth", "search ranking", "backlinks", "marketing"]
+}

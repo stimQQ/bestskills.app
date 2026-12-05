@@ -1,0 +1,45 @@
+{
+  "tagline": "Analyze Chinese legal disputes with structured case classification, up-to-date statute verification, and IRAC-based risk checklists.",
+  "overview": [
+    "This Chinese-language legal analysis skill evaluates disputes, contracts, and compliance questions under PRC law across eight major domains: contracts, torts, construction, corporate law, investment and financing, labor, intellectual property, and litigation or arbitration. It is built for legal practitioners, corporate counsel, business operators, and researchers working on Chinese legal matters.",
+    "Unlike general Q&A, it uses a two-level routing system paired with an automated three-phase workflow. First, local Python tools match your facts against 45 case types and a database of 630 review points and 495 evidence items to generate plaintiff, defendant, or neutral checklists alongside IRAC analysis. Second, it checks law metadata and official Chinese legal databases to catch amended statutes and apply non-retroactivity rules. Third, it revises the opinion wherever newer laws apply.",
+    "You receive a verified preliminary legal memo, a statute currency report, and an actionable six-part review checklist while loading only relevant judicial interpretation articles to keep context lean. Output is intended solely for Chinese legal analysis and research, does not constitute formal legal advice, and important cases still require a licensed PRC lawyer."
+  ],
+  "capabilities": [
+    "Classifies disputes across 45 PRC case types using keyword and semantic matching",
+    "Generates role-tailored six-part checklists for plaintiffs, defendants, or neutral reviewers",
+    "Loads judicial interpretation details on demand for 2023 contract and 2020 security rules",
+    "Verifies whether cited PRC laws or interpretations have been amended or repealed",
+    "Applies substantive non-retroactivity and procedural new-law rules based on fact dates",
+    "Revises initial IRAC legal analysis automatically when outdated statutes are detected"
+  ],
+  "useCases": [
+    "You are reviewing a 2024 equity transfer dispute and want to check whether the 2023 revised Company Law governs the facts.",
+    "You are preparing for a private lending or construction contract lawsuit and need a plaintiff-side evidence and claim checklist.",
+    "You signed a property purchase letter of intent that the other party broke and want an analysis under the 2023 Contract General Provisions interpretation.",
+    "You need to verify whether clauses in a commercial guarantee agreement remain valid and identify missing proof before filing."
+  ],
+  "howItWorks": [
+    "Routes your query to core methodology modules and relevant domain guides, plus targeted judicial interpretation summaries when keywords match.",
+    "Runs local Python scripts against a SQLite case-type database to classify the dispute and build a six-part checklist of filing, claim, defense, and evidence items.",
+    "Drafts a preliminary legal memo using a ten-step review and Issue-Rule-Application-Conclusion reasoning.",
+    "Extracts all cited statutes and event dates, checks local metadata and official Chinese law databases for updates, and revises the opinion if a newer rule applies."
+  ],
+  "requirements": [
+    "Python 3 to run the local case classification, checklist generator, and automated statute verification scripts",
+    "Network or search access to query official PRC legal databases (such as flk.npc.gov.cn or court.gov.cn) when verifying recent updates"
+  ],
+  "examplePrompts": [
+    "Analyze an August 2024 equity transfer dispute under PRC law where the buyer refused to pay after signing.",
+    "Generate a plaintiff review and evidence checklist for a construction contract delay and unpaid balance dispute.",
+    "Check whether the guarantee terms in our loan contract create joint or general liability under current Chinese judicial interpretations.",
+    "Review this commercial lease termination notice for breach risks and verify all applicable PRC statutes."
+  ],
+  "tags": [
+    "prc-law",
+    "legal-analysis",
+    "contracts",
+    "compliance",
+    "chinese"
+  ]
+}

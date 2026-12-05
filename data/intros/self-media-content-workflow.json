@@ -1,0 +1,41 @@
+{
+  "tagline": "Runs a staged Chinese self-media workflow from topic briefs and multi-platform drafts to video packs, publishing, and analytics.",
+  "overview": [
+    "Self Media Content Workflow is a comprehensive, Chinese-language production system for independent creators and media teams. It organizes the entire publishing cycle, including topic planning, trend and competitor research, platform-native writing, short-video scripts, digital-human or animated explainer videos, multi-platform delivery, and post-publish performance analytics, into resumable Markdown task cards inside your workspace.",
+    "Instead of blasting identical copy everywhere, the skill adapts one core topic and verified evidence pack across target platforms including WeChat Official Accounts, Xiaohongshu, Douyin, WeChat Channels (Shipinhao), YouTube, and X, using Bilibili as a public research source. It enforces five user checkpoints for direction, platforms, shortlisted titles, final draft, and publishing authorization, and never auto-likes, auto-comments, or bulk-publishes.",
+    "You end up with organized Markdown drafts, visual style anchors, platform-ready publishing packages, or optional WeChat drafts and video uploads when companion modules are connected. If optional companion skills or digital-human adapters such as Topview MCP are missing, it falls back cleanly to local scripts and manual publishing bundles without faking capabilities."
+  ],
+  "capabilities": [
+    "Routes requests across topic strategy, trend research, multi-platform copywriting, short video, publishing, and weekly or monthly analytics.",
+    "Tracks each piece on persistent Markdown task cards so you can pause and resume multi-day drafts at any stage.",
+    "Builds an evidence pack separating verified facts, sources, personal judgment, and claims that cannot yet be proven.",
+    "Adapts titles, openings, and structure separately for WeChat Official Accounts, Xiaohongshu, Douyin, WeChat Channels, YouTube, and X.",
+    "Plans short-video scripts, animated explainers (16:9 and 9:16), and digital-human workflows after manual portrait and voice setup.",
+    "Enforces human sign-off before choosing direction, selecting from three shortlisted titles, finalizing copy, or creating external drafts."
+  ],
+  "useCases": [
+    "You want to turn one product experience or research topic into separate, native drafts for WeChat, Xiaohongshu, and X.",
+    "You are producing a faceless animated explainer video for YouTube and vertical Chinese platforms with matched subtitles.",
+    "You paused a multi-part article earlier in the week and want to pick up the task card right where you left off.",
+    "You want a structured weekly performance review comparing posts within the same platform and format."
+  ],
+  "howItWorks": [
+    "Scans your workspace content folder for unfinished task cards or starts a new creative brief with up to three clarifying questions.",
+    "Gathers primary evidence and competitor insights, then recommends one primary platform and up to two secondary platforms after checking tool availability.",
+    "Generates platform-specific drafts and presents three shortlisted titles for approval before recommending visual styles or video scripts.",
+    "Runs a six-point quality gate covering facts, account voice, platform fit, visual consistency, compliance, and bundle completeness.",
+    "Saves verified Markdown deliverables and, only with explicit per-platform approval, pushes WeChat drafts or private/scheduled video uploads."
+  ],
+  "requirements": [
+    "Accounts on your target platforms (such as WeChat Official Accounts, Xiaohongshu, Douyin, or YouTube) if you authorize draft creation or uploads",
+    "Optional: companion modules from the same self-media workflow suite for specialized copywriting, short video, WeChat formatting, publishing, and analytics",
+    "Optional: Topview MCP or a supported digital-human platform account (requiring manual portrait and voice upload) if producing digital-human videos"
+  ],
+  "examplePrompts": [
+    "Start a new self-media workflow on AI coding workflows for WeChat Official Accounts and Xiaohongshu.",
+    "Resume my latest unfinished content task card and move it to the title-selection stage.",
+    "Plan an animated explainer video script with 16:9 YouTube and 9:16 Douyin versions.",
+    "Review last week's published posts and summarize what worked by platform."
+  ],
+  "tags": ["self-media", "chinese", "xiaohongshu", "wechat", "video workflow"]
+}

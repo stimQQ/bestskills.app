@@ -1,0 +1,46 @@
+{
+  "tagline": "Produces a compiled IEEE two-column LaTeX review paper with verified BibTeX citations, tracked writing tasks, and visual diagrams for arXiv.",
+  "overview": [
+    "Designed for machine learning and AI researchers, graduate students, and technical writers preparing survey or review articles for arXiv. It guides an AI agent through planning, drafting, illustrating, and compiling a 6-to-10-page academic paper using the standard IEEEtran two-column LaTeX format (LaTeX is a document preparation system widely used for scientific publishing). It can also audit and repair citations in an existing LaTeX project.",
+    "Instead of generating unverified prose in one pass, the skill enforces a gated workflow with bundled Python scripts. It requires an approved outline, research snapshot, and CSV issue tracker before any body text is written. Every section targets at least eight citations, avoids three consecutive uncited sentences, and verifies every reference via web search and a local arXiv metadata database before adding entries to the BibTeX bibliography file.",
+    "By the end, you receive a ready-to-compile LaTeX manuscript, a verified bibliography file, generated figures and tables, and a PDF checked for column-overflow layout warnings. It is built specifically for literature review and survey papers rather than novel experimental research reports, and it will stop for your approval before drafting full sections or running large literature searches."
+  ],
+  "capabilities": [
+    "Scaffolds an IEEEtran two-column LaTeX project with plan, issue tracker, and literature notes.",
+    "Caches arXiv paper metadata and exports verified BibTeX entries through a local SQLite database.",
+    "Requires outline approval and an issue-tracking checklist before writing any body prose.",
+    "Verifies every citation against source web pages or PDFs before adding it to the bibliography.",
+    "Plans at least five visualizations, sizing figures and tables to fit narrow two-column layouts.",
+    "Compiles the manuscript and fixes column-overflow warnings and undefined citation errors."
+  ],
+  "useCases": [
+    "You are a graduate student writing an eight-page machine learning survey for arXiv and want a structured plan before drafting.",
+    "You need to write a technical review article with dozens of recent citations and cannot risk fabricated references.",
+    "You already have a LaTeX draft with broken or unformatted citations and want every bibliography entry checked and repaired.",
+    "You want to track each paper section, figure, and quality check systematically instead of generating a single unstructured essay."
+  ],
+  "howItWorks": [
+    "You provide a topic, target page count, and author details, or point the agent to an existing LaTeX folder.",
+    "The agent runs a setup script to copy the IEEEtran template, searches 10 to 20 seed papers, and proposes candidate titles and an outline.",
+    "Once you approve the outline, it generates a CSV task list covering research, writing, rhythm refinement, and quality checks.",
+    "Section by section, it researches papers, writes cited prose and figures, verifies each reference online, and updates the local arXiv database.",
+    "Finally, it compiles the paper with LaTeX, resolves any layout overflow warnings, and delivers the source files, bibliography, and compiled PDF."
+  ],
+  "requirements": [
+    "Python 3.8 or later to run the scaffolding, arXiv registry, validation, and compilation scripts",
+    "A working LaTeX installation with pdflatex and bibtex, or latexmk, to compile PDFs",
+    "Web search and browsing capability in your agent to verify citation details and source pages"
+  ],
+  "examplePrompts": [
+    "Write an 8-page arXiv survey paper on multimodal large language model agents using the IEEEtran template.",
+    "Help me plan and outline an AI review paper on diffusion models for protein design before drafting.",
+    "Check and repair all BibTeX citations in my existing LaTeX project at ./paper."
+  ],
+  "tags": [
+    "arxiv",
+    "latex",
+    "academic-writing",
+    "citations",
+    "research"
+  ]
+}

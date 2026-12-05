@@ -1,0 +1,44 @@
+{
+  "tagline": "Generate composition-first Midjourney and NijiJourney prompts with camera framing, style presets, and safety checks.",
+  "overview": [
+    "Image Prompt helps digital artists, illustrators, and AI art enthusiasts write well-structured prompts for Midjourney, NijiJourney, and similar image generators without guessing keyword order or forgetting camera angles. Describe a scene, character, mood, or concept, and the agent translates your idea into a complete, ready-to-paste prompt with matching model settings.",
+    "Because AI image generators weigh early words most heavily, the skill enforces a strict token order starting with a chosen shot type—such as extreme wide, low angle, close-up, or over-the-shoulder—followed by subject, details, setting, action, mood, quality keywords, negative exclusions, and model flags (--niji 7 or --v 7). It runs in Freeform Mode for general scenes or Character Mode when a character appearance profile exists in your memory, managing accent colors so they do not bleed into daytime skies and placing passive characters first in duo scenes.",
+    "You receive a clean, moderator-safe prompt inside a copyable code block using one of eight built-in style presets—from Anime and Studio Ghibli to Photorealistic and Watercolor—and varied framing whenever you request a batch. Note that Character Mode requires a saved character profile in your agent's memory, while Freeform Mode works immediately for any scene."
+  ],
+  "capabilities": [
+    "Places camera framing keywords first from 13 shot types so generators prioritize your intended composition.",
+    "Supports eight style presets including Anime, Studio Ghibli, Photorealistic, Painterly, Concept Art, Watercolor, Pixel Art, and Dark Fantasy.",
+    "Switches automatically between Freeform Mode for any scene and Character Mode using saved appearance profiles.",
+    "Generates three-view character reference sheets, solo portraits, and duo scenes with proper passive-first character ordering.",
+    "Runs a moderation safety check and outputs copy-ready prompts with negative flags and v7 or niji 7 tags."
+  ],
+  "useCases": [
+    "You have a scene idea in your head and want a clean Midjourney prompt with dramatic low-angle framing.",
+    "You keep an original character profile in memory and want a consistent three-view turnaround reference sheet.",
+    "You need a batch of five varied NijiJourney prompts for a story without every image using the exact same camera angle."
+  ],
+  "howItWorks": [
+    "You describe the subject, mood, setting, action, and preferred art style you want to depict.",
+    "The agent checks whether your request refers to a saved character profile or calls for Freeform Mode.",
+    "It selects the best camera shot type to place first, picks a matching style preset, and balances any defined accent colors.",
+    "It scans wording for moderation-sensitive terms and adjusts descriptions while keeping your artistic intent intact.",
+    "It returns the finished prompt in a code block with the right Midjourney or NijiJourney model flag."
+  ],
+  "requirements": [
+    "Access to Midjourney or NijiJourney to render the generated image prompts",
+    "A Character Appearance profile in agent memory if using Character Mode (optional; Freeform Mode needs none)"
+  ],
+  "examplePrompts": [
+    "Create a Midjourney prompt for a quiet lighthouse in a storm with a dramatic low-angle shot.",
+    "Write a NijiJourney prompt in Studio Ghibli style showing two travelers resting by a forest shrine.",
+    "Generate a three-panel character reference sheet prompt using my saved character profile.",
+    "Give me three anime image prompts for an autumn train station scene, each with a different camera angle."
+  ],
+  "tags": [
+    "midjourney",
+    "nijijourney",
+    "image-prompts",
+    "ai-art",
+    "character-design"
+  ]
+}

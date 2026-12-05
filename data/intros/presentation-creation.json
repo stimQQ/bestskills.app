@@ -1,0 +1,45 @@
+{
+  "tagline": "Transforms outlines, notes, and technical docs into audience-tailored slide decks for Marp, reveal.js, Google Slides, or PPTX.",
+  "overview": [
+    "Built for product managers, engineers, founders, and team leads turning raw outlines, meeting notes, or technical documents into focused presentations. It applies core slide discipline, including one idea per slide, takeaway headlines under eight words, concise bullet points, and speaker notes, so decks read clearly for executives, customers, investors, or engineering teams.",
+    "The workflow structures your material into a clear narrative arc from opening hook and problem statement through evidence and a concrete closing action. It recommends specific chart or diagram visuals per slide to maintain a 3:1 visual-to-text ratio, keeps body text under 40 words per slide, and paces decks at roughly one slide per speaking minute.",
+    "You can request output as Marp Markdown, reveal.js HTML, a python-pptx script or file for PowerPoint, or structured JSON ready for the Google Slides API. Note that if you supply only a topic without source metrics, it creates a clearly marked placeholder outline and asks you to confirm real data."
+  ],
+  "capabilities": [
+    "Tailors vocabulary, technical depth, and layout style to executives, engineers, investors, or customers.",
+    "Structures source notes into a clear narrative arc with one focused idea per slide.",
+    "Writes takeaway-driven headlines under eight words paired with spoken presenter notes on every slide.",
+    "Recommends specific chart types, diagrams, and slide layouts to maintain visual variety.",
+    "Outputs decks as Marp Markdown, reveal.js HTML, PPTX or python-pptx scripts, or Google Slides JSON.",
+    "Condenses dense 10-page documents into summary slides with supporting appendix material."
+  ],
+  "useCases": [
+    "You wrote a dense backend architecture RFC and need a 6-slide engineering review deck with speaker notes and diagram prompts.",
+    "You are launching a SaaS product and want a 7-slide Marp Markdown pitch deck tailored to engineering managers.",
+    "You have scattered meeting notes for a 15-minute executive update and need a clean 12-slide story with takeaway headlines.",
+    "You need a presentation outline formatted as structured JSON for the Google Slides API or a python-pptx build script."
+  ],
+  "howItWorks": [
+    "The agent gathers your source notes, target audience, presentation goal, desired slide count, and preferred output format.",
+    "It organizes your points into a narrative arc and maps each single-idea slide to an outline.",
+    "It drafts short takeaway headlines, trims slide body copy to at most 40 words, and writes full speaker notes.",
+    "It pairs each slide with a layout and visual suggestion, such as bar charts, timelines, or architecture diagrams.",
+    "It generates the deck in Marp, reveal.js, PPTX, or Google Slides format and reviews pacing and visual variety."
+  ],
+  "requirements": [
+    "Marp CLI or VS Code Marp extension (optional, to render Marp Markdown into slides or PDF)",
+    "Python 3 with python-pptx (optional, if generating or running PPTX build scripts)"
+  ],
+  "examplePrompts": [
+    "Turn this API latency RFC into a 6-slide presentation outline with chart suggestions for our backend engineering team.",
+    "Create a 7-slide Marp Markdown product launch deck with speaker notes aimed at mid-size SaaS engineering leaders.",
+    "Condense these 12 pages of quarterly meeting notes into a 12-slide executive deck in reveal.js HTML."
+  ],
+  "tags": [
+    "presentations",
+    "slides",
+    "marp",
+    "pptx",
+    "revealjs"
+  ]
+}

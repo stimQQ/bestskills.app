@@ -1,0 +1,34 @@
+{
+  "tagline": "Designs repeatable customer acquisition systems using Alex Hormozi's Core Four channels, lead magnets, and Rule of 100.",
+  "overview": [
+    "100m Leads helps founders, solo creators, and growth teams build a steady pipeline of interested buyers without spreading time and budget across too many tactics at once. Synthesizing Alex Hormozi's $100M Leads framework with modern startup practice, it aligns your acquisition plan with your current customer base, available cash, and daily hours.",
+    "Instead of handing out generic marketing checklists, it organizes all outreach into the Core Four channels—warm outreach, free content, cold outreach, and paid ads—and enforces mastering one channel before adding another. It guides you through building seven-step lead magnets that solve one narrow problem while revealing the next, applying the daily Rule of 100 for 100 days, checking Lifetime Gross Profit against acquisition cost at a 3:1 target ratio, and scaling profitable channels with a More-Better-New loop.",
+    "Once your primary channel works consistently, the framework covers multiplying reach through customer referrals, trained staff, agencies, and affiliates, as well as recovering acquisition costs within 30 days. It also flags when not to scale lead flow—such as when you have no product yet, cannot fulfill more demand, face high churn, or need to fix a weak offer first."
+  ],
+  "capabilities": [
+    "Matches your customer count, budget, and time constraints to one primary channel from the Core Four.",
+    "Designs high-value lead magnets using a seven-step process across diagnostic, trial, and single-step formats.",
+    "Sets daily execution targets with the Rule of 100 across outreach volume, content minutes, or ad spend.",
+    "Evaluates unit economics using Lifetime Gross Profit to customer acquisition cost ratios and 30-day payback math.",
+    "Plans channel scaling through More-Better-New iterations and four types of lead getters including referrals and affiliates."
+  ],
+  "useCases": [
+    "You have fewer than ten paying customers and need a structured warm-outreach plan instead of guessing at ads.",
+    "You have been testing content, cold email, and paid ads simultaneously for months and none of them are profitable.",
+    "Your main acquisition channel is working and you want to design a lead magnet or referral program to scale it."
+  ],
+  "howItWorks": [
+    "Assesses whether you already have paying customers, whether you have more time or money, and whether current channels are spread too thin.",
+    "Selects a single starting channel from warm outreach, free content, cold outreach, or paid ads and sets a daily Rule of 100 target.",
+    "Designs a focused lead magnet that solves an immediate problem under ten minutes and points naturally to your paid offer.",
+    "Reviews conversion warning signs, tracks Lifetime Gross Profit versus acquisition cost, and maps the next scaling or delegation step."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "I have four paying customers and plenty of time but little ad budget—build my first lead generation plan.",
+    "Design a diagnostic lead magnet that leads into a cybersecurity audit service.",
+    "We are running cold email, LinkedIn posts, and Google Ads with poor results; help us diagnose and narrow down.",
+    "Map out a referral and affiliate program now that our primary paid ad channel is profitable."
+  ],
+  "tags": ["lead generation", "acquisition", "outreach", "paid ads", "marketing"]
+}

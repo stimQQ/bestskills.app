@@ -1,0 +1,47 @@
+{
+  "tagline": "Replaces people in short videos with consistent original AI characters via Seedance 2.5 and builds side-by-side comparisons.",
+  "overview": [
+    "Written in Chinese for short-video creators running AI character accounts on TikTok and Instagram, this skill automates replacing one or more people in existing viral clips with an original fictional character. Powered by the included seedance_swap.py Python script and the Seedance 2.5 API, it covers everything from character design through comparison videos and launch captions.",
+    "Rather than relying on one-off prompts that morph a character's face between clips, it builds reusable character profiles combining a multi-angle reference sheet, a waist-up portrait, and a fixed Chinese appearance description. It inspects reference clips (1.8 to 30 seconds), automatically upscales low-resolution footage, extracts an eight-frame preview grid to verify blocking, and formats multi-person swap prompts with aligned image tags.",
+    "After downloading the edited video, it generates a side-by-side split-screen comparison with customizable Chinese labels and original or generated audio, then drafts platform posts complete with mandatory AI-generated content disclosures. It strictly prohibits mimicking real people or celebrities, notes copyright risks on third-party clips, and also documents a manual Seedance 2.5 web workflow if you lack API access."
+  ],
+  "capabilities": [
+    "Designs original exaggerated fictional characters with fixed outfits while blocking real-person or celebrity likenesses.",
+    "Saves reusable character folders storing reference sheets, portraits, and fixed appearance prompts.",
+    "Checks video resolution and duration, auto-upscales footage below 409,600 pixels, and builds 8-frame preview grids.",
+    "Generates single- or multi-character swap prompts with aligned image numbering and dry-run payload checks.",
+    "Submits Seedance 2.5 API video-edit jobs, polls status, and downloads finished 480p, 720p, or 1080p MP4s.",
+    "Creates split-screen original-versus-swapped comparison videos and drafts TikTok, Instagram, or X launch posts."
+  ],
+  "useCases": [
+    "You want to launch a recurring AI character account on TikTok or Instagram by placing an original persona into trending action clips.",
+    "You need to swap two different people in one video without mixing up their clothing, poses, or facial features.",
+    "You want an automated side-by-side comparison video and social caption thread showing how the character swap was made."
+  ],
+  "howItWorks": [
+    "Helps you define an original exaggerated character concept, provides image-generation prompts for reference sheets, and saves a reusable profile with seedance_swap.py.",
+    "Probes your source video (1.8 to 30 seconds), upscales it if needed, creates an 8-frame preview grid, and instructs you to upload it for an asset ID or public URL.",
+    "Generates the swap prompt targeting specific people and kept background figures, previews the API request with dry-run, and runs the Seedance 2.5 edit job.",
+    "Inspects the downloaded output grid for consistency, renders a side-by-side comparison video with ffmpeg, and drafts social posts with required AI-content labels."
+  ],
+  "requirements": [
+    "Python 3 (standard library only for seedance_swap.py)",
+    "ffmpeg and ffprobe installed on PATH for video probing, upscaling, preview grids, and comparisons",
+    "A paid Seedance 2.5 API key (ARK_API_KEY) via BytePlus ModelArk or Volcano Ark with internet access",
+    "A public HTTPS URL or console asset:// ID for each reference video",
+    "An image-generation tool (such as ChatGPT) to create the initial character reference sheet and portrait"
+  ],
+  "examplePrompts": [
+    "Help me design an original exaggerated AI character and save a reusable profile with seedance_swap.py.",
+    "Check this 12-second gym video, build a preview grid, and write a swap prompt replacing the boxer with my character.",
+    "Run a dry-run first, then submit the Seedance 2.5 character swap at 1080p keeping the original audio.",
+    "Create a side-by-side comparison video between original.mp4 and swapped.mp4 and draft my TikTok and X launch captions."
+  ],
+  "tags": [
+    "video-editing",
+    "character-swap",
+    "seedance",
+    "short-video",
+    "chinese"
+  ]
+}

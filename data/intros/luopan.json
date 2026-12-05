@@ -1,0 +1,46 @@
+{
+  "tagline": "Routes Chinese business queries into structured industry or company analyses backed by Tencent Stock data and graded sources.",
+  "overview": [
+    "Luopan is a Chinese-language commercial research router built for retail investors, job seekers, and business learners who want evidence-based judgments rather than generic encyclopedia summaries. You install one unified entry point that automatically detects whether you are asking about an entire industry or a specific company, brand, stock, or job offer.",
+    "For industry queries, it maps market structure, value-chain power dynamics, profit pools, and entry opportunities. For company queries, if your purpose is unclear, it pauses to ask one upfront question—whether your focus is investing, evaluating a job offer, or both—before running any research so valuation models never clutter a career check or vice versa. It pulls structured financial, earnings, and valuation figures through the westock-data command for Tencent Stock (with deep coverage of Chinese A-shares and Hong Kong equities) and tags every claim with an A, B, or C source-reliability grade.",
+    "You receive Chinese-language research reports (with original English terms and source links preserved) that separate company quality from valuation safety margins, or distinguish corporate reputation from specific team risk. It explicitly frames results as initial decision screening rather than licensed investment advice or interview verification, and refuses to invent missing data when public disclosures are limited."
+  ],
+  "capabilities": [
+    "Routes requests automatically between industry research, company research, or combined industry-then-company workflows.",
+    "Confirms investment, job-seeking, or dual-purpose intent before starting company research when the goal is ambiguous.",
+    "Pulls stock quotes, earnings, valuation, analyst consensus, and capital-flow data from Tencent Stock via westock-data.",
+    "Cross-checks macro and industry claims against primary materials with A, B, and C source-reliability labels.",
+    "Evaluates three-scenario valuations and margin of safety separately from business quality for investors.",
+    "Assesses business stability, role leverage, and ten tailored interview questions for job candidates."
+  ],
+  "useCases": [
+    "You want to understand who holds pricing power and where profits concentrate across China's AI or new-energy supply chain.",
+    "You are considering buying a Chinese A-share or Hong Kong stock and want to see what growth rate its current price implies.",
+    "You received a job interview or offer from a major tech firm and want to check business-unit stability and smart questions to ask interviewers."
+  ],
+  "howItWorks": [
+    "Analyzes your prompt to determine whether the subject is an industry, a specific company or stock, or both in sequence.",
+    "For ambiguous company requests, asks whether you are researching for investment, job hunting, or both before running any searches.",
+    "Loads the dedicated industry or company sub-workflow from the modes directory and enforces its evidence and formatting rules.",
+    "Queries Tencent Stock structured data through westock-data alongside public primary sources, labeling unverified C-grade claims clearly.",
+    "Outputs a structured Chinese judgment report tailored strictly to your chosen research goal."
+  ],
+  "requirements": [
+    "The westock-data command-line tool configured for querying Tencent Stock (Tencent Securities) financial data",
+    "Complete repository directory structure preserved locally so the router can load the industry and company sub-workflows",
+    "Chinese-language workflow (optimized for Chinese queries and especially deep on A-share and Hong Kong equities)"
+  ],
+  "examplePrompts": [
+    "Research the AI Agent industry in Chinese—show me the value chain, who holds pricing power, and where the profits are.",
+    "Analyze Tencent from an investment perspective using three valuation scenarios and margin of safety.",
+    "I have an interview at ByteDance next week; evaluate whether the company and role are worth joining and give me reverse-interview questions.",
+    "First map out the gaming industry landscape, then evaluate NetEase's position within it."
+  ],
+  "tags": [
+    "chinese",
+    "equity-research",
+    "industry-analysis",
+    "investing",
+    "career"
+  ]
+}

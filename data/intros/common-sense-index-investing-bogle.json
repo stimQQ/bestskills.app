@@ -1,0 +1,41 @@
+{
+  "tagline": "Evaluate index funds, fees, ETFs, and stock-bond mixes using John Bogle's low-cost, long-term investing framework.",
+  "overview": [
+    "This decision-support skill applies the index investing principles from John C. Bogle's The Little Book of Common Sense Investing to evaluate mutual funds, exchange-traded funds (ETFs), smart-beta products, financial advisers, and portfolio simplicity. It is built for individual investors and learners who want a disciplined, jargon-free way to weigh fund choices.",
+    "Rather than reacting to hot performance rankings, it tests every option through four fixed lenses: broad-market ownership, all-in cost drag (expense ratios, turnover, taxes, spreads, and advisory fees), mean reversion and survivorship bias in past returns, and simple stock-versus-bond allocation with rule-based rebalancing. Every substantive point is grounded in exact citations from three bundled quote files.",
+    "Each review ends with a clear verdict—Prefer index, Avoid active cost, Simplify, or Needs data—alongside a structured comparison table, portfolio recommendations, and a cost-discipline summary backed by book citations. It frames every recommendation strictly as educational policy and decision support rather than personalized, regulated financial advice or market timing forecasts."
+  ],
+  "capabilities": [
+    "Compares competing funds by market breadth, all-in fees, turnover, tax drag, and simplicity",
+    "Audits explicit and hidden investment costs including expense ratios, spreads, and adviser fees",
+    "Flags performance-chasing traps such as recent hot streaks and survivorship bias",
+    "Reviews whether ETFs or smart-beta products encourage speculation over buy-and-hold discipline",
+    "Simplifies overlapping fund holdings into a clear stock-and-bond allocation with rebalancing rules"
+  ],
+  "useCases": [
+    "You are choosing between a low-cost total market index fund and a higher-fee actively managed fund with strong five-year returns.",
+    "Your retirement account holds seven overlapping ETFs and sector funds and you want to simplify it.",
+    "A financial adviser pitched a smart-beta or high-fee fund and you want an objective breakdown of costs and incentives.",
+    "You want to sanity-check your stock-to-bond mix based on your time horizon and risk capacity."
+  ],
+  "howItWorks": [
+    "Identifies whether your question calls for a fund comparison, portfolio simplification, cost review, or asset allocation check.",
+    "Runs Bogle's four diagnostic tests covering market breadth, compounding fee drag, reversion to the mean, and holding discipline.",
+    "Produces a structured scorecard table, a clear verdict, and a simpler low-cost alternative where appropriate.",
+    "Attaches exact source excerpts and section anchors from the bundled Bogle quote files to support key claims."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Compare a 0.03% total stock index fund against an active growth fund charging 0.85% with strong recent returns.",
+    "My portfolio has six different US and tech ETFs—how can I simplify this using Bogle's rules?",
+    "Review the total fee drag and hidden costs of working with an adviser who charges 1% annually on top of fund fees.",
+    "What is a sensible stock and bond split for a 20-year horizon, and how should I rebalance it?"
+  ],
+  "tags": [
+    "investing",
+    "index-funds",
+    "personal-finance",
+    "fees",
+    "portfolio"
+  ]
+}

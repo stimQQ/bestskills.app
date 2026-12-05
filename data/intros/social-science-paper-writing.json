@@ -1,0 +1,44 @@
+{
+  "tagline": "Diagnoses, structures, and revises social science papers with strict evidence checks, Pass/Partial/Fail rubrics, and literature-to-Zotero workflows.",
+  "overview": [
+    "Social Science Paper Writing supports graduate students, researchers, and instructors working on Chinese or English social science manuscripts. It covers the full writing and review workflow across nine modes, from narrowing a broad topic into a researchable question to outlining, planning literature reviews, critiquing research designs, revising sections, and running pre-submission checks.",
+    "Instead of smoothing over weak arguments with generic academic prose, it evaluates drafts against course-derived norms and a strict Pass, Partial, or Fail rubric. It labels advice by source—distinguishing course norms, general writing suggestions, assistant inferences, and items needing your verification—and flags problems such as Theory Decoration, Causal Overclaim, Citation Risk, and Evidence Gap without inventing citations, sample sizes, or statistics.",
+    "When collecting sources, its literature-search workflow routes Chinese searches through CNKI tools and English searches through Google Scholar, validates metadata, imports verified records into Zotero, and drafts reviews from structured reading notes and a synthesis matrix. Live searches and library imports depend on having CNKI, Google Scholar, citation-management, or Zotero tools and network access available; otherwise it provides a search plan and matrix template."
+  ],
+  "capabilities": [
+    "Diagnose broad topics and sharpen them into feasible, problem-driven research questions with clear tradeoffs.",
+    "Run structured Pass, Partial, or Fail reviews across whole drafts, individual sections, research designs, and statistical plans.",
+    "Flag problem patterns such as Theory Decoration, Method Mismatch, Citation Risk, Evidence Gap, and Causal Overclaim.",
+    "Coordinate Chinese and English literature searches across CNKI, Google Scholar, citation-management, and Zotero tools to draft cluster-based reviews.",
+    "Enforce strict evidence safety by refusing to fabricate references, quotes, datasets, or statistical findings and marking missing items explicitly."
+  ],
+  "useCases": [
+    "You have a draft introduction and literature review that reads like an author-by-author list and need a section-by-section diagnosis with concrete fixes.",
+    "You want to search Chinese CNKI journals and English Google Scholar papers, organize verified notes in Zotero, and synthesize a literature matrix.",
+    "You are preparing a quantitative or qualitative manuscript for submission and need a final check on causal claims, measurement, and citations."
+  ],
+  "howItWorks": [
+    "Select one of nine operating modes—such as topic diagnosis, literature search to review, draft review, or pre-submission check—based on your request.",
+    "Load only the relevant rubric or reference guide (research design, data collection, data analysis, or citation safety) and check for missing information.",
+    "Evaluate your text using the Pass, Partial, or Fail scale, attaching specific problem labels, draft evidence, and concrete revision steps.",
+    "For literature collection, build bilingual search queries, screen results through CNKI or Google Scholar tools, log verified records in Zotero, and fill a synthesis matrix before drafting.",
+    "Deliver structured diagnosis tables, safe rewrites that preserve your verified claims, or placeholders where sources and data still need confirmation."
+  ],
+  "requirements": [
+    "No extra tools required for topic diagnosis, outlining, draft review, section revision, or citation-risk checks",
+    "Optional (for live search and reference collection): installed CNKI, Google Scholar, citation-management, and Zotero tools or skills, plus network access and Zotero Desktop when importing records"
+  ],
+  "examplePrompts": [
+    "Review my social science paper draft and flag any causal overclaims, missing evidence, or structure drift.",
+    "Help me turn this broad topic on rural digital governance into three focused research questions.",
+    "Build a Chinese and English literature search plan, structured reading notes, and synthesis matrix for my paper.",
+    "Run a pre-submission check on my methods and citations before I send this manuscript to a journal."
+  ],
+  "tags": [
+    "social-science",
+    "academic",
+    "zotero",
+    "research",
+    "paper-review"
+  ]
+}

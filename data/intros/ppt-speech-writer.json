@@ -1,0 +1,45 @@
+{
+  "tagline": "Reads every visual element in an existing PowerPoint deck and injects time-budgeted academic speaker notes plus a rehearsal script.",
+  "overview": [
+    "Made for researchers, students, and presenters who already have an academic or technical PowerPoint deck and need clear, well-paced speaker notes for a live talk. Instead of guessing from bullet points alone, it reads every visible element thoroughly, making it especially useful for slides packed with charts, tables, SmartArt diagrams, equations, or embedded screenshots.",
+    "Before drafting a single line, the skill runs Python scripts to extract PowerPoint text and OOXML (the underlying XML structure of PowerPoint files), renders every slide into an image, runs OCR on picture regions, and inspects rendered screenshots visually so no axis label, legend, or diagram flow is missed. It confirms your output language first, supporting English, Chinese, or other languages without mixing, and computes exact per-slide word or character budgets based on your speaking duration, slide transitions, and pause markers.",
+    "You receive a new copy of your PowerPoint file with clean speaker notes injected into the presenter pane, a formatted Word or Markdown rehearsal document with timing and optional glossary tables, and a visual-review folder. If a chart or screenshot is too blurry to read reliably, the skill pauses to ask you rather than inventing numbers."
+  ],
+  "capabilities": [
+    "Extracts text boxes, tables, chart data, and raw PowerPoint XML alongside rendered slide screenshots.",
+    "Runs OCR on embedded images and inspects rendered charts, SmartArt, and diagrams visually.",
+    "Calculates per-slide word or character budgets adjusted for transitions, deliberate pauses, and safety buffers.",
+    "Writes thesis-first spoken notes in locked English, Chinese, or another confirmed language without mixing.",
+    "Builds a complete Word or Markdown rehearsal document with timing tables and an optional glossary.",
+    "Injects clean presenter notes into your PowerPoint file while keeping intermediate files organized separately."
+  ],
+  "useCases": [
+    "You have a 15-minute conference talk with 12 data-heavy slides and want speaker notes calibrated so you do not run over time.",
+    "Your slides rely heavily on screenshots, system diagrams, and multi-series charts that normal text-only tools overlook.",
+    "You need both clean presenter notes inside PowerPoint and a printable rehearsal script with pause cues and a technical glossary."
+  ],
+  "howItWorks": [
+    "You share your PowerPoint file, talk duration, audience, and preferred output language.",
+    "Python scripts extract structured slide data, render each slide to an image via LibreOffice or macOS Quick Look, and run OCR on pictures.",
+    "The agent visually inspects complex slides, confirms a narrative arc and speaking-time budget with you, and drafts slide-by-slide notes.",
+    "Finally, it generates a Word or Markdown rehearsal script and injects clean notes into a new PowerPoint file."
+  ],
+  "requirements": [
+    "Python with the python-pptx library installed (plus python-docx and Pillow for Word rehearsal documents and image cropping)",
+    "LibreOffice (soffice) or macOS Quick Look (qlmanage) to render slides into images",
+    "Tesseract OCR for extracting text inside embedded slide images and screenshots",
+    "A vision-capable AI agent to review rendered screenshots of charts, diagrams, and image-heavy slides"
+  ],
+  "examplePrompts": [
+    "Write 15-minute English speaker notes for my thesis defense PowerPoint and inject them into the notes pane.",
+    "Inspect the charts and diagrams in slides.pptx, confirm the narrative arc, and generate a Chinese rehearsal script.",
+    "Update my presentation with time-budgeted presenter notes and include a glossary table of key methods."
+  ],
+  "tags": [
+    "powerpoint",
+    "speaker-notes",
+    "presentations",
+    "academic",
+    "scripts"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "tagline": "Profiles CSV spreadsheets for data quality and generates interactive Plotly charts, static figures, and multi-plot HTML dashboards.",
+  "overview": [
+    "Csv Data Visualizer helps analysts, researchers, students, and office workers inspect CSV files—plain comma-separated spreadsheet exports—and turn them into clear charts without writing plotting code manually. Designed for exploratory analysis and statistical reporting, it combines three Python scripts powered by pandas and Plotly for data profiling, single-chart creation, and multi-plot dashboards.",
+    "Instead of guessing which chart fits an unfamiliar spreadsheet, the workflow encourages profiling the file first to check column types, missing values, duplicates, constant columns, and summary statistics such as quartiles and skewness. Once you know what is in the data, it picks appropriate visuals from a chart guide—supporting histograms, box and violin plots, scatter plots with trend lines, correlation heatmaps, time-series lines, bar charts, and pie charts.",
+    "Charts default to interactive HTML files where you can zoom, pan, and hover for exact values, or export as static PNG, SVG (a vector image format), or PDF files for reports. Multi-plot dashboards can be auto-generated or built from a custom JSON layout, though static image export requires installing an extra package called kaleido."
+  ],
+  "capabilities": [
+    "Profile CSV files for missing values, duplicate rows, column types, skewness, and categorical frequency counts in text, HTML, or JSON.",
+    "Generate interactive Plotly statistical charts including histograms, box plots, violin plots, and grouped comparisons.",
+    "Plot numeric relationships with scatter charts featuring automatic trend lines, color/size encoding, and correlation heatmaps.",
+    "Build multi-variable time-series line charts, category bar charts, and composition pie charts.",
+    "Export interactive HTML files, static PNG, SVG, or PDF figures, and automatic or custom multi-plot dashboards."
+  ],
+  "useCases": [
+    "You received an unfamiliar sales CSV and want a quick data-quality report plus an automatic dashboard to spot trends and missing entries.",
+    "You need publication-ready PNG or SVG scatter plots and correlation heatmaps for a quarterly report or slide deck.",
+    "You want to compare salary distributions across departments using grouped box or violin plots with interactive hover details."
+  ],
+  "howItWorks": [
+    "Run data_profile.py on unfamiliar CSV files first to inspect exact column names, data types, missing values, and basic statistics.",
+    "Choose an analysis path: automatic profiling, a single chart via visualize_csv.py, or a multi-plot dashboard via create_dashboard.py.",
+    "Execute the matching Python script using pandas and Plotly, applying color, grouping, or bin options as needed.",
+    "For custom dashboards, write a JSON configuration listing up to six to nine desired plots before generating the HTML dashboard.",
+    "Deliver interactive HTML files for exploration or export static PNG, PDF, or SVG images when kaleido is installed."
+  ],
+  "requirements": [
+    "Python 3.6 or later",
+    "Python packages: pandas, plotly, and numpy",
+    "Optional: kaleido Python package if exporting static PNG, PDF, or SVG images"
+  ],
+  "examplePrompts": [
+    "Profile this sales_data.csv file first and tell me if there are missing values or duplicate rows.",
+    "Create an interactive scatter plot comparing advertising spend and revenue, colored by region.",
+    "Generate an automatic HTML dashboard with up to 6 charts summarizing this customer dataset.",
+    "Export a correlation heatmap of all numeric columns in metrics.csv as a PNG file."
+  ],
+  "tags": [
+    "csv",
+    "visualization",
+    "plotly",
+    "analytics",
+    "dashboards"
+  ]
+}

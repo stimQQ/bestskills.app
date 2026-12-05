@@ -1,0 +1,46 @@
+{
+  "tagline": "Helps you pick from 637 motion techniques, tune timing parameters, and render custom video clips or scroll-deck animations from HTML templates.",
+  "overview": [
+    "Awesome AI Motion is a bilingual Korean and English motion design catalog and rendering toolkit for video creators, educators, and web designers. Instead of guessing animation styles from scratch, you start with 637 cataloged motion effects, 128 pre-rendered example clips, 11 multi-effect recipes, and 7 deliverable routes covering video, scroll decks, and web interfaces.",
+    "Rather than writing animation code blindly, the agent matches your scene intent and medium against built-in decision tables, reads the matching effect card for default durations, easing curves, and overuse warnings, and swaps your own text, images, or data into an existing HTML template. It enforces clear visual rules such as one main focus per scene, hold times long enough to read, and transform or opacity motion over layout shifts.",
+    "When rendering locally, it outputs an MP4 video, preview GIF, and poster JPG directly into your chosen output directory while preserving the original template files. It runs best with Node.js 20 or higher, ffmpeg, Playwright, and Chromium. Note that this skill focuses on choosing single-scene motion and rendering short examples; for full multi-scene video assembly, brief-driven production, or complete scroll decks, it directs you to companion tools such as HyperFrames, ReelForge, or Scrolline Deck."
+  ],
+  "capabilities": [
+    "Filters 637 motion effects by scene intent, medium, and motion family using bilingual Korean and English decision tables.",
+    "Looks up effect card defaults, timing parameters, easing curves, overuse warnings, and matching AI generation prompts.",
+    "Compares 128 rendered clips and combines multi-step sequences using 11 structured timing recipes.",
+    "Replaces primary text, labels, images, or data inside copied HTML motion templates without breaking timelines.",
+    "Renders customized templates into MP4 clips, preview GIFs, and poster JPG images via a local Node.js script.",
+    "Supports deterministic catalog queries using jq against the master index.json database."
+  ],
+  "useCases": [
+    "You are making an educational explainer video and want to pick and preview a strong five-second opening hook.",
+    "You have a web presentation or scroll deck and need consistent reveal and emphasis animations with proven timing defaults.",
+    "You want to swap your own headline into a ready-made mask-reveal template and export a clean MP4 and GIF clip."
+  ],
+  "howItWorks": [
+    "You describe the scene goal, target medium (video, scroll deck, or web UI), and any text or visual assets to feature.",
+    "The agent consults the decision tables and effect cards to recommend two or three matching motion options with default timing and easing.",
+    "Once you choose an effect, it copies the template HTML into a working folder and replaces the text, images, or data while keeping the seekable timeline intact.",
+    "It runs the local render script to generate clip.mp4, preview.gif, and poster.jpg, then checks the start, main action, and resting state against your goal."
+  ],
+  "requirements": [
+    "Node.js 20 or higher for running the local render, build, and validation scripts",
+    "Playwright and Chromium browser for headless HTML rendering",
+    "ffmpeg for encoding MP4 clips, preview GIFs, and poster images",
+    "jq (optional) for running command-line queries against index.json"
+  ],
+  "examplePrompts": [
+    "Recommend three emphasis motion effects for the first five seconds of an educational AI explainer video.",
+    "Look up the default parameters and prompts for mask-reveal, then render a clean MP4 clip with the headline 'How tokens are chosen'.",
+    "Compare rendered reveal transitions suitable for a scroll deck and show me a multi-step timing recipe.",
+    "Copy an entrance animation template into a new folder, swap in my chart labels, and export a preview GIF."
+  ],
+  "tags": [
+    "motion design",
+    "animation",
+    "video clips",
+    "web ui",
+    "korean"
+  ]
+}

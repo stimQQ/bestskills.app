@@ -1,0 +1,45 @@
+{
+  "tagline": "Generates self-contained HTML slide decks with an in-browser drag-and-drop editor, rich text tools, slide sidebar, laser pointer, and export.",
+  "overview": [
+    "Frontend Slides Editable creates animation-rich, single-file HTML presentations that stay fully editable right inside your web browser—no PowerPoint, npm, or build tools required. Built for presenters, educators, and teams working in English or Chinese/Japanese/Korean (using clean native CJK font stacks to avoid multi-megabyte webfont files), it also converts existing PowerPoint (.pptx) or PDF decks into editable web presentations.",
+    "Rather than generating generic slides on the first message, the skill follows a structured discovery and preview workflow: first gathering your audience, slide count, content, editing scope, images, and desktop-versus-mobile preference, then generating three single-slide HTML style previews so you pick a visual direction from 46 curated presets (including 34 slot-editable templates whose layouts stay pinned unless you choose to make blocks movable).",
+    "Every slide is constrained to fit 100vh with zero scrolling inside slides, using responsive CSS clamp sizing. In the browser, pressing E opens edit mode with object dragging, corner resizing, Ctrl+click multi-selection, center/object snapping, font and pixel controls, undo/redo, a Pages thumbnail sidebar for reordering or duplicating slides, a laser dot pointer, and Ctrl+S or Export HTML to save a portable offline file."
+  ],
+  "capabilities": [
+    "Builds zero-dependency, single-file HTML slide decks where every slide fits within 100vh without internal scrolling.",
+    "Includes an in-browser editor to drag, resize, multi-select, align-snap, and style text, images, and embedded videos.",
+    "Provides a Pages sidebar to reorder slide thumbnails, duplicate pages, delete slides, or add style-matched blank pages.",
+    "Converts PowerPoint (.pptx) and PDF files into extracted slide content and assets for web-based editing.",
+    "Offers 46 visual presets with three live HTML preview slides before building the full deck.",
+    "Saves drafts locally and exports a portable, self-contained HTML file with Laser pointer and Fullscreen modes intact."
+  ],
+  "useCases": [
+    "You need a polished pitch or conference deck you can tweak directly in the browser minutes before presenting.",
+    "You have an existing PowerPoint or PDF presentation and want to turn it into an animated, editable single-file web deck.",
+    "You want to mix Chinese or Japanese text with distinctive English display headings in a presentation that works offline.",
+    "You already have an HTML presentation and want to add slides, insert images, and keep everything fitting cleanly on screen."
+  ],
+  "howItWorks": [
+    "The agent collects your brief in one grouped step (purpose, length, content, style direction, images, and mobile support) or extracts an uploaded PPTX/PDF.",
+    "It generates three single-slide HTML style previews from matching presets and opens them so you can choose or mix aesthetics.",
+    "It builds the complete HTML presentation with responsive viewport rules, preset styling, inline media data URLs, and the full editor runtime.",
+    "You open the deck in a browser to present with Laser and Fullscreen tools, press E to edit objects or reorder pages, and export a clean standalone HTML file."
+  ],
+  "requirements": [
+    "A modern web browser to preview, edit, present, and export the HTML slide deck.",
+    "Optional: Python 3 with python-pptx (for converting .pptx PowerPoint files) or PyMuPDF (for converting .pdf files)."
+  ],
+  "examplePrompts": [
+    "Create a 10-slide editable HTML pitch deck from these notes and show me three style previews first.",
+    "Convert my quarterly-review.pptx file into a single-file editable web presentation.",
+    "Make a bilingual Chinese and English teaching slide deck with a clean minimalist style that works on mobile too.",
+    "Add two new feature slides to my existing HTML deck and check that nothing overflows a 1280x720 screen."
+  ],
+  "tags": [
+    "presentations",
+    "html slides",
+    "browser editor",
+    "pptx",
+    "pdf"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "tagline": "Reviews Chinese social drafts for Douyin, Xiaohongshu, and WeChat Channels against platform rules and fixes risky lines while keeping your voice.",
+  "overview": [
+    "Yuwen Publish Precheck is a Chinese-language pre-publication compliance reviewer and post-penalty diagnostic tool for creators posting spoken scripts, articles, image-text notes, subtitles, and cover copy to Douyin, Xiaohongshu, and WeChat Channels. It explicitly does not cover overseas platforms such as X or YouTube, account growth strategy, or writing posts from scratch.",
+    "Instead of flagging every sensitive keyword as an automatic violation, the skill pairs a local Python keyword scanner with contextual judgment across general, commercial, platform-specific, medical, and finance rules. It asks upfront about your platforms, commercial intent, and regulated topics, cites exact lines and rule IDs, and rewrites flagged passages by adding disclosures or narrowing claims rather than stripping your hook. It strictly refuses to suggest homophones, typos, split characters, or emoji workarounds to evade moderation, and never guarantees a 100% pass.",
+    "Every review ends with per-platform verdicts, a pre-publish disclosure and labeling checklist, and a saved history report unless you opt out. Your false-positive whitelists, industry blacklists, tested safe phrasings, and penalty post-mortems are stored locally in editable Markdown files so the reviewer adapts to your account over time, while never overriding hard legal or platform rules."
+  ],
+  "capabilities": [
+    "Runs a local Python scanner to flag candidate keywords, personal blacklist hits, and unnecessary self-censorship.",
+    "Evaluates drafts separately for Douyin, Xiaohongshu, and WeChat Channels, layering commercial, medical, and finance rules.",
+    "Rewrites risky sentences by adding disclosures or narrowing claims while preserving your opening hook and tone.",
+    "Refuses to generate homophones, typos, or symbol workarounds that trigger separate platform penalties.",
+    "Diagnoses past traffic drops or removals and maintains a local Markdown library of personal rules and tested phrasings."
+  ],
+  "useCases": [
+    "You wrote a Xiaohongshu product review or Douyin video script and want to check for commercial or medical claim violations before posting.",
+    "A draft got flagged by a generic banned-word checker and you want context-aware rewrites that do not ruin your voice.",
+    "Your recent video was restricted or deleted and you want a structured breakdown of likely rule triggers and safer phrasing.",
+    "You want to import your company's legal blacklist and record words that are safe in your specific niche."
+  ],
+  "howItWorks": [
+    "The agent loads your saved account profile or asks in one round which Chinese platforms, commercial elements, and regulated industries apply.",
+    "It runs a Python scan script on your draft to locate keyword candidates, personal rule matches, and unnecessary self-censored words.",
+    "It checks each candidate—and scans for non-keyword semantic risks—against official rule references and your personal rulebook.",
+    "If you ask for edits, it rewrites only the risky parts, re-scans the revised draft to verify, and outputs a per-platform checklist."
+  ],
+  "requirements": [
+    "Python 3 installed locally to run the keyword pre-scan script on your drafts and custom wordlists."
+  ],
+  "examplePrompts": [
+    "Check whether this Douyin video script is safe to post on Douyin and Xiaohongshu.",
+    "Rewrite the flagged claims in this sponsored skincare post without losing my conversational tone.",
+    "My WeChat Channels video got restricted—help me diagnose why and update my personal rulebook.",
+    "Import this list of industry-banned terms and mark 'diagnosis' as a false positive for my clinic account."
+  ],
+  "tags": ["chinese", "douyin", "xiaohongshu", "compliance", "content review"]
+}

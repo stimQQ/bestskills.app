@@ -1,0 +1,41 @@
+{
+  "tagline": "Detects 55 AI writing patterns, scores chatbot tells from 0 to 100, and rewrites prose in five human voice profiles offline.",
+  "overview": [
+    "Humanizer is an offline editing and rewriting toolkit for writers, bloggers, marketers, and software developers preparing blog posts, READMEs, or LinkedIn updates whose drafts sound stiff, repetitive, or chatbot-generated. It runs as pure Markdown instructions with zero external dependencies and no network calls, so every draft you paste or edit stays completely private on your own machine.",
+    "Rather than simply swapping out buzzwords, it scans prose against 55 documented AI writing tells—covering significance inflation, filler connectors, em-dash clusters, uniform sentence length, leaked citation tokens, and passive phrasing—while protecting real human details, direct quotes, and technical terms from over-editing. You can audit text with a 0-100 AI-tell score, rewrite it in casual, professional, technical, warm, or blunt voices, generate competing opening hooks, or edit Markdown files in place.",
+    "The skill also supports a custom brand context file in your project root for banned phrases and preferred terms, optional iterative loops until patterns clear, and always-on system prompt templates. It enforces clear limits: it refuses to edit source code or structured configuration files, warns when samples under 40 words are too short to score reliably, and never invents facts or numbers."
+  ],
+  "capabilities": [
+    "Scans drafts against 55 content, style, filler, communication, and forensic AI writing patterns.",
+    "Scores AI-tell density from 0 to 100 and reports matching patterns without rewriting in detect mode.",
+    "Rewrites prose in five distinct voice profiles: casual, professional, technical, warm, and blunt.",
+    "Edits Markdown and plain-text files directly in place while refusing to alter source code or config files.",
+    "Generates multiple distinct opening hooks and varies sentence length to break uniform rhythm.",
+    "Masks fenced code blocks and blockquotes on request, and loads local brand guidelines from humanizer-context.md."
+  ],
+  "useCases": [
+    "You drafted a LinkedIn post or blog article with an AI assistant and want to strip out chatbot clichés before publishing.",
+    "You need to audit a product README or technical guide for AI tells while keeping code snippets and exact API names untouched.",
+    "You want to edit a long Markdown essay directly on disk using a warmer, more specific human voice without inventing new facts."
+  ],
+  "howItWorks": [
+    "You provide pasted text or a file path along with optional flags for mode (detect, rewrite, or edit), voice profile, purpose, or scoring.",
+    "The agent checks for an optional humanizer-context.md file and masks any fenced code blocks or blockquotes if requested.",
+    "It scans the prose for clusters of the 55 AI patterns and low sentence-length variation while preserving concrete human details and valid technical repetition.",
+    "Depending on the mode, it outputs a pattern report, rewrites the draft in your chosen voice with a summary of changes, or applies targeted in-place file edits."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Humanize this blog draft in a casual voice, remove all em dashes, and show the before score.",
+    "Run detect mode with a 0-100 score on docs/launch-post.md while ignoring fenced code blocks.",
+    "Edit my README.md file in place using a technical voice and generate three opening hooks to choose from.",
+    "Rewrite this email draft in a blunt, concise voice without inventing any new numbers or claims."
+  ],
+  "tags": [
+    "writing",
+    "editing",
+    "ai detection",
+    "copywriting",
+    "markdown"
+  ]
+}

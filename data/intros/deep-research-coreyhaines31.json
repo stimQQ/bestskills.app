@@ -1,0 +1,46 @@
+{
+  "tagline": "Runs multi-pass research across web, social chatter, and Notion, delivering a cited brief with contradictions and archived notes.",
+  "overview": [
+    "Deep Research is a structured investigation workflow for founders, marketers, operators, and technical leads who need more than a quick one-shot web search. It helps you answer concrete decisions—such as vetting a competitor before a sales call, validating a business idea, comparing database or authentication tools, or doing due diligence on a partnership or podcast guest.",
+    "Rather than summarizing the top search results, it frames one tight decision question, then runs parallel passes across web search, direct URL fetching, headless browsing via agent-browser for JavaScript-heavy or login-gated pages, recent community discussions (if a recency helper is installed), local memory files, Notion, and past research archives. It deliberately separates collection from synthesis, surfaces disagreements between sources instead of averaging them, assigns confidence ratings, and asks for at least two independent sources on major claims.",
+    "You get a concise brief containing a TL;DR, cited findings, contradictions, open gaps, and recommended next steps, automatically archived to a searchable local folder with an index file. Because optional sources like Notion and recent social lookups depend on your local setup, the brief notes any source it had to skip."
+  ],
+  "capabilities": [
+    "Frames your request around the specific decision you need to make and the minimum useful answer.",
+    "Runs parallel discovery across web search, URL fetching, agent-browser, memory, Notion, and local archives.",
+    "Flags contradictions and uncertainty between sources instead of blending conflicting claims together.",
+    "Rates source and overall confidence as high, medium, or low while down-weighting outdated pages.",
+    "Saves every dated brief to ~/.config/makerskills/deep-research/archive/ and updates a searchable INDEX.md."
+  ],
+  "useCases": [
+    "You have a sales call tomorrow and need a verified competitor brief covering pricing, positioning, and customer complaints.",
+    "You are deciding which database or authentication provider fits your app and want real tradeoffs backed by recent sources.",
+    "You want due diligence on a potential partner or podcast guest, combining public interviews with your existing Notion notes.",
+    "You are exploring a new market and want past research runs reused so insights compound over time."
+  ],
+  "howItWorks": [
+    "It distills your goal into one clear research question and asks clarifying scope questions if the decision is ambiguous.",
+    "It selects relevant sources and runs discovery passes in parallel, logging each source's date, summary, and confidence.",
+    "It groups findings by theme, checks for disagreements, identifies missing evidence, and verifies key claims across multiple sources.",
+    "It writes the brief to your local archive directory, updates INDEX.md, displays the brief in chat, and offers to push it to Notion or project docs."
+  ],
+  "requirements": [
+    "Optional: agent-browser CLI, to inspect JavaScript-heavy or authenticated pages such as pricing tables and profiles.",
+    "Optional: a Notion API key (NOTION_API_KEY), if you want it to search or pull context from a Notion workspace.",
+    "Optional: curl and defuddle, for fetching and cleaning text from specific URLs.",
+    "Optional: a recent-discussions lookup tool covering Reddit, X, YouTube, and Hacker News (otherwise those channels are skipped and noted as a gap)."
+  ],
+  "examplePrompts": [
+    "Do a deep dive on Clerk versus Auth0 pricing and developer sentiment before we pick an auth provider.",
+    "Research our top three competitors' positioning angles and flag any contradictions between their docs and user reviews.",
+    "Run due diligence on this startup founder ahead of next week's podcast interview.",
+    "Validate whether small dental clinics are actively buying AI scheduling tools right now."
+  ],
+  "tags": [
+    "research",
+    "due diligence",
+    "competitor analysis",
+    "market validation",
+    "notes"
+  ]
+}

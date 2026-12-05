@@ -1,0 +1,41 @@
+{
+  "tagline": "Searches academic databases, verifies and deduplicates records, exports BibTeX, and downloads open-access PDFs across disciplines.",
+  "overview": [
+    "Academic Search is a literature-retrieval assistant for researchers, graduate students, and analysts running paper searches, citation checks, or systematic reviews across disciplines. Its instructions are written primarily in Chinese, while supporting English and Chinese academic databases across computer science, medicine, physics, math, chemistry, economics, social sciences, law, and the humanities.",
+    "Unlike generic web searches, it routes queries to discipline-specific sources—such as arXiv, Semantic Scholar, PubMed, Crossref, OpenAlex, RePEc, and CNKI—using official APIs first and launching a dedicated local Chrome session only for dynamic pages. Bundled scripts validate and deduplicate JSON records by exact identifiers, keep platform citation counts separate with timestamps, and verify downloaded PDFs.",
+    "You receive structured metadata, traceable citation metrics, verified BibTeX entries, or a manifest of authorized open-access PDFs. The skill strictly avoids Sci-Hub, LibGen, and any paywall or CAPTCHA bypasses, reporting institutional access restrictions, rate limits, and missing fields transparently whenever full text or metadata cannot be retrieved through legal sources."
+  ],
+  "capabilities": [
+    "Routes searches to discipline-appropriate databases including arXiv, PubMed, Semantic Scholar, OpenAlex, Crossref, and CNKI.",
+    "Retrieves exact paper metadata and author publication lists by DOI, arXiv ID, or PubMed ID.",
+    "Validates and deduplicates scholarly JSON records with a bundled script without silently merging preprints and published versions.",
+    "Preserves per-platform citation counts with retrieval dates instead of summing or inventing missing numbers.",
+    "Exports BibTeX directly from publishers or arXiv and constructs clean records from verified metadata.",
+    "Downloads authorized open-access full-text PDFs with file verification and structured delivery manifests."
+  ],
+  "useCases": [
+    "You are starting a literature review on graph neural networks and want the top recent papers with verified BibTeX.",
+    "You have overlapping paper lists from arXiv and Crossref and need a clean, deduplicated dataset with preprints linked to journal versions.",
+    "You need to download all legally available open-access PDFs for thirty selected studies and log which ones are paywalled.",
+    "You want an author's publication history and citation counts recorded separately from Semantic Scholar and Google Scholar."
+  ],
+  "howItWorks": [
+    "Identifies your subject area, target year range, required fields, and whether you need metadata only or downloaded PDFs.",
+    "Queries official scholarly APIs first using curl, handling rate limits with bounded retries and recording exact search parameters.",
+    "Runs bundled Node.js scripts to validate metadata schemas, deduplicate records, or verify and save open-access PDFs.",
+    "Launches a separate Chrome profile through a local proxy only when dynamic pages like Google Scholar or CNKI require browser access."
+  ],
+  "requirements": [
+    "curl installed to query scholarly APIs.",
+    "Optional: Node.js 22 or newer to run the record validation, deduplication, and PDF download scripts.",
+    "Optional: Google Chrome (used with a dedicated local profile) when searching dynamic sites such as Google Scholar or CNKI.",
+    "Institutional login inside the dedicated browser profile if you need access to subscription databases such as CNKI."
+  ],
+  "examplePrompts": [
+    "Find the top 10 conference papers on graph neural networks published since 2023 and export their BibTeX.",
+    "Look up full metadata and open-access PDF links for these five DOIs and download any legal PDFs.",
+    "Deduplicate this list of paper records and keep preprints linked to their published journal versions.",
+    "Run a systematic search on clinical trial datasets in PubMed and Europe PMC and log all search queries."
+  ],
+  "tags": ["literature search", "bibtex", "open access", "academic", "citations"]
+}

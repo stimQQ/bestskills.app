@@ -1,0 +1,37 @@
+{
+  "tagline": "Turns a real photo of your small shop into a practical brand identity, logo, light storefront refresh, packaging, and social visuals.",
+  "overview": [
+    "Storefront To Brand System is written in Chinese for independent shop owners, brand designers, and studios working on flower shops, cafes, bakeries, bookstores, boutiques, and local lifestyle stores. Starting from a real storefront or stall photo, it builds a cohesive visual system suited to everyday shoppers and Chinese-English retail branding rather than luxury rebuilds.",
+    "Before generating artwork, the skill diagnoses what the shop sells, why customers walk in, and which physical or social touchpoints matter most. It extracts two to four geometric shapes directly from your doors, windows, shelves, or packaging folds to craft a distinct logo—avoiding generic industry icons—and anchors every redesign to your shop's true proportions and surroundings.",
+    "It first validates three core pieces together—the logo with a monochrome version, a recognizable Before/After storefront view, and a clear opening or social key visual—before expanding to packaging, menus, stickers, and social posts. It preserves exact addresses, prices, and hours without inventing facts, asks only when key business details are missing, and includes logo-origin sketches."
+  ],
+  "capabilities": [
+    "Anchors storefront mockups to your shop's real doors, windows, materials, and street context for affordable light renovations.",
+    "Diagnoses products, customer journeys, and physical or social touchpoints before picking colors or layouts.",
+    "Derives an original geometric or negative-space logo from actual store architecture or product shapes, with vector SVG export support.",
+    "Defines a complete visual system with Chinese-English logo lockups, color palette, typography hierarchy, and patterns.",
+    "Validates logo, Before/After storefront comparison, and main poster consistency before generating packaging, menus, stickers, or social images.",
+    "Preserves user-supplied shop names, dates, addresses, prices, and hours verbatim while asking if critical facts are missing."
+  ],
+  "useCases": [
+    "You just rented a small neighborhood bakery and want a realistic signage refresh, logo, paper bag design, and opening poster from one storefront photo.",
+    "You run an independent flower shop and need social media visuals, price tags, and wrapping stickers that actually match your physical shop.",
+    "You are a freelance designer pitching a local cafe rebrand and want logo-derivation proof plus Before/After visuals."
+  ],
+  "howItWorks": [
+    "Reviews your storefront photo and product details to lock in spatial features that must remain recognizable.",
+    "Completes a business and touchpoint diagnosis, then extracts geometric shapes from the real space to create a logo and visual system.",
+    "Generates and checks three core validation assets—logo, Before/After shop refresh, and key visual—confirming they clearly belong to one brand.",
+    "Expands to requested packaging, menus, and social posts while delivering logo-derivation notes and Before/After evidence."
+  ],
+  "requirements": [
+    "At least one real photo of your storefront, interior space, or stall (unless requesting a labeled demonstration example).",
+    "An AI agent with image-generation or visual-editing capabilities to render Before/After mockups, packaging, and social graphics."
+  ],
+  "examplePrompts": [
+    "Here is a photo of my small neighborhood bakery—build a light storefront refresh, geometric logo, and packaging system.",
+    "Turn this bookstore entrance photo into a cohesive brand identity with a Chinese-English logo, Before/After signage, and opening poster.",
+    "Design matching coffee cup sleeves, menu cards, and three social media posts based on this cafe storefront photo."
+  ],
+  "tags": ["branding", "storefront", "logo design", "packaging", "retail"]
+}

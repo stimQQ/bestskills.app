@@ -1,0 +1,45 @@
+{
+  "tagline": "Adds variety-show captions, speaker badges, term cards, and animated stats to interview videos from your subtitles.",
+  "overview": [
+    "Video Wrapper is built for podcasters, video editors, and interviewers who want Chinese variety-show-style motion graphics overlaid onto talking-head or interview footage without manual keyframing in Premiere or After Effects. You provide an interview video along with a matching SRT subtitle file, and the tool handles both content spotting and final visual rendering.",
+    "Unlike generic caption scripts, it first reads your subtitles to propose eight distinct overlay types—speaker lower-thirds, chapter titles, short viewpoint callouts placed above faces, term definition cards, pull quotes, animated number stats, summary bullet lists, and social follow bars for Twitter, Weibo, or YouTube. Nothing renders until you review, edit, or trim the Markdown proposal.",
+    "After you approve the plan, it generates a structured configuration and renders Spring-animated HTML, CSS, and Anime.js overlays via a headless Chromium browser before compositing everything with MoviePy in one of four visual themes: Notion, Cyberpunk, Apple, or Aurora. Note that its prompts, templates, and examples are written primarily in Chinese."
+  ],
+  "capabilities": [
+    "Analyzes SRT subtitle files to spot speakers, topic shifts, technical terms, quotes, and statistics",
+    "Generates an editable Markdown overlay plan for your approval before rendering video frames",
+    "Renders eight overlay types including lower-thirds, chapter titles, term cards, quote callouts, and animated stats",
+    "Styles graphics across four built-in visual themes: Notion, Cyberpunk, Apple, and Aurora",
+    "Uses Anime.js spring physics through headless Chromium for crisp typography, with a Pillow fallback renderer",
+    "Adds end-of-video social follow bars supporting Twitter, Weibo, and YouTube handles"
+  ],
+  "useCases": [
+    "You recorded a 20-minute founder interview and want clean speaker badges, chapter breaks, and animated stat callouts without hiring a motion designer.",
+    "You have a Chinese tech podcast clip with technical jargon and want automatic glossary cards plus short headline callouts above the speaker's head.",
+    "You want to preview and tweak every timestamped graphic in plain text before waiting for a full video export."
+  ],
+  "howItWorks": [
+    "Provide your interview video file and its matching SRT subtitle file.",
+    "The assistant reads the subtitles and presents a timestamped Markdown list of suggested overlays and a visual theme for you to approve, edit, or prune.",
+    "Once confirmed, it writes a JSON timeline config specifying every component, style, and millisecond range.",
+    "The Python processor renders each animated graphic via Playwright and Chromium (or falls back to Pillow) and composites them onto your video using MoviePy."
+  ],
+  "requirements": [
+    "Python 3 with moviepy, pillow, numpy, pysrt, and playwright packages installed",
+    "Chromium browser installed via Playwright for HTML/Anime.js overlay rendering",
+    "An interview video file and a matching SRT subtitle file"
+  ],
+  "examplePrompts": [
+    "Analyze this interview.mp4 and subs.srt, and suggest variety-show overlays using the notion theme.",
+    "Add speaker lower-thirds, chapter titles, and term definition cards to my podcast video from its SRT file.",
+    "Review these interview subtitles and build a Cyberpunk-themed overlay config for my approval before rendering.",
+    "Render my approved config.json onto interview.mp4 using the browser renderer."
+  ],
+  "tags": [
+    "video-editing",
+    "subtitles",
+    "motion-graphics",
+    "interviews",
+    "chinese"
+  ]
+}

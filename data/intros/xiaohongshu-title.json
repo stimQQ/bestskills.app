@@ -1,0 +1,40 @@
+{
+  "tagline": "Writes and refines scroll-stopping Chinese titles and cover hooks tailored specifically for Xiaohongshu posts.",
+  "overview": [
+    "Xiaohongshu Title is built for Chinese-language creators, brand operators, and service providers publishing on Xiaohongshu (Little Red Book). Instead of writing generic article headlines or dry summaries, it turns drafts, product selling points, account positioning, or cover descriptions into natural, human-sounding Chinese titles designed to earn clicks, comments, and saves.",
+    "The workflow uses three distinct modes—Quick mode for 24 titles across 12 distinct sentence styles, Diagnosis mode for four strategic directions with 20 options and a top pick, and Optimization mode to diagnose and rewrite existing titles. It applies concrete writing levers such as scenes, user perspective, incomplete hooks, numbers, mild contrast, and search keywords while blocking overused Chinese internet clichés and templated phrases.",
+    "It also enforces strict accuracy boundaries: it refuses to invent prices, sales numbers, follower counts, medical or financial promises, or fake user stories when your input lacks them. Because its style rules and banned phrases are built around Chinese social copy, it works best for Xiaohongshu notes rather than academic papers, news articles, or English headlines."
+  ],
+  "capabilities": [
+    "Outputs 24 quick titles across 12 distinct Chinese styles without filler commentary",
+    "Runs a diagnosis mode with 4 strategic directions, 20 options, and a top recommendation",
+    "Diagnoses weak existing titles and rewrites them in original or new directions",
+    "Filters out overused Chinese buzzwords, clickbait templates, and empty marketing claims",
+    "Reframes seller-focused product pitches into relatable reader situations and concrete scenes"
+  ],
+  "useCases": [
+    "You finished drafting a Xiaohongshu post and want 24 varied title and cover-line ideas in seconds.",
+    "Your service or product post sounds too salesy, and you want titles written from the reader's point of view.",
+    "An existing post gets low clicks and you want specific feedback on why the headline fails plus better rewrites."
+  ],
+  "howItWorks": [
+    "Reads your draft, topic, product points, or existing title and selects Quick, Diagnosis, or Optimization mode.",
+    "Extracts concrete people, actions, numbers, and reader situations without inventing unverified results or claims.",
+    "Applies Xiaohongshu hook levers and checks drafts against banned clichés, templated patterns, and character limits.",
+    "Delivers either 12 paired title sets, 4 strategic directions with a top pick, or a critique with rewrites."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Write 12 styles of Xiaohongshu titles for my post comparing three beginner pour-over coffee setups.",
+    "Diagnose why my current Xiaohongshu title feels too much like a summary and give me better options.",
+    "Suggest 4 title directions and your top pick for a short video teaching freelancers how to price projects.",
+    "Turn these product selling points into relatable Xiaohongshu cover hooks without exaggerating results."
+  ],
+  "tags": [
+    "xiaohongshu",
+    "copywriting",
+    "headlines",
+    "chinese",
+    "social-media"
+  ]
+}

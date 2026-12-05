@@ -1,0 +1,43 @@
+{
+  "tagline": "Generates cohesive custom icon sets on a grid sheet, then slices and removes backgrounds into transparent PNGs.",
+  "overview": [
+    "Oil Icon helps product designers, developers, and content creators build matching sets of custom icons rather than mismatched one-offs. You can choose from nine built-in finishes—such as linear, filled, colorblock, cartoon, isometric, glossy 3D, sticker, photorealistic, or animal badges—or derive a custom style specification directly from your product's existing brand tokens and screenshots.",
+    "To keep strokes, lighting, and proportions consistent across icons, the skill packs up to 16 concrete visual metaphors onto a single 4x4 sheet (or 9 on a 3x3 sheet) over a flat mid-grey background and locks the color palette in hex values. After an image generator creates the sheet, a Python slicing script isolates each cell and strips the background using floodfill for flat edges or rembg for 3D and soft styles.",
+    "Every sliced icon goes through a mandatory inspection against a contrasting backdrop to catch leftover grey fringes or fragments bleeding in from neighboring cells before delivery. Note that outputs are raster PNG files rather than scalable vector SVGs, so the skill is best for spot illustrations, feature icons, and themed sets rather than tiny UI glyphs."
+  ],
+  "capabilities": [
+    "Maps product features or navigation items to concrete, single-idea icon metaphors before generating artwork.",
+    "Supports nine built-in styles plus custom brand style specifications derived from your app screenshots or design tokens.",
+    "Locks hex palettes, stroke weights, corner radii, and perspective rules across 4x4 or 3x3 icon grid sheets.",
+    "Slices generated sheets into individual files and removes grey backgrounds via floodfill or rembg cutout modes.",
+    "Checks every finished PNG on a contrasting background to catch neighbor bleed, grey halos, or style drift."
+  ],
+  "useCases": [
+    "You are launching a SaaS dashboard and want 12 isometric miniature icons that share one exact color palette and viewing angle.",
+    "You have a mobile app brand palette and screenshot and want matching category icons with transparent backgrounds for onboarding cards.",
+    "You need a playful set of die-cut sticker reaction icons for a community app without manually cutting out each one in an editor."
+  ],
+  "howItWorks": [
+    "Selects a built-in icon style or builds a locked style specification from your brand assets, then pairs each concept with a short visual metaphor.",
+    "Assembles a structured grid prompt on a flat #808080 grey background and generates the icon sheet using your built-in image generator or fallback API script.",
+    "Runs a local Python script to slice each grid cell and remove the background cleanly based on the style's edge type.",
+    "Composites the transparent PNGs over a contrasting color to inspect for bleed or leftover grey, re-slicing or regenerating any imperfect icons."
+  ],
+  "requirements": [
+    "Python 3 with a virtual environment initialized via the bundled setup script (installs Pillow, NumPy, SciPy, and rembg).",
+    "An available image-generation tool (such as Codex built-in image generation) or an OpenAI Images API key for the fallback generation script."
+  ],
+  "examplePrompts": [
+    "Generate a set of 12 isometric SaaS dashboard icons matching our teal and coral brand colors as transparent PNGs.",
+    "Create 9 linear utility icons for a settings screen using a thin dark stroke and one accent color.",
+    "Turn these 8 reward badges into puffy glossy 3D icons and check every cutout for leftover grey edges.",
+    "Derive a custom icon style from our website screenshot and build a 16-icon feature set."
+  ],
+  "tags": [
+    "icons",
+    "png",
+    "transparency",
+    "brand design",
+    "icon set"
+  ]
+}

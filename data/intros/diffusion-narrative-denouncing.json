@@ -1,0 +1,41 @@
+{
+  "tagline": "Guides AI fiction drafting through a four-step denoising workflow that curbs clichés, plot holes, and stiff phrasing.",
+  "overview": [
+    "Diffusion Narrative Denouncing is a Chinese-language fiction writing workflow for novelists and short-story writers who find standard AI prose predictable, repetitive, or inconsistent. Borrowing its core metaphor from image-generation diffusion models, it treats the AI not as a magic story machine, but as a filter that removes narrative impurities step by step.",
+    "Instead of asking for an entire chapter at once, you walk the AI through four structured stages. First, it locks your story's global signal—voice, point of view, and hard character or worldbuilding rules—from your outline and earlier chapters. Second, it predicts the exact logical gaps, tired clichés, and empty filler it is likely to generate for the upcoming scene. Third, it drafts a tight 8-to-12-beat skeleton with zero decorative fluff, and finally adds a small, unexpected detail to break robotic symmetry.",
+    "You finish with a sharper, more grounded chapter draft that keeps character voices intact and avoids awkward AI phrasing. You can iterate between denoising and random edits across multiple rounds, refine individual flat paragraphs, or simplify the setup step for short stories. Because the prompts and templates are written in Chinese for interactive step-by-step chat, it works best when you stay in the loop to guide each round."
+  ],
+  "capabilities": [
+    "Extracts core narrative voice, viewpoint, and forbidden continuity breaks from your story outline.",
+    "Predicts likely plot contrivances, stock descriptions, and empty AI filler before drafting a chapter.",
+    "Produces tight 8-to-12-beat chapter skeletons capped at 300 to 400 Chinese characters.",
+    "Injects controlled random story twists that add tension without derailing your ending.",
+    "Supports multi-round iteration, targeted paragraph fixes, and author-style imitation."
+  ],
+  "useCases": [
+    "You are writing a Chinese sci-fi or mystery novel and notice the AI keeps making your calm protagonist act out of character.",
+    "Your AI-generated chapters feel overly polished and predictable, lacking the small surprises of human storytelling.",
+    "You want a fast, plot-dense scene outline without wading through paragraphs of purple prose.",
+    "You need to revise one flat chapter by identifying its specific clichés and injecting a believable twist."
+  ],
+  "howItWorks": [
+    "You share your book outline and early chapter summary so the agent locks the story's core voice and forbidden continuity errors.",
+    "You provide the next chapter's plot points, and the agent lists likely logical, stylistic, and AI-habit pitfalls to avoid.",
+    "The agent writes an 8-to-12-beat skeleton draft of key actions and dialogue beats while dodging those listed pitfalls.",
+    "You ask for a small unexpected disturbance—such as a sudden gesture or background detail—and the agent revises the scene into a final draft."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Here is my novel outline and summary of chapters 1 to 3; lock the global tone and continuity rules first.",
+    "Predict the logic, style, and cliché traps for Chapter 4 where the protagonist enters an abandoned space station.",
+    "Draft a concise 10-beat skeleton for this scene while avoiding all the narrative traps you just listed.",
+    "The draft logic works, now add one unexpected small detail to break the predictability and write the final version."
+  ],
+  "tags": [
+    "fiction writing",
+    "novels",
+    "creative writing",
+    "chinese",
+    "prompts"
+  ]
+}

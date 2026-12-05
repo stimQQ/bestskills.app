@@ -1,0 +1,41 @@
+{
+  "tagline": "Researches your product, captures 4K screenshots, and builds a beat-synced promo video with optional AI voiceover.",
+  "overview": [
+    "Promo Video Maker builds commercial-style 4K or 1080p MP4 launch videos and an accompanying web player page for apps, websites, SaaS tools, open-source projects, courses, AI models, and events. Written in Chinese, it manages the entire workflow from initial product research and style selection through final rendering in a local output folder.",
+    "Rather than forcing every product into one generic template, it researches your product from its code, docs, or website, asks structured requirements questions, and renders three or four contrasting visual style frames for you to pick from. It captures real 4K browser screenshots—letting you log in interactively for gated pages—syncs Remotion scenes to music beats, and runs automated screenshot and frame checks.",
+    "You receive a finished MP4 plus a self-hosted web preview folder. ElevenLabs is optional for custom beat-matched music and AI voiceover with transcription accuracy checks; without an account, the skill falls back to royalty-free Mixkit music and large on-screen captions, and rendering a full 4K cut typically takes 4 to 18 minutes."
+  ],
+  "capabilities": [
+    "Checks required local tools upfront and researches product facts, metrics, and brand assets with source tracking.",
+    "Presents three or four distinct visual style preview frames so you choose the look before full production starts.",
+    "Captures 3840-by-2160 browser screenshots at native aspect ratio, pausing for manual login on private dashboards.",
+    "Analyzes music beat grids and builds beat-locked Remotion animations around real product screenshots.",
+    "Generates optional ElevenLabs voiceovers, checks pronunciation via speech-to-text, and ducks background music during speech.",
+    "Inspects scene contact sheets, verifies zero rendering errors, and packages both a 4K MP4 and a web player."
+  ],
+  "useCases": [
+    "You built an open-source repo or SaaS app and want a 60-second launch trailer showcasing real UI screens instead of mockups.",
+    "You are launching an online course or community and need a tailored visual style rather than a standard tech template.",
+    "You want an AI-narrated product walkthrough with verified brand-name pronunciation and a shareable web playback page.",
+    "You already have a background track or no ElevenLabs account and want a caption-driven promo video set to free music."
+  ],
+  "howItWorks": [
+    "Runs a local environment check, inspects your project or website for verified facts, and pauses for your requirements and style-frame choice.",
+    "Copies the Remotion project template, gathers 4K webpage screenshots, and records every asset source in research notes.",
+    "Selects royalty-free music or composes a track via ElevenLabs, lets you audition candidates, and maps beats and bars into a master timing file.",
+    "Codes each scene, generates and transcribes optional voiceovers, inspects per-scene contact sheets, and renders and checks the final 4K MP4 and web player."
+  ],
+  "requirements": [
+    "Node.js 18 or newer, Python 3.9 or newer (with packages from template/requirements.txt), and ffmpeg",
+    "Playwright with Chromium installed for capturing 4K browser screenshots and rendering scenes",
+    "Chinese and display fonts installed on your system (built primarily for macOS, with Windows and Linux font fallbacks)",
+    "Optional: an ElevenLabs account and ELEVENLABS_API_KEY for AI voiceover, custom music generation, and transcript verification"
+  ],
+  "examplePrompts": [
+    "Make a 60-second 4K promo video for the web app in this repository.",
+    "Research our SaaS site at example.com, show me four style directions, and build a launch trailer.",
+    "Create a product intro video without voiceover using upbeat royalty-free music and bold captions.",
+    "Update the background music and re-mix the audio on our existing promo video without re-rendering the visuals."
+  ],
+  "tags": ["promo video", "product launch", "remotion", "4k video", "chinese"]
+}

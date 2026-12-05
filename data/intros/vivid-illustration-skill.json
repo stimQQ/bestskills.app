@@ -1,0 +1,40 @@
+{
+  "tagline": "Routes scientific chart and system-diagram tasks to curated Python templates, SVG architecture assets, and editable PowerPoint slides.",
+  "overview": [
+    "Vivid Illustration Skill is a scientific and mathematical-modeling illustration router built for researchers, engineers, and students preparing papers, competition reports, or technical presentations. Its instructions are written in Chinese and support generating figures labeled in either Chinese or English, alongside a local web workbench for browsing templates and editing charts.",
+    "Rather than loading one giant set of rules, it inspects your request and splits into two specialized channels: a data-figure channel backed by 145 Python chart recipes and 3 multi-panel combinations, and an architecture-diagram channel backed by 196 reusable SVG templates plus optional Draw.io, TikZ, HTML, or Mermaid workflows. Mixed paper figure sets share a unified plan and manifest so colors and styles stay consistent.",
+    "Data charts deliver both rendered images and reproducible Python plotting code, while architecture diagrams export as SVG, PDF, or native PowerPoint (PPTX) files with editable text boxes and movable shapes. Note that according to the published repository license terms, the full skill package is restricted to personal, non-commercial use only."
+  ],
+  "capabilities": [
+    "Routes requests cleanly between statistical data plotting and system or method architecture diagramming.",
+    "Adapts 145 Python data-chart recipes and 3 multi-panel layouts for comparisons, distributions, time series, 3D surfaces, and maps.",
+    "Builds architecture diagrams from 196 reusable SVG templates or outputs Draw.io, TikZ, HTML, and Mermaid technical diagrams.",
+    "Exports architecture diagrams to native PowerPoint (PPTX) files where text and shapes remain editable.",
+    "Coordinates multi-figure papers with a shared figure plan, color palettes, and final manifest reconciliation.",
+    "Includes a local browser workbench for browsing templates, swapping table data, and tweaking canvas elements manually."
+  ],
+  "useCases": [
+    "You have experimental CSV results for a paper and want publication-style Matplotlib or Seaborn charts along with reproducible source scripts.",
+    "You need a clean neural-network or system pipeline diagram exported as both an SVG for LaTeX and an editable PowerPoint slide.",
+    "You are competing in a mathematical modeling contest and want one consistent color scheme across six mixed data plots and framework diagrams."
+  ],
+  "howItWorks": [
+    "Determines whether your figure expresses measured data or system relationships and reads only the matching channel's rules.",
+    "For full papers or mixed tasks, builds a shared figure plan and manifest first before dispatching each graphic to its channel.",
+    "Runs Python plotting templates or adapts reusable SVG architecture components and color themes to match your data or model.",
+    "Renders and inspects the finished images, delivering source scripts for data plots or SVG, PDF, and editable PPTX files for diagrams."
+  ],
+  "requirements": [
+    "Python 3.10 or newer with packages from requirements.txt (including NumPy, pandas, SciPy, Matplotlib, Seaborn, scikit-learn, Pillow, PyMuPDF, and GeoPandas) for data charts.",
+    "For SVG architecture diagrams and PPTX export: packages from requirements-architecture.txt plus Playwright Chromium.",
+    "Git (to clone the full skill repository) and Bash (Git Bash on Windows) to run included chart-checking scripts.",
+    "Optional: Node.js 22.6+ to validate full-paper figure plans, Microsoft PowerPoint on Windows for Office verification, and Chinese system fonts such as Noto Sans CJK for Chinese labels."
+  ],
+  "examplePrompts": [
+    "Plot these experiment benchmark CSVs using a clean multi-group comparison chart and give me the Python script.",
+    "Build a system architecture diagram for our RAG pipeline and export it as SVG and an editable PPTX file.",
+    "Plan a consistent five-figure visual set—three data plots and two framework diagrams—for our modeling paper.",
+    "Edit this existing architecture diagram SVG to add a feedback loop and export an updated PowerPoint slide."
+  ],
+  "tags": ["scientific charts", "architecture diagrams", "matplotlib", "svg", "pptx"]
+}

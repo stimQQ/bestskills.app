@@ -1,0 +1,48 @@
+{
+  "tagline": "Fix build errors, match journal formats, verify citations, and polish English LaTeX papers without breaking equations or references.",
+  "overview": [
+    "Built for researchers, graduate students, and academics working on an existing English manuscript in LaTeX, a document preparation system standard across science and engineering. Whether you are targeting IEEE, ACM, Springer, NeurIPS, or ICML, or adapting a draft from one venue to another, it handles targeted diagnostics and prose improvements on your source files.",
+    "Instead of rewriting text blindly, it routes your request to specialized modules for compilation, bibliography checks, venue rules, tables, pseudocode, figures, grammar, argument flow, literature synthesis, and experiment analysis. Local Python scripts run deterministic checks while leaving citations, labels, custom macros, and math environments intact, and a claim-forward check flags places where unnecessary hedges weaken your results.",
+    "You receive surgical, line-referenced findings formatted as LaTeX diff comments alongside concrete rewrite proposals tagged with meaning-preservation and risk flags. It also supports Chinese-to-English academic translation and reducing obvious AI-writing patterns, though it is not meant for drafting a paper from scratch, handling Typst workflows, or acting as a full peer reviewer."
+  ],
+  "capabilities": [
+    "Diagnose and repair LaTeX build errors using automated compilation recipes.",
+    "Check formatting and layout against IEEE, ACM, Springer, NeurIPS, and ICML conventions.",
+    "Verify BibTeX references for missing citations, unused entries, and formatting errors.",
+    "Review figures, three-line tables, captions, and IEEE-safe algorithm pseudocode blocks.",
+    "Restructure Related Work sections to synthesize studies and derive a clear research gap.",
+    "Polish grammar, sentence clarity, academic tone, and hedged claims without breaking math.",
+    "Translate Chinese academic drafts into natural English while preserving technical terms."
+  ],
+  "useCases": [
+    "Your conference paper fails to compile after editing the bibliography, and you need to pinpoint the exact error and fix it safely.",
+    "You are reformatting a paper for an IEEE or NeurIPS deadline and need to check layout rules, three-line tables, and pseudocode style.",
+    "A reviewer said your Related Work reads like a paper-by-paper list, and you want help turning it into an evidence-backed comparison.",
+    "You drafted sections in Chinese or with AI help and need polished English academic prose that keeps every citation anchor and metric untouched."
+  ],
+  "howItWorks": [
+    "Identifies the smallest matching module for your request—such as compile, bibliography, format, logic, or expression—and reads only that module's rules.",
+    "Runs local Python scripts on your main LaTeX entrypoint and bibliography while strictly confining file reads to your project folder.",
+    "Evaluates edits from coarse to fine—checking argument logic and structure before adjusting sentence flow or word choice.",
+    "Leaves citation commands, cross-reference labels, custom macros, and math environments unchanged unless you explicitly request source edits.",
+    "Returns line-numbered LaTeX comment findings and proposed rewrites labeled with meaning-check and risk flags for your review."
+  ],
+  "requirements": [
+    "An existing English LaTeX manuscript project (.tex and optional .bib files)",
+    "Python with the uv package runner to run the local diagnostic scripts",
+    "A TeX distribution (such as TeX Live or MiKTeX) with latexmk for compilation checks"
+  ],
+  "examplePrompts": [
+    "Compile my IEEE paper and tell me why main.tex still fails after running BibTeX.",
+    "Rewrite my Related Work section so it synthesizes prior work and highlights the research gap while keeping all citations intact.",
+    "Review the experiments section for overclaiming, missing ablations, and weak baseline comparisons.",
+    "Check my LaTeX tables, figure captions, and bibliography for any missing references or formatting mistakes."
+  ],
+  "tags": [
+    "latex",
+    "academic-writing",
+    "editing",
+    "citations",
+    "research"
+  ]
+}

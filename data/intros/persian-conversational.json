@@ -1,0 +1,43 @@
+{
+  "tagline": "Writes natural colloquial Persian for chats, Instagram captions, Telegram posts, product UI, and support replies.",
+  "overview": [
+    "Built for Persian-speaking product teams, social media managers, and support agents, this skill writes colloquial Persian as Iranians actually type it in everyday digital life. It covers consumer-app onboarding, Telegram channels, Instagram captions, stories, and friendly customer support DMs—places where standard AI models usually sound overly stiff, formal, and bookish.",
+    "Because casual Persian is not a single setting, it first chooses between two distinct dials: Light colloquial for product UI, landing pages, and newsletters (spoken verbs while keeping 'ra' and standard demonstratives), and Full colloquial for chats and social posts (spoken contractions, 'ro', 'oon', and natural particles). It converts formal verbs to authentic spoken forms, prevents mixing bookish verbs with casual ones, catches the common 'kasre vs. -e clitic' error, and enforces Persian ZWNJ half-spaces, Persian digits, and guillemets.",
+    "You receive conversational Persian copy that reads cleanly aloud without slipping into sloppy spelling, AI-style triads, or excessive emoji clutter. It defaults to polite 'shoma' with spoken verbs unless your brand explicitly uses 'to', keeps polite rituals brief, and is deliberately not intended for contracts, invoices, academic papers, or official letters."
+  ],
+  "capabilities": [
+    "Match the right colloquial dial—Light for product UI and docs, or Full for chats and social feeds.",
+    "Convert stiff written Persian verbs into natural spoken forms without leaking formal endings mid-text.",
+    "Apply everyday sound shifts and conversational particles naturally without overusing slang.",
+    "Prevent common Persian spelling mistakes between the '-e' verb clitic and the ezafe kasre.",
+    "Enforce clean ZWNJ half-spaces, Persian ی/ک letters, Persian digits, and proper punctuation even in casual copy.",
+    "Strip AI-writing tells like rule-of-three lists, em dashes, repetitive greetings, and line-by-line emojis."
+  ],
+  "useCases": [
+    "You are building a Persian consumer app and want warm, light-colloquial onboarding and button copy.",
+    "You need friendly Telegram or Instagram captions that sound like a real Iranian team rather than a formal press release.",
+    "Your customer support team wants empathetic, conversational Persian replies for delayed SMS verification codes.",
+    "You drafted casual Persian social copy that accidentally mixed bookish verbs with street slang and need one clean register."
+  ],
+  "howItWorks": [
+    "Determines the target medium and chooses either Light colloquial (product UI) or Full colloquial (chat and social).",
+    "Rewrites verbs, pronouns, and connectors into consistent spoken Persian while matching your 'shoma' or 'to' tone.",
+    "Applies natural particles and everyday contractions appropriate to the chosen dial without excess slang.",
+    "Checks every '-e' ending against 'ast' substitution to prevent ezafe spelling errors.",
+    "Verifies ZWNJ spacing, Persian digits, and punctuation, then ensures the text reads naturally aloud."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Write a friendly Light-colloquial Persian welcome message for a user logging into our app for the first time.",
+    "Draft an Instagram caption in natural conversational Persian announcing our weekend shipping discount.",
+    "Write a helpful Persian support chat reply for a customer whose verification SMS has not arrived.",
+    "Turn this stiff formal Persian newsletter intro into warm, everyday Persian without overdoing slang."
+  ],
+  "tags": [
+    "persian",
+    "farsi",
+    "conversational",
+    "social-media",
+    "ux-copy"
+  ]
+}

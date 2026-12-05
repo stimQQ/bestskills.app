@@ -1,0 +1,45 @@
+{
+  "tagline": "Crafts witty double-meaning Chinese ad copy and multi-aspect-ratio posters using a proven whitespace design system.",
+  "overview": [
+    "Xiaoma Durex Copywriter is built for Chinese brand marketers, course creators, and social-media operators who want punchy, double-meaning campaigns for trending news, solar terms, holidays, product launches, and cover graphics. Instead of generic wordplay, it applies the classic ring-time Durex creative method: a literal surface scenario paired with an unspoken second meaning that the viewer connects in a single mental leap.",
+    "Before drafting, the skill checks whether a trend genuinely connects to your product and audience, then selects from eight structured copywriting formulas—including homophone swaps, number puns, semantic hijacking, object monologues, character splitting, and restrained reversals. Poster headlines stay under 12 Chinese characters with generous whitespace so the punchline is never over-explained.",
+    "Rather than letting AI image generators mangle Chinese characters, it generates still-life or atmospheric background plates separately and composites crisp typography using HTML/Playwright or Canvas scripts across five aspect ratios (3:4, 1:1, 9:16, 16:9, and 4:3). It covers Weibo, WeChat, Xiaohongshu, Douyin, Bilibili, and PPT banners, and defaults to commercial-safe Chinese fonts like Source Han Sans, Source Han Serif, and Smiley Sans."
+  ],
+  "capabilities": [
+    "Finds single-hop double-meaning angles linking trending topics, holidays, or everyday objects to your product",
+    "Presents three to five distinct creative directions with matching layouts and color palettes before final rendering",
+    "Applies eight structured Chinese copy formulas while banning cringe clichés, tragedy exploitation, and over-explanation",
+    "Keeps poster headlines concise under 12 characters, with optional long-form body copy for social captions",
+    "Re-composes layouts across 3:4, 1:1, 9:16, 16:9, and 4:3 ratios for WeChat, Xiaohongshu, Douyin, and Bilibili",
+    "Composites clean, commercial-safe Chinese typography over AI-generated still-life props via Playwright or Canvas scripts"
+  ],
+  "useCases": [
+    "You want to ride a trending topic or Chinese solar term on Weibo and WeChat Moments with a clever one-line poster that promotes your product subtly.",
+    "You are launching an online course or SaaS tool without a physical product and need still-life prop imagery paired with sharp typography.",
+    "You need a Xiaohongshu 1:1 cover, a Douyin 9:16 vertical graphic, and a 16:9 website banner that share one concept but re-compose properly for each screen."
+  ],
+  "howItWorks": [
+    "Share what you are selling and any holiday, trend, or target channel; the assistant assumes sensible defaults rather than peppering you with questions.",
+    "It filters out forced trend hooks, selects a color palette and subject type, and presents three to five genuinely different concept cards.",
+    "In a single prompt, you choose your favorite direction (or mix copy from one with visuals from another) and pick which aspect ratios you need.",
+    "It finalizes the short headline (and optional body text), generates clean text-free background or prop visuals, and renders finished posters using Playwright or Canvas typography scripts."
+  ],
+  "requirements": [
+    "Python 3 with Playwright (or Node.js with Canvas) to render typographic poster layouts into final images",
+    "An AI image-generation tool or model access to create text-free still-life props and background plates",
+    "Commercial-safe Chinese fonts installed locally, such as Source Han Sans, Source Han Serif, or Smiley Sans"
+  ],
+  "examplePrompts": [
+    "Give me 4 double-meaning Chinese poster concepts for our sugar-free sparkling water ahead of Mid-Autumn Festival.",
+    "Write a witty Xiaohongshu cover headline and matching 1:1 poster for my AI productivity course.",
+    "Create a restrained, clever WeChat Moments poster and short caption for our sleep-tracking app.",
+    "Turn this product selling point into three poster options with different layouts, then render them in 3:4 and 9:16."
+  ],
+  "tags": [
+    "copywriting",
+    "posters",
+    "advertising",
+    "chinese",
+    "social-design"
+  ]
+}

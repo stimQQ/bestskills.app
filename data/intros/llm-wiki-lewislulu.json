@@ -1,0 +1,42 @@
+{
+  "tagline": "Compiles articles, papers, and notes into a cross-linked Markdown wiki you can browse in Obsidian and refine through structured feedback.",
+  "overview": [
+    "LLM Wiki helps researchers, students, and knowledge workers turn scattered reading material into a lasting personal or team encyclopedia. Inspired by Andrej Karpathy's wiki pattern, it shifts the AI from searching raw files fresh on every question to steadily building, maintaining, and updating an organized, cross-referenced Markdown knowledge base over time.",
+    "Instead of dumping everything into one massive note, the skill enforces a clean folder architecture and five repeatable operations: scaffold and compile, ingest sources, query with inline citations, lint for broken links, and audit human feedback. Concept pages stay focused at 400 to 1,200 words, complex topics split into topic subfolders, diagrams use Mermaid text syntax, and formulas use KaTeX math notation.",
+    "You end up with an Obsidian-ready folder containing immutable raw sources, generated summaries, entity and concept pages, daily operation logs, and an audit trail. Feedback left through the bundled Obsidian plugin or local web viewer is tracked with text anchors and archived after resolution, though large wikis above 100 pages benefit from optional semantic search."
+  ],
+  "capabilities": [
+    "Scaffolds a complete wiki workspace with raw source folders, schema rules, catalog index, daily logs, and audit directories.",
+    "Ingests articles, papers, and notes into concise summaries, updated concept pages, entity profiles, and index entries.",
+    "Splits oversized concept pages over 1,200 words into organized topic subfolders and merges duplicate entries.",
+    "Answers questions strictly from compiled wiki pages with inline links and promotes durable answers back into the wiki.",
+    "Runs a seven-pass Python health check to catch dead links, orphan pages, missing index items, and malformed audit files.",
+    "Tracks and resolves human corrections filed from the bundled Obsidian plugin or local web viewer."
+  ],
+  "useCases": [
+    "You are researching a technical field over several weeks and want papers and blog posts compiled into linked concept notes.",
+    "You want a reading companion that turns each chapter or article you finish into cross-referenced summaries and entity pages.",
+    "Your team shares meeting notes and docs in a wiki and needs a way to leave inline corrections for the AI to apply.",
+    "You already have a growing Markdown wiki and want to find dead links, orphan pages, and bloated articles."
+  ],
+  "howItWorks": [
+    "Reads your wiki's CLAUDE.md schema rules and master index at the start of every session to understand scope and structure.",
+    "Scaffolds a new folder tree with a Python script or places new sources into raw folders (using pointer files for files over 10 MB).",
+    "Compiles sources into summaries, concept articles, and entity pages, adding Mermaid diagrams and KaTeX math where appropriate.",
+    "Answers questions from existing wiki pages and records every ingest, compile, query, lint, or audit action in daily log files.",
+    "Runs Python linting and audit-review scripts to fix broken links and apply feedback left via Obsidian or the Node.js viewer."
+  ],
+  "requirements": [
+    "Python 3 to run the wiki scaffolding, link-checking, and audit-review scripts",
+    "Node.js if you want to run the bundled local web preview and feedback server",
+    "Obsidian (optional) to browse the link graph or leave inline feedback with the included Obsidian plugin",
+    "qmd (optional) for local semantic search once a wiki grows beyond 100 pages"
+  ],
+  "examplePrompts": [
+    "Scaffold a new LLM wiki in this folder for my machine learning systems research.",
+    "Ingest this article from raw/articles and update the relevant concept and entity pages.",
+    "Lint my wiki for dead links, orphan pages, and missing index entries.",
+    "Review all open feedback files in the audit folder and apply the corrections."
+  ],
+  "tags": ["knowledge base", "obsidian", "markdown", "research", "wiki"]
+}

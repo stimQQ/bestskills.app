@@ -1,0 +1,45 @@
+{
+  "tagline": "Translates arXiv research papers from their LaTeX source into natural Chinese and compiles a clean PDF automatically.",
+  "overview": [
+    "arXiv Translator is built for researchers, students, and engineers who want to read English arXiv preprints in natural Chinese without losing formulas, figures, or citations. Given a paper title, link, or arXiv ID, it fetches the original LaTeX source code, translates the text, and outputs a ready-to-read Chinese PDF. All instructions and outputs are tailored for Chinese readers.",
+    "Instead of running PDF text through a generic translator that mangles equations and layouts, it edits the raw LaTeX files directly. By default it translates the title, abstract, body text, captions, footnotes, and code comments while leaving appendices, math environments, citations, URLs, and standard English terms like Transformer or Token intact, then runs an inspection script to catch any missed paragraphs.",
+    "A built-in compilation script automatically injects Chinese font support for LuaLaTeX, resolves bibliography references, and submits the project to the public latex-on-http cloud compiler to build the PDF. Papers posted only as PDFs without LaTeX source files cannot be processed, and complex custom packages can still hit occasional remote compile errors."
+  ],
+  "capabilities": [
+    "Finds arXiv IDs from paper titles, URLs, or IDs and downloads the original LaTeX source archive.",
+    "Translates titles, abstracts, main prose, figure captions, footnotes, and code comments into Chinese inside LaTeX files.",
+    "Preserves equations, LaTeX commands, citations, labels, bibliography files, and common English technical terms unchanged.",
+    "Skips appendices by default to save time, or translates the entire paper when you request full translation.",
+    "Scans translated LaTeX files with an inspection script to verify no body paragraphs were left untranslated.",
+    "Adds Chinese typography support and compiles the translated source into a PDF via a remote LaTeX compiler."
+  ],
+  "useCases": [
+    "You need to read a dense 15-page machine learning paper on arXiv and want a formatted Chinese PDF.",
+    "You only know a paper's title and want the agent to locate it, translate the main body, and compile it.",
+    "You are preparing a reading group and want Chinese PDFs for three related arXiv papers."
+  ],
+  "howItWorks": [
+    "You provide an arXiv ID, URL, or paper title and optionally ask for full-paper translation including appendices.",
+    "A Python script downloads and extracts the arXiv source archive and locates the main LaTeX file.",
+    "The AI translates the LaTeX prose into Chinese directly while keeping formulas, citations, and formatting commands intact.",
+    "An inspection script scans the files for any leftover untranslated text so missed sections can be fixed.",
+    "A compile script adds Chinese LaTeX support, uploads the project to latex-on-http, and saves the finished PDF."
+  ],
+  "requirements": [
+    "Python 3 installed locally with the requests library available",
+    "Internet access to download source archives from arXiv and compile PDFs via the remote latex.ytotech.com service"
+  ],
+  "examplePrompts": [
+    "Translate arXiv paper 2401.12345 into a Chinese PDF",
+    "Find the paper titled Attention Is All You Need and compile a Chinese version",
+    "Translate the full text including appendices for this arXiv link into Chinese",
+    "Translate these three arXiv IDs into Chinese PDFs and save them in my papers folder"
+  ],
+  "tags": [
+    "arxiv",
+    "academic translation",
+    "latex",
+    "pdf",
+    "chinese"
+  ]
+}

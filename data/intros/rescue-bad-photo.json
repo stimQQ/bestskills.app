@@ -1,0 +1,45 @@
+{
+  "tagline": "Transforms flawed or dull photos into four labeled natural and beauty-enhanced edits while preserving the subject and facts.",
+  "overview": [
+    "Rescue Bad Photo helps photographers, travelers, museum visitors, and everyday users turn underexposed, poorly framed, or damaged snapshots into share-ready and print-ready images. When you upload a photo without extra instructions, it automatically classifies the scene—portrait, landscape, architecture, museum exhibit, product, food, document, or vintage photo—and applies matching aesthetic rules.",
+    "Rather than applying a one-click filter or preserving weak camera framing, it separates fixed hard anchors like facial identity, clothing, readable text, and artifact details from soft anchors like light direction, sky drama, background clutter, and crop. It shapes light and shadow first, evaluates four distinct framing options, and iterates if a beauty version looks too similar to the original.",
+    "By default, it delivers four clearly labeled files: programmatic natural, programmatic beauty, AI natural, and AI beauty, alongside the exact AI prompts used so you can tweak them later. It deliberately omits the original upload, before-and-after collages, and intermediate drafts. If no AI image-editing tool is available, it returns the two programmatic edits plus ready-to-use prompts."
+  ],
+  "capabilities": [
+    "Automatically classifies uploaded photos across eight scene types and selects tailored enhancement rules.",
+    "Delivers four labeled outputs: program_natural, program_beauty, ai_natural, and ai_beauty.",
+    "Recomputes intentional crops, horizon alignment, and aspect ratios instead of locking accidental framing.",
+    "Restores scratched, faded, or black-and-white photos with plausible, restrained colorization.",
+    "Optimizes museum exhibit photos by cutting glass glare, cropping clutter, and blurring backgrounds while keeping labels sharp.",
+    "Includes the exact AI natural and AI beauty prompts used so you can reuse or refine them."
+  ],
+  "useCases": [
+    "You took a dark, crooked travel landscape photo on your phone and want a dramatic, well-framed version for sharing.",
+    "You photographed an artifact behind glass in a museum and want reflections reduced and distractions cropped cleanly.",
+    "You scanned a faded black-and-white family photo with scratches and want both a clean restoration and a colorized copy.",
+    "You need a portrait retouched with better directional light and background blur while keeping natural skin and identity intact."
+  ],
+  "howItWorks": [
+    "Inspects your uploaded photo to identify the subject type, lighting flaws, color cast, noise, damage, and framing issues.",
+    "Produces two deterministic edits (program_natural and program_beauty) using exposure, tone curves, local adjustments, and recomposition.",
+    "Crafts prompts that lock factual hard anchors while allowing lighting, sky, depth, and framing to improve for ai_natural and ai_beauty.",
+    "Checks all four versions at full size and thumbnail scale, re-running weak beauty edits before delivering the final four files and prompts."
+  ],
+  "requirements": [
+    "An image-editing or generative image tool in your host environment to produce the AI variants (if unavailable, only programmatic edits and prompts are returned).",
+    "Python with Pillow installed if your local environment runs read-only image audits."
+  ],
+  "examplePrompts": [
+    "Rescue this dark, tilted sunset photo and give me all four edited variants.",
+    "Fix the glass glare and messy background in this museum exhibit photo without altering the artifact or label.",
+    "Restore this scratched black-and-white family portrait and provide natural and colorized versions.",
+    "Make this flat phone portrait look well-lit and cleanly framed while keeping my skin natural."
+  ],
+  "tags": [
+    "photo editing",
+    "restoration",
+    "retouching",
+    "composition",
+    "colorization"
+  ]
+}

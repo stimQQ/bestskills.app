@@ -1,0 +1,40 @@
+{
+  "tagline": "Runs structured multi-source research in English or Chinese to produce cited memos, literature reviews, and verified decision briefs.",
+  "overview": [
+    "Deep Research is a structured research workflow for analysts, researchers, product managers, and students who need evidence-backed memos, literature reviews, market scans, or policy and technical comparisons in English or Chinese. It explicitly stays out of the way for quick fact lookups or single-article summaries, focusing on questions that require synthesizing multiple outside sources.",
+    "Rather than writing an essay in one pass, it breaks the job into scoped stages: creating a research plan, organizing up to five search threads, writing notes that separate raw facts from analysis and unresolved conflicts, and compiling an approved source registry. For contested topics or unfamiliar domains, it can add counter-evidence searches or landscape scans, and only dispatches parallel helper agents when three or more threads truly benefit.",
+    "By default it delivers a concise 800-to-1,800-word brief memo, scaling up to a 2,500-to-6,000-word full report or a second-round delta update when requested. Bundled Python scripts score source authority and verify citations before delivery, though if shell access or subagents are unavailable, it cleanly falls back to a single-agent inline workflow."
+  ],
+  "capabilities": [
+    "Scopes each task into a research plan and defaults to a lean 800-to-1,800-word memo unless a full report is requested.",
+    "Separates verified facts, analytical synthesis, information gaps, and conflicting evidence in structured research notes.",
+    "Scores source authority and recency with a repeatable cutoff date before adding references to the approved registry.",
+    "Runs a fail-closed citation verification script so unsupported claims or broken references are caught before finalization.",
+    "Runs an independent evaluation check on full reports and medium-to-high-stakes briefs against five quality gates.",
+    "Supports second-round delta updates that build directly on prior research notes and handoff summaries."
+  ],
+  "useCases": [
+    "You need a cited technical comparison across three competing frameworks with explicit trade-offs before an architecture review.",
+    "You are researching a policy or market landscape in Chinese or English and want conflicting claims surfaced instead of smoothed over.",
+    "You ran an initial research brief last week and want a focused second round checking what changed since a specific date.",
+    "You want a comprehensive 4,000-word literature review where every statistic is backed by a verified primary source."
+  ],
+  "howItWorks": [
+    "The agent writes a research plan defining your question, audience, freshness requirements, output format (brief, full report, or delta update), and whether subagents are warranted.",
+    "It runs one to five targeted search threads, reads primary sources for key claims, and records separated facts, analysis, and conflicts in workspace notes.",
+    "It filters sources into a citation registry using the source evaluator helper script and checks every citation with the verification script.",
+    "It drafts the report with calibrated uncertainty and explicit trade-offs, runs the evaluator and quality gates on larger briefs, and saves a run summary."
+  ],
+  "requirements": [
+    "An AI agent with web search and file read/write tools.",
+    "Optional: Python and shell access to run the bundled source-evaluation, citation-verification, and run-summary scripts.",
+    "Optional: subagent support if you want parallel execution across three or more independent research threads."
+  ],
+  "examplePrompts": [
+    "Write an evidence-backed brief memo comparing open-source vector databases for production search.",
+    "Conduct deep research on 2026 European AI compliance rules with primary sources and a clear decision framework.",
+    "Run a second-round delta update on our prior competitor research to see what changed in the last quarter.",
+    "Help me research the pros, cons, and hidden operational costs of migrating from self-hosted Postgres to a managed service."
+  ],
+  "tags": ["research", "citations", "reports", "literature review", "analysis"]
+}

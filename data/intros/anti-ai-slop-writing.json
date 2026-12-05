@@ -1,0 +1,40 @@
+{
+  "tagline": "Rewrites and drafts emails, posts, articles, and copy that avoid detectable AI phrasing, repetitive sentence rhythms, and generic filler.",
+  "overview": [
+    "Anti AI Slop Writing is for founders, writers, marketers, and anyone who wants emails, social posts, articles, bios, cover letters, or project READMEs that do not read like standard AI text. It acts as an automatic style and accuracy guard across any writing or rewriting task, stripping out inflated buzzwords and predictable sentence cadence in favor of grounded, direct prose.",
+    "Beyond consulting a bundled reference list of flagged AI words and stock openers—such as delve, tapestry, it's worth noting, or not just X, but Y—the skill enforces strict structural and punctuation discipline. It bans defaulting to groups of three, forbids three consecutive sentences of the same length, breaks up choppy short-sentence chains, limits em dashes to one per 500 words and exclamation marks to one per 1,000 words, favors active voice and contractions, demands real names and specific numbers without ever inventing statistics or quotes, and adapts to your personal voice quietly without mentioning any rules."
+  ],
+  "capabilities": [
+    "Strips commonly flagged AI vocabulary and cliché transition phrases listed in its bundled banned-words reference.",
+    "Enforces varied sentence lengths, active verbs, and connective clauses instead of robotic three-item lists.",
+    "Caps em dashes at one per 500 words and exclamation marks at one per 1,000 words while using semicolons and colons intentionally.",
+    "Replaces vague marketing claims with specific names, actual numbers, concrete timeframes, and honest friction.",
+    "Forbids fabricated studies, invented quotes, unverified statistics, and stray markdown symbols in plain-text emails or messages.",
+    "Matches your target voice and platform norms while running an eleven-point self-check silently before replying."
+  ],
+  "useCases": [
+    "You drafted a LinkedIn post or cold email with AI and want it rewritten so it reads like a real person wrote it.",
+    "You need a cover letter, founder bio, or product update free of em-dash overload and corporate cheerleading.",
+    "You are writing a technical README or opinionated essay and want clear positions instead of hedged summaries."
+  ],
+  "howItWorks": [
+    "Loads its bundled list of banned AI words and stock openers before drafting or editing your text.",
+    "Calibrates voice, humor, contractions, and formatting rules to match the target person and platform—from DMs and emails to articles.",
+    "Drafts or rewrites the piece with varied sentence lengths, active voice, concrete details, and strict punctuation limits.",
+    "Silently runs an eleven-point check to catch remaining AI patterns, rule-of-three habits, or invented specifics before delivering the final copy."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Rewrite this LinkedIn launch post so it sounds human and cuts all the AI clichés.",
+    "Draft a short cold email to a prospect with no corporate filler or em dashes.",
+    "Edit my founder bio and project README to be direct, specific, and conversational.",
+    "Make this article draft sound natural by varying sentence rhythm and removing hedging."
+  ],
+  "tags": [
+    "writing",
+    "editing",
+    "humanize",
+    "copywriting",
+    "tone"
+  ]
+}

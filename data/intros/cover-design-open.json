@@ -1,0 +1,42 @@
+{
+  "tagline": "Guides you step by step to craft ready-to-render cover image prompts for WeChat and Xiaohongshu.",
+  "overview": [
+    "Built for Chinese content creators publishing on WeChat Official Accounts and Xiaohongshu, this interactive prompt designer turns an article draft into a structured image-generation prompt featuring a real person on camera. It focuses on creator-led covers where facial expression, hand gestures, typography placement, and product or interface screenshots work together cleanly.",
+    "Instead of outputting generic one-line prompts, it reads your article first and walks you through eight targeted questions one at a time: choosing from 10 distinct composition styles, adding an optional face reference as Image 1, picking a facial expression, attaching UI screenshots or product photos as extra references, setting background tone, typography style, and font treatment, and selecting from suggested 4-to-8-character Chinese cover titles.",
+    "The output is a detailed, copy-ready Chinese prompt that specifies exact body posture, foreground, midground, and background layering, safe margins, and Image 1 or Image 2 callouts while avoiding cluttered glowing effects. Because it generates prompt text rather than rendering artwork directly, you paste the finished prompt and reference photos into an image generator."
+  ],
+  "capabilities": [
+    "Guides cover choices through eight one-at-a-time questions without overwhelming menus",
+    "Offers 10 composition layouts including dark gradient, flat solid, product hero, and comparison cards",
+    "Keeps facial consistency by binding a portrait photo as Image 1 across all styles",
+    "Integrates UI screenshots or product photos as Image 2 and beyond into layered compositions",
+    "Distills your article into 1 to 3 punchy 4-to-8-character Chinese headline options",
+    "Specifies exact character pose, text occlusion, safe zones, and color contrast in the prompt"
+  ],
+  "useCases": [
+    "You just finished a Xiaohongshu tutorial with app screenshots and need a portrait cover prompt that highlights the UI clearly.",
+    "You want to reuse your own headshot across multiple WeChat Official Account article covers with consistent facial features.",
+    "You need a before-and-after comparison cover concept for a product review without learning graphic design terminology."
+  ],
+  "howItWorks": [
+    "Reads your article text to understand the topic, target audience, and visual hook.",
+    "Asks eight short questions sequentially—from composition style and reference photos to background palette, font style, and Chinese cover title.",
+    "Maps your answers into the matching style template with explicit spatial layering, pose details, and reference-image tags.",
+    "Outputs a finalized Chinese prompt ready to paste alongside your reference images into an image-generation model."
+  ],
+  "requirements": [
+    "An external AI image generator that supports multi-image references if you want to render the final cover prompt"
+  ],
+  "examplePrompts": [
+    "Read this Chinese article draft and design a Xiaohongshu cover prompt using my portrait photo.",
+    "Help me pick a cover layout and title for this WeChat Official Account product review.",
+    "Create an image prompt for a before-and-after comparison cover featuring my UI screenshot."
+  ],
+  "tags": [
+    "cover-design",
+    "xiaohongshu",
+    "wechat",
+    "image-prompts",
+    "chinese"
+  ]
+}

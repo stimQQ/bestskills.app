@@ -1,0 +1,43 @@
+{
+  "tagline": "Writes second-by-second short-form video prompts engineered to capture viewer attention in the first two seconds on Seedance 2.0.",
+  "overview": [
+    "Seedance Viral Hook helps social creators, marketers, and brand builders write structured video prompts for the Seedance 2.0 model on Higgsfield. It focuses on vertical 4-to-15-second clips at 720p with synchronized audio, built for TikTok, Instagram Reels, and YouTube Shorts, where losing half your viewers in the opening two seconds stops algorithmic distribution.",
+    "Rather than producing vague visual descriptions, the skill pairs twelve hook patterns—such as physics breaks, scale warps, reaction-before-action, ASMR macro motion, and eye-contact close-ups—with specific camera speeds, lighting setups, and layered sound cues. It breaks prompts into timed beats from zero to fifteen seconds and formats uploaded image, video, and audio assets using Seedance's material reference syntax.",
+    "Each prompt is tuned to platform pacing, aiming for a 1.5-second hook, safe-zone text placement, and clean loop transitions on TikTok, stronger color grading and grid-ready cover frames on Instagram Reels, and higher retention builds for YouTube Shorts. You receive ready-to-paste text prompts rather than rendered video files, so you still generate the clip inside Higgsfield."
+  ],
+  "capabilities": [
+    "Selects from twelve opening hook patterns across pattern interrupts, curiosity gaps, dopamine triggers, and primal cues.",
+    "Pairs hooks with timed camera moves like 0.3-second snap zooms, whip pans, drop shots, and orbit reveals.",
+    "Adds retention-focused lighting presets including dual-color neon contrast, backlit silhouettes, and 4Hz strobe effects.",
+    "Layers four-part audio instructions covering ambient beds, bass impacts, music entry points, and spoken hooks.",
+    "Adjusts pacing and safe-zone framing separately for TikTok, Instagram Reels, and YouTube Shorts.",
+    "Formats up to twelve uploaded image, video, and audio references using Seedance 2.0 asset tags."
+  ],
+  "useCases": [
+    "You want to launch a product unboxing video on TikTok and need a prompt with ASMR sound timing and a fast visual reveal.",
+    "You have a founder photo and studio image and want a 10-second authority opener that locks eye contact before pulling back.",
+    "Your Reels lose viewers in the first two seconds and you need split-screen transformation or speed-ramp prompt ideas."
+  ],
+  "howItWorks": [
+    "Identifies your target platform, product or message, clip length (4 to 15 seconds), and any reference images, clips, or audio tracks you plan to upload.",
+    "Matches your goal to one of twelve hook formulas along with a fitting camera move, lighting preset, and sound design layer.",
+    "Writes a timed Seedance 2.0 prompt specifying exact second-by-second camera motion, audio transitions, and material reference tags."
+  ],
+  "requirements": [
+    "Access to Seedance 2.0 on Higgsfield to generate the 720p video clips from the written prompts.",
+    "Optional reference images (up to 9), video clips (up to 3), or audio files (up to 3) if you want to reference custom brand assets."
+  ],
+  "examplePrompts": [
+    "Write an 8-second TikTok product reveal prompt for Seedance 2.0 using my matte black packaging photo.",
+    "Create a 6-second before-and-after desk makeover hook for Instagram Reels with a clean transition sound.",
+    "Give me a 10-second founder authority video prompt for YouTube Shorts that opens with direct eye contact.",
+    "Build a high-energy speed-ramp opening prompt for a running shoe launch using two reference photos and an audio track."
+  ],
+  "tags": [
+    "video prompts",
+    "short-form video",
+    "tiktok",
+    "seedance",
+    "hooks"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "tagline": "Edits raw videos through conversation—transcribing locally, cutting on word boundaries, grading color, animating overlays, and burning subtitles.",
+  "overview": [
+    "Freecut is a conversation-driven video editor that takes raw camera footage or screen recordings from messy takes to a finished video without timelines, presets, or menus. Built for solo creators, educators, and founders making talking-head demos, tutorials, travel clips, or interviews, it transcribes footage locally and free by default, spots retakes and silence gaps, and lets you shape pacing, color, motion overlays, and burned-in captions in plain English.",
+    "Under the hood, the agent pairs local Whisper transcription with ffmpeg, ffprobe, and Python rendering helpers while enforcing strict production rules: it never cuts mid-word, pads every edit by 30 to 200 milliseconds to absorb timing drift, adds 30-millisecond audio fades at every cut to prevent clicks, and applies subtitles last so overlays never hide captions. After confirming a plain-English editing strategy with you, it builds custom HyperFrames, Remotion, Manim, or PIL animations in parallel and visually checks every cut boundary before showing a preview."
+  ],
+  "capabilities": [
+    "Transcribes raw footage locally at word-level precision using Whisper with cached transcripts",
+    "Selects the cleanest takes across clips and snaps cuts strictly to word boundaries",
+    "Applies custom ffmpeg color grading per segment without double-encoding video",
+    "Generates animated overlays in parallel using PIL, HyperFrames, Remotion, or Manim",
+    "Audits every cut boundary and subtitle offset visually before presenting a preview"
+  ],
+  "useCases": [
+    "You recorded ten messy takes of a product launch video and want the cleanest lines assembled into a tight 90-second demo.",
+    "You have a talking-head tutorial and want animated title cards, bold uppercase captions, and subtle warm color grading.",
+    "You shot travel or interview clips and want to iterate on pacing, L-cuts, and subtitles simply by describing what to change."
+  ],
+  "howItWorks": [
+    "The agent inspects your raw clips with ffprobe, transcribes them locally with Whisper, and packs phrase-level transcripts with timestamps.",
+    "It notes verbal slips, asks tailored questions about your video's pacing and style, and proposes a plain-English strategy for your approval.",
+    "Once confirmed, it writes an edit decision list, spawns parallel workers for any animated overlays, grades segments, and renders a 720p preview.",
+    "It runs a visual and audio boundary check on every cut for flashes, audio pops, or hidden captions, then renders the final video after your feedback."
+  ],
+  "requirements": [
+    "Python 3 with freecut project dependencies installed",
+    "ffmpeg and ffprobe installed on your PATH",
+    "A local Whisper package (mlx-whisper on Apple Silicon or faster-whisper elsewhere), or optional VibeVoice/ElevenLabs credentials",
+    "Node.js 22+ and npm if generating HyperFrames or Remotion overlay animations (plus yt-dlp or Manim only when used)"
+  ],
+  "examplePrompts": [
+    "Transcribe all the raw clips in ./footage, find the cleanest takes, and propose a 60-second launch video cut.",
+    "Edit this talking-head tutorial with warm cinematic color grading, bold two-word captions, and three animated callout cards.",
+    "Tighten the pauses in this interview cut, add a 5-second intro animation, and check every edit boundary before rendering."
+  ],
+  "tags": [
+    "video-editing",
+    "ffmpeg",
+    "whisper",
+    "subtitles",
+    "motion-graphics"
+  ]
+}

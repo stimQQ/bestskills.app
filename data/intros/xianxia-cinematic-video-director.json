@@ -1,0 +1,40 @@
+{
+  "tagline": "Directs Eastern xianxia storyboards with purposeful camera motion, pacing, and shot-to-shot continuity.",
+  "overview": [
+    "Tailored for Chinese AI video creators and storyboard directors working in Eastern xianxia fantasy, this camera-direction system turns rough scene ideas, keyframes, or reference clips into narratively motivated shot sequences. It supports 16:9, 21:9, 4:3, 3:2, 4:5, and 9:16 aspect ratios, defaulting to a 30-second, six-shot 16:9 sequence with epic scale when unspecified.",
+    "Instead of repeating generic slow push-ins on every shot, it plans a story spine, maps an action energy curve, locks spatial geography and camera axis rules, and assigns each shot a distinct visual job, speed curve, and movement family—including intentional static holds. It also catches contradictory camera instructions, diagnoses drifting reference videos, and writes continuity cards so characters, landmarks, lighting, and weather stay stable.",
+    "It operates in seven modes—full creation, quick camera-move matching, prompt optimization, reference diagnosis, beginner tutorials, start-to-end keyframe motion design, and optional direct video generation only upon explicit approval—and presents onboarding examples on first use in a session. Everything is delivered in Chinese as a structured shot table, copy-ready per-shot prompts, and global negative constraints."
+  ],
+  "capabilities": [
+    "Turns vague scene ideas into a story spine, energy curve, and spatial geography plan",
+    "Varies shot duration, focal length, speed curves, and movement families across a sequence",
+    "Locks character silhouettes, outfits, landmarks, lighting direction, and screen axis across shots",
+    "Diagnoses contradictory camera instructions, axis flips, and morphing risks in reference clips",
+    "Writes copy-ready per-shot image-to-video prompts plus a global negative-constraint block",
+    "Suggests two to three distinct camera-movement alternatives for any single action or emotional beat"
+  ],
+  "useCases": [
+    "You have a xianxia sword-chase scene idea and want a six-shot 30-second storyboard with varied pacing and copy-ready video prompts.",
+    "Your AI-generated fantasy shots all look like identical slow push-ins, and you need to rewrite them with clear visual variety.",
+    "You want to design a stable start-and-end keyframe camera path for a sweeping mountain-temple reveal."
+  ],
+  "howItWorks": [
+    "On first use in a session, presents a quick-start guide and minimal input template, then checks whether your prompt is ready, sparse, conflicting, or asking for help.",
+    "Locks aspect ratio, duration, shot count, pacing, character traits, landmarks, and weather, marking any inferred defaults.",
+    "Defines the ending beat, story spine, action energy curve, spatial layout, and cross-shot continuity card before drafting shots.",
+    "Builds the shot table, copy-ready per-shot video prompts, and global negative constraints, running an internal physics and continuity check before output."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Design a 30-second, six-shot 16:9 xianxia storyboard where a cultivator escapes across misty mountain bridges.",
+    "Suggest three camera-movement options for an emotional cliffside confrontation in a Chinese fantasy short.",
+    "Diagnose why my current xianxia video prompt keeps breaking spatial continuity and rewrite each shot."
+  ],
+  "tags": [
+    "xianxia",
+    "storyboard",
+    "camera-movement",
+    "ai-video",
+    "chinese"
+  ]
+}

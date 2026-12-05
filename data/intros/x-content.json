@@ -1,0 +1,43 @@
+{
+  "tagline": "Finds worthwhile topics for X and drafts or refines single posts and threads from a reader's perspective.",
+  "overview": [
+    "X Content helps creators, builders, and commentators find timely topics worth posting about on X (formerly Twitter) and turn rough ideas or source material into clear, engaging posts and threads. Its instructions and reference guides are written in Simplified Chinese, making it especially suited for Chinese-language X accounts, though it also searches and synthesizes English-language announcements, papers, and product releases.",
+    "Rather than summarizing news releases in a generic list, the skill separates topic discovery from drafting and reader-perspective review. When hunting for ideas, it checks the past three to seven days, traces claims back to primary sources like original posts, release notes, and papers, and ranks three to five topic candidates with distinct angles. When drafting, it focuses each post on one clear point, separates verified facts from personal opinions, and avoids fabricated anecdotes.",
+    "You receive either a prioritized list of verified topic leads with opening hooks and source links, or polished single posts and threads tested against how readers actually stop and read in a timeline. It skips pure translation or tone-only edits, and optionally defers personal voice and punctuation rules to a separate persona skill when installed."
+  ],
+  "capabilities": [
+    "Discovers three to five timely X topic candidates from primary announcements, release notes, papers, and user discussions.",
+    "Checks recent three-to-seven-day timelines, verifies dates and versions, and separates official claims from third-party observations.",
+    "Drafts single posts and multi-post threads built around one central point, a standalone opening line, and real trade-offs.",
+    "Re-reads existing drafts from a reader's viewpoint to cut filler background, sharpen hooks, and improve timeline flow.",
+    "Compares new drafts against your recent posts so follow-ups add fresh evidence rather than repeating old points."
+  ],
+  "useCases": [
+    "You want to post on X about recent AI or software updates this week and need verified topic candidates with fresh angles.",
+    "You drafted a thread from an English release announcement, but it reads like a dry changelog and needs a sharper opening and clearer structure.",
+    "Readers tell you your X posts are too dense to finish, and you want a reader-focused rewrite that keeps one main idea per post.",
+    "You already posted about a topic earlier and want a follow-up quote post or thread that adds new findings instead of repeating yourself."
+  ],
+  "howItWorks": [
+    "Determines from your prompt and drafts who the post is for, what main point you want to make, and whether you need topic research or writing.",
+    "Searches primary announcements, X threads, release notes, and discussions in Chinese and English, logging dates, links, and any unverified gaps.",
+    "Selects an angle and opening line that works standalone in the timeline, structuring each sentence to add a concrete example, consequence, or reaction.",
+    "Re-reads the draft as a timeline reader, trims unnecessary background, checks against your past posts for novelty, and separates source notes from copyable post text."
+  ],
+  "requirements": [
+    "Web search or X browsing access if you want the agent to discover and verify recent posts and announcements"
+  ],
+  "examplePrompts": [
+    "Find three worthwhile AI developer topics from the past three days to post about on X, with source links and angles.",
+    "Turn this product release announcement into a concise X post with a clear stance instead of a feature list.",
+    "Review this X thread draft—readers say it feels too complicated and loses momentum halfway through.",
+    "I posted about this tool last week; help me write a quote-post follow-up based on these new benchmark results."
+  ],
+  "tags": [
+    "x",
+    "twitter",
+    "social media",
+    "copywriting",
+    "chinese"
+  ]
+}

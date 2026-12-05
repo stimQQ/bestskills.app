@@ -1,0 +1,35 @@
+{
+  "tagline": "Explores Chinese matchmaking and relationship fortunes across six traditional systems, from Bazi birth charts to fortune sticks.",
+  "overview": [
+    "Designed in Chinese, Yinyuan acts as a lighthearted traditional Chinese matchmaker for users curious about relationship compatibility, romance luck, and marriage prospects. It brings together six classic divination modes—Bazi birth-chart matching, Chinese zodiac pairing, Zi Wei Dou Shu marriage palace readings, fortune sticks, peach-blossom luck forecasts, and a combined red-thread profile—backed by dedicated reference tables for each tradition.",
+    "Rather than giving generic horoscopes, it asks only for the birth dates, birth hours, or questions needed for your chosen mode and walks through structured checks such as Heavenly Stem pairings, Five Element balance, and zodiac harmonies or clashes. Technical terms are explained in plain language on first use, and each reading uses formatted scorecards, key timelines, and practical relationship advice.",
+    "Built-in guardrails forbid fatalistic verdicts, fear-mongering, deep readings for minors, or exact-date predictions, reframing challenging signs as areas to communicate about and remind readers that the results are for entertainment. You receive a playful, structured Chinese relationship report, though detailed Bazi and Zi Wei readings work best when you know accurate birth hours and birthplaces."
+  ],
+  "capabilities": [
+    "Compares two people's Bazi birth charts across year pillars, day masters, and Five Element balance.",
+    "Evaluates Chinese zodiac pairs for Six Harmonies, Three Harmonies, clashes, harms, and punishments.",
+    "Analyzes Zi Wei Dou Shu marriage palace stars, supporting stars, and key relationship periods.",
+    "Draws reproducible fortune sticks from a 100-poem set based on your question, name, and time.",
+    "Forecasts yearly and monthly peach-blossom romance luck and maps favorable directions.",
+    "Combines multiple traditional methods into a single red-thread portrait of a potential partner."
+  ],
+  "useCases": [
+    "You and your partner want a playful Bazi and zodiac compatibility check based on your birth dates and hours.",
+    "You are single and curious about which months of the year bring stronger romance luck or where you might meet someone.",
+    "You have a specific relationship dilemma on your mind and want to draw and interpret a traditional fortune stick."
+  ],
+  "howItWorks": [
+    "Identifies which of the six matchmaking or fortune modes fits your question, or lets you pick from a menu.",
+    "Collects the required inputs in short rounds, such as solar or lunar birth dates, birth hours, gender, or a one-line question.",
+    "Applies the corresponding traditional rules from its reference tables and translates technical terms into plain Chinese.",
+    "Presents a formatted summary with compatibility scores, constructive reminders, and an entertainment-only disclaimer."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Check Bazi and zodiac compatibility for two birth dates to see how well we match.",
+    "Draw a traditional Chinese fortune stick for my question about whether to confess my feelings.",
+    "Forecast my peach-blossom romance luck for the coming months based on my birth year.",
+    "Give me a combined red-thread reading on my relationship outlook and partner traits."
+  ],
+  "tags": ["matchmaking", "astrology", "chinese", "bazi", "relationships"]
+}

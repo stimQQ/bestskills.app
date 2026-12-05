@@ -1,0 +1,43 @@
+{
+  "tagline": "Drafts journalist-ready press releases in inverted-pyramid format with headline variants, regional conventions, and pitch follow-ups.",
+  "overview": [
+    "Built for founders, communications teams, and PR writers, this skill produces structured press releases for product launches, funding rounds, partnerships, executive hires, crisis updates, events, mergers, and open-source milestones. It treats a release as a factual news document rather than promotional ad copy, covering print, digital wire services, broadcast, social media releases, and trade press across global regions and languages such as English and French.",
+    "Instead of generating generic marketing blurbs on the first try, it collects ten essential context points—the core news, release type, target outlets, region, media format, company background, spokesperson, data proof, embargo timing, and language—and validates your one-sentence news angle before drafting. It loads matching templates and regional style guides from its reference library, then proposes 5 to 10 labeled headline options across different hook angles for you to choose from.",
+    "Every draft follows the inverted pyramid with a 25-to-35-word lead covering who, what, where, when, why, and how, a 300-to-500-word total length, third-person reporting, insight-driven quotes, and a concise boilerplate. A 13-point checklist strips banned fluff words like 'thrilled' or 'world-class,' followed by an angle explanation and practical suggestions for send timing, journalist pitch emails, and social teasers."
+  ],
+  "capabilities": [
+    "Covers ten announcement types, from funding rounds and product launches to crisis responses and open-source milestones.",
+    "Applies regional press conventions, datelines, regulatory details, and optimal send times across global markets.",
+    "Tests your news angle for timeliness, impact, and novelty before proposing 5 to 10 labeled headline options.",
+    "Enforces inverted-pyramid news structure with a 25-to-35-word lead, concrete data points, and third-person journalistic tone.",
+    "Runs a 13-point quality check to eliminate banned hype phrases and empty enthusiasm in executive quotes.",
+    "Delivers your release in Markdown, Word-ready, email, bilingual, or press-kit formats alongside journalist pitch ideas."
+  ],
+  "useCases": [
+    "You just closed a seed round or signed a major partnership and need a wire-ready announcement free of marketing fluff.",
+    "You are launching a product in both North America and Europe and need the dateline, spelling, and timing conventions to match each region.",
+    "You have a rough founder memo and want the agent to find the strongest news angle, suggest headlines, and draft quotes journalists will actually quote.",
+    "You want follow-up outreach emails and social teaser posts aligned with your embargoed press release."
+  ],
+  "howItWorks": [
+    "Gathers ten required details from your brief, asking only for missing items such as embargo time, region, spokesperson, or supporting figures.",
+    "Defines and checks your one-sentence news angle, advising how to sharpen it if the news value is weak.",
+    "Loads the relevant templates and regional or media-format reference rules, then presents 5 to 10 labeled headline options for your approval.",
+    "Drafts the full press release using the inverted pyramid, verifies its 13 quality rules, and runs a natural-language cleanup while protecting the headline and lead.",
+    "Presents the finished release with an angle note plus next steps for send timing, journalist email pitches, and social amplification."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Write a press release announcing our Series A funding round for US tech and business outlets, under embargo until Tuesday.",
+    "Help me turn these product launch notes into a factual press release with five headline options first.",
+    "Draft a bilingual English and French press release for our new open-source milestone aimed at European trade press.",
+    "Review this draft announcement, tighten the lead to 25-35 words, and write a matching journalist pitch email."
+  ],
+  "tags": [
+    "press-release",
+    "public-relations",
+    "journalism",
+    "media-pitch",
+    "writing"
+  ]
+}

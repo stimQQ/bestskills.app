@@ -1,0 +1,47 @@
+{
+  "tagline": "Generates multi-speaker podcasts, radio dramas, and soundscapes using Alibaba Cloud's Qwen Audio Next model.",
+  "overview": [
+    "Z Qwen Audio Studio helps creators, podcasters, and marketers produce complete audio scenes using Alibaba Cloud Model Studio's qwen-audio-3.1-tts-next service. It is built for rich multi-voice productions—such as two-person podcasts, radio dramas, and advertisements with background music and sound effects—rather than simple single-voice text reading, and supports both Chinese and English prompts.",
+    "Before spending API credits, a bundled Python script verifies your environment, checks API credentials safely without printing secret values, and compiles your script and sound cues into an inspected prompt. You can bind up to three short reference voice recordings so the generated speakers match specific voices, while preserving exact dialogue and requested audio events.",
+    "After generation, the tool saves the final WAV, MP3, or other requested audio alongside the compiled prompt and structured JSON and Markdown reports. It automatically verifies every downloaded audio file using ffprobe and a full ffmpeg decode so broken or partial files are flagged immediately, while keeping your Beijing-region API key and workspace ID out of saved reports."
+  ],
+  "capabilities": [
+    "Generates narration, advertisements, multi-speaker podcasts, and radio dramas from text scripts",
+    "Binds up to three reference voice recordings in WAV, MP3, or OGG Opus format",
+    "Validates and compiles scene prompts locally before sending a paid API request",
+    "Checks Alibaba Cloud credentials, workspace setup, and local tools with a doctor command",
+    "Verifies every generated audio file with ffprobe inspection and a full ffmpeg decode",
+    "Outputs audio alongside the compiled prompt and detailed JSON and Markdown generation reports"
+  ],
+  "useCases": [
+    "You want to turn a written dialogue script into a two-host podcast episode with ambient room sound and intro music.",
+    "You are producing a short audio ad or radio drama scene with distinct character voices cloned from short reference clips.",
+    "You need a repeatable script that validates your audio prompts first and logs every API run cleanly."
+  ],
+  "howItWorks": [
+    "Runs a doctor check to confirm your Alibaba Cloud credentials, Python packages, and ffmpeg tools are ready.",
+    "Selects a scene mode—narration, advertisement, podcast, drama, or auto—and assigns up to three reference audio clips.",
+    "Compiles your dialogue and sound events into a checked prompt file before making any paid API call.",
+    "Sends the request to Qwen Audio Next, downloads the audio, verifies it with ffmpeg, and writes generation reports."
+  ],
+  "requirements": [
+    "An Alibaba Cloud Model Studio account in the China (Beijing) region with qwen-audio-3.1-tts-next enabled",
+    "Environment variables DASHSCOPE_API_KEY and SFM_WORKSPACE_ID set in your terminal",
+    "Python 3.9 or newer with the requests library installed",
+    "ffmpeg and ffprobe installed on your system",
+    "Optional reference audio clips (WAV, MP3, or OGG Opus, max 30 seconds and 10 MB each)"
+  ],
+  "examplePrompts": [
+    "Run the environment doctor check and generate a 2-speaker podcast from script.md in stereo WAV.",
+    "Create a 30-second radio ad with background jazz and café ambience using these two reference voice clips.",
+    "Compile and inspect my drama prompt first before generating the final audio file.",
+    "Produce a short narrated story with rain sound effects and save the report in output/audio."
+  ],
+  "tags": [
+    "audio",
+    "podcast",
+    "tts",
+    "qwen",
+    "sound-design"
+  ]
+}

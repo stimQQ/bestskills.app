@@ -1,0 +1,42 @@
+{
+  "tagline": "Writes Chinese WeChat Official Account articles structured around emotional hooks, stories, and practical takeaways.",
+  "overview": [
+    "WeChat Article is a Chinese-language writing skill tailored for content creators, brand editors, and self-media operators publishing on WeChat Official Accounts. It organizes every article around a four-layer pyramid—emotion, story, practical substance, and reader action—to hook mobile readers early and keep them reading through to the final actionable steps and engagement prompts.",
+    "Instead of producing generic blog prose, the skill applies specific WeChat headline formulas, four opening hook styles (surprising data, pointed questions, relatable scenes, or personal stories), and a four-part outline split across pain-point amplification, case evidence, actionable steps, and emotional closure. It also includes a multi-pass anti-cliche editing routine to strip predictable AI phrasing and add concrete sensory details.",
+    "The agent asks for your topic, target audience, core pain point, desired mood, and length before drafting titles, an outline, and roughly 2,000 Chinese characters of body copy. Because it uses dramatic storytelling structures and sample statistics in its templates, you should verify any illustrative cases or data before publishing."
+  ],
+  "capabilities": [
+    "Clarifies target reader demographics, emotional tone, and core pain points before drafting.",
+    "Generates three to five clickable Chinese titles using pain-point, curiosity, or scene formulas.",
+    "Builds four-part outlines balancing relatable struggles, case studies, actionable steps, and takeaways.",
+    "Runs a multi-pass de-noising edit to replace vague adjectives with concrete scenes and dialogue.",
+    "Adds comment prompts, share nudges, and takeaway summaries suited to WeChat engagement.",
+    "Checks drafts against four quality checklists covering emotion, story, utility, and formatting."
+  ],
+  "useCases": [
+    "You run a career-growth WeChat Official Account and need a 2,000-character Chinese article on burnout among tech workers.",
+    "You have a dry productivity tip and want to wrap it in a relatable opening scene and real-feeling case study before listing steps.",
+    "Your previous AI-drafted WeChat posts sounded stiff and repetitive, so you want concrete details and punchier mobile pacing.",
+    "You want multiple headline options tested against common WeChat click and bookmark patterns before choosing one."
+  ],
+  "howItWorks": [
+    "You share your topic or answer five quick scoping questions on audience, pain point, emotional tone, and target word count.",
+    "The agent proposes three to five Chinese titles and a structured four-section outline with your chosen opening hook style.",
+    "It drafts the full article in Chinese, balancing narrative scenes with numbered, actionable steps and a warm or reflective closing.",
+    "It runs a self-review pass to strip generic phrasing, inject specific realistic details, add engagement prompts, and verify the checklist."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Write a 2,000-character WeChat Official Account article about workplace anxiety for 28-to-35-year-old tech workers.",
+    "Give me five WeChat article title ideas and an outline about building sleep habits for exhausted new parents.",
+    "Rewrite this rough productivity draft into an engaging Chinese WeChat post with a relatable scene opening and five practical steps.",
+    "Create a healing-toned WeChat article on overcoming perfectionism with concrete dialogue and comment prompts at the end."
+  ],
+  "tags": [
+    "wechat",
+    "copywriting",
+    "chinese",
+    "social-media",
+    "storytelling"
+  ]
+}

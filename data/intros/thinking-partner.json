@@ -1,0 +1,41 @@
+{
+  "tagline": "Guides you out of messy problems in Chinese through five strict coaching steps without jumping to generic advice.",
+  "overview": [
+    "Thinking Partner acts as a structured sparring partner in Chinese when your thoughts feel tangled around a work, business, or personal decision. Instead of acting as an answer machine that hands out instant advice or generic templates, it slows the conversation down and guides you to think clearly through your actual situation.",
+    "The workflow enforces five sequential stages that cannot be skipped: gathering context without analyzing, locking onto the single dominant problem with your explicit confirmation, drilling down past surface symptoms to the root bottleneck, co-creating one or two practical solutions starting from your own ideas, and building an action plan that defines both what to do and what to drop.",
+    "Throughout the session, the agent filters new details into meaningful signals versus distracting noise, uses plain text diagrams when structure helps, and pushes back directly if you get lost in minor details. Because it relies purely on guided dialogue—with an optional summary document at the end—it requires no extra tools or setup."
+  ],
+  "capabilities": [
+    "Asks two or three focused background questions per turn before offering any analysis.",
+    "Separates the single deciding bottleneck from secondary issues and requires your confirmation before moving on.",
+    "Drills down past surface complaints using your own past successes and failures as evidence.",
+    "Builds solutions from your own ideas first rather than dumping a list of generic templates.",
+    "Produces a focused action plan listing both priority tasks and items you should stop doing."
+  ],
+  "useCases": [
+    "You feel overwhelmed by ten competing problems at work and cannot tell which one actually matters most.",
+    "You know something is blocking your project or content output, but surface fixes keep failing.",
+    "You want an honest conversation partner who will challenge fuzzy logic instead of agreeing with everything you say.",
+    "You have decided on a direction and need a realistic plan that cuts unnecessary tasks."
+  ],
+  "howItWorks": [
+    "The agent opens in plain Chinese and asks what is currently giving you the biggest headache.",
+    "In Stage 1, it asks two or three focused questions at a time until you confirm it has enough context.",
+    "In Stages 2 and 3, it proposes the core problem, filters out noise, and digs down to the root bottleneck with simple text diagrams.",
+    "In Stage 4, it asks for your own ideas first and helps refine one or two concrete solutions.",
+    "In Stage 5, it checks your available time and turns the decision into clear to-do and not-to-do priorities, saving a summary if requested."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Act as my thinking partner and help me untangle why my side project feels stuck right now.",
+    "I have too many conflicting priorities this quarter—walk me through finding the one core problem.",
+    "Help me figure out why I keep stalling on my weekly writing and turn it into a realistic plan."
+  ],
+  "tags": [
+    "coaching",
+    "decision-making",
+    "problem-solving",
+    "chinese",
+    "thinking"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "tagline": "Builds and repairs editable draw.io research diagrams, technology roadmaps, and architecture figures from templates, XML, or reference images.",
+  "overview": [
+    "Scibox Diagram helps Chinese-speaking researchers, graduate students, and engineers create clean, editable draw.io (diagrams.net) schematic figures—such as thesis technology roadmaps, grant proposal frameworks, algorithm pipelines, and defense presentation visuals. Unlike tools that produce flat raster images you cannot tweak later, it builds structured vector diagrams where every box, label, and connector stays editable.",
+    "Rather than guessing box sizes and producing overlapping text, it offers three disciplined workflows: four built-in academic templates (a 5-band roadmap, 3-column research framework, 3-column stage flow, and wide 16:9 task pipeline) generated from JSON; from-scratch draw.io XML authoring calibrated to Chinese character widths and manual line breaks; and high-fidelity replication of reference diagrams backed by coordinate calibration, asset ledgers, defect logs, and a scored self-review.",
+    "Every diagram runs through a bundled layout checker (check_layout.py) that flags text overflow, out-of-bounds shapes, duplicate IDs, overlapping boxes, and connectors cutting across nodes, plus a browser preview script that works without extra desktop software. Generating PNG or vector PDF files requires the draw.io desktop CLI, and statistical data plots like line charts or heatmaps fall outside this skill's scope."
+  ],
+  "capabilities": [
+    "Generates four structured academic diagram templates—5-band roadmaps, 3-column frameworks, stage flows, and horizontal task pipelines—from JSON.",
+    "Authors custom draw.io XML diagrams for model architectures, experimental designs, and algorithm flows with Chinese width budgets.",
+    "Replicates reference figures into editable vector diagrams using coordinate calibration, defect tracking, and multi-round visual checks.",
+    "Fixes broken existing diagrams with text overflow, misaligned columns, inconsistent colors, or tangled connectors.",
+    "Validates layout geometry automatically with check_layout.py and previews diagrams directly in a web browser."
+  ],
+  "useCases": [
+    "You are writing a Chinese thesis or NSFC-style grant proposal and need a five-band technology roadmap in editable draw.io format.",
+    "You have a dense model architecture or algorithm workflow in your paper and want a clean vector schematic instead of a blurry screenshot.",
+    "You found a reference diagram image and want it redrawn faithfully as an editable draw.io file with matching layout and colors.",
+    "You exported a rough draw.io figure whose Chinese labels overflow boxes and arrows cross over text, and you want it cleaned up."
+  ],
+  "howItWorks": [
+    "You describe the diagram or provide your paper text, template choice, or reference image.",
+    "The agent chooses the matching path—filling a JSON template, authoring XML to a grid with Chinese line-break rules, or calibrating a reference image.",
+    "It runs check_layout.py to catch text overflow, overlapping elements, and connector collisions, then previews the rendered figure.",
+    "It delivers the editable .drawio file (and JSON source for templates), plus PNG and vector PDF exports when the draw.io CLI is available."
+  ],
+  "requirements": [
+    "Python 3 to run the template generators, layout checker, and HTML browser preview script.",
+    "Optional: the draw.io desktop command-line tool (for example via brew install --cask drawio on macOS) to export PNG and vector PDF files."
+  ],
+  "examplePrompts": [
+    "Build a five-band technology roadmap in draw.io from my thesis outline in Chinese.",
+    "Create an editable draw.io model architecture diagram showing the encoder, attention fusion, and decoder stages.",
+    "Redraw this reference pipeline image as a clean, editable draw.io vector diagram.",
+    "Fix the overlapping boxes, overflowing Chinese labels, and crossed arrows in figures/system.drawio."
+  ],
+  "tags": [
+    "drawio",
+    "diagrams",
+    "academic",
+    "roadmap",
+    "chinese"
+  ]
+}

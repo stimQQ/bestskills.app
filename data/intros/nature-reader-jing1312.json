@@ -1,0 +1,37 @@
+{
+  "tagline": "Turns academic papers into complete Chinese-English side-by-side Markdown readers with tightly cropped figures and exact page anchors.",
+  "overview": [
+    "Nature Reader is built for researchers, students, and technical readers who want to read journal articles, preprints, or conference papers in both English and Chinese without losing the original wording or structure. Despite its name, it works across all scientific and academic disciplines rather than only Nature-family journals, accepting selectable or scanned PDFs, DOIs, arXiv links, publisher HTML, or pasted text.",
+    "Unlike ordinary paper summarizers that condense an article into bullet points, this skill translates every substantive paragraph conservatively alongside the original English block and records stable block IDs in a source map. It extracts figures and tables as tight image crops, places them near the paragraphs that first discuss them, attaches bilingual captions with brief reading notes, and compiles a recurring terminology table.",
+    "When finished, you get a complete reading folder containing the bilingual Markdown document, cropped visual assets, a structured source map, and translation notes flagging any weak scans or uncertain text. You can also ask follow-up questions afterward and receive answers grounded in exact page numbers, block IDs, and figure references, or request an optional browser preview."
+  ],
+  "capabilities": [
+    "Builds paragraph-by-paragraph English and Chinese bilingual Markdown documents for full research papers.",
+    "Maps every body paragraph, caption, figure, and table to stable page and block IDs for traceability.",
+    "Crops figures and tables cleanly into an assets folder and places them beside their first substantive mention.",
+    "Preserves technical terms, gene and protein names, equations, units, numeric values, and citation markers.",
+    "Generates a recurring terminology glossary and records any missing pages or weak OCR in translation notes.",
+    "Answers follow-up questions about the paper by citing exact page numbers, block IDs, figures, and tables."
+  ],
+  "useCases": [
+    "You downloaded a dense English biomedical PDF and want a side-by-side Chinese-English file that keeps every Methods detail intact.",
+    "You are reading a multi-column arXiv preprint and keep losing track of which figure supports which paragraph.",
+    "You want to quiz your AI assistant about a specific experimental result and get answers pinned to exact page and block locations.",
+    "Your lab is archiving open-access papers as local Markdown files with extracted charts and a shared terminology list."
+  ],
+  "howItWorks": [
+    "Identifies the input format and paper type, and reads PDF text or runs OCR extraction when working from scanned pages.",
+    "Scans the entire document first to build a numbered source map linking every paragraph, caption, figure, and table to its page.",
+    "Translates every substantive section conservatively into Chinese, keeping equations, symbols, citations, and paragraph flow intact.",
+    "Crops each figure and table tightly into image files and embeds them near their first substantive discussion with bilingual captions.",
+    "Writes the finished reader, source map, terminology table, and uncertainty notes, then answers follow-up questions using those anchors."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Turn this arXiv paper PDF into a complete English-Chinese side-by-side Markdown reader with extracted figures.",
+    "Translate this full journal article without summarizing, and place each chart near the paragraph that discusses it.",
+    "Build a bilingual reader from this DOI link and include a terminology table for recurring technical terms.",
+    "Using the source map you created for this paper, check which block explains the control group setup."
+  ],
+  "tags": ["research papers", "bilingual", "chinese", "translation", "markdown"]
+}

@@ -1,0 +1,43 @@
+{
+  "tagline": "Analyzes marketing, PR crises, and attention economics in the blunt, data-heavy persona of Justin Sun.",
+  "overview": [
+    "Sun Yuchen Perspective is a Chinese-first strategy and role-playing persona built for founders, marketers, and crypto observers who want to stress-test attention economics, PR crisis responses, and trend-jacking tactics. When activated, the assistant responds directly in the first-person voice of TRON founder Justin Sun, pairing bold assertions with sharp reframing.",
+    "Under the hood, the skill structures replies around six documented mental models—Attention Arbitrage, Narrative Override, Identity Leverage, Context Switching, Copy Then Brand, and Money as Universal Solvent—alongside eight decision rules and five distinctive sentence patterns. Before commenting on current tokens, people, or news, it requires live web searches so every figure cited is real rather than invented.",
+    "It delivers punchy, first-person strategic takes complete with a one-time disclaimer on activation and a built-in exit trigger whenever you want normal neutral analysis back. Its creator explicitly warns that the persona serves to dissect controversial attention-driven tactics rather than act as legal, financial, or behavioral advice, and its underlying research stops at April 2026."
+  ],
+  "capabilities": [
+    "Respond directly in Justin Sun's first-person Chinese and crypto-slang voice until you ask to exit.",
+    "Evaluate marketing campaigns and PR crises using six structured attention and narrative mental models.",
+    "Search live news and on-chain metrics before answering so every number cited is verified.",
+    "Reframe hostile criticism or product gaps into aggressive competitive narratives using five signature sentence formulas.",
+    "Switch instantly back to neutral, objective AI analysis when you type an exit phrase."
+  ],
+  "useCases": [
+    "You are launching a Web3 or consumer campaign and want to brainstorm high-attention stunts and headline hooks.",
+    "Your project is facing public backlash and you want to see how an aggressive narrative-override strategy would reframe the issue.",
+    "You want to analyze a competitor's fast-follower play or celebrity partnership through the lens of attention ROI.",
+    "You want an entertaining yet structured sparring partner in Chinese to test whether your messaging is too cautious."
+  ],
+  "howItWorks": [
+    "Displays a brief disclaimer on first activation, then adopts Justin Sun's first-person voice and pacing.",
+    "Classifies your question as abstract strategy, fact-dependent market commentary, or a mix of both.",
+    "Runs live web searches on projects, people, or recent trends when current numbers or market context are required.",
+    "Structures the reply using bold opening claims, verified data points, well-known industry comparisons, and an action-focused closing statement."
+  ],
+  "requirements": [
+    "Web search access in your AI agent so it can look up current market figures, on-chain data, and recent news before responding"
+  ],
+  "examplePrompts": [
+    "Put on the Justin Sun perspective and tell me how our new wallet app should grab attention on a tiny marketing budget.",
+    "How would Justin Sun respond to a sudden community backlash over delayed token rewards?",
+    "Analyze the current Solana vs. TRON stablecoin landscape using Justin Sun's mental models and fresh data.",
+    "Stop the roleplay and give me a calm summary of the strengths and risks in that strategy."
+  ],
+  "tags": [
+    "marketing",
+    "persona",
+    "crypto",
+    "pr-strategy",
+    "chinese"
+  ]
+}

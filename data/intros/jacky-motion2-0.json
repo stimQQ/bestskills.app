@@ -1,0 +1,46 @@
+{
+  "tagline": "Turns Chinese voiceover scripts into screen-recordable animated HTML presentations with manual click or SRT-synced playback.",
+  "overview": [
+    "Built for Chinese video creators, educators, and commentators who record talking-head or voiceover explainers. Rather than turning a script into wall-of-text captions, it acts as a motion director that extracts your script's key arguments, comparisons, and turning points into clear, animated single-file HTML visuals built specifically for clean screen recording.",
+    "The workflow moves through script review, storyboarding, style locking, assembly, and browser layout verification across seven distinct visual styles, including dark tech gradients, finance studio screens, editorial magazines, and sketch notes. It supports manual click-through mode in 16:9 landscape or 3:4 vertical, plus an automatic 16:9 mode driven by a proofread SRT subtitle file.",
+    "In SRT mode, subtitles serve strictly as the timing clock to synchronize animations and trigger titled B-roll screen-recording frames without displaying sentence-by-sentence captions on screen. Note that it delivers browser-ready HTML files rather than rendering MP4 videos or generating voiceover audio, and relies on Node.js validation scripts for final visual checks."
+  ],
+  "capabilities": [
+    "Reviews Chinese voiceover scripts and distills key claims into concise visual beats rather than full transcripts.",
+    "Supports manual click or keyboard playback in 16:9 widescreen and 3:4 vertical portrait layouts.",
+    "Synchronizes 16:9 animations and titled B-roll recording windows to a proofread SRT timing file.",
+    "Offers seven curated visual styles ranging from dark tech gradients to retro paper collage.",
+    "Reveals lists and process steps progressively so visuals stay aligned with your spoken pacing.",
+    "Validates final HTML files and inspects screenshots in a browser to catch overlapping or clipped elements."
+  ],
+  "useCases": [
+    "You wrote a 5-minute Chinese AI explainer script and want animated 16:9 HTML slides to screen-record while reading your lines.",
+    "You already recorded a voiceover with a proofread SRT file and need auto-playing motion graphics with B-roll placeholders.",
+    "You are filming a 3:4 vertical explainer for Xiaohongshu and need a mobile-native layout instead of shrunk widescreen slides.",
+    "You want a finance or editorial visual style where numbers and causal chains animate into a clean final freeze frame."
+  ],
+  "howItWorks": [
+    "The agent chooses between manual playback or SRT-synced autoplay based on whether you supply a proofread SRT timing file.",
+    "It audits your Chinese script, plans visual beats in a storyboard, and helps you pick one of the seven visual styles.",
+    "It populates a single-file HTML template with animations built to finish in a clean, readable resting frame.",
+    "If you use SRT mode, it parses timestamps with a Node.js script and schedules B-roll windows for screen-recording segments.",
+    "It runs Node.js validation checks and inspects browser screenshots across key frames before delivering the HTML file."
+  ],
+  "requirements": [
+    "Node.js to run the SRT parser and HTML layout validation scripts",
+    "Playwright (optional, for automated browser screenshot checks; manual or agent browser inspection works as a fallback)",
+    "A proofread .srt subtitle file if you want automatic timed playback instead of manual click-through"
+  ],
+  "examplePrompts": [
+    "Turn this Chinese voiceover script into a 16:9 manual HTML motion deck using the editorial magazine style.",
+    "Generate a 3:4 vertical motion HTML file from my product review script in the paper collage style.",
+    "Use this Chinese script and proofread SRT file to build an auto-playing 16:9 HTML animation with B-roll frames."
+  ],
+  "tags": [
+    "motion-graphics",
+    "html",
+    "voiceover",
+    "srt",
+    "chinese"
+  ]
+}

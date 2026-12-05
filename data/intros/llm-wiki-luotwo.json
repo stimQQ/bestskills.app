@@ -1,0 +1,45 @@
+{
+  "tagline": "Builds and maintains an interlinked personal Markdown wiki where your AI agent compiles notes, detects contradictions, and tracks changes.",
+  "overview": [
+    "Llm Wiki is a Chinese-language knowledge management workflow designed for researchers, writers, and builders who want their notes to compound over time. Rather than re-searching raw documents from scratch on every question, the agent continuously compiles incoming articles, papers, and data into an interconnected Markdown wiki stored alongside your original files.",
+    "The skill organizes your workspace into three layers: an untouched raw sources folder that serves as ground truth, an agent-managed wiki folder containing source summaries, entity pages, concept pages, and workflow guides connected with wikilinks, and a configuration file defining naming and structure rules. Two special files, an index and a chronological log, keep every entry discoverable and auditable.",
+    "It works smoothly with Obsidian for graph visualization and Dataview dynamic tables, and includes practical guidance for saving WeChat public account articles with the Obsidian Web Clipper browser extension since WeChat blocks automated downloads. It assumes you review incoming summaries, feed new links back into the wiki, and run periodic maintenance checks to keep cross-references healthy."
+  ],
+  "capabilities": [
+    "Initialize a three-layer workspace with raw sources, wiki pages, index, and log",
+    "Ingest new articles or papers into source summaries, entity pages, and concept pages",
+    "Maintain bidirectional wikilinks and category entries across the wiki index",
+    "Flag contradictions and overlapping themes when new sources conflict with older notes",
+    "Answer questions from compiled wiki pages and save valuable answers back as new pages",
+    "Audit the knowledge base for orphan pages, missing concepts, and stale claims"
+  ],
+  "useCases": [
+    "You clip WeChat articles and research papers into a folder and want them distilled into connected topic pages instead of a messy archive.",
+    "You are tracking competitors or industry trends over months and want new reports merged into existing company profiles with contradictions highlighted.",
+    "You want to query months of saved reading and turn a synthesized comparison table into a permanent wiki page.",
+    "You have dozens of Markdown notes and want an automated check for broken links, orphan pages, and topics that deserve their own page."
+  ],
+  "howItWorks": [
+    "When initializing, the agent sets up the raw and wiki directories along with the starter index, chronological log, and rules file.",
+    "When importing a source, it reads the file in the raw folder without altering it, discusses key takeaways with you, and drafts a structured summary page.",
+    "It creates or updates related entity and concept pages with front-of-page metadata tags and bidirectional wikilinks, then updates the index and log.",
+    "When you ask a question, the agent checks the index first, reads only relevant wiki pages, answers with citations, and optionally writes the synthesis back into the wiki.",
+    "During maintenance checks, it scans for conflicting facts, outdated entries, isolated pages without incoming links, and gaps worth researching next."
+  ],
+  "requirements": [
+    "Obsidian and the Obsidian Web Clipper browser extension are recommended for browsing the graph view and clipping WeChat articles"
+  ],
+  "examplePrompts": [
+    "Initialize a new LLM Wiki knowledge base in this folder with raw, wiki, index, and log files.",
+    "Ingest this new article from the raw folder, update any related entity and concept pages, and note any contradictions.",
+    "Query my wiki to compare the main approaches across all imported workflow articles and save the comparison as a new page.",
+    "Run a lint check on the wiki to find orphan pages, missing cross-references, and outdated facts."
+  ],
+  "tags": [
+    "knowledge-base",
+    "wiki",
+    "obsidian",
+    "markdown",
+    "research"
+  ]
+}

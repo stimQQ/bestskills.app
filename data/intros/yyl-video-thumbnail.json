@@ -1,0 +1,44 @@
+{
+  "tagline": "Builds three-layer pop-out video thumbnails in 16:9, 4:3, and 3:4 ratios for Bilibili, YouTube, and Douyin from one portrait photo.",
+  "overview": [
+    "Yyl Video Thumbnail helps video creators design high-contrast, clickable covers for Bilibili, YouTube, Douyin, and WeChat Channels using a single photo that shows the creator in their real environment. Instead of slapping text onto a flat cutout, it uses a three-layer pop-out composition: a dimmed, desaturated copy of the original background photo on the bottom, bold headline typography in the middle, and the full-brightness cutout subject aligned precisely on top so the person appears to step out of the frame.",
+    "Rather than cropping one image awkwardly across platforms, it writes a structured JSON brief and renders HTML and CSS templates via headless Chromium into three separate, reflowed PNGs at 16:9, 4:3, and 3:4. You can switch between three visual styles: a dark poster look with solid yellow keyword blocks, a dark AI command-palette look, and a light film-grain editorial look with iOS-style text selection highlights.",
+    "Wide horizontal source photos automatically switch into a split header-and-photo layout for 3:4 vertical covers so faces stay well framed. After rendering, the agent inspects the output PNGs to confirm highlighted keywords remain readable behind the subject and background lighting stays visible. By default, templates display the author's text signature (@鱼亦乐), which can be customized in the JSON brief."
+  ],
+  "capabilities": [
+    "Separates a portrait photo into a dimmed environmental background and an aligned full-frame person cutout using rembg.",
+    "Reflows one headline brief into three platform-ready PNG covers (16:9, 4:3, and 3:4) without destructive cropping.",
+    "Supports three distinct HTML/CSS visual templates: dark pop-out poster, dark command-palette UI, and light film-grain paper style.",
+    "Automatically adapts wide horizontal source photos into split header-and-photo layouts when rendering 3:4 vertical covers.",
+    "Inspects rendered thumbnails to adjust focal alignment or text sizing whenever the cutout hides key headline words."
+  ],
+  "useCases": [
+    "You filmed a tech or AI tutorial at your desk and need matching thumbnails for YouTube (16:9), Bilibili (4:3), and Douyin (3:4).",
+    "You want your portrait to pop in front of big highlighted headline words without losing the authentic studio background.",
+    "You are publishing a commentary or story video and prefer a light film-grain editorial cover with an iOS-style highlight."
+  ],
+  "howItWorks": [
+    "You share your video topic and a real photo of yourself (ideally showing your desk or room surroundings).",
+    "The agent distills your title into an 8-to-16-character headline, picks the highlighted keywords, and selects one of the three templates.",
+    "It runs a Python cutout script (cutout.py) using rembg to extract the full-frame subject mask, then writes a brief.json linking the original photo, cutout, and copy.",
+    "A Playwright rendering script (render.py) composites the three layers across 16:9, 4:3, and 3:4 viewports, and the agent inspects the generated PNGs before delivering."
+  ],
+  "requirements": [
+    "Python 3 with rembg[cpu], onnxruntime, and playwright packages installed.",
+    "Playwright Chromium browser installed (python3 -m playwright install chromium).",
+    "A source photo of the presenter, preferably with visible room or desk background."
+  ],
+  "examplePrompts": [
+    "Make 16:9, 4:3, and 3:4 Bilibili and YouTube thumbnails from this studio photo for my video on building AI agents.",
+    "Use the dark command-palette template to generate a cover for this coding automation walkthrough.",
+    "Create a light paper-style video cover from this photo with an iOS highlight on the main keyword.",
+    "Re-render this thumbnail brief with a higher focal point so my head is not clipped in the 16:9 version."
+  ],
+  "tags": [
+    "thumbnails",
+    "video cover",
+    "bilibili",
+    "youtube",
+    "design"
+  ]
+}

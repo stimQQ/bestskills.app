@@ -1,0 +1,41 @@
+{
+  "tagline": "Turns any complex subject into causal first-principles explanations, structured curricula, and deliberate-practice coaching.",
+  "overview": [
+    "Top One Percent is a deep-learning and coaching skill for students, engineers, writers, and self-learners who want more than surface-level summaries or generic study advice. Depending on what you ask, it either explains a subject thoroughly from first principles or builds an evidence-backed practice system to help you develop reliable, measurable skill over time.",
+    "Unlike generic study prompts that dump quiz questions or vague roadmaps when you just want an answer, it follows an answer-first rule and routes your request into one of seven modes, including deep explainer, mastery map, learning plan, interactive tutor, practice coach, diagnostic, and capstone review. For explanations, it separates facts from inference, traces cause-and-effect mechanisms, grounds ideas in worked examples, and weighs competing perspectives and counterarguments.",
+    "When your goal is long-term capability rather than a one-off answer, it designs staged curricula with clear readiness gates, rubric-based practice drills, and a compact Mastery Record that tracks your strengths, active gaps, and calibration over time. It avoids inflated promises like guaranteed timelines or percentile outcomes and clearly distinguishes documented primary research from synthesis."
+  ],
+  "capabilities": [
+    "Routes questions into seven focused modes, answering explanation requests completely before offering study plans or quizzes.",
+    "Explains mechanisms step by step with causal links, concrete worked examples, multiple viewpoints, and strongest counterarguments.",
+    "Maps unfamiliar fields into prerequisites, core workflows, applied judgment, active frontiers, and proof-of-capability milestones.",
+    "Creates deliberate-practice drills with disclosed rubrics, targeted error diagnosis, and faded support as you improve.",
+    "Tracks long-term progress in a structured Mastery Record comparing your predicted and observed performance."
+  ],
+  "useCases": [
+    "You want to genuinely understand how distributed consensus or monetary policy works, including trade-offs and where popular analogies break down.",
+    "You are switching into a new technical or creative discipline and need a staged curriculum with clear readiness checks instead of an overwhelming link list.",
+    "You are preparing for a high-stakes interview or capstone project and want deliberate-practice drills graded against a transparent rubric.",
+    "You feel stuck at an intermediate plateau and want a diagnostic to pinpoint which underlying subskill is holding back your work."
+  ],
+  "howItWorks": [
+    "Reads your goal and picks the narrowest mode—answering directly as a deep explainer for conceptual questions, or setting up tutoring and practice for skill building.",
+    "Checks current primary sources when topics are niche, recent, or contested, separating established facts, implementation details, and open debate.",
+    "Builds a causal explanation from simplest model to worked example, or drafts a mastery map and staged curriculum using its learning-principles reference.",
+    "Evaluates your practice attempts against explicit criteria, diagnoses the root error, and schedules targeted follow-up drills in a Mastery Record."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Teach me how database indexing works from first principles, including trade-offs and a concrete example.",
+    "Build me a 12-week mastery plan for technical writing with weekly deliverables and readiness gates.",
+    "Diagnose my weak spots in Python async programming and give me three deliberate-practice drills with a rubric.",
+    "Tutor me interactively through the basics of options pricing, one unit at a time."
+  ],
+  "tags": [
+    "learning",
+    "first principles",
+    "curriculum",
+    "deliberate practice",
+    "tutoring"
+  ]
+}

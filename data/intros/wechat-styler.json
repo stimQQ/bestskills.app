@@ -1,0 +1,45 @@
+{
+  "tagline": "Formats Chinese Markdown drafts into mobile-checked WeChat Official Account HTML with optional components, animations, and draft injection.",
+  "overview": [
+    "WeChat Styler turns finished Chinese Markdown articles into inline-styled HTML ready for WeChat Official Account publishing. It keeps your original Markdown file completely untouched while generating a browser-previewable output file tailored for mobile reading, complete with built-in header and footer brand banners, explicit code-block line breaks, and WeChat-native topic tags.",
+    "Its workflow splits into focused branches. The default path converts text cleanly with built-in editorial themes (such as zhijian, kami, or magazine styles) and brand header/footer banners. Optional branches rewrite dense sections into structured components (callouts, comparison blocks, timelines, flow diagrams, and topic hashtags) after passing a strict paragraph-density gate, add animated SVG opening covers, and run 390px mobile visual checks.",
+    "When explicitly authorized, an OpenCLI injector script can push the formatted HTML directly into an open WeChat editor tab and verify through page signals and a report that animations, uploaded images, and draft saves persisted. Running conversions requires Node.js dependencies, while draft injection requires OpenCLI, Chrome, PicGo or PicList, and local image tools."
+  ],
+  "capabilities": [
+    "Converts Markdown files into inline-styled WeChat HTML without modifying your original draft.",
+    "Applies curated editorial themes like zhijian, kami, and magazine variants for mobile readability.",
+    "Rewrites dense sections into callout boxes, timelines, flow blocks, and topic hashtags when requested.",
+    "Generates optional animated SVG cover headers and converts code line breaks into explicit break tags.",
+    "Checks 390px mobile rendering for horizontal overflow, broken images, and duplicate image URLs.",
+    "Injects verified HTML into the WeChat editor and confirms draft saving with an audit report."
+  ],
+  "useCases": [
+    "You wrote a long Chinese newsletter in Markdown and need clean, inline-styled WeChat HTML without manually fixing CSS.",
+    "You want dense comparisons and step-by-step workflows turned into scannable cards and timelines for mobile readers.",
+    "You added an animated SVG header that WeChat's copy-paste strips out, so you need authorized direct editor injection."
+  ],
+  "howItWorks": [
+    "The agent picks the right branch—default conversion, structured components and SVG animation, or editor injection—based on your request.",
+    "If components are enabled, it checks paragraph density and rewrites sections into temporary Markdown without altering your source file.",
+    "A Node.js script compiles the Markdown and selected theme into a complete inline-styled HTML file alongside your draft.",
+    "Automated quality checks inspect 390px mobile layout, code-block line breaks, and WeChat compatibility rules.",
+    "If authorized, an OpenCLI script injects the HTML into your logged-in Chrome WeChat editor, saves a draft, and verifies saved counts."
+  ],
+  "requirements": [
+    "Node.js with the skill's npm packages installed (marked, js-yaml, tinyglobby, and playwright-core for mobile visual checks)",
+    "For optional WeChat editor injection: OpenCLI running and connected to Chrome logged into the WeChat Official Account backend",
+    "For optional image upload and optimization during injection: local PicGo or PicList, macOS sips for static images, and ffmpeg for GIFs"
+  ],
+  "examplePrompts": [
+    "Convert article.md into WeChat HTML using the kami theme and run the 390px mobile check.",
+    "Format this Markdown draft with structured components, topic tags, and a typewriter SVG cover.",
+    "Inject article_wechat.html into my open WeChat Official Account editor and save it as a draft with a verification report."
+  ],
+  "tags": [
+    "wechat",
+    "markdown",
+    "html",
+    "publishing",
+    "chinese"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "tagline": "Turns any two real-world places into a scrollable retro pixel-art road trip built from OpenStreetMap buildings, landmarks, and hills.",
+  "overview": [
+    "Pixel Path builds an interactive, first-person pixel-art fly-through between any two locations—with optional waypoints—using real geographic data. Aimed at creative coders, storytellers, and map lovers, it generates a self-contained static website folder containing HTML, JavaScript, baked route data, and retro pixel sprites. Visitors scroll, drag, or use arrow keys to drive forward, adjust speed, or reverse along the real road, complete with local driving sides, road-sign units, buildings on their actual footprints, hills, and horizons.",
+    "Routing, elevation, and map baking are free via OpenStreetMap, OSRM, Terrain Tiles, and Wikidata. Before creating artwork, the tool calculates an exact quote and image count across four detail tiers: free code-drawn placeholders, or sparse, moderate, and detailed pixel art generated through RetroDiffusion. Automated cleanup and headless Chromium checks then strip stray backgrounds and sweep every 75 meters of built-up street for visual gaps before handing over the viewer."
+  ],
+  "capabilities": [
+    "Routes real roads between any two places or coordinates and bakes buildings and terrain",
+    "Matches left/right driving side, distance units, and center lines automatically by country",
+    "Quotes exact RetroDiffusion sprite counts and dollar costs before spending any balance",
+    "Generates street buildings, trees, props, and specific Wikidata landmarks per region",
+    "Sweeps the 3D pixel route in headless Chromium to flag gaps or broken sprites"
+  ],
+  "useCases": [
+    "You want to turn a memorable road trip, like Bath to Bristol, into an interactive retro web postcard to share with friends.",
+    "You are building a personal website or creative project and want a playable pixel-art drive through your hometown.",
+    "You want to test a route fly-through with free placeholder sprites first before deciding whether to pay for generated pixel art."
+  ],
+  "howItWorks": [
+    "The agent runs route.mjs to map the road and show you the sprite count and cost estimate for each detail level.",
+    "After you choose a tier, bake.mjs downloads real building footprints, land cover, elevation, and nearby landmarks from open map services.",
+    "You and the agent write regional themes and building descriptions, then either build free placeholders or generate capped-budget art with RetroDiffusion.",
+    "Cleanup and headless-browser check scripts remove backgrounds, build contact sheets, and inspect the route for gaps or duplicated neighbors.",
+    "Finally, viewer.mjs serves the finished fly-through locally so you can scroll the route and host the folder anywhere."
+  ],
+  "requirements": [
+    "Node.js 18 or newer (Node.js 20+ plus Playwright with Chromium to run the automated visual sweep)",
+    "A RetroDiffusion account and API key (RETRODIFFUSION_API_KEY) when generating paid pixel art instead of free placeholder sprites"
+  ],
+  "examplePrompts": [
+    "Create a pixel path road trip from Bath, England to Bristol, England and show me the cost estimate first.",
+    "Build a pixel road trip from San Francisco to Half Moon Bay using free placeholder art so I can preview the route.",
+    "Make a detailed pixel-art drive through Kyoto via Arashiyama, and run the visual self-check before serving it."
+  ],
+  "tags": [
+    "pixel-art",
+    "maps",
+    "openstreetmap",
+    "interactive-web",
+    "road-trip"
+  ]
+}

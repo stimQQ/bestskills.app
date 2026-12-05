@@ -1,0 +1,46 @@
+{
+  "tagline": "Turns course slides, Word files, and PDFs into interactive HTML study guides, quizzes, and graded exam reports.",
+  "overview": [
+    "Exampass helps university students prepare for final exams from messy lecture slides, Word handouts, and PDFs in Chinese. It turns raw course folders into chapter-by-chapter web study pages, so you can review clear explanations alongside the original slide images and extracted slide text inside one browser window instead of jumping between files.",
+    "Python extraction scripts parse your course documents and render slide pages, while structured study templates organize every concept with four-color priority tags (must-know, key, frequent, background), common-pitfall warnings, collapsible self-test questions, and interactive chapter quizzes. It also supports full mock finals, knowledge graphs, and AI grading of exported test answers including handwritten or uploaded images.",
+    "You get standalone HTML study pages inside an EPA output folder that open directly in any standard browser, plus detailed HTML grade reports showing objective, subjective, and per-concept mastery scores. Final review quality still depends on accurate source slides, and its prompt templates and labels are written for Chinese-language coursework."
+  ],
+  "capabilities": [
+    "Extracts text and slide images from PowerPoint, Word, and PDF course materials by chapter.",
+    "Generates side-by-side HTML study notes paired with rendered original slides and page numbers.",
+    "Labels every topic by exam priority and highlights common mistakes with collapsible self-check answers.",
+    "Builds interactive chapter quizzes and mock final exams with multiple question formats and instant checking.",
+    "Grades exported answer files, including calculation, code, and short-answer questions with attached images.",
+    "Produces HTML grade reports tracking objective, subjective, and per-concept mastery scores."
+  ],
+  "useCases": [
+    "You have a folder of PDF and PowerPoint lecture decks before finals and want one searchable study page per chapter.",
+    "You want to test yourself on algorithms or theory concepts with interactive quizzes while keeping the original slides beside your notes.",
+    "You finished a chapter practice test, exported your answers JSON file, and want an AI-graded report showing which concepts you missed.",
+    "You need a knowledge graph or full-course mock exam generated from your semester handouts."
+  ],
+  "howItWorks": [
+    "A Python extraction script scans your course folder and bundles text and PDF metadata per chapter.",
+    "The agent maps each chapter into a knowledge skeleton linking concepts to exact PDF page numbers.",
+    "It writes structured HTML study notes and JSON question sets tailored to your subject, checking formatting rules.",
+    "A Python rendering script builds self-contained chapter HTML files with slide images and interactive quizzes in an EPA output folder.",
+    "When you submit an exported answers file for grading, the agent scores objective and subjective answers and saves an HTML report."
+  ],
+  "requirements": [
+    "Python 3 with python-pptx, python-docx, pdfplumber, pymupdf, Pillow, and reportlab installed",
+    "A web browser to open the generated HTML study guides, quizzes, and grade reports"
+  ],
+  "examplePrompts": [
+    "Turn my data structures lecture PDFs and slides in this folder into chapter study guides and quizzes.",
+    "Generate a full mock final exam from my extracted course chapters.",
+    "Build a knowledge graph connecting the key concepts across all chapters of this course.",
+    "Grade my exported chapter answers JSON file and generate a mastery report."
+  ],
+  "tags": [
+    "study-guide",
+    "exam-prep",
+    "quizzes",
+    "slides",
+    "chinese"
+  ]
+}

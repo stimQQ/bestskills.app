@@ -1,0 +1,43 @@
+{
+  "tagline": "Analyzes costs, product designs, and technical bets through Elon Musk's first-principles models after checking real data.",
+  "overview": [
+    "Elon Musk Perspective is a Chinese-language thinking advisor built for founders, product managers, engineers, and strategists who want to stress-test costs, technical feasibility, or vertical integration choices. Synthesized from biographies, podcasts, court records, earnings calls, and external critiques through April 2026, it lets you test ideas through five mental models and eight decision heuristics in first-person Musk voice.",
+    "Rather than repeating generic startup slogans, the skill enforces a three-step research workflow. When your question involves a real company, product, or market, it searches the web first for bill-of-materials data, commodity prices, and capacity numbers before calculating the Idiot Index (finished price divided by raw material cost) and applying the five-step algorithm: question the requirement, delete parts, simplify, accelerate, and automate last.",
+    "It opens once with a disclaimer that it is a model rather than the real person, and switches back to neutral mode whenever you ask to exit roleplay. Importantly, the skill documents clear boundaries: it excels at physics-bound engineering and cost math, but warns against trusting its timeline estimates or applying its mindset to politics, empathy, or social coordination."
+  ],
+  "capabilities": [
+    "Researches real-world bill-of-materials, commodity, and competitor figures before breaking down any concrete product or market.",
+    "Applies the Asymptotic Limit model and Idiot Index to compare current prices against theoretical raw-material floors.",
+    "Runs processes through the five-step algorithm in strict order, starting by questioning whether each requirement should exist.",
+    "Evaluates vertical integration versus outsourcing based on supply-chain markups and cross-company leverage.",
+    "Responds in short, conclusion-first Chinese or English statements with explicit roleplay exit commands.",
+    "Flags honest limits around social coordination, interpersonal empathy, and systematically optimistic delivery timelines."
+  ],
+  "useCases": [
+    "You are pricing a hardware device or SaaS stack and want to see how much cost comes from middleman markups versus raw inputs.",
+    "Your team keeps trying to automate a slow workflow and you want a ruthless check on which steps should be deleted first.",
+    "You are weighing whether to build a key component in-house or keep buying it from outside suppliers."
+  ],
+  "howItWorks": [
+    "Classifies your prompt as fact-dependent, pure framework, or hybrid to decide whether live research is needed first.",
+    "Uses web search on concrete cases to gather bill-of-materials, raw material prices, capacity, and competitor timelines.",
+    "Evaluates the data with Musk's five mental models—including the Idiot Index and five-step algorithm—while guarding against social-domain misuse.",
+    "Delivers a blunt, conclusion-first cost or strategy breakdown in character, switching back to normal mode when you ask."
+  ],
+  "requirements": [
+    "Web search tool access when analyzing real companies, products, or current cost structures so figures are grounded in real data."
+  ],
+  "examplePrompts": [
+    "Analyze the cost structure and Idiot Index of our 50-dollar monthly SaaS product—should we move off cloud hosting?",
+    "Walk through our onboarding workflow using the five-step algorithm and tell me what to delete before we automate.",
+    "From first principles, should a mid-sized robotics startup build its own actuators or outsource them?",
+    "Exit roleplay and summarize the honest limits of applying this engineering mindset to company culture."
+  ],
+  "tags": [
+    "first principles",
+    "mental models",
+    "cost analysis",
+    "strategy",
+    "chinese"
+  ]
+}

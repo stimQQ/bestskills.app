@@ -1,0 +1,46 @@
+{
+  "tagline": "Downloads academic paper PDFs automatically by routing DOIs, arXiv IDs, and Chinese queries across eight repositories.",
+  "overview": [
+    "Created for researchers, students, and lab teams, this tool downloads full-text academic PDFs from eight sources: Elsevier/ScienceDirect, Springer Nature, IEEE Xplore, arXiv, Unpaywall, Semantic Scholar, PubMed Central, and CNKI (China National Knowledge Infrastructure). It handles both English and Chinese paper requests so you do not have to hunt through publisher links manually.",
+    "A bundled Python script inspects the identifier you give it and routes the request automatically. DOI prefixes route straight to Elsevier, Springer Nature, or IEEE Xplore, preprint numbers go to arXiv, PMC and PubMed IDs pull biomedical papers, Chinese keywords query CNKI, and unfamiliar DOIs cascade through Unpaywall and Semantic Scholar to locate open-access copies.",
+    "You end up with PDF files saved neatly to your chosen folder, though access still respects publisher rules: arXiv, Semantic Scholar, and PubMed Central work without keys, Unpaywall needs only an email, Elsevier/Springer/IEEE require API keys, and CNKI downloads require a Chinese university FSSO or WebVPN login with exported cookies."
+  ],
+  "capabilities": [
+    "Auto-routes downloads by DOI prefix, arXiv ID, PubMed ID, PMC ID, or Chinese keywords.",
+    "Falls back across Unpaywall and Semantic Scholar to locate open-access PDFs for unknown DOIs.",
+    "Supports direct keyword search and download from arXiv and Semantic Scholar.",
+    "Downloads Chinese academic journals and theses from CNKI via university FSSO or WebVPN.",
+    "Saves downloaded PDFs into custom output directories and reports configured API key status."
+  ],
+  "useCases": [
+    "You have a list of DOIs from a bibliography and want to pull every available PDF into a local papers folder.",
+    "You want to grab a new arXiv preprint by ID without opening a browser tab.",
+    "You are looking up Chinese journal papers or theses on CNKI using your university WebVPN access.",
+    "You want to check whether an older paywalled DOI has a legal open-access copy via Unpaywall or Semantic Scholar."
+  ],
+  "howItWorks": [
+    "You supply a DOI, arXiv ID, PubMed/PMC ID, or search keywords in English or Chinese.",
+    "The Python script (sci_download.py) detects the identifier pattern and selects the matching publisher API or CNKI downloader (cnki_download.py).",
+    "It loads credentials from ~/.aut_sci_write/.env and downloads the PDF, falling back to Unpaywall and Semantic Scholar for generic DOIs.",
+    "The script saves the PDF to your target directory and reports whether the download succeeded or needs an API key."
+  ],
+  "requirements": [
+    "Python 3 with the requests, pycryptodome, and beautifulsoup4 packages installed",
+    "An email address configured for Unpaywall open-access lookups",
+    "Optional API keys in ~/.aut_sci_write/.env for Elsevier, Springer Nature (open access), and IEEE Xplore",
+    "A university FSSO or WebVPN account with exported browser cookies (~/.aut_sci_write/webvpn_cookies.json) for CNKI downloads"
+  ],
+  "examplePrompts": [
+    "Download the PDF for DOI 10.1038/s41586-023-06600-9 into my papers folder.",
+    "Fetch arXiv paper 2301.07041 as a PDF.",
+    "Search Semantic Scholar for perovskite solar cells and download the top 5 open-access papers.",
+    "Check my configured download sources and API key status."
+  ],
+  "tags": [
+    "papers",
+    "pdf",
+    "doi",
+    "arxiv",
+    "cnki"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "tagline": "Turn an image or mood description into complete Suno-ready style tags, structured lyrics, and concept albums.",
+  "overview": [
+    "Song Creation helps musicians, storytellers, and Suno AI creators transform visual artwork or short text ideas into complete songs and multi-track concept albums. It works in two modes: Album Mode builds a connected multi-song story directly from an image you share, while Single Song Mode writes a standalone track from any mood or topic.",
+    "For albums, the agent reads the mood, palette, characters, and atmosphere of your image to pitch a story world, protagonist, and conflict for your approval before writing a note. It then maps your chosen track count—such as 3, 5, 7, or 10 songs—onto a narrative arc, pairs every song with specific Suno style tags covering genre, instruments, vocals, atmosphere, and tempo, and writes full section-by-section lyrics in English, Japanese (with kanji and romaji), or bilingual formats.",
+    "Once you review and approve the album, the skill saves organized story and lyrics files inside a local music folder with an audio subfolder ready for your exported MP3 tracks. It generates text concepts, style prompts, and lyrics rather than synthesizing audio files directly, so you still run the prompts in Suno to produce sound."
+  ],
+  "capabilities": [
+    "Analyzes an uploaded image's colors, characters, and mood to propose a connected album story concept.",
+    "Maps 3-track to 10-track albums onto clear narrative arcs where every song advances the story.",
+    "Generates detailed Suno-ready style prompts covering genre, subgenre, mood, instruments, vocal delivery, atmosphere, and tempo.",
+    "Writes complete, structured lyrics with verse, pre-chorus, chorus, bridge, and outro sections in English or Japanese.",
+    "Saves approved albums into organized story and song Markdown files alongside a dedicated audio folder."
+  ],
+  "useCases": [
+    "You painted or found an atmospheric illustration and want a seven-track concept album inspired by its world.",
+    "You want complete lyrics and tailored Suno style tags for a single melancholic city pop or orchestral track.",
+    "You are creating a bilingual English-and-Japanese concept album and want every song's lyrics stored cleanly in one file."
+  ],
+  "howItWorks": [
+    "You either share an image to spark a concept album or describe a mood and genre for a single song.",
+    "In Album Mode, the agent analyzes the image, proposes a story synopsis, and waits for your approval and track count.",
+    "It creates an album title and maps each track's role across the story arc in your preferred language.",
+    "It writes full lyrics and detailed Suno style tags for every track and presents the complete set for review.",
+    "Once approved, it saves the story overview, all track lyrics, and an empty audio folder to a local music directory."
+  ],
+  "requirements": [
+    "A Suno AI account (or similar AI music generator) if you want to turn the generated style tags and lyrics into audio",
+    "An AI agent capable of reading images if using Album Mode"
+  ],
+  "examplePrompts": [
+    "Turn this cyberpunk cityscape image into a seven-song concept album with Suno style tags and full lyrics.",
+    "Write a single dreamy lo-fi hip hop song about late-night rain with complete lyrics and Suno tags.",
+    "Create a five-track Japanese and English bilingual album based on this illustration of an abandoned train station."
+  ],
+  "tags": [
+    "music",
+    "lyrics",
+    "suno",
+    "storytelling",
+    "album"
+  ]
+}

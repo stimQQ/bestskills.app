@@ -1,0 +1,46 @@
+{
+  "tagline": "Splits manuscripts into citable claims, searches Nature, Science, and Cell family journals, and exports EndNote, RIS, or Zotero citation files.",
+  "overview": [
+    "Nature Citation helps biomedical and scientific authors find defensible references from Nature Portfolio, the AAAS Science family, and Cell Press for specific claims in a manuscript. Designed for both English and Chinese writers, it accepts Chinese or English passages, translates claims into English search queries, and returns Chinese evidence notes by default when prompted in Chinese.",
+    "Instead of recommending any loosely related title, its workflow splits long text into numbered segments, queries structured bibliographic APIs such as Crossref and PubMed E-utilities against strict journal whitelists, and grades each paper conservatively as strong, partial, background, limiting, or metadata-only support. For manuscripts exceeding ten segments, it switches automatically to section-by-section batch processing to prevent timeouts.",
+    "By default it produces a single reference-manager import file in EndNote (.enw), RIS, or Zotero RDF format without fabricating missing bibliographic fields such as DOIs, volume numbers, or pages. When reviewing longer manuscripts or broader queries, you can enable an interactive HTML citation browser alongside TSV and JSON summary reports to inspect candidates before exporting."
+  ],
+  "capabilities": [
+    "Segments manuscripts into stable numbered claims and translates Chinese claims into multi-angle English search queries.",
+    "Filters strictly to official Nature Portfolio, AAAS Science family, and Cell Press flagship or sister journals.",
+    "Queries Crossref and PubMed metadata with optional publication-year ranges and polite-pool rate-limit controls.",
+    "Grades candidate papers conservatively as strong, partial, background, contradictory, or unverified metadata-only matches.",
+    "Switches automatically to batched section processing for long texts exceeding roughly 3,000 characters or ten segments.",
+    "Exports EndNote (.enw), RIS, or Zotero RDF files plus an optional interactive HTML citation review page."
+  ],
+  "useCases": [
+    "You wrote a Chinese or English introduction draft and need verified Nature, Science, or Cell family citations mapped to each claim.",
+    "You are preparing a manuscript revision and want to check whether cited papers truly provide strong or only background support.",
+    "You have a long 30-paragraph paper and want an interactive HTML table to screen candidate DOIs and export one EndNote file.",
+    "You already collected a list of DOIs and want to filter them to flagship CNS journals and export a clean Zotero RDF import."
+  ],
+  "howItWorks": [
+    "Splits your manuscript into citable segments, extracts the core claim and entity directionality for each, and translates Chinese claims to English queries.",
+    "Runs the Python nature_citation.py script in single or batched mode to query Crossref and PubMed within your chosen journal scope and date range.",
+    "Checks abstracts and publisher pages to assign conservative support grades and flag review articles or contradictory findings.",
+    "Writes one EndNote (.enw), RIS, or Zotero RDF file—and generates an optional HTML browser for multi-segment curation."
+  ],
+  "requirements": [
+    "Python 3 to run the bundled search and export script (nature_citation.py), using only standard library modules.",
+    "Internet access to query Crossref REST API, NCBI PubMed E-utilities, and publisher pages (nature.com, science.org, cell.com).",
+    "Optional: EndNote, Zotero, or another reference manager to import the exported .enw, .ris, or .rdf file."
+  ],
+  "examplePrompts": [
+    "Segment this introduction paragraph, search Nature Portfolio journals published since 2020 for supporting papers, and export an EndNote .enw file.",
+    "Check these Chinese manuscript claims against CNS and sister journals and return conservative support grades in Chinese.",
+    "Run batch citation matching across this 25-segment draft and generate the interactive HTML browser alongside a Zotero RDF export.",
+    "Restrict the search strictly to Nature, Science, and Cell flagship journals from 2018 to 2026 and export results as RIS."
+  ],
+  "tags": [
+    "citations",
+    "nature",
+    "academic writing",
+    "endnote",
+    "zotero"
+  ]
+}

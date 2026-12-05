@@ -1,0 +1,43 @@
+{
+  "tagline": "Delivers grounded Chinese tarot readings using true-random Python card draws, six spreads, card relationships, and practical next steps.",
+  "overview": [
+    "Tarot Skill is a Chinese-language tarot reading companion built for reflective self-inquiry around daily check-ins, relationships, career questions, and stuck decisions. Instead of treating tarot as fixed fortune-telling, it frames each reading as a mirror for self-observation and actionable choice, reminding you that the cards reflect current energy rather than a sealed fate.",
+    "Unlike asking an AI to make up cards on the spot, the agent must run a bundled Python drawing script that uses cryptographic randomness, time-of-day weighting, and a reproducible seed across 78 upright and reversed Rider-Waite cards. It supports six spreads ranging from a single daily card to a ten-card Celtic Cross, analyzes suit dominance, Major Arcana ratios, and card-to-card transitions, and avoids vague Barnum-style platitudes.",
+    "Every reading is delivered in warm, clear Chinese with specific, time-bound actions you can take this week, an energy summary phrase, and an open reflection question. It also enforces strict safety boundaries: it declines medical, legal, and investment advice, and pauses to share crisis support resources if self-harm is expressed."
+  ],
+  "capabilities": [
+    "Draws upright and reversed cards randomly using a reproducible Python script with seed and time-factor tracking.",
+    "Supports six spread layouts: single card, three-card, diamond, moon cycle, horseshoe, and Celtic Cross.",
+    "Interprets each card through four lenses: mirror, window, door, and anchor.",
+    "Analyzes multi-card relationships, elemental suit balance, Major Arcana ratios, and classic card combinations.",
+    "Produces concrete, time-specific weekly action steps instead of generic horoscopes.",
+    "Enforces safety boundaries for medical, legal, financial, and mental health topics."
+  ],
+  "useCases": [
+    "You feel stuck between two job offers and want a structured Chinese diamond spread to clarify your blind spots and next move.",
+    "You want a quick daily one-card check-in with a specific action to focus on before the end of the day.",
+    "You drew a complex multi-card spread earlier and want to reproduce the exact draw using its seed and time factor for deeper review."
+  ],
+  "howItWorks": [
+    "The agent clarifies vague questions by asking about your topic and a concrete recent action or avoidance anchor.",
+    "It selects an appropriate spread and runs the Python draw script to generate non-repeating upright or reversed cards along with a seed and time factor.",
+    "It reads each card through targeted interpretive lenses, checks suit balance, Major Arcana share, and pairwise card relationships, and builds a five-part synthesis.",
+    "It presents the full reading in Chinese, ending with a concrete action for this week, a short energy summary, and an open question that leaves the final choice to you."
+  ],
+  "requirements": [
+    "Python 3 to run the bundled card-drawing script"
+  ],
+  "examplePrompts": [
+    "Draw a three-card Chinese tarot spread for a career decision I am hesitating on this week.",
+    "Pull a daily single tarot card for me in Chinese and give me one concrete step for today.",
+    "Run a five-card diamond spread about why I keep putting off my project launch.",
+    "Reproduce my earlier three-card reading using seed 123 and time factor night."
+  ],
+  "tags": [
+    "tarot",
+    "chinese",
+    "reflection",
+    "decision making",
+    "wellbeing"
+  ]
+}

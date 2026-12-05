@@ -1,0 +1,38 @@
+{
+  "tagline": "Writes and rewrites manuals, procedures, and warnings in ASD-STE100 Simplified Technical English for clear documentation.",
+  "overview": [
+    "A controlled-language writing and editing tool for technical writers, engineers, and support teams who create manuals, maintenance procedures, safety warnings, error messages, and technical reports. Based on ASD-STE100 Issue 7, a plain-English standard created for the aerospace and defense industries, it keeps technical documents short, unambiguous, and easy to understand for readers whose first language is not English.",
+    "Rather than just asking the AI to write clearly, this skill enforces 53 grammar and structure rules alongside an 869-word approved dictionary and substitution list. It separates procedural steps from descriptive explanations, caps sentences at 20 or 25 words, bans passive voice, contractions, semicolons, and most '-ing' verb forms, and formats safety notices with strict 'WARNING' and 'CAUTION' conventions. It deliberately leaves marketing copy, stories, and code blocks untouched.",
+    "You receive technical text rewritten to strict vocabulary and sentence limits, plus a check against common rule breaks. If your environment can run scripts, an included Python checker scans drafts automatically for unapproved words, passive constructions, and long sentences; the author notes that automated checks cannot judge word meaning on their own and that the skill is not an official ASD certification."
+  ],
+  "capabilities": [
+    "Separates procedural instructions from descriptive explanations so the two styles never mix in one paragraph.",
+    "Enforces ASD-STE100 grammar limits, including active voice, simple tenses, and short noun clusters.",
+    "Caps procedural sentences at 20 words, descriptive sentences at 25 words, and paragraphs at six sentences.",
+    "Replaces vague phrases, phrasal verbs, and banned helping verbs using an 869-word approved dictionary.",
+    "Formats safety notices into clear 'WARNING' and 'CAUTION' blocks with direct risk explanations.",
+    "Checks finished drafts with a manual checklist or an included Python rule-scanning script."
+  ],
+  "useCases": [
+    "You have dense hardware installation steps that international technicians keep misreading.",
+    "You need to rewrite user-manual safety warnings so every hazard and required action is unmistakable.",
+    "You want to standardize API error messages and troubleshooting guides across a large engineering team.",
+    "You drafted a maintenance report and want to audit it for passive voice, long sentences, and unapproved jargon."
+  ],
+  "howItWorks": [
+    "Classifies each section of your document as procedural instructions or descriptive information.",
+    "Rewrites sentences to obey verb, length, active-voice, and American-spelling rules using approved words and official part names.",
+    "Applies standard 'WARNING' or 'CAUTION' formatting to any safety-critical steps.",
+    "Runs the included Python checker (if available) or a manual rule scan, fixing violations until the draft is clean."
+  ],
+  "requirements": [
+    "Optional: Python 3 to run the included ste_check.py validation script on finished drafts"
+  ],
+  "examplePrompts": [
+    "Rewrite this server-rack installation procedure in Simplified Technical English.",
+    "Check our battery replacement manual for ASD-STE100 rule violations and simplify any long or passive sentences.",
+    "Turn these engineering notes into clear WARNING and CAUTION notices for field technicians.",
+    "Edit this troubleshooting report so non-native English readers can follow every step without ambiguity."
+  ],
+  "tags": ["technical writing", "documentation", "ste", "editing", "manuals"]
+}

@@ -1,0 +1,45 @@
+{
+  "tagline": "Turn rough ideas, web clippings, or research notes into opinionated long-form Chinese articles and authorized translations.",
+  "overview": [
+    "Ray Writer helps solo creators, newsletter authors, and bilingual writers turn scattered ideas, research notes, or existing drafts into publication-ready long-form articles in Chinese. It is built for writers publishing to platforms like WeChat Official Accounts or X (formerly Twitter), as well as creators producing authorized translations with clear attribution.",
+    "Rather than generating generic summaries, the skill reads a personal author profile and real writing samples first so it matches your stance, voice, and boundaries on what details may be supplemented. It requires a clear target reader, takeaway, and one-sentence thesis before drafting, avoids hedging phrases, writes the full piece in one continuous flow for mobile readability, and checks formatting and length with a Python script.",
+    "You end up with a complete local Markdown draft ready for final human review, alongside tracked source notes kept separate from the body text. When working inside a compatible Obsidian knowledge base, it also connects drafts with pre-writing briefs and hands off finished pieces for cover creation, platform formatting, or spoken-script adaptation."
+  ],
+  "capabilities": [
+    "Studies your author profile and past articles to match your authentic voice, opinions, and storytelling boundaries.",
+    "Transforms rough inspirations, web clippings, or AI outlines into cohesive, first-person Chinese long-form drafts.",
+    "Handles authorized article translations with separate permission checks, proper attribution, and translator introductions.",
+    "Formats articles for mobile reading with clear subheadings, bolded key takeaways, and single-line paragraph spacing.",
+    "Runs a local Python script to verify article length, structure, and formatting before delivery."
+  ],
+  "useCases": [
+    "You have a folder of saved bookmarks and rough notes and want to turn them into a strong, personal WeChat article.",
+    "You wrote a rough AI-assisted outline and want it rewritten in your real voice with weak hedging removed.",
+    "You want to translate an English essay into Chinese with verified source permissions and a thoughtful opening note.",
+    "You already have a clear thesis and research pack and need a single cohesive draft ready for final edits."
+  ],
+  "howItWorks": [
+    "The agent reads your author profile and past writing samples to learn your tone and factual boundaries.",
+    "It locates your local Obsidian knowledge base if available, or prepares to deliver a standalone draft in your workspace.",
+    "Before writing, it clarifies the target audience, platform, reader takeaway, and one-sentence core judgment.",
+    "It writes the entire article from start to finish in one voice, avoiding hedging language and appended reference lists.",
+    "After a reader-perspective quality pass, it runs a Python check script on the saved file and reports the result."
+  ],
+  "requirements": [
+    "Python 3 to run the included article format and length check script",
+    "An author profile and writing samples for personalized voice matching (optional; uses a template otherwise)"
+  ],
+  "examplePrompts": [
+    "Turn these saved research notes into a long-form WeChat article with a clear personal stance.",
+    "Rewrite this rough draft so it sounds like my earlier articles and removes cautious hedging.",
+    "Translate this English blog post into Chinese with proper author attribution and a short intro note.",
+    "Check my finished draft file for mobile formatting and length issues before I publish."
+  ],
+  "tags": [
+    "writing",
+    "chinese",
+    "wechat",
+    "translation",
+    "longform"
+  ]
+}

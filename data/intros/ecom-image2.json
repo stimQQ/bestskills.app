@@ -1,0 +1,40 @@
+{
+  "tagline": "Generates compliant e-commerce product photos, multi-image listing sets, and motion GIFs from 39 templates.",
+  "overview": [
+    "Ecom Image2 is an open-source visual production toolkit for cross-border e-commerce sellers on Amazon, TikTok Shop, Shopify, AliExpress, and Temu. Written mainly in Chinese with bilingual English-and-Chinese scenario triggers, it covers white-background main images, lifestyle scenes, macro details, A+ modules, size charts, packaging, UGC shots, motion GIFs, bulk product swaps, bulk image translation, and transparent cutouts.",
+    "Rather than sending a vague prompt to an image generator, the skill matches your request to 39 structured templates, creates a 10-field style lock so multi-image listing sets stay visually consistent, and injects category-specific style blacklists and anti-AI-slop rules. It also routes between fast draft and detail-preserving GPT-Image-2.5 models and enforces strict boundaries against faking real people or stripping provenance tags.",
+    "You receive generated image files—or a ready-to-paste prompt pack in manual mode when no API is configured—alongside an automated technical check for Amazon or TikTok background and framing rules. Pixel-perfect preservation of tiny text labels during edits is not guaranteed, and realistic AI human images still require platform AI disclosure."
+  ],
+  "capabilities": [
+    "Routes requests to 39 e-commerce templates including hero packshots, A+ modules, comparison charts, exploded views, and ghost mannequins.",
+    "Locks palette, lighting, typography, and layout across multi-image product listing sets so every slide matches.",
+    "Supports reference-image editing for color variants, background swaps, seasonal editions, bulk product swaps, and multi-language text translation.",
+    "Produces 16-frame product motion GIFs or WebPs and transparent background cutouts.",
+    "Works with any OpenAI-compatible image endpoint or exports standalone prompt packs when no API key is configured.",
+    "Runs pre-submission checks for white backgrounds, foreground fill ratios (85%+ for Amazon, 70%+ for TikTok), and stray OCR text."
+  ],
+  "useCases": [
+    "You are launching a new product on Amazon and need a cohesive 5-image listing set with consistent colors and fonts.",
+    "You have a winning ad template and want to swap in a different SKU or translate on-image callouts for European markets.",
+    "You need an Amazon-compliant white-background main image and want an automated check before uploading to Seller Central.",
+    "You want to turn a product photo into a spinning showcase GIF or lifestyle social post without hiring a studio."
+  ],
+  "howItWorks": [
+    "Extracts your product category, target marketplace, region, and reference image paths, then loads the single matching template from 39 scenarios.",
+    "Applies a 10-field Campaign Style Lock for multi-image sets and builds a structured five-part prompt with category rules and text-spelling guards.",
+    "Recommends either a fast exploration model or a detail-preserving final model, then calls your configured image API or exports a manual prompt pack.",
+    "Runs a local Python check script for background whiteness, subject size, and text legibility, then inspects the result visually and reminds you of platform AI disclosure rules."
+  ],
+  "requirements": [
+    "bash (3.2 or newer), jq, and curl on macOS or Linux",
+    "An OpenAI-compatible image API endpoint and API key (IMAGE_API_BASE and IMAGE_API_KEY or OPENAI_API_KEY), unless using manual mode to export prompt packs",
+    "Optional: Python 3.9 or newer with Pillow (and tesseract plus pytesseract for OCR) to run the automated platform compliance pre-check"
+  ],
+  "examplePrompts": [
+    "Create a 5-image Amazon listing set for this stainless steel travel mug with consistent studio lighting.",
+    "Generate a white-background main product photo from this reference image and run the Amazon compliance check.",
+    "Translate the English callouts on these three Shopify infographic images into German.",
+    "Export a manual prompt pack for an iPhone-style UGC social media shot of our skincare serum."
+  ],
+  "tags": ["ecommerce", "product photography", "amazon", "image generation", "shopify"]
+}

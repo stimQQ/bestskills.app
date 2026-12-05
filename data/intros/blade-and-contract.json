@@ -1,0 +1,42 @@
+{
+  "tagline": "Sharpens launches, proposals, essays, titles, and technical claims so they read boldly while keeping every claim strictly backed by evidence.",
+  "overview": [
+    "Blade and Contract helps founders, engineers, researchers, and writers craft sharp public copy—product launches, headlines, technical essays, proposals, and research claims—without slipping into empty exaggeration. It pairs two ideas: the blade is a clear, memorable statement of consequence, and the contract is the evidence, scope, baseline, or test that makes the statement defensible. It stays out of the way for neutral reports, routine emails, or minor copy edits.",
+    "Instead of inflating adjectives or inventing fake rivals, the agent works through a disciplined editorial loop. It identifies the concrete consequence readers care about, anchors the claim with its real denominator, baseline, and conditions right next to the headline, stress-tests the strongest reasonable objection, and trims vague grandiosity or unnecessary combativeness.",
+    "The result is direct, punchy writing that still respects uncertainty—keeping qualifiers like preliminary or benchmark scope where evidence requires them, and refusing to hide caveats in fine print at the bottom. If a single title needs sharpening, it returns a direct edit rather than dragging you through a long workshop."
+  ],
+  "capabilities": [
+    "Rewrites product launches, titles, essays, and technical claims for higher impact without losing factual precision.",
+    "Pairs bold headline claims directly with their baselines, sample sizes, conditions, and denominators.",
+    "Stress-tests drafts against the strongest reasonable counterargument and narrows claims where evidence falls short.",
+    "Strips vague adjectives, invented novelty, and forced either-or framing in favor of direct positive statements.",
+    "Preserves uncertainty qualifiers like may or preliminary whenever removing them would overstate the data.",
+    "Adapts effort to the task, giving a fast direct edit for a single title or a deeper review for major launches."
+  ],
+  "useCases": [
+    "You have a dry benchmark result—such as cutting runtime on 20 tasks—and want a punchy launch headline that stays honest about scope.",
+    "Your product announcement sounds overly hyped or vague, and you want crisp copy grounded in measurable capabilities.",
+    "You are writing a technical essay or grant proposal and want to test your core argument against likely reader objections.",
+    "You need five sharper titles for a research blog post without making claims your data cannot support."
+  ],
+  "howItWorks": [
+    "The agent matches your requested audience, medium, tone, and length without forcing an unnecessary questionnaire.",
+    "It isolates the concrete consequence—such as a measurable cost, changed capability, or broken assumption—for the main claim.",
+    "It attaches the supporting baseline, denominator, and boundary conditions close to the claim so headlines do not mislead.",
+    "It tests the strongest objection, cuts unsupported hype, and delivers the polished draft with an evidence note only when helpful."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Sharpen this product launch post so it sounds bold and clear, but keep every claim strictly tied to our benchmark numbers.",
+    "Turn this dry sentence about cutting runtime from 12 to 8 minutes across 20 tasks into a punchy opening without overclaiming.",
+    "Review my technical essay's main argument for unsupported claims, vague adjectives, and likely reader objections.",
+    "Give me three stronger, defensible titles for this engineering proposal."
+  ],
+  "tags": [
+    "copywriting",
+    "technical writing",
+    "editing",
+    "positioning",
+    "launches"
+  ]
+}

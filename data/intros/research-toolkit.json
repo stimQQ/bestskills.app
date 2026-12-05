@@ -1,0 +1,45 @@
+{
+  "tagline": "Orchestrates multi-agent research, independent peer review, and evidence audits to deliver source-backed reports.",
+  "overview": [
+    "Research Toolkit is a structured long-form research and writing system for analysts, consultants, academics, and policy writers working in English or Chinese. It guides an AI agent through investigating complex topics across industry, companies, products, technology, policy, or science, as well as revising, auditing, or continuing existing long-form research reports.",
+    "Rather than letting one model draft an unverified essay in a single pass, it breaks work into bounded analytical units, tracks requirements in a living outline, and separates facts, source claims, interpretations, and hypotheses. Once a designated writer assembles the full draft from complete source notes, multiple independent non-author review agents inspect the report from seven perspectives, an auditor adjudicates disputes against original sources, and a final verifier checks the revised text.",
+    "The output is a reader-ready report with traceable citations, explicit uncertainty limits, and brief change notes for revisions. The core methodology runs purely through your agent's native subagent tools with no extra software required, though teams wanting persistent task ledgers or local record storage can optionally enable its companion CLI and MCP tools."
+  ],
+  "capabilities": [
+    "Plans bounded research units and tracks requirements across multi-step long-form investigations.",
+    "Separates verified facts, source claims, interpretations, and hypotheses with traceable citations.",
+    "Delegates investigation and drafting to worker agents while one writer assembles the full report.",
+    "Runs three independent non-author review groups across seven analytical and writing perspectives.",
+    "Adjudicates reviewer findings against original evidence before final independent acceptance.",
+    "Supports full report revisions and continuations with targeted change notes in English or Chinese."
+  ],
+  "useCases": [
+    "You need an in-depth competitive analysis of several technology companies with every number and claim traced back to primary sources.",
+    "You already have a 30-page research draft and want an independent review pass to catch unsupported leaps, missing counterevidence, or structural gaps.",
+    "New policy or market data just came out and you need to update an older study while preserving its historical records and logging what changed."
+  ],
+  "howItWorks": [
+    "Extracts your research question, target audience, scope, and exclusions into a working outline and research brief.",
+    "Dispatches bounded research assignments to subagents and verifies key premises before dependent sections rely on them.",
+    "Assembles the complete report through a single writer who reads full contributions and original sources rather than short summaries.",
+    "Sends the finished draft to independent review agents and an evidence auditor, then repairs confirmed issues directly in the report.",
+    "Completes a final independent acceptance check and delivers the report with citations and stated material limitations."
+  ],
+  "requirements": [
+    "An AI agent platform that supports launching subagents for independent research and review",
+    "Optional Python and local MCP setup if you want persistent task ledgers and record storage"
+  ],
+  "examplePrompts": [
+    "Research how enterprise buyers evaluate open-source vector databases and deliver a cited report for technical founders.",
+    "Review this attached policy report draft in a fresh context against its original sources and list every unsupported claim.",
+    "Update our earlier 2025 semiconductor supply chain report with new export figures and include a concise change note.",
+    "Compare three cloud observability platforms for a mid-size engineering team, separating verified benchmarks from vendor claims."
+  ],
+  "tags": [
+    "research",
+    "report-writing",
+    "fact-checking",
+    "peer-review",
+    "bilingual"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "tagline": "Turns stories, myths, and novels into classic Shanghai Animation Film Studio style short-drama scripts, asset prompts, and Seedance 2.0 storyboards.",
+  "overview": [
+    "Smy Seedance Storyboard is a Chinese-language AI short-drama production system designed for creators making retro Chinese hand-drawn animations on the Seedance 2.0 video platform. Inspired by the classic Shanghai Animation Film Studio aesthetic, it locks every script, visual asset, and video prompt to pure 2D hand-inked lines, flat mineral-pigment colors, and vintage film grain.",
+    "The system follows a four-stage pipeline covering scriptwriting, visual asset creation, video generation prompts, and shot-level image fixes. It turns full novels, classical myths, historical tales, or brief outlines into 15-second-per-episode scripts complete with camera movements, dialogue tags, storyteller narration, and a shared production color palette declaration to prevent style drift.",
+    "For visual production, it outputs structured Chinese and English image prompts for characters, four-view turnarounds, mythological beasts, three-angle scenes, and props compatible with Midjourney, GPT-Image-2, Seedream, and Nano Banana Pro. It also generates timeline-based Seedance 2.0 video prompts with end-frame continuity descriptions and includes a complete five-episode comedy sample project."
+  ],
+  "capabilities": [
+    "Adapts novels, folklore, myths, or story outlines into multi-episode 15-second short-drama scripts.",
+    "Declares a locked bilingual production color palette using traditional mineral pigments like celadon green and cinnabar red.",
+    "Supports classic hand-inked gouache by default, plus ink-wash, paper-cut, and Dunhuang heavy-color sub-styles.",
+    "Generates numbered prompts for characters, four-view turnarounds, beasts, three-angle scenes, and props with strict flat-2D rules.",
+    "Outputs timeline-formatted Seedance 2.0 video prompts with sound-effect cues, reference locks, and ending-frame continuity notes.",
+    "Builds a shot-by-shot storyboard table with image prompts to fix weak video clips."
+  ],
+  "useCases": [
+    "You want to adapt a chapter from Classic of Mountains and Seas or Water Margin into a five-episode vertical animated series.",
+    "You are producing a Seedance 2.0 short drama and need consistent character sheets and scene angles before generating video clips.",
+    "A video shot came out distorted and you need a matching retro 2D image prompt to redraw a frame and re-animate it."
+  ],
+  "howItWorks": [
+    "You provide a story, myth, novel excerpt, or short concept, and the agent identifies the characters, genre, and narrative arc.",
+    "It asks you to confirm the sub-style, episode count and length, aspect ratio, mood, and core hook, then locks a bilingual color palette.",
+    "It writes the full episode scripts using triangle shot markers, slow animation pacing, camera terms, and storyteller voiceover.",
+    "It generates numbered asset prompts for characters, beasts, scenes, and props so you can render consistent reference images first.",
+    "Finally, it builds timeline Seedance 2.0 prompts, ending-frame descriptions for episode handoffs, and a shot-level repair prompt table."
+  ],
+  "requirements": [
+    "Access to Seedance 2.0 if you intend to render the final video prompts",
+    "Access to an AI image generator such as Seedream, Nano Banana Pro, GPT-Image-2, or Midjourney to render the character and scene assets"
+  ],
+  "examplePrompts": [
+    "Adapt the story of Kuafu Chasing the Sun into a 5-episode 9:16 short drama in classic Shanghai Animation Film Studio style with Seedance 2.0 prompts.",
+    "Create character turnaround, beast, and three-angle scene prompts in flat mineral-pigment 2D style for this Chinese folklore script.",
+    "Turn episode 2 of this script into a shot-by-shot storyboard table with image-fix prompts and Seedance timeline prompts."
+  ],
+  "tags": [
+    "storyboard",
+    "seedance",
+    "chinese-animation",
+    "short-drama",
+    "video-prompts"
+  ]
+}

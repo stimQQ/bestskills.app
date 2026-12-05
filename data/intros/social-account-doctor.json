@@ -1,0 +1,47 @@
+{
+  "tagline": "Benchmarks Chinese social accounts, dissects viral videos frame by frame, and turns raw materials into publishable scripts.",
+  "overview": [
+    "Social Account Doctor is built for creators, brand operators, and e-commerce sellers on Xiaohongshu, Douyin, Kuaishou, WeChat Channels, and Bilibili. Instead of generating generic post ideas, it runs a structured research and production loop that compares your account, draft posts, or raw source materials against verified peer benchmarks in the same niche.",
+    "Its workflow connects four stages: distilling your raw documents, images, or videos into core facts and exclusive angles; searching platforms with multi-dimensional keywords and filtering candidates by multimodal cover analysis and realistic follower-to-engagement ratios; dissecting viral hooks across visual, text, voiceover, and story dimensions; and producing ready-to-paste titles, cover headlines, openings, and calls to action.",
+    "It also supports an on-demand account diagnostic mode and a dedicated e-commerce workflow that builds verified product-fact cards and shooting scripts from product sheets, SKU tables, and qualification screenshots. All instructions and outputs target Chinese platforms, and platform data relies on your host browser, official Douyin CLI login, paid TikHub API access, or manually uploaded links and screenshots."
+  ],
+  "capabilities": [
+    "Turns local PDFs, images, videos, or web articles into structured content briefs with flagged missing details",
+    "Finds realistic peer benchmarks across Xiaohongshu, Douyin, Kuaishou, WeChat Channels, and Bilibili using visual similarity filtering",
+    "Breaks down viral posts across four hook dimensions—visual, text, voiceover, and story—with weighted driver scores",
+    "Produces three titles, three short cover headlines, an opening paragraph, and a call to action traced to your source materials",
+    "Diagnoses underperforming accounts and AI-generated videos with prioritized action plans and optional PDF reports",
+    "Builds verified product-fact cards, spoken scripts, and shot lists for e-commerce videos from SKU and product screenshots"
+  ],
+  "useCases": [
+    "You run a Xiaohongshu or Douyin account and want to find 5 to 10 peer creators in your exact style bracket to study what drives their top posts.",
+    "You found a viral competitor video and want a frame-by-frame breakdown of its opening hook plus three adapted titles and cover hooks for your own niche.",
+    "You have an internal product PDF or video clip and want to check if it can become a viral post without fabricating unsupported claims.",
+    "You sell products on Douyin or Xiaohongshu and want an evidence-backed shooting script and storyboard built from your SKU sheet and product screenshots."
+  ],
+  "howItWorks": [
+    "State whether you want to find benchmarks, dissect a viral post, adapt an idea from your raw materials, diagnose a struggling account, or prepare e-commerce content.",
+    "The assistant checks available data sources—host browser tools, official Douyin CLI, TikHub API, or files and links you provide—and states clearly if any data is missing.",
+    "It runs multimodal image, video, and document scripts to extract visual cover templates, scene hooks, danmaku or comment signals, and benchmark gaps.",
+    "After you select which benchmarks to model, it outputs copy-ready titles, cover text, opening copy, scripts, or a formatted Markdown report (and PDF if requested)."
+  ],
+  "requirements": [
+    "Host browser tool, opencli, official Douyin CLI (QR login for your own account), or a paid TikHub API key to fetch platform data, unless supplying local files and screenshots",
+    "Multimodal image and video analysis capability in your AI agent for cover and keyframe evaluation",
+    "Python 3 with Pillow and a PDF text library (pdfplumber, pypdf, PyMuPDF, or pdftotext) for local document and visual analysis",
+    "Source Han Sans SC font installed locally if you request formatted Chinese PDF report exports"
+  ],
+  "examplePrompts": [
+    "Scan my Xiaohongshu niche using this account link and find 5 to 10 realistic benchmark posts for me to choose from.",
+    "Break down the visual, text, voiceover, and story hooks in this viral Douyin video and adapt three titles for my account.",
+    "Turn this product PDF and three photos into a Xiaohongshu post plan grounded strictly in our real facts.",
+    "Diagnose why my e-commerce video is not converting using these product details, SKU sheet, and video file."
+  ],
+  "tags": [
+    "social-media",
+    "xiaohongshu",
+    "douyin",
+    "viral-analysis",
+    "chinese"
+  ]
+}

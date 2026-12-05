@@ -1,0 +1,44 @@
+{
+  "tagline": "Rewrites your Chinese resume against real Chinese job descriptions without inventing experience or inflating job titles.",
+  "overview": [
+    "Designed for job seekers in mainland China, this skill pairs your existing Chinese resume with one or more target job descriptions to build tailored, interview-ready job applications written in Chinese. It serves fresh graduates, experienced professionals, and career switchers across internet, AI, product, operations, sales, engineering, data, and design roles.",
+    "Instead of lightly polishing wording or stuffing keywords, it runs an eight-step diagnostic and rewriting workflow. Every job requirement is mapped to verified evidence in your background, gaps are probed with up to eight focused follow-up questions per round, and facts are labeled as confirmed, pending, or inferred so unverified claims never enter the final draft. It also refuses fabrication requests outright.",
+    "Depending on what materials you supply, it adapts its output—handling full optimization, multi-job versioning from one shared fact sheet, resume-only checks, or job-description breakdowns. Complete runs deliver a match score breakdown, a customized Chinese resume, a copy-ready ATS plain-text version, Boss Zhipin and headhunter outreach scripts, likely interview questions, and risk warnings."
+  ],
+  "capabilities": [
+    "Parse Chinese job descriptions to separate hard requirements, core skills, and hidden preferences",
+    "Map every job requirement to concrete project actions and measurable outcomes in your resume",
+    "Ask targeted follow-up questions to uncover missing facts while flagging unconfirmed claims",
+    "Generate customized Chinese resumes alongside clean, copy-ready ATS plain-text versions",
+    "Draft tailored Boss Zhipin opening messages and concise recruiter or headhunter introductions",
+    "Evaluate drafts from ATS, HR, and interviewer perspectives with evidence-backed scores",
+    "Create separate tailored versions for multiple jobs from one consistent master fact sheet"
+  ],
+  "useCases": [
+    "You are applying for a product or AI operations role in China and need to rewrite a generic Chinese resume to match a specific posting.",
+    "You are switching industries and want to highlight transferable skills while knowing which requirements are genuinely missing.",
+    "You are targeting three different openings at once and need separate resume versions without contradicting yourself across applications.",
+    "You want realistic Boss Zhipin greeting messages and practice follow-up questions before sending out your resume."
+  ],
+  "howItWorks": [
+    "Checks whether you provided a complete resume, a target job description, both, or multiple postings, and refuses any request to fabricate experience.",
+    "Breaks down the job description by weight and extracts your verified education, roles, projects, metrics, and contribution level.",
+    "Runs a gap analysis to classify each requirement as covered, weakly covered, missing, or not worth forcing, then asks up to eight focused questions for key gaps.",
+    "Rewrites the resume using only confirmed facts and clearly marked estimates, producing an ATS plain-text version, HR summary, and Boss Zhipin or headhunter pitches.",
+    "Audits the draft against ATS parsing, 10-second HR readability, and interviewer follow-up rubrics before delivering a final report with scores and next steps."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Optimize my Chinese resume for this AI product manager job description and write a Boss Zhipin opener.",
+    "Compare my current resume against these three target job postings and create separate tailored versions.",
+    "Analyze this Chinese job description, tell me the elimination risks, and list what experience details I should prepare.",
+    "Review my updated resume as an HR screener and interviewer, and flag any claims that might fail follow-up questioning."
+  ],
+  "tags": [
+    "resume",
+    "chinese",
+    "job-search",
+    "ats",
+    "interview-prep"
+  ]
+}

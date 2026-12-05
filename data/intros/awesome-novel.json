@@ -1,0 +1,44 @@
+{
+  "tagline": "Runs a multi-agent Chinese novel writing workflow from worldbuilding and outlines to anti-AI prose polishing and archiving.",
+  "overview": [
+    "A multi-agent Chinese fiction writing system built for authors drafting full-length serialized novels or standalone short stories (such as Zhihu Yanyan-style stories) with AI assistance. Written entirely in Chinese, it manages the lifecycle of a book project across structured folders for worldbuilding, characters, volume outlines, chapter plans, drafts, finished chapters, and long-term lore memory.",
+    "Instead of prompting one AI to improvise chapters from scratch, a Python setup script deploys nine specialized agents—including planners, a prompt crafter, a drafter, an anti-AI polisher, a critical reader, and a lore updater—plus an interactive story sandbox. The lead agent coordinates work through task-order files and enforces mandatory author sign-off gates after setup, volume outlines, and chapter outlines before any chapter text is drafted.",
+    "It also detects and migrates older project layouts automatically and installs native agent configurations for seven coding platforms: Claude Code, OpenCode, Reasonix, Codex, ZCode, DeepSeek Harness, and Grok Build. Because it runs as an orchestrated multi-agent pipeline with Python initialization scripts, it works best for Chinese fiction authors using one of those supported toolchains."
+  ],
+  "capabilities": [
+    "Scaffolds separate structured project workspaces for multi-volume serialized novels and standalone short stories.",
+    "Coordinates nine specialized agents for worldbuilding, volume planning, chapter outlining, drafting, reviewing, and archiving.",
+    "Enforces author approval checkpoints after setup, volume outlines, and chapter outlines before writing prose.",
+    "Runs an anti-AI polishing pass and genre style profiles to reduce repetitive machine phrasing.",
+    "Includes an interactive story-simulation sandbox and lore-tracking memory across chapters and volumes.",
+    "Automatically migrates legacy YAML-based novel projects and deploys configs across seven AI coding platforms."
+  ],
+  "useCases": [
+    "You want to start a long-form Chinese web novel from scratch and keep character bios, foreshadowing, and plot rules consistent across dozens of chapters.",
+    "You want to write a punchy short story or Yanyan-style narrative using a dedicated emotion-and-outline workflow separate from long-form books.",
+    "You have an existing novel workspace or style sample and want the agents to analyze its voice and continue drafting without drifting.",
+    "You previously used an older version of this novel workflow and need to migrate your YAML settings and archived chapters safely."
+  ],
+  "howItWorks": [
+    "When triggered in a project folder, the agent checks for existing story files to decide between starting fresh, resuming, migrating an older project, or branching into a short story.",
+    "After you confirm, it runs the bundled Python initialization script to create workspace folders, deploy platform-specific agent definitions, and load genre and anti-AI guides.",
+    "The lead orchestrator discusses worldbuilding, characters, and style with you, dispatches an updater agent to save settings, and waits for your approval.",
+    "Once approved, it assigns task-order files to volume and chapter planners, pausing again for your confirmation after each planning stage.",
+    "It passes approved chapter outlines through prompt crafting, drafting, anti-AI polishing, optional reader review, and lore archiving before advancing to the next chapter."
+  ],
+  "requirements": [
+    "Python 3 to run the project initialization (init.py) and synchronization (sync-project.py) scripts",
+    "A supported multi-agent host environment: Claude Code, OpenCode, Reasonix, Codex, ZCode, DeepSeek Harness, or Grok Build"
+  ],
+  "examplePrompts": [
+    "Help me initialize a new Chinese fantasy novel project in this folder and set up the worldbuilding.",
+    "Start a short-story project so we can outline the emotional arc and draft a standalone Chinese tale.",
+    "Check my existing novel workspace for updates and continue planning the next chapter."
+  ],
+  "tags": [
+    "novel-writing",
+    "chinese",
+    "fiction",
+    "multi-agent"
+  ]
+}

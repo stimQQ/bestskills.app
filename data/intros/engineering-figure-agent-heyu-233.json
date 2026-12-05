@@ -1,0 +1,44 @@
+{
+  "tagline": "Builds publication-ready engineering diagrams and exact data plots by separating conceptual art from numeric charting.",
+  "overview": [
+    "Engineering Figure Agent helps researchers, graduate students, and technical authors create publication-grade figures for engineering, computer science, and materials science papers. Designed for both English and Chinese academic workflows, it produces system architecture diagrams, algorithm pipelines, hardware schematics, and exact data plots with readable bilingual labels and clean white-background layouts.",
+    "Rather than feeding numeric tables into an AI image generator that distorts axes and numbers, the workflow strictly separates tasks into three modes: image mode for conceptual system architectures and mechanism schematics, plot mode for exact charts rendered locally with Python, and mixed mode for combining both. Bundled scripts build structured figure briefs and prompt templates offline, call Gemini or OpenAI image models when approved, and output exact charts in PNG, PDF, and SVG—a vector image format.",
+    "You receive structured prompt files, chart specifications, and publication-oriented figures ready for manuscripts or optional manual editing. It works best once you already know what scientific claim your figure needs to support rather than inventing a paper's argument from scratch, and conceptual image generation requires your own API credentials and explicit approval."
+  ],
+  "capabilities": [
+    "Routes requests into conceptual image mode, exact local plot mode, or mixed multi-panel mode.",
+    "Builds structured system architecture, algorithm workflow, and materials mechanism prompts offline.",
+    "Renders exact bar, scatter, heatmap, line, and ablation plots locally in PNG, PDF, and SVG.",
+    "Generates or edits conceptual diagrams via OpenAI or Google Gemini image endpoints upon approval.",
+    "Preserves bilingual Chinese-English technical notation and publication spacing defaults.",
+    "Supports optional handoff to editable vector SVG diagrams for post-generation label tweaks."
+  ],
+  "useCases": [
+    "You need a clean system architecture diagram for an AI or robotics paper without cluttered colors or garbled module text.",
+    "You have benchmark CSV results and want exact publication-style ablation plots in PDF and SVG with zero hallucinated data points.",
+    "You are writing a Chinese engineering journal paper and need figures with crisp bilingual labels and consistent arrow hierarchy."
+  ],
+  "howItWorks": [
+    "Reviews your figure goal and writes a structured figure brief specifying the visual mode, panels, labels, and layout order.",
+    "For conceptual schematics, runs Python prompt-builder scripts using domain templates and optionally calls Gemini or OpenAI image models after your consent.",
+    "For quantitative charts, converts your numeric request into a JSON plot specification and renders exact PNG, PDF, and SVG charts locally.",
+    "Checks label clarity, source grounding, and resolution compliance before saving the final prompt, spec, and image paths."
+  ],
+  "requirements": [
+    "Python 3 with local scientific plotting dependencies installed",
+    "An OpenAI or Google Gemini (Nano Banana) API key if generating or editing conceptual images"
+  ],
+  "examplePrompts": [
+    "Build a system architecture diagram prompt for a retrieval-augmented generation pipeline with OCR, chunking, and reranking.",
+    "Plot these benchmark and ablation results locally as an exact publication-ready SVG and PDF figure.",
+    "Create a mixed figure plan that pairs a conceptual hardware schematic with locally plotted latency curves.",
+    "Adapt this engineering workflow figure for a Chinese academic journal while keeping standard English acronyms."
+  ],
+  "tags": [
+    "scientific-figures",
+    "diagrams",
+    "plotting",
+    "academic",
+    "svg"
+  ]
+}

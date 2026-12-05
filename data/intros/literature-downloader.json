@@ -1,0 +1,44 @@
+{
+  "tagline": "Searches academic databases, harvests lawful open-access full texts, and builds Chinese reading reports.",
+  "overview": [
+    "Built for Chinese university students, graduate researchers, and labs, this literature workflow turns a research topic or identifier list into structured search queries, ranked paper tables, lawfully downloaded full texts, and readable Chinese summary reports. It works across discovery portals like Google Scholar, OpenAlex, Crossref, PubMed, Europe PMC, and Chinese databases.",
+    "Unlike scripts that fake success on blocked links or rely on piracy, it strictly prohibits paywall bypassing, shadow libraries, DRM removal, or shared logins. Its Python batch pipeline checks each download candidate and accurately flags login walls, HTTP 403 blocks, subscription pages, and short redirects as inaccessible—guiding users toward institutional libraries, interlibrary loan, preprints, or author requests instead.",
+    "Rather than leaving students lost in raw technical logs, it merges verified journal impact factors, JCR quartiles, metric years, and indexing sources into every bibliography row without inventing missing numbers. It then packages deliverables into a Chinese HTML or PDF summary report, a quick-start guide, prioritized CSV tables, and a clean full-text folder while tucking internal logs away."
+  ],
+  "capabilities": [
+    "Breaks research topics into bilingual keyword blocks and Boolean search queries",
+    "Builds reproducible search plans from a topic, DOI, PMID, or paper title via Python scripts",
+    "Ranks candidate papers into high, medium, and low priority tiers with merged journal metrics",
+    "Downloads only lawfully accessible PDF, HTML, and XML full texts without bypassing paywalls",
+    "Detects login gates, 403 errors, and redirect traps so failed downloads are never marked complete",
+    "Generates a readable Chinese HTML/PDF report, quick-start readme, and student-friendly CSV lists"
+  ],
+  "useCases": [
+    "You are starting a thesis literature review in Chinese and need 20 recent high-impact papers with open-access full texts.",
+    "You have a list of DOIs from a bibliography and want to batch-download every legal open PDF and log which ones need library access.",
+    "You need a clean Chinese report and prioritized reading spreadsheet for your research advisor without sorting raw script logs."
+  ],
+  "howItWorks": [
+    "Parses your topic, DOI, PMID, or paper list and generates bilingual Boolean queries and database search plans.",
+    "Creates a batch harvest folder, populates candidate papers, and ranks them while attaching only verified journal metrics.",
+    "Runs the download script to save accessible PDF, HTML, or XML files and records paywalled or blocked links for library follow-up.",
+    "Compiles a Chinese HTML or PDF download report, an overview guide, and unified CSV tables while tucking technical logs into an internal folder."
+  ],
+  "requirements": [
+    "Python 3 installed locally to run the planning, ranking, downloading, and reporting scripts",
+    "Internet access to query metadata endpoints and download open-access full texts",
+    "Google Chrome, Microsoft Edge, or Chromium if exporting the download report to PDF (HTML works without a browser)"
+  ],
+  "examplePrompts": [
+    "Help me find and download up to 20 open-access papers from the last five years on LLMs in environmental science.",
+    "Generate a search plan and Boolean queries for this Chinese research topic across major academic databases.",
+    "Download all legally accessible PDFs for these DOIs and generate a Chinese summary report."
+  ],
+  "tags": [
+    "literature-search",
+    "academic-papers",
+    "open-access",
+    "research",
+    "chinese"
+  ]
+}

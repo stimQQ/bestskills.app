@@ -1,0 +1,42 @@
+{
+  "tagline": "Turns brief image ideas into disciplined prompts for photos, icons, UI screens, posters, and edits via mcp-image.",
+  "overview": [
+    "Built for designers, developers, and content creators, this prompting framework turns casual or detailed requests into clear English prompts for photos, illustrations, icons, logos, posters, diagrams, UI screens, and edits. It serves as the prompt-craft companion to the mcp-image server, which connects coding assistants to Google Gemini, OpenAI GPT Image, and BytePlus Seedream.",
+    "Rather than stuffing every prompt with generic quality buzzwords, it classifies your request into one of seven image types—photographs, illustrations, standalone assets like icons or logos, app or web UI screens, text-bearing graphics, diagrams, or repeating patterns. It follows a strict three-step order of purpose, exact user requirements, and visual completion, keeping any requested text verbatim in its original language while preventing models from inventing placeholder dates or watermarks.",
+    "Every generated prompt opens with a discipline instruction telling the model to draw only what is described, followed by positive scene language and type-specific exclusions. You can use it standalone to craft prompts for any image generator, or pair it with mcp-image to save generated and edited files straight to disk."
+  ],
+  "capabilities": [
+    "Classifies requests into seven image categories with tailored composition, lighting, typography, and layout rules.",
+    "Preserves user-requested copy verbatim in its original language inside quotes without inventing placeholder text.",
+    "Handles multi-image references by number and maintains consistent visual traits for recurring characters.",
+    "Writes targeted image-editing instructions that preserve existing palette, lighting, and composition outside requested changes.",
+    "Formats prompts with positive scene descriptions and explicit constraint blocks to block unwanted watermarks or mockups."
+  ],
+  "useCases": [
+    "You need an app icon or product logo without a mockup desk, background scenery, or random extra lettering.",
+    "You want an event poster or YouTube thumbnail where exact headline text appears once with zero invented dates or logos.",
+    "You are editing an attached photo and want to change one object while keeping lighting and framing intact."
+  ],
+  "howItWorks": [
+    "Identifies the image's intended purpose first, asking for missing essentials like event copy if a poster lacks text.",
+    "Locks in every user-specified detail and expands implicit needs such as camera angle for photos or edge-to-edge layout for UI screens.",
+    "Structures the prompt in English with a discipline prefix, one flowing scene paragraph, and category-specific negative constraints.",
+    "Hands the prompt to you or sends it directly through mcp-image to Gemini, OpenAI, or BytePlus Seedream when configured."
+  ],
+  "requirements": [
+    "No extra software or keys are required to draft prompts alone; to generate or edit images directly via the companion mcp-image server, you need Node.js 22+, an MCP-compatible client, and an API key for Google Gemini (GEMINI_API_KEY, default), OpenAI (OPENAI_API_KEY), or BytePlus Seedream (ARK_API_KEY)."
+  ],
+  "examplePrompts": [
+    "Write a prompt for an editorial photo of a roast chicken dinner partway through being carved on a wooden board.",
+    "Create a standalone app icon prompt for a minimalist sage-green compass with no background mockup or text.",
+    "Draft a poster prompt featuring the exact Japanese headline and date I pasted, with clean geometric typography.",
+    "Edit Image 1 to replace the red ceramic mug with a matte black tumbler while keeping the morning window light unchanged."
+  ],
+  "tags": [
+    "image prompts",
+    "image generation",
+    "mcp-image",
+    "design assets",
+    "image editing"
+  ]
+}

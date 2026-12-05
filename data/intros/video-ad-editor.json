@@ -1,0 +1,47 @@
+{
+  "tagline": "Turns raw Arabic talking-head clips into 9:16 Reels and video ads with silence removal, word-timed captions, motion graphics, and audio mastering.",
+  "overview": [
+    "Video Ad Editor is a comprehensive production pipeline written in Gulf Arabic for Arabic-speaking creators, marketers, and podcasters. Instead of editing manually on a timeline, you hand over a raw talking-head video, product clip, podcast, or Google Drive link, and it produces a ready-to-post 9:16 MP4 Reel or ad complete with subtitles and a cover frame.",
+    "The skill automates every step with dedicated scripts: it repairs dropped frames, checks lighting, trims silences, transcribes Arabic speech with Whisper, detects and fixes Whisper hallucinations, lets you cut repeated takes by line number, and prevents captions from covering your face. On macOS, it can also layer stretched Arabic kashida text behind your head, plus build custom motion graphics, sound effects synced to animations, and a mobile-safe first-frame cover.",
+    "Before rendering the full video, it shows a six-frame preview sheet and a line-by-line storyboard, verifies Instagram UI safe zones, masters audio to -14 LUFS, and keeps the exported file under 30 MB alongside .srt and .txt files. It can also copy styles from reference videos or export editable CapCut projects."
+  ],
+  "capabilities": [
+    "Removes silences, fixes dropped frames, and lets you drop repeated takes from a numbered Arabic transcript.",
+    "Generates word-timed Arabic captions with Whisper hallucination checking and automatic waveform snapping.",
+    "Renders custom motion graphics, 18 visual styles, behind-the-head kashida text layers (macOS), and synced sound effects.",
+    "Re-frames landscape interviews into vertical Reels with face tracking and mandatory written hooks.",
+    "Checks Instagram UI safe zones, generates mobile-tested cover frames, masters audio to -14 LUFS, and exports .srt and .txt files.",
+    "Copies visual styles from reference video links and optionally exports editable CapCut projects."
+  ],
+  "useCases": [
+    "You recorded a raw Arabic talking-head clip on your phone and want silences cut, accurate captions added, and motion graphics layered for Instagram Reels.",
+    "You filmed a horizontal podcast or interview and want vertical clips reframed around the speaker with an opening hook.",
+    "You want to match the caption and motion aesthetic of an existing reference Reel and reuse it across your videos.",
+    "You prefer to make final manual tweaks in CapCut and want an editable project bundle instead of only a flat MP4."
+  ],
+  "howItWorks": [
+    "You share a local video file or Google Drive link, and the agent runs a setup check for tools and loads or creates your visual style profile.",
+    "It inspects frame pacing and lighting, builds a silence-removal cut plan, transcribes the Arabic audio with Whisper, and shows you the numbered script to drop unwanted lines.",
+    "After locking head-crop framing, it designs scene-by-scene motion graphics and shows a six-frame preview sheet and storyboard for your approval.",
+    "It renders frames through Node.js and Chrome, mixes movement-synced sound effects, masters audio via FFmpeg, runs automated safe-zone and seam checks, and delivers the final MP4 with cover, .srt, and .txt files."
+  ],
+  "requirements": [
+    "Python 3 with openai-whisper (~1.4 GB model downloaded on first use), numpy, opencv-python-headless, scipy, and pillow.",
+    "FFmpeg and FFprobe for video cutting, Apple HDR-to-SDR color handling, and -14 LUFS audio mastering.",
+    "Node.js with puppeteer-core and Google Chrome (or Edge/Chromium) to render motion graphics and check safe zones.",
+    "macOS is required for behind-the-head text layering; optional features require Fal.ai (FAL_KEY), Meta Instagram tokens, CapCut, or DaVinci Resolve Studio 21.1+."
+  ],
+  "examplePrompts": [
+    "Edit this raw Arabic talking-head clip into a 9:16 Instagram Reel with silences removed and word-timed captions.",
+    "Turn this horizontal Arabic podcast episode into vertical Reels with an opening hook and safe-zone check.",
+    "Copy the visual style from this reference Reel link and save it as a preset for my account.",
+    "Export this Arabic product clip as an editable CapCut project with zoomed cuts and captions."
+  ],
+  "tags": [
+    "video-editing",
+    "arabic",
+    "reels",
+    "captions",
+    "motion-graphics"
+  ]
+}

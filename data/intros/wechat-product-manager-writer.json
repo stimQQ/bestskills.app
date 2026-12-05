@@ -1,0 +1,47 @@
+{
+  "tagline": "Writes first-person Chinese AI product articles for WeChat Official Accounts and generates the required cover and structure diagrams.",
+  "overview": [
+    "Designed for writers and product managers publishing in Chinese on WeChat Official Accounts, this skill turns a product name, workflow tip, or industry topic into a structured 1,500 to 3,000-character article. Every piece is written in the first person from the viewpoint of a hands-on AI product manager who works with tools like Dify, Claude Code, RAG pipelines, and agents.",
+    "Instead of generic summaries or feature lists, the workflow searches the web in two to four rounds, reads primary sources such as official docs, Product Hunt, and Chinese tech communities, and anchors the draft in concrete usage scenarios with real outcomes and pitfalls. It enforces short conversational sentences, plain-text URLs suited to WeChat, and strict rules banning fabricated or sensationalized case studies.",
+    "Beyond writing text, the skill treats visuals as mandatory: it calls a bundled Python script to generate both a split-layout Simplified Chinese cover image and a hand-drawn style content structure diagram via the Gemini image API. You end up with a ready-to-edit Markdown draft alongside cover and structure PNG files, though image generation requires a Gemini API key and specific proxy handling."
+  ],
+  "capabilities": [
+    "Classifies topics into product breakdowns, scenario solutions, productivity workflows, methodology essays, or industry observations.",
+    "Runs multi-round web searches and fetches official docs or community threads before outlining.",
+    "Writes 1,500 to 3,000-character Simplified Chinese drafts in a candid first-person product manager voice.",
+    "Blocks unverified claims, exaggerated comparisons, and Markdown links in favor of plain-text URLs.",
+    "Generates a 2.35:1 Chinese cover image with topic-matched gradient colors and split text layout.",
+    "Creates a 16:9 graphic-recording structure diagram summarizing the article's core arguments."
+  ],
+  "useCases": [
+    "You tested a new AI coding editor for a week and want a grounded WeChat article comparing what worked and what broke.",
+    "You built a customer-support workflow with RAG or Dify and want to turn the setup notes into a practical walkthrough.",
+    "You want to publish an opinion piece on an industry trend like MCP without sounding like a press release.",
+    "You need both a formatted Chinese draft and matching cover and summary graphics ready for WeChat's editor."
+  ],
+  "howItWorks": [
+    "Identifies which of the five article categories fits your topic and picks the matching outline template.",
+    "Searches online across two to four queries and fetches two to four primary or community sources for facts and user feedback.",
+    "Drafts a first-person Simplified Chinese article using short sentences, concrete usage scenarios, and plain-text links.",
+    "Runs the bundled Python image script with proxy variables cleared to generate a Simplified Chinese cover image and a 16:9 structure diagram via Gemini.",
+    "Saves the Markdown article along with the cover and structure image files after checking length and formatting rules."
+  ],
+  "requirements": [
+    "Python 3 with the google-genai and requests packages installed to run the image generation script",
+    "A Google Gemini API key set as GEMINI_API_KEY or GOOGLE_API_KEY (or an OpenAI API key if switching to DALL-E)",
+    "An AI agent with web search, web fetch, and shell command access"
+  ],
+  "examplePrompts": [
+    "Write a WeChat product manager breakdown on why Cursor caught on, based on hands-on coding workflows.",
+    "Draft a WeChat article sharing how to build an internal Q&A bot with Dify, including pitfalls and cover graphics.",
+    "Share a product manager's take on whether most teams actually need AI agents right now.",
+    "Write a practical WeChat post on five Claude Code habits that improved my daily workflow."
+  ],
+  "tags": [
+    "wechat",
+    "chinese",
+    "product management",
+    "article writing",
+    "cover images"
+  ]
+}

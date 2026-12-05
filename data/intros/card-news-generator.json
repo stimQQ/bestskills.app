@@ -1,0 +1,45 @@
+{
+  "tagline": "Generates ready-to-post 600x600 Instagram-style card news image series with solid colors or photo backgrounds.",
+  "overview": [
+    "Card News Generator is built for social media creators, marketers, and Korean-language communicators who want multi-slide square card series without opening a design app. Using bundled Python scripts, it produces 600x600 pixel PNG cards formatted for Instagram carousels and similar feeds, either on clean solid-color canvases or layered over your own photographs.",
+    "Unlike asking an AI only for slide copy, this skill enforces strict character limits—up to 20 characters for titles and 60 characters for body text—so lines never overflow the canvas. It automatically converts RGB colors to hex, sorts background photos alphabetically, center-crops images to 600x600, applies a dark contrast overlay, and switches text to white when photos are used.",
+    "The skill's prompts, examples, and typography defaults are tailored for Korean card news, though the scripts also accept custom text and single-card runs. You finish with numbered PNG files ready to download and post, provided you supply matching images when choosing photo backgrounds; if fewer photos are supplied than cards, remaining slides fall back to solid colors."
+  ],
+  "capabilities": [
+    "Writes concise 5-to-7 card outlines that respect strict title and body character limits.",
+    "Renders 600x600 pixel PNG cards with numbered badges, bold headings, and centered word-wrapped text.",
+    "Supports solid color palettes from RGB values, including preset beige, pink, mint, lavender, peach, and sky blue.",
+    "Crops and resizes local JPG, PNG, WebP, or BMP photos to 600x600 for card backgrounds.",
+    "Applies configurable dark overlays (0.0 to 1.0 opacity) with white text for readable photo cards.",
+    "Generates single standalone cards manually when you only need one slide."
+  ],
+  "useCases": [
+    "You want a 5-card Instagram carousel in Korean summarizing key traits of Gen Z on a soft pink background.",
+    "You have five vacation photos in a folder and want them turned into a travel-tips card series with readable white captions.",
+    "You manage a brand social account and need quick visual explainers with consistent 600x600 padding and typography.",
+    "You only need a single numbered announcement card with a custom RGB background color."
+  ],
+  "howItWorks": [
+    "You share your topic and choose either an RGB solid background color or a folder of ordered background photos with an overlay darkness level.",
+    "The agent drafts 5 to 7 short cards, keeping each title under 20 characters and body text under 60 characters to fit the 520-pixel text area.",
+    "It runs the bundled Python card-generation script to wrap text, crop any background photos, add overlays, and save numbered PNG files.",
+    "It shares links to the generated 600x600 PNG files so you can review them or ask for shorter text if anything looks crowded."
+  ],
+  "requirements": [
+    "Python 3 with the Pillow (PIL) image processing library installed",
+    "Optional folder of local background images (JPG, PNG, WebP, or BMP) named in alphabetical order when using photo backgrounds"
+  ],
+  "examplePrompts": [
+    "Create a 5-card Instagram card news series about five practical morning habits using a warm beige background.",
+    "Make a 6-card travel tips series in Korean using the photos in my travel-images folder with a 0.6 dark overlay.",
+    "Generate a single 600x600 announcement card with mint green background RGB 224,244,241.",
+    "Turn these three skincare tips into a pastel lavender card news set for Instagram."
+  ],
+  "tags": [
+    "instagram",
+    "card-news",
+    "social-media",
+    "korean",
+    "images"
+  ]
+}

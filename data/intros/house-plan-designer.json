@@ -1,0 +1,42 @@
+{
+  "tagline": "Turns floor plan images or CAD drawings into an offline interactive 2D and 3D home renovation planner.",
+  "overview": [
+    "House Plan Designer is a Chinese-language skill for homeowners, interior designers, and renovation contractors who want to turn a flat floor plan into an interactive design web app. It accepts real estate listing screenshots, hand-drawn sketches with measurements, scanned PDFs, black-background CAD screenshots, and vector PDF or DXF drawings for apartments, multi-floor homes, offices, or villas.",
+    "Instead of guessing wall coordinates directly, the agent uses Python vision and CAD scripts to rectify skewed photos, extract walls and dimension chains, and map every door, window, column, and fixture into a structured JSON model. It compiles that data into a built-in template and runs automated geometry, wall-coverage, door-swing, and electrical layout audits before finishing.",
+    "The final deliverable is a single offline HTML file containing a 2D plan, 3D aerial and walkthrough views, furniture placement, electrical, plumbing, ceiling, flooring, and demolition layers, cost estimates, and printable construction PDFs, alongside 2D/3D renders and a symbol table. Legacy DWG files are not read directly and must be saved as DXF or SVG first."
+  ],
+  "capabilities": [
+    "Rectifies skewed or photographed floor plans and extracts walls from images, CAD screenshots, vector PDFs, and DXF files.",
+    "Builds a standalone offline HTML designer with 2D floor plans and interactive 3D aerial and walkthrough modes.",
+    "Reconstructs structural walls, load-bearing assumptions, columns, shafts, windows, and door swings with dimension verification.",
+    "Places scaled furniture 1:1 from the source drawing or fills missing rooms with practical layouts and clear walkways.",
+    "Generates ceiling styles, flooring patterns, and automated electrical, plumbing, and network routing with room-by-room audits.",
+    "Exports a zip package with 2D and 3D preview renders, cost estimates, PDF construction drawings, and a symbol mapping table."
+  ],
+  "useCases": [
+    "You saved a floor plan screenshot from a property listing and want to walk through the layout in 3D and test furniture sizes.",
+    "You received a vector PDF or DXF floor plan from an architect and need an interactive tool to plan outlets, lights, and plumbing.",
+    "You photographed a printed developer brochure at an angle and want a dimension-checked 2D and 3D model without redrawing it manually.",
+    "You have both an original structural plan and a designer's furniture layout and want both merged into one editable renovation file."
+  ],
+  "howItWorks": [
+    "Asks a few setup questions about whether to copy furniture strictly, include public hallways and shafts, and estimate missing ceiling or sill heights.",
+    "Selects the right extraction pipeline for your input, rectifying perspective distortion in photos or parsing vector lines and text dimensions from CAD files.",
+    "Generates a Python script to build the structured house specification, matching labeled room areas, dimension chains, and structural elements.",
+    "Compiles the specification into a single HTML app and runs automated visual and geometry checks for missing walls, door directions, and clearance issues.",
+    "Delivers the finished HTML designer, a bundled zip archive, 2D and 3D renders, an audit summary, and a list of estimated details to confirm."
+  ],
+  "requirements": [
+    "Python 3 with numpy, pillow, opencv-python, scipy, pymupdf, ezdxf, and pypdf installed.",
+    "Node.js with puppeteer-core installed in the skill's scripts folder.",
+    "A local Chrome, Edge, or Chromium browser (or Playwright browser cache) for automated visual verification.",
+    "DWG files must be exported to DXF or SVG before running."
+  ],
+  "examplePrompts": [
+    "Turn this apartment floor plan image into an interactive 2D and 3D renovation designer webpage.",
+    "Convert this DXF structural drawing into a home planner with automatic electrical and plumbing routing.",
+    "Build a 3D walkthrough HTML app from these two drawings: use the first for walls and the second for furniture layout.",
+    "Recreate this black-background CAD screenshot as an offline renovation planner with ceiling and flooring layers."
+  ],
+  "tags": ["floor plan", "interior design", "3d planner", "cad", "renovation"]
+}

@@ -1,0 +1,47 @@
+{
+  "tagline": "Plans Chinese domestic and outbound trips with live fact-checking, non-backtracking routes, and an offline-ready HTML travel guide.",
+  "overview": [
+    "Jianhao Travel Planner is a Chinese-language travel planning workflow that produces a verifiable markdown master guide and a self-contained offline HTML travel book (plus an optional slim web build and reusable city food notes). It works for solo travelers, couples, friend groups, families with children or elders, and both slow-paced and fast-paced sightseeing.",
+    "To stop the AI from guessing departure cities, hallucinating ticket prices, or zig-zagging across a city, the skill enforces an interactive intake form before planning begins. It requires live online checks for weather, transit schedules, tickets, sunrises/sunsets, and restaurant status—stamping sources and flagging anything unverified—and groups days by geographic cluster. It also includes an outbound international module for visa timelines, dual-currency tax-inclusive budgets, transit baggage rules, low-cost carrier check-in fees, and consular emergency numbers.",
+    "Depending on your image preferences, it embeds basemap route diagrams and labeled daily photos—or builds a complete text-only guide—and generates an offline-ready HTML travel book alongside a slim deployable version and city food cards. Layouts support mobile reading, print, and elder-friendly large text, and pass bundled Python consistency and 24-point visual checks before delivery."
+  ],
+  "capabilities": [
+    "Collects departure city, dates, group size, pace, and mobility constraints before drafting any itinerary.",
+    "Fact-checks weather, transit times, ticket booking windows, astronomical sunset times, and restaurant status online with timestamps.",
+    "Adapts schedules across deep exploration, budget fast-paced trips, solo travel, and low-effort accessible travel with elder-friendly layouts.",
+    "Handles outbound international trips with visa countdowns, dual-currency tax-inclusive budgets, transit luggage rules, and SOS contacts.",
+    "Generates route maps from real map tiles or SVG fallbacks and supports optional verified daily photos with configurable toggles.",
+    "Includes a today-mode interactive schedule, three-question souvenir guide, adjustable font sizes, checklists, and print styling.",
+    "Validates finished HTML travel books with bundled Python consistency and 24-point visual checklist scripts plus anti-AI prose cleanup."
+  ],
+  "useCases": [
+    "You are planning a multi-city family trip with elders and kids and want accessible pacing, elevator-friendly hotels, and large-print checklists.",
+    "You want a budget student-style weekend sprint organized around night trains, student ticket discounts, and non-backtracking transit.",
+    "You are heading abroad and need visa booking timelines, baggage transfer checks, tax-inclusive cost estimates, and offline HTML access.",
+    "You want an interactive mobile-friendly Chinese itinerary that highlights today's schedule and separates verified facts from unconfirmed prices."
+  ],
+  "howItWorks": [
+    "The agent asks you for your departure point, travel window, companions, pace, and whether you want route maps and daily photos.",
+    "It screens 3 to 5 candidate destinations or confirms your chosen destination, then runs live checks on weather, transit, tickets, sunrise/sunset APIs, and local dining.",
+    "It builds a six-dimension markdown guide (food, sights, lodging, transit, photo spots, and pitfall alerts) alongside a today-mode view and souvenir notes.",
+    "It compiles the guide into a standardized HTML travel book, runs consistency.py and checklist.py to catch missing slots or broken images, and delivers the verified files."
+  ],
+  "requirements": [
+    "Live internet access for checking current tickets, weather, transit timetables, and restaurant status",
+    "Python 3.8 or newer to run the included pre-fetch, basemap, consistency, and checklist verification scripts",
+    "Optional: a free Pexels API key for fallback atmospheric photos (Wikimedia Commons requires no key), and Playwright with Microsoft Edge for visual viewport checks"
+  ],
+  "examplePrompts": [
+    "Plan a 5-day autumn family trip to Shandong with elders, starting from Shanghai, using Jianhao Travel Planner.",
+    "Build an outbound 7-day itinerary to Egypt with visa timelines, dual-currency tax-inclusive budgeting, and offline route maps.",
+    "Create a budget weekend city-walk itinerary for Wuhan with verified student ticket prices and no backtracking.",
+    "Make a text-only offline HTML travel book without maps or photos for a 3-day solo trip to Qingdao."
+  ],
+  "tags": [
+    "travel planning",
+    "itinerary",
+    "chinese",
+    "html guide",
+    "fact checking"
+  ]
+}

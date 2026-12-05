@@ -1,0 +1,39 @@
+{
+  "tagline": "Turns customer reviews, support tickets, and interview notes into conversion-focused SaaS landing pages and messaging.",
+  "overview": [
+    "AI Workflow Copy acts as a conversion-focused copywriter for SaaS products and startups. Built for founders, product marketers, and growth teams, it helps you write landing pages, hero sections, headlines, calls to action, and product positioning grounded in real customer language and clear value rather than vague marketing slogans or technical jargon.",
+    "Instead of inventing generic marketing lines, the workflow starts with voice-of-customer research—mining support tickets, sales calls, and user reviews into a structured message bank—and applies proven frameworks including the Hormozi Value Equation, an outcome-benefit-feature hierarchy, and a 10-phase landing-page build process. It pairs copy drafts with ICE-scored A/B test hypotheses, objection pre-handling tables, and a three-second hero clarity test so every section guides visitors toward action."
+  ],
+  "capabilities": [
+    "Extracts verbatim customer pain points and outcomes from reviews, tickets, and calls",
+    "Writes outcome-first hero sections, headlines, and friction-reducing calls to action",
+    "Structures full SaaS landing pages using a 10-phase strategy-to-testing workflow",
+    "Applies the Hormozi Value Equation and objection pre-handling to strengthen offers",
+    "Creates ICE-prioritized A/B test hypotheses to measure and iterate on conversion"
+  ],
+  "useCases": [
+    "You are launching a SaaS product and need landing page copy that explains what it does within three seconds.",
+    "You have dozens of G2 reviews and support tickets and want to turn real user phrases into sharper headlines.",
+    "Your signup page gets traffic but low conversions, and you want structured A/B test ideas ranked by impact and effort.",
+    "You need to replace jargon-heavy feature bullets with clear benefits and social proof that answer buyer doubts."
+  ],
+  "howItWorks": [
+    "The agent asks five discovery questions about your target persona, their immediate pain, desired outcome, alternatives, and buying objections.",
+    "It mines any customer reviews, support logs, or interview transcripts you provide to build a verbatim message bank.",
+    "Using positioning and value frameworks, it drafts your headline, subhead, page flow, objection answers, and call-to-action copy.",
+    "Finally, it checks the hero against a three-second clarity test and proposes prioritized A/B testing hypotheses."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Write landing page copy for our team time-tracking SaaS using these customer reviews and support tickets.",
+    "Audit our homepage hero section with the three-second test and suggest three outcome-focused headline alternatives.",
+    "Build an objection-handling section and three ICE-scored A/B test hypotheses for our free-trial signup page."
+  ],
+  "tags": [
+    "copywriting",
+    "saas",
+    "landing-pages",
+    "conversion",
+    "marketing"
+  ]
+}

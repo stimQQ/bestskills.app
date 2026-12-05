@@ -1,0 +1,44 @@
+{
+  "tagline": "Queries your Google NotebookLM notebooks, syncs local document folders with deduplication, and exports structured answers to Markdown or JSON.",
+  "overview": [
+    "Notebooklm gives your AI agent direct access to your Google NotebookLM library so you can ask questions grounded in your own uploaded sources without switching browser tabs. Built for students, writers, and knowledge workers who organize PDFs and notes in NotebookLM, it turns notebooks into a queryable workspace from the command line.",
+    "Using Playwright browser automation and a persistent local Chrome profile, the skill handles login once and reuses that session across tasks. Its Python scripts can register notebooks by URL, ask single or batch questions, compare answers across multiple notebooks at once, upload local folders recursively with hash-based deduplication to skip unchanged files, and export notes to Markdown or JSON.",
+    "Destructive or bulk source actions support a dry-run preview mode and configurable retries with screenshot and HTML capture if a page load fails. Answers also remind the agent to suggest useful follow-up questions. Because it drives the NotebookLM web interface through an automated browser rather than an official public API, site layout changes can occasionally affect reliability."
+  ],
+  "capabilities": [
+    "Authenticate once and persist your Google NotebookLM Chrome session locally by profile",
+    "Register, list, and manage NotebookLM notebooks with descriptions and topic tags",
+    "Run single questions, pipe-separated batch queries, or cross-notebook comparisons",
+    "Upload and sync local document folders recursively while skipping unchanged files via hashing",
+    "Preview bulk source additions, syncs, or deletions safely with a dry-run flag",
+    "Export answers and saved notes as structured JSON or Markdown files"
+  ],
+  "useCases": [
+    "You maintain several research notebooks in Google NotebookLM and want to ask one question across all of them and compare answers.",
+    "You updated a local folder of PDFs and Markdown notes and want to sync only the new or changed files to your notebook.",
+    "You want to run five study questions in a batch against a course notebook and save the responses as a Markdown study guide."
+  ],
+  "howItWorks": [
+    "You run a one-time authentication command that opens a browser window so you can sign in to your Google account and save a persistent profile.",
+    "The agent registers your NotebookLM notebook URLs in a local library with names, descriptions, and topic labels.",
+    "When you ask questions or sync folders, Python scripts drive headless Chrome via Playwright, skipping unchanged files using content hashes.",
+    "Answers return as JSON to the agent, which can save formatted Markdown notes or prompt you with suggested follow-up questions."
+  ],
+  "requirements": [
+    "Python with Playwright (playwright>=1.49.0) and its Chromium browser installed",
+    "A Google account with access to Google NotebookLM and an interactive sign-in during initial setup"
+  ],
+  "examplePrompts": [
+    "Set up my work NotebookLM profile and register this notebook URL under my research library.",
+    "Sync all files in ./docs with my project notebook, showing a dry-run preview first.",
+    "Ask my architecture notebook what caching strategy we chose and export the notes to Markdown.",
+    "Compare what my Q1 and Q2 research notebooks say about customer churn."
+  ],
+  "tags": [
+    "notebooklm",
+    "research",
+    "notes",
+    "knowledge-base",
+    "automation"
+  ]
+}

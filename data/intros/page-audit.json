@@ -1,0 +1,42 @@
+{
+  "tagline": "Audit any web page against top Google competitors across seven dimensions to get prioritized, concrete rewrites.",
+  "overview": [
+    "Page Audit gives marketers, editors, and site owners a thorough SEO and content-quality review for any published URL without needing Search Console exports, crawl spreadsheets, or paid analytics tools. You only provide a web address and optional traffic context, and the agent investigates both your page and its live search competition from scratch.",
+    "Rather than checking generic box-ticking rules, the skill follows a structured competitive framework. It fetches your page and raw HTML when available, identifies the target keyword, reads the top three Google results to map missing semantic entities and subtopics, and scores seven areas: information gain, topical depth, hands-on experience signals, readability, technical on-page factors, shareability, and conversion clarity.",
+    "You receive a scorecard out of 70, a semantic gap breakdown, five quick wins, five deeper strategic upgrades, and ready-to-paste rewrites for your title tag, meta description, main heading, and opening hook. When a fetch tool hides head tags or blocks a competitor site, the audit explicitly marks those items as unverified instead of guessing."
+  ],
+  "capabilities": [
+    "Fetches the target URL, inspects available metadata and headings, and identifies the primary search keyword.",
+    "Searches Google and reads top-ranking competitor pages to uncover missing topics, entities, and search-intent gaps.",
+    "Scores the page out of 70 across seven SEO, originality, experience, readability, and conversion dimensions.",
+    "Weights technical fixes by ranking impact, prioritizing title tags, headings, and internal links over minor tags.",
+    "Delivers five quick wins, five strategic improvements, and rewritten title tags, meta descriptions, and opening hooks."
+  ],
+  "useCases": [
+    "You published an in-depth guide that stalled on page two of Google and want to know what top results cover that you missed.",
+    "You want specific, ready-to-use rewrites for an underperforming landing page's title, heading, and opening paragraph.",
+    "You need an objective content review that flags vague claims, weak experience signals, and slow time-to-value."
+  ],
+  "howItWorks": [
+    "You share the URL you want audited, along with optional traffic context if you have it.",
+    "The agent fetches your page, extracts its structure and key topic, and identifies the primary keyword.",
+    "It searches Google for that keyword and reads the top-ranking competitor pages to compare format, depth, and entities.",
+    "It evaluates your page across seven weighted dimensions and compares your coverage against the live search results.",
+    "It outputs a full scorecard, specific semantic gaps, prioritized quick wins, and rewritten page elements."
+  ],
+  "requirements": [
+    "An AI agent with web search and web page fetching capabilities"
+  ],
+  "examplePrompts": [
+    "Audit https://example.com/guide/coffee-brewing and tell me why it is losing to top results.",
+    "Review this product landing page for SEO gaps, readability, and conversion clarity.",
+    "Compare my blog post against the top Google competitors and rewrite my title tag and intro."
+  ],
+  "tags": [
+    "seo",
+    "audit",
+    "content-strategy",
+    "competitor-analysis",
+    "copywriting"
+  ]
+}

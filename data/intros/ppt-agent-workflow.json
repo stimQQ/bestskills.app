@@ -1,0 +1,37 @@
+{
+  "tagline": "Guides an AI agent through staged presentation planning, from fact-finding and outlines to slide-by-slide planning cards and review gates.",
+  "overview": [
+    "PPT Agent Workflow is a structured planning method for professionals, analysts, and presenters who want thoughtful slide decks instead of rushed one-shot slides. Rather than forcing a specific slide-rendering program, it teaches your AI agent what decisions, research checks, and approval checkpoints belong at each stage before building or exporting a presentation.",
+    "When you start with just a topic, a detailed brief, source documents, or a rough outline, the skill adapts to what your agent can actually do. It clarifies audience and page count, runs fact-finding when claims need current data, drafts a compact research brief, builds a logical outline, and creates page-level planning cards detailing each slide's takeaway, evidence, hierarchy, and visual direction.",
+    "You can stop at whichever output layer fits your needs—a research brief, outline, slide-by-slide plan, sample slide output, or full deck plan with review notes. Because it constrains workflow rather than tools, it cannot export a PowerPoint file by itself unless your host agent already has slide-generation tools, and it honestly discloses any capability limits."
+  ],
+  "capabilities": [
+    "Handles four starting points: topic only, topic with brief, source documents, or an existing partial outline.",
+    "Clarifies missing audience, purpose, slide count, tone, and review preferences without overwhelming you with questions.",
+    "Separates fact-finding and research briefs from outlining so claims stay grounded in verified sources.",
+    "Produces page-by-page planning cards specifying each slide's point, key takeaway, evidence needs, and layout direction.",
+    "Enforces human review gates before scaling up external, executive, sales, or complex technical presentations.",
+    "Audits completed plans for logic, evidence coverage, information density, and consistency while disclosing any tool limits."
+  ],
+  "useCases": [
+    "You have only a broad topic and want the agent to research facts, propose an outline, and pause for approval first.",
+    "You have a dense report or transcript and need a structured slide-by-slide plan ready for a designer or slide builder.",
+    "You already drafted a rough deck outline and want logic, evidence gaps, and slide density reviewed before finalizing.",
+    "You are preparing a client or board presentation and want intermediate checkpoints before committing to full slide text."
+  ],
+  "howItWorks": [
+    "Checks what your host agent can do—such as web research, structured text output, or file creation—and clarifies missing brief details.",
+    "Gathers and organizes supporting facts from your files or external search, summarizing them into a short research brief when needed.",
+    "Builds a section-by-section deck outline aligned with available evidence and tailored to live explanation.",
+    "Expands each slide into a planning card covering intent, audience takeaway, hierarchy, and visual treatment, pausing for your review on important decks.",
+    "Scales approved directions into a full deck plan or sample output and reviews logic, density, and consistency before delivery."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Help me plan a 12-slide executive presentation on our Q3 product roadmap, starting with an outline for review.",
+    "Turn this 20-page PDF report into a slide-by-slide planning draft with key takeaways and visual suggestions.",
+    "Review my existing presentation outline for logic gaps, missing evidence, and overly dense slides.",
+    "Prepare a research brief and storyboard for a customer pitch deck on enterprise AI security."
+  ],
+  "tags": ["presentations", "slides", "outlining", "storyboarding", "planning"]
+}

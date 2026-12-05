@@ -1,0 +1,44 @@
+{
+  "tagline": "Generates, edits, restores, and diagrams images directly from your workspace using the Gemini CLI nanobanana extension.",
+  "overview": [
+    "Nano Banana connects your coding or writing workspace to Google's Gemini image models through the Gemini CLI's nanobanana extension. Designed for developers, content creators, and solo builders, it lets you request blog headers, YouTube thumbnails, app icons, flowcharts, and photo edits directly from your workspace without switching to a separate design app.",
+    "Rather than just passing raw text to an API, it maps each visual request to specialized nanobanana commands—such as generating from text, editing existing images, restoring scratched photos, building multi-size rounded app icons, drawing architecture diagrams, or creating repeating patterns and multi-frame stories. It runs automatically with approval flags, picks sensible sizes for social banners or thumbnails, and lets you switch from the fast default flash model to a higher-resolution preview model when needed.",
+    "All created visuals are saved inside a local nanobanana-output folder in your current working directory, making it straightforward to review generated files, request multiple variations, adjust styles, or run follow-up edits directly by referencing the saved filename. An active Gemini API key and Gemini CLI setup are required before first use."
+  ],
+  "capabilities": [
+    "Generates blog featured images, YouTube thumbnails, illustrations, and photos from text prompts.",
+    "Edits existing images or restores damaged and scratched old photographs via CLI commands.",
+    "Creates rounded app icons and favicons across multiple preset pixel sizes.",
+    "Builds flowcharts, architecture diagrams, repeating textures and patterns, and sequential story panels.",
+    "Produces multiple variations, applies custom style tags, and iterates directly on saved output files."
+  ],
+  "useCases": [
+    "You finished writing a technical blog post and want a 1200x630 featured header image generated right inside your repo.",
+    "You need a rounded app icon exported in 64, 128, 256, and 512 pixel sizes for a new web or mobile project.",
+    "You want a clean OAuth authentication flowchart or architecture diagram saved locally for your project README."
+  ],
+  "howItWorks": [
+    "Checks that the Gemini CLI nanobanana extension and your Gemini API key environment variable are configured.",
+    "Maps your request to the matching command (/generate, /edit, /restore, /icon, /diagram, /pattern, or /story).",
+    "Runs the Gemini CLI non-interactively with recommended dimensions, variation counts, or model settings.",
+    "Saves the generated image files into ./nanobanana-output/ and presents the latest results for review or follow-up edits."
+  ],
+  "requirements": [
+    "Node.js and the Google Gemini CLI (@google/gemini-cli) installed",
+    "The nanobanana extension installed via Gemini CLI (gemini extensions install https://github.com/gemini-cli-extensions/nanobanana)",
+    "A Google Gemini API key from Google AI Studio set in GEMINI_API_KEY (or NANOBANANA_GEMINI_API_KEY)"
+  ],
+  "examplePrompts": [
+    "Generate three editorial-style blog header images of a developer desk with morning light and no text.",
+    "Create a minimalist rounded app icon for a note-taking app in sizes 64, 128, 256, and 512.",
+    "Draw a modern flowchart diagram showing an OAuth login and token refresh flow.",
+    "Edit the latest image in nanobanana-output to remove the background and make the lighting warmer."
+  ],
+  "tags": [
+    "image-generation",
+    "gemini-cli",
+    "diagrams",
+    "icons",
+    "thumbnails"
+  ]
+}

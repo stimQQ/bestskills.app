@@ -1,0 +1,39 @@
+{
+  "tagline": "Guides Chinese humanities and social science papers from topic selection to submission with anti-hallucination rules and automated checks.",
+  "overview": [
+    "Humanities Thesis is a full-workflow academic writing guide for students and researchers writing Chinese scholarly papers in literature, history, philosophy, sociology, communication, journalism, and cultural studies. Rather than generating prose straight away, it starts with a structured interview to pin down your paper type, primary text or historical case, core puzzle, and theoretical fit before any drafting begins.",
+    "The skill enforces strict anti-hallucination rules so the agent never invents citations, page numbers, or quotes, using placeholders when a source has not been read. It also includes a Python literature search script for OpenAlex, Semantic Scholar, CORE, and CrossRef, guided workflows for importing exports from CNKI, Wanfang, Google Scholar, and NCPSSD, a 350-term multilingual glossary, and a 21-rule Python review script that checks formatting, terminology consistency, and argument gaps.",
+    "You get stage-by-stage structural templates, close-reading methods, diagnosis tables for weak drafts, formatting guides for footnotes and bibliographies, and English abstract translation support. Keep in mind that the automated review script only checks deterministic rules like formatting, tone, and structural markers rather than judging theoretical originality, and Chinese database searches still require you to export results manually because of anti-scraping limits."
+  ],
+  "capabilities": [
+    "Runs a multi-round intake interview to turn vague interests into debatable research questions.",
+    "Enforces strict citation rules that block fabricated references, quotes, dates, and unverified summaries.",
+    "Searches OpenAlex, Semantic Scholar, CORE, and CrossRef via a Python script.",
+    "Parses uploaded PDF and Word papers and exports from CNKI, Wanfang, and Google Scholar.",
+    "Provides a 350-term Chinese, English, French, and German glossary across 19 humanities disciplines.",
+    "Runs a 21-rule Python check on drafted sections for citation gaps, tone, and structure."
+  ],
+  "useCases": [
+    "You want to write a Chinese master's thesis on modern literature and need help turning a broad author topic into a sharp argument.",
+    "Your draft chapters feel disconnected and you want a structural diagnosis showing how theory and close reading fail to meet.",
+    "You have exported dozens of CNKI references and want help screening, unpacking, and organizing them into a literature review.",
+    "You finished a Chinese journal manuscript and need to check footnotes, terminology consistency, and an English abstract before submission."
+  ],
+  "howItWorks": [
+    "The agent interviews you one question at a time about your paper type, research object, main puzzle, and existing readings, then confirms a plan.",
+    "It helps sharpen your thesis statement, pick a theoretical framework from reference guides, and map progressive chapter arguments.",
+    "When you need sources, it runs a Python search script for English databases or parses CNKI, Wanfang, PDF, and DOCX files you provide.",
+    "After you draft or revise sections, a Python review script checks formatting, terminology, tone, and logical connectors against 21 rules."
+  ],
+  "requirements": [
+    "Python 3.9 or newer with beautifulsoup4, requests, PyMuPDF, pdfplumber, and python-docx for literature search, file parsing, and text checks.",
+    "Optional: Tesseract OCR with pytesseract and Pillow if you need to extract text from scanned PDF files."
+  ],
+  "examplePrompts": [
+    "Help me narrow my thesis topic on Lu Xun's short stories into a clear research question.",
+    "Review this draft chapter for logic gaps, theory-text disconnects, and footnote formatting.",
+    "Organize these CNKI exported references and uploaded PDFs into a structured literature review.",
+    "Translate my Chinese paper abstract into academic English for journal submission."
+  ],
+  "tags": ["academic writing", "humanities", "chinese", "thesis", "literature review"]
+}

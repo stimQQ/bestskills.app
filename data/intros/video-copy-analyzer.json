@@ -1,0 +1,40 @@
+{
+  "tagline": "Downloads videos from Bilibili, YouTube, or Douyin, transcribes Chinese speech, and breaks down viral copywriting structure.",
+  "overview": [
+    "Video Copy Analyzer is a Chinese short-video research and copywriting tool made for content creators, marketers, and editors who study videos on Bilibili, YouTube, and Douyin. Give it a video link and it saves the video locally, pulls out spoken lines or on-screen text, and turns raw speech into clean, readable Chinese transcripts and analysis reports.",
+    "Instead of relying on generic summaries, the skill runs a strict five-stage pipeline powered by local tools. It fetches Douyin clips through a headless browser script to bypass anti-bot blocks or uses yt-dlp for other sites, extracts subtitles by checking embedded tracks, RapidOCR screen reading, or FunASR Chinese speech models, corrects homophone errors in context, and evaluates the script across three frameworks: narrative structure, viral five-dimension scoring, and derivative brainstorming.",
+    "At the end of a run, you receive the downloaded MP4, an SRT subtitle file, a corrected plain transcript, a three-perspective analysis report, and a structured Markdown script broken into labeled narrative sections with bolded key quotes. First-time setup requires downloading about 3 GB of speech models, after which local transcription runs quickly on your machine."
+  ],
+  "capabilities": [
+    "Downloads MP4 videos from Bilibili, YouTube, and Douyin links into a chosen local folder.",
+    "Extracts SRT subtitles via embedded streams, RapidOCR for burned-in captions, or FunASR Chinese speech recognition.",
+    "Fixes speech-recognition homophone mistakes, proper nouns, and punctuation using surrounding context.",
+    "Evaluates scripts across narrative structure, rhetorical devices, Viral-5D scores, and derivative brainstorming angles.",
+    "Reformats the transcript into readable story sections with short headings and highlighted golden quotes."
+  ],
+  "useCases": [
+    "You found a high-performing Douyin video and want its full spoken script plus a breakdown of why its opening hook works.",
+    "You need accurate Chinese subtitles and a clean article-style transcript from a 10-minute Bilibili tutorial.",
+    "You are building a swipe file of viral short-video scripts and want repeatable structure templates and fresh spin-off angles."
+  ],
+  "howItWorks": [
+    "Downloads the target video using a headless browser script for Douyin links or yt-dlp for Bilibili and YouTube.",
+    "Extracts an SRT subtitle file locally by checking embedded captions, reading burned-in text with RapidOCR, or transcribing audio with FunASR.",
+    "Merges subtitle lines into continuous prose and corrects speech-to-text typos, names, and punctuation.",
+    "Analyzes the corrected script through TextContent, Viral-5D, and Brainstorming frameworks to produce an analysis report.",
+    "Splits the transcript by narrative beats into a structured script with subheadings and bolded key lines."
+  ],
+  "requirements": [
+    "Python 3.9+ and FFmpeg installed locally",
+    "Python packages: yt-dlp, funasr, modelscope, torch, torchaudio, requests, pysrt, and python-dotenv (plus rapidocr-onnxruntime for burned-in subtitles)",
+    "About 3 GB of free disk space for FunASR Chinese speech models downloaded on first run",
+    "Node.js 18+ and a local Chrome, Edge, or Chromium browser to download Douyin videos"
+  ],
+  "examplePrompts": [
+    "Download this Douyin video, transcribe the Chinese audio, and break down its viral hook structure.",
+    "Extract and clean up the spoken script from this Bilibili link, then give me a structured transcript.",
+    "Analyze the copywriting style and rhetorical techniques in this YouTube video and suggest three spin-off ideas.",
+    "Check whether my local environment has FFmpeg, FunASR, and browser dependencies ready for video analysis."
+  ],
+  "tags": ["video analysis", "chinese", "transcription", "douyin", "copywriting"]
+}

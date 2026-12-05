@@ -1,0 +1,44 @@
+{
+  "tagline": "Analyzes X (Twitter) analytics CSVs to build 30-day content battle plans, 7-day execution reviews, and quarterly growth reports in Markdown.",
+  "overview": [
+    "Jayce Dashen X Battle Plan is a Chinese-language X (Twitter) analytics and growth-planning skill built for creators and account operators. By reading your exported X post CSV alongside a portable local JSON file called an account passport, it tracks account growth and execution across sessions without requiring any database or server.",
+    "Depending on what you upload, the skill automatically selects one of three modes: a First-Time Audit (if no passport exists), a 7-Day Execution Review (under 60 days since your last check-in), or a Quarterly Deep Review (60+ days later). Bundled Python scripts normalize both English and Chinese X CSV column headers, spot your highest-impression content types, flag pitfalls like reply-post ratios above 40%, grade plan execution from A to D, detect content fatigue, and pinpoint data-backed posting hours.",
+    "Each session delivers two files for your workflow: a structured Markdown battle-plan report (7, 9, or 11 chapters depending on the active mode) containing a 30-day or 7-day creation calendar, revised short-tweet templates, and measurable KPI targets, plus an updated passport JSON file to download and save locally for your next check-in."
+  ],
+  "capabilities": [
+    "Auto-detects First-Time, 7-Day Review, or Quarterly Review mode from your uploaded CSV and passport JSON.",
+    "Parses both English and Chinese X analytics CSV exports using bundled Python analysis scripts.",
+    "Identifies top-performing post formats, reply-rate bottlenecks, content fatigue, and best posting times from real metrics.",
+    "Grades plan adherence from A to D across long-form, short-post, and reply-ratio targets during check-ins.",
+    "Generates 7-, 9-, or 11-chapter Markdown battle plans with 30-day or 7-day content calendars and tweet templates.",
+    "Updates a portable local passport JSON file so multi-month growth trends carry cleanly across sessions."
+  ],
+  "useCases": [
+    "You exported 30+ days of X post analytics as a CSV and want a concrete 30-day content strategy and posting calendar in Chinese.",
+    "You followed last week's battle plan and want to upload your new CSV plus passport JSON to get an execution grade and adjusted 7-day focus.",
+    "Three months into growing your X account, you want a quarterly review checking whether your winning post formulas have evolved or fatigued."
+  ],
+  "howItWorks": [
+    "You upload your exported X analytics CSV—along with your saved passport JSON if you have done a previous check-in.",
+    "The agent detects the mode, asks a few quick questions about your goals or recent execution rate, and runs the Python CSV analysis scripts.",
+    "It builds a mode-specific Markdown report covering data findings, traffic strategy, creation calendar, tweet templates, and KPI targets.",
+    "It delivers both the dated Markdown battle plan and an updated passport JSON file for you to keep locally until the next review."
+  ],
+  "requirements": [
+    "An analytics CSV exported from X (Twitter) covering 7+ days (30+ days recommended for an initial strategy).",
+    "Python with the pandas library available to run the CSV analysis script.",
+    "Saving the generated passport JSON file locally and re-uploading it for future 7-day or quarterly reviews."
+  ],
+  "examplePrompts": [
+    "Analyze my exported X analytics CSV and build my first 30-day content battle plan.",
+    "Here is my new 7-day X CSV and my passport JSON—grade my execution and update next week's plan.",
+    "Run a quarterly deep review with my latest X CSV and passport file to spot content fatigue and best posting hours."
+  ],
+  "tags": [
+    "twitter",
+    "analytics",
+    "growth-strategy",
+    "chinese",
+    "csv"
+  ]
+}

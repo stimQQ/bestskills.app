@@ -1,0 +1,35 @@
+{
+  "tagline": "Writes tight, search-intent-matched blog introductions with clear practical stakes and section teasers.",
+  "overview": [
+    "SEO Skills Intro helps content writers, bloggers, and marketing teams draft concise opening paragraphs modeled on high-ranking Semrush-style articles and guides. Rather than writing generic throat-clearing openings, it focuses on matching what the searcher wants immediately, establishing practical relevance, and setting up a clear path into the rest of the post.",
+    "The skill brings four distinct structural templates—listicle, how-to guide, definition-first, and debate or evidence piece—paired with strict editing rules. It keeps sentences short at roughly 8 to 15 words, caps the opening at 80 to 120 words, uses light bolding for 2 to 4 hook phrases, and closes with a journey teaser that previews what the reader will learn.",
+    "Depending on what you need, it returns either paste-ready intro paragraphs or a complete top-of-post package with a proposed URL slug, article title, featured image alt text under 125 characters, and anchor-linked bullet points. It strictly avoids inventing statistics, market share figures, or legal claims that you did not supply."
+  ],
+  "capabilities": [
+    "Matches opening paragraphs to listicle, how-to, definition-first, or debate article formats.",
+    "Keeps introductions concise at 80 to 120 words with short, scannable sentences.",
+    "Ends every lead with a concrete journey teaser previewing upcoming sections or steps.",
+    "Generates optional URL slugs, titles, and accessible image alt text under 125 characters.",
+    "Produces anchor-linked summary bullets when you request a full top-of-post package.",
+    "Applies restrained bold hooks and avoids fabricated numbers or unsupported competitor claims."
+  ],
+  "useCases": [
+    "You finished outlining a 20-tool software roundup and need a crisp 100-word lead that explains why default options fall short.",
+    "You are updating a how-to guide and want an opening paragraph with an anchor-linked preview of each section.",
+    "You want to replace a rambling two-paragraph introduction with a tight definition-first opening that fits search intent."
+  ],
+  "howItWorks": [
+    "Gathers your topic, target keyword, search intent, reader goal, and article outline if you have one.",
+    "Selects the matching intro pattern from listicle, how-to, definition-first, or debate structures.",
+    "Drafts short, direct sentences that state the topic, explain why it matters practically, and tease the sections ahead.",
+    "Checks length, formatting, and factual accuracy before returning either the intro prose or a full slug-title-alt package."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Write a blog intro for a listicle titled 21 Best Search Engines for Privacy.",
+    "Draft a definition-first opening and full slug, title, and image alt package for an article on technical SEO.",
+    "Turn this H2 outline for a reverse image search guide into a tight 100-word intro with a journey teaser.",
+    "Rewrite this three-paragraph article lead so it frames a debate and previews the five questions our post answers."
+  ],
+  "tags": ["seo", "blogging", "copywriting", "intros", "content"]
+}

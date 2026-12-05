@@ -1,0 +1,36 @@
+{
+  "tagline": "Turns one product photo into a coherent single-shot video prompt or generated clip with strict product identity checks.",
+  "overview": [
+    "Product Motion Shot is a focused video-planning helper for e-commerce sellers, brand marketers, and creators working from a single product photo. Written in Chinese and replying in whichever language you use, it turns one reference image into a clear, continuous product motion shot rather than inflating a short clip into a multi-scene commercial.",
+    "Rather than combining dizzying camera spins with shifting product details, the skill first locks every visible fact in your reference image—silhouette, packaging, colors, logo placement, and environment—while refusing to guess unreadable labels or invent the hidden back of the product. It picks one visual goal and one primary camera movement, separates camera motion from subtle environmental motion, and structures the prompt as a clear start-to-finish timeline.",
+    "You can ask solely for a copy-ready motion prompt or confirm video generation using your host environment's built-in video tool, followed by a continuity check against the original product. It covers one continuous shot only and does not provide multi-scene video editing, background music, voiceovers, subtitles, or automatic paid retries."
+  ],
+  "capabilities": [
+    "Locks observable product silhouette, packaging, colors, and logo placement from your reference image without inventing hidden sides.",
+    "Chooses one focused camera movement—such as a slow push-in for texture or gentle side track for depth—instead of chaotic motion.",
+    "Separates camera movement, stable product posture, and subtle environmental motion into a clear start, middle, and ending timeline.",
+    "Adapts duration and resolution to your host video model without inventing unsupported parameters or vague quality slogans.",
+    "Checks generated clips for visual continuity and revises only the requested motion, timing, or framing."
+  ],
+  "useCases": [
+    "You have one clean photo of a skincare bottle and want a five-second push-in shot highlighting glass texture.",
+    "You want a ready-to-paste video prompt for an e-commerce product hero clip without the label mutating mid-shot.",
+    "A generated product clip drifted in shape or lighting and you want a targeted revision that preserves approved elements."
+  ],
+  "howItWorks": [
+    "Inspects your supplied product image to confirm visible shape, packaging, markings, and current placement, asking you to pick one hero image if multiple conflict.",
+    "Decides what detail the shot should reveal and selects one primary camera move alongside restrained environmental motion.",
+    "Writes a sequential prompt covering opening framing, main movement and pacing, and final resting frame.",
+    "Either hands back the text prompt or runs your host's video-generation tool after your confirmation, then checks the output for continuity."
+  ],
+  "requirements": [
+    "A reference photo of the product",
+    "A video-generation tool in your AI host if you want to render the clip rather than receive only the text prompt"
+  ],
+  "examplePrompts": [
+    "Turn this product photo into a short continuous video shot slowly pushing in to show the brushed metal finish.",
+    "Write a product motion prompt for this sneaker image with a gentle side move and stable product framing.",
+    "Generate a short motion clip from this reference bottle and check that the front label stays accurate."
+  ],
+  "tags": ["product video", "e-commerce", "video prompts", "chinese", "motion"]
+}

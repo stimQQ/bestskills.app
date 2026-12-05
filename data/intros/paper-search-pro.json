@@ -1,0 +1,48 @@
+{
+  "tagline": "Searches up to eight academic databases, scores paper relevance in parallel, and builds interactive HTML reports with BibTeX and PRISMA-S logs.",
+  "overview": [
+    "Paper Search Pro helps researchers, graduate students, and analysts run structured academic literature searches in English and Chinese. Across four depth tiers from a five-minute quick scan to a systematic-review preparation audit, it retrieves papers, removes duplicates, scores relevance, and builds a full report with citations you can open in any browser.",
+    "The skill combines OpenAlex as its primary index with automatic boosters for medicine (PubMed), computer science and AI (arXiv and OpenReview), influential-citation enrichment (Semantic Scholar), and funder or trial metadata (CrossRef). For Chinese queries, it adds NSSD for social sciences and CSSCI coverage and yiigle for Chinese medical journals, filters by CAS partitions, JCR Impact Factor, or SJR quartiles, and exports paste-ready search strings for subscription databases like CNKI, Wanfang, Web of Science, and Scopus.",
+    "Python helper scripts handle API retrieval, deduplication, saturation estimation, and formatting, while parallel agent sub-tasks score papers on a 0-to-10 rubric without needing a separate LLM API key. It delivers a browser-ready HTML report, Markdown summary, BibTeX, RIS, CSV, and a 16-item PRISMA-S transparency log, though it does not download full-text PDFs or scrape closed subscription libraries like CNKI."
+  ],
+  "capabilities": [
+    "Run literature searches across four depth tiers from quick scan to systematic-review audit",
+    "Query OpenAlex, PubMed, arXiv, OpenReview, Semantic Scholar, CrossRef, NSSD, and yiigle",
+    "Filter or label papers by CAS journal partitions, JCR quartiles, and SJR quartiles",
+    "Classify papers in parallel batches and estimate topic saturation to guide citation chasing",
+    "Export paste-ready boolean search strings for PubMed, Web of Science, Scopus, CNKI, and Wanfang",
+    "Generate interactive HTML reports, Markdown summaries, BibTeX, RIS, CSV, and PRISMA-S logs"
+  ],
+  "useCases": [
+    "You are starting a literature review and want 60 to 180 deduplicated, scored papers organized into an executive summary and citation files.",
+    "You are researching a Chinese social-science or medical topic and need NSSD or yiigle results alongside ready-to-paste CNKI search queries.",
+    "You want only papers from top CAS Tier 1 or JCR Q1 journals without wasting time classifying off-tier articles.",
+    "You are preparing a systematic review and need a PRISMA-S log plus tailored search strategies for subscription databases."
+  ],
+  "howItWorks": [
+    "The agent chooses a search tier, detects query language and discipline signals, and separates journal-tier filters from topic keywords using PICO, SPIDER, or concept blocks.",
+    "Python helper scripts fetch records from OpenAlex and relevant domain or Chinese boosters, then merge and deduplicate them by DOI and normalized title.",
+    "Up to five parallel sub-tasks score the papers in batches against a relevance rubric, and a saturation script estimates how completely the pool has been covered.",
+    "If coverage is low on deeper tiers, the agent chases references and citations from top-scoring papers and enriches leading results with Semantic Scholar and CrossRef data.",
+    "Finally, it writes an executive summary, renders an HTML report and BibTeX/RIS/CSV exports, records a PRISMA-S log, and opens the report in your browser."
+  ],
+  "requirements": [
+    "Python 3 installed locally",
+    "A free OpenAlex API key and an NCBI email address saved in ~/.paper-search-pro/config.yaml",
+    "Optional free NCBI, Semantic Scholar, and CrossRef credentials for higher rate limits and citation enrichment",
+    "A one-time script fetch to cache local CAS, JCR, and SJR data if filtering by journal tier"
+  ],
+  "examplePrompts": [
+    "Run a standard literature search on working memory training interventions for older adults and open the HTML report.",
+    "Find 5 or 6 foundational papers plus recent studies on prospect theory in decision making as a quick scan.",
+    "Search Chinese and English literature on emotion regulation filtered to CAS Tier 1 journals and export a BibTeX file.",
+    "Prepare an audit-tier literature search on low-FODMAP dietary interventions for adult IBS with PRISMA-S logs and database search strings."
+  ],
+  "tags": [
+    "literature-review",
+    "academic-search",
+    "prisma",
+    "bibtex",
+    "research"
+  ]
+}

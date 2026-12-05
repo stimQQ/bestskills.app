@@ -1,0 +1,38 @@
+{
+  "tagline": "Saves WeChat Official Account articles locally as both clean searchable Markdown and an offline-ready HTML archive with images.",
+  "overview": [
+    "WeChat Article Fetch helps researchers, lawyers, writers, and archivists save WeChat Official Account articles (from mp.weixin.qq.com) onto their own computer before temporary share links expire or posts are deleted. Built around Chinese WeChat articles, it stores every saved piece in a timestamped folder so you can keep both readable notes and an exact visual record.",
+    "A single run creates two complementary outputs: a clean Markdown version with small decorative icons filtered out for easy searching and quoting, and a full HTML original with every image downloaded locally so you can double-click and verify the exact page offline. Its Node.js fetcher handles WeChat-specific hurdles automatically, extracting real image addresses from data-src attributes, decoding escaped query strings, matching multiple qpic.cn image domains, and naming files from wx_fmt parameters.",
+    "By default, it fetches pages directly over HTTP with no third-party dependencies, and switches automatically to a Playwright headless browser with retries if a link requires JavaScript rendering or triggers a verification wall. Afterward, it checks for missing local images or leftover remote URLs so you know immediately whether the archive is complete; use is limited to personal study and research."
+  ],
+  "capabilities": [
+    "Downloads WeChat Official Account articles from mp.weixin.qq.com into organized timestamped local folders.",
+    "Outputs both a clean Markdown file for quoting and a full-fidelity HTML archive readable offline.",
+    "Saves article images locally, filtering decorative icons in Markdown while preserving every asset in HTML.",
+    "Starts with zero-dependency HTTP fetching and switches automatically to Playwright browser rendering on errors.",
+    "Verifies completed archives by reporting missing local images, leftover external links, or deleted-post pages."
+  ],
+  "useCases": [
+    "Someone sent you a WeChat article with a temporary link and you need to archive it immediately before it expires.",
+    "You are collecting legal commentary or policy notices from WeChat and need both searchable Markdown and offline HTML proof.",
+    "You want to pull a WeChat post's text and photos into a local folder for later editing or citation."
+  ],
+  "howItWorks": [
+    "Runs the Node.js fetch script against your WeChat article URL, using direct HTTP requests first for speed.",
+    "Switches automatically to Playwright with retries if the page fails to load or shows an environment check.",
+    "Extracts article text, downloads images from WeChat image hosts with proper file extensions, and rewrites image paths locally.",
+    "Saves the Markdown file, offline HTML file, and asset folders, then prints a verification summary of any missing images."
+  ],
+  "requirements": [
+    "Node.js installed on your computer",
+    "Playwright with Chromium (npx playwright install chromium) as an optional fallback when direct HTTP fetching is blocked",
+    "Internet access to download the WeChat article and its embedded images"
+  ],
+  "examplePrompts": [
+    "Save this WeChat Official Account article link to my articles folder in both Markdown and offline HTML.",
+    "Fetch this mp.weixin.qq.com post right away before the tempkey link expires, and verify all images downloaded.",
+    "Grab only the Markdown version of this WeChat article so I can quote it in my research notes.",
+    "Archive this WeChat article using the browser fallback mode because direct HTTP failed."
+  ],
+  "tags": ["wechat", "web archiving", "markdown", "html", "chinese"]
+}

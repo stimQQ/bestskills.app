@@ -1,0 +1,47 @@
+{
+  "tagline": "Turns web links, PDFs, images, and code into fact-checked Chinese study notes and searchable interactive HTML cards.",
+  "overview": [
+    "Built in Chinese for students, developers, and lifelong learners digesting dense articles, PDFs, diagrams, or source code, this skill converts raw inputs into structured study guides. A single pipeline command processes one or multiple URLs, PDF, Word, or Markdown files, images via OCR, or code files in Python, JavaScript, TypeScript, Java, C, Go, and Rust, outputting both a Markdown note and a standalone interactive HTML page.",
+    "Before generating notes, the skill strips web clutter like navigation bars, ads, and tip prompts, then runs a Truth Anchoring fact-check. It pulls key factual claims, dates, and API details, runs live web searches against the current year to verify them, and explicitly tags questionable lines as outdated, disputed, or unverified. For visual style, technical topics get a clean modern layout, while classic Chinese philosophy, history, or literature inputs automatically trigger a traditional ink-wash aesthetic using serif Chinese fonts.",
+    "Each finished study folder contains only two files: a Markdown summary and an interactive HTML card equipped with strict keyword search, a Mermaid concept map, and five to eight FAQs. If you also want to chat with an AI tutor in the browser sidebar, you will need to start the bundled local Python relay script with an OpenAI-compatible API key."
+  ],
+  "capabilities": [
+    "Ingests single or multiple URLs, PDFs, Word docs, images via OCR, and source code in one run.",
+    "Strips ads, menus, social widgets, and donation prompts automatically before analyzing source content.",
+    "Fact-checks key claims and dates via live web search, tagging outdated, disputed, or unverified statements.",
+    "Switches automatically between modern clean styling for tech topics and traditional ink-wash styling for Chinese classics.",
+    "Outputs a Markdown card and an interactive HTML page with strict search filtering, Mermaid maps, and FAQs.",
+    "Supports an optional browser-based AI tutor sidebar powered by a local Python relay server."
+  ],
+  "useCases": [
+    "You want to study a long technical blog post alongside a companion PDF and turn both into one clean, fact-checked study card.",
+    "You are reading classical Chinese texts like the Analects or Dao De Jing and want notes rendered in a traditional ink-wash layout.",
+    "You inherited an unfamiliar Python or Go repository and want an annotated study guide with a Mermaid architecture map and FAQs.",
+    "You are reviewing older tutorials and want outdated API usage or unverified claims flagged before you memorize them."
+  ],
+  "howItWorks": [
+    "You run the Python pipeline script with one or more URLs, PDFs, images, or code files as input.",
+    "The ingestion stage scrapes pages, runs OCR on images if needed, and removes ads, navigation menus, and marketing noise.",
+    "The agent extracts key factual claims and checks them via web search, marking any outdated, disputed, or unconfirmed points.",
+    "It builds a Markdown study note and an interactive HTML card with built-in search, Mermaid diagram, and FAQs in either modern or ink-wash style.",
+    "Optionally, you can launch the local Python mentor relay script to ask follow-up questions in the HTML page's tutor sidebar."
+  ],
+  "requirements": [
+    "Python 3.8 or newer",
+    "Bundled Python dependencies (requests, beautifulsoup4, rapidocr_onnxruntime, pypdf, html2text, DrissionPage, python-docx, Pillow, opencv-python-headless, tqdm, rich, cryptography, plus pywin32 on Windows)",
+    "Optional: Running the local mentor relay script (scripts/mentor_relay.py) with an OpenAI-compatible LLM API key for interactive browser Q&A",
+    "Chinese-language reading comfort (instructions, fact-check labels, and default outputs are written in Chinese)"
+  ],
+  "examplePrompts": [
+    "Absorb this technical article URL and my local architecture diagram PNG into a fact-checked study card.",
+    "Turn this PDF paper and Python script into an interactive HTML knowledge card with a Mermaid map.",
+    "Generate a classical Chinese ink-wash study note for this chapter of the Zhuangzi with FAQs.",
+    "Check the claims in these two tutorials against current 2026 facts and save the cleaned notes."
+  ],
+  "tags": [
+    "study-notes",
+    "fact-checking",
+    "chinese",
+    "html-cards"
+  ]
+}

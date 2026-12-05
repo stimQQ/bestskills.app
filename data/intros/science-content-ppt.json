@@ -1,0 +1,42 @@
+{
+  "tagline": "Turns Chinese science and tech explainers into animated slide-style HTML decks and flat-UI flow diagrams.",
+  "overview": [
+    "Science Content PPT is built for educators, technical writers, and video presenters—primarily in Chinese—who want to convert dense explanatory text into animated, slide-style web pages for screen recording or classroom demos. Instead of leaving you with plain bullet points, it outputs a self-contained single-page HTML presentation you can open directly in a browser.",
+    "The workflow operates in two modes backed by more than 30 built-in HTML templates. In its default presentation mode, it enlarges typography, adds color and emphasis styling for video narration, replaces raw emojis with flat UI icons such as Font Awesome or Lucide, applies one of 25+ curated slide layouts based on your topic—like comparisons, step flows, or warning themes—and injects a JavaScript fix that clones animated elements so transitions replay cleanly every time you switch slides.",
+    "Once a presentation page exists, a second flowchart mode can merge pairs of adjacent slides and restyle them into flat-UI architecture diagrams using 14 specialized templates originally modeled around neural networks, vectors, and hardware pipelines. Because flowchart mode only restyles an existing generated page, you must build the slide version first before switching views."
+  ],
+  "capabilities": [
+    "Converts Chinese or technical explainer text into animated single-page HTML slide decks",
+    "Applies emphasis styling and replaces emojis with vector UI icons suited for video demos",
+    "Selects from over 25 built-in slide templates matched to comparisons, steps, or alerts",
+    "Injects a DOM-cloning script fix so slide animations replay cleanly on every page change",
+    "Restyles generated slides into flat-UI flow and architecture diagrams using 14 animation templates"
+  ],
+  "useCases": [
+    "You wrote a Chinese explainer on the OSI seven-layer model and want an animated slide webpage to record a video over.",
+    "You need a clean, browser-ready comparison deck with large highlighted text for an online tech talk.",
+    "You already generated a slide webpage and want to convert it into horizontal flat-UI process cards."
+  ],
+  "howItWorks": [
+    "Wraps your science or technical text in a structured prompt that emphasizes readability, icons, and staggered fade-in animations.",
+    "Generates an initial single-page HTML slide presentation and inserts a JavaScript fix so animations reset on slide changes.",
+    "Reads template summaries and rebuilds the deck using the best-matching built-in PPT template for your content type.",
+    "Optionally merges slide pairs and restyles them into a flat-UI flowchart when you ask for a diagram view."
+  ],
+  "requirements": [
+    "A modern web browser to view and present the generated standalone HTML files"
+  ],
+  "examplePrompts": [
+    "Turn this Chinese explanation of the OSI 7-layer network model into an animated PPT-style HTML page.",
+    "Generate a comparison slide webpage explaining TCP versus UDP, using large readable text for video recording.",
+    "Rebuild my generated presentation using a step-by-step flowchart template from the built-in level2 library.",
+    "Convert the presentation webpage we just created into a flat-UI flowchart."
+  ],
+  "tags": [
+    "slides",
+    "animation",
+    "html",
+    "education",
+    "diagrams"
+  ]
+}

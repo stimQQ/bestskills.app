@@ -1,0 +1,47 @@
+{
+  "tagline": "Manages Russian Telegram ad deals from contract review and DOCX drafting to ERID labeling checks, invoices, and UPD XML.",
+  "overview": [
+    "Blogger Ads Skill is a Russian-language deal-management assistant for bloggers, advertisers, and agencies running paid ad placements on Telegram. Built around Russian advertising and business rules for sole proprietors and companies, it guides a deal from initial terms and contract review through creative approval, mandatory ad labeling, publication readiness, invoicing, and closing paperwork.",
+    "Instead of mixing drafts, ad copy, and notes in one chat, it tracks each deal in a structured external folder using local Python scripts run via uv. It checks counterparty contracts against your interests, generates separate Word contracts, technical briefs, and creative appendices from built-in templates, verifies exact hyperlink URLs inside documents, separates creative fingerprints from ERID ad tokens, and produces printable invoices plus XSD-validated universal transfer document XML files for accounting.",
+    "You finish with versioned contracts, verified link maps, readiness checklists, and accounting files ready for manual signing or upload. Note that all guides and templates are in Russian for Russian legal and tax workflows, and the skill never signs contracts, submits ORD ad reports, or sends files to counterparties on its own."
+  ],
+  "capabilities": [
+    "Adapts contract reviews and deal terms to protect your side whether you act as blogger, advertiser, or agency.",
+    "Tracks deal stages, open questions, and immutable source files in a local JSON state file across conversations.",
+    "Generates separate Word contracts, briefs, creative appendices, and addendums while checking for unfilled placeholders before final delivery.",
+    "Imports creative text and link tables verbatim, verifies embedded PDF or Word URLs, and tracks ERID labeling separately.",
+    "Produces printable invoices and Russian seller-title UPD XML files validated against official tax schemas without sending EDO transmissions.",
+    "Checks publication readiness, updates deadline reminders, and runs a final file-verification check before delivering any package."
+  ],
+  "useCases": [
+    "You run a Telegram channel and received an advertiser's draft contract that needs a line-by-line review for hidden risks and missing terms.",
+    "You are an agency coordinating a Telegram ad placement and need separate Word contracts, creative appendices, and ERID tracking without overwriting prior versions.",
+    "You need to prepare a Russian invoice and an XSD-valid universal transfer document XML file for a completed ad placement.",
+    "You want a pre-publication check to confirm that the creative, destination links, ERID token, and payment conditions are all verified before posting."
+  ],
+  "howItWorks": [
+    "Identifies your role—blogger, advertiser, or agency—and initializes a local deal folder and state file using the bundled Python tools.",
+    "Compares incoming documents or asks targeted intake questions to fill missing company details, dates, amounts, and legal conditions.",
+    "Drafts separate Word agreements and appendices from templates or imports exact creative copy and link maps with SHA-256 fingerprints.",
+    "Generates HTML or PDF invoices and schema-checked UPD XML accounting files, verifying every hyperlink inside output files.",
+    "Checks publication readiness, sets agreed deadline reminders with available tools, and runs a final handoff verification before presenting links."
+  ],
+  "requirements": [
+    "uv package manager and Python 3.11 or newer to run the bundled document, link-checking, and accounting scripts",
+    "Google Chrome or Chromium installed locally if you want to convert HTML invoices or reports into PDF files",
+    "Russian business registration details and access to an external ORD or EDO service for actual token issuance, signing, and filing"
+  ],
+  "examplePrompts": [
+    "Start a new Telegram ad deal on the blogger's side, check what information is missing, and draft the contract and creative appendix.",
+    "Review this advertiser's Word contract and tell me which clauses put our agency at risk before we sign.",
+    "Check whether tomorrow's Telegram ad post is cleared to publish—verify the creative version, links, and ERID status.",
+    "Generate an invoice and an XSD-validated UPD XML file for our completed Telegram placement."
+  ],
+  "tags": [
+    "telegram ads",
+    "contracts",
+    "russian",
+    "invoicing",
+    "ad labeling"
+  ]
+}

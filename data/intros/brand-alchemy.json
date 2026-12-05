@@ -1,0 +1,37 @@
+{
+  "tagline": "Interviews founders, applies sound-symbolism naming frameworks, and runs live DNS and RDAP checks to find available brand domains.",
+  "overview": [
+    "Brand Alchemy is built for startup founders, indie makers, and marketers naming a new product or sharpening an existing brand identity from the ground up. Instead of spitting out random generic lists on the very first prompt, it slows down and acts like an experienced brand strategist and linguistic naming specialist.",
+    "It starts with a mandatory four-question discovery interview about what you are building, who feels the problem most, what customers use today, and your brand's voice. It then consults built-in positioning and phonosemantics playbooks to craft over twenty categorized candidates using sound symbolism and word-root blending, narrows them to five to seven finalists via a four-part Diamond Test, and runs a Python script to verify live domain availability.",
+    "You finish with verified domain availability results across extensions like .com, .ai, .io, .in, and .tech—never guessed—alongside clear phonetic and linguistic breakdowns for every finalist name, a focused positioning statement, a compelling sales narrative, a category point of view, and practical visual identity system recommendations ready for your upcoming brand launch."
+  ],
+  "capabilities": [
+    "Runs a structured four-question discovery interview before brainstorming any brand names.",
+    "Applies positioning and category-design frameworks alongside sound-symbolism rules like plosives, fricatives, and morpheme blending.",
+    "Generates twenty or more categorized name ideas and filters them down to five to seven scored finalists.",
+    "Explains the linguistic and phonetic reasoning behind every recommended name candidate.",
+    "Checks real-time domain availability across .com, .ai, .io, .in, .tech, and other extensions using a bundled Python script.",
+    "Delivers a complete brand identity summary covering positioning, sales narrative, category stance, and visual direction."
+  ],
+  "useCases": [
+    "You are launching a developer tool and want twenty distinctive, pronounceable name ideas checked against live .com and .ai domains.",
+    "Your current startup name feels generic and you want a structured positioning and naming rethink before rebranding.",
+    "You want to understand why certain sounds evoke speed, precision, or warmth before picking a product name."
+  ],
+  "howItWorks": [
+    "Pauses to ask four discovery questions covering your product, target audience, current customer alternative, and brand personality.",
+    "Reads internal brand-strategy and naming-science guides, then generates twenty-plus names grouped by phonetic style.",
+    "Scores candidates with the Diamond Test (distinctiveness, fluency, relevance, energy) to select the top five to seven names.",
+    "Executes scripts/domain_checker.py using DNS lookups and RDAP fallback to verify domain status and presents the final brand package."
+  ],
+  "requirements": [
+    "Python 3 installed to run the bundled domain_checker.py verification script.",
+    "Internet access so the script can perform live DNS and RDAP domain availability checks."
+  ],
+  "examplePrompts": [
+    "Help me name my new B2B invoice-automation startup and check .com and .ai domain availability.",
+    "Walk me through your brand discovery interview and create positioning plus five finalist names for a developer analytics tool.",
+    "Check whether these six brand name candidates have available .com, .io, or .tech domains and explain their sound symbolism."
+  ],
+  "tags": ["naming", "branding", "domains", "positioning", "startups"]
+}

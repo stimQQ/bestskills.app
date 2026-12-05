@@ -1,0 +1,40 @@
+{
+  "tagline": "Audits your Xiaohongshu profile and rewrites your bio so visitors understand your value within three seconds.",
+  "overview": [
+    "Xiaohongshu Profile is designed for Chinese-language creators, freelancers, and small brands trying to turn profile visitors into followers or inquiries on Xiaohongshu (Little Red Book). From your nickname, bio, avatar description, pinned posts, or profile screenshots, it checks whether a new visitor can tell in three seconds who you are, who you help, and what to do next.",
+    "Rather than offering vague branding slogans or promising viral follower growth, it runs a seven-point audit covering first-glance clarity, target audience, specific outcomes, grounded trust signals, next-step calls to action, pinned post structure, and tone consistency. It strips out empty bragging and abstract buzzwords in favor of short, concrete positioning.",
+    "For full audits, you receive a first-impression verdict, top issues ranked by priority, an ordered fix list, four distinct bio rewrites—professional, conversational, conversion-focused, and personal brand—and three pinned-post suggestions. If you only ask for a bio rewrite, it skips the full audit and delivers five bio options with a brief recommendation."
+  ],
+  "capabilities": [
+    "Evaluates Xiaohongshu profiles across seven clarity, trust, positioning, and conversion criteria",
+    "Ranks profile weaknesses and gives a step-by-step priority list of what to fix first",
+    "Rewrites Chinese bios in four distinct tones: professional, friendly, conversion, and personal brand",
+    "Suggests three pinned-post topics designed to answer a first-time visitor's main questions",
+    "Switches to a compact five-bio-options format when you only want bio rewrites"
+  ],
+  "useCases": [
+    "People view your Xiaohongshu posts but rarely follow, and you want to find out what confuses visitors on your profile.",
+    "You are launching a niche service account and need a clear Chinese bio plus three pinned post ideas.",
+    "Your current bio tries to speak to everyone at once and needs sharper, more credible positioning."
+  ],
+  "howItWorks": [
+    "Reviews your nickname, bio, pinned post titles, target audience, or profile description without inventing metrics.",
+    "Scores how clearly a stranger can grasp your identity, audience, solved problem, proof, and next action in three seconds.",
+    "Identifies the highest-impact gaps and removes vague values, overpromising, or overly broad targeting.",
+    "Outputs a prioritized fix list, four tailored Chinese bio rewrites, and pinned-post suggestions."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Audit my Xiaohongshu profile: here is my current bio, nickname, and three pinned post titles.",
+    "Rewrite my Xiaohongshu bio in four styles for a nutrition coach helping busy office workers.",
+    "Only rewrite my Xiaohongshu bio into five concise options and recommend the clearest one.",
+    "Visitors are not messaging me after reading my posts—check if my profile positioning is unclear."
+  ],
+  "tags": [
+    "xiaohongshu",
+    "profile",
+    "bio",
+    "chinese",
+    "social-media"
+  ]
+}

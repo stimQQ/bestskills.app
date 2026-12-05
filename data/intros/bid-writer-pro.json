@@ -1,0 +1,47 @@
+{
+  "tagline": "Turn Chinese tender documents into formatted technical bid proposals in Word, tailored to scoring criteria and industry standards.",
+  "overview": [
+    "This Chinese-language bidding assistant automates the drafting and formatting of technical tender proposals across industries including IT, construction, healthcare, education, manufacturing, logistics, consulting, and general commercial services. It is built for bid writers, pre-sales engineers, and project managers who prepare formal technical responses to Chinese government or enterprise procurement tenders.",
+    "Before writing, the workflow reads your tender file (PDF, Word, Excel, or text), detects the industry, and consults built-in sector guides—or searches online to create a new guide if the industry is missing. Local Python scripts convert the tender into Markdown, extract scoring weights and qualification rules, build a four-level outline weighted by score points, generate chapter drafts, check target word counts by formula, run an AI-cleanup script, and insert image, table, and certificate placeholders.",
+    "It outputs a finished Word document styled to government, enterprise, or highway engineering standards alongside a timestamped folder of intermediate files for easy debugging and review. Scanned image PDFs must be converted with OCR beforehand, and you still need to replace all inserted placeholders with real diagrams, project tables, and scanned company certificates."
+  ],
+  "capabilities": [
+    "Parses PDF, Word, Excel, and text tenders into structured Markdown while flagging scanned PDFs",
+    "Detects the tender industry automatically and builds new sector guides via web search if needed",
+    "Extracts scoring rubrics and qualification rules to allocate chapter word counts by weight",
+    "Generates four-level outlines, chapters, covers, tables of contents, and formatted Word files",
+    "Checks section lengths against a page-count formula and runs a cleanup script for natural phrasing",
+    "Inserts standardized placeholders showing where charts, project tables, and certificates belong"
+  ],
+  "useCases": [
+    "You received a 100-page municipal IT tender PDF and need a complete technical proposal structured directly around its scoring table.",
+    "You want to extract only the scoring criteria, mandatory qualifications, and a weighted outline before your team writes the bid.",
+    "You already drafted bid chapters in Markdown and need them cleaned up and formatted into a government-standard Word document.",
+    "You have an existing Word proposal whose fonts, margins, line spacing, and headings need uniform formatting."
+  ],
+  "howItWorks": [
+    "Inspects your tender document to determine the industry and loads matching knowledge files from the templates folder, or searches the web to create one.",
+    "Runs Python scripts to convert the tender to Markdown, extract scoring criteria and key requirements, and generate a score-weighted four-level outline for your review.",
+    "Generates section drafts, verifies target word counts, applies an AI-trace cleanup script, and marks locations for images, tables, and certificates.",
+    "Builds the cover page and table of contents, exports a styled .docx file under government, enterprise, or highway rules, and stores debug drafts in a timestamped folder."
+  ],
+  "requirements": [
+    "Python 3 with python-docx, pdfplumber, openpyxl, PyPDF2, jieba, pandas, and pywin32 installed",
+    "Chinese system fonts (SimSun, SimHei, and FangSong_GB2312) installed on Windows or macOS",
+    "OCR preprocessing if your input tender is a scanned image PDF",
+    "Internet access only if the tender belongs to an industry without a local template guide"
+  ],
+  "examplePrompts": [
+    "Generate a full technical bid proposal in Word from this smart-traffic tender PDF using government formatting.",
+    "Extract the scoring criteria, technical requirements, and a four-level outline from this tender document first.",
+    "Convert this folder of tender DOCX files to Markdown and build a weighted chapter outline.",
+    "Apply government bid formatting rules to our existing technical proposal Word file."
+  ],
+  "tags": [
+    "bidding",
+    "docx",
+    "proposals",
+    "procurement",
+    "chinese"
+  ]
+}

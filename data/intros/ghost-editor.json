@@ -1,0 +1,48 @@
+{
+  "tagline": "Turns raw talking-head phone takes into edited vertical reels with best-take cuts, synced captions, motion graphics, and sound.",
+  "overview": [
+    "Created for solo creators, educators, and marketers making vertical short-form video for Instagram, TikTok, or YouTube Shorts, this local video-editing pipeline transforms messy phone recordings filled with retakes, pauses, and false starts into finished 1080x1920 vertical reels. It runs through a local coding agent on your computer rather than web chat apps.",
+    "Rather than blindly slicing clips or covering your face with generic templates, it combines Whisper word-level transcription, face tracking, pause trimming, and HyperFrames motion rendering. You can pick from 19 named visual styles—such as Clean OS, RESULT, Face RESULT, Whiteboard, Seoul list, Kinetic doc, or News Package—or seven presets, and the workflow remembers your past editing corrections as persistent taste rules.",
+    "Before any slow full-quality render runs, the editor builds an interactive HTML approval sheet showing frames at every cut and graphic beat, followed by a fast 720p phone preview. Automated checks also enforce audio loudness targets, caption contrast, and B-roll budgets, though landscape screen recordings remain outside its intended scope."
+  ],
+  "capabilities": [
+    "Transcribe raw multi-take talking-head recordings and select the cleanest take per sentence",
+    "Trim pauses and optionally denoise outdoor audio while keeping lip-synced frame alignment",
+    "Track the speaker's face so captions, cards, and overlays never cover eyes or chin",
+    "Render reels in 19 distinct visual styles or reverse-engineer the pacing of a reference video",
+    "Verify stock or personal B-roll against your channel rules and match its color to the speaker",
+    "Generate an HTML approval sheet and 720p preview video before rendering the 1080p master",
+    "Run automated audio loudness, caption readability, and visual quality checks before delivery"
+  ],
+  "useCases": [
+    "You recorded a three-minute talking-head video on your phone with multiple false starts and need a tight 45-second Instagram Reel.",
+    "You want to turn a spoken tutorial or product review into a structured Whiteboard, Product page, or Clean OS edit with synced captions.",
+    "You have a reference reel whose visual rhythm you like and want your own raw clip edited in a matching style.",
+    "You need a repeatable short-form editing workflow that remembers preferences like fewer punch-in zooms or larger captions."
+  ],
+  "howItWorks": [
+    "Prepares and normalizes your vertical footage, runs Whisper transcription to map every take by word timestamp, and tracks face coordinates across the video.",
+    "Selects the best takes, plans motion scenes, captions, memes, and sound effects in a reel plan, and checks any B-roll clips against your content rules.",
+    "Compiles a HyperFrames HTML composition and generates an approval sheet with snapshots at every cut and graphic beat for your review.",
+    "Renders a quick 720p preview for your sign-off, then produces the final 1080x1920 H.264 master and runs automated audio and visual quality audits."
+  ],
+  "requirements": [
+    "A local computer (macOS recommended; Windows requires Git Bash) running a local coding agent that can execute shell scripts and access your video files",
+    "FFmpeg, Node.js (for HyperFrames rendering), and Python 3 with Whisper transcription tools",
+    "A Google Gemini API key (free tier works) for B-roll line/people verification, personal footage tagging, and reference video analysis",
+    "An ElevenLabs API key (optional) only if generating narrated explainer reels without camera footage"
+  ],
+  "examplePrompts": [
+    "Edit ~/Downloads/my-video.mov into a 60-second vertical reel in the Clean OS style.",
+    "Pick the best takes from this raw talking-head clip, remove pauses, and build an approval sheet in Whiteboard style.",
+    "Make my phone recording look like the pacing and style of ~/Downloads/reference-reel.mp4.",
+    "Cut these first-person POV clips into a fast-paced vertical montage with captions and sound effects."
+  ],
+  "tags": [
+    "video-editing",
+    "reels",
+    "captions",
+    "short-form",
+    "talking-head"
+  ]
+}

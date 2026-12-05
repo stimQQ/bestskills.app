@@ -1,0 +1,45 @@
+{
+  "tagline": "Builds evidence-backed Chinese GEO ranking and comparison articles tailored for major AI search engines.",
+  "overview": [
+    "Yao GEO Ranking Article Builder is a Chinese-language content production skill designed for marketing teams and GEO writers creating 'best', 'top', 'alternatives', 'vs', and scenario-based buying guides. It is specifically tuned for citation preferences across Chinese AI platforms including DeepSeek, Doubao, Qwen, Kimi, and Yuanbao, covering sectors such as SaaS, CRM, consumer goods, education, healthcare, and B2B services.",
+    "Unlike promotional listicles that automatically put the sponsor at number one without proof, the skill enforces an evidence-first method. It separates public verifiable facts from unconfirmed claims, checks source URL reachability with a Python script, screens real competitors, defines weighted evaluation criteria, and moves backend diagnostics or keyword maps into an appendix so the main piece reads like a genuine editorial article.",
+    "Using its bundled rendering script, a single Markdown master compiles into four synchronized deliverables: Markdown, white-background HTML with a sticky table of contents, A4 PDF, and fixed-layout Word (.docx) engineered to keep wide tables from overflowing. It refuses to bypass logins or paywalls, and will not fabricate competitors, awards, prices, or unverified rankings."
+  ],
+  "capabilities": [
+    "Structures 'best', 'top', 'alternatives', 'vs', and persona-driven buying guides with transparent scoring criteria.",
+    "Audits source URL reachability using a bundled Python check script and flags unverifiable claims.",
+    "Adapts structure and citation style for DeepSeek, Doubao, Qwen, Kimi, and Yuanbao.",
+    "Prevents biased rankings by requiring multi-source proof before placing any target brand first.",
+    "Compiles one Markdown article into synchronized Markdown, sticky-menu HTML, A4 PDF, and formatted Word files."
+  ],
+  "useCases": [
+    "You need an objective Chinese comparison guide of top CRM tools for mid-sized teams that AI search engines can cite accurately.",
+    "You are writing a 'Brand A vs. alternatives' article and want verified pricing, integration limits, and a clear selection matrix.",
+    "You want a complete deliverable pack—web HTML, print A4 PDF, and editable Word—generated cleanly from one verified Markdown draft.",
+    "Your team needs to publish scenario-based buying recommendations without exposing internal SEO briefs or unsupported marketing claims."
+  ],
+  "howItWorks": [
+    "You supply a brand brief, target category, competitor list, keywords, and verifiable public sources such as product docs, pricing pages, or reports.",
+    "The agent audits data availability, verifies live URLs, defines 4 to 6 weighted evaluation dimensions, and plans keyword and platform coverage.",
+    "It writes a complete Chinese ranking article with a direct verdict, methodology table, competitor reviews, buying risks, FAQs, and source citations, placing research tables in the appendix.",
+    "It runs the bundled Python pack renderer to produce synchronized Markdown, HTML, PDF, and Word files and checks tables for layout overflow."
+  ],
+  "requirements": [
+    "Python 3 with the markdown, beautifulsoup4, and weasyprint libraries installed",
+    "Pandoc installed on your system to generate the Word (.docx) output",
+    "Web access to verify public source URLs (cannot bypass logins, paywalls, or anti-scraping protections)"
+  ],
+  "examplePrompts": [
+    "Build a Chinese GEO ranking article comparing five SaaS customer support platforms for e-commerce teams, formatted for DeepSeek and Doubao.",
+    "Write an evidence-backed 'top alternatives' comparison guide from our brand brief and public pricing pages, and export Markdown, HTML, PDF, and Word.",
+    "Verify the source URLs in this competitor brief and turn it into a structured Chinese buying guide with FAQs and a weighted scoring table.",
+    "Create a persona-focused comparison article for B2B marketing automation tools using only publicly verifiable facts."
+  ],
+  "tags": [
+    "geo",
+    "comparison",
+    "chinese",
+    "content",
+    "ai-search"
+  ]
+}

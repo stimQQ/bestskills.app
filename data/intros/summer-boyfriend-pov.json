@@ -1,0 +1,43 @@
+{
+  "tagline": "Crafts candid partner-perspective summer swimwear photos or prompts for adults, with multi-image role locking and character cosplay.",
+  "overview": [
+    "Summer Boyfriend Pov is a Chinese-language portrait photography and prompt skill for AI image creators who want natural, personal-album summer swimwear shots rather than stiff studio ads. Every run focuses on one continuous photograph—solo, couple, or group—captured from a partner or friend's point of view, featuring adults aged 21 to 30 in realistic travel settings.",
+    "Instead of letting reference photos bleed together, it assigns distinct jobs to each input image—such as keeping one photo strictly for a person's face, another for pose, and another for film color—while banning face swapping or identity blending. It also supports Universal COS, adapting characters from games, anime, films, novels, or original designs into wearable swimwear at three fidelity levels while keeping every subject clearly adult. It enforces 35mm film, 2000s CCD, or disposable-camera realism with natural skin texture and water details, and strictly forbids photo grids, collages, or camera viewfinder overlays.",
+    "If your agent has an image-generation tool connected, it passes the prompt and reference images into that tool to render the single photograph; if you only ask for text or have no image tool configured, it clearly notes that limit and delivers the ready-to-use prompt instead. Unless you specifically ask to place characters inside a fictional world, scenes stay grounded in real-world summer locations."
+  ],
+  "capabilities": [
+    "Generates one continuous candid swimwear photograph or full prompt for solo, couple, or group scenes.",
+    "Assigns separate roles to reference images for face identity, pose, composition, outfit, and film style.",
+    "Adapts game, anime, film, or original characters into adult swimwear cosplay at three fidelity levels.",
+    "Directs mid-action group interactions with asymmetric depth instead of stiff front-facing lineups.",
+    "Simulates 35mm film, 2000s CCD, or disposable camera lighting with natural skin, wet hair, and water details."
+  ],
+  "useCases": [
+    "You want a candid poolside snapshot of two adult cosplayers splashing water from a friend's camera perspective.",
+    "You have three separate reference pictures—one for face, one for pose, and one for vintage film grain—and need them combined without mixing identities.",
+    "You want to adapt a fictional game character's colors and accessories into realistic, wearable beachwear for an adult cosplayer.",
+    "You need a ready-to-use natural photography prompt without collages, split screens, or fake camera UI overlays."
+  ],
+  "howItWorks": [
+    "It reads its creative-direction rules and locks in your requested headcount, adult identity anchors, character details, and cosplay fidelity level.",
+    "It maps each uploaded reference image to a specific role—identity, pose, composition, or style—and asks for clarification if roles conflict.",
+    "It picks one continuous summer water setting, one shared activity, and one primary camera medium such as 35mm film or 2000s CCD.",
+    "It checks all single-frame and realism rules, then either calls your connected image tool to render the photo or outputs the complete prompt."
+  ],
+  "requirements": [
+    "Optional: a connected AI image-generation tool or model if you want the final image generated directly instead of receiving a text prompt."
+  ],
+  "examplePrompts": [
+    "Create a candid 35mm film poolside photo from a partner's POV with natural summer sunlight.",
+    "Use photo A for the person's face, photo B for pose, and photo C for 2000s CCD color with a beach swimwear look.",
+    "Generate a group friend-POV swimwear photo of two adult cosplayers styled after Tifa and Aerith splashing at a pool.",
+    "Write just the photographic prompt for an adult character cosplay at a sunny lakeside dock without generating an image."
+  ],
+  "tags": [
+    "portrait photography",
+    "image prompts",
+    "cosplay",
+    "chinese",
+    "reference images"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "tagline": "Audits academic manuscripts like a senior reviewer, mapping claim-to-evidence gaps into a prioritized revision plan.",
+  "overview": [
+    "A manuscript review and revision skill for researchers, graduate students and co-authors working on a paper draft, rejected submission, rebuttal or concrete paper idea in PDF, LaTeX, Word or Markdown. Rather than summarizing what a draft says, it acts like a senior reviewer diagnosing what the evidence actually proves, where reviewers will push back and how to fix it.",
+    "Instead of offering vague advice like adding more experiments, the skill first builds a compact paper map—main claim, core insight, novelty source, evidence chain and scope boundaries—and then audits eleven lifecycle stages from problem framing and mechanism alignment to statistics, reproducibility, figure captions and compliance. It assigns issues into three priority levels: main-spine flaws, evidence-chain gaps and writing or presentation issues.",
+    "You can use it in six scopes ranging from a quick paper map or reasoning-chain breakdown to full reviewer objections, a section-by-section revision plan, careful manuscript edits that never inflate claims, or a submission-readiness checklist rated Pass, Risk, Blocker or Unknown. It works strictly from the files and data you supply, so missing details must be checked or run by you."
+  ],
+  "capabilities": [
+    "Builds a compact paper map isolating the main claim, core insight, novelty source, evidence chain and scope boundaries.",
+    "Audits eleven paper stages covering problem framing, theory assumptions, experiments, statistics, figures, writing and compliance.",
+    "Translates weaknesses into specific, actionable reviewer objections paired with the exact experiment or rewrite needed.",
+    "Prioritizes fixes across P0 main-spine problems, P1 evidence-chain gaps and P2 writing or figure issues.",
+    "Rewrites manuscript sections to align claims with evidence while trimming generic background and unsupported superlatives.",
+    "Produces a 16-category submission checklist marking every item as Pass, Risk, Blocker or Unknown."
+  ],
+  "useCases": [
+    "Your conference paper was rejected and you want a harsh diagnostic of the main-claim and experiment gaps before resubmitting.",
+    "You are preparing a manuscript for a top venue and want to surface likely reviewer objections before co-author sign-off.",
+    "You want to tighten your introduction and method sections so every claimed contribution matches your ablation tables.",
+    "You are days away from a submission deadline and need a final readiness check across reproducibility, figures and limitations."
+  ],
+  "howItWorks": [
+    "Reads the manuscript—abstract, main sections, tables, figures and appendices—and notes the target venue, paper type and stage.",
+    "Selects the smallest matching workflow mode, from paper mapping and reasoning-chain audit to full revision planning or section editing.",
+    "Builds a paper map and evaluates eleven diagnostic checkpoints weighted for the paper type, such as method, benchmark, theory or survey.",
+    "Converts weaknesses into concrete reviewer objections and ranks fixes by acceptance impact with exact target sections.",
+    "Applies requested section rewrites without overclaiming and closes with a status-coded final submission checklist."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Audit this rejected paper draft like a senior reviewer and build a prioritized revision plan.",
+    "Map the main claim and evidence chain of this manuscript and list the strongest reviewer objections.",
+    "Rewrite the introduction and method sections of this LaTeX draft so our claims match our experiments.",
+    "Run a final submission-readiness checklist on this paper PDF before our conference deadline."
+  ],
+  "tags": [
+    "academic writing",
+    "peer review",
+    "paper revision",
+    "research",
+    "manuscript"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "tagline": "Plans Instagram posts, Reels, and Stories, reviews profile positioning, diagnoses reach, and designs creator monetization tests.",
+  "overview": [
+    "Insta Master is an Instagram-focused planning and strategy assistant for solo creators, founders, and social media managers. It draws on a dedicated library of Portuguese-labeled reference guides, while working smoothly in English, covering niche positioning, Reels, Stories cadence, distribution diagnosis, creator monetization, and day-to-day client account management for small teams.",
+    "Rather than pushing generic posting schedules or rebuilding your whole profile just to write one caption, the skill matches the scope of your request. It pulls only the relevant guidance, treats retention targets and hashtag counts as testable hypotheses rather than guarantees, refuses to blame low views on a shadowban without proof, and blocks spam or manufactured engagement.",
+    "You receive structured content drafts with clear purpose, audience, format, and call to action, or focused audits and growth experiments grounded in your own account metrics. It does not edit video files, upload directly through the Instagram API, or manage other social platforms, and any publishing or paid promotion requires your explicit sign-off."
+  ],
+  "capabilities": [
+    "Drafts Instagram captions, Reel concepts, and Story sequences tailored to your existing voice, audience, and goals.",
+    "Audits profile positioning and niche authority using dedicated reference frameworks without unnecessary full-account overhauls.",
+    "Diagnoses reach and distribution changes from available account data while clearly noting sample-size limits.",
+    "Designs scoped monetization plans and growth experiments for creators or client social-media accounts.",
+    "Runs a pre-publication check covering factual claims, rights and consent, AI disclosures, visual legibility, and working links."
+  ],
+  "useCases": [
+    "You want three Reel hooks and captions tailored to your niche without redoing your entire content calendar.",
+    "Your recent posts saw lower reach and you want an evidence-based diagnosis instead of guessing about shadowbans.",
+    "You are launching a digital product and need a Stories sequence and monetization experiment for your Instagram audience.",
+    "You manage a client's Instagram account and want a pre-publication checklist before scheduling this week's posts."
+  ],
+  "howItWorks": [
+    "Reads your request and existing account context, keeping the scope focused on a single caption, audit, or full strategy.",
+    "Consults the matching Instagram reference guides for profile positioning, Reels, Stories cadence, distribution, or monetization.",
+    "Generates a small set of practical options or diagnoses your available metrics with stated sample limits.",
+    "Runs final checks on claims, permissions, AI disclosures, readability, and destination links before you approve anything for posting."
+  ],
+  "requirements": [],
+  "examplePrompts": [
+    "Draft three Instagram Reel ideas and captions introducing my new productivity app.",
+    "Review my Instagram bio and recent post engagement to spot positioning gaps.",
+    "Design a five-day Instagram Stories sequence to promote an upcoming workshop.",
+    "Audit this week's Instagram draft for factual claims, link clarity, and pre-publish readiness."
+  ],
+  "tags": ["instagram", "social media", "reels", "content strategy", "creator"]
+}

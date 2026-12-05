@@ -1,0 +1,43 @@
+{
+  "tagline": "Finds ML, CV, NLP, and AI research papers from multiple search angles and organizes them into a persistent topic knowledge base.",
+  "overview": [
+    "Built for AI researchers, graduate students, and engineers conducting literature reviews, this skill discovers relevant papers across arXiv, Google Scholar, Semantic Scholar, OpenReview, and major venues such as CVPR, NeurIPS, ICML, ICLR, ACL, EMNLP, SIGGRAPH, CoRL, and MICCAI. It translates plain-English descriptions of a technical idea into structured multi-source searches.",
+    "Rather than running a single keyword query and stopping, it enforces a multi-angle strategy: parallel queries to the Semantic Scholar API and web search, followed by mandatory rounds for cross-domain synonyms (how adjacent fields name the same idea), underlying technical building blocks, and motivating problem framings. It also follows citation links from top hits and prioritizes recent algorithmic work from 2024 onward.",
+    "Every discovered paper is saved into a dedicated topic folder containing a master memory-bank log, a topic-to-paper mind graph, and a combined BibTeX file ready for LaTeX citations. It keeps your research collection organized across sessions without downloading PDFs or generating full paper summaries unless you explicitly ask for them."
+  ],
+  "capabilities": [
+    "Queries Semantic Scholar, Google Scholar, OpenReview, arXiv, and top ML, CV, NLP, graphics, and robotics venues in parallel.",
+    "Expands searches across cross-domain synonyms, enabling technical mechanisms, and motivating problem framings to catch overlooked papers.",
+    "Traces citation graphs and related-work sections of top matches to surface foundational and follow-up studies.",
+    "Maintains a persistent per-topic memory bank with authors, venues, URLs, citation counts, abstracts, and relevance notes.",
+    "Builds a topic-centric mind graph and a ready-to-cite BibTeX bibliography file using consistent short keys.",
+    "Downloads arXiv PDFs and logs side-by-side paper comparisons only when you explicitly request them."
+  ],
+  "useCases": [
+    "You are starting a new research project and want to discover what papers already exist across both computer vision and adjacent fields.",
+    "You need a clean BibTeX file and structured reading list for the related-work section of an upcoming NeurIPS or CVPR submission.",
+    "You already have a growing topic folder and want to search for 2025 papers without duplicating entries you already logged."
+  ],
+  "howItWorks": [
+    "Clarifies the exact technical mechanism or distinction you care about and creates or opens a topic folder.",
+    "Runs parallel web and Semantic Scholar API searches, then performs mandatory second-round searches for cross-domain synonyms, building-block mechanisms, and problem framings.",
+    "Follows citation trails from top matches, filters out unrelated engineering papers, and ranks results by relevance and recency.",
+    "Appends new entries to memory-bank.md, updates the topic hierarchy in mind-graph.md, writes combined entries to references.bib, and asks how you want to dig deeper."
+  ],
+  "requirements": [
+    "An AI agent with web search and web-fetching tools enabled to query Semantic Scholar and search engines",
+    "curl or web-fetch access if you ask the agent to download arXiv PDFs locally"
+  ],
+  "examplePrompts": [
+    "Find recent papers from 2024 and 2025 on mixed-resolution spatial tokens for diffusion models and build a topic folder.",
+    "Search CVPR, ICCV, and arXiv for related work on 3D Gaussian splatting compression and generate a references.bib file.",
+    "Check my existing video-generation-efficiency folder and search for any newer papers citing the top methods."
+  ],
+  "tags": [
+    "research-papers",
+    "literature-review",
+    "bibtex",
+    "semantic-scholar",
+    "academic"
+  ]
+}

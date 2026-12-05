@@ -1,0 +1,46 @@
+{
+  "tagline": "Interviews you step by step to generate realistic, catalog-grade Gunpla model photography posters.",
+  "overview": [
+    "Gunpla Poster guides Gundam model builders and collectors through creating polished studio-photography posters that look like pages from an official Master Grade collector catalog. It adapts automatically to whatever language you write in—English, Chinese, Japanese, or others—keeping official mobile-suit names and model grades accurate while building a tailored English image prompt behind the scenes.",
+    "Instead of guessing your preferences or turning your favorite kit into a generic sci-fi robot, the skill runs a focused five-step interview asking one question at a time: mobile suit and grade (defaulting to MG-class or higher like MG Ver.Ka or MGEX), framing, pose, studio environment, and poster aspect ratio. It enforces strict visual fidelity to canonical head V-fins, armor vents, decals, and scale-model plastic finishes while forbidding battle grime, anime cel shading, or invented parts.",
+    "Once all five answers are collected, it generates the poster featuring a clean studio model shot paired with a restrained right-side technical panel showing verified model numbers, faction info, and concise specifications. Any unverified technical numbers or logos are omitted rather than invented, and if generation fails it lets you retry with your saved selections."
+  ],
+  "capabilities": [
+    "Collects mobile suit, framing, pose, environment, and aspect ratio one question at a time",
+    "Responds in your conversation language while keeping canonical model numbers and kit grades accurate",
+    "Preserves official Gunpla armor geometry, panel lines, water-slide decals, and scale-model proportions",
+    "Prevents unwanted battle weathering, anime shading, kitbashed parts, or cluttered backgrounds",
+    "Adds a subtle right-hand technical catalog panel with verified suit specs and faction styling",
+    "Offers presets for Studio Grey, hangar bays, gantries, and five poster aspect ratios"
+  ],
+  "useCases": [
+    "You want a clean 2:3 collector-catalog poster of an RX-78-2 MG 3.0 or Nu Gundam MG Ver.Ka on a neutral Studio Grey backdrop.",
+    "You are sharing Gunpla build inspiration on social media and want a 9:16 vertical bust portrait showing sharp panel separation and decals.",
+    "You want to visualize a Wing Gundam Zero EW or Sazabi in a clean maintenance hangar bay without noisy battle effects.",
+    "You prefer chatting in Chinese or Japanese while having the AI construct precise English studio-photography directions."
+  ],
+  "howItWorks": [
+    "You ask for a Gundam or Gunpla poster, optionally naming a suit or letting the agent suggest MG and MGEX kits.",
+    "The agent asks up to five questions one at a time for mobile suit, framing, pose, environment, and aspect ratio, skipping any you already answered.",
+    "If needed, it verifies official model numbers and faction specifications, omitting unverified stats rather than guessing.",
+    "It assembles a detailed studio-photography prompt with negative constraints and runs your image-generation tool.",
+    "The agent delivers the finished poster with a short caption summarizing your choices and offers to retry if generation fails."
+  ],
+  "requirements": [
+    "An image-generation tool available to your AI agent",
+    "Web access (optional, helpful when verifying exact official mobile-suit model numbers and specifications)"
+  ],
+  "examplePrompts": [
+    "Make a Gunpla collector poster of the Sazabi MG Ver.Ka.",
+    "Create a 9:16 bust portrait of Unicorn Gundam MGEX in a clean Studio Grey lighting setup.",
+    "Generate a full-body Gunpla catalog photograph of Wing Gundam Zero EW in a maintenance gantry.",
+    "I want a Gunpla poster of Gundam Barbatos MG with default framing, pose, and aspect ratio."
+  ],
+  "tags": [
+    "gunpla",
+    "gundam",
+    "posters",
+    "model-kits",
+    "photography"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "tagline": "Builds silent-narration 16:9 knowledge films in code, pairing plain subtitles with animated HTML5 Canvas visuals for Douyin.",
+  "overview": [
+    "A code-driven video production system for science communicators and educational creators making 2 to 5 minute widescreen explainers in the style of Douyin's popular 'Vibe Knowledge' short films. Written in Chinese and built strictly for 16:9 landscape video with no spoken voice-over, it pairs bottom subtitles with animated HTML5 Canvas scenes that physically act out each sentence on screen.",
+    "Instead of decorating scripts with generic dots, boxes, or charts, the skill enforces concrete visual storytelling: every concept must be represented by a recognizable real-world object—such as beads inside a red blood cell or a marked number line—and every verb in the caption must happen visually. It comes with two visual themes (dark spatial 'Nocturne' and layered parallax 'Fable'), synthesized sound effects or background-music mixing, and strict storyboard rules that leave roughly one in five sentences un-illustrated so questions and conclusions breathe.",
+    "Every frame is drawn deterministically by JavaScript from timestamp t, captured in Chrome through Playwright, and encoded by FFmpeg into a 1920 by 1080 MP4 at 30 frames per second. Before rendering the whole film, the workflow builds the hardest shot first, outputs contact sheets and a 30-second preview, and runs visual checks; it is not meant for narrated voice-over videos."
+  ],
+  "capabilities": [
+    "Turns a topic or draft script into a concrete visual storyboard, fact table, and JavaScript film project.",
+    "Offers two cohesive visual themes: dark camera-driven Nocturne and layered illustration-stage Fable.",
+    "Draws every frame deterministically on HTML5 Canvas so single frames or 30-second previews render identically.",
+    "Generates contact sheets and transition grids so you can inspect framing and subtitle zones before full rendering.",
+    "Synthesizes event-driven sound effects or mixes user-supplied background music matched to scene beats.",
+    "Exports 1080p 30fps MP4 videos using multi-worker Playwright browser capture and FFmpeg."
+  ],
+  "useCases": [
+    "You want to turn a scientific concept like protein folding or information theory into a 3-minute Douyin knowledge film.",
+    "You have an educational script with no voice-over and want animated visuals that act out every sentence.",
+    "You built an earlier explainer with generic charts and want to rebuild it using recognizable metaphors.",
+    "You want to preview and refine a 30-second opening sequence with contact sheets before rendering the full movie."
+  ],
+  "howItWorks": [
+    "Turns your topic or script into a plain-language thesis, verified fact list, and recognizable visual metaphors.",
+    "Writes a scene-by-scene storyboard mapping each subtitle line to a drawing method or deliberate pause, then picks a theme.",
+    "Scaffolds a project with the bundled template, builds the hardest scene and first 30 seconds, and inspects contact sheets.",
+    "Renders the full 1080p video via Playwright and Chrome, then adds synthesized sound effects or background music with FFmpeg."
+  ],
+  "requirements": [
+    "Python with Playwright, NumPy, SciPy, and Pillow installed",
+    "Google Chrome installed locally for headless frame capture",
+    "FFmpeg installed for encoding frames and mixing audio",
+    "Optional: your own MP3 music track if using the Fable theme with background music"
+  ],
+  "examplePrompts": [
+    "Make a 3-minute silent-narration Vibe knowledge film explaining how Skinner's superstitious pigeons experiment worked.",
+    "Turn this Chinese popular-science script about entropy into a dark Nocturne-style Canvas explainer video.",
+    "Build the first 30 seconds and a 16-frame contact sheet for a video explaining self-reference.",
+    "Rebuild my abstract chart-based explainer so every concept uses real objects that visibly transform on screen."
+  ],
+  "tags": ["video", "explainer", "douyin", "canvas", "education"]
+}

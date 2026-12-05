@@ -1,0 +1,37 @@
+{
+  "tagline": "Generates clean 16:9 technical blog cover images with bold typography and fetched brand logos via Gemini and Brandfetch.",
+  "overview": [
+    "Blog Cover Generator is built for developers, founders, and technical writers who want consistent, minimalist 16:9 article headers, thumbnails, and social previews without opening a graphic design tool. Using a command-line helper called blog-cover-image-cli, it pairs a bold title and an optional company logo on a crisp white editorial layout.",
+    "Instead of prompting an image model from scratch, the tool automatically downloads high-resolution logos from a target domain via Brandfetch, converts SVG, WebP, or AVIF assets to PNG with sharp, loads curated visual reference examples for layout consistency, and enables Google Search grounding in Gemini 3.1 Flash Image Preview so recent products or events are accurately understood.",
+    "You get a ready-to-publish 16:9 PNG cover saved to your output folder or a custom file path. If a domain logo cannot be fetched, the CLI logs a warning and continues creating the clean typographic cover, though Gemini's experimental image safety filters can occasionally block certain prompts and require retrying."
+  ],
+  "capabilities": [
+    "Generates minimalist 16:9 blog covers and thumbnails on a clean white typographic layout.",
+    "Automatically fetches brand logos from a company domain and converts SVG, WebP, or AVIF files to PNG.",
+    "Uses Google Search grounding in Gemini 3.1 Flash Image Preview to incorporate current product or event context.",
+    "Applies curated built-in reference images so covers stay visually consistent across posts.",
+    "Saves finished PNG files to a default output folder or any custom asset path you specify."
+  ],
+  "useCases": [
+    "You finished writing a technical tutorial on Cursor or React and need a crisp 16:9 header image before publishing.",
+    "You run an engineering blog and want every article cover to share a clean, recognizable minimalist look.",
+    "You want a thumbnail featuring a partner company's real logo fetched straight from their domain alongside your headline."
+  ],
+  "howItWorks": [
+    "Checks whether blog-cover-image-cli is installed via npm and confirms your Gemini and Brandfetch keys are configured.",
+    "Fetches the brand logo for the domain you supply via Brandfetch and converts it into a compatible PNG image.",
+    "Combines your short title, fetched logo, curated style references, and live Google Search context into a Gemini 3.1 Flash Image Preview call.",
+    "Writes the generated 16:9 PNG cover image to ./output/ or your chosen output path, falling back to a text-only cover if logo fetching fails."
+  ],
+  "requirements": [
+    "Node.js and npm installed to run or install blog-cover-image-cli.",
+    "A Google Gemini API key configured in the CLI for image generation with Gemini 3.1 Flash Image Preview.",
+    "A Brandfetch Client ID configured in the CLI to fetch brand logos from target domains."
+  ],
+  "examplePrompts": [
+    "Create a 16:9 blog cover image titled 'Building Apps in Minutes with Lovable' using the logo from lovable.dev.",
+    "Generate a minimalist article header for my post 'Mastering React in 2026' with reactjs.org and save it to ./assets/react-cover.png.",
+    "Make a clean cover thumbnail for a blog post comparing AI code editors using cursor.com."
+  ],
+  "tags": ["blog covers", "thumbnails", "typography", "gemini", "branding"]
+}

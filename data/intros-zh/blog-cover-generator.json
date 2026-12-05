@@ -1,0 +1,43 @@
+{
+  "tagline": "借助 Gemini 与 Brandfetch 获取品牌 Logo，结合醒目排版生成清爽的 16:9 技术博客封面图。",
+  "overview": [
+    "Blog Cover Generator 面向希望快速获得风格统一、极简 16:9 文章头图、视频缩略图和社交预览图，但又不想打开平面设计软件的开发者、创始人和技术作者。通过名为 blog-cover-image-cli 的命令行工具，它能在干净的白色编辑风版面上将醒目标题与可选公司 Logo 搭配排版。",
+    "它不靠从零写提示词碰运气，而是通过 Brandfetch 自动抓取目标域名的高清品牌 Logo，利用 sharp 将 SVG、WebP 或 AVIF 素材转为 PNG，加载精选的布局参考样张以保持版式稳定，并在调用 Gemini 3.1 Flash Image Preview 时开启 Google 搜索接地（Google Search grounding），从而准确理解近期新发布的产品或技术事件。",
+    "你会得到一张可直接发布的 16:9 PNG 封面图，保存在默认输出目录或你指定的自定义路径下。若某个域名的 Logo 无法获取，命令行工具会记录警告并继续生成纯排版风格的极简封面；不过需要注意，Gemini 实验性图像安全过滤器偶尔可能会拦截部分提示词，需要重试一次。"
+  ],
+  "capabilities": [
+    "在干净的白色排版布局上生成极简风格的 16:9 博客封面与缩略图。",
+    "自动从公司域名抓取品牌 Logo，并将 SVG、WebP 或 AVIF 文件转换为 PNG。",
+    "在 Gemini 3.1 Flash Image Preview 中启用 Google 搜索接地，融入最新产品或事件背景。",
+    "内置精选风格参考图，确保系列文章的封面视觉保持高度一致。",
+    "将生成的 PNG 文件保存到默认输出目录或任意指定的自定义素材路径。"
+  ],
+  "useCases": [
+    "刚写完一篇关于 Cursor 或 React 的技术教程，发布前需要一张清爽的 16:9 头图。",
+    "运营工程技术博客，希望每篇文章的封面都保持干净、有辨识度的极简视觉风格。",
+    "想制作一张缩略图，把合作公司官网的真实 Logo 直接和文章标题排在一起。"
+  ],
+  "howItWorks": [
+    "检查是否已通过 npm 安装 blog-cover-image-cli，并确认已配置 Gemini 与 Brandfetch 密钥。",
+    "根据你提供的域名通过 Brandfetch 抓取品牌 Logo，并将其转换为兼容的 PNG 图片。",
+    "将简短标题、抓取到的 Logo、精选参考样张和实时 Google 搜索背景信息一并送入 Gemini 3.1 Flash Image Preview 生成图像。",
+    "将生成的 16:9 PNG 封面写入 ./output/ 或你指定的输出路径；若 Logo 获取失败则自动退回为纯文字版封面。"
+  ],
+  "requirements": [
+    "已安装 Node.js 和 npm，用于运行或安装 blog-cover-image-cli。",
+    "已在命令行工具中配置 Google Gemini API 密钥，用于调用 Gemini 3.1 Flash Image Preview 生成图片。",
+    "已在命令行工具中配置 Brandfetch Client ID，用于从目标域名抓取品牌 Logo。"
+  ],
+  "examplePrompts": [
+    "用 lovable.dev 的 Logo 生成一张 16:9 博客封面图，标题为“Building Apps in Minutes with Lovable”。",
+    "为我的文章《Mastering React in 2026》搭配 reactjs.org 生成一张极简风头图，并保存到 ./assets/react-cover.png。",
+    "结合 cursor.com 的品牌标识，为对比 AI 代码编辑器的博客文章做一张干净的封面缩略图。"
+  ],
+  "tags": [
+    "博客封面",
+    "缩略图",
+    "版式排版",
+    "Gemini",
+    "品牌设计"
+  ]
+}

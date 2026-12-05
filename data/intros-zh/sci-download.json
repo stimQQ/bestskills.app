@@ -1,0 +1,46 @@
+{
+  "tagline": "根据 DOI、arXiv 编号或中文关键词，自动跨八大学术资源库路由并下载论文全文 PDF。",
+  "overview": [
+    "为科研人员、高校学生和实验室团队打造，支持从八个主流学术来源下载论文全文 PDF：Elsevier/ScienceDirect、Springer Nature、IEEE Xplore、arXiv、Unpaywall、Semantic Scholar、PubMed Central 以及中国知网（CNKI）。无论你需要英文论文还是中文文献，都能一站式完成获取，省去逐个点开出版商页面的麻烦。",
+    "内置 Python 脚本会先识别你给出的文献标识符，再自动选择最佳下载通路：特定前缀的 DOI 会直连 Elsevier、Springer Nature 或 IEEE Xplore；预印本编号会发往 arXiv；PMC 和 PubMed ID 会拉取生物医学全文；中文关键词会自动检索知网；而未知来源的 DOI 则会依次通过 Unpaywall 和 Semantic Scholar 寻找合法开放获取版本。",
+    "下载好的 PDF 会整齐保存到你指定的本地文件夹。当然，下载权限依然遵循各平台规则：arXiv、Semantic Scholar 和 PubMed Central 无需密钥即可下载，Unpaywall 只需填写邮箱，Elsevier、Springer 和 IEEE 需要配置 API 密钥，而知网下载则需要具备国内高校 FSSO 或 WebVPN 登录态及导出的浏览器 Cookie。"
+  ],
+  "capabilities": [
+    "根据 DOI 前缀、arXiv 编号、PubMed ID、PMC ID 或中文关键词自动路由下载渠道。",
+    "遇到未知来源 DOI 时，自动通过 Unpaywall 和 Semantic Scholar 寻找开放获取（OA）PDF。",
+    "支持直接在 arXiv 和 Semantic Scholar 上按关键词检索并批量下载全文。",
+    "支持通过高校 FSSO 或 WebVPN 登录下载中国知网（CNKI）期刊论文与硕博学位论文。",
+    "将下载后的 PDF 保存到指定输出目录，并可检查已配置的 API 密钥状态。"
+  ],
+  "useCases": [
+    "手头有一串参考文献的 DOI，想把所有能下的论文 PDF 一次性存进本地文献文件夹。",
+    "看到一篇新的 arXiv 预印本编号，想不打开浏览器直接把 PDF 拉下来。",
+    "需要借助学校 WebVPN 在中国知网上查找并下载中文期刊论文或学位论文。",
+    "想核查一篇老旧的付费墙 DOI 是否已经在 Unpaywall 或 Semantic Scholar 上有合法免费的开放获取版本。"
+  ],
+  "howItWorks": [
+    "你提供 DOI、arXiv 编号、PubMed/PMC ID，或者中英文检索关键词。",
+    "Python 脚本（sci_download.py）识别输入格式，自动匹配对应的出版商 API 或知网下载模块（cnki_download.py）。",
+    "脚本从 ~/.aut_sci_write/.env 读取凭据并执行下载；对于普通 DOI，则回退到 Unpaywall 和 Semantic Scholar 寻找免费全文。",
+    "将 PDF 保存至目标目录，并反馈下载成功与否，或在缺乏权限时提示所需密钥。"
+  ],
+  "requirements": [
+    "Python 3 环境，并已安装 requests、pycryptodome 和 beautifulsoup4 库",
+    "一个用于 Unpaywall 开放获取查询的电子邮箱地址",
+    "可选：在 ~/.aut_sci_write/.env 中配置 Elsevier、Springer Nature（OA）和 IEEE Xplore 的 API 密钥",
+    "如需下载知网（CNKI）文献，需具备高校 FSSO 或 WebVPN 账号及导出的浏览器 Cookie（~/.aut_sci_write/webvpn_cookies.json）"
+  ],
+  "examplePrompts": [
+    "把 DOI 10.1038/s41586-023-06600-9 这篇论文的 PDF 下载到我的 papers 文件夹。",
+    "帮我下载 arXiv 编号为 2301.07041 的论文 PDF。",
+    "在 Semantic Scholar 上检索钙钛矿太阳能电池，并下载排名前 5 的开放获取论文。",
+    "检查一下我当前已配置的下载源和 API 密钥状态。"
+  ],
+  "tags": [
+    "论文下载",
+    "PDF",
+    "DOI",
+    "arXiv",
+    "知网"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "tagline": "7つの学術論文データベースを横断検索し、学術誌のインパクトファクターや被引用数を付加して整理します。",
+  "overview": [
+    "研究者、大学院生、科学分野のライター向けに作られたこのツールは、arXiv、PubMed、Web of Science、Springer Nature、Scopus、Semantic Scholar、OpenAlexの最大7つの主要文献データベースへ同時に問い合わせます。英語・中国語いずれの指示にも対応しており、1つのコマンドで任意のテーマに関する最新論文や注目論文を見つけられます。",
+    "各学術ポータルを1つずつ確認する代わりに、同梱のPythonスクリプトが有効な全データベースまたは指定した単一データベースに対して検索を実行します。Journal Citation Reports（JCR）の区分とインパクトファクターを論文に自動付与し、Nature、Science、Advanced Materialsといった一流誌掲載論文を強調表示したうえで、取得可能な場合は被引用数もあわせて提示します。",
+    "検索結果はチャット上でそのまま確認するだけでなく、整形されたMarkdownレポートとして書き出すこともできます。OpenAlexとSemantic ScholarはAPIキーなしですぐに利用でき、Web of Science、Springer Nature、Scopusは無料または所属機関のAPIキーを共通のローカル設定ファイルへ追加することで有効になります。"
+  ],
+  "capabilities": [
+    "arXiv、PubMed、Web of Science、Springer Nature、Scopus、Semantic Scholar、OpenAlexを横断検索する。",
+    "wos、pubmed、scopusなどのソース指定フラグで特定のデータベースだけを狙って検索する。",
+    "検索結果に学術誌のインパクトファクターとJCR区分ランクを自動的に付加する。",
+    "一流誌に掲載された論文をハイライト表示し、被引用回数を併記する。",
+    "整理された文献検索結果を整形済みのMarkdownファイルへ直接エクスポートする。",
+    "英語および中国語での検索プロンプトや文献クエリに対応する。"
+  ],
+  "useCases": [
+    "固体電解質の文献レビューを始めるにあたり、Web of ScienceとScopusの最新論文をインパクトファクター順で把握したいときに役立ちます。",
+    "有料ツールに登録せずに、arXiv、Semantic Scholar、OpenAlexをまとめて素早く横断スキャンしたいときに便利です。",
+    "PubMedでがん免疫療法の研究を検索し、結果をMarkdownのリーディングリストとして保存したい場合に使えます。",
+    "Springer NatureおよびNatureのオープンアクセス誌から、材料科学における機械学習応用論文を絞り込みたいときに向いています。"
+  ],
+  "howItWorks": [
+    "英語または中国語のプロンプトから、研究テーマ、検索対象データベースの指定、取得件数の上限を受け取る。",
+    "~/.aut_sci_write/.envに保存されたAPIキーを読み込みつつ、同梱のPythonスクリプト（sci_search.py）を実行する。",
+    "指定された学術APIに問い合わせ、該当ジャーナルへインパクトファクターとJCR区分データを付与して一流誌を順位付けする。",
+    "被引用数とリンク付きの論文リストを返し、要望があれば整ったMarkdownレポートファイルとして保存する。"
+  ],
+  "requirements": [
+    "学術データベースAPIへのネットワークアクセスが可能なPython 3環境",
+    "任意：Web of Science（WOS_API_KEY）、Springer Nature（SPRINGER_API_KEY / SPRINGER_OA_API_KEY）、Elsevier Scopus（SCOPUS_API_KEY、全機能利用には機関所属が必要）向けの無料APIキー（~/.aut_sci_write/.envに設定）",
+    "任意：Semantic Scholar、OpenAlex、PubMed/NCBIのレート制限緩和用APIキーやメールアドレス、およびZotero認証情報"
+  ],
+  "examplePrompts": [
+    "ペロブスカイト太陽電池に関する学術論文を全ソースから検索して、上位5件を表示してください。",
+    "Web of Scienceで固体電解質に関する最新論文をインパクトファクター付きで探してください。",
+    "Semantic ScholarとOpenAlexでCRISPR遺伝子編集の論文を検索し、Markdownに出力してください。",
+    "PubMedでがん免疫療法の論文を調べ、高インパクト誌の掲載論文を強調表示してください。"
+  ],
+  "tags": [
+    "論文検索",
+    "学術研究",
+    "被引用数",
+    "インパクトファクター",
+    "文献調査"
+  ]
+}

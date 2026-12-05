@@ -2,6 +2,8 @@
 
 import { useRef, useState, type KeyboardEvent } from 'react';
 import Link from 'next/link';
+import { DEFAULT_LOCALE, type Locale } from '@/lib/i18n';
+import { getMessages } from '@/lib/messages';
 import { SkillCard, type SkillCardData } from './SkillCard';
 
 export interface CategoryTab {
@@ -16,13 +18,14 @@ export interface CategoryTab {
  * Category tabs under the homepage H1. Every panel is rendered into the static HTML
  * (inactive ones are `hidden`), so crawlers see all skill links, not just the first tab.
  */
-export function CategoryTabs({ tabs }: { tabs: CategoryTab[] }) {
+export function CategoryTabs({ tabs, locale = DEFAULT_LOCALE }: { tabs: CategoryTab[]; locale?: Locale }) {
   const [active, setActive] = useState(tabs[0]?.id);
   const buttons = useRef<Array<HTMLButtonElement | null>>([]);
+  const t = getMessages(locale).home;
 
   function onKeyDown(event: KeyboardEvent<HTMLDivElement>) {
     if (event.key !== 'ArrowRight' && event.key !== 'ArrowLeft') return;
-    const current = tabs.findIndex((t) => t.id === active);
+    const current = tabs.findIndex((tab) => tab.id === active);
     const next = (current + (event.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length;
     setActive(tabs[next].id);
     buttons.current[next]?.focus();
@@ -33,7 +36,7 @@ export function CategoryTabs({ tabs }: { tabs: CategoryTab[] }) {
     <div>
       <div
         role="tablist"
-        aria-label="Skill categories"
+        aria-label={t.tablistLabel}
         onKeyDown={onKeyDown}
         className="-mx-4 px-4 flex gap-2 overflow-x-auto pb-2 sm:mx-0 sm:px-0 sm:flex-wrap sm:justify-center [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
       >
@@ -73,7 +76,7 @@ export function CategoryTabs({ tabs }: { tabs: CategoryTab[] }) {
         >
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 text-left">
             {tab.skills.map((skill) => (
-              <SkillCard key={skill.id} skill={skill} />
+              <SkillCard key={skill.id} skill={skill} locale={locale} />
             ))}
           </div>
           {tab.href && (
@@ -82,7 +85,7 @@ export function CategoryTabs({ tabs }: { tabs: CategoryTab[] }) {
                 href={tab.href}
                 className="inline-flex items-center gap-2 text-base text-[#a1a1aa] hover:text-white transition-colors"
               >
-                Browse all {tab.label} skills →
+                {t.browseAll(tab.label)}
               </Link>
             </div>
           )}

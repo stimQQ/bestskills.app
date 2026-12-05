@@ -1,0 +1,48 @@
+{
+  "tagline": "检索多达八个学术数据库、并行评估论文相关性，并生成附带 BibTeX 与 PRISMA-S 记录的交互式 HTML 报告。",
+  "overview": [
+    "Paper Search Pro 帮助科研人员、研究生与行业分析师开展结构化的中英文学术文献检索。它提供从五分钟快速扫描到系统综述筹备审计共四档检索深度，自动拉取文献、去重、评估相关性，并生成可在浏览器中直接打开的完整引用报告。",
+    "该技能以 OpenAlex 作为主索引，并按学科自动叠加补充检索源：医学领域接入 PubMed，计算机与人工智能领域接入 arXiv 和 OpenReview，同时借助 Semantic Scholar 补充高影响力引用信息、通过 CrossRef 补充基金与临床试验元数据。针对中文检索需求，它会纳入覆盖社科与 CSSCI 的 NSSD 以及中华医学期刊平台 yiigle，支持按中科院分区、JCR 影响因子或 SJR 四分位筛选，并能导出可直接粘贴到知网（CNKI）、万方、Web of Science 和 Scopus 的检索式。",
+    "本地 Python 辅助脚本负责接口拉取、去重、文献饱和度估算和格式输出，多个并行的 Agent 子任务则按 0 至 10 分的评分细则评估相关性，无需额外配置大模型 API 密钥。最终会交付可交互的 HTML 报告、Markdown 摘要、BibTeX、RIS、CSV 以及一份包含 16 项的 PRISMA-S 透明记录，但它不会下载全文 PDF，也不会抓取知网等封闭订阅库。"
+  ],
+  "capabilities": [
+    "支持从快速扫描到系统综述级审计的四档深度文献检索",
+    "联合检索 OpenAlex、PubMed、arXiv、OpenReview、Semantic Scholar、CrossRef、NSSD 和 yiigle",
+    "按中科院期刊分区、JCR 分区和 SJR 分区进行文献筛选或标注",
+    "分批并行对论文进行相关性分级，并估算主题饱和度以指导引文追踪",
+    "导出可直接粘贴至 PubMed、Web of Science、Scopus、知网和万方的布尔检索式",
+    "生成交互式 HTML 报告、Markdown 综述摘要、BibTeX、RIS、CSV 与 PRISMA-S 记录"
+  ],
+  "useCases": [
+    "你正准备撰写文献综述，希望一次性拿到 60 到 180 篇已去重、已评分的文献，并附带摘要与题录文件。",
+    "你在研究中文社科或医学课题，既需要 NSSD 或 yiigle 的检索结果，也想获得可直接复制到知网的检索式。",
+    "你只希望聚焦中科院一区或 JCR Q1 期刊的论文，不想把时间浪费在非目标档次的文献筛选上。",
+    "你在筹备系统综述，需要规范的 PRISMA-S 检索记录以及针对各大订阅数据库的定制检索策略。"
+  ],
+  "howItWorks": [
+    "Agent 先确定检索深度档位、识别查询语言与学科信号，并利用 PICO、SPIDER 或概念模块将期刊档位条件与主题关键词拆分开。",
+    "Python 辅助脚本从 OpenAlex 及对应的领域库或中文库拉取文献记录，再依据 DOI 和标准化标题合并去重。",
+    "最多五个并行子任务会按照相关性评分细则分批为文献打分，随后饱和度估算脚本会判断当前文献池的覆盖完整度。",
+    "在深度检索档位下，若覆盖度偏低，Agent 会顺着高分论文的参考文献和施引文献继续追踪，并用 Semantic Scholar 和 CrossRef 数据补全头部文献信息。",
+    "最后输出总结报告，生成 HTML 报告与 BibTeX/RIS/CSV 导出文件，记录 PRISMA-S 日志并在浏览器中打开报告。"
+  ],
+  "requirements": [
+    "本地已安装 Python 3",
+    "在 ~/.paper-search-pro/config.yaml 中配置免费的 OpenAlex API 密钥及 NCBI 邮箱地址",
+    "可选配置免费的 NCBI、Semantic Scholar 和 CrossRef 凭据，以获得更高的请求限额和引文补全能力",
+    "若需按期刊分区筛选，需首次运行一次脚本以在本地缓存中科院分区、JCR 和 SJR 数据"
+  ],
+  "examplePrompts": [
+    "针对老年人工作记忆训练干预做一次标准深度文献检索，并打开生成的 HTML 报告。",
+    "快速扫描决策心理学中前景理论的 5 到 6 篇奠基性论文及近期研究。",
+    "检索情绪调节方向的中英文文献，仅保留中科院一区期刊论文并导出 BibTeX 文件。",
+    "针对成人肠易激综合征（IBS）的低 FODMAP 饮食干预，准备一次审计级文献检索，附带 PRISMA-S 记录和各数据库检索式。"
+  ],
+  "tags": [
+    "文献综述",
+    "学术检索",
+    "PRISMA",
+    "BibTeX",
+    "科研辅助"
+  ]
+}

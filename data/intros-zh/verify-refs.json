@@ -1,0 +1,44 @@
+{
+  "tagline": "对照 PubMed、CrossRef 与 OpenAlex 逐条核查论文或参考文献列表，揪出虚构或错配的引文。",
+  "overview": [
+    "Verify Refs 是一款只读审校型引文核查工具，面向学术作者、医学研究者与期刊编辑，帮助你在投稿前确认稿件里的每条参考文献都真实准确。它支持读取 Markdown、Word（.docx）、BibTeX（.bib）、纯文本以及 TSV 文件，全程绝不擅自改动你的参考文献库，也绝不编造替代引文。",
+    "智能体不会轻信 AI 模型的记忆，而是运行内置的 Python 核验脚本，依次比对 PubMed ID、CrossRef DOI、doi.org 句柄注册库、OpenAlex 会议论文记录以及标题相似度。它会逐位核对完整作者列表，揪出重复标识符，标出诸如“in press”或“e000-e000”等占位页码，还能对照本地下载的全文核查引用原句是否属实。",
+    "核查后会在 qc/reference_audit.json 保存结构化报告，将每条文献归类为正常（OK）、错配（MISMATCH）、虚构（FABRICATED）或未核实（UNVERIFIED），并在对话中汇总结果而不修改原文件。凡是无法确认的条目——包括离线运行、非标准 DOI、占位页码或仅凭摘要完成的全文核对——都会保留明确标记，提醒你在投稿前人工复核。"
+  ],
+  "capabilities": [
+    "在不改动原参考文献文件的前提下，审校 .md、.docx、.bib、.txt 与 .tsv 格式的文献列表。",
+    "通过 PubMed、CrossRef、doi.org 与 OpenAlex 交叉验证 DOI、PubMed ID 与论文标题。",
+    "将引用中的作者姓名与人数同官方记录逐一比对，揪出 AI 编造的合著者。",
+    "检测重复的 PMID 或 DOI 条目，并标出“forthcoming”或“e000-e000”等占位页码。",
+    "调用内置保真度检查脚本，将文中直接引语和序数论断与本地保存的论文全文比对。",
+    "支持纯离线模式，可在不发起任何外部网络请求的情况下解析和分类引文。"
+  ],
+  "useCases": [
+    "借助 AI 辅助撰写了一篇生物医学论文，需要确凿证据证明每个 DOI、PMID 和作者名单真实存在。",
+    "接手了合作者发来的大型 BibTeX 文件，需要查出重复引用、错位 DOI 或“待刊”占位符。",
+    "想再次确认引言里的直接引语和数字结论与本地下载的原文 PDF 完全一致。"
+  ],
+  "howItWorks": [
+    "识别你的论文稿或参考文献文件，并运行内置的 verify_refs.py 脚本（或带严格/离线参数的 verify_cli.sh）。",
+    "向 PubMed、CrossRef、doi.org 与 OpenAlex 查询验证标识符、标题、完整作者列表，以及重复或占位条目。",
+    "按需针对本地全文文件夹运行 check_claim_fidelity.py，标记缺乏原文支撑的引语或计数论断。",
+    "读取 qc/reference_audit.json，向你汇报虚构、错配、重复以及未核实的参考文献，供你动手修正。"
+  ],
+  "requirements": [
+    "本地已安装 Python 3，用于运行文献核验与论断保真度检查脚本。",
+    "需联网查询 PubMed、CrossRef、doi.org 与 OpenAlex（以离线模式运行时除外）。"
+  ],
+  "examplePrompts": [
+    "核查 manuscript/manuscript.md 里的全部引文，列出所有虚构或信息错配的参考文献。",
+    "对我们的 .bib 文件执行严格的投稿前文献检查，告诉我哪些 DOI 或作者列表没通过校验。",
+    "离线检查我们的手稿，找出重复标识符、占位页码以及格式异常的 DOI。",
+    "核对一下我们论文里的直接引语和引用结论是否与 fulltext 文件夹里的原文 PDF 一致。"
+  ],
+  "tags": [
+    "文献核查",
+    "PubMed",
+    "参考文献",
+    "学术规范",
+    "论文投稿"
+  ]
+}

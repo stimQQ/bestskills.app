@@ -1,0 +1,46 @@
+{
+  "tagline": "一次同时检索七大主流学术论文数据库，并自动补充期刊影响因子、分区与被引次数。",
+  "overview": [
+    "面向科研人员、研究生和科技论文作者，可一次并发检索七个主流学术文献库——arXiv、PubMed、Web of Science、Springer Nature、Scopus、Semantic Scholar 和 OpenAlex。无论你用中文还是英文提问，都能通过一条指令快速找到某个课题下的最新论文或高影响力文章。",
+    "你不用再挨个打开各大学术官网去查，内置 Python 脚本会同时向所有已启用的数据源（或你指定的单一数据库）发起精准检索。它会自动为匹配到的论文附上 JCR 期刊分区与影响因子，高亮标出发表在 Nature、Science、Advanced Materials 等顶刊上的文章，并在数据源支持时一并展示被引次数。",
+    "检索结果可以直接在对话中查看，也可以导出为排版整齐的 Markdown 文献报告。其中 OpenAlex 和 Semantic Scholar 无需密钥即可开箱使用；只要在本地共享配置文件中填好免费或机构申请的 API 密钥，Web of Science、Springer Nature 和 Scopus 也能随即启用。"
+  ],
+  "capabilities": [
+    "同时跨 arXiv、PubMed、Web of Science、Springer Nature、Scopus、Semantic Scholar 和 OpenAlex 检索文献。",
+    "支持通过 wos、pubmed、scopus 等来源参数按需定向检索单个数据库。",
+    "自动为检索结果补充期刊影响因子与 JCR 分区排名信息。",
+    "高亮标注顶刊论文，并附带文献被引次数。",
+    "将整理后的文献检索结果直接导出为格式规范的 Markdown 文件。",
+    "支持使用英文或中文提问检索词并完成文献查询。"
+  ],
+  "useCases": [
+    "准备写固态电解质方向的文献综述，想从 Web of Science 和 Scopus 捞一批按影响因子排序的近期论文。",
+    "不想注册付费账号，想快速跨 arXiv、Semantic Scholar 和 OpenAlex 扫一遍某领域的最新进展。",
+    "想在 PubMed 中检索癌症免疫治疗相关研究，并把结果导出成一份 Markdown 阅读清单。",
+    "想筛选 Springer Nature 及 Nature 旗下开放获取期刊里机器学习在材料科学中的应用论文。"
+  ],
+  "howItWorks": [
+    "智能体从你的中文或英文提问中提取研究主题、可选的指定数据库和返回条数限制。",
+    "运行内置的 Python 脚本（sci_search.py），并加载保存在 ~/.aut_sci_write/.env 中的 API 密钥。",
+    "脚本请求选定的学术数据库接口，为匹配到的期刊补充影响因子和分区元数据，并对顶刊文章做排序标注。",
+    "最终返回带有被引次数和链接的论文列表，或在你需要时输出为干净的 Markdown 报告文件。"
+  ],
+  "requirements": [
+    "Python 3 及可访问各学术数据库 API 的网络环境",
+    "可选：在 ~/.aut_sci_write/.env 中配置免费或机构密钥以启用 Web of Science（WOS_API_KEY）、Springer Nature（SPRINGER_API_KEY / SPRINGER_OA_API_KEY）和 Elsevier Scopus（SCOPUS_API_KEY，完整权限通常需机构身份）",
+    "可选：配置 Semantic Scholar、OpenAlex 和 PubMed/NCBI 的密钥或邮箱以获得更高请求频率限制，以及可选的 Zotero 凭据"
+  ],
+  "examplePrompts": [
+    "全库检索关于钙钛矿太阳能电池的学术论文，列出排名前 5 的结果。",
+    "在 Web of Science 上查找近期固态电解质相关论文，并带上影响因子。",
+    "从 Semantic Scholar 和 OpenAlex 检索 CRISPR 基因编辑论文并导出为 Markdown 文件。",
+    "在 PubMed 中查找癌症免疫治疗文献，并高亮标出高影响因子期刊论文。"
+  ],
+  "tags": [
+    "文献检索",
+    "学术论文",
+    "影响因子",
+    "科研工具",
+    "文献综述"
+  ]
+}

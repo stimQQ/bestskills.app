@@ -1,16 +1,28 @@
-import { CopyButton } from './CopyButton';
+import { DEFAULT_LOCALE, type Locale } from '@/lib/i18n';
+import { getMessages } from '@/lib/messages';
 import { SkillInstall } from '@/lib/types';
+import { CopyButton } from './CopyButton';
 
 function shellQuote(value: string): string {
   return /^[\w@%+=:,./~-]+$/.test(value) ? value : `'${value.replace(/'/g, `'\\''`)}'`;
 }
 
-function CommandBlock({ label, command }: { label?: string; command: string }) {
+function CommandBlock({
+  label,
+  command,
+  copyLabel,
+  copiedLabel,
+}: {
+  label: string;
+  command: string;
+  copyLabel: string;
+  copiedLabel: string;
+}) {
   return (
     <div className="rounded-lg bg-[#0a0a0a] border border-[#27272a] overflow-hidden">
       <div className="flex items-center justify-between gap-3 bg-[#18181b] border-b border-[#27272a] px-4 py-2">
-        <span className="text-xs text-[#71717a]">{label ?? 'Terminal'}</span>
-        <CopyButton text={command} />
+        <span className="text-xs text-[#71717a]">{label}</span>
+        <CopyButton text={command} label={copyLabel} copiedLabel={copiedLabel} />
       </div>
       <pre className="p-4 text-sm text-[#e4e4e7] font-mono whitespace-pre-wrap break-all leading-relaxed">{command}</pre>
     </div>
@@ -27,7 +39,16 @@ function Method({ title, note, children }: { title: string; note: React.ReactNod
   );
 }
 
-export function InstallCommands({ install, firstPrompt }: { install: SkillInstall; firstPrompt?: string }) {
+export function InstallCommands({
+  install,
+  firstPrompt,
+  locale = DEFAULT_LOCALE,
+}: {
+  install: SkillInstall;
+  firstPrompt?: string;
+  locale?: Locale;
+}) {
+  const t = getMessages(locale).install;
   const { source, branch, path, dirName, plugin } = install;
   const repoName = source.split('/')[1];
   const skillsSource = path ? shellQuote(`https://github.com/${source}/tree/${branch}/${path}`) : source;
@@ -43,46 +64,47 @@ export function InstallCommands({ install, firstPrompt }: { install: SkillInstal
   return (
     <div className="space-y-4">
       <Method
-        title="Install with the skills CLI (recommended)"
+        title={t.cliTitle}
         note={
           <>
-            Works with Claude Code, Codex, Cursor, OpenCode and other agents, and asks which ones to install to.
-            Needs Node.js 22.20+. Add <code className="text-[#e4e4e7]">-g</code> to make it available in every project.
+            {t.cliNoteBefore} <code className="text-[#e4e4e7]">-g</code> {t.cliNoteAfter}
           </>
         }
       >
-        <CommandBlock label="npm" command={`npx skills add ${skillsSource}`} />
-        <CommandBlock label="pnpm" command={`pnpm dlx skills add ${skillsSource}`} />
+        <CommandBlock label="npm" command={`npx skills add ${skillsSource}`} copyLabel={t.copy} copiedLabel={t.copied} />
+        <CommandBlock
+          label="pnpm"
+          command={`pnpm dlx skills add ${skillsSource}`}
+          copyLabel={t.copy}
+          copiedLabel={t.copied}
+        />
       </Method>
 
       {plugin && (
-        <Method
-          title="Install as a Claude Code plugin"
-          note="Run these inside Claude Code. The plugin may bundle related skills from the same author."
-        >
+        <Method title={t.pluginTitle} note={t.pluginNote}>
           <CommandBlock
             label="Claude Code"
             command={`/plugin marketplace add ${source}\n/plugin install ${plugin.plugin}@${plugin.marketplace}`}
+            copyLabel={t.copy}
+            copiedLabel={t.copied}
           />
         </Method>
       )}
 
       <Method
-        title="Install manually"
+        title={t.manualTitle}
         note={
           <>
-            Copies the skill folder into Claude Code&apos;s personal skills directory. For claude.ai, zip the{' '}
-            <code className="text-[#e4e4e7]">{dirName}</code> folder and upload it in the Skills section of
-            Settings.
+            {t.manualNoteBefore} <code className="text-[#e4e4e7]">{dirName}</code> {t.manualNoteAfter}
           </>
         }
       >
-        <CommandBlock command={manual} />
+        <CommandBlock label={t.terminal} command={manual} copyLabel={t.copy} copiedLabel={t.copied} />
       </Method>
 
       {firstPrompt && (
         <p className="text-sm text-[#a1a1aa]">
-          Then just ask in plain language, for example:{' '}
+          {t.thenAsk}{' '}
           <span className="text-[#e4e4e7]">&ldquo;{firstPrompt}&rdquo;</span>
         </p>
       )}

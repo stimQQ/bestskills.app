@@ -1,0 +1,45 @@
+{
+  "tagline": "PDF, Word, PowerPoint, Excel 파일, 웹 페이지, 이미지, 오디오, YouTube 링크를 AI가 다루기 좋은 깔끔한 Markdown 텍스트로 변환합니다.",
+  "overview": [
+    "Markdown Converter는 거의 모든 문서를 AI 도구가 읽기 쉬운 제목·목록·표 기호만 갖춘 평문 형식인 Markdown으로 바꿔 줍니다. Peter Steinberger의 에이전트 스크립트 모음에 포함된 짧은 스킬로, Microsoft의 오픈소스 변환 도구 MarkItDown을 감싸 실행합니다. 보고서, 발표 자료, 스프레드시트, 전자책을 가지고 있어 AI가 내용을 요약·인용·재가공하게 만들고 싶은 직장인, 학생, 작가에게 도움이 됩니다.",
+    "AI가 파일 내용을 어림짐작하도록 두지 않고 uvx 명령으로 MarkItDown을 실행해 변환합니다. uvx가 첫 사용 시 변환기를 자동으로 내려받으므로 별도 설치 과정이 필요 없습니다. PDF, Word, PowerPoint, Excel, HTML, CSV, JSON, XML, EPUB 전자책, ZIP 압축 파일을 처리하고, 이미지 메타데이터와 이미지 속 텍스트를 읽으며, 오디오를 받아적고, YouTube 링크에서 텍스트를 가져옵니다. 제목, 표, 목록, 링크가 보존되며 결과는 대화창에 바로 보여 주거나 .md 파일로 저장할 수 있습니다.",
+    "보관·편집하거나 다른 작업에 바로 넣을 수 있는 Markdown 파일을 얻게 됩니다. 다만 구조가 복잡하거나 스캔된 PDF는 변환 결과가 지저분하게 나올 수 있으며, 이 경우 직접 설정한 유료 Microsoft 클라우드 서비스인 Azure Document Intelligence를 대신 사용할 수 있습니다. 첫 실행은 필요한 도구를 내려받는 동안 다소 느리지만 이후 실행은 빠릅니다."
+  ],
+  "capabilities": [
+    "Word, PowerPoint, Excel 파일을 제목, 표, 목록이 유지된 Markdown으로 변환합니다.",
+    "PDF에서 텍스트를 추출하며, 읽기 어려운 페이지는 선택적으로 Azure Document Intelligence를 활용할 수 있습니다.",
+    "웹 페이지와 CSV, JSON, XML 데이터 파일을 읽기 편한 Markdown으로 바꿉니다.",
+    "이미지 메타데이터와 이미지 내 텍스트를 읽고 오디오 파일의 음성을 텍스트로 전사합니다.",
+    "YouTube 링크와 EPUB 전자책에서 텍스트를 추출하고 ZIP 압축 파일 안의 모든 문서를 일괄 처리합니다.",
+    "변환 결과를 대화창에 출력하거나 지정한 이름의 .md 파일로 저장합니다."
+  ],
+  "useCases": [
+    "고객사가 보낸 30쪽짜리 Word 제안서에서 모든 마감일과 가격 항목만 뽑아내고 싶을 때",
+    "강의 슬라이드 .pptx 파일을 공부하고 수정하기 편한 Markdown 노트로 바꾸고 싶을 때",
+    "팀장이 공유한 Excel 시트의 표를 AI가 비교하고 요약할 수 있는 형태로 꺼내야 할 때",
+    "PDF 여러 개가 담긴 ZIP 파일을 내려받아 질문을 던지기 전에 모두 텍스트로 변환해 두고 싶을 때"
+  ],
+  "howItWorks": [
+    "에이전트에게 파일이나 링크를 지정하고 Markdown으로 변환해 달라고 요청합니다.",
+    "에이전트가 uvx를 통해 MarkItDown을 실행하며, 처음 한 번 변환기와 부가 도구를 내려받은 뒤 이후에는 재사용합니다.",
+    "MarkItDown이 파일 형식을 판별해 텍스트와 제목·표·목록·링크 구조를 추출합니다.",
+    "PDF 변환 품질이 좋지 않고 Azure Document Intelligence 엔드포인트가 설정되어 있다면 해당 서비스로 다시 변환합니다.",
+    "요약, 편집, 재활용에 바로 쓸 수 있도록 변환된 Markdown을 화면에 보여 주거나 출력 파일로 저장합니다."
+  ],
+  "requirements": [
+    "uvx 명령을 제공하는 Python 도구 관리자 uv",
+    "선택 사항: 복잡한 PDF의 변환 품질을 높이기 위한 Azure Document Intelligence 리소스 (유료 Microsoft 클라우드 서비스)"
+  ],
+  "examplePrompts": [
+    "report.docx를 Markdown으로 변환해 report.md로 저장해 주세요.",
+    "이 PowerPoint 파일을 수정 가능한 Markdown 노트로 바꿔 주세요.",
+    "data.xlsx에서 표들을 Markdown 형식으로 추출해 주세요.",
+    "내용을 요약할 수 있도록 이 ZIP 파일 안의 모든 문서를 Markdown으로 변환해 주세요."
+  ],
+  "tags": [
+    "Markdown",
+    "파일 변환",
+    "PDF",
+    "문서"
+  ]
+}

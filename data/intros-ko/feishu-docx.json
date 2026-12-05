@@ -1,0 +1,47 @@
+{
+  "tagline": "Feishu와 Lark의 클라우드 문서, 스프레드시트, 위키, WeChat 기사를 Markdown으로 내보내고 생성·수정·관리합니다.",
+  "overview": [
+    "Feishu DOCX는 Feishu(중국)나 Lark(글로벌)를 쓰는 팀, 지식 베이스 관리자, 연구자가 클라우드 작업 공간과 로컬 Markdown 파일 사이에서 콘텐츠를 깔끔하게 옮길 수 있도록 돕습니다. 사내 위키를 읽거나, 회의록을 백업하거나, 로컬 초안을 새 클라우드 문서로 발행할 때 클라우드 협업 문서와 로컬 AI 편집·백업 워크플로를 연결해 줍니다.",
+    "스크린샷을 붙이거나 깨진 HTML을 복사하는 대신 feishu-docx 명령줄 도구를 구동해 클라우드 문서, 스프레드시트, 다차원 Bitable 데이터베이스, 위키 스페이스 전체를 로컬 이미지와 첨부 파일이 포함된 구조화된 Markdown으로 내보냅니다. 또한 WeChat 공식 계정 기사를 내보내거나, Markdown 및 WeChat URL로부터 새 클라우드 문서를 생성·추가하고, 클라우드 드라이브 폴더와 권한을 관리하며, 나중에 AI가 특정 섹션만 정확히 수정할 수 있도록 숨겨진 블록 ID를 심어 둘 수도 있습니다. 공개 공유 링크와 브라우저 전용 페이지는 브라우저 기반 모드로 처리합니다.",
+    "액세스 토큰이 자동으로 갱신되므로 매 세션마다 다시 인증하지 않고도 로컬 Markdown 파일, 선택적 PDF 사본, 또는 업데이트된 Feishu·Lark 페이지를 얻을 수 있습니다. API 명령을 쓰려면 Feishu 또는 Lark 앱 인증 정보나 OAuth 승인이 필요하며, 브라우저 세션 내보내기와 PDF 생성은 추가 Python 패키지를 설치해야 사용할 수 있습니다."
+  ],
+  "capabilities": [
+    "Feishu와 Lark 문서, 스프레드시트, Bitable 데이터베이스, 위키 노드를 로컬 이미지가 포함된 깔끔한 Markdown으로 내보냅니다.",
+    "깊이 제한을 설정해 위키 스페이스 전체를 일괄 내보내고 Bitable 데이터베이스 스키마를 덤프합니다.",
+    "로그인 상태가 저장된 Playwright Chromium 세션을 사용해 공개 링크나 브라우저 전용 Feishu·Lark 페이지를 캡처합니다.",
+    "WeChat 공식 계정 기사를 Markdown으로 바로 내보내거나 새 Feishu 문서로 가져옵니다.",
+    "새 클라우드 문서를 만들고 Markdown 섹션을 추가하며, 내보낸 블록 ID를 이용해 개별 블록만 정밀 수정합니다.",
+    "클라우드 드라이브 파일 목록을 조회하고 공개·멤버 권한을 확인하며 앱 또는 개인 드라이브 문서를 정리합니다."
+  ],
+  "useCases": [
+    "AI 검색이나 문서 이관을 위해 Feishu 위키 스페이스 전체를 로컬 Markdown 파일로 백업해야 할 때",
+    "WeChat 공식 계정 기사를 특정 팀 폴더 안에 서식이 잡힌 Feishu 클라우드 문서로 옮기고 싶을 때",
+    "공유받은 Lark 위키 페이지의 브라우저 보기 권한만 있는 상태에서 포함된 이미지까지 로컬 Markdown 사본으로 저장하고 싶을 때",
+    "블록 ID를 포함해 내보낸 긴 Feishu 기획서에서 나머지 부분은 건드리지 않고 오래된 일정 섹션 하나만 수정하고 싶을 때"
+  ],
+  "howItWorks": [
+    "Feishu, Lark, 또는 WeChat URL(또는 대상 폴더 토큰)을 공유하고 내보내기, 생성, 추가, 수정 중 원하는 작업을 알립니다.",
+    "feishu-docx 설정을 확인한 뒤 일반 API 내보내기, 공개·읽기 전용 링크용 브라우저 기반 내보내기, 쓰기 명령 중 적합한 방식을 선택합니다.",
+    "해당 feishu-docx CLI 명령을 실행해 이미지를 로컬에 저장하고, 위키 트리를 순회하거나, 블록에 HTML 주석 ID를 태깅합니다.",
+    "결과 Markdown 파일, 표준 출력 텍스트, PDF, 또는 업데이트된 클라우드 문서 링크를 전달합니다."
+  ],
+  "requirements": [
+    "pip을 통해 feishu-docx 패키지가 설치된 Python 환경",
+    "API 읽기, 쓰기, 드라이브 접근을 위해 구성된 Feishu 또는 Lark Open Platform App ID 및 App Secret(또는 OAuth 로그인)",
+    "선택 사항: 공개 링크나 브라우저 열람 가능 링크를 내보내려는 경우 Playwright와 Chromium(feishu-docx[browser])",
+    "선택 사항: Markdown과 함께 PDF 내보내기를 생성하려는 경우 feishu-docx[pdf] 추가 패키지"
+  ],
+  "examplePrompts": [
+    "이 Feishu 위키 스페이스를 최대 깊이 3단계까지 ./wiki_backup 폴더로 내보내 주세요.",
+    "브라우저 모드를 사용해서 이 공개 Lark 링크를 모든 이미지와 함께 ./docs에 저장해 주세요.",
+    "나중에 일정 섹션만 수정할 수 있도록 블록 ID를 포함해 이 Feishu 문서를 내보내 주세요.",
+    "이 WeChat 기사 URL로 fldcnXXXXXX 폴더 안에 새 Feishu 문서를 만들어 주세요."
+  ],
+  "tags": [
+    "Feishu",
+    "Lark",
+    "Markdown",
+    "WeChat",
+    "위키"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "tagline": "用符合中文排版习惯的模板将 Markdown 笔记转为格式规整的 Word 文档，也可将 Word 转回 Markdown。",
+  "overview": [
+    "Pandoc DOCX Template 专为习惯在 Obsidian、Typora 或思源笔记里用 Markdown 写作、却必须上交规范 Word 文件的人设计。它借助免费文档转换工具 Pandoc 和七套按中文排版习惯制作的 Word 模板，适合需要提交 .docx 文件（包括 SCI 期刊格式文稿）的学生、研究人员和职场人士。同时也支持反向转换，把 Word 文档还原成 Markdown。",
+    "Pandoc 默认导出的 Word 文档样式简陋，也不符合中文排版规范。这套技能提供了七种实用模板：带自动编号标题或不带编号标题、多级列表折行后缩进或顶格对齐、无首行缩进正文，以及两款带双倍行距和行号的 SCI 论文模板。它会先将 Markdown 转为 HTML 再生成 Word，从而完整保留上下标和图片标签，并通过小型过滤器把图片标题转为 Word 题注、保留彩色文字，并为行内代码设置单独样式。",
+    "最终你会得到一份套好了模板字体、行距和标题样式的 .docx 文件，或者一份连同图片一起提取保存到文件夹的 Markdown 文档。这些模板主要在 Windows 版 Microsoft Word 下测试通过，在 WPS 或 Mac 版 Word 中的显示效果可能会有差异。模板名称和大部分说明文档均为中文。"
+  ],
+  "capabilities": [
+    "使用七套中文排版模板之一将 Markdown 导出为 Word，其中包含两套 SCI 期刊论文模板。",
+    "支持自由选择标题是否带编号，以及列表换行后是缩进对齐还是顶格对齐。",
+    "先经由 HTML 中转再输出 Word，从而完整保留 Markdown 里嵌入的上下标和图片标签。",
+    "自动将图片标题转为 Word 图片题注（支持可选编号），并保留原有的彩色文字。",
+    "在 Word 中为行内代码分配独立样式，与代码块样式区分开。",
+    "将 Word 文件反向转换为 Markdown，并把内嵌图片提取保存到指定文件夹。"
+  ],
+  "useCases": [
+    "你在 Obsidian 里写好了一章毕业论文，导师要求发一份符合中文排版格式的 Word 文档。",
+    "你要向 SCI 期刊投稿，对方要求稿件采用双倍行距并带行号。",
+    "你的周报平时都记在 Typora 里，但公司规定只能提交 .docx 格式附件。",
+    "别人发来一份 Word 文档，你想把它连同里面的图片一起转回 Markdown 放进笔记库。"
+  ],
+  "howItWorks": [
+    "检查你的电脑上是否已安装 Pandoc。",
+    "确认转换方向（Markdown 转 Word 或 Word 转 Markdown）并选定模板，默认使用无编号标题且列表换行顶格的模板。",
+    "运行内置 Python 脚本，先将 Markdown 转为 HTML，再搭配所选模板和过滤器生成 Word 文档。",
+    "若是 Word 转 Markdown，则运行另一个脚本输出 GitHub 风格的 Markdown，并把图片单独提取出来。",
+    "确认目标文件已生成并反馈 Pandoc 报错信息；若脚本无法运行，则会直接调用 Pandoc 完成转换。"
+  ],
+  "requirements": [
+    "已安装免费文档转换工具 Pandoc，并可在命令行中直接调用",
+    "已安装 Python 3，用于运行内置的转换脚本"
+  ],
+  "examplePrompts": [
+    "用带编号标题的模板把 report.md 转成 Word 文档。",
+    "把我的 Obsidian 笔记导出成符合中文排版的 .docx 文件。",
+    "用 SCI 论文模板把这篇文稿导出成 Word。",
+    "把这个 Word 文档转回 Markdown，并把图片保存到 assets 文件夹里。"
+  ],
+  "tags": [
+    "Word",
+    "Markdown",
+    "Pandoc",
+    "中文排版",
+    "文档转换"
+  ]
+}

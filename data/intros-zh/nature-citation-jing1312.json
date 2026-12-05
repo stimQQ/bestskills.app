@@ -1,0 +1,46 @@
+{
+  "tagline": "将论文拆分为可引用的论断，检索 Nature、Science 和 Cell 系列期刊文献，并导出 EndNote、RIS 或 Zotero 引文文件。",
+  "overview": [
+    "Nature Citation 帮助生物医学及各学科科研作者，为论文中的具体论断从 Nature Portfolio、AAAS Science 系列及 Cell Press 寻找站得住脚的参考文献。它兼顾中英文写作场景：支持输入中文或英文段落，自动将论断翻译为英文检索式，并在你用中文提问时默认返回中文证据说明。",
+    "它不会随意推荐标题沾边的文献，而是先把长文本拆分成带编号的独立片段，再调用 Crossref、PubMed E-utilities 等结构化文献接口，在严格限定的期刊白名单内检索，并将每篇候选文献保守评级为强支撑、部分支撑、背景参考、反向限制或仅元数据匹配。若文稿超过十个片段，系统会自动切换为分章节批处理，避免超时。",
+    "默认情况下，它会直接输出一份标准的文献管理软件导入文件（EndNote .enw、RIS 或 Zotero RDF 格式），绝不编造缺失的 DOI、卷期或页码等著录信息。处理长篇文稿或宽泛检索时，你还可以开启交互式 HTML 引文浏览页面，并配合 TSV 和 JSON 汇总报告先筛选候选文献再导出。"
+  ],
+  "capabilities": [
+    "将文稿拆分为固定编号的论断片段，并将中文论断转化为多角度英文检索查询。",
+    "严格限定检索范围至官方 Nature Portfolio、AAAS Science 系列及 Cell Press 主刊或子刊。",
+    "通过 Crossref 和 PubMed 检索元数据，支持指定发表年份范围并控制礼貌池请求频率。",
+    "对候选文献进行保守分级：强支撑、部分支撑、背景文献、存在反证或未核验的纯元数据匹配。",
+    "当文本超过约 3,000 字符或十个片段时，自动切换为分节批处理模式。",
+    "支持导出 EndNote（.enw）、RIS 或 Zotero RDF 文件，并可附带交互式 HTML 引文筛选页面。"
+  ],
+  "useCases": [
+    "你刚写完中文或英文引言草稿，需要为每一处论断配上经过核验的 Nature、Science 或 Cell 系列文献。",
+    "你在修改论文返修稿，想核查现有引文究竟能提供强支撑，还是仅仅算背景参考。",
+    "你有一篇长达 30 段的稿件，希望能先通过交互式 HTML 表格筛选候选 DOI，再导出一份 EndNote 文件。",
+    "你手头已经收集了一批 DOI 列表，想筛选出其中的 CNS 正刊文献并导出干净的 Zotero RDF 导入文件。"
+  ],
+  "howItWorks": [
+    "将你的文稿切分为可引用片段，提取每段的核心论断与实体作用方向，并将中文论断译为英文检索式。",
+    "以单次或批处理模式运行 Python 脚本 nature_citation.py，在你指定的期刊范围和年份区间内查询 Crossref 与 PubMed。",
+    "核查摘要及出版商页面，给出保守的支撑等级，并标出综述文章或相左的研究结论。",
+    "生成一份 EndNote（.enw）、RIS 或 Zotero RDF 文件——处理多片段筛选时还可同步生成交互式 HTML 浏览器。"
+  ],
+  "requirements": [
+    "需要 Python 3 来运行内置的检索与导出脚本（nature_citation.py），仅依赖标准库模块。",
+    "需要联网访问 Crossref REST API、NCBI PubMed E-utilities 以及出版商网站（nature.com、science.org、cell.com）。",
+    "可选：安装 EndNote、Zotero 或其他文献管理软件，用于导入导出的 .enw、.ris 或 .rdf 文件。"
+  ],
+  "examplePrompts": [
+    "把这段引言拆分成论断，检索 2020 年以来 Nature Portfolio 期刊的支持文献，并导出为 EndNote .enw 文件。",
+    "帮我把这些中文文稿里的论断放到 CNS 及其子刊里核查一遍，用中文给出保守的支撑等级评估。",
+    "对这份包含 25 个片段的草稿运行批量引文匹配，同时生成交互式 HTML 浏览页和 Zotero RDF 导出文件。",
+    "将检索严格限定在 2018 至 2026 年的 Nature、Science 和 Cell 主刊范围内，并将结果导出为 RIS 格式。"
+  ],
+  "tags": [
+    "文献引用",
+    "Nature",
+    "学术写作",
+    "EndNote",
+    "Zotero"
+  ]
+}

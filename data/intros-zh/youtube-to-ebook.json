@@ -1,0 +1,48 @@
+{
+  "tagline": "将你关注的 YouTube 频道最新视频整理成杂志风格的深度文章，并打包为便于阅读的 EPUB 电子书。",
+  "overview": [
+    "YouTube To Ebook 面向喜欢追干货型 YouTube 频道、但更习惯在电纸书或手机上读长文的读者、研究者和播客听众。它会一步步带你搭建并运行一套本地 Python 流水线：自动追踪你保存的频道列表、跳过 YouTube Shorts 短视频、抓取字幕、调用 Claude 将口语字幕改写为条理清晰的图文稿，最终打包成整洁的 EPUB 电子书。",
+    "它没有把凌乱的自动字幕直接塞进文件，而是针对实际抓取 YouTube 的痛点做了实用处理：通过检查链接重定向而不是时长来精准过滤 Shorts；按各频道上传列表的时间顺序拉取最新视频；把视频标题与简介一并交给 Claude，以便纠正人名和专业术语拼写；在两次字幕请求间停顿 2 秒防止触发限流；还允许你在杂志特稿、学术摘要、博客随笔或技术文档四种文风之间自由切换。",
+    "生成的 EPUB 电子书包含目录、适配手机与阅读器的清爽排版以及直达原视频的回链，同时支持可选的本地网页看板和 Gmail 自动投递。由于 YouTube 会屏蔽 GitHub Actions 等云服务器抓取字幕，定期自动汇总任务会配置为在你的 Mac 上通过 launchd 本地定时运行。"
+  ],
+  "capabilities": [
+    "按时间顺序拉取指定 YouTube 频道的最新视频，并自动过滤掉 YouTube Shorts。",
+    "提取视频字幕，并在请求之间自动加入间隔延迟，避免触发 YouTube 频率限制。",
+    "结合视频标题与简介修正专有名词拼写，将口语字幕改写为杂志、学术、博客或技术风格文章。",
+    "将成稿打包为适配移动端的 EPUB 电子书，自带完整目录和原视频跳转链接。",
+    "提供本地网页管理看板以及可选的 Gmail 投递功能，把生成好的电子书直接发送到邮箱。",
+    "附带 macOS launchd 本地定时任务配置方案，避开云端服务器抓取字幕被拦截的问题。"
+  ],
+  "useCases": [
+    "你关注了几个动辄两小时的科技与人物访谈 YouTube 频道，想每周生成一份 EPUB 摘要发到 Kindle 上读。",
+    "你想把某位创作者近期的教程视频整理成带有原视频链接、方便随时检索的阅读参考资料。",
+    "你之前试过用 GitHub Actions 自动抓 YouTube 字幕结果被封了，想换一套能在本地稳定跑通的方案。"
+  ],
+  "howItWorks": [
+    "指导你新建本地项目目录，在环境变量文件中填入 API 密钥，并把想追踪的频道写进 channels.txt。",
+    "通过 YouTube Data API 查询各频道的上传列表，利用重定向校验剔除 Shorts 短视频。",
+    "使用 youtube-transcript-api 逐条抓取视频字幕，并在每条视频之间间隔等待 2 秒。",
+    "将字幕连同视频标题、简介发送给 Claude，按你指定的文风改写为结构化文章。",
+    "利用 ebooklib 把所有文章汇编成 EPUB 电子书，并按需通过 Gmail 自动发送。"
+  ],
+  "requirements": [
+    "Python 3.8 及以上版本，以及所需依赖包（google-api-python-client、youtube-transcript-api、anthropic、ebooklib、python-dotenv、markdown、requests）",
+    "在 Google Cloud Console 申请的免费 YouTube Data API 密钥",
+    "用于调用 Claude 改写字幕内容的 Anthropic API 密钥",
+    "Gmail 邮箱与应用专用密码（可选，仅在需要自动发送邮件时使用）",
+    "macOS launchd（可选，仅用于本地定时自动执行，因云服务器会被拦截）"
+  ],
+  "examplePrompts": [
+    "从零开始帮我把 YouTube To Ebook 这套流程搭建起来。",
+    "帮我添加五个科技播客频道，并生成第一本 EPUB 电子书合集。",
+    "把写作提示词改一下，让生成的电子书采用精简的技术摘要风格，而不是杂志长文。",
+    "配置一下 macOS 本地定时任务，每周三早上自动打包并把电子书发到我的邮箱。"
+  ],
+  "tags": [
+    "YouTube",
+    "EPUB",
+    "电子书",
+    "字幕转文章",
+    "深度阅读"
+  ]
+}

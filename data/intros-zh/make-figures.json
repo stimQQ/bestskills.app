@@ -1,0 +1,47 @@
+{
+  "tagline": "按照期刊 AI 图像规定，制作可发表级别的医学统计图、CONSORT/PRISMA 流程图以及图文摘要。",
+  "overview": [
+    "Make Figures 帮助医学与临床研究者制作达到投稿水准的数据统计图、研究流程图以及视觉摘要——涵盖 ROC 曲线、森林图、Kaplan-Meier 生存曲线、校准曲线、混淆矩阵以及 JACC 核心插图（Central Illustration）。在读取任何 CSV 或电子表格前，它会先排查是否存在患者身份信息，避免未经脱敏的受保护健康信息被直接处理。",
+    "它不会笼统提示 AI 瞎画，而是先查阅目标期刊对 AI 生成图像的政策：对 JACC、NEJM 或未明确规定的期刊严禁使用生成式 AI 图像，优先采用可复现的 Python 绘图脚本、R 语言 Graphviz 流程图以及经许可的 SMART Servier 或 BioArt 医学素材。内置自检脚本还会逐项核验分辨率 DPI、色盲友好的 Wong 配色方案、OCR 文字可读性、图注数量一致性以及 Mac 版 PowerPoint 兼容性。",
+    "交付成果包括矢量 PDF、高分辨率 PNG 或白底扁平化 LZW 压缩 TIFF 文件，以及可编辑的 PowerPoint 图文摘要，并附带记录质检评分与遗留说明的图表清单文件。为符合国际医学期刊常规要求，生成图表中的所有标签、图例与标注均保持英文，未经核实的临床引文或定义也会标出供你人工确认。"
+  ],
+  "capabilities": [
+    "绘制插图、图文摘要或核心插图前，严格核验并遵守目标期刊的 AI 图像政策。",
+    "用 Python 生成可复现的 ROC 曲线、Kaplan-Meier、森林图、Bland-Altman、校准曲线、瀑布图与混淆矩阵。",
+    "使用 R 或官方 Office 模板构建规范的 CONSORT、STARD、PRISMA 与 STROBE 研究流程图。",
+    "制作可编辑的 PowerPoint 图文摘要与 JACC 核心插图，并自动检查字数与分区合规性。",
+    "运行定量质检脚本，核查分辨率 DPI、配色方案、OCR 最小字号、图注人数匹配度与 Mac PPTX 兼容性。",
+    "导出符合投稿系统大小上限的矢量 PDF、300 以上 DPI 的 PNG 以及白底扁平化 LZW 压缩 TIFF。"
+  ],
+  "useCases": [
+    "临床试验统计分析已完成，需要按特定期刊格式要求生成干净的 Kaplan-Meier 生存曲线与 CONSORT 流程图。",
+    "准备投稿 European Radiology 或 JACC，需要制作符合规范的图文摘要或核心插图。",
+    "投稿系统因为透明 TIFF Alpha 通道或文件过大拒收图表，需要导出完全合规的版本。",
+    "希望自动化审查现有全套图表，检查字号清晰度、色盲友好度以及各组样本数是否和图注一致。"
+  ],
+  "howItWorks": [
+    "检查输入数据表是否已去标识化，确认研究类型与目标期刊，并查询该期刊的尺寸与 AI 图像规定。",
+    "用 matplotlib 和 seaborn 绘制统计图，用 R 或内置官方模板生成流程图，并在 PowerPoint 中排版图文摘要。",
+    "针对分辨率、色盲友好配色、OCR 文字可读性、图注人数匹配与 Mac PPTX 安全性跑定量检查，再做视觉评分复核。",
+    "将最终的矢量 PDF、PNG、TIFF 或 PPTX 文件导出至 analysis/figures/ 目录，并生成追踪清单。"
+  ],
+  "requirements": [
+    "已安装 Python 3 以及 matplotlib、numpy（若运行 OCR 可读性检查还需 pytesseract）。",
+    "已安装 R 以及 DiagrammeR、rsvg 扩展包，用于绘制标准的 CONSORT、STARD、PRISMA 与 STROBE 流程图。",
+    "可选：安装 LibreOffice，用于通过命令行将 PowerPoint 图文摘要导出为 PNG。",
+    "可选：仅当目标期刊允许 AI 配图且需要生成医学插画时，才需配置 GEMINI_API_KEY。"
+  ],
+  "examplePrompts": [
+    "根据我们的荟萃分析 CSV 数据，按 Springer 期刊规范生成可发表级别的 PRISMA 2020 流程图和森林图。",
+    "使用我们的 ROC 曲线图，制作一份可编辑的 PowerPoint 诊断准确性研究图文摘要。",
+    "检查 Figure 1 的 STROBE 流程图和图注样本数是否有出入，并导出 600 DPI 符合投稿系统要求的 TIFF。",
+    "制作一张符合 JACC 规范与 Fuster-Mann 字数限制的核心插图，全程不使用生成式 AI 图片。"
+  ],
+  "tags": [
+    "医学科研",
+    "数据可视化",
+    "PRISMA",
+    "Matplotlib",
+    "科研绘图"
+  ]
+}

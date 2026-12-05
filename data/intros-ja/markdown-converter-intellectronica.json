@@ -1,0 +1,44 @@
+{
+  "tagline": "markitdownを使い、PDF、Office文書、画像、音声、ZIPアーカイブ、YouTubeリンクを構造化されたMarkdownへ変換します。",
+  "overview": [
+    "Markdown Converterは、日常のオフィス文書、メディアファイル、Web上のデータを、AIでの分析、メモ管理、ドキュメント処理パイプラインに使いやすい整ったMarkdownテキストへ変換するスキルです。Word文書、PowerPointスライド、Excelスプレッドシート、PDF、HTMLページ、CSV、JSON、XML、EPub電子書籍、ZIPアーカイブから読みやすいテキストを取り出したいライター、アナリスト、研究者、開発者向けに作られています。",
+    "手動でPython環境を整える必要はなく、uvx経由でMicrosoftのmarkitdownコマンドラインツールを実行するため、恒久的なインストールを行わずに初回実行後に依存パッケージを自動でキャッシュします。見出し、表、箇条書き、リンクといった文書構造を保つだけでなく、画像のEXIFメタデータとOCRテキストの抽出、音声ファイルの文字起こし、ZIP内のファイル走査、YouTubeのURLからのテキスト取得にも対応しています。",
+    "変換結果はターミナル上でそのまま確認したり、Markdownファイルへ直接保存したりできるほか、拡張子・MIMEタイプ・文字コードのヒントを指定した標準入力からのパイプ処理にも対応しています。標準の抽出では崩れやすいスキャンPDFや複雑なレイアウトのPDFについては、サードパーティ製プラグインを有効化したり、Azure Document Intelligenceエンドポイント経由で高精度に構造解析したりすることも可能です。"
+  ],
+  "capabilities": [
+    "PDF、Word（.docx）、PowerPoint（.pptx）、Excel（.xlsx・.xls）ファイルをMarkdownへ変換する。",
+    "変換後の文書でも、見出し、表、箇条書きリスト、ハイパーリンクの構造を保持する。",
+    "画像からEXIFメタデータと光学文字認識（OCR）テキストを抽出し、音声ファイルからは文字起こしを生成する。",
+    "HTML、CSV、JSON、XML、EPub電子書籍、ZIPアーカイブ、YouTube URLを処理する。",
+    "ファイルパスからの読み込みに加え、任意の拡張子・MIMEタイプ・文字コード指定を付けた標準入力からの読み込みに対応する。",
+    "複雑なPDF向けに、サードパーティ製のmarkitdownプラグインや任意のAzure Document Intelligence連携に対応する。"
+  ],
+  "useCases": [
+    "複数シートのあるExcelブックやPowerPoint資料を受け取り、要約しやすいきれいなMarkdownの表や見出しへ変換したいときに使えます。",
+    "文字が画像として埋め込まれたスキャンPDFや画像フォルダから、検索可能なMarkdownファイルをディスク上に書き出したいときに便利です。",
+    "YouTubeのURLから読みやすい文字起こしを取得したり、ZIPアーカイブの中身をまとめて展開・変換したりしたいときに向いています。"
+  ],
+  "howItWorks": [
+    "変換したいローカルのファイルパス、パイプ入力、またはYouTube URLと、必要に応じて出力先の.mdファイル名を指定する。",
+    "エージェントがuvx markitdown（初回実行時に依存関係を自動キャッシュ）を、必要な形式・文字コード・プラグインのフラグ付きで呼び出す。",
+    "複雑なPDFやスキャンPDFを変換する際にAzure Document Intelligenceのエンドポイントが提供されている場合は、高精度なレイアウト抽出のため-dフラグを有効にする。",
+    "変換されたMarkdownは、その場で確認できるように表示するか、指定された出力ファイルへ直接保存する。"
+  ],
+  "requirements": [
+    "手動のパッケージ導入なしでmarkitdownを実行するためのuv（uvxを提供）",
+    "Azure Document IntelligenceのリソースおよびエンドポイントURL（任意。-dによる複雑なPDF抽出を行う場合のみ必要）"
+  ],
+  "examplePrompts": [
+    "quarterly-report.docxとslides.pptxをこのフォルダ内でMarkdownファイルに変換してください。",
+    "数値を分析できるように、data.xlsxの表をdata.mdへ抽出してください。",
+    "研究メモ用に、このYouTube動画のURLをMarkdownテキストへ変換してください。",
+    "私のエンドポイントURLを使って、scan.pdfに対してAzure Document Intelligence付きのmarkitdownを実行してください。"
+  ],
+  "tags": [
+    "Markdown",
+    "PDF",
+    "Office",
+    "変換",
+    "OCR"
+  ]
+}

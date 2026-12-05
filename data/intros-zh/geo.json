@@ -1,0 +1,49 @@
+{
+  "tagline": "检测网站在 ChatGPT、Perplexity 等 AI 搜索工具中的可见度，并生成修复方案、llms.txt 文件和可直接交付客户的报告。",
+  "overview": [
+    "GEO（生成式引擎优化）的目标是让网站不仅在传统搜索引擎里排上名次，还能被 ChatGPT、Claude、Perplexity、Gemini 和 Google AI Overviews 等 AI 助手找到、引用和推荐。这项技能是一套专为 Claude Code 打造的 GEO 与 SEO 工具箱总入口，面向网站所有者、市场人员、内容团队以及为客户做网站诊断的代理商。",
+    "它不会只给出一句笼统看法，而是为助手提供一组分工明确的 /geo 命令，分别执行专项检测：调用五个并行辅助助手做全站诊断、60 秒快速快照、段落级可引用度评分、检查 robots.txt 中的 AI 爬虫权限、扫描 Reddit/YouTube/Wikipedia 等平台上的品牌提及、针对不同平台给出适配建议、检查 Schema 结构化数据（帮机器理解页面内容的标记）、技术 SEO 与内容质量分析。所有结果最终汇总为一个 0 到 100 的加权 GEO 总分，并按 SaaS、本地商家、电商、内容出版方或代理机构等业务类型动态调整权重。",
+    "每项命令都会保存一份 Markdown 报告，工具箱还能生成可直接上传的 llms.txt 文件、JSON-LD 结构化数据代码以及排版美观的 PDF 报告。对于代理商，它还内置了简单的潜在客户跟进表、根据诊断结果自动起草的提案以及月度前后对比报告。需要注意，它依赖完整工具箱的安装、围绕 Claude Code 设计，且每次诊断最多抓取 50 个页面。"
+  ],
+  "capabilities": [
+    "执行完整的 GEO 与 SEO 诊断，给出 0 到 100 分的加权 GEO 总分及按优先级排序的整改清单。",
+    "检查 robots.txt，确认 GPTBot、ClaudeBot、PerplexityBot 等 AI 爬虫是否能顺利读取网站。",
+    "评估页面内容被 AI 工具直接引用的难易程度，并给出段落改写建议。",
+    "生成 llms.txt（用于向 AI 系统概括网站内容的拟议规范文件）以及 JSON-LD 结构化数据代码。",
+    "扫描 Reddit、YouTube、Wikipedia 和 LinkedIn 等 AI 高频引用平台上的品牌提及情况。",
+    "将诊断结果整理为 Markdown 报告，或导出带有彩色评分表的精美客户版 PDF 报告。",
+    "协助代理机构记录潜在客户线索、依据诊断数据起草方案书并生成月度进展对比。"
+  ],
+  "useCases": [
+    "你的自然搜索流量开始见顶，想知道 ChatGPT 和 Perplexity 究竟能不能看到你的网站。",
+    "你经营一家小型营销代理机构，希望向客户提供带精良 PDF 交付物的 AI 搜索诊断服务。",
+    "你怀疑网站的 robots.txt 或大量依赖 JavaScript 渲染的页面挡住了 AI 爬虫。",
+    "客户要求补充 llms.txt 文件和规范的 Schema 结构化数据，而你一时不知从何下手。"
+  ],
+  "howItWorks": [
+    "你输入诸如 /geo audit 后跟网址的命令，或直接粘贴链接请它分析。",
+    "助手抓取网站首页、识别业务类型，并遵循 robots.txt 规则，从网站地图或站内链接收集最多 50 个关键页面。",
+    "做全站诊断时，它会并行派出五个辅助助手，分别负责 AI 可见度、平台就绪度、技术 SEO、内容质量和结构化数据。",
+    "将五项检查的结果汇总，算出加权 GEO 总分并排出一份分优先级的修复清单。",
+    "把结果保存为 Markdown 文件；如有需要，还可借助 pandoc 和无头 Google Chrome 将诊断报告导出为 PDF。"
+  ],
+  "requirements": [
+    "Claude Code，整套工具箱围绕它的斜杠命令与子助手机制构建",
+    "通过安装脚本装好完整的 geo-seo-claude 工具箱，以补齐各子技能与辅助助手",
+    "Python 3.10 或更高版本以及 Git，供安装程序和辅助脚本运行",
+    "pandoc 与 Google Chrome，仅在需要导出 PDF 报告时用到"
+  ],
+  "examplePrompts": [
+    "/geo audit https://example.com",
+    "ChatGPT 和 Perplexity 能抓取我的网站吗？帮我检查一下 https://mybakery.com",
+    "帮我为 https://example.com 生成一份 llms.txt 文件",
+    "把这份 GEO 诊断结果整理成可以发给客户的 PDF 报告。"
+  ],
+  "tags": [
+    "GEO",
+    "SEO",
+    "AI搜索",
+    "网站诊断",
+    "数字营销"
+  ]
+}

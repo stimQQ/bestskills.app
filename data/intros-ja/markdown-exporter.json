@@ -1,0 +1,44 @@
+{
+  "tagline": "Markdownファイルを1つのコマンドでWord・PowerPoint・Excel・PDF・HTML・画像・データ表・独立したコードファイルへ変換します。",
+  "overview": [
+    "Markdown Exporterは、ライターやアナリスト、学生、開発者が、アプリ間で手作業で体裁を整え直すことなく、プレーンなMarkdown文書をそのまま提出用のオフィス文書やWebページ、データファイルへ変換できるようにするツールです。長文のドキュメント、比較表、スライド構成案、コードブロックを含む記事など、どのようなMarkdownファイルでも適切な変換ツールへ直接振り分けます。",
+    "汎用的なテキスト書き換えではなく、16種類の専用コンバーターを備えたmd-exporterコマンドラインパッケージを実行します。WordやPowerPointのカスタムテンプレート適用、スピーカーノートや複数カラムを備えたPandoc形式のスライドレイアウト、Markdown表からの複数シートExcelワークブック作成、JSON/JSONL/XML/CSV/LaTeXデータの書き出し、Jupyter NotebookやJira Wikiマークアップへの変換、さらに中国語や日本語の文字にも対応した単一長尺ページまたはページ分割によるPNG・SVG・PDF出力をサポートしています。",
+    "指定した出力先にそのまま共有できるファイルが保存され、コードブロックは言語別に整理された個別ファイルや1つのZIPアーカイブとして抽出できます。すべてのコマンドは保存済みのファイルパスを入力として必要とし、複数ページの画像や複数の表の出力には自動で連番が振られるほか、外側のコードフェンス内にMarkdownが入れ子になっている場合に取り除くフラグも用意されています。"
+  ],
+  "capabilities": [
+    "任意のカスタムスタイルテンプレートを適用して、MarkdownファイルをWord（.docx）やPowerPoint（.pptx）に変換します。",
+    "Markdown文書をPDF、縦長の単一PNG画像またはページ分割PNG画像、ページごとのSVGベクター画像としてレンダリングします。",
+    "Markdown内の表を、複数シートのExcel（.xlsx）、CSV、JSON、JSONL、XML、LaTeXファイルとして書き出します。",
+    "Markdownの文章とコードブロックをJupyter Notebook（.ipynb）、HTMLファイル、またはJira Wikiマークアップへ変換します。",
+    "コードブロックを抜き出し、独立したPython・Bash・JavaScriptファイルや1つのZIPアーカイブにまとめます。",
+    "PDF、PNG、SVGの書き出しにおいて、中国語・日本語を含む非ラテン文字の表示に対応しています。"
+  ],
+  "useCases": [
+    "複数の比較表を含んだプロジェクト報告書をMarkdownで書いており、Word文書と複数シートのExcelブックの両方を用意したいとき。",
+    "スピーカーノート付きのPandocスライド記法で講義資料を書き、整形済みのPowerPointスライドに変換したいとき。",
+    "長い二言語対応のMarkdownガイドをチャットやSNSで共有するため、きれいなA4ページ分割のPNG画像にしたいとき。",
+    "Python・Bash・JavaScriptのコード例がたくさん載った技術チュートリアルから、すべてのコードブロックを実行可能な個別ファイルとして抜き出したいとき。"
+  ],
+  "howItWorks": [
+    "入力するMarkdownファイルのパスと、希望する出力形式・保存先を指定します。",
+    "必要に応じて、外側のコードブロックの囲みを取り除いたり、支給のWord・PowerPointカスタムテンプレートを指定したりします。",
+    "用途に合ったmarkdown-exporterのサブコマンド（md_to_docx、md_to_xlsx、md_to_pdf、md_to_codeblockなど）を実行します。",
+    "変換後のファイル、連番付きのページ画像、または抽出されたコードディレクトリを書き出し、出力パスを報告します。"
+  ],
+  "requirements": [
+    "pipまたはuvでmd-exporterパッケージをインストール済みのPython環境（markdown-exporterコマンドラインツールを利用するため）"
+  ],
+  "examplePrompts": [
+    "templates/corporate.docxをテンプレートとして使い、notes/q3-report.mdをWord文書に変換してください。",
+    "data/pricing.mdにあるすべての表を、output/pricing.xlsxというExcelワークブックに書き出してください。",
+    "docs/guide.mdを各ページが見やすく読める複数ページのPNG画像として出力してください。",
+    "tutorial.mdに含まれるPythonとBashのコードブロックをすべて抽出してZIPファイルにまとめてください。"
+  ],
+  "tags": [
+    "Markdown",
+    "ファイル変換",
+    "オフィス文書",
+    "PDF",
+    "表データ"
+  ]
+}

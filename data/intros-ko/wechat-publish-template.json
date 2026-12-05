@@ -1,0 +1,44 @@
+{
+  "tagline": "Markdown 초안을 WeChat 공식 계정 에디터에 바로 붙여 넣거나 CLI로 동기화할 수 있는 오렌지·블랙 테크 스타일 HTML로 변환합니다.",
+  "overview": [
+    "WeChat Publish Template은 Markdown 글이나 붙여 넣은 초안을 WeChat 공식 계정(微信公众号) 발행에 맞춰 서식화된 HTML로 변환합니다. 중국어 테크 라이터와 개인 블로거를 겨냥해 제작되었으며, WeChat의 최적 읽기 너비인 677픽셀에 맞춰 고정된 오렌지·블랙 사이버펑크 비주얼 시스템(#FF5722 오렌지, #0A0A0A 블랙, #F5F5F5 라이트 그레이)을 적용합니다.",
+    "WeChat 공식 계정 에디터는 style 블록, CSS 클래스, JavaScript, 가상 요소, CSS transform을 모두 제거하기 때문에, 이 스킬은 제목, 리드 문단, 번호가 매겨진 소제목, 인용구, 핵심 요약 콜아웃, 줄 번호가 있는 코드 블록, 3열 단계 카드, 체크리스트, 요약, 팔로우 유도 CTA까지 Markdown의 모든 요소를 100% 인라인 스타일 기반 템플릿 블록으로 매핑합니다. 이미지는 WeChat 에디터에서 수동 업로드할 수 있도록 자리 표시자를 남기거나 wechatsync CLI용 로컬 이미지 경로가 포함된 보조 파일을 생성합니다.",
+    "브라우저에서 열어 전체 선택 후 WeChat에 그대로 복사해 붙여 넣을 수 있는 독립형 .wechat.html 파일을 얻거나, Wechatsync Chrome 확장 프로그램과 포트 9527을 통해 WeChat 임시저장함으로 바로 동기화할 수 있습니다. 미니멀 스타일이나 Notion 스타일이 아닌 고정 오렌지·블랙 테마만 지원하며, WeChat이 외부 링크를 제거한다는 점을 안내하고 글쓰기 조언이나 WeChat 게시물의 Markdown 역변환은 다루지 않습니다."
+  ],
+  "capabilities": [
+    "Markdown 파일이나 붙여 넣은 텍스트를 WeChat의 677픽셀 너비에 맞춘 단일 파일 HTML로 변환합니다.",
+    "WeChat 에디터에서 서식이 깨지지 않도록 style 태그, 클래스, JavaScript, transform 없이 100% 인라인 CSS만 사용합니다.",
+    "제목, 인용구, 코드 블록, 체크리스트, 단계 목록을 자동 번호가 붙는 스타일 블록으로 매핑합니다.",
+    "결론이나 핵심 요약 문단을 자동으로 오렌지·블랙 강조 카드로 돋보이게 처리합니다.",
+    "수동 복사·붙여 넣기용 HTML 파일과 wechatsync CLI를 통한 이미지 자동 업로드용 보조 버전을 생성합니다."
+  ],
+  "useCases": [
+    "Markdown으로 작성한 기술 튜토리얼을 깔끔한 다크 코드 블록과 함께 WeChat 공식 계정에 붙여 넣고 싶을 때",
+    "매번 WeChat 테크 포스트를 올릴 때마다 일관된 번호 소제목, 요약 박스, 하단 팔로우 배너를 유지하고 싶을 때",
+    "Wechatsync Chrome 확장 프로그램과 CLI를 사용해 로컬 이미지가 포함된 Markdown 초안을 WeChat 임시저장함으로 바로 보내고 싶을 때",
+    "일반 Markdown을 WeChat에 그대로 붙여 넣었다가 서식, 간격, 코드 블록이 망가진 경험이 있을 때"
+  ],
+  "howItWorks": [
+    "사용자가 Markdown 파일 경로를 알려 주거나 Markdown 본문을 직접 붙여 넣습니다.",
+    "에이전트가 WeChat HTML 규칙과 템플릿 블록을 읽고 각 Markdown 섹션을 알맞은 스타일 블록에 매핑합니다.",
+    "이미지 업로드 안내 및 외부 링크 유의 사항과 함께 원본 폴더(또는 현재 디렉터리)에 인라인 스타일 HTML 파일을 조립합니다.",
+    "사용자가 브라우저에서 파일을 열어 WeChat에 복사해 붙여 넣거나, 선택적으로 Wechatsync Chrome 확장 프로그램과 함께 wechatsync CLI를 실행해 임시저장함으로 전송합니다."
+  ],
+  "requirements": [
+    "서식이 적용된 HTML을 복사해 붙여 넣고 발행할 웹 브라우저 및 WeChat 공식 계정.",
+    "선택 사항: 임시저장함 자동 동기화와 이미지 업로드를 원할 경우 wechatsync CLI 및 Wechatsync Chrome 확장 프로그램(WeChat 공식 계정에 로그인하고 동기화 브리지를 활성화한 상태)."
+  ],
+  "examplePrompts": [
+    "/path/to/article.md 파일을 오렌지·블랙 템플릿을 적용한 WeChat 공식 계정용 HTML 파일로 변환해 주세요.",
+    "붙여 넣은 이 Markdown 초안을 번호 소제목과 다크 코드 블록이 들어간 WeChat 형식으로 정리해 주세요.",
+    "수동 붙여 넣기용 WeChat HTML과 로컬 이미지를 임시저장함으로 보낼 수 있는 wechatsync용 버전을 둘 다 만들어 주세요.",
+    "제 튜토리얼 Markdown 노트를 바로 발행할 수 있는 WeChat 테크 포스트로 바꿔 주세요."
+  ],
+  "tags": [
+    "WeChat",
+    "Markdown",
+    "HTML",
+    "문서 서식",
+    "중국어"
+  ]
+}

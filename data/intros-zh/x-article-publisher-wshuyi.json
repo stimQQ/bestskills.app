@@ -1,0 +1,44 @@
+{
+  "tagline": "将本地 Markdown 文档转为富文本，连同插图和分隔线一并上传并保存为 X Articles 草稿。",
+  "overview": [
+    "这是一款面向专栏作者、博主与创作者的浏览器自动化工作流，适合习惯用 Markdown 撰写长文、又不想在 X（原 Twitter）Articles 编辑器里手动重新排版的用户。它能读取本地 Markdown 文档，将第一个标题和开头图片转为文章标题与封面横图，直接在 X Articles 网页编辑器中生成一份可供预览检查的草稿。",
+    "由于 X 的富文本编辑器会过滤掉部分 Markdown 语法，且插入图片后会导致光标位置偏移，该工具结合了本地 Python 预处理脚本与 Playwright 浏览器自动化。它会将 Markdown 表格和可选的 Mermaid 图表转为 PNG 图片，通过系统剪贴板复制干净的 HTML 与压缩图片，并按照区块索引从文章底部向上逆序插入正文图片和分隔线，确保先定位好的位置不会因后续插入而错位。",
+    "整个流程最后会打开预览视图并将文章保存为草稿，方便你亲自检查后再点击发布——它绝不会擅自公开发布。相关说明文档混合了中英文提示，实际运行需要配合 Playwright 浏览器控制、macOS 或 Windows 剪贴板工具以及一个已开通 X Premium Plus 的账号。"
+  ],
+  "capabilities": [
+    "从本地 Markdown 文件中自动提取主标题、封面图、正文图片以及分隔线位置。",
+    "将 Markdown 表格和 Mermaid 图表转换为可直接上传的 PNG 图片。",
+    "将排版后的 HTML 与压缩图片写入系统剪贴板，以便向 X 编辑器粘贴富文本。",
+    "采用从底向上的逆序方式插入正文图片与原生分隔线，确保区块位置精准不漂移。",
+    "自动打开预览界面并将最终文章保存为草稿，绝不自动公开发布。"
+  ],
+  "useCases": [
+    "用 Markdown 写了一篇图文并茂的技术博客，想同步发到 X Articles，但不想手动逐张上传图片。",
+    "Markdown 草稿里包含对比表格和 Mermaid 流程图，而 X 原生编辑器无法直接渲染这些内容。",
+    "本地写作文件夹里使用了相对路径图片，需要一套可重复使用的流程把排版好的稿件放进 X 草稿箱。"
+  ],
+  "howItWorks": [
+    "助手可按需调用 Python 脚本或 Mermaid CLI，将 Markdown 表格和 Mermaid 代码块转为 PNG 图片。",
+    "运行 Markdown 解析脚本，提取文章标题、封面图、富文本 HTML 以及正文图片和分隔线的精确区块位置。",
+    "通过 Playwright MCP 打开 X Articles 编辑界面，新建草稿，上传封面图并填入文章标题。",
+    "使用 Python 脚本将生成的 HTML 复制到系统剪贴板，并粘贴到富文本编辑器中。",
+    "从文章末尾向上依次粘贴每张压缩后的正文图片、插入编辑器原生分隔线，随后打开预览并保存草稿。"
+  ],
+  "requirements": [
+    "已在浏览器中登录且订阅了 X Premium Plus 的 X 账号。",
+    "已连接 Playwright MCP 服务以支持浏览器自动化操作。",
+    "Python 3.9 或更高版本，安装 Pillow 及对应系统的剪贴板依赖包（macOS 需 pyobjc-framework-Cocoa，Windows 需 pywin32 与 clip-util）。",
+    "可选：如需将 Mermaid 图表转为 PNG，需全局安装 Mermaid CLI（@mermaid-js/mermaid-cli）。"
+  ],
+  "examplePrompts": [
+    "帮我把 ./posts/ai-agents.md 这篇文章作为草稿发布到 X Articles。",
+    "把这篇 Markdown 文章里的表格转成图片，然后帮我排版放进 X Articles 编辑器草稿里。",
+    "把这篇 Markdown 博客格式化并上传到我的 X Premium 文章草稿箱。"
+  ],
+  "tags": [
+    "X Articles",
+    "Markdown",
+    "内容发布",
+    "Playwright"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "tagline": "将各类文档、网页与 Markdown 转换为可打印的 PDF、EPUB、Word 文稿及精美排版 HTML。",
+  "overview": [
+    "Huashu Md HTML 是一套以中文编写的多格式出版流水线，面向将 Markdown 作为唯一内容源的作者、编辑、研究人员和技术写作者。它打通了六条转换路径，既可以把 PDF、Word 文档、幻灯片、电子表格、音频、YouTube 链接或网页统一转为干净的 Markdown，也能向外发布为网页、Word 文稿、PDF 或 EPUB3 电子书。",
+    "它不是只做粗糙导出的普通格式转换器，而是用内置 Python 脚本将 Pandoc、MarkItDown、Trafilatura、python-docx、Playwright 与 ebooklib 与针对中英文优化的出版级排版预设结合起来。导出 HTML 和 PDF 时，你可以选用四套内置自包含主题——包括 Tufte 风格论文、宽幅白皮书、Medium 风格阅读页和可折叠长篇指南——或者开启 AI 设计师模式，由其先提案三种定制视觉方向。",
+    "开始执行前，智能体会先向你确认需要哪条转换路径、源文件路径或网址、输出位置、主题样式以及图片采用外链还是内嵌。需要注意它的能力边界：它不会自动生成新插图，在没有外部视觉模型的情况下不对扫描版 PDF 做 OCR，也不支持微信读书专用的表格转图片截图排版。"
+  ],
+  "capabilities": [
+    "将 PDF、DOCX、PPTX、XLSX、EPUB、音频文件、YouTube 链接与网页转换为 Markdown。",
+    "从博客或新闻网址中提取干净的正文内容，自动剔除广告与导航栏杂项。",
+    "使用四套出版级主题或 AI 辅助定制设计，将 Markdown 渲染为独立完整的 HTML 网页。",
+    "生成符合出版编辑审稿规范的 Word 文稿，包含封面、目录、页眉页脚以及 A4 或图书开本尺寸。",
+    "通过 Chromium 渲染输出 A4、A5、Letter、Legal 或 176x240mm 图书开本规格的 PDF 文件。",
+    "将单篇或多章节 Markdown 文件打包制作成带封面与内嵌图片的 EPUB3 电子书。"
+  ],
+  "useCases": [
+    "你想把多章节的 Markdown 书稿合并成一份带规范版式的 Word 文档，方便交由人工编辑审校。",
+    "你手头有一份 PDF 技术白皮书，想提取出 Markdown 后重新发布为清爽的报告型网页。",
+    "你写了一篇中文长文，需要同时导出适合打印装订的 A5 PDF 小册子和用于 Apple Books 或 Kindle 的 EPUB 电子书。",
+    "你想把一篇在线博客或公众号文章归档为干净的 Markdown，去掉侧边栏和导航干扰。"
+  ],
+  "howItWorks": [
+    "你说明转换需求、源文件或链接地址、目标输出格式，以及主题或图片内嵌偏好。",
+    "智能体调用对应的 Python 脚本——结构化文档使用 MarkItDown，网页正文提取使用 Trafilatura，输出渲染则由基于 Pandoc 的转换器处理。",
+    "若你选择设计师模式定制 HTML 或 PDF 样式，智能体会先通读文稿并给出三种专属视觉方案供你挑选，再动手编写样式。",
+    "执行转换脚本并检查依赖工具就绪情况，最终交付成品 HTML、DOCX、PDF、EPUB 或 Markdown 文件。"
+  ],
+  "requirements": [
+    "本机需安装 Python 3 与 Pandoc",
+    "按所选工作流安装对应的 Python 依赖包：markitdown、html-to-markdown、trafilatura、python-docx、Pillow、ebooklib，以及带 Chromium 的 playwright",
+    "仅当你在导入图片时开启大模型生成图片描述功能，才需要配置 OpenAI API 密钥（OPENAI_API_KEY）"
+  ],
+  "examplePrompts": [
+    "把这份白皮书 PDF 转成 Markdown，再用报告风格主题渲染成内嵌图片的 HTML 网页。",
+    "把我的分章节 Markdown 文件合并成带封面、书名和目录的图书开本 Word 文稿。",
+    "从这个博客网址中提取正文内容，生成没有导航栏和侧边栏干扰的干净 Markdown。",
+    "用仿 Tufte 论文主题把我的 Markdown 长文转成 A4 PDF，并同时生成一份 EPUB3 电子书。"
+  ],
+  "tags": [
+    "Markdown",
+    "数字出版",
+    "PDF",
+    "EPUB",
+    "DOCX"
+  ]
+}

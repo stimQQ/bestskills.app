@@ -1,0 +1,46 @@
+{
+  "tagline": "编写、转换并编译 LaTeX 简历、论文、海报、速查表、图表与可填写表单，直接输出成品 PDF。",
+  "overview": [
+    "LaTeX Document Skill 是一套面向学生、科研人员、求职者与办公团队的一站式排版与 PDF 自动化工具包，让你无需自己手写 LaTeX 代码也能做出出版级 PDF 文档。它内置 27 套开箱即用的模板——涵盖五款兼容简历筛选系统的简历、理工科作业与实验报告、学位论文、学术履历、IEEE 双栏论文、Beamer 幻灯片、学术会议海报、多栏考试速查表、可填写 PDF 表单以及批量邮件合并信函。",
+    "除了生成文档，该技能还打包了 27 个辅助脚本与 26 份参考指南。它能自动识别 pdflatex、支持中日韩及从右向左书写的 XeLaTeX，或 LuaLaTeX；支持用 matplotlib 或 pgfplots 绘制数据图表，用 Mermaid 或 TikZ 绘制示意图；借助 Pandoc 在 Markdown、Word 与 HTML 间互转，用 latexdiff 对比版本差异，还能将长篇 PDF 拆分为并行批次，把扫描件或手写笔记识别还原为 LaTeX 代码。",
+    "完成后你会获得编译好的 PDF 文件和逐页 PNG 预览图，还可使用配套工具填写 PDF 表单、加密、合并、压缩现有 PDF 或生成归档级 PDF/A 文档。完整的编译与格式转换功能依赖本地系统软件（如 TeX Live 和 Poppler），在受支持的系统上可通过随附的安装与编译脚本自动配置。"
+  ],
+  "capabilities": [
+    "创建并编译 27 类文档，覆盖求职简历、试卷、IEEE 论文、Beamer 幻灯片与会议海报。",
+    "通过并行分页批处理及数学、商务、法律专属模式，将扫描件或手写 PDF 转换为 LaTeX。",
+    "使用 matplotlib 或 pgfplots 生成数据图表，并通过 TikZ、Mermaid、Graphviz 或 PlantUML 绘制流程图与结构图。",
+    "制作可填写的 PDF 表单、条件开关文档、基于 CSV/JSON 的批量信函合并，以及彩色高亮的 latexdiff 修订对比稿。",
+    "填写现有的可编辑或图像型 PDF 表单，提取文本与表格，并支持加密、合并及 OCR 识别。",
+    "通过 Pandoc 在 Markdown、Word、HTML 与 LaTeX 之间转换，并检查引文格式、宏包与代码规范。"
+  ],
+  "useCases": [
+    "需要一份符合筛选系统规范的技术求职简历，直接编译为 PDF 并附带 PNG 预览图检查版面。",
+    "手头有一份 40 页的手写高数课堂笔记 PDF，想转成整洁且分色标记的 LaTeX 电子笔记。",
+    "考前需要把厚重的专业课教材浓缩成一份排版紧凑的两页公式速查表。",
+    "需要从 CSV 表格批量生成 200 份个性化录用通知书，并合并为一个 PDF 文件。"
+  ],
+  "howItWorks": [
+    "智能体识别你的文档类型或 PDF 处理需求，询问是否需要图表、流程图、引文或水印，并匹配对应模板。",
+    "填充模板内容，或调用工具包中的格式转换、图表绘制与 PDF 表单脚本。",
+    "编译脚本自动选用 pdflatex、XeLaTeX 或 LuaLaTeX，处理参考文献多遍编译及 PDF/A 输出，最终生成 PDF。",
+    "将成品页面渲染为 PNG 预览图，方便你第一时间核对排版视觉效果。"
+  ],
+  "requirements": [
+    "需安装 TeX Live（pdflatex、xelatex、lualatex、latexmk、biber）与 Poppler（pdftoppm）以编译 LaTeX 并生成 PNG 预览；在受支持的 Linux 和 macOS 系统上，随附的安装与编译脚本可自动完成安装。",
+    "需配置 Python 3 及 matplotlib、pdfplumber、pypdf、reportlab、Jinja2 等库，用于绘制图表、填写 PDF 表单及批量合并生成。",
+    "可选：安装 Pandoc、ImageMagick、qpdf、Graphviz、PlantUML 与 Tesseract OCR，以支持格式互转、PDF 合并、外部图表绘制及扫描文档识别。"
+  ],
+  "examplePrompts": [
+    "用 LaTeX 帮我做一份兼容筛选系统的软件工程师简历，并生成 PNG 预览图给我看。",
+    "把这份手写微积分 PDF 笔记转换成带颜色标注的 LaTeX 课堂讲义。",
+    "制作一张横版三栏的 NeurIPS 会议海报，并在右下角放上二维码。",
+    "用我的个人信息填写这份 PDF 申请表，并导出一份带密码保护的副本。"
+  ],
+  "tags": [
+    "LaTeX",
+    "PDF",
+    "简历制作",
+    "学术写作",
+    "文档排版"
+  ]
+}

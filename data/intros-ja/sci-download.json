@@ -1,0 +1,46 @@
+{
+  "tagline": "DOI、arXiv ID、中国語クエリを8つの学術リポジトリへ自動振り分けし、論文PDFをダウンロードします。",
+  "overview": [
+    "研究者、学生、研究室チーム向けに開発されたこのツールは、Elsevier/ScienceDirect、Springer Nature、IEEE Xplore、arXiv、Unpaywall、Semantic Scholar、PubMed Central、CNKI（中国知網）の8つの提供元から学術論文のフルテキストPDFを取得します。英語・中国語どちらのリクエストにも対応しており、出版社のリンクを手作業でたどる手間を省きます。",
+    "同梱のPythonスクリプトが入力された識別子を解析し、問い合わせ先を自動で振り分けます。DOIのプレフィックスに応じてElsevier、Springer Nature、IEEE Xploreへ直接接続し、プレプリント番号はarXivへ、PMCやPubMed IDは医学・生物学論文の取得元へ送ります。中国語キーワードはCNKIを検索し、未対応のDOIについてはUnpaywallとSemantic Scholarを順にたどってオープンアクセス版を探します。",
+    "PDFファイルは指定したフォルダへきれいに保存されますが、アクセス権は各出版社のルールに従います。arXiv、Semantic Scholar、PubMed Centralはキー不要で利用でき、Unpaywallはメールアドレスの登録のみ、Elsevier/Springer/IEEEはAPIキーが必要となり、CNKIからのダウンロードには中国の大学のFSSOまたはWebVPNログインと書き出したCookieが必要になります。"
+  ],
+  "capabilities": [
+    "DOIプレフィックス、arXiv ID、PubMed ID、PMC ID、中国語キーワードに応じてダウンロード先を自動振り分けする。",
+    "未知のDOIについてもUnpaywallとSemantic Scholarを順に辿り、オープンアクセスPDFを探し出す。",
+    "arXivとSemantic Scholarではキーワードからの直接検索とダウンロードに対応する。",
+    "大学のFSSOまたはWebVPN経由でCNKIから中国語の学術誌論文や学位論文をダウンロードする。",
+    "ダウンロードしたPDFを指定の出力ディレクトリに保存し、設定済みAPIキーの状態を確認して報告する。"
+  ],
+  "useCases": [
+    "参考文献リストにある複数のDOIから、入手可能なすべてのPDFをローカルの論文フォルダへ一括取得したいときに役立ちます。",
+    "ブラウザのタブを開かずに、arXivの新着プレプリントをID指定ですぐ保存したいときに便利です。",
+    "大学のWebVPNアクセスを使って、CNKI上の中国語ジャーナル論文や学位論文を取得したい場合に使えます。",
+    "有料の壁がある古いDOIについて、UnpaywallやSemantic Scholar上に合法的なオープンアクセス版が存在するか確かめたいときに向いています。"
+  ],
+  "howItWorks": [
+    "英語または中国語でDOI、arXiv ID、PubMed/PMC ID、あるいは検索キーワードを指定する。",
+    "Pythonスクリプト（sci_download.py）が識別子のパターンを判別し、合致する出版社APIまたはCNKIダウンローダー（cnki_download.py）を選択する。",
+    "~/.aut_sci_write/.envから認証情報を読み込んでPDFを取得し、一般的なDOIの場合はUnpaywallとSemantic Scholarへフォールバックする。",
+    "指定の保存先ディレクトリへPDFを書き出し、ダウンロードの成否やAPIキー設定の要否を報告する。"
+  ],
+  "requirements": [
+    "requests、pycryptodome、beautifulsoup4パッケージをインストールしたPython 3環境",
+    "Unpaywallのオープンアクセス検索用に設定されたメールアドレス",
+    "任意：Elsevier、Springer Nature（オープンアクセス）、IEEE Xplore用のAPIキー（~/.aut_sci_write/.envに設定）",
+    "CNKIダウンロードを行う場合は、大学のFSSOまたはWebVPNアカウントとエクスポート済みブラウザCookie（~/.aut_sci_write/webvpn_cookies.json）"
+  ],
+  "examplePrompts": [
+    "DOI 10.1038/s41586-023-06600-9 のPDFを自分のpapersフォルダにダウンロードしてください。",
+    "arXiv論文 2301.07041 をPDFとして取得してください。",
+    "Semantic Scholarでペロブスカイト太陽電池を検索し、オープンアクセス論文の上位5件をダウンロードしてください。",
+    "設定されているダウンロード取得元とAPIキーの状態を確認してください。"
+  ],
+  "tags": [
+    "論文",
+    "PDF",
+    "DOI",
+    "arXiv",
+    "文献取得"
+  ]
+}

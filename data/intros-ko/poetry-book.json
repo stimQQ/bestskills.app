@@ -1,0 +1,45 @@
+{
+  "tagline": "출처가 확인된 시집, 연대기, Markdown 에세이를 송대 문인 감성의 간체자 중국어 PDF 책으로 조판합니다.",
+  "overview": [
+    "Poetry Book은 출처가 분명한 문학 텍스트, 연대기 전기, 기술 Markdown 글을 인쇄 가능한 간체자 중국어 가로쓰기 PDF 책으로 만들고 싶은 작가, 편집자, 역사 연구자, 교육자를 위해 제작되었습니다. 송대 문인 미학에서 영감을 받아 막연한 레이아웃 조언 대신 Song Mist, Celadon, Ink Zen, Cinnabar Seal, Moon River, Bamboo 등 여섯 가지 완성된 시각 테마를 함께 제공합니다.",
+    "날짜를 임의로 지어내거나 빠진 기록을 얼버무리지 않고 원천 자료 기록과 편집 원고를 분리한 뒤, 검증된 JSON 스키마로 항목을 구조화합니다. 연도가 확인된 작품은 시간순으로 정렬되고, 추정 연도는 불확실성 표시가 유지되며, 연도 미상 항목은 부록으로 모이고, 모든 항목에는 고정 식별자와 출처 인용이 필수로 들어갑니다. Markdown 기술 글도 코드 블록, 표, 검증된 HTTPS 이미지와 함께 바로 조판할 수 있습니다.",
+    "LuaLaTeX로 컴파일한 뒤에는 내장 검증기가 단순한 빌드 성공 여부를 넘어 메타데이터, 페이지 크기, 폰트 임베딩, 희귀 문자 대체 폰트, 텍스트 넘침, 빈 페이지, Ghostscript 페이지 렌더링까지 점검하고 밀착 인화 형태의 미리보기 이미지를 생성합니다. 기존 파일이 덮어써지지 않도록 결과물은 반드시 비어 있는 새 폴더에 저장됩니다."
+  ],
+  "capabilities": [
+    "출처가 확인된 시, 산문, Markdown 글을 인쇄 가능한 간체자 중국어 PDF로 조판합니다.",
+    "Song Mist, Celadon, Ink Zen, Cinnabar Seal, Moon River, Bamboo 등 여섯 가지 송대 감성 템플릿을 제공합니다.",
+    "연대순 정렬, 추정 연도 표시, 연도 미상 작품 부록 분리, 출처 인용 규칙을 엄격히 적용합니다.",
+    "제목, 목록, 코드 블록, 표, 인용문, 검증된 HTTPS 이미지가 포함된 Markdown 글을 변환합니다.",
+    "Ghostscript 파싱, 폰트 검사, 텍스트 넘침 감지, 미리보기 밀착 시트로 완성된 PDF를 검증합니다."
+  ],
+  "useCases": [
+    "출처를 모아 둔 한시와 역사 주석을 연대순으로 정리해 교정까지 마친 PDF 책으로 만들고 싶을 때",
+    "다이어그램과 코드 블록이 들어간 긴 기술 블로그 Markdown 글을 책 형태의 샘플 PDF로 출력하고 싶을 때",
+    "간체자 중국어 수업 유인물을 깔끔한 타이포그래피와 자동 검증 미리보기와 함께 준비해야 할 때"
+  ],
+  "howItWorks": [
+    "원본 자료 기록은 따로 보존한 채 책의 범위, 출력 언어, 여섯 가지 시각 테마 중 하나를 확정합니다.",
+    "문학 작품 항목을 구조화된 책 JSON 형식으로 정리하거나 Markdown 글을 블록 단위로 바로 변환합니다.",
+    "Python 스크립트와 LuaLaTeX를 사용해 원고를 가로쓰기 간체자 중국어 PDF로 컴파일합니다.",
+    "Ghostscript로 자동 PDF 점검을 실행하고 미리보기 페이지 이미지와 검증 보고서를 생성합니다."
+  ],
+  "requirements": [
+    "fontTools, PyMuPDF, Pillow가 설치된 Python 3 (Markdown 글 모드에서는 PyYAML 추가 필요)",
+    "latexmk, LuaLaTeX 및 fancyvrb, booktabs, tabularx 패키지가 포함된 TeX 배포판",
+    "전체 페이지 PDF 검증을 위해 설치된 Ghostscript",
+    "시스템 폰트: Source Han Serif SC VF, Early Summer Serif, LXGW WenKai (희귀 문자 대체 폰트는 기본 포함)"
+  ],
+  "examplePrompts": [
+    "출처가 정리된 이 고전 시와 주석을 Celadon 테마를 적용해 연대순 PDF 책으로 조판해 주세요.",
+    "내 Markdown 기술 글과 이미지를 Song Mist 스타일의 PDF 유인물로 만들어 주세요.",
+    "사용 가능한 여섯 가지 Poetry Book 템플릿을 보여 주고, book.json을 새 출력 폴더에 컴파일해 주세요.",
+    "이 모음집을 Cinnabar Seal PDF로 렌더링하고 검증 보고서와 미리보기 페이지를 확인해 주세요."
+  ],
+  "tags": [
+    "PDF",
+    "LaTeX",
+    "중국어",
+    "조판",
+    "출판"
+  ]
+}

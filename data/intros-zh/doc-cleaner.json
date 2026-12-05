@@ -1,0 +1,42 @@
+{
+  "tagline": "将 PDF、Word、电子表格与文本文档转换为整洁的 Markdown，完整保留表格并支持中日韩字符编码识别。",
+  "overview": [
+    "Doc Cleaner 专为研究者、数据分析师与日常办公人员打造，帮助从杂乱的办公文件中提取清晰可读的文本与结构化数据。它能把 PDF、Word 文档、Excel 表格、CSV 和纯文本文件批量转为整洁的 Markdown，方便直接用于笔记整理、检索归档或喂给 AI 处理，省去繁琐的手工调格式。",
+    "普通文本提取工具常常把表格拆散或导致中文乱码，而这套工具能将 Word 和 Excel 表格精准保留为 Markdown 管道表格，并自动识别 Big5、CP950 与 UTF-16 等中日韩（CJK）字符编码。它既支持零 API 调用的完全离线纯文本提取，也可针对扫描版 PDF 按需启用 Gemini、Groq 或本地 Ollama 辅助整理。最终输出整洁的 Markdown 文件及可选的 JSON 运行汇总报告，不过未开启 AI 整理时，纯扫描件能提取出的文字会比较有限。"
+  ],
+  "capabilities": [
+    "支持原生 PDF、扫描版 PDF、加密 PDF，以及 DOCX、XLSX、XLS、CSV、TXT 和 MD 文件转换。",
+    "将 Word 和 Excel 中的表格精准还原为格式规范的 Markdown 管道表格。",
+    "自动检测繁体与简体中文字符编码，涵盖 Big5、CP950 与 UTF-16。",
+    "纯文本模式下可完全离线运行且无需任何 API 密钥；处理扫描文档时则可接入 Gemini、Groq 或 Ollama。",
+    "支持整目录批量处理，并输出 JSON 状态汇总或试运行（dry-run）预览结果。"
+  ],
+  "useCases": [
+    "手头有 PDF 和 Excel 格式的银行对账单或财务报表，希望转为数字不出错的整洁 Markdown 表格。",
+    "收到加密或扫描版中文 PDF 文件，需要把里面的内容提取成结构化文本。",
+    "想在本地批量转换一整个文件夹的各类办公文档，避免把敏感文件上传到云端。"
+  ],
+  "howItWorks": [
+    "检测输入文件或文件夹，选择纯本地提取模式，或指定 Gemini、Groq、Ollama 等 AI 后端。",
+    "运行 Python 清理脚本，并按需传入 PDF 密码、输出目录或试运行预览参数。",
+    "自动识别文件编码，提取段落正文与表格网格结构，并格式化为干净的 Markdown。",
+    "将转换后的文件写入输出目录，并按需打印每个已处理文件的 JSON 汇总结果。"
+  ],
+  "requirements": [
+    "Python 3.9 及以上版本（或使用适用于 macOS 或 Windows 的独立 Doc Cleaner 桌面端应用）。",
+    "可选：如需借助 AI 对扫描版 PDF 进行结构化整理，需配置 Gemini API 密钥、Groq API 密钥或本地 Ollama 环境。"
+  ],
+  "examplePrompts": [
+    "使用 Gemini 结构化整理功能，把这份扫描版 PDF 银行对账单转成整洁的 Markdown。",
+    "不调用任何云端 AI，把我的报告文件夹里所有 DOCX 和 XLSX 文件提取为 Markdown。",
+    "在正式保存前，先预览一下能从这份加密 PDF 里提取出哪些正文和表格。",
+    "把这份 Big5 编码的电子表格转成 Markdown 表格，并给我一份运行汇总。"
+  ],
+  "tags": [
+    "Markdown",
+    "PDF提取",
+    "文档转换",
+    "表格还原",
+    "离线处理"
+  ]
+}

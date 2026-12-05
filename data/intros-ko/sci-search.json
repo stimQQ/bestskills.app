@@ -1,0 +1,46 @@
+{
+  "tagline": "7개 학술 논문 데이터베이스를 한 번에 검색하고 저널 임팩트 팩터와 인용 횟수 정보를 함께 제공합니다.",
+  "overview": [
+    "연구자, 대학원생, 학술 논문 작성자를 위해 만들어진 도구로, arXiv, PubMed, Web of Science, Springer Nature, Scopus, Semantic Scholar, OpenAlex 등 최대 7개 주요 문헌 데이터베이스를 동시에 검색합니다. 영어나 중국어로 질문하면 단 한 번의 요청으로 어떤 주제든 최신 논문이나 영향력 높은 논문을 찾아볼 수 있습니다.",
+    "각 학술 포털을 일일이 따로 검색할 필요 없이, 내장 Python 스크립트가 활성화된 모든 출처 또는 사용자가 지정한 단일 데이터베이스를 대상으로 맞춤 검색을 실행합니다. 검색 결과에 JCR(Journal Citation Reports) 등급 구간과 임팩트 팩터를 자동으로 연결하고, Nature, Science, Advanced Materials 같은 최상위 학술지 게재 논문을 강조 표시하며, 가능한 경우 인용 횟수도 함께 보여 줍니다.",
+    "결과는 대화창에서 바로 확인하거나 서식이 정리된 Markdown 보고서로 내보낼 수 있습니다. OpenAlex와 Semantic Scholar는 API 키 없이 바로 작동하며, Web of Science, Springer Nature, Scopus는 무료 또는 기관용 API 키를 공통 로컬 설정 파일에 추가하면 활성화됩니다."
+  ],
+  "capabilities": [
+    "arXiv, PubMed, Web of Science, Springer Nature, Scopus, Semantic Scholar, OpenAlex를 동시에 검색합니다.",
+    "wos, pubmed, scopus 같은 소스 플래그를 사용해 필요할 때 특정 데이터베이스 하나만 지정해 검색합니다.",
+    "검색 결과에 저널 임팩트 팩터와 JCR 등급 구간 순위를 자동으로 부착합니다.",
+    "최상위 학술지에 게재된 논문을 강조 표시하고 피인용 횟수를 함께 제공합니다.",
+    "정리된 문헌 검색 결과를 서식이 갖춰진 Markdown 파일로 바로 내보냅니다.",
+    "영어와 중국어 검색 프롬프트 및 문헌 질의를 모두 지원합니다."
+  ],
+  "useCases": [
+    "고체 전해질 관련 문헌 조사를 시작하면서 Web of Science와 Scopus의 최신 논문을 임팩트 팩터 순으로 보고 싶을 때",
+    "유료 도구에 가입하지 않고도 arXiv, Semantic Scholar, OpenAlex를 한 번에 빠르게 훑어보고 싶을 때",
+    "PubMed에서 암 면역요법 연구를 검색해 Markdown 읽기 목록으로 저장하고 싶을 때",
+    "Springer Nature와 Nature 오픈 액세스 저널에서 재료과학 분야 머신러닝 적용 논문을 추려내고 싶을 때"
+  ],
+  "howItWorks": [
+    "에이전트가 영어 또는 중국어 프롬프트에서 연구 주제, 선택적 데이터베이스 지정, 결과 개수를 파악합니다.",
+    "~/.aut_sci_write/.env에 저장된 API 키를 불러와 내장 Python 스크립트(sci_search.py)를 실행합니다.",
+    "스크립트가 선택된 학술 API에 질의를 보내고, 매칭된 저널에 임팩트 팩터와 등급 메타데이터를 덧붙인 뒤 최상위 저널을 우선 정렬합니다.",
+    "인용 횟수와 링크가 담긴 논문 목록을 반환하며, 요청 시 깔끔한 Markdown 보고서 파일로 저장합니다."
+  ],
+  "requirements": [
+    "학술 데이터베이스 API에 접근 가능한 네트워크 환경 및 Python 3",
+    "Web of Science(WOS_API_KEY), Springer Nature(SPRINGER_API_KEY / SPRINGER_OA_API_KEY), Elsevier Scopus(SCOPUS_API_KEY, 전체 접근에는 기관 소속 필요)를 위한 ~/.aut_sci_write/.env 내 선택적 무료 API 키",
+    "Semantic Scholar, OpenAlex, PubMed/NCBI의 호출 한도 상향을 위한 선택적 API 키 또는 이메일, 그리고 선택적 Zotero 인증 정보"
+  ],
+  "examplePrompts": [
+    "페로브스카이트 태양전지 학술 논문을 모든 출처에서 검색해 상위 5편을 보여 주세요.",
+    "Web of Science에서 고체 전해질 관련 최신 논문을 임팩트 팩터와 함께 찾아 주세요.",
+    "Semantic Scholar와 OpenAlex에서 CRISPR 유전자 편집 논문을 검색해 Markdown으로 내보내 주세요.",
+    "PubMed에서 암 면역요법 논문을 찾아 고영향력 저널 논문을 강조 표시해 주세요."
+  ],
+  "tags": [
+    "논문 검색",
+    "학술 연구",
+    "인용",
+    "임팩트 팩터",
+    "문헌 조사"
+  ]
+}

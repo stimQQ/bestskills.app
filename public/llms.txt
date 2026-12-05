@@ -1,0 +1,70 @@
+# BestSkills
+
+> Curated directory of 1,000 AI agent skills for writers, designers, video makers, researchers, students and office workers — hand-reviewed from 726 open-source GitHub repositories with plain-language guides and one-line install commands for Claude Code, Codex, Cursor, OpenCode and claude.ai.
+
+Last updated: 2026-12-05
+Website: https://bestskills.app/
+Source repository: https://github.com/stimQQ/bestskills.app
+Full catalog index: https://bestskills.app/llms-full.txt
+
+## Curation Methodology
+- Starts from public GitHub repositories with 100+ stars (3,937 most-starred skill repositories holding 42,660 distinct skills).
+- Deduplicates mirrors, forks, tool ports and repackaged copies to preserve original authors.
+- Excludes software engineering, DevOps, company-internal and app-bound skills; keeps standalone skills for everyday creative and knowledge work.
+- Audits each selected skill file individually and writes a plain-language introduction covering capabilities, use cases, workflow, requirements and example prompts.
+
+## Language Editions
+- English (default): https://bestskills.app/
+- Simplified Chinese (简体中文): https://bestskills.app/zh/
+- Japanese (日本語): https://bestskills.app/ja/
+- Korean (한국어): https://bestskills.app/ko/
+
+## Categories
+- [Writing & Editing](https://bestskills.app/category/writing/) (118 skills): Articles, copywriting, storytelling, editing and translation
+- [Design & Covers](https://bestskills.app/category/design/) (103 skills): Posters, covers, thumbnails, slides visuals, diagrams and branding
+- [AI Images & Photos](https://bestskills.app/category/image/) (75 skills): Image generation prompts, illustration, comics and photo editing
+- [Video & Audio](https://bestskills.app/category/video/) (164 skills): Short videos, scripts, editing, subtitles, podcasts and music
+- [Social Media & Marketing](https://bestskills.app/category/social/) (124 skills): Posts for social platforms, newsletters, SEO and growth
+- [Office & Documents](https://bestskills.app/category/office/) (127 skills): PowerPoint, Word, Excel, PDF and everyday office work
+- [Research & Learning](https://bestskills.app/category/learning/) (198 skills): Research, academic writing, studying, notes and summaries
+- [Productivity & Life](https://bestskills.app/category/life/) (91 skills): Job search, personal finance, planning, travel and health
+
+## How to Install Any Skill
+- Recommended CLI (Node.js 22.20+, works with Claude Code, Codex, Cursor, OpenCode): `npx skills add <github-skill-url>`
+- Full Getting Started guide: https://bestskills.app/getting-started/
+
+## Top 30 Most-Starred Skills
+- [Career Ops](https://bestskills.app/skill/career-ops/) (life, 80,004 stars): Scores job postings against your CV, tailors an ATS-friendly resume and cover letter for each, and tracks applications on your own computer.
+- [PPT Master](https://bestskills.app/skill/ppt-master/) (office, 73,331 stars): Turns documents, topics or slide images into natively editable PowerPoint decks, and can restyle, refill or narrate decks you already have.
+- [Last30days](https://bestskills.app/skill/last30days/) (learning, 66,546 stars): Finds out what people are really saying about any topic in the past 30 days across Reddit, X, YouTube, TikTok and more, with citations.
+- [Humanizer](https://bestskills.app/skill/humanizer/) (writing, 64,607 stars): Rewrites AI-sounding text so it reads like a person wrote it, keeping every fact and matching your own voice from a sample.
+- [Attribution](https://bestskills.app/skill/attribution/) (social, 58,404 stars): Works out which marketing really drives your sign-ups and revenue, and explains why Google, Meta, GA4 and your CRM never report the same numbers.
+- [Copywriting](https://bestskills.app/skill/copywriting/) (writing, 58,404 stars): Writes or rewrites homepage, landing and pricing page copy that sounds human, keeps your voice and only makes claims you can back up.
+- [Offers](https://bestskills.app/skill/offers/) (social, 58,404 stars): Improves what you actually sell, not just how you describe it: value, bonuses, guarantees, honest urgency, naming and payment terms.
+- [Academic Paper](https://bestskills.app/skill/academic-paper/) (learning, 55,294 stars): Plans, drafts, cites, reviews and formats academic papers step by step, from first outline to a LaTeX, Word or PDF manuscript.
+- [Deep Research](https://bestskills.app/skill/deep-research-imbad0202/) (learning, 55,294 stars): Turns a research topic into a cited, source-checked APA 7 report, with guided question-shaping, fact-checks and full systematic reviews.
+- [SR Screener](https://bestskills.app/skill/sr-screener/) (learning, 55,294 stars): Screens database search results for a systematic review with two independent AI reviewers, a tie-breaker and PRISMA-ready counts.
+- [Nature Figure](https://bestskills.app/skill/nature-figure/) (learning, 52,136 stars): Plans, codes and checks journal-ready scientific figures in Python or R, starting from the claim each figure must prove rather than from a template.
+- [Nature Reader](https://bestskills.app/skill/nature-reader/) (learning, 52,136 stars): Turns a research paper into a paragraph-by-paragraph English-Chinese reader, with figures, tables and equations placed next to the text they support.
+- [Nature Response](https://bestskills.app/skill/nature-response/) (learning, 52,136 stars): Turns an editor's decision letter and reviewer comments into separate point-by-point replies, a revision cover letter and a tracker of open items.
+- [JSON Canvas](https://bestskills.app/skill/json-canvas/) (learning, 50,728 stars): Creates and edits Obsidian canvas boards (.canvas files): mind maps, flowcharts and project boards with cards, groups and connecting arrows.
+- [Obsidian Bases](https://bestskills.app/skill/obsidian-bases/) (learning, 50,728 stars): Builds database-style table, card, list and map views of your Obsidian notes, with filters, formulas and totals written in valid Bases syntax.
+- [Obsidian Markdown](https://bestskills.app/skill/obsidian-markdown/) (learning, 50,728 stars): Writes notes that work properly in Obsidian, with wikilinks, embeds, callouts, tags and properties in the exact syntax Obsidian expects.
+- [Career Change Resume](https://bestskills.app/skill/career-change-resume/) (life, 45,314 stars): Writes an honest resume for a move into a new field, translating your past work into the target job's language without inventing experience.
+- [Portfolio Case Study](https://bestskills.app/skill/portfolio-case-study/) (life, 45,314 stars): Turns a real project into a portfolio case study that shows your decisions, your share of the work and the evidence, with nothing made up.
+- [Product Manager Resume](https://bestskills.app/skill/product-manager-resume/) (life, 45,314 stars): Writes product manager resumes that show the problems you chose, the trade-offs you made and the results, with every metric stated accurately.
+- [Employment Contract Templates](https://bestskills.app/skill/employment-contract-templates/) (office, 42,174 stars): Drafts offer letters, employment agreements and employee handbook policies from fill-in templates, ready for a lawyer to review.
+- [Startup Metrics Framework](https://bestskills.app/skill/startup-metrics-framework/) (office, 42,174 stars): Calculates and benchmarks the startup numbers investors ask about, from CAC, LTV and burn multiple to retention, GMV and sales pipeline.
+- [Team Composition Analysis](https://bestskills.app/skill/team-composition-analysis/) (office, 42,174 stars): Plans who an early-stage startup should hire next, with US salary and equity ranges, an org chart and a fully loaded headcount budget.
+- [GPT Image 2 Style Library](https://bestskills.app/skill/gpt-image-2-style-library/) (image, 35,451 stars): Turns a rough image idea into a structured, ready-to-paste GPT Image 2 prompt, built from a library of tested templates, style tags and example cases.
+- [Morph PPT](https://bestskills.app/skill/morph-ppt/) (office, 33,024 stars): Builds PowerPoint decks where shapes glide, grow and rotate from slide to slide using Morph transitions, all planned before building.
+- [Morph PPT 3D](https://bestskills.app/skill/morph-ppt-3d/) (office, 33,024 stars): Puts a 3D model at the centre of a PowerPoint deck and uses Morph transitions to turn, zoom and tilt it like a film camera.
+- [OfficeCLI DOCX](https://bestskills.app/skill/officecli-docx/) (office, 33,024 stars): Creates, reads and edits Word documents with real headings, tables, page numbers and tables of contents, then checks every page before handing over.
+- [Frontend Slides](https://bestskills.app/skill/frontend-slides/) (office, 31,851 stars): Builds animated, single-file web presentations after showing you three visual style previews to choose from, and converts PowerPoint files.
+- [Manim Video](https://bestskills.app/skill/manim-video/) (video, 30,515 stars): Plans, codes and renders 3Blue1Brown-style animated explainers for math, algorithms, data and technical ideas using Manim, a Python animation library.
+- [Video Use](https://bestskills.app/skill/video-use/) (video, 30,515 stars): Edits raw footage into a finished video through conversation: cuts filler and retakes, grades color, adds subtitles and animated overlays.
+- [Guizang PPT Skill](https://bestskills.app/skill/guizang-ppt-skill/) (office, 29,248 stars): Builds polished web-page slide decks in a single HTML file, in an editorial magazine style or a Swiss grid style, with a full presenter mode.
+
+## Optional
+- [Complete 1,000-skill catalog index](https://bestskills.app/llms-full.txt)
+- [XML Sitemap Index](https://bestskills.app/sitemap.xml)

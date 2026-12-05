@@ -1,0 +1,44 @@
+{
+  "tagline": "将 Markdown 文件及多章节书稿转换为符合中文出版与法律排版规范的 Word 文档。",
+  "overview": [
+    "Md2word 帮助使用中文工作的律师、学者、作者和职场人士把纯文本 Markdown 草稿转换成排版规范的 Microsoft Word（.docx）文档。无论是单篇合同、论文和正式报告，还是把十几章书稿合并成带目录与页眉章节标题的整本 Word 书稿，它都能胜任。",
+    "这套 Python 转换流程远不止做基础语法替换。它内置六套 YAML 排版预设——legal（法律文书）、service-plan（服务方案）、minimal（极简文档）、academic（学术论文）、report（工作报告）和 book-publish（图书出版）——同时也支持传入自定义 Word 模板来套用页眉、页脚和徽标。转换器会生成原生的 Word 脚注或尾注，自动缩放表格防止超出页面边距，保护代码和技术名称里的下划线不被误判成斜体，渲染底纹提示框，还能把内联 SVG 图形或 Mermaid 流程图转成高清 PNG 图片嵌入正文。",
+    "最终你会得到一份可直接用 Microsoft Word 打开的 .docx 文件，支持 UTF-8 与 GBK 编码自动识别、原生段落边框分割线，以及在图书模式下为小结或练习标题自动换页。由于工具默认会通过 HTTP 或 HTTPS 下载 Markdown 中引用的外部图片链接，因此建议仅对来源可信的文档执行转换。"
+  ],
+  "capabilities": [
+    "提供法律文书、服务方案、学术论文、工作报告、极简文档和图书出版六套中文排版预设。",
+    "在图书模式下支持合并多章节 Markdown 文件，自动生成分节符、运行页眉和全书目录。",
+    "将脚注与尾注转换为原生 Word 注释，并支持引用块内部及重复引用的脚注编号。",
+    "控制多列表格宽度不越出页面边距，支持长表头自动换行与表格标题居中对齐。",
+    "把 Mermaid 流程图和内联 SVG 代码块渲染为 PNG 图片，并自动下载远程图片嵌入本地文档。"
+  ],
+  "useCases": [
+    "你用 Markdown 起草了一份法律备忘录或客户服务方案，需要转成符合中文法律排版习惯的 Word 文件。",
+    "你写好了十二章中文书稿的 Markdown 文件，想合并成一份排版整洁的 .docx 完整书稿。",
+    "你的技术报告里包含 Mermaid 流程图、代码块和宽表格，用普通 Markdown 转 Word 工具一转就乱。"
+  ],
+  "howItWorks": [
+    "检查你的 Markdown 文件、选定的排版预设或自定义 YAML 配置，以及用于页眉和徽标的 .docx 模板。",
+    "运行 md2word Python 脚本，解析各级标题、脚注、行内代码、表格以及带底纹的引用提示块。",
+    "调用已安装的渲染器把 Mermaid 图表或内联 SVG 转为 PNG，并拉取文档中的远程图片链接。",
+    "输出排版好的 Word 文档——或在图书模式下本地化图片路径并合并全部章节——打开 Microsoft Word 即可查看。"
+  ],
+  "requirements": [
+    "Python 3 环境，并已安装 python-docx、Pillow、beautifulsoup4 和 PyYAML",
+    "可选：如需将 Mermaid 代码块渲染为流程图图片，需安装 @mermaid-js/mermaid-cli（mmdc）",
+    "可选：如需将内联 SVG 图形渲染为 PNG 图片，需安装 librsvg（rsvg-convert）、cairosvg 或带 Puppeteer 的 Node.js"
+  ],
+  "examplePrompts": [
+    "用 legal 法律预设把这份中文法律备忘录从 Markdown 转成 Word 文档。",
+    "使用 book-publish 预设把第 1 到第 5 章合并成一个完整的 book.docx 文件。",
+    "把我的学术论文 Markdown 转成 Word，注释请统一用文末尾注而不是页底脚注。",
+    "套用我自定义的公司 .docx 模板和 YAML 样式配置，把这份报告转换成 Word。"
+  ],
+  "tags": [
+    "Markdown",
+    "Word",
+    "docx",
+    "中文排版",
+    "文档出版"
+  ]
+}

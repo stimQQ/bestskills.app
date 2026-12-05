@@ -1,0 +1,47 @@
+{
+  "tagline": "针对传统 SEO、AI 搜索与 GitHub 仓库开展有据可查的诊断审计，输出评分报告与按优先级排序的整改计划。",
+  "overview": [
+    "这是一套面向市场人员、网站运营者、网页开发者和开源项目维护者的搜索优化工具集，用于对网站、单篇文章或 GitHub 仓库进行结构化审计。覆盖范围包括 Google 传统搜索、技术站点健康度、结构化数据标记、核心网页指标（Core Web Vitals）、多语言 hreflang 标签、AI 搜索适配度（GEO 与 AEO），以及公开 GitHub 仓库的可发现性。",
+    "它不靠记忆凭空猜测，而是将 AI 分析与 16 条专项工作流、10 个专家评审视角以及 89 个 Python 取证脚本结合起来。在支持脚本执行的环境中，它会抓取原始 HTML、检查 robots.txt 与 llms.txt 文件、调用 PageSpeed Insights API、排查安全响应头和死链、追踪重定向链路，并通过校验脚本过滤原始发现。同时遵循最新标准——例如用 INP 替代已退役的 FID，并避开已弃用的 FAQ 或 HowTo 结构化数据。",
+    "针对整站或单页审计，你会收到两份 Markdown 交付物——详尽的 FULL-AUDIT-REPORT.md 与按优先级排好序的 ACTION-PLAN.md——此外还可选择生成独立可交互的 HTML 数据看板报告或 GitHub 仓库审计报告。如果网络限制导致部分脚本无法运行，它会把这些受限项明确标注为环境限制，绝不中途停摆或编造证据。"
+  ],
+  "capabilities": [
+    "通过 16 条专项 SEO 工作流，对整站、单页、文章或 GitHub 仓库进行全面审计。",
+    "借助 Python 脚本检查 robots.txt、llms.txt、安全响应头、重定向链、死链与 Open Graph 标签。",
+    "从免费的 PageSpeed Insights API 获取移动端与桌面端的核心网页指标数据。",
+    "评估 AI 搜索优化（GEO）、答案引擎优化（AEO）以及内容的 E-E-A-T 可信度质量。",
+    "校验 JSON-LD 结构化数据，并提供面向 SaaS、电商、本地服务和媒体站点的行业模板。",
+    "从 README 质量、标签（topics）、社区健康度和竞品基准等方面审计 GitHub 仓库。",
+    "生成详尽审计报告、按优先级排序的整改方案，以及可选的交互式 HTML 数据看板。"
+  ],
+  "useCases": [
+    "即将上线新的 SaaS 官网，希望在发布前完成技术 SEO、结构化数据和 AI 搜索适配度检查。",
+    "博客自然流量下滑，需要基于真实数据排查核心网页指标、死链和可读性问题。",
+    "维护着一个开源 GitHub 仓库，想提升它的搜索可见度、README 结构质量与标签设置。",
+    "需要向客户或研发排期提交一份便于分享的 HTML SEO 报告和分优先级修复清单。"
+  ],
+  "howItWorks": [
+    "根据你的需求匹配对应工作流——整站审计、单页深度排查、文章优化或 GitHub 仓库评估。",
+    "读取页面内容并运行自带 Python 脚本，采集 HTML 结构、响应头、链接、可读性与 PageSpeed 数据。",
+    "应用质量门槛并运行发现校验脚本，去掉重复项并按影响程度对确认问题排序。",
+    "在你的工作目录中输出 FULL-AUDIT-REPORT.md、ACTION-PLAN.md，以及可选的独立 HTML 报告看板。"
+  ],
+  "requirements": [
+    "Python 3.8 或更高版本，并安装 requests 和 beautifulsoup4 以运行取证脚本",
+    "可选：安装 Playwright 与 Chromium，用于抓取桌面端和移动端截图并检查视觉排版",
+    "可选：用于 GitHub 仓库审计的 GitHub Token（或已登录的 gh CLI），以及使用 PageSpeed 或 Google Search Console 高级功能时配置在 .env 中的 API 密钥"
+  ],
+  "examplePrompts": [
+    "对 https://example.com 做一次完整的 SEO 分析，并生成 HTML 报告。",
+    "审计我们的 GitHub 仓库 owner/repo，检查可发现性、README 质量并做竞品对比。",
+    "检查这篇博客文章的 AI 搜索适配度、E-E-A-T 信号以及 JSON-LD 结构化数据错误。",
+    "对我们的定价页执行技术 SEO、死链、重定向和核心网页指标检查。"
+  ],
+  "tags": [
+    "SEO",
+    "GEO",
+    "网站审计",
+    "GitHub",
+    "搜索营销"
+  ]
+}

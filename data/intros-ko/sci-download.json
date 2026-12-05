@@ -1,0 +1,46 @@
+{
+  "tagline": "DOI, arXiv ID, 중국어 검색어를 8개 학술 저장소로 자동 연결해 논문 PDF를 다운로드합니다.",
+  "overview": [
+    "연구자, 학생, 연구실 팀을 위해 만들어진 도구로, Elsevier/ScienceDirect, Springer Nature, IEEE Xplore, arXiv, Unpaywall, Semantic Scholar, PubMed Central, CNKI(중국지망) 등 8개 출처에서 학술 논문 전문 PDF를 내려받습니다. 영어와 중국어 논문 요청을 모두 처리하므로 출판사 링크를 일일이 찾아다닐 필요가 없습니다.",
+    "내장 Python 스크립트가 입력한 식별자를 분석해 알맞은 경로로 요청을 자동 전달합니다. DOI 접두사에 따라 Elsevier, Springer Nature, IEEE Xplore로 바로 연결하고, 프리프린트 번호는 arXiv로, PMC 및 PubMed ID는 의생명 논문 저장소로, 중국어 키워드는 CNKI로 보내며, 일반 DOI는 Unpaywall과 Semantic Scholar를 순차 조회해 오픈 액세스 사본을 찾습니다.",
+    "지정한 폴더에 PDF 파일이 깔끔하게 저장되지만 접근 권한은 각 출판사 정책을 따릅니다. arXiv, Semantic Scholar, PubMed Central은 키 없이 작동하고, Unpaywall은 이메일만 있으면 되며, Elsevier/Springer/IEEE는 API 키가, CNKI 다운로드는 중국 대학 FSSO 또는 WebVPN 로그인 후 내보낸 쿠키 파일이 필요합니다."
+  ],
+  "capabilities": [
+    "DOI 접두사, arXiv ID, PubMed ID, PMC ID, 중국어 키워드에 따라 다운로드 경로를 자동 분기합니다.",
+    "알려지지 않은 DOI에 대해 Unpaywall과 Semantic Scholar를 순차 조회해 오픈 액세스 PDF를 찾습니다.",
+    "arXiv와 Semantic Scholar에서 키워드 직접 검색 및 다운로드를 지원합니다.",
+    "대학 FSSO 또는 WebVPN을 통해 CNKI에서 중국 학술지 논문과 학위논문을 다운로드합니다.",
+    "내려받은 PDF를 지정된 출력 폴더에 저장하고 설정된 API 키 상태를 확인해 보고합니다."
+  ],
+  "useCases": [
+    "참고문헌 목록에 있는 여러 DOI에 해당하는 PDF를 로컬 논문 폴더에 한꺼번에 받아 두고 싶을 때",
+    "브라우저 탭을 열지 않고 ID만으로 최신 arXiv 프리프린트를 바로 내려받고 싶을 때",
+    "소속 대학의 WebVPN 접속 권한을 이용해 CNKI에서 중국 저널 논문이나 학위논문을 찾고 있을 때",
+    "유료 장벽에 막힌 오래된 DOI 논문에 합법적인 오픈 액세스 사본이 있는지 Unpaywall이나 Semantic Scholar로 확인하고 싶을 때"
+  ],
+  "howItWorks": [
+    "사용자가 DOI, arXiv ID, PubMed/PMC ID 또는 영어·중국어 검색 키워드를 입력합니다.",
+    "Python 스크립트(sci_download.py)가 식별자 패턴을 판별해 일치하는 출판사 API 또는 CNKI 다운로더(cnki_download.py)를 선택합니다.",
+    "~/.aut_sci_write/.env에서 인증 정보를 불러와 PDF를 내려받으며, 일반 DOI는 Unpaywall과 Semantic Scholar로 대체 조회합니다.",
+    "대상 디렉터리에 PDF를 저장하고 다운로드 성공 여부나 API 키 필요 여부를 안내합니다."
+  ],
+  "requirements": [
+    "requests, pycryptodome, beautifulsoup4 패키지가 설치된 Python 3",
+    "Unpaywall 오픈 액세스 조회용으로 설정된 이메일 주소",
+    "Elsevier, Springer Nature(오픈 액세스), IEEE Xplore용 ~/.aut_sci_write/.env 내 선택적 API 키",
+    "CNKI 다운로드를 위한 대학 FSSO 또는 WebVPN 계정 및 내보낸 브라우저 쿠키(~/.aut_sci_write/webvpn_cookies.json)"
+  ],
+  "examplePrompts": [
+    "DOI 10.1038/s41586-023-06600-9 논문 PDF를 내 papers 폴더에 다운로드해 주세요.",
+    "arXiv 논문 2301.07041을 PDF로 받아 주세요.",
+    "Semantic Scholar에서 페로브스카이트 태양전지를 검색해 오픈 액세스 논문 상위 5편을 내려받아 주세요.",
+    "현재 설정된 다운로드 출처와 API 키 상태를 확인해 주세요."
+  ],
+  "tags": [
+    "논문",
+    "PDF",
+    "DOI",
+    "arXiv",
+    "CNKI"
+  ]
+}

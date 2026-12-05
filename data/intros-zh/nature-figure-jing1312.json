@@ -1,0 +1,46 @@
+{
+  "tagline": "使用 Python、R 或 FigureForge 网页编辑器制作符合 Nature 及顶刊投稿标准的插图，导出 SVG、PDF 和 600 dpi TIFF。",
+  "overview": [
+    "Nature Figure 帮助科研工作者和博士生为 Nature、Science、Cell、NeurIPS、ICLR 等顶级期刊与会议设计达到发表水准的多面板科研插图。它不会把图表当成各自孤立的美图，而是要求先确立一句核心科学论断和证据层级，再围绕一张主图（Hero Figure）组织其余辅助子图。",
+    "它会把需求分流到两条独立路径：不写代码的用户可直接使用 FigureForge——一款内置 22 套版式模板、16 套配色方案和 83 个预制图谱面板的交互式浏览器编辑器；走脚本路线的用户则需在 Python（Matplotlib 与 Seaborn）或 R（ggplot2、patchwork 与 ComplexHeatmap）之间选定一种语言，并全程只用该语言完成绘图与视觉检查。内置的期刊硬性规范会锁定成图字号（5 到 7 磅）、把图例移出数据区域，并在各子图间统一色系。",
+    "每张脚本绘制的插图都会通过统一导出器输出可编辑 SVG、TrueType PDF 与 600 dpi TIFF 文件，同时保留原始数据溯源、样本量及统计标注。它明确排除 Plotly、Altair、Bokeh 等交互式网页看板、没有发表目标的探索性草图、3D 或 GIS 地图，以及以 Illustrator 手工为主的信息图。"
+  ],
+  "capabilities": [
+    "将无代码排版需求分流至 FigureForge 浏览器编辑器，提供 22 套模板、16 套配色与 83 个图谱面板。",
+    "在脚本模式中严格执行单一语言路线（Python 或 R），统一完成绘图、预览、导出与质检。",
+    "按印刷实际尺寸锁定字体大小（如 183 mm 双栏版式采用 5 到 7 磅字），避免缩放后文字过小。",
+    "利用无边框标题或直接标注，让图例与统计结果远离密集数据区域。",
+    "覆盖多面板网格图、热图、雷达图、森林图、趋势线以及深色显微成像或三维体渲染图版。",
+    "一键打包导出符合投稿要求的可编辑 SVG、TrueType PDF 及 600 dpi TIFF 成套文件。"
+  ],
+  "useCases": [
+    "你手头有实验 CSV 数据表，需要用 Python 或 R 规范地写出双栏 Nature 多面板主图代码。",
+    "你不想写代码，希望借助拖拽模板与精选配色在浏览器里快速搭出论文插图版面。",
+    "你的论文草图在缩放到期刊栏宽后刻度字体太小、图例遮挡数据，需要做一次投稿规范体检。",
+    "你需要为五张独立的稿件插图建立统一配色体系，并导出配套的矢量图与 600 dpi 位图。"
+  ],
+  "howItWorks": [
+    "将可视化拖拽排版需求直接引导至 FigureForge 浏览器编辑器，或在脚本任务开始前先确认选用 Python 还是 R。",
+    "先制定图表契约，明确核心科学论断、各子图证据角色、构图原型以及目标期刊栏宽尺寸。",
+    "从内置的 83 个展示面板中复用匹配的几何图形与配色，并套用期刊排版字号与图例规范。",
+    "检查运行环境依赖包，用选定后端渲染出图，完成视觉质量审查后导出 SVG、PDF 和 600 dpi TIFF 文件。"
+  ],
+  "requirements": [
+    "Python 路线：需要 Python 及 matplotlib、seaborn、numpy（若含大量数学公式标注，可选装 LaTeX 以启用 text.usetex）。",
+    "R 路线：需要 R 和 Rscript，以及 ggplot2、patchwork、ComplexHeatmap、ggrepel、svglite、cairo_pdf 和 ragg 包。",
+    "无代码路线：需要现代浏览器来运行 FigureForge 编辑器。"
+  ],
+  "examplePrompts": [
+    "用 Python 基于 results.csv 画一张双栏 Nature 插图，包含一张主热图和两个辅助小提琴图面板。",
+    "我不想写代码，带我在 FigureForge 里拼一张四面板的临床研究插图。",
+    "用 R 语言的 ggplot2、patchwork 和 ComplexHeatmap 绘制这张多面板转录组学图，并导出 SVG、PDF 和 600 dpi TIFF。",
+    "按 Nature Machine Intelligence 的排版标准，检查我这几张草图的字号、配色一致性和图例位置。"
+  ],
+  "tags": [
+    "科研绘图",
+    "Nature插图",
+    "Matplotlib",
+    "ggplot2",
+    "论文发表"
+  ]
+}

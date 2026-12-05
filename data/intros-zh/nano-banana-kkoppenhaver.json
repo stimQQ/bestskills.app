@@ -1,0 +1,44 @@
+{
+  "tagline": "通过 Gemini CLI 的 nanobanana 扩展，在工作区内直接完成生图、修图、老照片修复与流程图绘制。",
+  "overview": [
+    "Nano Banana 通过 Gemini CLI 的 nanobanana 扩展，将你的代码或写作工作区直接连入 Google Gemini 图像模型。专为开发者、内容创作者和独立制作者设计，让你无需切出当前工作区去打开单独的设计软件，就能直接生成博客头图、YouTube 封面、应用图标、系统流程图以及图片编辑作品。",
+    "它不只是把一段纯文本生硬丢给接口，而是会将每类视觉诉求精准映射到对应的 nanobanana 专项命令——包括文生图、局部修图、划痕老照片修复、多尺寸圆角应用图标制作、架构流程图绘制，以及循环平铺纹理和连续分镜故事。它会配合自动授权参数执行，为社交横幅或视频封面自动匹配合适尺寸，并允许你在需要更高分辨率时从默认的快速 flash 模型切换为 preview 预览模型。",
+    "所有生成的视觉成品都会保存在当前工作目录的 nanobanana-output 文件夹中，方便你随时查看成图、一次生成多张备选、调整画风标签，或者直接点名已保存的文件名继续追改。首次使用前需提前配置好有效的 Gemini API 密钥与 Gemini CLI 环境。"
+  ],
+  "capabilities": [
+    "根据文字描述直接生成博客头图、YouTube 视频封面、插画及写实照片。",
+    "通过命令行指令修改现有图片，或修复带有折痕划痕的破损老照片。",
+    "批量生成多种预设像素尺寸的圆角应用图标和网站 favicon。",
+    "绘制流程图、系统架构图、平铺纹理图案以及多格连续故事画面。",
+    "支持一次输出多组变体、套用风格标签，并基于已保存的输出文件连续微调迭代。"
+  ],
+  "useCases": [
+    "你刚写完一篇技术博客，想直接在代码仓库里顺手生成一张 1200x630 的文章首图。",
+    "你正在开发新的网页或移动应用，需要导出 64、128、256、512 像素的一整套圆角应用图标。",
+    "你想为项目 README 文档画一张清爽的 OAuth 登录授权流程图或系统架构图并保存到本地。"
+  ],
+  "howItWorks": [
+    "检查 Gemini CLI 的 nanobanana 扩展以及 Gemini API 密钥环境变量是否配置就绪。",
+    "将你的需求映射到对应指令（/generate、/edit、/restore、/icon、/diagram、/pattern 或 /story）。",
+    "以非交互方式调用 Gemini CLI，并自动带上推荐的画面尺寸、生成数量或模型参数。",
+    "将成图保存至 ./nanobanana-output/ 目录，并展示最新结果供你确认或继续修改。"
+  ],
+  "requirements": [
+    "需安装 Node.js 与 Google Gemini CLI（@google/gemini-cli）。",
+    "需通过 Gemini CLI 安装 nanobanana 扩展（gemini extensions install https://github.com/gemini-cli-extensions/nanobanana）。",
+    "需从 Google AI Studio 获取 Google Gemini API 密钥，并配置在 GEMINI_API_KEY（或 NANOBANANA_GEMINI_API_KEY）环境变量中。"
+  ],
+  "examplePrompts": [
+    "生成三张杂志质感的博客头图，画面是沐浴在晨光中的开发者桌面，图上不要带文字。",
+    "为一款笔记应用设计一个极简风格的圆角图标，导出 64、128、256 和 512 四种尺寸。",
+    "画一张现代风格的流程图，展示 OAuth 登录与令牌刷新的完整流程。",
+    "修改 nanobanana-output 里最新生成的那张图，去掉背景并把整体光线调暖一些。"
+  ],
+  "tags": [
+    "AI生图",
+    "Gemini CLI",
+    "流程图",
+    "应用图标",
+    "视频封面"
+  ]
+}

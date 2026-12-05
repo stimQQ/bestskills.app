@@ -1,0 +1,46 @@
+{
+  "tagline": "이력서, 논문, 포스터, 요약집, 차트, 입력 양식을 LaTeX로 작성·변환하고 완성된 PDF로 컴파일합니다.",
+  "overview": [
+    "LaTeX Document Skill은 직접 LaTeX 코드를 작성하지 않고도 출판 수준의 깔끔한 PDF를 만들고 싶은 학생, 연구자, 구직자, 실무자를 위한 올인원 조판 및 PDF 자동화 도구 모음입니다. ATS 호환 이력서 5종, 이공계 과제 및 실험 보고서, 학위 논문, 학술 CV, IEEE 2단 논문, Beamer 발표 슬라이드, 학회 포스터, 다단 요약 치트시트, 입력 가능 양식, 대량 메일 머지 서신 등 바로 컴파일할 수 있는 27가지 템플릿을 지원합니다.",
+    "문서 생성뿐 아니라 27개 보조 스크립트와 26개 참고 가이드를 함께 제공합니다. pdflatex, XeLaTeX(한국어·중국어·일본어 및 오른쪽에서 왼쪽으로 쓰는 문자 지원), LuaLaTeX을 자동 감지하고, matplotlib·pgfplots 차트와 Mermaid·TikZ 다이어그램을 생성합니다. 또한 Pandoc으로 Markdown·Word·HTML을 변환하고, latexdiff로 수정 내역을 비교하며, 긴 PDF를 병렬 배치로 쪼개 손글씨 노트나 스캔본을 OCR해 LaTeX로 되돌리는 작업까지 처리합니다.",
+    "컴파일된 PDF와 함께 페이지별 PNG 미리보기를 받아 레이아웃을 바로 확인할 수 있으며, 기존 PDF 양식 채우기, 암호화, 병합, 압축, 장기 보존용 PDF/A 변환 도구도 포함되어 있습니다. 전체 컴파일과 변환 기능을 쓰려면 TeX Live와 Poppler 같은 로컬 시스템 패키지가 필요하며, 지원되는 환경에서는 내장된 설치 및 컴파일 스크립트로 이를 설치할 수 있습니다."
+  ],
+  "capabilities": [
+    "이력서, 시험지, IEEE 논문, Beamer 슬라이드, 학회 포스터 등 27가지 문서 유형을 생성하고 컴파일합니다.",
+    "병렬 페이지 분할 처리와 수학·비즈니스·법률 특화 프로필을 활용해 스캔본이나 손글씨 PDF를 LaTeX로 변환합니다.",
+    "matplotlib이나 pgfplots로 데이터 차트를, TikZ·Mermaid·Graphviz·PlantUML로 다이어그램을 만듭니다.",
+    "입력 가능 PDF 양식, 조건부 토글 문서, CSV·JSON 기반 대량 메일 머지, 색상 강조 latexdiff 비교 문서를 제작합니다.",
+    "기존 입력 양식이나 이미지 기반 PDF 양식을 채우고, 텍스트·표 추출, 암호화, 병합, OCR을 실행합니다.",
+    "Pandoc을 이용해 Markdown, Word, HTML, LaTeX 간 포맷을 변환하고 인용, 패키지, 린트 규칙을 점검합니다."
+  ],
+  "useCases": [
+    "레이아웃을 눈으로 바로 확인할 수 있도록 PNG 미리보기가 포함된 ATS 호환 기술 이력서 PDF를 만들고 싶을 때",
+    "40페이지 분량의 손글씨 수학 강의 노트 PDF를 색상으로 구분된 깔끔한 LaTeX 노트로 변환하고 싶을 때",
+    "두꺼운 전공 교재를 2페이지짜리 고밀도 시험 공식 요약 시트로 압축해야 할 때",
+    "CSV 스프레드시트 데이터를 바탕으로 200명의 개별 합격 통지서를 일괄 생성해 하나의 PDF로 합치고 싶을 때"
+  ],
+  "howItWorks": [
+    "에이전트가 요청한 문서 유형이나 PDF 작업을 파악하고, 포함할 차트·다이어그램·인용·워터마크 여부를 확인해 알맞은 템플릿을 고릅니다.",
+    "내장 툴킷의 변환, 차트 생성, PDF 양식 처리 스크립트를 실행하거나 템플릿에 내용을 채웁니다.",
+    "컴파일 스크립트가 pdflatex, XeLaTeX, LuaLaTeX 중 적합한 엔진을 자동 선택하고 참고문헌 처리와 PDF/A 옵션을 거쳐 PDF를 빌드합니다.",
+    "완성된 각 페이지를 PNG 미리보기 이미지로 변환해 시각적 레이아웃을 즉시 검토할 수 있게 합니다."
+  ],
+  "requirements": [
+    "LaTeX 컴파일 및 PNG 미리보기 생성을 위한 TeX Live(pdflatex, xelatex, lualatex, latexmk, biber)와 Poppler(pdftoppm)(지원되는 Linux 및 macOS에서는 내장 설치·컴파일 스크립트로 자동 설치 가능)",
+    "차트 생성, PDF 양식 채우기, 메일 머지를 위한 Python 3 및 matplotlib, pdfplumber, pypdf, reportlab, Jinja2 등의 패키지",
+    "선택 사항: 포맷 변환, PDF 병합, 외부 다이어그램, 스캔 문서 OCR을 위한 Pandoc, ImageMagick, qpdf, Graphviz, PlantUML, Tesseract OCR"
+  ],
+  "examplePrompts": [
+    "LaTeX로 ATS 친화적인 소프트웨어 엔지니어 이력서를 만들고 PNG 미리보기도 보여 주세요.",
+    "이 손글씨 미적분 PDF를 색상으로 구분된 LaTeX 강의 노트로 변환해 주세요.",
+    "QR 코드와 3단 레이아웃이 들어간 가로형 NeurIPS 학회 포스터를 만들어 주세요.",
+    "내 정보로 이 PDF 신청서 양식을 채운 뒤 비밀번호가 걸린 파일로 내보내 주세요."
+  ],
+  "tags": [
+    "LaTeX",
+    "PDF",
+    "이력서",
+    "학술 문서",
+    "조판"
+  ]
+}

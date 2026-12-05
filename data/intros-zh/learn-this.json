@@ -1,0 +1,44 @@
+{
+  "tagline": "从 YouTube 视频、网页文章或 PDF 中提取正文内容，并自动生成可动手交付的五步行动计划。",
+  "overview": [
+    "Learn This 是一套英文效率工作流，专为想把网上的干货内容真正做成实际项目的创作者、学习者和开发者设计，避免收藏夹一直吃灰。只要丢给它一个 YouTube 视频、博客文章或 PDF 文档链接，它就会自动判断来源格式、提取完整文本，并将核心方法论拆解为一份结构化的落地实施计划。",
+    "它不会只给你一段常规摘要就结束，而是把自动化文本抓取与 Ship-Learn-Next 行动规划法结合在一起。面对 YouTube 链接，它能下载自动字幕并清洗掉时间戳和重复行；面对网页文章，会优先使用 Mozilla Readability 或 Trafilatura 提取正文（若未安装则降级使用基础 HTML 解析）；面对 PDF 文件，则会下载并在本地提取纯文本，随后将可实操的要点浓缩为一套跨度 4 到 8 周的进阶任务。",
+    "每次运行结束后，工作目录下都会生成两个文件：一份排版干净的原始字幕或文章纯文本存档，以及一份 Markdown 格式的行动计划，将项目拆分为五次递进式迭代，从本周就能做出并分享的第一个具体成品起步。"
+  ],
+  "capabilities": [
+    "自动识别输入链接是指向常规 YouTube 视频、YouTube Short、网页文章还是 PDF 文档。",
+    "下载 YouTube 自动字幕，并自动剔除时间戳和重复文本行，生成连贯易读的逐字稿。",
+    "借助 Readability、Trafilatura 或兜底的 HTML 解析方式，准确抓取博客与网页的主体正文。",
+    "在系统装有 Poppler 的 pdftotext 工具时，自动下载 PDF 文档并提取为纯文本。",
+    "输出聚焦每周实际可交付成果的五轮迭代 Ship-Learn-Next Markdown 行动计划，拒绝无效摘抄。"
+  ],
+  "useCases": [
+    "你看到一场 45 分钟的 YouTube 技术演讲，想同时拿到干净的文字稿和本周就能动手搭原型的行动计划。",
+    "你收藏了一篇很长的工程博客，想把里面的核心经验变成一套分周推进的实战学习项目。",
+    "你想把一篇论文 PDF 下载到本地提取全文，并梳理出可用来验证其中想法的实操实验步骤。"
+  ],
+  "howItWorks": [
+    "通过解析 URL 特征或 HTTP 响应头，将链接归类为 YouTube 视频、PDF 文件或普通网页文章。",
+    "执行对应的命令行抓取脚本，以视频、文章或文档标题命名并保存清洗后的纯文本文件。",
+    "通读已保存的文本文件，提炼可落地的经验要点，编排成五步递进的 Ship-Learn-Next 计划。",
+    "在纯文本旁生成对应的 Markdown 行动计划文档，并引导你确认本周立即开干的第一轮迭代。"
+  ],
+  "requirements": [
+    "用于下载并清洗 YouTube 视频字幕的 yt-dlp 与 Python 3（若未检测到 yt-dlp，工作流会尝试通过 Homebrew 安装）。",
+    "用于高质量提取网页正文的 reader（npm）或 trafilatura（pip），同时内置了基于 curl 与 Python HTML 解析的保底方案。",
+    "pdftotext（属于 Poppler 工具包，可选），用于将下载的 PDF 转换为纯文本。"
+  ],
+  "examplePrompts": [
+    "帮我用 learn-this 提取这个 YouTube 视频并生成行动计划：https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "提取这篇工程指南的正文，并整理成五步实操行动计划：https://example.com/guide",
+    "帮我规划怎么把这篇 PDF 论文里的思路用起来：https://example.com/research-paper.pdf",
+    "把这篇博客文章拆解成今天就能开始的每周实战构建任务。"
+  ],
+  "tags": [
+    "高效学习",
+    "行动计划",
+    "YouTube",
+    "内容提取",
+    "效率工具"
+  ]
+}

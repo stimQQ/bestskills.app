@@ -1,0 +1,46 @@
+{
+  "tagline": "문서, 웹페이지, Markdown 파일을 인쇄용 PDF, EPUB, Word 원고, 스타일이 적용된 HTML로 변환합니다.",
+  "overview": [
+    "Huashu Md HTML은 Markdown을 단일 원본(single source of truth)으로 다루는 작가, 편집자, 연구자, 기술 저자를 위해 중국어로 제작된 다중 포맷 출판 파이프라인입니다. 여섯 가지 변환 경로를 하나로 연결해 PDF, Word 파일, 슬라이드, 스프레드시트, 오디오, YouTube 링크, 웹페이지를 깔끔한 Markdown으로 가져온 뒤 웹페이지, Word 문서, PDF, EPUB3 전자책으로 내보낼 수 있습니다.",
+    "단순 범용 내보내기에 그치지 않고, 내장된 Python 스크립트가 Pandoc, MarkItDown, Trafilatura, python-docx, Playwright, ebooklib을 중국어·영어 편집용 타이포그래피 프리셋과 결합해 처리합니다. HTML과 PDF 출력에서는 Tufte 스타일 에세이, 와이드 백서, Medium 스타일 읽기 페이지, 접이식 장문 가이드를 포함한 4가지 자체 완결형 테마를 고르거나, 세 가지 맞춤형 시각 방향을 제안하는 AI 디자이너 모드를 사용할 수 있습니다.",
+    "작업을 시작하기 전 에이전트가 필요한 워크플로, 원본 경로 또는 URL, 출력 위치, 테마 선택, 이미지 링크 유지 또는 임베드 여부를 확인합니다. 새 일러스트를 직접 생성하거나 외부 비전 모델 없이 스캔본 PDF에 OCR을 수행하지는 않으며, 위챗 리드(WeChat Read) 전용 표 스크린샷 서식도 지원하지 않는 점은 참고해야 합니다."
+  ],
+  "capabilities": [
+    "PDF, DOCX, PPTX, XLSX, EPUB, 오디오 파일, YouTube URL, 웹페이지를 Markdown으로 변환합니다.",
+    "블로그나 뉴스 URL에서 광고와 내비게이션 요소를 걷어내고 본문 기사 텍스트만 깔끔하게 추출합니다.",
+    "4가지 편집 테마 또는 AI 지원 맞춤형 디자인을 적용해 Markdown을 자체 완결형 HTML로 렌더링합니다.",
+    "표지, 목차, 머리글과 A4 또는 단행본 판형을 갖춘 출판 수준의 Word 원고를 제작합니다.",
+    "Chromium 렌더링을 통해 A4, A5, Letter, Legal 또는 176x240mm 단행본 규격의 PDF를 생성합니다.",
+    "단일 또는 다중 장으로 구성된 Markdown 파일을 표지와 임베드 이미지가 포함된 EPUB3 전자책으로 패키징합니다."
+  ],
+  "useCases": [
+    "여러 장으로 이루어진 Markdown 도서 초안을 인간 편집자가 검토하기 좋은 서식의 Word 파일로 변환하고 싶을 때 유용합니다.",
+    "PDF로 된 기술 백서의 내용을 Markdown으로 추출한 뒤 깔끔한 리포트 웹페이지로 다시 출판하고 싶을 때 적합합니다.",
+    "중국어로 긴 에세이를 쓴 뒤 인쇄용 A5 PDF 소책자와 Apple Books·Kindle용 EPUB 파일이 모두 필요할 때 활용할 수 있습니다.",
+    "온라인 블로그 글이나 위챗 아티클을 사이드바나 메뉴 잡음 없이 깔끔한 Markdown 파일로 아카이빙하고 싶을 때 좋습니다."
+  ],
+  "howItWorks": [
+    "변환할 대상, 원본 파일 또는 URL, 원하는 출력 형식, 테마나 이미지 임베드 선호 사항을 알려 줍니다.",
+    "에이전트가 작업에 맞는 Python 스크립트(구조화 문서는 MarkItDown, 웹 기사 본문 추출은 Trafilatura, 출력물은 Pandoc 기반 렌더러)를 선택합니다.",
+    "디자이너 모드로 맞춤형 HTML·PDF 스타일을 요청하면 에이전트가 먼저 원고를 읽고 코드를 작성하기 전에 세 가지 맞춤형 시각 방향을 제안합니다.",
+    "변환 스크립트를 실행하고 필요한 도구를 점검한 뒤 완성된 HTML, DOCX, PDF, EPUB 또는 Markdown 파일을 전달합니다."
+  ],
+  "requirements": [
+    "사용 환경에 Python 3와 Pandoc이 설치되어 있어야 합니다.",
+    "선택한 워크플로에 따라 markitdown, html-to-markdown, trafilatura, python-docx, Pillow, ebooklib, Chromium 포함 playwright 등 형식별 Python 패키지가 필요합니다.",
+    "사진 가져오기 시 LLM 기반 이미지 설명 생성 기능을 켜는 경우에만 OpenAI API 키(OPENAI_API_KEY)가 필요합니다."
+  ],
+  "examplePrompts": [
+    "이 백서 PDF를 Markdown으로 변환한 뒤 이미지가 포함된 리포트 스타일 HTML 페이지로 렌더링해 주세요.",
+    "제 장별 Markdown 파일들을 합쳐 표지, 제목, 목차가 들어간 단행본 규격 Word 원고로 만들어 주세요.",
+    "이 블로그 URL에서 내비게이션이나 사이드바 잡음 없이 본문 기사 텍스트만 깔끔한 Markdown으로 추출해 주세요.",
+    "제 에세이 Markdown 파일을 Tufte 스타일 아티클 테마가 적용된 A4 PDF와 EPUB3 전자책으로 변환해 주세요."
+  ],
+  "tags": [
+    "Markdown",
+    "출판 파이프라인",
+    "PDF",
+    "EPUB",
+    "DOCX"
+  ]
+}

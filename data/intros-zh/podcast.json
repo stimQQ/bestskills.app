@@ -1,0 +1,48 @@
+{
+  "tagline": "将文章、推文、PDF 或 GitHub 仓库转化为口语化韩语播客文稿、OpenAI 语音音频、MP4 视频并上传至 YouTube。",
+  "overview": [
+    "Podcast 是一套端到端的韩语音频节目制作流程，适合创作者、研究人员和资讯作者将各类文字资料转化为可收听的播客或 YouTube 音频视频。它支持网页文章、X/Twitter 帖子、PDF 文档、GitHub 仓库或现有对话笔记，如果只需要单独生成文稿、合成语音或上传视频，也可以分步执行。",
+    "当你一次提供多份资料时，它会并行分析这些内容，并撰写一份时长 8 到 12 分钟（约 3,000 到 5,000 字符）的口语体韩语播客文稿——专门针对朗读体验做了优化，比如把表格改写成自然叙述、把数字拼写为韩语读法、音译英文名称，并将句子控制在 50 字符以内。随后 Python 脚本会调用 OpenAI 的 gpt-4o-mini-tts 模型合成语音，借助 ffmpeg 渲染带深色标题卡的 1920x1080 MP4 视频，并将节目上传至 YouTube（默认设为不公开）。",
+    "最终你会在按日期命名的节目文件夹中得到四个整理好的文件：文稿、MP3 音频、MP4 视频和元数据 JSON，同时获得默认不公开的 YouTube 链接，macOS 上还会自动开始试听播放。运行完整流程需要准备 OpenAI API 密钥、ffmpeg 与 Google OAuth 凭证；Linux 或 Windows 用户则需要修改视频转换脚本中的字体路径以正常显示韩语标题卡。"
+  ],
+  "capabilities": [
+    "通过并行子智能体同时读取并分析网页链接、X/Twitter 帖子、PDF 与 GitHub 仓库。",
+    "撰写专为语音合成优化的 8 到 12 分钟口语体韩语播客脚本。",
+    "使用 Python 调用 OpenAI gpt-4o-mini-tts（marin 或 cedar 音色）分段生成韩语人声音频。",
+    "借助 ffmpeg 将 MP3 音频合成为带深色标题和副标题卡面的 1920x1080 MP4 视频。",
+    "通过 OAuth 将成品视频上传至 YouTube，支持自定义标题、简介与隐私权限设置。",
+    "支持仅生成文稿、仅合成音频、仅上传视频或调整隐私状态的单步执行。"
+  ],
+  "useCases": [
+    "你收藏了两篇长篇技术博客和一个 GitHub 仓库，想把它们的共通点做成一期 8 分钟的韩语播客。",
+    "你已经写好了韩语播客文稿，只需要用 OpenAI 合成自然人声并转成可发到 YouTube 的 MP4 视频。",
+    "你想把一篇精彩的 X 串推和 PDF 论文变成不公开的 YouTube 播客，方便通勤路上收听。",
+    "你手上已有导出的播客 MP4 文件，想直接上传到 YouTube 频道并在本地保留元数据记录。"
+  ],
+  "howItWorks": [
+    "读取并解析你提供的资料——提供两份及以上时启动并行子智能体——提炼并整合核心主题。",
+    "用韩语口语撰写 script.md，采用短句、数字全拼，并避免使用 Markdown 表格或代码块。",
+    "使用你的 OpenAI API 密钥运行 generate_tts.py，按每段 1,500 字符分片生成 episode.mp3。",
+    "调用 ffmpeg 运行 convert_mp4.py 渲染 episode.mp4，再通过 upload_youtube.py 上传发布并在 macOS 上播放音频。"
+  ],
+  "requirements": [
+    "Python 3.10 及以上版本（仅使用标准库，无需安装额外第三方包）。",
+    "本地已安装 ffmpeg，用于拼接音频片段和生成 MP4 视频。",
+    "用于语音合成的 OpenAI API 密钥（OPENAI_API_KEY）。",
+    "如需上传至 YouTube，需准备 Google Cloud OAuth 客户端密钥 JSON 文件，并在首次运行时通过浏览器登录授权。",
+    "默认韩语标题卡渲染依赖 macOS 系统的 AppleSDGothicNeo.ttc 字体（Linux 或 Windows 用户需修改 convert_mp4.py 中的 FONT_PATH）。"
+  ],
+  "examplePrompts": [
+    "把这两篇 AI 文章和这个 GitHub 仓库做成一期韩语播客，设为不公开上传到 YouTube。",
+    "帮我写一份 10 分钟的韩语播客文稿，对比这三条 X 串推和这份 PDF 报告。",
+    "根据我现有的 script.md 文件生成 MP3 音频和带标题卡的 MP4 视频。",
+    "把 episode.mp4 以不公开方式上传到 YouTube，并将链接保存到 metadata.json。"
+  ],
+  "tags": [
+    "播客制作",
+    "韩语",
+    "语音合成",
+    "YouTube",
+    "音频制作"
+  ]
+}

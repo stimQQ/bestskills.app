@@ -1,0 +1,44 @@
+{
+  "tagline": "一条命令将 Markdown 文件转换为 Word、PPT、Excel、PDF、HTML、图片、数据表及独立代码文件。",
+  "overview": [
+    "Markdown Exporter 帮助写作者、数据分析师、学生和开发者将纯文本 Markdown 文档直接转为规范的办公文件、网页与数据成果，省去在不同软件之间反复粘贴调格式的麻烦。无论你的 Markdown 里写的是长篇文章、对比数据表、幻灯片大纲还是代码块，智能体都会将其准确交由对应的导出工具处理。",
+    "它不依赖大模型口头改写格式，而是直接调用 md-exporter 命令行工具包中自带的 16 种专用转换器。支持套用自定义 Word 和 PowerPoint 模板、导出带演讲者备注与多栏布局的 Pandoc 风格幻灯片、将 Markdown 表格转为多工作表 Excel 文件，以及输出 JSON/JSONL/XML/CSV/LaTeX 数据、Jupyter 笔记本、Jira Wiki 标记，乃至支持中日文字符渲染的单张长图或分页 PNG、SVG 与 PDF。",
+    "所有文件都会按你指定的路径保存，提取出的代码也可按语言分类存放或打包为 ZIP 压缩包。需要注意所有命令都要求输入已保存的本地文件路径，多页图片或多张表格会自动编号输出，遇到被外层代码块包裹的 Markdown 内容还可通过参数一键剥离外层标记。"
+  ],
+  "capabilities": [
+    "将 Markdown 文件转换为 Word（.docx）和 PowerPoint（.pptx），支持套用自定义样式模板。",
+    "将 Markdown 文档渲染为 PDF、单张长图或分页 PNG 图片，以及逐页 SVG 矢量图。",
+    "把 Markdown 表格导出为多工作表 Excel（.xlsx）、CSV、JSON、JSONL、XML 与 LaTeX 文件。",
+    "将 Markdown 正文与代码块转为 Jupyter 笔记本（.ipynb）、HTML 网页或 Jira Wiki 标记。",
+    "把围栏代码块提取为独立的 Python、Bash 或 JavaScript 脚本文件，或打包为单个 ZIP。",
+    "导出 PDF、PNG 与 SVG 时原生支持中文、日文及其他非拉丁文字排版。"
+  ],
+  "useCases": [
+    "你用 Markdown 写好了带多张对比表格的项目报告，需要同时导出 Word 文档和多 Sheet 的 Excel 工作簿。",
+    "你按 Pandoc 幻灯片语法写了包含演讲备注的课程提纲，想直接生成排版规整的 PPT 演示文稿。",
+    "你想把一篇较长的双语 Markdown 指南按 A4 分页转成清晰的 PNG 图片，方便在聊天群或社交平台分享。",
+    "你写了一篇包含大量 Python、Bash 和 JavaScript 示例的技术教程，想把所有代码块批量提取成可直接运行的脚本文件。"
+  ],
+  "howItWorks": [
+    "你提供输入 Markdown 文件的路径，并指定目标格式与输出保存位置。",
+    "如有需要，智能体会自动启用剥离外层代码块参数，或挂载你提供的自定义 Word / PowerPoint 模板。",
+    "调用对应的 markdown-exporter 子命令（如 md_to_docx、md_to_xlsx、md_to_pdf 或 md_to_codeblock）。",
+    "工具写入转换后的文档、带编号的分页图片或提取代码目录，并向你汇报完整输出路径。"
+  ],
+  "requirements": [
+    "需安装 Python 环境，并通过 pip 或 uv 安装 md-exporter 工具包（提供 markdown-exporter 命令行工具）。"
+  ],
+  "examplePrompts": [
+    "把 notes/q3-report.md 转成 Word 文档，套用 templates/corporate.docx 作为样式模板。",
+    "将 data/pricing.md 里的所有表格导出到 output/pricing.xlsx 这个 Excel 文件中。",
+    "把 docs/guide.md 渲染成分页 PNG 图片，方便我逐页清晰转发分享。",
+    "把 tutorial.md 里的所有 Python 和 Bash 代码块提取出来，打包成一个 ZIP 压缩包。"
+  ],
+  "tags": [
+    "Markdown",
+    "格式转换",
+    "办公文档",
+    "PDF导出",
+    "表格处理"
+  ]
+}

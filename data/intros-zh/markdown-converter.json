@@ -1,0 +1,45 @@
+{
+  "tagline": "将 PDF、Word、PPT、Excel、网页、图片、音频和 YouTube 链接转换成结构清晰的 Markdown 文本，方便 AI 直接读取处理。",
+  "overview": [
+    "Markdown Converter 可以把市面上绝大多数常见文件转成 Markdown——也就是用简单标记表示标题、列表和表格的纯文本格式，让 AI 工具能顺畅读懂内容。它是 Peter Steinberger 脚本库里一个短小精悍的技能，底层封装了微软开源的转换工具 MarkItDown。无论是职场人、学生还是文字工作者，手头有汇报、课件、电子表格或电子书想让 AI 总结、摘录或改写时，都能直接拿它打前站。",
+    "它不让 AI 凭空猜测文件里的排版内容，而是让助手通过 uvx 命令直接调用 MarkItDown——首次运行时会自动拉取所需工具，平时无需提前折腾复杂的安装步骤。支持的格式相当齐全，涵盖 PDF、Word、PowerPoint、Excel、HTML、CSV、JSON、XML、EPUB 电子书和 ZIP 压缩包，还能提取图片里的元数据与文字、转录音频里的语音，以及抓取 YouTube 链接中的文本。原文档里的标题层级、表格、列表和超链接都会尽量保留，转换结果可以直接显示在对话里，也可以保存为 .md 文件。",
+    "最终你会得到一份干净的 Markdown 文本，方便留存、再编辑或继续交给后续工作流处理。需要留意的是，版面特别复杂或者纯扫描图片版的 PDF 转换出来可能会有些凌乱；碰到这类硬骨头时，它支持改用微软的付费云服务 Azure Document Intelligence，不过这需要你自己提前配置好服务。另外第一次运行因为要下载依赖会稍慢一点，之后再转就会快很多。"
+  ],
+  "capabilities": [
+    "将 Word、PowerPoint 和 Excel 文件转为 Markdown，保留原有的标题层级、表格和列表。",
+    "从 PDF 文档中提取正文，针对难啃的复杂版面支持可选接入 Azure Document Intelligence。",
+    "把网页以及 CSV、JSON、XML 等结构化数据文件整理成易于阅读的 Markdown。",
+    "读取图片元数据并识别图内文字，同时支持将音频文件中的人声转为文字。",
+    "支持从 YouTube 视频链接和 EPUB 电子书提取文本，并能批量处理 ZIP 压缩包内的每一个文件。",
+    "可以直接在聊天窗口展示转换结果，或者按你指定的文件名存成 .md 文件。"
+  ],
+  "useCases": [
+    "客户发来一份 30 页的 Word 方案书，想让 AI 把里面所有的交付期限和报价金额都拎出来。",
+    "手里有一份上课用的 .pptx 幻灯片课件，想转成方便自己修改和复习的 Markdown 笔记。",
+    "主管甩过来一份 Excel 数据表，希望整理成 AI 方便对比和汇总的纯文本表格。",
+    "下载了一整个 ZIP 压缩包的 PDF 文献，想先全部转成文字再逐一提问总结。"
+  ],
+  "howItWorks": [
+    "你把本地文件路径或网页链接交给助手，说明要把它转成 Markdown。",
+    "助手通过 uvx 运行 MarkItDown；首次运行会自动下载转换器及扩展插件，之后便直接复用缓存。",
+    "MarkItDown 自动判断文件类型并提取正文和结构，包括各级标题、表格、项目列表和链接。",
+    "如果遇到 PDF 转换效果不理想，而你又配置了 Azure Document Intelligence 接口，助手可改走云端接口重新识别。",
+    "最终将整理好的 Markdown 在对话中输出或写入本地文件，方便你接着总结、编辑或二次创作。"
+  ],
+  "requirements": [
+    "uv（Python 工具管理器），用于提供 uvx 运行命令。",
+    "可选：Azure Document Intelligence 服务资源（微软付费云服务），用于改善复杂版面或扫描版 PDF 的提取效果。"
+  ],
+  "examplePrompts": [
+    "把 report.docx 转成 Markdown 并保存为 report.md",
+    "把这份 PPT 转成方便我编辑的 Markdown 课堂笔记",
+    "把 data.xlsx 里的表格提取成 Markdown 格式",
+    "把这个 ZIP 压缩包里的所有文件都转成 Markdown，然后帮我总结一遍"
+  ],
+  "tags": [
+    "Markdown",
+    "格式转换",
+    "PDF",
+    "文档处理"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "tagline": "基于 markitdown 将 PDF、Office 文档、图片、音频、ZIP 压缩包和 YouTube 链接转换为结构化 Markdown。",
+  "overview": [
+    "Markdown Converter 能够把日常办公文件、音视频素材与网页数据转换为整洁的 Markdown 文本，方便后续交由 AI 分析、导入笔记软件或接入文档流水线。专为需要从 Word 文档、PowerPoint 演示文稿、Excel 表格、PDF、HTML 网页、CSV、JSON、XML、EPub 电子书及 ZIP 压缩包中提取可读文本的写作者、分析师、研究人员和开发者设计。",
+    "该技能无需你手动配置复杂的 Python 环境，而是通过 uvx 直接运行微软开源的 markitdown 命令行工具，首次运行后会自动缓存依赖，不在系统中留下冗余安装。它在完整保留标题层级、表格、列表和超链接的同时，还能提取图片 EXIF 元数据与 OCR 识别文字、转录音频内容、遍历 ZIP 压缩包内部文件，并抓取 YouTube 视频链接的文本信息。",
+    "你可以直接在终端查看转换结果、保存为 Markdown 文件，或通过标准输入管道传参并指定扩展名、MIME 类型和字符编码提示。面对常规解析效果不佳的扫描件或复杂版面 PDF，还支持加载第三方插件，或通过 Azure Document Intelligence 接口获得更高精度的版面解析。"
+  ],
+  "capabilities": [
+    "将 PDF、Word（.docx）、PowerPoint（.pptx）以及 Excel（.xlsx、.xls）文件转换为 Markdown。",
+    "完整保留原文档中的标题层级、数据表格、项目符号列表与超链接。",
+    "从图片中提取 EXIF 元数据与光学字符识别（OCR）文字，并支持提取音频文件转录文本。",
+    "支持处理 HTML、CSV、JSON、XML、EPub 电子书、ZIP 压缩包以及 YouTube 视频链接。",
+    "支持直接读取文件路径或从标准输入读取流数据，并可附带扩展名、MIME 类型和编码提示。",
+    "兼容 markitdown 第三方插件，并可选配 Azure Document Intelligence 处理复杂版面 PDF。"
+  ],
+  "useCases": [
+    "你收到一份多工作表的 Excel 报表或数十页的 PPT，想快速转成结构清晰的 Markdown 表格和标题来做总结。",
+    "你有一文件夹扫描版 PDF 或含文字的图片，需要批量转为本地可全文检索的 Markdown 文件。",
+    "你想从一条 YouTube 视频链接里直接提取可读讲稿，或者解包转换整个 ZIP 压缩包里的所有文档。"
+  ],
+  "howItWorks": [
+    "你指定需要转换的本地文件路径、管道输入或 YouTube 链接，并可选择指定输出的 .md 文件名。",
+    "智能体通过 uvx 调用 markitdown（首次运行自动缓存依赖），并附上所需的格式、字符集或插件参数。",
+    "若待转换文件为复杂排版或扫描版 PDF 且你提供了 Azure Document Intelligence 端点，则启用 -d 参数提升版面提取精度。",
+    "转换后的 Markdown 内容可直接打印供你阅读，或直接保存为你指定的输出文件。"
+  ],
+  "requirements": [
+    "已安装 uv（提供 uvx 命令），用于免配置直接运行 markitdown",
+    "Azure Document Intelligence 资源与服务端点 URL（可选，仅在使用 -d 参数解析复杂 PDF 时需要）"
+  ],
+  "examplePrompts": [
+    "把当前文件夹里的 quarterly-report.docx 和 slides.pptx 转换成 Markdown 文件。",
+    "把 data.xlsx 里的数据表格提取并保存为 data.md，方便我们分析里面的数字。",
+    "把这个 YouTube 视频链接转成 Markdown 文本，整理进我的研究笔记。",
+    "使用我的端点 URL，通过 Azure Document Intelligence 运行 markitdown 解析 scan.pdf。"
+  ],
+  "tags": [
+    "Markdown",
+    "PDF",
+    "办公文档",
+    "格式转换",
+    "OCR"
+  ]
+}

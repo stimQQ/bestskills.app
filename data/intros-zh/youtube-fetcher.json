@@ -1,0 +1,45 @@
+{
+  "tagline": "将 YouTube、TikTok、Instagram、X 及本地视频整理为带字幕、画面帧和时间戳的 Obsidian Markdown 笔记。",
+  "overview": [
+    "面向不想从头到尾重看完整视频、只想高效沉淀视频中“说了什么”和“展示了什么”的研究者、学生、笔记爱好者和创作者。支持 YouTube、Instagram、TikTok、X、Vimeo、Facebook 以及本地音视频文件，既能保存为适配 Obsidian 的归档 Markdown 笔记，也能导出纯文本、JSON、SRT 和 WebVTT 字幕文件。",
+    "它不会每次都盲目下载整部视频文件，而是通过两个 Python 脚本分流处理：遇到自带字幕的 YouTube 视频时，无需 API 密钥即可直接拉取现有字幕和元数据；遇到其他平台、无字幕视频或本地录屏时，则先用 yt-dlp 下载媒体，再调用本地 Whisper 离线转录，并为三分钟以内的短视频自动拼出嵌入式关键帧缩略图墙。",
+    "你会获得带可点击时间戳、创作者出处信息和关键画面的结构化笔记；如果只想要核心摘要，也可以直接在对话中获得带时间戳的精准回答。它不支持区分多位发言人声纹、批量展开整个播放列表，也不用于绕过付费墙或私密账号限制；不过当站点拦截匿名下载时，支持切换浏览器回退方案或显式读取浏览器 Cookie。"
+  ],
+  "capabilities": [
+    "无需下载视频文件或配置 API 密钥，直接快速抓取 YouTube 字幕。",
+    "通过 yt-dlp 下载 TikTok、Instagram、X、Vimeo 和 Facebook 视频以便本地转录。",
+    "使用本地 Whisper 对音视频文件进行离线语音转录，并支持指定专有名词提示词。",
+    "为短视频生成嵌入式画面帧缩略图墙，方便捕捉屏幕里一闪而过的提示词和网址链接。",
+    "导出适配 Obsidian 的归档级 Markdown 笔记，或输出纯文本、JSON、SRT 与 WebVTT 文件。",
+    "按偏好选择字幕语言，或启用 YouTube 机器翻译并清晰标注字幕来源。"
+  ],
+  "useCases": [
+    "丢入一个 YouTube 演讲链接，想直接把整理好的带时间戳 Markdown 笔记存进 Obsidian 笔记库。",
+    "需要总结一条 TikTok 或 Instagram 教程短视频，里面的核心工具名和提示词只出现在视频画面上。",
+    "手头有一份本地录制的发布会演讲视频，想用 Whisper 转录并确保特定品牌英文拼写准确无误。",
+    "想针对一段长访谈提出具体问题，并能一键跳到视频里对应的时间点位置。"
+  ],
+  "howItWorks": [
+    "确认你是想保存笔记、直接在对话里总结回答，还是导出字幕文件，并决定走直接拉取字幕还是完整媒体转录路径。",
+    "对带字幕的 YouTube 链接直接拉取字幕与作者元数据；仅当没有可用字幕时，才切换为下载并用 Whisper 离线转录。",
+    "针对短视频按固定时间间隔抽取画面帧并拼成总览图，方便结合语音内容核对屏幕上出现过的文字与界面。",
+    "安全写入输出文件，在未获授权时不覆盖已有笔记，同时完整记录语言版本与原始出处信息。"
+  ],
+  "requirements": [
+    "安装 Python 3 以及 youtube-transcript-api 和 requests 库，用于拉取 YouTube 字幕。",
+    "如需处理非 YouTube 平台、无字幕视频或本地文件，需安装 FFmpeg、ffprobe、yt-dlp 以及本地 Whisper 命令行工具（Apple 芯片设备用 mlx_whisper，其他设备用 whisper）。"
+  ],
+  "examplePrompts": [
+    "把这个 YouTube 视频链接整理成适配 Obsidian 的 Markdown 笔记，保存到我的 notes 文件夹里。",
+    "提取这条 TikTok 视频的逐字稿和画面帧缩略图，告诉我视频屏幕里展示了哪些工具。",
+    "用 Whisper 转录我本地的 launch-talk.mp4 文件，注意里面会提到 HyperFrames 这个品牌名。",
+    "帮我总结这段 YouTube 访谈的核心内容，并在各个主要章节旁边附上可点击的时间戳。"
+  ],
+  "tags": [
+    "YouTube",
+    "视频转录",
+    "Markdown",
+    "Obsidian",
+    "音视频笔记"
+  ]
+}

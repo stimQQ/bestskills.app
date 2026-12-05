@@ -7,6 +7,7 @@ import {
   type Locale,
   localePath,
 } from './i18n';
+import { getCategoryGuide } from './category-guides';
 import { getMessages } from './messages';
 import type { Category, Skill } from './types';
 
@@ -137,6 +138,7 @@ export function buildHomeJsonLd(locale: Locale, updatedAt: string) {
 
 export function buildCategoryJsonLd(locale: Locale, category: Category, skills: Skill[]) {
   const t = getMessages(locale);
+  const guide = getCategoryGuide(locale, category.id);
   const homeUrl = canonicalUrl(locale, '/');
   const pageUrl = canonicalUrl(locale, `/category/${category.id}`);
 
@@ -163,11 +165,24 @@ export function buildCategoryJsonLd(locale: Locale, category: Category, skills: 
         '@type': 'ItemList',
         name: category.name,
         numberOfItems: skills.length,
-        itemListElement: skills.slice(0, 30).map((skill, index) => ({
+        itemListElement: skills.map((skill, index) => ({
           '@type': 'ListItem',
           position: index + 1,
           url: canonicalUrl(locale, `/skill/${skill.id}`),
           name: skill.name,
+        })),
+      },
+      {
+        '@type': 'FAQPage',
+        '@id': `${pageUrl}#faq`,
+        inLanguage: HREFLANG[locale],
+        mainEntity: guide.faq.map((item) => ({
+          '@type': 'Question',
+          name: item.question,
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: item.answer,
+          },
         })),
       },
     ],

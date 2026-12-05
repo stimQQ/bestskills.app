@@ -322,7 +322,10 @@ const en: SiteMessages = {
   skillPage: {
     home: 'Home',
     notFoundTitle: 'Skill Not Found - BestSkills',
-    metaTitle: (name) => `${name} - What It Does & How to Install | BestSkills`,
+    metaTitle: (name) =>
+      /skill/i.test(name)
+        ? `${name} — AI Agent Guide & Install | BestSkills`
+        : `${name} AI Agent Skill — Guide & Install | BestSkills`,
     official: 'Official',
     byAuthor: (a) => `by ${a}`,
     whatItIs: 'What it is',
@@ -646,7 +649,7 @@ const zh: SiteMessages = {
   skillPage: {
     home: '首页',
     notFoundTitle: '未找到该技能 - BestSkills',
-    metaTitle: (name) => `${name} - 功能介绍与安装方法 | BestSkills`,
+    metaTitle: (name) => `${name} AI 技能 — 功能介绍与安装指南 | BestSkills`,
     official: '官方',
     byAuthor: (a) => `作者：${a}`,
     whatItIs: '技能简介',
@@ -968,7 +971,7 @@ const ja: SiteMessages = {
   skillPage: {
     home: 'ホーム',
     notFoundTitle: 'スキルが見つかりません - BestSkills',
-    metaTitle: (name) => `${name} - 機能解説とインストール方法 | BestSkills`,
+    metaTitle: (name) => `${name} AI エージェントスキル — 機能解説と導入方法 | BestSkills`,
     official: '公式',
     byAuthor: (a) => `作者：${a}`,
     whatItIs: '概要',
@@ -1290,7 +1293,7 @@ const ko: SiteMessages = {
   skillPage: {
     home: '홈',
     notFoundTitle: '스킬을 찾을 수 없습니다 - BestSkills',
-    metaTitle: (name) => `${name} - 기능 소개 및 설치 방법 | BestSkills`,
+    metaTitle: (name) => `${name} AI 에이전트 스킬 — 기능 소개 및 설치 가이드 | BestSkills`,
     official: '공식',
     byAuthor: (a) => `작성자: ${a}`,
     whatItIs: '소개',

@@ -1,6 +1,7 @@
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import { SkillList } from '@/components/SkillList';
+import { getCategoryGuide } from '@/lib/category-guides';
 import { type Locale, localePath } from '@/lib/i18n';
 import { getMessages } from '@/lib/messages';
 import { buildCategoryJsonLd, jsonLdScript } from '@/lib/seo';
@@ -23,6 +24,7 @@ export async function CategoryView({ id, locale }: { id: string; locale: Locale 
   const { minStars } = getCatalogStats();
   const otherCategories = allCategories.filter((c) => c.id !== category.id);
   const t = getMessages(locale).categoryPage;
+  const guide = getCategoryGuide(locale, category.id);
   const jsonLd = buildCategoryJsonLd(locale, category, skills);
 
   return (
@@ -68,6 +70,27 @@ export async function CategoryView({ id, locale }: { id: string; locale: Locale 
               <p className="text-[#71717a]">{t.empty}</p>
             </div>
           )}
+        </div>
+      </section>
+
+      {/* Category Guide & FAQ (pSEO Hub depth + GEO) */}
+      <section className="py-12 px-4 sm:px-6 lg:px-8 border-t border-[#27272a]">
+        <div className="mx-auto max-w-6xl rounded-2xl bg-[#18181b] px-6 py-10 sm:px-10 sm:py-12 space-y-8">
+          <div>
+            <h2 className="text-2xl font-semibold text-white">{guide.heading}</h2>
+            <p className="mt-3 text-base text-[#a1a1aa] leading-relaxed max-w-4xl">{guide.summary}</p>
+          </div>
+          <div className="border-t border-[#27272a] pt-8">
+            <h3 className="text-lg font-medium text-white mb-5">{guide.faqHeading}</h3>
+            <div className="grid gap-6 md:grid-cols-2">
+              {guide.faq.map((item) => (
+                <div key={item.question}>
+                  <h4 className="text-base font-medium text-white">{item.question}</h4>
+                  <p className="mt-2 text-sm text-[#a1a1aa] leading-relaxed">{item.answer}</p>
+                </div>
+              ))}
+            </div>
+          </div>
         </div>
       </section>
 

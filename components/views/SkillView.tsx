@@ -49,7 +49,7 @@ export async function SkillView({ id, locale }: { id: string; locale: Locale }) 
 
   const [category, relatedSkills] = await Promise.all([
     getCategoryById(skill.category, locale),
-    getRelatedSkills(skill, 3, locale),
+    getRelatedSkills(skill, 6, locale),
   ]);
   const { updatedAt } = getCatalogStats();
   const { intro } = skill;

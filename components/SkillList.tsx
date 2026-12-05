@@ -28,8 +28,6 @@ export function SkillList({ skills, locale = DEFAULT_LOCALE }: { skills: SkillCa
       : [...matches].sort((a, b) => b.stars - a.stars || a.name.localeCompare(b.name));
   }, [skills, query, sort]);
 
-  const shown = filtered.slice(0, visible);
-
   return (
     <div>
       <div className="mb-6 flex flex-col sm:flex-row gap-3 sm:items-center sm:justify-between">
@@ -57,10 +55,12 @@ export function SkillList({ skills, locale = DEFAULT_LOCALE }: { skills: SkillCa
         </div>
       </div>
 
-      {shown.length > 0 ? (
+      {filtered.length > 0 ? (
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-          {shown.map((skill) => (
-            <SkillCard key={skill.id} skill={skill} locale={locale} />
+          {filtered.map((skill, index) => (
+            <div key={skill.id} hidden={index >= visible} className={index >= visible ? 'hidden' : undefined}>
+              <SkillCard skill={skill} locale={locale} />
+            </div>
           ))}
         </div>
       ) : (

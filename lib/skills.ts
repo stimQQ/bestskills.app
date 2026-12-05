@@ -160,11 +160,51 @@ export async function getCategoryById(id: string, locale: Locale = DEFAULT_LOCAL
   return all.find((category) => category.id === id) || null;
 }
 
-// Most-starred skills in the same category
-export async function getRelatedSkills(skill: Skill, limit = 3, locale: Locale = DEFAULT_LOCALE): Promise<Skill[]> {
-  return loadAllSkills(locale)
-    .filter((s) => s.id !== skill.id && s.category === skill.category)
-    .slice(0, limit);
+// Related skills in the same category: combines semantic tag overlap with cyclic neighbors
+// so every spoke receives incoming internal links across the full catalog (0 orphan pages).
+export async function getRelatedSkills(skill: Skill, limit = 6, locale: Locale = DEFAULT_LOCALE): Promise<Skill[]> {
+  const sameCategory = loadAllSkills(locale).filter((s) => s.category === skill.category);
+  if (sameCategory.length <= 1) return [];
+
+  // Use canonical English tags so cross-linking is deterministic and identical across all locales.
+  const enById = new Map(loadAllSkills(DEFAULT_LOCALE).map((s) => [s.id, s]));
+  const baseTags = new Set((enById.get(skill.id)?.tags ?? skill.tags).map((t) => t.toLowerCase()));
+  const selfIdx = sameCategory.findIndex((s) => s.id === skill.id);
+
+  const picked: Skill[] = [];
+  const pickedIds = new Set<string>([skill.id]);
+
+  // 1. Up to 3 skills with strongest tag overlap (tie-broken by stars)
+  const tagMatches = sameCategory
+    .filter((s) => s.id !== skill.id)
+    .map((s) => {
+      const tags = (enById.get(s.id)?.tags ?? s.tags).map((t) => t.toLowerCase());
+      const overlap = tags.filter((t) => baseTags.has(t)).length;
+      return { skill: s, overlap };
+    })
+    .filter((x) => x.overlap > 0)
+    .sort((a, b) => b.overlap - a.overlap || b.skill.stars - a.skill.stars);
+
+  for (const m of tagMatches.slice(0, Math.min(3, limit))) {
+    picked.push(m.skill);
+    pickedIds.add(m.skill.id);
+  }
+
+  // 2. Fill remaining slots with cyclic neighbors in star-ranked order so every spoke gets peer links
+  const n = sameCategory.length;
+  const start = selfIdx >= 0 ? selfIdx : 0;
+  for (let offset = 1; picked.length < limit && offset < n; offset++) {
+    for (const idx of [(start + offset) % n, (start - offset + n) % n]) {
+      const candidate = sameCategory[idx];
+      if (!pickedIds.has(candidate.id)) {
+        picked.push(candidate);
+        pickedIds.add(candidate.id);
+        if (picked.length >= limit) break;
+      }
+    }
+  }
+
+  return picked;
 }
 
 export async function getSkillCount(locale: Locale = DEFAULT_LOCALE): Promise<number> {
